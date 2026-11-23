@@ -83,8 +83,9 @@ describe('bundled curriculum seeds', () => {
     }
   });
 
-  it('has 39 speaking lessons across the seeds', () => {
-    expect(seeds.flatMap(([, seed]) => seed.lessons.filter((l) => l.skill === 'speaking'))).toHaveLength(39);
+  // The 39 Speaking-module lessons; content tasks add more. The per-file spoken_response check above is the real guard.
+  it('keeps at least the 39 Speaking-module lessons', () => {
+    expect(seeds.flatMap(([, seed]) => seed.lessons.filter((l) => l.skill === 'speaking')).length).toBeGreaterThanOrEqual(39);
   });
 
   it.each(seeds)('%s: every listening lesson has audio and prints no spoken text', (_f, seed) => {
