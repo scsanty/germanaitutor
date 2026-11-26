@@ -92,9 +92,15 @@
   "t-gesundheitssystem-medizin": [
     "c1-telc-vocab-psychologie-medizin"
   ],
-  "t-energie-ressourcen": [],
-  "t-geschichte-erinnerung": [],
-  "t-werte-philosophie": [],
+  "t-energie-ressourcen": [
+    "c1-telc-vocab-energie-umweltpolitik"
+  ],
+  "t-geschichte-erinnerung": [
+    "c1-telc-vocab-geschichte-werte"
+  ],
+  "t-werte-philosophie": [
+    "c1-telc-vocab-geschichte-werte"
+  ],
   "k-standpunkt-differenziert": [
     "c1-telc-schriftlicher-ausdruck-stellungnahme",
     "c1-telc-muendlicher-ausdruck-teil2-diskussion"
@@ -105,15 +111,27 @@
   "k-nachfragen-feedback": [
     "c1-telc-muendlicher-ausdruck-teil1b-nachfragen"
   ],
-  "k-quellen-wiedergeben": [],
+  "k-quellen-wiedergeben": [
+    "c1-telc-schreiben-quellen-umformulieren"
+  ],
   "k-grafiken-beschreiben": [
     "c1-telc-grafikbeschreibung-und-synthese"
   ],
-  "k-diskussion-moderieren": [],
-  "k-relativieren-einschraenken": [],
-  "k-text-umformulieren-register": [],
-  "k-schlussfolgern-empfehlen": [],
-  "k-ueberzeugen-rhetorik": [],
+  "k-diskussion-moderieren": [
+    "c1-telc-sprechen-moderieren-ueberzeugen"
+  ],
+  "k-relativieren-einschraenken": [
+    "c1-telc-sprechen-relativieren-schlussfolgern"
+  ],
+  "k-text-umformulieren-register": [
+    "c1-telc-schreiben-quellen-umformulieren"
+  ],
+  "k-schlussfolgern-empfehlen": [
+    "c1-telc-sprechen-relativieren-schlussfolgern"
+  ],
+  "k-ueberzeugen-rhetorik": [
+    "c1-telc-sprechen-moderieren-ueberzeugen"
+  ],
   "e-lesen-1": [
     "c1-telc-leseverstehen-teil2-textrekonstruktion"
   ],
@@ -158,6 +176,11 @@
     "c1-telc-vocab-recht-demokratie",
     "c1-telc-vocab-technikethik-medienwandel",
     "c1-telc-vocab-sprache-literatur",
-    "c1-telc-vocab-psychologie-medizin"
+    "c1-telc-vocab-psychologie-medizin",
+    "c1-telc-vocab-geschichte-werte",
+    "c1-telc-vocab-energie-umweltpolitik",
+    "c1-telc-sprechen-moderieren-ueberzeugen",
+    "c1-telc-schreiben-quellen-umformulieren",
+    "c1-telc-sprechen-relativieren-schlussfolgern"
   ]
 }
