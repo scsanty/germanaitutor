@@ -111,3 +111,115 @@ None for telc A1. Concept links across tracks are added in the final task of the
 - telc A1 has no Sprachbausteine part. `a1-telc-sprachbausteine-grammar-practice` gives gap-fill practice (select and word-bank cloze) for the shared exam-practice item.
 - Exam parts Hören Teil 1, Lesen Teil 2 (where do you find the information, a or b) and Lesen Teil 3 each have a lesson that teaches the format. The older classifieds lesson stays mapped to Lesen Teil 2 as well.
 - Placement: weather and clothes sit in rank 2 for difficulty although their prerequisites would allow rank 1.
+
+## telc A2
+
+The telc A2 seed now has 45 lessons in 4 milestones; 23 of them are new in this expansion. Every one of the 41 inventory items and all 11 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Work, errands and forms / Arbeit, Erledigungen und Formulare | 8 | 2 | Talk about your working day with the Perfekt, handle banking and office errands, fill in forms and introduce yourself. |
+| 2 | Appointments and getting around / Termine und unterwegs | 15 | 9 | Dative prepositions, scheduling and transport vocabulary, with voicemails, radio announcements and classified ads. |
+| 3 | Giving reasons and excuses / Gründe und Entschuldigungen | 18 | 11 | Explain with weil and denn, modal verbs in the past and reflexive verbs, in factual texts, conversations, information exchange and a short letter. |
+| 4 | Conditions and joint planning / Bedingungen und gemeinsam planen | 4 | 1 | Adjective endings, conditions with wenn, and solving a scheduling problem with a partner. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Perfekt with haben and sein (regular, irregular, separable and inseparable verbs) | grammar | `a2-telc-perfekt-daily-work`<br>**`a2-telc-perfekt-participles`** |
+| Präteritum of sein, haben and the modal verbs | grammar | `a2-telc-modal-verbs-praeteritum`<br>**`a2-telc-praeteritum-sein-haben`** |
+| Dative: articles, personal pronouns and verbs with the dative (helfen, gefallen, gehören) | grammar | `a2-telc-dative-prepositions-errands`<br>**`a2-telc-dative-pronouns-verbs`** |
+| Verbs with a dative and an accusative object (geben, schenken) and their order | grammar | **`a2-telc-dative-accusative-objects`** |
+| Prepositions with the dative (mit, nach, bei, von, zu, aus) | grammar | `a2-telc-dative-prepositions-errands` |
+| Prepositions with the accusative (für, ohne, durch, um, gegen) | grammar | **`a2-telc-accusative-prepositions`** |
+| Two-way prepositions (wo? and wohin?; stellen/stehen, legen/liegen, hängen) | grammar | **`a2-telc-two-way-prepositions`** |
+| Prepositions of time with the dative (vor, nach, seit, ab, in) | grammar | **`a2-telc-time-prepositions-dative`** |
+| Comparison basics (-er als, so … wie, am …sten) | grammar | **`a2-telc-comparison-choosing`** |
+| Adjective endings basics (after definite and indefinite articles) | grammar | `a2-telc-adjective-endings-accusative-dative`<br>**`a2-telc-adjective-endings-definite-describing`** |
+| Giving reasons with weil and denn | grammar | `a2-telc-subordinating-conjunctions-weil-denn` |
+| dass clauses | grammar | **`a2-telc-dass-wenn-clauses`** |
+| wenn clauses basics (conditions and repeated events) | grammar | `a2-telc-conditional-wenn-clauses`<br>**`a2-telc-dass-wenn-clauses`** |
+| Polite indirect questions (Können Sie mir sagen, wann/ob …?) | grammar | **`a2-telc-indirect-questions-directions`** |
+| Reflexive verbs basics (sich waschen, sich freuen; accusative reflexive pronouns) | grammar | `a2-telc-reflexive-verbs-work-social` |
+| Polite forms with Konjunktiv II (ich hätte gern, könnten Sie, würden Sie) | grammar | **`a2-telc-konjunktiv-2-polite-requests`** |
+| Indefinite pronouns (man, jemand, niemand, etwas, nichts, alle) | grammar | **`a2-telc-indefinite-pronouns-welcher-dieser`** |
+| Question and demonstrative articles (welcher, dieser, jeder) | grammar | **`a2-telc-indefinite-pronouns-welcher-dieser`** |
+| Holidays, excursions and nature | theme | **`a2-telc-vocab-holidays-nature-city-country`** |
+| Public transport: tickets, timetables and delays | theme | `a2-telc-vocab-mobility-trains-buses` |
+| Furnishing a flat, flat-hunting and moving house | theme | **`a2-telc-vocab-flat-furniture-moving`** |
+| Common illnesses, symptoms and booking a doctor's appointment | theme | **`a2-telc-vocab-illness-doctor-sport`** |
+| Clothes shopping: sizes, trying on and exchanging | theme | **`a2-telc-vocab-clothes-shopping-exchange`** |
+| Celebrations, parties and invitations | theme | **`a2-telc-vocab-celebrations-invitations`** |
+| School, training and career paths | theme | **`a2-telc-vocab-school-training-life-story`** |
+| Everyday work: tasks, schedules and colleagues | theme | `a2-telc-vocab-workplace-professions` |
+| Internet, mobile phones and messages | theme | **`a2-telc-vocab-internet-mobile-phone`** |
+| Running errands: at the bank, post office and local offices | theme | `a2-telc-vocab-banking-official-errands` |
+| Sport and keeping fit | theme | **`a2-telc-vocab-illness-doctor-sport`** |
+| Life stories and biographies | theme | **`a2-telc-vocab-school-training-life-story`** |
+| Appointments and the calendar | theme | `a2-telc-vocab-scheduling-calendar-appointments` |
+| City life and country life | theme | **`a2-telc-vocab-holidays-nature-city-country`** |
+| Telling what you did (weekend, holiday, past events) | communication | **`a2-telc-speaking-past-events-apologising`** |
+| Giving reasons and explanations | communication | `a2-telc-subordinating-conjunctions-weil-denn` |
+| Comparing and choosing between options | communication | **`a2-telc-comparison-choosing`** |
+| Inviting, and accepting or declining with a reason | communication | **`a2-telc-writing-invitations-thanks`** |
+| Planning an activity together (time, place, tasks) | communication | `a2-telc-speaking-teil3-joint-planning` |
+| Asking for and giving directions | communication | **`a2-telc-indirect-questions-directions`** |
+| Apologising and making excuses | communication | **`a2-telc-speaking-past-events-apologising`** |
+| Congratulating, wishing well and thanking | communication | **`a2-telc-writing-invitations-thanks`** |
+| Describing people, things and places | communication | **`a2-telc-adjective-endings-definite-describing`** |
+| Listening Part 1 | exam | `a2-telc-listening-teil1-voicemail-notes` |
+| Listening Part 2 | exam | `a2-telc-listening-teil2-radio-announcements` |
+| Listening Part 3 | exam | `a2-telc-listening-teil3-conversational-matching` |
+| Reading Part 1 | exam | `a2-telc-reading-teil1-directory-matching` |
+| Reading Part 2 | exam | `a2-telc-reading-teil2-informational-article` |
+| Reading Part 3 | exam | `a2-telc-reading-teil3-classifieds-matching` |
+| Writing Part 1 (form) | exam | `a2-telc-writing-teil1-form-completion` |
+| Writing Part 2 | exam | `a2-telc-writing-teil2-practical-letter` |
+| Speaking Part 1 | exam | `a2-telc-speaking-teil1-detailed-introduction` |
+| Speaking Part 2 | exam | `a2-telc-speaking-teil2-information-exchange` |
+| Speaking Part 3 | exam | `a2-telc-speaking-teil3-joint-planning` |
+| Sprachbausteine-style gap-fill practice | exam | **`a2-telc-sprachbausteine-grammar-practice`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `a2-telc-sprachbausteine-grammar-practice` | Gap-Fill Texts at A2: Tenses, Prepositions and Connectors (Sprachbausteine Practice) / Lückentexte auf A2: Zeiten, Präpositionen und Konnektoren (Sprachbausteine-Übung) | 3. Giving reasons and excuses | grammar | 6 | Strategy for gap-fill texts at A2, practised with select and word-bank cloze. |
+| `a2-telc-perfekt-participles` | Perfekt: Forming the Participle (Regular, Irregular, Separable and Inseparable Verbs) / Perfekt: Das Partizip bilden (regelmäßige, unregelmäßige, trennbare und untrennbare Verben) | 1. Work, errands and forms | grammar | 8 | Participles of regular, irregular, separable and inseparable verbs, with haben or sein. |
+| `a2-telc-praeteritum-sein-haben` | Präteritum of sein and haben (war, hatte) / Präteritum von sein und haben (war, hatte) | 2. Appointments and getting around | grammar | 7 | war and hatte in all persons, and why they replace the Perfekt. |
+| `a2-telc-dative-pronouns-verbs` | The Dative: Articles, Pronouns and Verbs (helfen, gefallen, gehören) / Der Dativ: Artikel, Pronomen und Verben (helfen, gefallen, gehören) | 2. Appointments and getting around | grammar | 7 | Dative articles, the pronouns mir to Ihnen, and helfen, gefallen, gehören. |
+| `a2-telc-dative-accusative-objects` | Verbs with Dative and Accusative Objects (geben, schenken) and Their Order / Verben mit Dativ- und Akkusativobjekt (geben, schenken) und ihre Reihenfolge | 3. Giving reasons and excuses | grammar | 6 | geben and schenken with two objects, and the order of nouns and pronouns. |
+| `a2-telc-accusative-prepositions` | Prepositions with the Accusative (für, ohne, durch, um, gegen) / Präpositionen mit Akkusativ (für, ohne, durch, um, gegen) | 2. Appointments and getting around | grammar | 7 | für, ohne, durch, um and gegen with the accusative. |
+| `a2-telc-two-way-prepositions` | Two-Way Prepositions: wo? or wohin? (stellen/stehen, legen/liegen, hängen) / Wechselpräpositionen: wo? oder wohin? (stellen/stehen, legen/liegen, hängen) | 3. Giving reasons and excuses | grammar | 7 | wo? with the dative and wohin? with the accusative, with stellen/stehen, legen/liegen, hängen. |
+| `a2-telc-comparison-choosing` | Comparing: -er als, so … wie, am …sten, and Choosing Between Options / Vergleichen: -er als, so … wie, am …sten und sich entscheiden | 2. Appointments and getting around | grammar | 8 | Comparative, so … wie, superlative, and comparing and choosing between options. |
+| `a2-telc-adjective-endings-definite-describing` | Adjective Endings After der, die, das, and Describing People, Things and Places / Adjektivendungen nach der, die, das und Personen, Dinge und Orte beschreiben | 4. Conditions and joint planning | grammar | 8 | Adjective endings after der, die, das and ein (nominative), and describing people, things and places. |
+| `a2-telc-dass-wenn-clauses` | dass Clauses and wenn for Repeated Events / dass-Sätze und wenn bei wiederholten Ereignissen | 3. Giving reasons and excuses | grammar | 8 | dass clauses and wenn for repeated events. |
+| `a2-telc-time-prepositions-dative` | Prepositions of Time with the Dative (vor, nach, seit, ab, in) / Temporale Präpositionen mit Dativ (vor, nach, seit, ab, in) | 2. Appointments and getting around | grammar | 7 | vor, nach, seit, ab and in with the dative. |
+| `a2-telc-indirect-questions-directions` | Polite Indirect Questions and Asking for and Giving Directions / Höfliche indirekte Fragen und nach dem Weg fragen und den Weg beschreiben | 3. Giving reasons and excuses | grammar | 7 | Können Sie mir sagen, wo/ob …? and asking for and giving directions. |
+| `a2-telc-konjunktiv-2-polite-requests` | Polite Requests with Konjunktiv II (ich hätte gern, könnten Sie, würden Sie) / Höfliche Bitten mit Konjunktiv II (ich hätte gern, könnten Sie, würden Sie) | 3. Giving reasons and excuses | grammar | 7 | ich hätte gern, könnten Sie, würden Sie. |
+| `a2-telc-indefinite-pronouns-welcher-dieser` | Indefinite Pronouns (man, jemand, niemand …) and welcher, dieser, jeder / Indefinitpronomen (man, jemand, niemand …) und welcher, dieser, jeder | 3. Giving reasons and excuses | grammar | 8 | man, jemand, niemand, etwas, nichts, alle, and welcher, dieser, jeder. |
+| `a2-telc-vocab-holidays-nature-city-country` | Holidays, Excursions and Nature; City Life and Country Life / Urlaub, Ausflüge und Natur; Leben in der Stadt und auf dem Land | 2. Appointments and getting around | vocabulary | 8 | Holiday, excursion and nature words; city and country life. |
+| `a2-telc-vocab-flat-furniture-moving` | Furnishing a Flat, Flat-Hunting and Moving House / Einrichtung, Wohnungssuche und Umzug | 1. Work, errands and forms | vocabulary | 7 | Renting words, furniture, rooms and moving house. |
+| `a2-telc-vocab-illness-doctor-sport` | Common Illnesses, Booking a Doctor's Appointment, Sport and Fitness / Häufige Krankheiten, Arzttermin vereinbaren, Sport und Fitness | 2. Appointments and getting around | vocabulary | 8 | Illnesses, booking a doctor, sport and fitness. |
+| `a2-telc-vocab-clothes-shopping-exchange` | Clothes Shopping: Sizes, Trying On and Exchanging / Kleidung kaufen: Größen, Anprobieren und Umtauschen | 2. Appointments and getting around | vocabulary | 7 | Sizes, trying on, exchanging and reduced prices. |
+| `a2-telc-vocab-celebrations-invitations` | Celebrations, Parties and Invitations / Feiern, Partys und Einladungen | 3. Giving reasons and excuses | vocabulary | 7 | Parties, guests, gifts, accepting and declining. |
+| `a2-telc-vocab-school-training-life-story` | School, Training and Career Paths; Life Stories and Biographies / Schule, Ausbildung und Berufswege; Lebenslauf und Biografie | 3. Giving reasons and excuses | vocabulary | 8 | School, training, CV and life-story words. |
+| `a2-telc-vocab-internet-mobile-phone` | Internet, Mobile Phones and Messages / Internet, Handy und Nachrichten | 2. Appointments and getting around | vocabulary | 6 | Mobile phone, messages, passwords, battery and attachments. |
+| `a2-telc-speaking-past-events-apologising` | Telling What You Did and Apologising / Erzählen, was man gemacht hat, und sich entschuldigen | 3. Giving reasons and excuses | speaking | 8 | Telling a story in the Perfekt and apologising with a reason. |
+| `a2-telc-writing-invitations-thanks` | Inviting, Accepting or Declining, Congratulating and Thanking / Einladen, zusagen oder absagen, gratulieren und sich bedanken | 3. Giving reasons and excuses | writing | 8 | Inviting, accepting or declining with a reason, congratulating and thanking in a short message. |
+
+### 3. Concept links added
+
+None for telc A2. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- The existing lessons were credited only where their explanation teaches the item and at least 2 exercises practise it. Items whose label names a part the old lesson does not teach (Perfekt participles, Präteritum of sein and haben, dative pronouns and verbs, adjective endings after the definite article, wenn for repeated events) have a new lesson alongside the existing one.
+- Pairs: some new lessons cover two inventory items, each with its own explanation section and at least 3 practices of its own (comparison + choosing, adjective endings + describing, dass + wenn, indirect questions + directions, indefinite pronouns + welcher/dieser, and three vocabulary pairs). The two communication lessons (past events + apologising, invitations + thanks) are a speaking and a writing lesson built through the merge script.
+- telc A2 has no Sprachbausteine part. `a2-telc-sprachbausteine-grammar-practice` gives gap-fill practice (two select and one word-bank cloze) for the shared exam-practice item.
+- All 11 exam parts were already covered by the Teil lessons of modules 3 to 6; they are unchanged. The Lesen Teil 3 lesson says seven adverts (a to g) where the format has eight (a to h); existing lessons were left as they were.
+- Answer positions of the multiple-choice and select gaps in the new lessons are balanced across positions with a deterministic script. Fill-in gaps that rely on an English gloss accept the obviously correct synonyms as variants.
+- Placement: comparison and time prepositions sit in rank 2 and the vocabulary lessons are spread over ranks 1 to 3 by difficulty; their prerequisites would allow lower ranks.

@@ -1,5 +1,5 @@
 {
-  "seedVersion": "13",
+  "seedVersion": "14",
   "formatVersion": 3,
   "track": "telc",
   "level": "A2",
@@ -945,6 +945,52 @@
         "Mein Akku ist leer, ich muss das Handy aufladen.",
         "Das Passwort für das WLAN steht auf dem Zettel.",
         "Die Anmeldung ist nur im Internet möglich."
+      ]
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "speaking",
+      "title": "Telling What You Did and Apologising",
+      "explanation": "To tell what you did, use the Perfekt for events (Am Samstag bin ich nach Köln gefahren) and the Präteritum of sein and haben for states (Es war schön. Wir hatten viel Spaß). Put the story in order with zuerst, dann, danach and am Ende, and say when it happened with gestern, letztes Wochenende or im Urlaub. After zuerst or dann the verb stays in second place: Dann habe ich Freunde getroffen.\nTo apologise, say Entschuldigung or Es tut mir leid, and then give a reason: Es tut mir leid, ich habe den Bus verpasst. Ich konnte nicht kommen, weil ich krank war. The usual answer is Kein Problem or Das macht nichts.",
+      "examples": [
+        "Zuerst bin ich zum Markt gegangen, dann habe ich Freunde getroffen.",
+        "Am Samstag war das Wetter schön, und wir hatten viel Spaß.",
+        "Es tut mir leid, ich habe den Bus verpasst.",
+        "Entschuldigung, dass ich zu spät bin. Ich konnte nicht früher kommen, weil ich arbeiten musste."
+      ],
+      "titleDe": "Erzählen, was man gemacht hat, und sich entschuldigen",
+      "explanationDe": "Wenn Sie erzählen, was Sie gemacht haben, benutzen Sie das Perfekt für Ereignisse (Am Samstag bin ich nach Köln gefahren) und das Präteritum von sein und haben für Zustände (Es war schön. Wir hatten viel Spaß). Mit zuerst, dann, danach und am Ende bringen Sie die Geschichte in eine Reihenfolge. Mit gestern, letztes Wochenende oder im Urlaub sagen Sie, wann es war. Nach zuerst oder dann bleibt das Verb an zweiter Stelle: Dann habe ich Freunde getroffen.\nWenn Sie sich entschuldigen, sagen Sie Entschuldigung oder Es tut mir leid und nennen dann einen Grund: Es tut mir leid, ich habe den Bus verpasst. Ich konnte nicht kommen, weil ich krank war. Die normale Antwort ist Kein Problem oder Das macht nichts.",
+      "examplesDe": [
+        "Zuerst bin ich zum Markt gegangen, dann habe ich Freunde getroffen.",
+        "Am Samstag war das Wetter schön, und wir hatten viel Spaß.",
+        "Es tut mir leid, ich habe den Bus verpasst.",
+        "Entschuldigung, dass ich zu spät bin. Ich konnte nicht früher kommen, weil ich arbeiten musste."
+      ]
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "writing",
+      "title": "Inviting, Accepting or Declining, Congratulating and Thanking",
+      "explanation": "To invite someone, write Ich lade dich zu meiner Party ein or Hast du Lust, am Samstag zu kommen? Give the day, the time and the place: Die Party ist am Samstag um 19 Uhr bei mir. To accept, write Ich komme gern. To decline politely, thank the person first and then give a reason: Danke für die Einladung. Leider kann ich nicht kommen, weil ich arbeiten muss.\nTo congratulate, write Herzlichen Glückwunsch zum Geburtstag! or Alles Gute! and add a wish: Ich wünsche dir viel Glück. To thank someone, use Vielen Dank für das Geschenk or Danke für deine Hilfe; für is followed by the accusative. Begin an informal message with Liebe or Lieber and the name, and end with Viele Grüße.",
+      "examples": [
+        "Ich lade dich zu meiner Party am Samstag ein.",
+        "Leider kann ich nicht kommen, weil ich arbeiten muss.",
+        "Herzlichen Glückwunsch zum Geburtstag!",
+        "Vielen Dank für die Einladung."
+      ],
+      "titleDe": "Einladen, zusagen oder absagen, gratulieren und sich bedanken",
+      "explanationDe": "Wenn Sie jemanden einladen, schreiben Sie Ich lade dich zu meiner Party ein oder Hast du Lust, am Samstag zu kommen? Nennen Sie Tag, Uhrzeit und Ort: Die Party ist am Samstag um 19 Uhr bei mir. Für eine Zusage schreiben Sie Ich komme gern. Für eine höfliche Absage bedanken Sie sich zuerst und nennen dann einen Grund: Danke für die Einladung. Leider kann ich nicht kommen, weil ich arbeiten muss.\nZum Gratulieren schreiben Sie Herzlichen Glückwunsch zum Geburtstag! oder Alles Gute! und einen Wunsch: Ich wünsche dir viel Glück. Zum Danken benutzen Sie Vielen Dank für das Geschenk oder Danke für deine Hilfe. Nach für steht der Akkusativ. Eine persönliche Nachricht beginnt mit Liebe oder Lieber und dem Namen und endet mit Viele Grüße.",
+      "examplesDe": [
+        "Ich lade dich zu meiner Party am Samstag ein.",
+        "Leider kann ich nicht kommen, weil ich arbeiten muss.",
+        "Herzlichen Glückwunsch zum Geburtstag!",
+        "Vielen Dank für die Einladung."
       ]
     }
   ],
@@ -3051,7 +3097,10 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Von allen Handys ist dieses am ___ . (billig)",
-        "correctAnswer": "billigsten"
+        "correctAnswer": "billigsten",
+        "acceptableVariants": [
+          "günstigsten"
+        ]
       }
     },
     {
@@ -3617,7 +3666,10 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Ich habe geklingelt, aber ___ hat die Tür geöffnet. (nobody)",
-        "correctAnswer": "niemand"
+        "correctAnswer": "niemand",
+        "acceptableVariants": [
+          "keiner"
+        ]
       }
     },
     {
@@ -3757,7 +3809,10 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "In der Stadt gibt es viel Verkehr und ___ . (noise)",
-        "correctAnswer": "Lärm"
+        "correctAnswer": "Lärm",
+        "acceptableVariants": [
+          "Krach"
+        ]
       }
     },
     {
@@ -3865,7 +3920,11 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Für den Umzug packen wir alle Sachen in ___ . (cardboard boxes)",
-        "correctAnswer": "Kartons"
+        "correctAnswer": "Kartons",
+        "acceptableVariants": [
+          "Kisten",
+          "Umzugskartons"
+        ]
       }
     },
     {
@@ -3911,7 +3970,10 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Mein Kopf tut weh. Ich habe ___ . (headache; plural)",
-        "correctAnswer": "Kopfschmerzen"
+        "correctAnswer": "Kopfschmerzen",
+        "acceptableVariants": [
+          "Kopfweh"
+        ]
       }
     },
     {
@@ -4029,7 +4091,10 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Die Hose kostet nur 20 Euro, sie ist ___ . (reduced in price)",
-        "correctAnswer": "reduziert"
+        "correctAnswer": "reduziert",
+        "acceptableVariants": [
+          "im Angebot"
+        ]
       }
     },
     {
@@ -4167,7 +4232,10 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Nach der Schule habe ich eine ___ als Bäcker gemacht. (vocational training)",
-        "correctAnswer": "Ausbildung"
+        "correctAnswer": "Ausbildung",
+        "acceptableVariants": [
+          "Lehre"
+        ]
       }
     },
     {
@@ -4203,7 +4271,10 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Ich habe fünf Jahre ___ als Verkäufer. (work experience)",
-        "correctAnswer": "Berufserfahrung"
+        "correctAnswer": "Berufserfahrung",
+        "acceptableVariants": [
+          "Erfahrung"
+        ]
       }
     },
     {
@@ -4213,7 +4284,11 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Ich möchte an der ___ Medizin studieren. (university)",
-        "correctAnswer": "Universität"
+        "correctAnswer": "Universität",
+        "acceptableVariants": [
+          "Uni",
+          "Hochschule"
+        ]
       }
     },
     {
@@ -4286,6 +4361,233 @@
           "Nachricht"
         ],
         "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex0",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie erzählen von gestern. Welcher Satz ist richtig?",
+        "options": [
+          "Gestern gehe ich ins Kino.",
+          "Gestern bin ich ins Kino gegangen.",
+          "Gestern habe ich ins Kino gegangen.",
+          "Gestern ich bin ins Kino gegangen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex1",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Am Wochenende ___ ich meine Eltern besucht. (haben)",
+        "correctAnswer": "habe"
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex2",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Zuerst habe ich eingekauft, ___ habe ich gekocht. (then)",
+        "correctAnswer": "dann",
+        "acceptableVariants": [
+          "danach"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex3",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie kommen zu spät. Was sagen Sie?",
+        "options": [
+          "Das ist mir egal.",
+          "Es tut mir leid, ich habe den Bus verpasst.",
+          "Ich habe keine Zeit.",
+          "Tschüss, bis morgen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex4",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Es tut mir ___ , dass ich nicht angerufen habe. (sorry)",
+        "correctAnswer": "leid"
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex5",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Jemand sagt „Entschuldigung!“ Was antworten Sie?",
+        "options": [
+          "Gute Besserung.",
+          "Viel Glück.",
+          "Ich bin auch müde.",
+          "Das macht nichts."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex6",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "A colleague asks about your weekend. Tell at least three things you did, in order, and say how it was.",
+          "de": "Eine Kollegin fragt nach Ihrem Wochenende. Erzählen Sie mindestens drei Dinge in der richtigen Reihenfolge und sagen Sie, wie es war."
+        },
+        "prompt": "Ihre Kollegin fragt Sie am Montag: „Wie war dein Wochenende?“ Erzählen Sie, was Sie gemacht haben. Nennen Sie mindestens drei Dinge und sagen Sie, wie das Wochenende war.",
+        "modelAnswer": "Am Samstag bin ich zuerst auf den Markt gegangen und habe Gemüse gekauft. Danach habe ich Freunde getroffen, und wir haben zusammen Kaffee getrunken. Am Sonntag war ich zu Hause und habe lange geschlafen. Das Wochenende war ruhig und schön.",
+        "minSeconds": 20
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex7",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "You are 20 minutes late for a meeting with a friend. Apologise, give a reason and say what you suggest now.",
+          "de": "Sie kommen 20 Minuten zu spät zu einem Treffen mit einer Freundin. Entschuldigen Sie sich, nennen Sie einen Grund und machen Sie einen Vorschlag."
+        },
+        "prompt": "Sie kommen 20 Minuten zu spät zu einem Treffen mit Ihrer Freundin Anna. Entschuldigen Sie sich und erklären Sie den Grund. Machen Sie dann einen Vorschlag, was Sie jetzt machen können.",
+        "modelAnswer": "Hallo Anna, es tut mir wirklich leid, dass ich zu spät bin. Mein Bus hatte Verspätung, und ich konnte dich nicht anrufen, weil mein Handy leer war. Wollen wir jetzt zusammen einen Kaffee trinken? Ich lade dich ein.",
+        "minSeconds": 20
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex0",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie laden eine Freundin ein. Welcher Satz passt?",
+        "options": [
+          "Ich lade dich zu meiner Party ein.",
+          "Ich lade du zu meine Party.",
+          "Ich einlade dich Party.",
+          "Du lädst mich zu Party ein."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex1",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Party ist ___ Samstag um 19 Uhr. (on)",
+        "correctAnswer": "am"
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex2",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Absage ist höflich und hat einen Grund?",
+        "options": [
+          "Ich komme nicht.",
+          "Leider kann ich nicht kommen, weil ich muss arbeiten.",
+          "Leider kann ich nicht kommen, weil ich arbeiten muss.",
+          "Ich habe keine Lust, denn ich komme nicht."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex3",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich komme sehr ___ zu deiner Party. (gladly)",
+        "correctAnswer": "gern"
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex4",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr Freund hat Geburtstag. Was schreiben Sie?",
+        "options": [
+          "Gute Reise!",
+          "Gute Besserung!",
+          "Vielen Dank für alles!",
+          "Herzlichen Glückwunsch zum Geburtstag!"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex5",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Vielen Dank ___ das schöne Geschenk! (for)",
+        "correctAnswer": "für"
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex6",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich wünsche dir ___ Glück und alles Gute! (a lot of)",
+        "correctAnswer": "viel"
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex7",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "letter",
+      "content": {
+        "instruction": {
+          "en": "Write a short message to your friend (about 45 words) and cover all four points.",
+          "de": "Schreiben Sie Ihrer Freundin eine kurze Nachricht (ca. 45 Wörter). Schreiben Sie zu allen vier Punkten."
+        },
+        "tasks": [
+          {
+            "situation": "Ihre Freundin Lena hat Sie zu ihrer Geburtstagsparty am Samstag eingeladen. Sie können leider nicht kommen. Schreiben Sie Lena eine Nachricht.",
+            "leitpunkte": [
+              "Bedanken Sie sich für die Einladung.",
+              "Sagen Sie ab und nennen Sie einen Grund.",
+              "Gratulieren Sie zum Geburtstag und wünschen Sie etwas.",
+              "Laden Sie Lena zu einem anderen Treffen ein."
+            ],
+            "register": "informal",
+            "wordTarget": {
+              "min": 35,
+              "max": 60
+            }
+          }
+        ]
       }
     }
   ],
@@ -4429,6 +4731,26 @@
     {
       "lessonId": "a2-telc-vocab-school-training-life-story",
       "prerequisiteLessonId": "a2-telc-praeteritum-sein-haben"
+    },
+    {
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "prerequisiteLessonId": "a2-telc-perfekt-participles"
+    },
+    {
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "prerequisiteLessonId": "a2-telc-praeteritum-sein-haben"
+    },
+    {
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "prerequisiteLessonId": "a2-telc-modal-verbs-praeteritum"
+    },
+    {
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "prerequisiteLessonId": "a2-telc-subordinating-conjunctions-weil-denn"
+    },
+    {
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "prerequisiteLessonId": "a2-telc-modal-verbs-praeteritum"
     }
   ],
   "milestones": [
@@ -4510,7 +4832,9 @@
         "a2-telc-konjunktiv-2-polite-requests",
         "a2-telc-indefinite-pronouns-welcher-dieser",
         "a2-telc-vocab-celebrations-invitations",
-        "a2-telc-vocab-school-training-life-story"
+        "a2-telc-vocab-school-training-life-story",
+        "a2-telc-speaking-past-events-apologising",
+        "a2-telc-writing-invitations-thanks"
       ]
     },
     {
