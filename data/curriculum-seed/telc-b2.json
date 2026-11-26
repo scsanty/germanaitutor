@@ -392,6 +392,167 @@
         "Wenn du dich um das Buffet kümmerst, könnte ich mich um die Einladungen und die Musik kümmern.",
         "Ein Grillfest im Freien birgt das Risiko schlechten Wetters. Sollten wir nicht lieber einen Raum anmieten?"
       ]
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Passive in All Tenses, with Modal Verbs, and the Stative Passive",
+      "explanation": "The process passive (Vorgangspassiv) is formed with werden and the Partizip II, and it puts the action in focus. Present: wird unterschrieben. Präteritum: wurde unterschrieben. Perfekt: ist unterschrieben worden. Plusquamperfekt: war unterschrieben worden. Futur: wird unterschrieben werden. In the Perfekt the participle of werden is worden, not geworden.\nWith a modal verb the passive infinitive (Partizip II + werden) stands at the end: Der Vertrag muss unterschrieben werden. In a subordinate clause the conjugated verb goes last: …, weil der Vertrag noch unterschrieben werden muss. In the Perfekt of a subordinate clause the order is …, ob der Antrag schon geprüft worden ist.\nThe stative passive (Zustandspassiv) is formed with sein and the Partizip II. It describes the result, not the action: Die Tür wird geschlossen (someone is closing it), but Die Tür ist geschlossen (it is shut now). In the past it is war geschlossen. It works only with verbs whose action leads to a visible result, such as schließen, öffnen, reparieren or bezahlen.",
+      "examples": [
+        "Der Vertrag ist gestern unterschrieben worden.",
+        "Wir wissen nicht, ob der Fehler noch behoben werden kann.",
+        "Die Tür wird geschlossen. – Die Tür ist geschlossen.",
+        "Die Rechnung war schon lange bezahlt."
+      ],
+      "titleDe": "Passiv in allen Zeitformen, mit Modalverben, und das Zustandspassiv",
+      "explanationDe": "Das Vorgangspassiv bilden Sie mit werden und dem Partizip II. Es betont die Handlung. Präsens: wird unterschrieben. Präteritum: wurde unterschrieben. Perfekt: ist unterschrieben worden. Plusquamperfekt: war unterschrieben worden. Futur: wird unterschrieben werden. Im Perfekt heißt das Partizip von werden worden, nicht geworden.\nMit einem Modalverb steht der Passiv-Infinitiv (Partizip II + werden) am Ende: Der Vertrag muss unterschrieben werden. Im Nebensatz steht das konjugierte Verb ganz am Ende: …, weil der Vertrag noch unterschrieben werden muss. Im Perfekt heißt es im Nebensatz: …, ob der Antrag schon geprüft worden ist.\nDas Zustandspassiv bilden Sie mit sein und dem Partizip II. Es beschreibt das Ergebnis, nicht die Handlung: Die Tür wird geschlossen (jemand schließt sie gerade), aber Die Tür ist geschlossen (sie ist jetzt zu). In der Vergangenheit heißt es war geschlossen. Das geht nur bei Verben mit sichtbarem Ergebnis, zum Beispiel schließen, öffnen, reparieren oder bezahlen.",
+      "examplesDe": [
+        "Der Vertrag ist gestern unterschrieben worden.",
+        "Wir wissen nicht, ob der Fehler noch behoben werden kann.",
+        "Die Tür wird geschlossen. – Die Tür ist geschlossen.",
+        "Die Rechnung war schon lange bezahlt."
+      ]
+    },
+    {
+      "id": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Passive Alternatives: man, sich lassen, sein + zu and -bar/-lich",
+      "explanation": "German often avoids the passive and uses a more natural form with the same meaning. The simplest is man with an active verb: Man kann den Antrag online stellen. The passive version is Der Antrag kann online gestellt werden.\nSich lassen + infinitive expresses a possibility: Der Antrag lässt sich online stellen (= kann gestellt werden). Sein + zu + infinitive expresses a possibility or a duty, depending on the context: Der Antrag ist bis Freitag einzureichen (= muss eingereicht werden). Adjectives in -bar or -lich also mean \"can be done\": Das Gerät ist reparierbar (= kann repariert werden), Das Problem ist lösbar.\nYou meet these forms often in formal texts, instructions and the telc reading and Sprachbausteine parts.",
+      "examples": [
+        "Man kann den Antrag online stellen.",
+        "Der Fehler lässt sich leicht beheben.",
+        "Die Unterlagen sind bis Freitag einzureichen.",
+        "Das Gerät ist problemlos reparierbar."
+      ],
+      "titleDe": "Passiversatzformen: man, sich lassen, sein + zu und -bar/-lich",
+      "explanationDe": "Im Deutschen vermeidet man das Passiv oft und nimmt eine natürlichere Form mit gleicher Bedeutung. Am einfachsten ist man mit einem aktiven Verb: Man kann den Antrag online stellen. Im Passiv heißt es: Der Antrag kann online gestellt werden.\nSich lassen + Infinitiv drückt eine Möglichkeit aus: Der Antrag lässt sich online stellen (= kann gestellt werden). Sein + zu + Infinitiv drückt eine Möglichkeit oder eine Pflicht aus, je nach Zusammenhang: Der Antrag ist bis Freitag einzureichen (= muss eingereicht werden). Adjektive auf -bar oder -lich bedeuten ebenfalls „kann gemacht werden“: Das Gerät ist reparierbar (= kann repariert werden), Das Problem ist lösbar.\nDiese Formen finden Sie oft in formellen Texten, in Anleitungen und in den Aufgaben zu Lesen und Sprachbausteinen in der telc-Prüfung.",
+      "examplesDe": [
+        "Man kann den Antrag online stellen.",
+        "Der Fehler lässt sich leicht beheben.",
+        "Die Unterlagen sind bis Freitag einzureichen.",
+        "Das Gerät ist problemlos reparierbar."
+      ]
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Connectors of Means and Result: indem, sodass, ohne … zu, statt … zu",
+      "explanation": "Indem answers the question \"How?\" and names the means: Sie spart Energie, indem sie das Licht ausschaltet. It opens a subordinate clause, so the verb goes to the end.\nSodass and so … dass express a result: Der Zug hatte Verspätung, sodass wir den Anschluss verpassten. Der Lärm war so laut, dass niemand schlafen konnte. With so … dass the word so stands before an adjective or adverb.\nOhne … zu means \"without doing something\", and statt … zu means \"instead of doing something\". Both take an infinitive clause when the subject stays the same: Er ging, ohne sich zu verabschieden. Statt zu antworten, schwieg er. If the subject changes, use ohne dass or statt dass with a full clause: Er ging, ohne dass jemand ihn bemerkte.",
+      "examples": [
+        "Sie löste das Problem, indem sie alle an einen Tisch holte.",
+        "Der Lärm war so laut, dass niemand schlafen konnte.",
+        "Er verließ den Raum, ohne sich zu verabschieden.",
+        "Statt zu arbeiten, sah er fern."
+      ],
+      "titleDe": "Konnektoren für Mittel und Folge: indem, sodass, ohne … zu, statt … zu",
+      "explanationDe": "Indem beantwortet die Frage „Wie?“ und nennt das Mittel: Sie spart Energie, indem sie das Licht ausschaltet. Es leitet einen Nebensatz ein, das Verb steht also am Ende.\nSodass und so … dass drücken eine Folge aus: Der Zug hatte Verspätung, sodass wir den Anschluss verpassten. Der Lärm war so laut, dass niemand schlafen konnte. Bei so … dass steht so vor einem Adjektiv oder Adverb.\nOhne … zu bedeutet „nicht etwas tun“, statt … zu bedeutet „anstelle von etwas“. Beide stehen mit einem Infinitivsatz, wenn das Subjekt gleich bleibt: Er ging, ohne sich zu verabschieden. Statt zu antworten, schwieg er. Wechselt das Subjekt, nimmt man ohne dass oder statt dass mit einem ganzen Satz: Er ging, ohne dass jemand ihn bemerkte.",
+      "examplesDe": [
+        "Sie löste das Problem, indem sie alle an einen Tisch holte.",
+        "Der Lärm war so laut, dass niemand schlafen konnte.",
+        "Er verließ den Raum, ohne sich zu verabschieden.",
+        "Statt zu arbeiten, sah er fern."
+      ]
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Zwar … aber and Einerseits … andererseits: Weighing Pros and Cons",
+      "explanation": "Zwar … aber admits one point and then gives the more important one: Das Hotel ist zwar teuer, aber es liegt direkt am Strand. Aber (or doch) stands in position 0 and does not change the word order. Zwar can also open the sentence: Zwar ist das Hotel teuer, aber es liegt direkt am Strand.\nEinerseits … andererseits sets two sides of a topic against each other: Einerseits möchte ich mehr verdienen, andererseits will ich mehr Freizeit haben. Both parts are adverbs, so the verb comes right after them.\nIn a discussion or in the telc oral exam you weigh pros and cons in a clear order. First name the topic. Then give the advantages (Dafür spricht, dass … / Ein Vorteil ist …) and the disadvantages (Dagegen spricht, dass … / Ein Nachteil ist …). Finish with your own position: Insgesamt überwiegen für mich die Vorteile. / Meiner Meinung nach …",
+      "examples": [
+        "Die Arbeit ist zwar anstrengend, aber sie macht mir Spaß.",
+        "Einerseits ist Homeoffice bequem, andererseits fehlt der Kontakt zu den Kollegen.",
+        "Dafür spricht, dass man Zeit beim Pendeln spart.",
+        "Insgesamt überwiegen für mich die Vorteile."
+      ],
+      "titleDe": "Zwar … aber und einerseits … andererseits: Pro und Contra abwägen",
+      "explanationDe": "Zwar … aber nennt zuerst einen Punkt und dann den wichtigeren: Das Hotel ist zwar teuer, aber es liegt direkt am Strand. Aber (oder doch) steht auf Position 0 und ändert die Wortstellung nicht. Zwar kann auch am Satzanfang stehen: Zwar ist das Hotel teuer, aber es liegt direkt am Strand.\nEinerseits … andererseits stellt zwei Seiten eines Themas gegenüber: Einerseits möchte ich mehr verdienen, andererseits will ich mehr Freizeit haben. Beide Teile sind Adverbien, das Verb steht also direkt danach.\nIn einer Diskussion und in der mündlichen telc-Prüfung wägen Sie Pro und Contra in einer klaren Reihenfolge ab. Nennen Sie zuerst das Thema. Dann geben Sie die Vorteile an (Dafür spricht, dass … / Ein Vorteil ist …) und die Nachteile (Dagegen spricht, dass … / Ein Nachteil ist …). Am Ende sagen Sie Ihre Meinung: Insgesamt überwiegen für mich die Vorteile. / Meiner Meinung nach …",
+      "examplesDe": [
+        "Die Arbeit ist zwar anstrengend, aber sie macht mir Spaß.",
+        "Einerseits ist Homeoffice bequem, andererseits fehlt der Kontakt zu den Kollegen.",
+        "Dafür spricht, dass man Zeit beim Pendeln spart.",
+        "Insgesamt überwiegen für mich die Vorteile."
+      ]
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Reported Speech with Konjunktiv I and Summarising What Others Said",
+      "explanation": "Konjunktiv I marks reported speech (indirekte Rede). You see it mostly in news, reports and formal summaries, and at B2 you must recognise it. The er/sie/es form ends in -e: er sei, er habe, sie komme, es gebe, er könne, sie werde. Direct: Der Chef sagt: „Ich habe keine Zeit.“ Reported: Der Chef sagt, er habe keine Zeit.\nIf the Konjunktiv I form is the same as the normal present (for example sie haben), Konjunktiv II is used instead: Die Mitarbeiter sagten, sie hätten keine Zeit.\nTo summarise or report what others said, name the source first (Laut dem Artikel …, Der Autor betont, …). Then give the main point and the key arguments with reporting verbs such as sagen, erklären, betonen, behaupten, kritisieren or fordern. Keep your own opinion separate and end with a short conclusion: Zusammenfassend lässt sich sagen, dass …",
+      "examples": [
+        "Der Minister erklärte, er sei gegen die Steuer.",
+        "Sie sagte, sie könne morgen nicht kommen.",
+        "Die Mitarbeiter sagten, sie hätten keine Zeit.",
+        "Laut dem Artikel betont die Autorin, dass das Projekt wichtig sei."
+      ],
+      "titleDe": "Indirekte Rede mit Konjunktiv I und Wiedergabe fremder Aussagen",
+      "explanationDe": "Der Konjunktiv I zeigt die indirekte Rede. Sie lesen ihn vor allem in Nachrichten, Berichten und formellen Zusammenfassungen. Auf B2 müssen Sie ihn erkennen. Die Form für er/sie/es endet auf -e: er sei, er habe, sie komme, es gebe, er könne, sie werde. Direkt: Der Chef sagt: „Ich habe keine Zeit.“ Indirekt: Der Chef sagt, er habe keine Zeit.\nWenn die Form des Konjunktivs I gleich ist wie das normale Präsens (zum Beispiel sie haben), nimmt man den Konjunktiv II: Die Mitarbeiter sagten, sie hätten keine Zeit.\nWenn Sie etwas zusammenfassen oder berichten, was andere gesagt haben, nennen Sie zuerst die Quelle (Laut dem Artikel …, Der Autor betont, …). Dann geben Sie die Hauptaussage und die wichtigsten Argumente mit Verben wie sagen, erklären, betonen, behaupten, kritisieren oder fordern wieder. Halten Sie Ihre eigene Meinung getrennt und schließen Sie kurz ab: Zusammenfassend lässt sich sagen, dass …",
+      "examplesDe": [
+        "Der Minister erklärte, er sei gegen die Steuer.",
+        "Sie sagte, sie könne morgen nicht kommen.",
+        "Die Mitarbeiter sagten, sie hätten keine Zeit.",
+        "Laut dem Artikel betont die Autorin, dass das Projekt wichtig sei."
+      ]
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Konjunktiv II in the Past and Unreal Comparisons with als ob",
+      "explanation": "Konjunktiv II in the past talks about something that did not happen. It is formed with hätte or wäre + Partizip II: Wenn ich früher angerufen hätte, wäre der Termin nicht ausgefallen. Use wäre with verbs of movement and change of state (fahren, kommen, bleiben) and with sein; use hätte with all others. With a modal verb you use hätte + infinitive + modal infinitive: Du hättest früher anfangen müssen.\nAls ob and als wenn introduce an unreal comparison, something that only seems to be so. The verb is in Konjunktiv II and goes to the end: Er tut so, als ob er alles wüsste. About the past: Er tat so, als ob er nichts gehört hätte.\nYou can also leave out ob or wenn. Then the verb moves directly after als: Er redet, als wäre er der Chef.",
+      "examples": [
+        "Wenn wir früher gefahren wären, hätten wir den Zug erreicht.",
+        "Du hättest früher anfangen müssen.",
+        "Er tut so, als ob er alles wüsste.",
+        "Er redet, als wäre er der Chef."
+      ],
+      "titleDe": "Konjunktiv II der Vergangenheit und irreale Vergleiche mit als ob",
+      "explanationDe": "Der Konjunktiv II der Vergangenheit spricht über etwas, das nicht passiert ist. Er wird mit hätte oder wäre + Partizip II gebildet: Wenn ich früher angerufen hätte, wäre der Termin nicht ausgefallen. Wäre steht bei Verben der Bewegung und der Veränderung (fahren, kommen, bleiben) und bei sein; hätte steht bei allen anderen Verben. Mit einem Modalverb heißt es hätte + Infinitiv + Modalverb im Infinitiv: Du hättest früher anfangen müssen.\nAls ob und als wenn leiten einen irrealen Vergleich ein, etwas, das nur so scheint. Das Verb steht im Konjunktiv II am Ende: Er tut so, als ob er alles wüsste. Über die Vergangenheit: Er tat so, als ob er nichts gehört hätte.\nSie können ob oder wenn auch weglassen. Dann steht das Verb direkt nach als: Er redet, als wäre er der Chef.",
+      "examplesDe": [
+        "Wenn wir früher gefahren wären, hätten wir den Zug erreicht.",
+        "Du hättest früher anfangen müssen.",
+        "Er tut so, als ob er alles wüsste.",
+        "Er redet, als wäre er der Chef."
+      ]
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Assumptions and Claims: Subjective Modal Verbs and Futur I/II",
+      "explanation": "Modal verbs have a subjective meaning when you give your opinion about how certain something is. Muss means \"I am sure\": Sie muss noch im Büro sein. Dürfte means \"probably\", and kann or könnte means \"possibly\". Soll reports what others say (Er soll sehr reich sein), and will reports what someone claims about himself (Sie will nichts davon gewusst haben).\nFor the past you use the modal verb with the infinitive of the Perfekt: Er muss den Bus verpasst haben.\nFutur I with wohl also expresses an assumption about the present: Er wird jetzt wohl zu Hause sein. Futur II expresses an assumption about the past: Er wird den Termin vergessen haben. Futur I with a clear time reference is a prediction, not an assumption.",
+      "examples": [
+        "Das Licht brennt noch. Sie muss noch im Büro sein.",
+        "Er soll sehr reich sein.",
+        "Er muss den Bus verpasst haben.",
+        "Sie wird die E-Mail wohl nicht gesehen haben."
+      ],
+      "titleDe": "Vermutungen und Behauptungen: Subjektive Modalverben und Futur I/II",
+      "explanationDe": "Modalverben haben eine subjektive Bedeutung, wenn Sie sagen, wie sicher etwas ist. Muss bedeutet „Ich bin sicher“: Sie muss noch im Büro sein. Dürfte bedeutet „wahrscheinlich“, kann oder könnte bedeutet „vielleicht“. Soll gibt wieder, was andere sagen (Er soll sehr reich sein), und will gibt wieder, was jemand über sich selbst behauptet (Sie will nichts davon gewusst haben).\nFür die Vergangenheit nehmen Sie das Modalverb mit dem Infinitiv Perfekt: Er muss den Bus verpasst haben.\nAuch das Futur I mit wohl drückt eine Vermutung über die Gegenwart aus: Er wird jetzt wohl zu Hause sein. Das Futur II drückt eine Vermutung über die Vergangenheit aus: Er wird den Termin vergessen haben. Das Futur I mit einer klaren Zeitangabe ist eine Voraussage, keine Vermutung.",
+      "examplesDe": [
+        "Das Licht brennt noch. Sie muss noch im Büro sein.",
+        "Er soll sehr reich sein.",
+        "Er muss den Bus verpasst haben.",
+        "Sie wird die E-Mail wohl nicht gesehen haben."
+      ]
     }
   ],
   "exercises": [
@@ -1380,6 +1541,732 @@
         "modelAnswer": "Da das Budget begrenzt ist, schlage ich vor, dass wir kein weit entferntes Ziel wählen, sondern eine Stadtführung mit anschließendem Picknick im Park machen. Das kostet kaum etwas. Was den Termin angeht, wäre ein Freitagnachmittag sinnvoll, weil viele am Wochenende arbeiten. Wir sollten vorher eine Umfrage machen, damit möglichst alle teilnehmen können. Ich kümmere mich um die Stadtführung und frage nach einem Gruppenrabatt; könntest du die Umfrage übernehmen und das Picknick organisieren?",
         "minSeconds": 60
       }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex0",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Vertrag ___ gestern von beiden Partnern unterschrieben.",
+        "options": [
+          "wird",
+          "worden",
+          "wurde",
+          "geworden"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex1",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Waren sind gestern pünktlich geliefert ___ . (werden, Passiv im Perfekt)",
+        "correctAnswer": "worden"
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex2",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich weiß nicht, ob der Antrag schon geprüft worden ist.",
+          "Ich weiß nicht, ob der Antrag schon geprüft ist worden.",
+          "Ich weiß nicht, ob der Antrag schon geprüft geworden ist.",
+          "Ich weiß nicht, ob der Antrag schon worden geprüft ist."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex3",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Raum muss vor dem Meeting noch gereinigt ___ . (has to be cleaned)",
+        "correctAnswer": "werden"
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex4",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz beschreibt einen Zustand, also das Ergebnis?",
+        "options": [
+          "Die Tür wird geöffnet.",
+          "Die Tür wurde geöffnet.",
+          "Die Tür ist geöffnet worden.",
+          "Die Tür ist geöffnet."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex5",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Tisch ist für vier Personen ___ . (decken, Zustand)",
+        "correctAnswer": "gedeckt"
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex6",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie lautet das Zustandspassiv im Präteritum? Subjekt: das Geschäft, Verb: schließen.",
+        "options": [
+          "Das Geschäft wurde geschlossen.",
+          "Das Geschäft war geschlossen.",
+          "Das Geschäft ist geschlossen worden.",
+          "Das Geschäft wird geschlossen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex7",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Rechnung war schon lange ___ . (bezahlen, Zustand)",
+        "correctAnswer": "bezahlt"
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex0",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz hat dieselbe Bedeutung wie „Der Fehler kann nicht behoben werden“?",
+        "options": [
+          "Der Fehler lässt nicht beheben.",
+          "Der Fehler wird nicht zu beheben.",
+          "Der Fehler lässt sich nicht beheben.",
+          "Der Fehler hat sich nicht beheben."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex1",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Unterlagen sind bis Freitag einzureichen. = Die Unterlagen ___ bis Freitag eingereicht werden. (obligation)",
+        "correctAnswer": "müssen",
+        "acceptableVariants": [
+          "sollen"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex2",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Man kann das Gerät leicht reparieren. Welcher Satz sagt dasselbe?",
+        "options": [
+          "Das Gerät ist leicht reparierbar.",
+          "Das Gerät ist leicht reparierend.",
+          "Das Gerät ist leicht repariert.",
+          "Das Gerät ist leicht reparieren."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex3",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Tür ___ sich nur mit einem Spezialschlüssel öffnen. (lassen, 3rd person singular)",
+        "correctAnswer": "lässt"
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex4",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz drückt eine Möglichkeit aus?",
+        "options": [
+          "Der Text muss verstanden werden.",
+          "Der Text wurde leicht verstanden.",
+          "Der Text ist verstanden worden.",
+          "Der Text ist leicht zu verstehen."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex5",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Man kann dieses Problem nicht lösen. = Dieses Problem ist nicht ___ . (-bar)",
+        "correctAnswer": "lösbar"
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex0",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Konnektor nennt das Mittel (Frage: Wie?)? „Man spart Strom, ___ man das Gerät ausschaltet.“",
+        "options": [
+          "sodass",
+          "indem",
+          "obwohl",
+          "bevor"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex1",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Lärm war ___ laut, dass niemand schlafen konnte.",
+        "correctAnswer": "so"
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex2",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig? (Das Subjekt wechselt.)",
+        "options": [
+          "Er ging, ohne jemand ihn zu bemerken.",
+          "Er ging, ohne zu bemerken jemand.",
+          "Er ging, ohne dass jemand ihn zu bemerken.",
+          "Er ging, ohne dass jemand ihn bemerkte."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex3",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ lange zu überlegen, unterschrieb er den Vertrag. (instead of)",
+        "correctAnswer": "Statt",
+        "acceptableVariants": [
+          "Anstatt"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex4",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Konnektor drückt die Folge aus? „Die Straße war gesperrt, ___ wir einen Umweg fahren mussten.“",
+        "options": [
+          "sodass",
+          "indem",
+          "obwohl",
+          "bevor"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex5",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie hat das Problem gelöst, ___ sie alle Beteiligten an einen Tisch geholt hat. (by doing)",
+        "correctAnswer": "indem"
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex6",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Er sah fern, statt lernen zu.",
+          "Er sah fern, statt dass zu lernen.",
+          "Er sah fern, statt zu lernen.",
+          "Er sah fern, statt er zu lernen."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex7",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Kunde war so unzufrieden, ___ er sofort kündigte.",
+        "correctAnswer": "dass"
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex0",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das Hotel ist ___ teuer, aber es liegt direkt am Strand.",
+        "options": [
+          "obwohl",
+          "sondern",
+          "zwar",
+          "weil"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex1",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ möchte ich mehr Geld verdienen, andererseits will ich mehr Freizeit haben.",
+        "correctAnswer": "Einerseits"
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex2",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Zwar ist die Wohnung klein, aber sie ist sehr günstig.",
+          "Zwar die Wohnung ist klein, aber sie ist sehr günstig.",
+          "Zwar ist die Wohnung klein, aber ist sie sehr günstig.",
+          "Zwar ist die Wohnung klein, aber sie sehr günstig ist."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex3",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Arbeit ist zwar anstrengend, ___ sie macht mir Spaß.",
+        "correctAnswer": "aber",
+        "acceptableVariants": [
+          "doch"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex4",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz leitet einen NACHTEIL ein?",
+        "options": [
+          "Dafür spricht, dass die Stadt gut angebunden ist.",
+          "Ein Vorteil ist die Nähe zur Arbeit.",
+          "Besonders positiv finde ich das Kulturangebot.",
+          "Dagegen spricht, dass die Stadt sehr laut ist."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex5",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten am Ende Ihre Position nennen. Was passt?",
+        "options": [
+          "Außerdem gibt es noch einen Nachteil.",
+          "Insgesamt überwiegen für mich die Vorteile, deshalb bin ich dafür.",
+          "Zunächst möchte ich das Thema vorstellen.",
+          "Das war alles, danke."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex6",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Für Homeoffice ___ , dass man Zeit beim Pendeln spart. (sprechen, 3rd person singular)",
+        "correctAnswer": "spricht"
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex7",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Meiner Meinung ___ überwiegen die Vorteile.",
+        "correctAnswer": "nach"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex0",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form ist Konjunktiv I?",
+        "options": [
+          "er hat",
+          "er hatte",
+          "er hätte",
+          "er habe"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex1",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "In welchem Satz wird eine fremde Aussage wiedergegeben?",
+        "options": [
+          "Die Ministerin erklärte, sie sei gegen die Steuer.",
+          "Die Ministerin ist gegen die Steuer.",
+          "Die Ministerin war gestern gegen die Steuer.",
+          "Die Ministerin lehnt die Steuer ab."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex2",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Sprecher sagte, die Firma ___ im Aufbau. (sein, Konjunktiv I)",
+        "correctAnswer": "sei"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex3",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Mitarbeiter sagten, sie ___ keine Zeit.",
+        "options": [
+          "habe",
+          "hat",
+          "hätten",
+          "hast"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex4",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie nennen Sie am Anfang einer Zusammenfassung die Quelle?",
+        "options": [
+          "Ich finde, dass …",
+          "Laut dem Artikel in der Zeitung …",
+          "Ganz ehrlich, …",
+          "Keine Ahnung, aber …"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex5",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz gibt eine Aussage richtig wieder?",
+        "options": [
+          "Die Autorin betont, dass ich das Projekt wichtig finde.",
+          "Die Autorin betont, dass das Projekt war wichtig.",
+          "Die Autorin betont, das Projekt ist wichtig sei.",
+          "Die Autorin betont, dass das Projekt wichtig sei."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex6",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Minister ___ , er wolle die Steuer senken. (betonen, Präteritum)",
+        "correctAnswer": "betonte"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex7",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie sagte, sie ___ morgen kommen. (können, Konjunktiv I)",
+        "correctAnswer": "könne"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex0",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wenn ich früher angerufen ___ , wäre der Termin nicht ausgefallen. (haben, Konjunktiv II)",
+        "correctAnswer": "hätte"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex1",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wenn wir den Zug nicht verpasst ___ , wären wir pünktlich angekommen.",
+        "options": [
+          "wären",
+          "hätten",
+          "haben",
+          "waren"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex2",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Schade! Du ___ früher anfangen müssen, dann wäre alles fertig.",
+        "options": [
+          "wärest",
+          "wirst",
+          "bist",
+          "hättest"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex3",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ gern länger geblieben, aber der Zug fuhr schon. (sein, Konjunktiv II)",
+        "correctAnswer": "wären"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex4",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Er tut so, als ob er alles ___ .",
+        "options": [
+          "wüsste",
+          "weiß",
+          "wusste",
+          "gewusst"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex5",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie sieht aus, als ___ sie seit Tagen nicht geschlafen hätte.",
+        "correctAnswer": "ob",
+        "acceptableVariants": [
+          "wenn"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex6",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Er tat so, als ob er hätte nichts gehört.",
+          "Er tat so, als er nichts gehört hätte ob.",
+          "Er tat so, als ob er nichts gehört hätte.",
+          "Er tat so, als ob hätte er nichts gehört."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex7",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er redet, als ___ er der Chef. (sein, Konjunktiv II)",
+        "correctAnswer": "wäre"
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex0",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das Licht brennt noch. Ich bin ziemlich sicher: Sie ___ noch im Büro sein.",
+        "options": [
+          "soll",
+          "muss",
+          "will",
+          "darf"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex1",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Man sagt, der Politiker ist sehr reich. = Der Politiker ___ sehr reich sein.",
+        "options": [
+          "muss",
+          "will",
+          "soll",
+          "dürfte"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex2",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er behauptet, er hat nichts gewusst. = Er ___ nichts gewusst haben. (wollen, 3rd person singular)",
+        "correctAnswer": "will"
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex3",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz drückt eine Vermutung über die Vergangenheit aus?",
+        "options": [
+          "Er musste den Bus nehmen.",
+          "Er muss den Bus nehmen.",
+          "Er hat den Bus nehmen müssen.",
+          "Er muss den Bus verpasst haben."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex4",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist eine Vermutung über jetzt?",
+        "options": [
+          "Sie wird jetzt wohl zu Hause sein.",
+          "Sie ist gestern zu Hause sein.",
+          "Sie wird gestern zu Hause sein.",
+          "Sie wirst jetzt wohl zu Hause sein."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex5",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er kommt nicht. Er ___ wohl krank sein. (werden, Futur I)",
+        "correctAnswer": "wird"
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex6",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie hat nicht geantwortet. Sie wird die E-Mail wohl nicht gesehen ___ . (Futur II)",
+        "correctAnswer": "haben"
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex7",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet: „Er wird den Termin vergessen haben“?",
+        "options": [
+          "Er hat den Termin vergessen, das weiß ich sicher.",
+          "Er wird den Termin morgen vergessen.",
+          "Ich vermute, dass er den Termin vergessen hat.",
+          "Man sagt, dass er den Termin vergessen hat."
+        ],
+        "correctIndex": 2
+      }
     }
   ],
   "prerequisites": [
@@ -1410,6 +2297,14 @@
     {
       "lessonId": "b2-telc-sprechen-teil3-problemlosung-planung",
       "prerequisiteLessonId": "b2-telc-nomen-verb-verbindungen-beruf"
+    },
+    {
+      "lessonId": "b2-telc-passiversatzformen",
+      "prerequisiteLessonId": "b2-telc-passiv-zeitformen-zustandspassiv"
+    },
+    {
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "prerequisiteLessonId": "b2-telc-konzessive-adversative-verbindungen"
     }
   ],
   "milestones": [
@@ -1430,7 +2325,8 @@
         "b2-telc-praepositionen-genitiv",
         "b2-telc-schreiben-beschwerdebrief",
         "b2-telc-vocab-medien-konsumgesellschaft",
-        "b2-telc-vocab-reklamation-dienstleistung"
+        "b2-telc-vocab-reklamation-dienstleistung",
+        "b2-telc-passiv-zeitformen-zustandspassiv"
       ]
     },
     {
@@ -1449,7 +2345,10 @@
         "b2-telc-nomen-verb-verbindungen-beruf",
         "b2-telc-sprechen-teil1-praesentation",
         "b2-telc-sprechen-teil3-problemlosung-planung",
-        "b2-telc-vocab-berufsalltag-verhandlung"
+        "b2-telc-vocab-berufsalltag-verhandlung",
+        "b2-telc-passiversatzformen",
+        "b2-telc-konnektoren-indem-sodass-ohne-statt",
+        "b2-telc-subjektive-modalverben-futur-vermutung"
       ]
     },
     {
@@ -1468,7 +2367,10 @@
         "b2-telc-konzessive-adversative-verbindungen",
         "b2-telc-leseverstehen-teil1-global",
         "b2-telc-schreiben-informationsbitte-anfrage",
-        "b2-telc-sprechen-teil2-diskussion"
+        "b2-telc-sprechen-teil2-diskussion",
+        "b2-telc-zwar-aber-einerseits-pro-contra",
+        "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+        "b2-telc-konjunktiv-2-vergangenheit-als-ob"
       ]
     },
     {
