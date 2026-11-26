@@ -123,6 +123,34 @@ describe.each(cases)('coverage %s %s', (track, level) => {
     for (const id of lessonIds) expect(mapped.has(id), `${id} is not mapped`).toBe(true);
   });
 
+  // The UI never shuffles options, so a bias in answer positions would give the answers away.
+  it('does not bias answer positions in new lessons', () => {
+    const newIds = new Set(coverage._new ?? []);
+    let total = 0;
+    let first = 0;
+    for (const e of seed.exercises.filter((x) => newIds.has(x.lessonId))) {
+      const c = e.content as { correctIndex?: number; gaps?: { mode: string; correctIndex?: number; answer?: unknown }[]; bank?: string[] };
+      if (e.type === 'multiple_choice') {
+        total++;
+        if (c.correctIndex === 0) first++;
+      }
+      if (e.type === 'cloze') {
+        for (const g of c.gaps ?? []) {
+          if (g.mode === 'select') {
+            total++;
+            if (g.correctIndex === 0) first++;
+          }
+        }
+        const bankGaps = (c.gaps ?? []).filter((g) => g.mode === 'bank');
+        if (bankGaps.length > 1) {
+          const inGapOrder = bankGaps.every((g, i) => g.answer === i);
+          expect(inGapOrder, `${e.id} lists the bank words in gap order`).toBe(false);
+        }
+      }
+    }
+    if (total > 0) expect(first / total, `share of correct answers at position 0 (${first} of ${total})`).toBeLessThanOrEqual(0.4);
+  });
+
   it('keeps new lessons well-formed', () => {
     const newIds = coverage._new ?? [];
     expect(new Set(newIds).size, 'duplicate _new ids').toBe(newIds.length);

@@ -1004,19 +1004,19 @@
       "conceptId": null,
       "sourceLevel": "A1",
       "skill": "reading",
-      "title": "Reading Part 3: Emails, Messages and Notices (telc)",
-      "explanation": "In telc Lesen Teil 3 you read short everyday texts, for example an email, a text message or a notice. Then you decide for five statements: richtig or falsch.\nRead the statements first, so you know what to look for. Then find the matching place in the text. The statement often uses other words than the text, and numbers, days and times are often changed.\nWatch for small words such as nicht and kein. If the text says the opposite or gives a different number, time or day, the statement is falsch.",
+      "title": "Reading Part 3: Signs and Notices (telc)",
+      "explanation": "In telc Lesen Teil 3 you read short signs and notices, for example a sign at a shop, a notice in a stairwell or a note at a school. Then you decide for five statements: richtig or falsch. (Teil 1 uses emails and letters.)\nRead the statements first, so you know what to look for. Then find the matching place in the text. The statement often uses other words than the text, and numbers, days and times are often changed.\nWatch for small words such as nicht and kein and for phrases such as geschlossen, fällt aus and ab Montag. If the text says the opposite or gives a different number, time or day, the statement is falsch.",
       "examples": [
-        "Text: Ich komme um Viertel nach drei. – Aussage: Er kommt um 15.15 Uhr. → richtig.",
-        "Text: Leider kann ich am Samstag nicht kommen. – Aussage: Sie kommt am Samstag. → falsch.",
-        "Text: Obst und Gemüse sind im Angebot. – Aussage: Obst ist billiger. → richtig."
+        "Text: Ab Montag sind wir wieder von 6 bis 18 Uhr da. – Aussage: Am Montag öffnet die Bäckerei um 6 Uhr. → richtig.",
+        "Text: Wegen Krankheit bleibt das Büro heute geschlossen. – Aussage: Das Büro ist heute offen. → falsch.",
+        "Text: Bitte parken Sie am Samstag nicht im Hof. – Aussage: Man darf am Samstag im Hof parken. → falsch."
       ],
-      "titleDe": "Lesen Teil 3: E-Mails, Nachrichten und Aushänge (telc)",
-      "explanationDe": "In telc Lesen Teil 3 lesen Sie kurze Alltagstexte, zum Beispiel eine E-Mail, eine SMS oder einen Aushang. Dann entscheiden Sie bei fünf Aussagen: richtig oder falsch.\nLesen Sie zuerst die Aussagen, dann wissen Sie, was Sie suchen. Suchen Sie dann die passende Stelle im Text. Die Aussage benutzt oft andere Wörter als der Text, und Zahlen, Tage und Uhrzeiten sind oft verändert.\nAchten Sie auf kleine Wörter wie nicht und kein. Wenn im Text das Gegenteil steht oder eine andere Zahl, Uhrzeit oder ein anderer Tag, ist die Aussage falsch.",
+      "titleDe": "Lesen Teil 3: Schilder und Aushänge (telc)",
+      "explanationDe": "In telc Lesen Teil 3 lesen Sie kurze Schilder und Aushänge, zum Beispiel ein Schild an einem Geschäft, einen Aushang im Treppenhaus oder einen Zettel in der Schule. Dann entscheiden Sie bei fünf Aussagen: richtig oder falsch. (In Teil 1 lesen Sie E-Mails und Briefe.)\nLesen Sie zuerst die Aussagen, dann wissen Sie, was Sie suchen. Suchen Sie dann die passende Stelle im Text. Die Aussage benutzt oft andere Wörter als der Text, und Zahlen, Tage und Uhrzeiten sind oft verändert.\nAchten Sie auf kleine Wörter wie nicht und kein und auf Wendungen wie geschlossen, fällt aus und ab Montag. Wenn im Text das Gegenteil steht oder eine andere Zahl, Uhrzeit oder ein anderer Tag, ist die Aussage falsch.",
       "examplesDe": [
-        "Text: Ich komme um Viertel nach drei. – Aussage: Er kommt um 15.15 Uhr. → richtig.",
-        "Text: Leider kann ich am Samstag nicht kommen. – Aussage: Sie kommt am Samstag. → falsch.",
-        "Text: Obst und Gemüse sind im Angebot. – Aussage: Obst ist billiger. → richtig."
+        "Text: Ab Montag sind wir wieder von 6 bis 18 Uhr da. – Aussage: Am Montag öffnet die Bäckerei um 6 Uhr. → richtig.",
+        "Text: Wegen Krankheit bleibt das Büro heute geschlossen. – Aussage: Das Büro ist heute offen. → falsch.",
+        "Text: Bitte parken Sie am Samstag nicht im Hof. – Aussage: Man darf am Samstag im Hof parken. → falsch."
       ]
     }
   ],
@@ -2221,12 +2221,12 @@
       "content": {
         "question": "Ihr ___ heute sehr früh.",
         "options": [
-          "seid",
           "sind",
+          "seid",
           "bist",
           "ist"
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -2238,11 +2238,11 @@
         "question": "Welches Pronomen passt? '___ ist Lehrerin.' (Maria)",
         "options": [
           "Ich",
-          "Sie",
           "Wir",
+          "Sie",
           "Es"
         ],
-        "correctIndex": 1
+        "correctIndex": 2
       }
     },
     {
@@ -2254,11 +2254,11 @@
         "question": "Sie sprechen mit Ihrer Chefin, Frau Keller. Wie fragen Sie höflich?",
         "options": [
           "Hast du Zeit?",
-          "Haben Sie Zeit?",
+          "Hat sie Zeit?",
           "Habt ihr Zeit?",
-          "Hat sie Zeit?"
+          "Haben Sie Zeit?"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -2267,7 +2267,7 @@
       "track": "telc",
       "type": "fill_blank",
       "content": {
-        "textWithBlank": "Wir ___ einen Hund und eine Katze. (haben)",
+        "textWithBlank": "Wir ___ einen Hund und eine Katze. (to have)",
         "correctAnswer": "haben"
       }
     },
@@ -2306,7 +2306,16 @@
             "mode": "select",
             "options": [
               "bin",
+              "ist",
+              "bist"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
               "bist",
+              "bin",
               "ist"
             ],
             "correctIndex": 1
@@ -2314,29 +2323,20 @@
           {
             "mode": "select",
             "options": [
-              "bin",
-              "bist",
-              "ist"
+              "Wir",
+              "Er",
+              "Sie"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
               "Sie",
-              "Er",
-              "Wir"
-            ],
-            "correctIndex": 0
-          },
-          {
-            "mode": "select",
-            "options": [
-              "Ihr",
               "Du",
-              "Sie"
+              "Ihr"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           }
         ]
       }
@@ -2375,12 +2375,12 @@
       "content": {
         "question": "Welche Frage ist eine Ja/Nein-Frage?",
         "options": [
-          "Wo wohnen Sie?",
           "Wohnen Sie in Köln?",
+          "Wo wohnen Sie?",
           "Sie wohnen in Köln.",
           "Wann wohnen Sie dort?"
         ],
-        "correctIndex": 1
+        "correctIndex": 0
       }
     },
     {
@@ -2404,12 +2404,12 @@
       "content": {
         "question": "Welche Antwort passt? 'Kommen Sie aus Italien?'",
         "options": [
-          "Ja, ich komme aus Italien.",
           "In Italien.",
+          "Ja, ich komme aus Italien.",
           "Ich bin Mario.",
           "Um drei Uhr."
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -2437,20 +2437,20 @@
           {
             "mode": "select",
             "options": [
-              "Kommst",
+              "Komme",
               "Woher",
-              "Komme"
+              "Kommst"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "wo",
+              "wie",
               "wer",
-              "wie"
+              "wo"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
@@ -2464,11 +2464,11 @@
           {
             "mode": "select",
             "options": [
-              "habe",
+              "haben",
               "ich",
-              "haben"
+              "habe"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           }
         ]
       }
@@ -2498,11 +2498,11 @@
         "question": "'Kind' ist neutral. Wie heißt der Plural?",
         "options": [
           "die Kinde",
-          "die Kinder",
+          "die Kindern",
           "die Kinds",
-          "die Kindern"
+          "die Kinder"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -2576,20 +2576,20 @@
           {
             "mode": "select",
             "options": [
-              "ein",
               "eine",
+              "ein",
               "einen"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "ein",
               "eine",
+              "ein",
               "einer"
             ],
-            "correctIndex": 1
+            "correctIndex": 0
           },
           {
             "mode": "select",
@@ -2604,19 +2604,19 @@
             "mode": "select",
             "options": [
               "Buch",
-              "Bücher",
-              "Büchers"
+              "Büchers",
+              "Bücher"
             ],
-            "correctIndex": 1
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "Tische",
+              "Tischer",
               "Tisch",
-              "Tischer"
+              "Tische"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           }
         ]
       }
@@ -2629,12 +2629,12 @@
       "content": {
         "question": "Wie antworten Sie auf die Frage 'Haben Sie Kinder?' mit Nein?",
         "options": [
-          "Nein, ich habe nicht Kinder.",
           "Nein, ich habe keine Kinder.",
+          "Nein, ich habe nicht Kinder.",
           "Nein, ich habe kein Kinder.",
           "Nein, ich nicht habe Kinder."
         ],
-        "correctIndex": 1
+        "correctIndex": 0
       }
     },
     {
@@ -2675,12 +2675,12 @@
       "content": {
         "question": "Welcher Satz ist richtig?",
         "options": [
-          "Ich komme heute nicht.",
-          "Ich nicht komme heute.",
           "Ich komme heute kein.",
+          "Ich nicht komme heute.",
+          "Ich komme heute nicht.",
           "Ich kein komme heute."
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -2691,12 +2691,12 @@
       "content": {
         "question": "Welches Wort passt? 'Ich bin ___ müde.'",
         "options": [
-          "nicht",
           "kein",
+          "nicht",
           "keine",
           "keinen"
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -2709,32 +2709,41 @@
           "en": "Read the dialogue. Choose the right word for each gap.",
           "de": "Lesen Sie das Gespräch. Welches Wort passt in die Lücke?"
         },
-        "text": "Anna: Kommst du heute ins Kino?\nTom: Nein, leider {{1}}. Ich habe {{2}} Zeit. Ich muss arbeiten und ich bin {{3}} fertig.\nAnna: Schade! Und am Samstag?\nTom: Am Samstag habe ich {{4}} Termin, aber ich arbeite {{5}}.",
+        "text": "Anna: Kommst du heute ins Kino?\nTom: Nein, leider {{1}}. Ich habe {{2}} Zeit. Ich muss arbeiten und ich bin {{3}} fertig.\nAnna: Schade! Und am Samstag?\nTom: Am Samstag habe ich {{4}} Termin, und ich arbeite {{5}}.",
         "gaps": [
           {
             "mode": "select",
             "options": [
-              "nicht",
-              "kein",
-              "keine"
-            ],
-            "correctIndex": 0
-          },
-          {
-            "mode": "select",
-            "options": [
-              "kein",
               "keine",
+              "kein",
               "nicht"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "kein",
+              "nicht",
+              "keine"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "kein",
+              "nicht",
+              "keine"
             ],
             "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "nicht",
+              "keinen",
               "kein",
-              "keine"
+              "nicht"
             ],
             "correctIndex": 0
           },
@@ -2742,19 +2751,10 @@
             "mode": "select",
             "options": [
               "kein",
-              "keinen",
-              "nicht"
-            ],
-            "correctIndex": 1
-          },
-          {
-            "mode": "select",
-            "options": [
               "nicht",
-              "kein",
               "keinen"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           }
         ]
       }
@@ -2787,12 +2787,12 @@
       "content": {
         "question": "Welcher Satz ist richtig?",
         "options": [
-          "Ich rufe dich morgen an.",
-          "Ich anrufe dich morgen.",
           "Ich rufe an dich morgen.",
+          "Ich anrufe dich morgen.",
+          "Ich rufe dich morgen an.",
           "Ich an rufe dich morgen."
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -2813,12 +2813,12 @@
       "content": {
         "question": "Welcher Satz ist richtig? (abfahren)",
         "options": [
-          "Der Zug fährt um 8 Uhr ab.",
+          "Ab der Zug fährt um 8 Uhr.",
           "Der Zug abfährt um 8 Uhr.",
           "Der Zug fährt ab um 8 Uhr.",
-          "Ab der Zug fährt um 8 Uhr."
+          "Der Zug fährt um 8 Uhr ab."
         ],
-        "correctIndex": 0
+        "correctIndex": 3
       }
     },
     {
@@ -2855,29 +2855,29 @@
           {
             "mode": "select",
             "options": [
-              "ein",
+              "mit",
               "aus",
-              "mit"
-            ],
-            "correctIndex": 0
-          },
-          {
-            "mode": "select",
-            "options": [
-              "an",
-              "auf",
               "ein"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "fern",
-              "ab",
-              "zu"
+              "auf",
+              "an",
+              "ein"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "zu",
+              "ab",
+              "fern"
+            ],
+            "correctIndex": 2
           }
         ]
       }
@@ -2899,10 +2899,7 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Wie ist ___ Name, bitte? (Sie, höflich)",
-        "correctAnswer": "Ihr",
-        "acceptableVariants": [
-          "ihr"
-        ]
+        "correctAnswer": "Ihr"
       }
     },
     {
@@ -2942,12 +2939,12 @@
       "content": {
         "question": "Welches Wort passt? 'Lena und ___ Freund kommen heute.'",
         "options": [
-          "ihr",
           "ihre",
+          "ihr",
           "sein",
           "dein"
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -2984,29 +2981,29 @@
           {
             "mode": "select",
             "options": [
-              "Mein",
               "Meine",
+              "Mein",
               "Meinen"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "meine",
+              "meinen",
               "mein",
-              "meinen"
+              "meine"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "Sein",
+              "Mein",
               "Ihr",
-              "Mein"
+              "Sein"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
@@ -3035,47 +3032,47 @@
           {
             "mode": "select",
             "options": [
-              "Ich",
+              "Er",
               "Du",
-              "Er"
+              "Ich"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "mache",
               "machst",
+              "mache",
               "macht"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "haben",
+              "habt",
               "hat",
-              "habt"
+              "haben"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "gehen",
+              "gehe",
               "geht",
-              "gehe"
+              "gehen"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "mit",
               "ab",
+              "mit",
               "ein"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           }
         ]
       }
@@ -3094,11 +3091,15 @@
         "gaps": [
           {
             "mode": "bank",
-            "answer": 0
+            "answer": 3
           },
           {
             "mode": "bank",
-            "answer": 1
+            "answer": 6
+          },
+          {
+            "mode": "bank",
+            "answer": 0
           },
           {
             "mode": "bank",
@@ -3106,21 +3107,17 @@
           },
           {
             "mode": "bank",
-            "answer": 3
-          },
-          {
-            "mode": "bank",
-            "answer": 4
+            "answer": 5
           }
         ],
         "bank": [
-          "kann",
-          "keine",
           "um",
+          "bin",
           "die",
-          "an",
+          "kann",
           "am",
-          "bin"
+          "an",
+          "keine"
         ]
       }
     },
@@ -3148,29 +3145,29 @@
           {
             "mode": "select",
             "options": [
-              "brauche",
               "brauchst",
+              "brauche",
               "braucht"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "die",
+              "das",
               "der",
-              "das"
+              "die"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "Möchten",
+              "Möchtest",
               "Möchte",
-              "Möchtest"
+              "Möchten"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
@@ -3192,12 +3189,12 @@
       "content": {
         "question": "Was machen Sie zuerst bei einem Lückentext?",
         "options": [
-          "Ich lese den ganzen Text.",
-          "Ich schreibe sofort in jede Lücke ein Wort.",
           "Ich lese nur die Wörter im Kasten.",
+          "Ich schreibe sofort in jede Lücke ein Wort.",
+          "Ich lese den ganzen Text.",
           "Ich lese nur die letzte Zeile."
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -3206,8 +3203,8 @@
       "track": "telc",
       "type": "fill_blank",
       "content": {
-        "textWithBlank": "Im Lückentext steht: Wir ___ in Köln. Welche Form von wohnen passt?",
-        "correctAnswer": "wohnen"
+        "textWithBlank": "Mein Bruder ___ in Köln. (wohnen)",
+        "correctAnswer": "wohnt"
       }
     },
     {
@@ -3218,12 +3215,12 @@
       "content": {
         "question": "Wie schreibt man die Zahl 21?",
         "options": [
-          "einundzwanzig",
           "zwanzigeins",
+          "einundzwanzig",
           "zweiundzehn",
           "einzwanzig"
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -3247,12 +3244,12 @@
       "content": {
         "question": "Es ist halb drei. Wie spät ist es?",
         "options": [
-          "2:30",
+          "2:00",
           "3:30",
           "3:00",
-          "2:00"
+          "2:30"
         ],
-        "correctIndex": 0
+        "correctIndex": 3
       }
     },
     {
@@ -3284,11 +3281,11 @@
         "question": "Wie heißt die Zahl 17?",
         "options": [
           "siebenzehn",
-          "siebzehn",
           "sibzehn",
+          "siebzehn",
           "siebentzehn"
         ],
-        "correctIndex": 1
+        "correctIndex": 2
       }
     },
     {
@@ -3301,16 +3298,16 @@
           "en": "Read the text. Choose the right word for each gap.",
           "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
         },
-        "text": "Hier ist die Bäckerei. Brötchen kosten {{1}} Cent. Das Brot kostet {{2}} Euro fünfzig. Wir öffnen um {{3}} Uhr und schließen um {{4}} Uhr. Heute ist der {{5}} Mai.",
+        "text": "Hier ist die Bäckerei. Brötchen kosten {{1}} Cent (0,30 €). Das Brot kostet {{2}} Euro fünfzig (3,50 €). Wir öffnen um {{3}} Uhr (7:00) und schließen um {{4}} Uhr (18:00). Heute ist der {{5}} Mai (1. Mai).",
         "gaps": [
           {
             "mode": "select",
             "options": [
-              "dreißig",
               "dreizehn",
+              "dreißig",
               "dreihundert"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
@@ -3324,29 +3321,29 @@
           {
             "mode": "select",
             "options": [
-              "sieben",
               "siebzehn",
+              "sieben",
               "siebzig"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "achtzehn",
+              "acht",
               "achtzig",
-              "acht"
+              "achtzehn"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "erste",
+              "ein",
               "eins",
-              "ein"
+              "erste"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           }
         ]
       }
@@ -3406,11 +3403,11 @@
         "question": "Es ist 18 Uhr. Ich gehe ___.",
         "options": [
           "zu Hause",
-          "nach Hause",
           "in Hause",
+          "nach Hause",
           "bei Hause"
         ],
-        "correctIndex": 1
+        "correctIndex": 2
       }
     },
     {
@@ -3438,38 +3435,38 @@
           {
             "mode": "select",
             "options": [
-              "aus",
-              "nach",
-              "bei"
-            ],
-            "correctIndex": 0
-          },
-          {
-            "mode": "select",
-            "options": [
-              "in",
-              "aus",
-              "nach"
-            ],
-            "correctIndex": 0
-          },
-          {
-            "mode": "select",
-            "options": [
-              "bei",
-              "nach",
-              "aus"
-            ],
-            "correctIndex": 0
-          },
-          {
-            "mode": "select",
-            "options": [
               "nach",
               "aus",
               "bei"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nach",
+              "aus",
+              "in"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "aus",
+              "nach",
+              "bei"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "aus",
+              "nach",
+              "bei"
+            ],
+            "correctIndex": 1
           },
           {
             "mode": "select",
@@ -3511,12 +3508,12 @@
       "content": {
         "question": "Ich besuche meine Eltern. Ich besuche ___ am Sonntag.",
         "options": [
-          "sie",
           "ihn",
+          "sie",
           "es",
           "ihr"
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -3538,11 +3535,11 @@
         "question": "Welcher Satz ist richtig?",
         "options": [
           "Es gibt ein Supermarkt hier.",
-          "Es gibt einen Supermarkt hier.",
           "Es gibt eine Supermarkt hier.",
+          "Es gibt einen Supermarkt hier.",
           "Es gibt einem Supermarkt hier."
         ],
-        "correctIndex": 1
+        "correctIndex": 2
       }
     },
     {
@@ -3570,11 +3567,11 @@
           {
             "mode": "select",
             "options": [
-              "sie",
+              "es",
               "ihn",
-              "es"
+              "sie"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
@@ -3588,29 +3585,29 @@
           {
             "mode": "select",
             "options": [
-              "sie",
+              "es",
               "ihn",
-              "es"
+              "sie"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "sie",
               "ihn",
+              "sie",
               "es"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "einen",
+              "eine",
               "ein",
-              "eine"
+              "einen"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           }
         ]
       }
@@ -3631,7 +3628,7 @@
       "track": "telc",
       "type": "fill_blank",
       "content": {
-        "textWithBlank": "Wir ___ heute Abend ins Kino gehen. (wollen)",
+        "textWithBlank": "Wir ___ heute Abend ins Kino gehen. (to want to)",
         "correctAnswer": "wollen"
       }
     },
@@ -3654,11 +3651,11 @@
         "question": "Was ist im Restaurant höflicher?",
         "options": [
           "Ich will ein Bier.",
-          "Ich möchte ein Bier.",
           "Gib mir ein Bier!",
+          "Ich möchte ein Bier.",
           "Bier!"
         ],
-        "correctIndex": 1
+        "correctIndex": 2
       }
     },
     {
@@ -3667,7 +3664,7 @@
       "track": "telc",
       "type": "fill_blank",
       "content": {
-        "textWithBlank": "Was ___ Sie trinken? (möchten)",
+        "textWithBlank": "Was ___ Sie trinken? (would like to)",
         "correctAnswer": "möchten"
       }
     },
@@ -3679,12 +3676,12 @@
       "content": {
         "question": "Welcher Satz ist richtig?",
         "options": [
-          "Ich möchte morgen Deutsch lernen.",
           "Ich möchte morgen lernen Deutsch.",
+          "Ich möchte morgen Deutsch lernen.",
           "Ich morgen möchte Deutsch lernen.",
           "Ich möchten morgen Deutsch lernen."
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -3711,29 +3708,29 @@
           {
             "mode": "select",
             "options": [
-              "möchte",
-              "möchten",
-              "möchtest"
-            ],
-            "correctIndex": 0
-          },
-          {
-            "mode": "select",
-            "options": [
-              "möchte",
-              "möchten",
-              "möchtet"
-            ],
-            "correctIndex": 0
-          },
-          {
-            "mode": "select",
-            "options": [
               "möchten",
               "möchte",
               "möchtest"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "möchtet",
+              "möchten",
+              "möchte"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "möchtest",
+              "möchte",
+              "möchten"
+            ],
+            "correctIndex": 2
           },
           {
             "mode": "select",
@@ -3788,12 +3785,12 @@
       "content": {
         "question": "Sie sagen zu Ihrem Freund: ___ den Text, bitte! (lesen)",
         "options": [
-          "Lies",
-          "Lese",
           "Liest",
+          "Lese",
+          "Lies",
           "Les"
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -3819,7 +3816,10 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "___ um sieben Uhr auf, Tom! (aufstehen, du)",
-        "correctAnswer": "Steh"
+        "correctAnswer": "Steh",
+        "acceptableVariants": [
+          "Stehe"
+        ]
       }
     },
     {
@@ -3832,34 +3832,34 @@
           "en": "Read the text. Choose the right word for each gap.",
           "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
         },
-        "text": "Mama: Kinder, {{1}} jetzt! Das Essen ist fertig. Tim, {{2}} bitte die Hände! Lena, {{3}} bitte die Teller! Tim, {{4}} mir bitte! Und {{5}} nicht so laut, ihr zwei!",
+        "text": "Mama: Kinder, {{1}} jetzt! Das Essen ist fertig. Tim, {{2}} dir bitte die Hände! Lena, {{3}} bitte die Teller! Tim, {{4}} mir bitte! Und {{5}} nicht so laut, ihr zwei!",
         "gaps": [
           {
             "mode": "select",
             "options": [
-              "kommt",
+              "kommen Sie",
               "komm",
-              "kommen Sie"
+              "kommt"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "wasch",
-              "wasche",
-              "wascht"
+              "wascht",
+              "wäschst",
+              "wasch"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "nimm",
               "nehm",
+              "nimm",
               "nimmt"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
@@ -3873,11 +3873,11 @@
           {
             "mode": "select",
             "options": [
-              "seid",
               "sei",
+              "seid",
               "seit"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           }
         ]
       }
@@ -3921,11 +3921,11 @@
         "question": "Wie heißt die Mutter von deiner Mutter?",
         "options": [
           "die Tante",
-          "die Oma",
           "die Schwester",
+          "die Oma",
           "die Tochter"
         ],
-        "correctIndex": 1
+        "correctIndex": 2
       }
     },
     {
@@ -3936,12 +3936,12 @@
       "content": {
         "question": "Mein Bruder und meine Schwester sind meine ___.",
         "options": [
-          "Geschwister",
+          "Großeltern",
           "Eltern",
           "Kinder",
-          "Großeltern"
+          "Geschwister"
         ],
-        "correctIndex": 0
+        "correctIndex": 3
       }
     },
     {
@@ -3988,38 +3988,38 @@
           {
             "mode": "select",
             "options": [
-              "Geschwister",
+              "Großeltern",
               "Eltern",
-              "Großeltern"
+              "Geschwister"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "Oma",
               "Tante",
+              "Oma",
               "Tochter"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "verheiratet",
+              "geboren",
               "ledig",
-              "geboren"
+              "verheiratet"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "Freund",
+              "Opa",
               "Sohn",
-              "Opa"
+              "Freund"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           }
         ]
       }
@@ -4062,12 +4062,12 @@
       "content": {
         "question": "Es ist 7:30 Uhr. Wie sagt man das im Alltag?",
         "options": [
-          "halb acht",
           "halb sieben",
+          "halb acht",
           "Viertel vor acht",
           "Viertel nach sieben"
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -4121,29 +4121,29 @@
           {
             "mode": "select",
             "options": [
-              "Morgens",
               "Abends",
+              "Morgens",
               "Nachts"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "frühstücke",
+              "frühstücken",
               "frühstückst",
-              "frühstücken"
+              "frühstücke"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "Arbeit",
+              "Mittag",
               "Abend",
-              "Mittag"
+              "Arbeit"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
@@ -4157,11 +4157,11 @@
           {
             "mode": "select",
             "options": [
-              "Feierabend",
+              "Morgen",
               "Frühstück",
-              "Morgen"
+              "Feierabend"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           }
         ]
       }
@@ -4211,11 +4211,11 @@
         "question": "Welches Wort ist Obst?",
         "options": [
           "die Kartoffel",
-          "der Apfel",
+          "die Butter",
           "der Reis",
-          "die Butter"
+          "der Apfel"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -4255,28 +4255,28 @@
         "gaps": [
           {
             "mode": "bank",
-            "answer": 0
-          },
-          {
-            "mode": "bank",
-            "answer": 1
-          },
-          {
-            "mode": "bank",
             "answer": 2
           },
           {
             "mode": "bank",
-            "answer": 3
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 5
           }
         ],
         "bank": [
-          "Brot",
-          "Tee",
           "Reis",
-          "Obst",
-          "Schuhe",
-          "Bus"
+          "Salat",
+          "Brot",
+          "Eis",
+          "Tee",
+          "Obst"
         ]
       }
     },
@@ -4318,12 +4318,12 @@
       "content": {
         "question": "Wo bezahlt man im Supermarkt?",
         "options": [
-          "an der Kasse",
-          "im Regal",
           "an der Tür",
+          "im Regal",
+          "an der Kasse",
           "in der Tüte"
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -4372,7 +4372,7 @@
           "en": "Read the dialogue. Type the missing word.",
           "de": "Lesen Sie das Gespräch. Schreiben Sie das fehlende Wort."
         },
-        "text": "Verkäufer: Guten Tag. Kann ich Ihnen {{1}}?\nKundin: Ja, ich suche einen Stuhl. Was {{2}} der Stuhl?\nVerkäufer: Er kostet vierzig Euro.\nKundin: Das ist nicht {{3}}. Ich nehme ihn. Ich zahle mit {{4}}.",
+        "text": "Verkäufer: Guten Tag. Kann ich Ihnen {{1}}?\nKundin: Ja, ich suche einen Stuhl. Was {{2}} der Stuhl?\nVerkäufer: Er kostet vierzig Euro.\nKundin: Das ist nicht {{3}}. Ich nehme ihn. Ich zahle mit der {{4}}.",
         "gaps": [
           {
             "mode": "typed",
@@ -4384,13 +4384,17 @@
           },
           {
             "mode": "typed",
-            "answer": "teuer"
+            "answer": "teuer",
+            "variants": [
+              "viel"
+            ]
           },
           {
             "mode": "typed",
             "answer": "Karte",
             "variants": [
-              "bar"
+              "Kreditkarte",
+              "EC-Karte"
             ]
           }
         ]
@@ -4440,12 +4444,12 @@
       "content": {
         "question": "Welches Verb passt? 'Ich ___ gern Rad.'",
         "options": [
-          "fahre",
           "spiele",
+          "fahre",
           "gehe",
           "mache"
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -4467,7 +4471,7 @@
       "track": "telc",
       "type": "fill_blank",
       "content": {
-        "textWithBlank": "Am Wochenende ___ wir im Park spazieren. (gehen)",
+        "textWithBlank": "Am Wochenende ___ wir im Park spazieren. (to go)",
         "correctAnswer": "gehen"
       }
     },
@@ -4485,27 +4489,27 @@
         "gaps": [
           {
             "mode": "bank",
-            "answer": 0
-          },
-          {
-            "mode": "bank",
-            "answer": 1
-          },
-          {
-            "mode": "bank",
             "answer": 2
           },
           {
             "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
             "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 0
           }
         ],
         "bank": [
-          "Fußball",
-          "liest",
-          "schwimmen",
           "Kino",
-          "kochen"
+          "kochen",
+          "Fußball",
+          "schwimmen",
+          "liest"
         ]
       }
     },
@@ -4547,12 +4551,12 @@
       "content": {
         "question": "Wo kauft man Briefmarken?",
         "options": [
-          "auf der Post",
-          "in der Apotheke",
           "im Park",
+          "in der Apotheke",
+          "auf der Post",
           "an der Ampel"
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -4563,12 +4567,12 @@
       "content": {
         "question": "Sie fragen nach dem Weg zur Post. Was sagen Sie?",
         "options": [
-          "Wie komme ich zur Post?",
+          "Wie alt ist die Post?",
           "Wann kommt die Post?",
           "Wer ist die Post?",
-          "Wie alt ist die Post?"
+          "Wie komme ich zur Post?"
         ],
-        "correctIndex": 0
+        "correctIndex": 3
       }
     },
     {
@@ -4659,12 +4663,12 @@
       "content": {
         "question": "Wie ist das Wetter? 'Die Sonne scheint und es sind 30 Grad.'",
         "options": [
-          "Es ist heiß.",
-          "Es ist kalt.",
           "Es schneit.",
+          "Es ist kalt.",
+          "Es ist heiß.",
           "Es regnet."
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -4697,48 +4701,48 @@
           "en": "Read the weather report. Choose the right word for each gap.",
           "de": "Lesen Sie den Wetterbericht. Welches Wort passt in die Lücke?"
         },
-        "text": "Heute scheint die {{1}} und es ist {{2}}: Es sind 28 Grad. Morgen kommt der {{3}} und es {{4}} den ganzen Tag. Im {{5}} wird es wieder kälter.",
+        "text": "Heute scheint die {{1}} und es ist {{2}}: Es sind 28 Grad. Morgen kommt der {{3}} und es {{4}} den ganzen Tag. Im {{5}} ist es oft kalt und es schneit.",
         "gaps": [
           {
             "mode": "select",
             "options": [
-              "Sonne",
               "Regen",
+              "Sonne",
               "Schnee"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "heiß",
+              "kühl",
               "kalt",
-              "kühl"
+              "heiß"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "Regen",
+              "Schnee",
               "Sonne",
-              "Schnee"
+              "Regen"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "regnet",
               "scheint",
+              "regnet",
               "schneit"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "Herbst",
+              "Winter",
               "Sommer",
               "Frühling"
             ],
@@ -4785,12 +4789,12 @@
       "content": {
         "question": "Was trägt man an den Füßen?",
         "options": [
-          "Schuhe",
           "Mützen",
+          "Schuhe",
           "Schals",
           "Hemden"
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -4801,12 +4805,12 @@
       "content": {
         "question": "Die Farbe von Schnee ist ___.",
         "options": [
-          "weiß",
-          "schwarz",
           "grün",
+          "schwarz",
+          "weiß",
           "rot"
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -4850,28 +4854,28 @@
         "gaps": [
           {
             "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          },
+          {
+            "mode": "bank",
             "answer": 0
           },
           {
             "mode": "bank",
-            "answer": 1
-          },
-          {
-            "mode": "bank",
             "answer": 2
-          },
-          {
-            "mode": "bank",
-            "answer": 3
           }
         ],
         "bank": [
-          "Mütze",
-          "Schal",
           "Socken",
+          "Hand",
           "blau",
+          "Mütze",
           "Kleid",
-          "Hand"
+          "Schal"
         ]
       }
     },
@@ -4885,10 +4889,10 @@
         "options": [
           "Guten Morgen!",
           "Guten Tag!",
-          "Guten Abend!",
-          "Gute Nacht!"
+          "Gute Nacht!",
+          "Guten Abend!"
         ],
-        "correctIndex": 2
+        "correctIndex": 3
       }
     },
     {
@@ -4945,7 +4949,7 @@
           "de": "Sie treffen Ihre neue Nachbarin am Nachmittag. Begrüßen Sie sie, stellen Sie sich vor, fragen Sie höflich nach ihrem Befinden und verabschieden Sie sich."
         },
         "prompt": "Sie treffen Ihre neue Nachbarin, Frau Keller. Begrüßen Sie sie, stellen Sie sich vor und fragen Sie: Wie geht es Ihnen? Verabschieden Sie sich dann.",
-        "modelAnswer": "Guten Tag, Frau Keller! Ich heiße Ali Demir und wohne im zweiten Stock. Freut mich! Wie geht es Ihnen? – Danke, mir geht es auch gut. Ich muss jetzt zur Arbeit. Auf Wiedersehen, Frau Keller!",
+        "modelAnswer": "Guten Tag, Frau Keller! Ich heiße Ali Demir und wohne im zweiten Stock. Freut mich! Wie geht es Ihnen? Ich muss jetzt zur Arbeit. Auf Wiedersehen, Frau Keller!",
         "minSeconds": 15
       }
     },
@@ -4996,11 +5000,11 @@
         "question": "Ihnen macht Kochen keinen Spaß. Was sagen Sie?",
         "options": [
           "Ich koche gern.",
-          "Ich koche nicht gern.",
           "Ich nicht koche gern.",
+          "Ich koche nicht gern.",
           "Ich gern nicht koche."
         ],
-        "correctIndex": 1
+        "correctIndex": 2
       }
     },
     {
@@ -5011,12 +5015,12 @@
       "content": {
         "question": "Welche Frage passt? '___ – Ja, ich mag Musik.'",
         "options": [
-          "Magst du Musik?",
           "Wo ist die Musik?",
+          "Magst du Musik?",
           "Wann kommt Musik?",
           "Wer ist Musik?"
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -5073,10 +5077,10 @@
         "options": [
           "Ich will einen Tee.",
           "Einen Tee, ich brauche!",
-          "Ich möchte einen Tee, bitte.",
-          "Gib mir Tee!"
+          "Gib mir Tee!",
+          "Ich möchte einen Tee, bitte."
         ],
-        "correctIndex": 2
+        "correctIndex": 3
       }
     },
     {
@@ -5107,12 +5111,12 @@
       "content": {
         "question": "Der Kellner fragt: Zusammen oder getrennt? Was bedeutet das?",
         "options": [
-          "Zahlen Sie alles zusammen oder jeder für sich?",
-          "Sitzen Sie zusammen oder allein?",
           "Essen Sie hier oder zum Mitnehmen?",
+          "Sitzen Sie zusammen oder allein?",
+          "Zahlen Sie alles zusammen oder jeder für sich?",
           "Möchten Sie Wasser oder Saft?"
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -5155,7 +5159,7 @@
           "de": "Sie sind in der Bäckerei. Fragen Sie nach Brötchen, kaufen Sie sechs Brötchen und ein Brot und fragen Sie nach dem Preis."
         },
         "prompt": "Sie sind in der Bäckerei. Fragen Sie: Haben Sie Brötchen? Kaufen Sie sechs Brötchen und ein Brot. Fragen Sie nach dem Preis.",
-        "modelAnswer": "Guten Morgen! Haben Sie Brötchen? Ich möchte sechs Brötchen und ein Brot, bitte. Wie viel kostet das zusammen? – Vier Euro achtzig? Hier sind fünf Euro. Danke, auf Wiedersehen!",
+        "modelAnswer": "Guten Morgen! Haben Sie Brötchen? Ich möchte sechs Brötchen und ein Brot, bitte. Wie viel kostet das zusammen? – Vier Euro achtzig. Hier sind fünf Euro. Danke, auf Wiedersehen!",
         "minSeconds": 15
       }
     },
@@ -5167,12 +5171,12 @@
       "content": {
         "question": "Sie verstehen die Frage nicht. Was sagen Sie?",
         "options": [
-          "Wie bitte? Können Sie das wiederholen?",
           "Ich habe Hunger.",
+          "Wie bitte? Können Sie das wiederholen?",
           "Auf Wiedersehen!",
           "Das ist teuer."
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -5191,7 +5195,7 @@
       "track": "telc",
       "type": "fill_blank",
       "content": {
-        "textWithBlank": "Können Sie bitte langsamer ___? (sprechen)",
+        "textWithBlank": "Können Sie bitte langsamer ___? (to speak)",
         "correctAnswer": "sprechen"
       }
     },
@@ -5325,12 +5329,12 @@
       "content": {
         "question": "Was machen Sie vor dem Hören?",
         "options": [
-          "Ich lese die Frage und die drei Antworten.",
-          "Ich schließe die Augen.",
           "Ich schreibe eine E-Mail.",
+          "Ich schließe die Augen.",
+          "Ich lese die Frage und die drei Antworten.",
           "Ich warte und lese nichts."
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -5342,11 +5346,11 @@
         "question": "Ein Sprecher nennt zuerst eine falsche Uhrzeit und verbessert sich dann. Welche Information gilt?",
         "options": [
           "Die erste Information",
-          "Die verbesserte, zweite Information",
+          "Beide",
           "Keine von beiden",
-          "Beide"
+          "Die verbesserte, zweite Information"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -5476,14 +5480,14 @@
       "track": "telc",
       "type": "multiple_choice",
       "content": {
-        "question": "Im Text steht: Ich komme um Viertel nach drei. Welche Aussage ist richtig?",
+        "question": "Im Text steht: Ab Montag sind wir wieder von 6 bis 18 Uhr da. Welche Aussage ist richtig?",
         "options": [
-          "Die Person kommt um 15.15 Uhr.",
-          "Die Person kommt um 14.45 Uhr.",
-          "Die Person kommt um 15.45 Uhr.",
-          "Die Person kommt um 16.15 Uhr."
+          "Am Montag ist das Geschäft geschlossen.",
+          "Am Montag schließt das Geschäft um 6 Uhr.",
+          "Am Montag öffnet das Geschäft um 6 Uhr.",
+          "Am Sonntag öffnet das Geschäft um 18 Uhr."
         ],
-        "correctIndex": 0
+        "correctIndex": 2
       }
     },
     {
@@ -5492,14 +5496,14 @@
       "track": "telc",
       "type": "multiple_choice",
       "content": {
-        "question": "Im Text steht: Leider kann ich nicht kommen. Was bedeutet das?",
+        "question": "Im Text steht: Der Kurs fällt aus. Was bedeutet das?",
         "options": [
-          "Die Person kommt nicht.",
-          "Die Person kommt gern.",
-          "Die Person kommt später.",
-          "Die Person kommt mit Freunden."
+          "Der Kurs findet draußen statt.",
+          "Der Kurs findet nicht statt.",
+          "Der Kurs beginnt früher.",
+          "Der Kurs ist sehr voll."
         ],
-        "correctIndex": 0
+        "correctIndex": 1
       }
     },
     {
@@ -5509,13 +5513,13 @@
       "type": "passage_questions",
       "content": {
         "instruction": {
-          "en": "Read the two texts. Are the statements right or wrong?",
-          "de": "Lesen Sie die zwei Texte. Sind die Aussagen richtig oder falsch?"
+          "en": "Read the two notices. Are the statements right or wrong?",
+          "de": "Lesen Sie die zwei Aushänge. Sind die Aussagen richtig oder falsch?"
         },
-        "passage": "Text A – E-Mail\nLiebe Sara,\nvielen Dank für die Einladung. Leider kann ich am Samstag nicht kommen, denn ich muss arbeiten. Aber am Sonntag habe ich Zeit. Gehen wir zusammen ins Schwimmbad? Ich bringe meine Schwester mit.\nViele Grüße\nNina\n\nText B – SMS\nHallo Tom, ich stehe am Bahnhof, aber der Zug hat zehn Minuten Verspätung. Ich komme um Viertel nach drei. Bitte warte im Café! Lukas",
+        "passage": "Text A – Schild an der Bäckerei\nAchtung! Vom 2. bis 9. August bleibt unsere Bäckerei geschlossen. Wir machen Urlaub. Ab Montag, den 10. August, sind wir wieder für Sie da: von 6 bis 18 Uhr. Brot und Brötchen bekommen Sie in dieser Zeit im Supermarkt gegenüber.\n\nText B – Aushang im Treppenhaus\nLiebe Nachbarn, am Samstag um 20 Uhr gibt es bei Familie Weber im Hof ein Fest. Bitte parken Sie am Samstag nicht im Hof. Die Musik ist nur bis 22 Uhr. Alle sind herzlich eingeladen! Bringen Sie bitte etwas zu essen mit.",
         "questions": [
           {
-            "question": "Nina arbeitet am Samstag.",
+            "question": "Die Bäckerei ist im August für ein paar Tage geschlossen.",
             "options": [
               "Richtig",
               "Falsch"
@@ -5523,7 +5527,7 @@
             "correctIndex": 0
           },
           {
-            "question": "Nina kommt allein ins Schwimmbad.",
+            "question": "Brot gibt es in dieser Zeit nirgendwo.",
             "options": [
               "Richtig",
               "Falsch"
@@ -5531,7 +5535,7 @@
             "correctIndex": 1
           },
           {
-            "question": "Lukas kommt um Viertel nach drei.",
+            "question": "Das Fest bei Familie Weber ist am Samstagabend.",
             "options": [
               "Richtig",
               "Falsch"
@@ -5548,10 +5552,10 @@
       "type": "passage_questions",
       "content": {
         "instruction": {
-          "en": "Read the two texts. Are the statements right or wrong?",
-          "de": "Lesen Sie die zwei Texte. Sind die Aussagen richtig oder falsch?"
+          "en": "Read the two notices. Are the statements right or wrong?",
+          "de": "Lesen Sie die zwei Aushänge. Sind die Aussagen richtig oder falsch?"
         },
-        "passage": "Text C – Aushang im Supermarkt\nAchtung! Am Samstag, den 14. Juni, ist unser Supermarkt nur bis 14 Uhr geöffnet. Am Montag sind wir wieder von 8 bis 20 Uhr für Sie da. Obst und Gemüse sind diese Woche im Angebot.\n\nText D – E-Mail\nHallo Herr Berger,\nich möchte den Deutschkurs am Dienstag nicht verpassen. Leider bin ich krank und habe Fieber. Ich bleibe zu Hause. Können Sie mir bitte die Hausaufgaben per E-Mail schicken?\nMit freundlichen Grüßen\nIvan Petrov",
+        "passage": "Text C – Aushang im Supermarkt\nAchtung! Am Samstag, den 14. Juni, ist unser Supermarkt nur bis 14 Uhr geöffnet. Am Montag sind wir wieder von 8 bis 20 Uhr für Sie da. Obst und Gemüse sind diese Woche im Angebot.\n\nText D – Zettel an der Tür der Sprachschule\nAchtung! Der Deutschkurs A1 fällt am Dienstag aus, denn die Lehrerin ist krank. Der Kurs beginnt wieder am Donnerstag um 18 Uhr. Die Hausaufgaben finden Sie auf unserer Internetseite.",
         "questions": [
           {
             "question": "Der Supermarkt ist am Samstag den ganzen Tag geöffnet.",
@@ -5570,7 +5574,7 @@
             "correctIndex": 0
           },
           {
-            "question": "Ivan Petrov ist am Dienstag im Deutschkurs.",
+            "question": "Der Deutschkurs findet am Dienstag statt.",
             "options": [
               "Richtig",
               "Falsch"
