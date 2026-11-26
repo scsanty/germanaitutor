@@ -999,7 +999,7 @@
       ]
     },
     {
-      "id": "a1-telc-reading-teil3-short-messages",
+      "id": "a1-telc-reading-teil3-signs-notices",
       "track": "telc",
       "conceptId": null,
       "sourceLevel": "A1",
@@ -1017,6 +1017,27 @@
         "Text: Ab Montag sind wir wieder von 6 bis 18 Uhr da. – Aussage: Am Montag öffnet die Bäckerei um 6 Uhr. → richtig.",
         "Text: Wegen Krankheit bleibt das Büro heute geschlossen. – Aussage: Das Büro ist heute offen. → falsch.",
         "Text: Bitte parken Sie am Samstag nicht im Hof. – Aussage: Man darf am Samstag im Hof parken. → falsch."
+      ]
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "reading",
+      "title": "Reading Part 2: Where Do You Find the Information? (telc)",
+      "explanation": "In telc Lesen Teil 2 each task has two short texts, for example two ads, web pages or notices from a shop, an office or a school. The task says what a person is looking for (Sie möchten …). You decide in which text you find the information: text a or text b. There is no richtig or falsch here, only a or b.\nRead the task first and mark the key word: a thing, a service or a time. Then read both texts and check which one offers exactly that. Only one text fits.\nBe careful with texts that share a similar word but offer something different, for example a Fahrradladen (you buy a bike) and a Fahrradverleih (you rent one).",
+      "examples": [
+        "Sie möchten ein gebrauchtes Fahrrad kaufen. – Schlüsselwort: kaufen → Fahrradladen, nicht Fahrradverleih.",
+        "Sie suchen Tabletten gegen Kopfschmerzen. – Schlüsselwort: Tabletten → Apotheke.",
+        "Sie möchten am Abend Deutsch lernen. – Schlüsselwörter: Abend, Deutsch → Abendkurs."
+      ],
+      "titleDe": "Lesen Teil 2: Wo finden Sie die Informationen? (telc)",
+      "explanationDe": "In telc Lesen Teil 2 gibt es bei jeder Aufgabe zwei kurze Texte, zum Beispiel zwei Anzeigen, Internetseiten oder Aushänge von einem Geschäft, einem Amt oder einer Schule. Die Aufgabe sagt, was jemand sucht (Sie möchten …). Sie entscheiden, in welchem Text Sie die Informationen finden: im Text a oder im Text b. Hier gibt es kein richtig oder falsch, nur a oder b.\nLesen Sie zuerst die Aufgabe und markieren Sie das Schlüsselwort: eine Sache, eine Dienstleistung oder eine Zeit. Lesen Sie dann beide Texte und prüfen Sie, welcher Text genau das anbietet. Nur ein Text passt.\nAchten Sie auf Texte mit einem ähnlichen Wort, die etwas anderes anbieten, zum Beispiel ein Fahrradladen (man kauft ein Fahrrad) und ein Fahrradverleih (man mietet eines).",
+      "examplesDe": [
+        "Sie möchten ein gebrauchtes Fahrrad kaufen. – Schlüsselwort: kaufen → Fahrradladen, nicht Fahrradverleih.",
+        "Sie suchen Tabletten gegen Kopfschmerzen. – Schlüsselwort: Tabletten → Apotheke.",
+        "Sie möchten am Abend Deutsch lernen. – Schlüsselwörter: Abend, Deutsch → Abendkurs."
       ]
     }
   ],
@@ -5459,8 +5480,8 @@
       }
     },
     {
-      "id": "a1-telc-reading-teil3-short-messages__ex0",
-      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "id": "a1-telc-reading-teil3-signs-notices__ex0",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
       "track": "telc",
       "type": "multiple_choice",
       "content": {
@@ -5475,8 +5496,8 @@
       }
     },
     {
-      "id": "a1-telc-reading-teil3-short-messages__ex1",
-      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "id": "a1-telc-reading-teil3-signs-notices__ex1",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
       "track": "telc",
       "type": "multiple_choice",
       "content": {
@@ -5491,8 +5512,8 @@
       }
     },
     {
-      "id": "a1-telc-reading-teil3-short-messages__ex2",
-      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "id": "a1-telc-reading-teil3-signs-notices__ex2",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
       "track": "telc",
       "type": "multiple_choice",
       "content": {
@@ -5507,8 +5528,8 @@
       }
     },
     {
-      "id": "a1-telc-reading-teil3-short-messages__ex3",
-      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "id": "a1-telc-reading-teil3-signs-notices__ex3",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
       "track": "telc",
       "type": "passage_questions",
       "content": {
@@ -5546,8 +5567,8 @@
       }
     },
     {
-      "id": "a1-telc-reading-teil3-short-messages__ex4",
-      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "id": "a1-telc-reading-teil3-signs-notices__ex4",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
       "track": "telc",
       "type": "passage_questions",
       "content": {
@@ -5580,6 +5601,116 @@
               "Falsch"
             ],
             "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information__ex0",
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was machen Sie zuerst bei Lesen Teil 2?",
+        "options": [
+          "Ich schreibe einen Brief.",
+          "Ich lese nur Text b.",
+          "Ich lese die Aufgabe und markiere das Schlüsselwort.",
+          "Ich rate a oder b."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information__ex1",
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie lesen: Fahrräder für Touristen, pro Tag 10 Euro. Wer findet hier Informationen?",
+        "options": [
+          "Jemand, der ein Fahrrad kaufen möchte.",
+          "Jemand, der ein Fahrrad für einen Tag mieten möchte.",
+          "Jemand, der sein Fahrrad reparieren lassen möchte.",
+          "Jemand, der Fahrradschuhe sucht."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information__ex2",
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the texts. In which text do you find the information, a or b?",
+          "de": "Lesen Sie die Texte. Wo finden Sie die Informationen, im Text a oder im Text b?"
+        },
+        "passage": "Aufgabe 1\nText a: Fahrradladen Meier – Neue und gebrauchte Fahrräder. Montag bis Samstag von 9 bis 18 Uhr. Reparatur in einem Tag!\nText b: Fahrradverleih am See – Fahrräder für Touristen. Pro Tag 10 Euro. Täglich von 10 bis 20 Uhr.\n\nAufgabe 2\nText a: Hotel Sonne – Zimmer ab 60 Euro. Frühstück von 7 bis 10 Uhr. Reservierung unter 0711 23 45 67.\nText b: Pizzeria Roma – Täglich frische Pizza. Auch zum Mitnehmen. Geöffnet von 11 bis 23 Uhr.\n\nAufgabe 3\nText a: Schwimmbad Nord – Eintritt für Kinder bis 6 Jahre frei. Sauna ab 16 Jahren.\nText b: Stadtbibliothek – Bücher, Zeitungen und Internet. Mit Ausweis ist die Ausleihe kostenlos.",
+        "questions": [
+          {
+            "question": "Aufgabe 1: Sie möchten ein gebrauchtes Fahrrad kaufen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Aufgabe 2: Sie möchten eine Pizza zum Mitnehmen bestellen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Aufgabe 3: Sie möchten ein Buch leihen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information__ex3",
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the texts. In which text do you find the information, a or b?",
+          "de": "Lesen Sie die Texte. Wo finden Sie die Informationen, im Text a oder im Text b?"
+        },
+        "passage": "Aufgabe 4\nText a: Deutschkurs A1 – Abendkurs, Montag und Mittwoch von 18 bis 19.30 Uhr. Anmeldung im Büro.\nText b: Tanzschule Rhythmus – Salsa für Anfänger, Freitag um 20 Uhr.\n\nAufgabe 5\nText a: Zahnarzt Dr. Braun – Sprechzeit Montag bis Freitag von 8 bis 12 Uhr. Notdienst am Wochenende: Telefon 0221 77 88 99.\nText b: Apotheke am Markt – Medikamente und Beratung. Montag bis Samstag von 8.30 bis 18.30 Uhr.\n\nAufgabe 6\nText a: Wohnung zu vermieten: 2 Zimmer, 48 qm, 520 Euro warm, ab sofort frei. Telefon 0151 23 45 67.\nText b: Zu verschenken: Sofa und Tisch, bitte abholen! Telefon 0151 98 76 54.",
+        "questions": [
+          {
+            "question": "Aufgabe 4: Sie möchten am Abend Deutsch lernen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Aufgabe 5: Sie brauchen Tabletten gegen Kopfschmerzen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Aufgabe 6: Sie suchen eine Wohnung. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 0
           }
         ]
       }
@@ -5791,12 +5922,20 @@
       "prerequisiteLessonId": "a1-telc-prepositions-time-appointments"
     },
     {
-      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
       "prerequisiteLessonId": "a1-telc-reading-public-notices-signs"
     },
     {
-      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
       "prerequisiteLessonId": "a1-telc-prepositions-time-appointments"
+    },
+    {
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "prerequisiteLessonId": "a1-telc-reading-public-notices-signs"
+    },
+    {
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "prerequisiteLessonId": "a1-telc-town-places-transport-vocab"
     }
   ],
   "milestones": [
@@ -5881,7 +6020,8 @@
         "a1-telc-sprachbausteine-grammar-practice",
         "a1-telc-writing-arranging-to-meet",
         "a1-telc-listening-teil1-short-conversations",
-        "a1-telc-reading-teil3-short-messages"
+        "a1-telc-reading-teil3-signs-notices",
+        "a1-telc-reading-teil2-finding-information"
       ]
     },
     {

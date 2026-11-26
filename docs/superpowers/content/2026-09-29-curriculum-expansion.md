@@ -4,7 +4,7 @@ One section per track and level (S12). Each section is compiled from `data/curri
 
 ## telc A1
 
-The telc A1 seed now has 45 lessons in 4 milestones; 27 of them are new in this expansion. Every one of the 36 inventory items and all 11 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+The telc A1 seed now has 46 lessons in 4 milestones; 28 of them are new in this expansion. Every one of the 36 inventory items and all 11 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
 
 ### Milestones
 
@@ -12,7 +12,7 @@ The telc A1 seed now has 45 lessons in 4 milestones; 27 of them are new in this 
 |---|---|---|---|---|
 | 1 | Personal details and daily needs / Persönliche Daten und Alltag | 13 | 8 | Give personal details, greet and introduce people, and use pronouns, sein and haben, articles, plurals, numbers and the present tense, with vocabulary for housing, family, food and shopping. Fill in a registration form. |
 | 2 | Shopping, work and asking / Einkaufen, Arbeit und Fragen | 20 | 15 | Use the accusative, negation, separable verbs, possessive articles, wollen and möchten, prepositions of place and the imperative, with vocabulary for work, daily routine, hobbies, town, weather and clothes. Ask questions and make requests, order and buy things, say what you like and ask people to repeat. |
-| 3 | Appointments and house rules / Termine und Hausordnung | 9 | 4 | Say when things happen, understand rules with modal verbs, practise gap-fill texts, read notices, ads and short messages, listen to short conversations, arrange to meet and write a short note. |
+| 3 | Appointments and house rules / Termine und Hausordnung | 10 | 5 | Say when things happen, understand rules with modal verbs, practise gap-fill texts, read notices, ads and short messages, listen to short conversations, arrange to meet and write a short note. |
 | 4 | Health and announcements / Gesundheit und Durchsagen | 3 | 0 | Words for the doctor and pharmacy, public announcements, and voicemail messages about appointments. |
 
 ### 1. Coverage matrix
@@ -59,8 +59,8 @@ The telc A1 seed now has 45 lessons in 4 milestones; 27 of them are new in this 
 | Listening Part 2 | exam | `a1-telc-listening-station-store-announcements` |
 | Listening Part 3 | exam | `a1-telc-listening-voicemail-appointments` |
 | Reading Part 1 | exam | `a1-telc-reading-public-notices-signs` |
-| Reading Part 2 | exam | `a1-telc-reading-classifieds-housing` |
-| Reading Part 3 | exam | **`a1-telc-reading-teil3-short-messages`** |
+| Reading Part 2 | exam | `a1-telc-reading-classifieds-housing`<br>**`a1-telc-reading-teil2-finding-information`** |
+| Reading Part 3 | exam | **`a1-telc-reading-teil3-signs-notices`** |
 | Writing Part 1 (form) | exam | `a1-telc-writing-registration-form` |
 | Writing Part 2 | exam | `a1-telc-writing-short-appointment-note` |
 | Speaking Part 1 | exam | `a1-telc-speaking-personal-disclosure` |
@@ -98,7 +98,8 @@ The telc A1 seed now has 45 lessons in 4 milestones; 27 of them are new in this 
 | `a1-telc-speaking-asking-to-repeat` | Saying You Don't Understand and Asking for Repetition / Sagen, dass man nicht versteht, und um Wiederholung bitten | 2. Shopping, work and asking | speaking | 6 | Saying you do not understand, asking for repetition, meaning and spelling. |
 | `a1-telc-writing-arranging-to-meet` | Arranging to Meet: Day, Time and Place / Sich verabreden: Tag, Uhrzeit und Ort | 3. Appointments and house rules | writing | 5 | Day, time and place for a short informal message that suggests, accepts or refuses. |
 | `a1-telc-listening-teil1-short-conversations` | Listening Part 1: Short Everyday Conversations (telc) / Hören Teil 1: Kurze Alltagsgespräche (telc) | 3. Appointments and house rules | listening | 5 | The telc Hören Teil 1 strategy and six short conversations with a, b or c. |
-| `a1-telc-reading-teil3-short-messages` | Reading Part 3: Emails, Messages and Notices (telc) / Lesen Teil 3: E-Mails, Nachrichten und Aushänge (telc) | 3. Appointments and house rules | reading | 5 | The telc Lesen Teil 3 strategy with emails, SMS and notices (richtig/falsch). |
+| `a1-telc-reading-teil3-signs-notices` | Reading Part 3: Signs and Notices (telc) / Lesen Teil 3: Schilder und Aushänge (telc) | 3. Appointments and house rules | reading | 5 | The telc Lesen Teil 3 strategy with signs and notices (richtig/falsch). |
+| `a1-telc-reading-teil2-finding-information` | Reading Part 2: Where Do You Find the Information? (telc) / Lesen Teil 2: Wo finden Sie die Informationen? (telc) | 3. Appointments and house rules | reading | 4 | The telc Lesen Teil 2 format: two ads or web pages per task, choose a or b. |
 
 ### 3. Concept links added
 
@@ -108,5 +109,5 @@ None for telc A1. Concept links across tracks are added in the final task of the
 
 - The existing lessons were credited only where their explanation teaches the item and at least 2 exercises practise it. Items named in an inventory label (accusative pronouns and es gibt, wollen and möchte, imperative du and ihr, yes/no questions) have their own new lessons alongside the existing one.
 - telc A1 has no Sprachbausteine part. `a1-telc-sprachbausteine-grammar-practice` gives gap-fill practice (select and word-bank cloze) for the shared exam-practice item.
-- Exam parts Hören Teil 1 and Lesen Teil 3 had no matching lesson and now have one each.
+- Exam parts Hören Teil 1, Lesen Teil 2 (where do you find the information, a or b) and Lesen Teil 3 each have a lesson that teaches the format. The older classifieds lesson stays mapped to Lesen Teil 2 as well.
 - Placement: weather and clothes sit in rank 2 for difficulty although their prerequisites would allow rank 1.
