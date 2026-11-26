@@ -12,12 +12,16 @@
     "c1-telc-konjunktiv-1-redewiedergabe"
   ],
   "g-konnektoren-fortgeschritten": [
-    "c1-telc-konnektoren-komplexe-satzgefuege"
+    "c1-telc-konnektoren-komplexe-satzgefuege",
+    "c1-telc-diskursmarker-ergaenzungen"
   ],
   "g-funktionsverbgefuege": [
     "c1-telc-nominalstil-funktionsverbgefuege"
   ],
-  "g-register": [],
+  "g-register": [
+    "c1-telc-register-formell-neutral-umgangssprachlich",
+    "c1-telc-wissenschaftssprache-merkmale"
+  ],
   "g-modalitaet-vermutungsgrade": [
     "c1-telc-vermutungsgrade-modalpartikeln"
   ],
@@ -39,7 +43,9 @@
   "g-praepositionen-genitiv-gehoben": [
     "c1-telc-angaben-praepositionen-genitiv"
   ],
-  "g-wortbildung": [],
+  "g-wortbildung": [
+    "c1-telc-wortbildung-komposita-ableitung-praefixe"
+  ],
   "g-modalpartikeln-nuancen": [
     "c1-telc-vermutungsgrade-modalpartikeln"
   ],
@@ -56,16 +62,36 @@
   "t-hochschule-studium": [
     "c1-telc-fachwortschatz-hochschulkontext"
   ],
-  "t-wirtschaft-globalisierung": [],
-  "t-unternehmen-fuehrung": [],
-  "t-technikethik-ki": [],
-  "t-sprache-identitaet": [],
-  "t-literatur-kulturdebatte": [],
-  "t-psychologie-verhalten": [],
-  "t-recht-gerechtigkeit": [],
-  "t-demokratie-zivilgesellschaft": [],
-  "t-journalismus-medienwandel": [],
-  "t-gesundheitssystem-medizin": [],
+  "t-wirtschaft-globalisierung": [
+    "c1-telc-vocab-wirtschaft-unternehmen"
+  ],
+  "t-unternehmen-fuehrung": [
+    "c1-telc-vocab-wirtschaft-unternehmen"
+  ],
+  "t-technikethik-ki": [
+    "c1-telc-vocab-technikethik-medienwandel"
+  ],
+  "t-sprache-identitaet": [
+    "c1-telc-vocab-sprache-literatur"
+  ],
+  "t-literatur-kulturdebatte": [
+    "c1-telc-vocab-sprache-literatur"
+  ],
+  "t-psychologie-verhalten": [
+    "c1-telc-vocab-psychologie-medizin"
+  ],
+  "t-recht-gerechtigkeit": [
+    "c1-telc-vocab-recht-demokratie"
+  ],
+  "t-demokratie-zivilgesellschaft": [
+    "c1-telc-vocab-recht-demokratie"
+  ],
+  "t-journalismus-medienwandel": [
+    "c1-telc-vocab-technikethik-medienwandel"
+  ],
+  "t-gesundheitssystem-medizin": [
+    "c1-telc-vocab-psychologie-medizin"
+  ],
   "t-energie-ressourcen": [],
   "t-geschichte-erinnerung": [],
   "t-werte-philosophie": [],
@@ -125,6 +151,13 @@
     "c1-telc-konnektoren-komplexe-satzgefuege",
     "c1-telc-vermutungsgrade-modalpartikeln",
     "c1-telc-subjektloses-passiv-informationsstruktur",
-    "c1-telc-feste-praepositionalphrasen"
+    "c1-telc-feste-praepositionalphrasen",
+    "c1-telc-register-formell-neutral-umgangssprachlich",
+    "c1-telc-wortbildung-komposita-ableitung-praefixe",
+    "c1-telc-vocab-wirtschaft-unternehmen",
+    "c1-telc-vocab-recht-demokratie",
+    "c1-telc-vocab-technikethik-medienwandel",
+    "c1-telc-vocab-sprache-literatur",
+    "c1-telc-vocab-psychologie-medizin"
   ]
 }
