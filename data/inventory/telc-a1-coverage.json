@@ -22,13 +22,15 @@
     "a1-telc-articles-gender-plurals"
   ],
   "g-akkusativ": [
-    "a1-telc-accusative-shopping-supplies"
+    "a1-telc-accusative-shopping-supplies",
+    "a1-telc-accusative-pronouns-haben-es-gibt"
   ],
   "g-negation-nicht-kein": [
     "a1-telc-negation-nicht-kein"
   ],
   "g-modalverben-grundlagen": [
-    "a1-telc-modal-verbs-regulations"
+    "a1-telc-modal-verbs-regulations",
+    "a1-telc-modal-verbs-wollen-moechten"
   ],
   "g-trennbare-verben": [
     "a1-telc-separable-verbs-daily-routine"
@@ -37,18 +39,27 @@
     "a1-telc-possessive-articles"
   ],
   "g-imperativ": [
-    "a1-telc-imperative-polite-requests"
+    "a1-telc-imperative-polite-requests",
+    "a1-telc-imperative-du-ihr"
   ],
-  "g-zahlen-uhrzeit-datum": [],
+  "g-zahlen-uhrzeit-datum": [
+    "a1-telc-numbers-prices-clock-dates"
+  ],
   "g-praepositionen-zeit-grundlagen": [
     "a1-telc-prepositions-time-appointments"
   ],
-  "g-praepositionen-ort-grundlagen": [],
+  "g-praepositionen-ort-grundlagen": [
+    "a1-telc-prepositions-place-basics"
+  ],
   "t-person-herkunft": [
     "a1-telc-identity-personal-data"
   ],
-  "t-familie-freunde": [],
-  "t-tagesablauf-uhrzeit": [],
+  "t-familie-freunde": [
+    "a1-telc-family-and-friends-vocab"
+  ],
+  "t-tagesablauf-uhrzeit": [
+    "a1-telc-daily-routine-vocab"
+  ],
   "t-lebensmittel-mahlzeiten": [],
   "t-einkaufen-preise": [],
   "t-wohnung-zimmer": [
@@ -120,6 +131,13 @@
     "a1-telc-negation-nicht-kein",
     "a1-telc-separable-verbs-daily-routine",
     "a1-telc-possessive-articles",
-    "a1-telc-sprachbausteine-grammar-practice"
+    "a1-telc-sprachbausteine-grammar-practice",
+    "a1-telc-numbers-prices-clock-dates",
+    "a1-telc-prepositions-place-basics",
+    "a1-telc-accusative-pronouns-haben-es-gibt",
+    "a1-telc-modal-verbs-wollen-moechten",
+    "a1-telc-imperative-du-ihr",
+    "a1-telc-family-and-friends-vocab",
+    "a1-telc-daily-routine-vocab"
   ]
 }
