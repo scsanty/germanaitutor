@@ -60,27 +60,51 @@
   "g-textverweise": [
     "b2-telc-textverweise-dies-letzteres-da-woerter"
   ],
-  "t-karriere-arbeitswelt": [],
+  "t-karriere-arbeitswelt": [
+    "b2-telc-vocab-karriere-bildung"
+  ],
   "t-kommunikation-beruf": [
     "b2-telc-vocab-berufsalltag-verhandlung"
   ],
-  "t-nachhaltigkeit-klima": [],
-  "t-digitalisierung": [],
+  "t-nachhaltigkeit-klima": [
+    "b2-telc-vocab-nachhaltigkeit-mobilitaet"
+  ],
+  "t-digitalisierung": [
+    "b2-telc-vocab-digitalisierung-ki"
+  ],
   "t-medienkompetenz-werbung": [
     "b2-telc-vocab-medien-konsumgesellschaft"
   ],
   "t-konsum-verbraucherrechte": [
     "b2-telc-vocab-reklamation-dienstleistung"
   ],
-  "t-gesellschaft-demografie": [],
-  "t-ehrenamt-zusammenleben": [],
-  "t-migration-integration": [],
-  "t-bildungschancen": [],
-  "t-gesundheit-lebensstil": [],
-  "t-wohnen-stadtentwicklung": [],
-  "t-mobilitaet": [],
-  "t-kultur-kunst": [],
-  "t-politik-beteiligung": [],
+  "t-gesellschaft-demografie": [
+    "b2-telc-vocab-demografie-ehrenamt"
+  ],
+  "t-ehrenamt-zusammenleben": [
+    "b2-telc-vocab-demografie-ehrenamt"
+  ],
+  "t-migration-integration": [
+    "b2-telc-vocab-migration-politik"
+  ],
+  "t-bildungschancen": [
+    "b2-telc-vocab-karriere-bildung"
+  ],
+  "t-gesundheit-lebensstil": [
+    "b2-telc-vocab-gesundheit-lebensstil"
+  ],
+  "t-wohnen-stadtentwicklung": [
+    "b2-telc-vocab-wohnen-kultur"
+  ],
+  "t-mobilitaet": [
+    "b2-telc-vocab-nachhaltigkeit-mobilitaet"
+  ],
+  "t-kultur-kunst": [
+    "b2-telc-vocab-wohnen-kultur"
+  ],
+  "t-politik-beteiligung": [
+    "b2-telc-vocab-migration-politik"
+  ],
   "k-argumentieren-pro-contra": [
     "b2-telc-hoerverstehen-teil1-meinungen",
     "b2-telc-zwar-aber-einerseits-pro-contra"
@@ -157,6 +181,13 @@
     "b2-telc-modalpartikeln-doch-ja-mal-eben",
     "b2-telc-n-deklination-wiederholung",
     "b2-telc-nomen-adjektive-feste-praepositionen",
-    "b2-telc-infinitiv-vergangenheit-passiv"
+    "b2-telc-infinitiv-vergangenheit-passiv",
+    "b2-telc-vocab-karriere-bildung",
+    "b2-telc-vocab-digitalisierung-ki",
+    "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+    "b2-telc-vocab-demografie-ehrenamt",
+    "b2-telc-vocab-migration-politik",
+    "b2-telc-vocab-gesundheit-lebensstil",
+    "b2-telc-vocab-wohnen-kultur"
   ]
 }
