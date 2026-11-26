@@ -109,12 +109,18 @@
     "b2-telc-hoerverstehen-teil1-meinungen",
     "b2-telc-zwar-aber-einerseits-pro-contra"
   ],
-  "k-einwaende-entkraeften": [],
+  "k-einwaende-entkraeften": [
+    "b2-telc-sprechen-einwaende-gespraech-steuern"
+  ],
   "k-praesentation-halten": [
     "b2-telc-sprechen-teil1-praesentation"
   ],
-  "k-gespraech-steuern": [],
-  "k-vermuten-spekulieren": [],
+  "k-gespraech-steuern": [
+    "b2-telc-sprechen-einwaende-gespraech-steuern"
+  ],
+  "k-vermuten-spekulieren": [
+    "b2-telc-sprechen-vermuten-spekulieren"
+  ],
   "k-kompromiss-aushandeln": [
     "b2-telc-sprechen-teil3-problemlosung-planung"
   ],
@@ -127,7 +133,9 @@
   "k-zusammenfassen-berichten": [
     "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen"
   ],
-  "k-kritik-aeussern": [],
+  "k-kritik-aeussern": [
+    "b2-telc-schreiben-kritik-feedback-mail"
+  ],
   "e-lesen-1": [
     "b2-telc-leseverstehen-teil1-global"
   ],
@@ -149,16 +157,20 @@
   "e-hoeren-2": [
     "b2-telc-hoerverstehen-teil2-interview"
   ],
-  "e-hoeren-3": [],
+  "e-hoeren-3": [
+    "b2-telc-hoerverstehen-teil3-kurztexte-zweimal"
+  ],
   "e-schreiben": [
     "b2-telc-schreiben-beschwerdebrief",
-    "b2-telc-schreiben-informationsbitte-anfrage"
+    "b2-telc-schreiben-informationsbitte-anfrage",
+    "b2-telc-schreiben-kritik-feedback-mail"
   ],
   "e-sprechen-1": [
     "b2-telc-sprechen-teil1-praesentation"
   ],
   "e-sprechen-2": [
-    "b2-telc-sprechen-teil2-diskussion"
+    "b2-telc-sprechen-teil2-diskussion",
+    "b2-telc-sprechen-einwaende-gespraech-steuern"
   ],
   "e-sprechen-3": [
     "b2-telc-sprechen-teil3-problemlosung-planung"
@@ -188,6 +200,10 @@
     "b2-telc-vocab-demografie-ehrenamt",
     "b2-telc-vocab-migration-politik",
     "b2-telc-vocab-gesundheit-lebensstil",
-    "b2-telc-vocab-wohnen-kultur"
+    "b2-telc-vocab-wohnen-kultur",
+    "b2-telc-sprechen-einwaende-gespraech-steuern",
+    "b2-telc-sprechen-vermuten-spekulieren",
+    "b2-telc-schreiben-kritik-feedback-mail",
+    "b2-telc-hoerverstehen-teil3-kurztexte-zweimal"
   ]
 }

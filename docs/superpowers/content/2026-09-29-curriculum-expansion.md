@@ -223,3 +223,123 @@ None for telc A2. Concept links across tracks are added in the final task of the
 - All 11 exam parts were already covered by the Teil lessons of modules 3 to 6; they are unchanged. The Lesen Teil 3 lesson says seven adverts (a to g) where the format has eight (a to h); existing lessons were left as they were.
 - Answer positions of the multiple-choice and select gaps in the new lessons are balanced across positions with a deterministic script. Fill-in gaps that rely on an English gloss accept the obviously correct synonyms as variants.
 - Placement: comparison and time prepositions sit in rank 2 and the vocabulary lessons are spread over ranks 1 to 3 by difficulty; their prerequisites would allow lower ranks.
+
+## telc B2
+
+The telc B2 seed now has 44 lessons in 4 milestones; 25 of them are new in this expansion. Every one of the 45 inventory items and all 12 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Complaints and consumer life / Reklamationen und Konsumalltag | 9 | 3 | Consumer and media vocabulary, genitive prepositions for formal writing, a complaint letter, and selective reading and listening. |
+| 2 | Workplace communication / Kommunikation im Beruf | 12 | 7 | Negotiation vocabulary and formal noun-verb phrases, a presentation, joint problem-solving and matching opinions you hear. |
+| 3 | Arguing and contrasting / Argumentieren und Gegenüberstellen | 18 | 13 | Concessive and contrasting links, a controversial discussion, a detailed inquiry, headline matching and a detailed interview. |
+| 4 | Language elements and detailed reading / Sprachbausteine und Detailverstehen | 5 | 2 | The Sprachbausteine grammar and collocation gaps, and detailed reading with three-way choices. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Passive in all tenses and in subordinate clauses with modal verbs | grammar | **`b2-telc-passiv-zeitformen-zustandspassiv`** |
+| Stative passive (sein + Partizip II) | grammar | **`b2-telc-passiv-zeitformen-zustandspassiv`** |
+| Passive alternatives (man, sich lassen, sein + zu, -bar/-lich) | grammar | **`b2-telc-passiversatzformen`** |
+| Konjunktiv I in reported speech (recognition) | grammar | **`b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen`** |
+| Konjunktiv II in the past (hätte/wäre + Partizip II, hätte … machen müssen) | grammar | **`b2-telc-konjunktiv-2-vergangenheit-als-ob`** |
+| Unreal comparisons with als ob and als wenn | grammar | **`b2-telc-konjunktiv-2-vergangenheit-als-ob`** |
+| Participial attributes (Partizip I and II with complements) and resolving them into relative clauses | grammar | **`b2-telc-partizipialattribute-nominalisierung`** |
+| Nominalisation: turning verbs and adjectives into nouns | grammar | **`b2-telc-partizipialattribute-nominalisierung`** |
+| indem, sodass, so … dass, ohne … zu / ohne dass, statt … zu / statt dass | grammar | **`b2-telc-konnektoren-indem-sodass-ohne-statt`** |
+| Contrast and concession (während, wohingegen, zwar … aber, einerseits … andererseits, dennoch, obgleich) | grammar | `b2-telc-konzessive-adversative-verbindungen`<br>**`b2-telc-zwar-aber-einerseits-pro-contra`** |
+| Modal particles (doch, ja, mal, eben, halt, eigentlich, wohl) | grammar | **`b2-telc-modalpartikeln-doch-ja-mal-eben`** |
+| n-declension review (masculine nouns in -e, -ent, -ist, -ant) | grammar | **`b2-telc-n-deklination-wiederholung`** |
+| Subjective modal verbs (muss, dürfte, kann for assumptions; soll, will for claims) | grammar | **`b2-telc-subjektive-modalverben-futur-vermutung`** |
+| Futur I and II for assumptions | grammar | **`b2-telc-subjektive-modalverben-futur-vermutung`** |
+| Relative clauses: dessen/deren and wer … (der) | grammar | **`b2-telc-relativsaetze-dessen-deren-wer`** |
+| Genitive prepositions (aufgrund, infolge, innerhalb, außerhalb, angesichts, bezüglich) | grammar | `b2-telc-praepositionen-genitiv` |
+| Noun-verb combinations in formal writing (zur Verfügung stellen, in Frage kommen, in Kauf nehmen) | grammar | `b2-telc-nomen-verb-verbindungen-beruf` |
+| Nouns and adjectives with fixed prepositions (Interesse an, abhängig von, stolz auf) | grammar | **`b2-telc-nomen-adjektive-feste-praepositionen`** |
+| Infinitive clauses in the past and passive (gesehen zu haben, eingeladen zu werden) | grammar | **`b2-telc-infinitiv-vergangenheit-passiv`** |
+| Text cohesion: reference words (dies, Letzteres, da-compounds pointing back and forward) | grammar | **`b2-telc-textverweise-dies-letzteres-da-woerter`** |
+| Careers and the changing world of work | theme | **`b2-telc-vocab-karriere-bildung`** |
+| Workplace communication, meetings and negotiation | theme | `b2-telc-vocab-berufsalltag-verhandlung` |
+| Sustainability and climate protection | theme | **`b2-telc-vocab-nachhaltigkeit-mobilitaet`** |
+| Digitalisation and artificial intelligence | theme | **`b2-telc-vocab-digitalisierung-ki`** |
+| Media literacy and advertising | theme | `b2-telc-vocab-medien-konsumgesellschaft` |
+| Consumption, customer service and consumer rights | theme | `b2-telc-vocab-reklamation-dienstleistung` |
+| Social change and demographics | theme | **`b2-telc-vocab-demografie-ehrenamt`** |
+| Volunteering, generations and social cohesion | theme | **`b2-telc-vocab-demografie-ehrenamt`** |
+| Migration and integration | theme | **`b2-telc-vocab-migration-politik`** |
+| Education systems and equal opportunities | theme | **`b2-telc-vocab-karriere-bildung`** |
+| Healthy lifestyle, nutrition and stress | theme | **`b2-telc-vocab-gesundheit-lebensstil`** |
+| The housing market and urban development | theme | **`b2-telc-vocab-wohnen-kultur`** |
+| Mobility and transport policy | theme | **`b2-telc-vocab-nachhaltigkeit-mobilitaet`** |
+| Arts and culture | theme | **`b2-telc-vocab-wohnen-kultur`** |
+| Politics and civic participation | theme | **`b2-telc-vocab-migration-politik`** |
+| Weighing pros and cons and arguing a position | communication | `b2-telc-hoerverstehen-teil1-meinungen`<br>**`b2-telc-zwar-aber-einerseits-pro-contra`** |
+| Responding to objections and countering arguments | communication | **`b2-telc-sprechen-einwaende-gespraech-steuern`** |
+| Giving a structured presentation | communication | `b2-telc-sprechen-teil1-praesentation` |
+| Taking the floor, interrupting politely and keeping a conversation on track | communication | **`b2-telc-sprechen-einwaende-gespraech-steuern`** |
+| Making assumptions and speculating | communication | **`b2-telc-sprechen-vermuten-spekulieren`** |
+| Negotiating and reaching a compromise | communication | `b2-telc-sprechen-teil3-problemlosung-planung` |
+| Making formal enquiries and requests in writing | communication | `b2-telc-schreiben-informationsbitte-anfrage` |
+| Making a formal complaint and stating demands | communication | `b2-telc-schreiben-beschwerdebrief` |
+| Summarising and reporting what others said | communication | **`b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen`** |
+| Giving and responding to criticism tactfully | communication | **`b2-telc-schreiben-kritik-feedback-mail`** |
+| Reading Part 1 | exam | `b2-telc-leseverstehen-teil1-global` |
+| Reading Part 2 | exam | `b2-telc-leseverstehen-teil2-detail` |
+| Reading Part 3 | exam | `b2-telc-leseverstehen-teil3-selektiv` |
+| Language elements Part 1 | exam | `b2-telc-sprachbausteine-1-grammatik` |
+| Language elements Part 2 | exam | `b2-telc-sprachbausteine-2-wortschatz` |
+| Listening Part 1 | exam | `b2-telc-hoerverstehen-teil3-ansagen-nachrichten` |
+| Listening Part 2 | exam | `b2-telc-hoerverstehen-teil2-interview` |
+| Listening Part 3 | exam | **`b2-telc-hoerverstehen-teil3-kurztexte-zweimal`** |
+| Writing | exam | `b2-telc-schreiben-beschwerdebrief`<br>`b2-telc-schreiben-informationsbitte-anfrage`<br>**`b2-telc-schreiben-kritik-feedback-mail`** |
+| Speaking Part 1 | exam | `b2-telc-sprechen-teil1-praesentation` |
+| Speaking Part 2 | exam | `b2-telc-sprechen-teil2-diskussion`<br>**`b2-telc-sprechen-einwaende-gespraech-steuern`** |
+| Speaking Part 3 | exam | `b2-telc-sprechen-teil3-problemlosung-planung` |
+| Sprachbausteine-style gap-fill practice | exam | `b2-telc-sprachbausteine-1-grammatik`<br>`b2-telc-sprachbausteine-2-wortschatz` |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `b2-telc-passiv-zeitformen-zustandspassiv` | Passive in All Tenses, with Modal Verbs, and the Stative Passive / Passiv in allen Zeitformen, mit Modalverben, und das Zustandspassiv | 1. Complaints and consumer life | grammar | 8 | The process passive (Vorgangspassiv) is formed with werden and the Partizip II, and it puts the action in focus. |
+| `b2-telc-passiversatzformen` | Passive Alternatives: man, sich lassen, sein + zu and -bar/-lich / Passiversatzformen: man, sich lassen, sein + zu und -bar/-lich | 2. Workplace communication | grammar | 6 | German often avoids the passive and uses a more natural form with the same meaning. |
+| `b2-telc-konnektoren-indem-sodass-ohne-statt` | Connectors of Means and Result: indem, sodass, ohne … zu, statt … zu / Konnektoren für Mittel und Folge: indem, sodass, ohne … zu, statt … zu | 2. Workplace communication | grammar | 8 | Indem answers the question "How?" and names the means: Sie spart Energie, indem sie das Licht ausschaltet. |
+| `b2-telc-zwar-aber-einerseits-pro-contra` | Zwar … aber and Einerseits … andererseits: Weighing Pros and Cons / Zwar … aber und einerseits … andererseits: Pro und Contra abwägen | 3. Arguing and contrasting | grammar | 8 | Zwar … aber admits one point and then gives the more important one: Das Hotel ist zwar teuer, aber es liegt direkt am Strand. |
+| `b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen` | Reported Speech with Konjunktiv I and Summarising What Others Said / Indirekte Rede mit Konjunktiv I und Wiedergabe fremder Aussagen | 3. Arguing and contrasting | grammar | 8 | Konjunktiv I marks reported speech (indirekte Rede). |
+| `b2-telc-konjunktiv-2-vergangenheit-als-ob` | Konjunktiv II in the Past and Unreal Comparisons with als ob / Konjunktiv II der Vergangenheit und irreale Vergleiche mit als ob | 3. Arguing and contrasting | grammar | 8 | Konjunktiv II in the past talks about something that did not happen. |
+| `b2-telc-subjektive-modalverben-futur-vermutung` | Assumptions and Claims: Subjective Modal Verbs and Futur I/II / Vermutungen und Behauptungen: Subjektive Modalverben und Futur I/II | 2. Workplace communication | grammar | 8 | Modal verbs have a subjective meaning when you give your opinion about how certain something is. |
+| `b2-telc-partizipialattribute-nominalisierung` | Participial Attributes and Nominalisation: Compact Written Style / Partizipialattribute und Nominalisierung: Der kompakte Schriftstil | 4. Language elements and detailed reading | grammar | 8 | A participle can stand before a noun like an adjective and carry the same endings. |
+| `b2-telc-relativsaetze-dessen-deren-wer` | Relative Clauses with dessen/deren and wer … der / Relativsätze mit dessen/deren und wer … der | 2. Workplace communication | grammar | 8 | Dessen and deren show possession in a relative clause ("whose"). |
+| `b2-telc-textverweise-dies-letzteres-da-woerter` | Text Cohesion: dies, Letzteres and da-Words as Reference Words / Textkohärenz: dies, Letzteres und da-Wörter als Verweiswörter | 4. Language elements and detailed reading | grammar | 8 | Reference words connect sentences and avoid repetition. |
+| `b2-telc-modalpartikeln-doch-ja-mal-eben` | Modal Particles: doch, ja, mal, eben, halt, eigentlich, wohl / Modalpartikeln: doch, ja, mal, eben, halt, eigentlich, wohl | 2. Workplace communication | grammar | 8 | Modal particles are small words that show the speaker's attitude. |
+| `b2-telc-n-deklination-wiederholung` | n-Declension Review: Kunde, Student, Journalist, Praktikant / n-Deklination: Wiederholung mit Kunde, Student, Journalist und Praktikant | 1. Complaints and consumer life | grammar | 8 | A group of masculine nouns takes the ending -(e)n in every case except the nominative singular. |
+| `b2-telc-nomen-adjektive-feste-praepositionen` | Nouns and Adjectives with Fixed Prepositions / Nomen und Adjektive mit festen Präpositionen | 1. Complaints and consumer life | grammar | 8 | Many nouns and adjectives are always used with one fixed preposition, and the preposition decides the case. |
+| `b2-telc-infinitiv-vergangenheit-passiv` | Infinitive Clauses in the Past and in the Passive / Infinitivsätze in der Vergangenheit und im Passiv | 3. Arguing and contrasting | grammar | 8 | An infinitive clause with zu can express an earlier action. |
+| `b2-telc-vocab-karriere-bildung` | Vocabulary: Careers, Further Training and Educational Opportunities / Wortschatz: Karriere, Weiterbildung und Bildungschancen | 2. Workplace communication | vocabulary | 8 | Careers and the changing world of work: die Berufserfahrung (work experience), die Weiterbildung (further training), die Beförderung (promotion), der Quereinsteiger (career changer), der Fachkräftemangel (shortage of skilled workers), befristet (fixed-term), kündigen (to resign or to dismiss). |
+| `b2-telc-vocab-digitalisierung-ki` | Vocabulary: Digitalisation and Artificial Intelligence / Wortschatz: Digitalisierung und künstliche Intelligenz | 3. Arguing and contrasting | vocabulary | 8 | Key terms: die künstliche Intelligenz or KI (artificial intelligence), der Algorithmus (algorithm), der Datenschutz (data protection), der Hackerangriff (hacker attack), die Überwachung (surveillance), die Plattform (platform), vernetzt (connected), automatisieren (to automate). |
+| `b2-telc-vocab-nachhaltigkeit-mobilitaet` | Vocabulary: Climate Protection and Mobility / Wortschatz: Klimaschutz und Mobilität | 3. Arguing and contrasting | vocabulary | 8 | Sustainability and climate: der Klimawandel (climate change), die Treibhausgase (greenhouse gases), der CO₂-Ausstoß (CO₂ emissions), erneuerbare Energien (renewable energy), die Nachhaltigkeit (sustainability), der Ressourcenverbrauch (use of resources). |
+| `b2-telc-vocab-demografie-ehrenamt` | Vocabulary: Demographic Change, Volunteering and Social Cohesion / Wortschatz: Demografischer Wandel, Ehrenamt und Zusammenhalt | 3. Arguing and contrasting | vocabulary | 8 | Social change and demographics: der demografische Wandel (demographic change), die Geburtenrate (birth rate), die Lebenserwartung (life expectancy), die Überalterung (ageing of society), die Rente (pension), der Pflegenotstand (shortage of care workers). |
+| `b2-telc-vocab-migration-politik` | Vocabulary: Migration, Integration and Civic Participation / Wortschatz: Migration, Integration und Bürgerbeteiligung | 3. Arguing and contrasting | vocabulary | 8 | Migration and integration: die Einwanderung (immigration), der Migrationshintergrund (migration background), die Integration (integration), der Integrationskurs (integration course), die Aufenthaltserlaubnis (residence permit), die Staatsbürgerschaft (citizenship), das Vorurteil (prejudice). |
+| `b2-telc-vocab-gesundheit-lebensstil` | Vocabulary: Healthy Lifestyle, Nutrition and Stress / Wortschatz: Gesunde Lebensweise, Ernährung und Stress | 3. Arguing and contrasting | vocabulary | 8 | Key terms: die ausgewogene Ernährung (balanced diet), der Bewegungsmangel (lack of exercise), der Stress (stress), die Entspannung (relaxation), die Vorsorge (preventive care), übergewichtig (overweight), die Krankenkasse (health insurer), der Ausgleich (balance, compensation). |
+| `b2-telc-vocab-wohnen-kultur` | Vocabulary: Housing, Urban Development and the Arts / Wortschatz: Wohnen, Stadtentwicklung und Kultur | 3. Arguing and contrasting | vocabulary | 8 | Housing and urban development: der Wohnungsmarkt (housing market), die Miete (rent), die Nebenkosten (additional costs), bezahlbar (affordable), die Sanierung (renovation), die Stadtplanung (urban planning), die Gentrifizierung (gentrification, when poorer residents are pushed out), das Ballungsgebiet (urban area). |
+| `b2-telc-sprechen-einwaende-gespraech-steuern` | Answering Objections and Steering a Discussion (Sprechen Teil 2) / Auf Einwände reagieren und ein Gespräch steuern (Sprechen Teil 2) | 3. Arguing and contrasting | speaking | 8 | In the telc discussion (Sprechen Teil 2) your partner will object to your position. |
+| `b2-telc-sprechen-vermuten-spekulieren` | Making Assumptions and Speculating in a Discussion / Vermutungen äußern und spekulieren im Gespräch | 3. Arguing and contrasting | speaking | 7 | In discussions you often have to talk about reasons and consequences that nobody knows for sure. |
+| `b2-telc-schreiben-kritik-feedback-mail` | Giving Criticism Tactfully: A Semi-Formal Feedback E-Mail / Taktvoll Kritik üben: Eine halbformelle Feedback-E-Mail | 3. Arguing and contrasting | writing | 6 | In the telc B2 writing part you write an e-mail of 150 to 200 words and deal with four guiding points. |
+| `b2-telc-hoerverstehen-teil3-kurztexte-zweimal` | telc Hörverstehen Teil 3: Five Short Texts Heard Twice (True/False) / telc Hörverstehen Teil 3: Fünf kurze Texte, zweimal gehört (richtig/falsch) | 2. Workplace communication | listening | 5 | In Hörverstehen Teil 3 you hear five short texts, for example announcements, news items, voicemail messages and tips. |
+
+### 3. Concept links added
+
+None for telc B2. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- The existing lessons were credited only where their explanation teaches the item (and every part its label names) and at least 2 exercises practise it. Items whose label names a part the old lesson does not teach (zwar … aber and einerseits … andererseits) have a new lesson alongside the existing one.
+- Pairs: some new lessons cover two inventory items, each with its own explanation section and at least 4 practices of its own (passive + stative passive, Partizipialattribute + nominalisation, Konjunktiv II past + als ob, subjective modal verbs + Futur for assumptions, zwar … aber + pros and cons, Konjunktiv I + summarising, objections + steering a conversation, and five vocabulary pairs).
+- The two Sprachbausteine lessons (`b2-telc-sprachbausteine-1-grammatik`, `-2-wortschatz`) use multiple choice and fill_blank, not cloze. By preflight ruling N3 (provisional default) they count for the gap-fill practice item and both Sprachbausteine parts; no new cloze lesson was written.
+- `b2-telc-hoerverstehen-teil1-meinungen` (matching opinions) fits no part in the exam format file (Teil 1 and Teil 3 are both five short texts with richtig/falsch); it is credited for weighing pros and cons only. The old interview lesson says the interview is played once, while the format gives two replays; existing lessons were left as they were. `b2-telc-hoerverstehen-teil3-kurztexte-zweimal` covers Hören Teil 3 (five short texts, each twice).
+- The Schreiben part counts the two formal-letter lessons and the new semi-formal feedback e-mail, so the semi-formal register of the real task is taught. The Sprechen Teil 2 lesson input is a quotation in the old lesson, a newspaper article in the format file; the new objections and steering lesson practises the discussion skills either way.
+- Answer positions of the multiple-choice questions in the new lessons are balanced across all four positions, and the true/false answers in the new listening lesson split five and five.
+- Placement: grammar and vocabulary lessons sit in ranks 1 to 4 by difficulty; the new speaking, writing and listening lessons sit in ranks 2 and 3 after the lessons they build on.

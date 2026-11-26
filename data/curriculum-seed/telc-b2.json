@@ -1,5 +1,5 @@
 {
-  "seedVersion": "14",
+  "seedVersion": "15",
   "formatVersion": 3,
   "track": "telc",
   "level": "B2",
@@ -874,6 +874,98 @@
         "Die Sanierung des Altbaus verteuert die Miete.",
         "Die Uraufführung des Stücks begeisterte das Publikum.",
         "Die Stadt erhöht die Kulturförderung für kleine Theater."
+      ]
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "speaking",
+      "title": "Answering Objections and Steering a Discussion (Sprechen Teil 2)",
+      "explanation": "In the telc discussion (Sprechen Teil 2) your partner will object to your position. Do not simply say that he or she is wrong. First acknowledge the objection, then counter it with a fact, an example or a second view: Das ist ein berechtigter Einwand, aber … / Das mag stimmen, trotzdem … / Dagegen lässt sich einwenden, dass … / Studien zeigen jedoch, dass …\nYou also show that you can steer the conversation. Take the floor politely: Darf ich kurz etwas dazu sagen? Interrupt with respect: Entschuldigung, wenn ich kurz unterbrechen darf, … Bring the talk back to the topic: Wir sind etwas vom Thema abgekommen. Kommen wir noch einmal auf … zurück. Then hand the floor over: Wie siehst du das?",
+      "examples": [
+        "Das ist ein berechtigter Einwand, aber Studien zeigen etwas anderes.",
+        "Das mag stimmen, trotzdem überzeugt mich das Argument nicht.",
+        "Darf ich kurz etwas dazu sagen?",
+        "Kommen wir noch einmal auf die Kosten zurück."
+      ],
+      "titleDe": "Auf Einwände reagieren und ein Gespräch steuern (Sprechen Teil 2)",
+      "explanationDe": "In der telc-Diskussion (Sprechen Teil 2) widerspricht Ihr Partner Ihrer Position. Sagen Sie nicht einfach, dass er oder sie falsch liegt. Erkennen Sie zuerst den Einwand an, und entkräften Sie ihn dann mit einer Tatsache, einem Beispiel oder einer zweiten Sicht: Das ist ein berechtigter Einwand, aber … / Das mag stimmen, trotzdem … / Dagegen lässt sich einwenden, dass … / Studien zeigen jedoch, dass …\nSie zeigen auch, dass Sie das Gespräch steuern können. Ergreifen Sie höflich das Wort: Darf ich kurz etwas dazu sagen? Unterbrechen Sie respektvoll: Entschuldigung, wenn ich kurz unterbrechen darf, … Führen Sie das Gespräch zum Thema zurück: Wir sind etwas vom Thema abgekommen. Kommen wir noch einmal auf … zurück. Geben Sie dann das Wort weiter: Wie siehst du das?",
+      "examplesDe": [
+        "Das ist ein berechtigter Einwand, aber Studien zeigen etwas anderes.",
+        "Das mag stimmen, trotzdem überzeugt mich das Argument nicht.",
+        "Darf ich kurz etwas dazu sagen?",
+        "Kommen wir noch einmal auf die Kosten zurück."
+      ]
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "speaking",
+      "title": "Making Assumptions and Speculating in a Discussion",
+      "explanation": "In discussions you often have to talk about reasons and consequences that nobody knows for sure. Show how certain you are. Weak certainty: Vielleicht liegt es am Preis. Möglicherweise … Es könnte sein, dass … Medium: Ich vermute, dass … Ich nehme an, dass … Das dürfte … sein. Strong: Es liegt sicher / bestimmt daran, dass …\nUse Konjunktiv II to speculate about unreal or future situations: Wenn die Stadt mehr Geld hätte, könnte sie mehr Radwege bauen. Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren. Es sieht so aus, als ob … introduces an assumption based on what you can see.",
+      "examples": [
+        "Ich vermute, dass die Firma bald neue Mitarbeiter sucht.",
+        "Es könnte sein, dass der Zug Verspätung hat.",
+        "Wenn die Stadt mehr Geld hätte, könnte sie mehr Radwege bauen.",
+        "Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren."
+      ],
+      "titleDe": "Vermutungen äußern und spekulieren im Gespräch",
+      "explanationDe": "In Diskussionen müssen Sie oft über Gründe und Folgen sprechen, die niemand sicher kennt. Zeigen Sie, wie sicher Sie sind. Wenig sicher: Vielleicht liegt es am Preis. Möglicherweise … Es könnte sein, dass … Mittel: Ich vermute, dass … Ich nehme an, dass … Das dürfte … sein. Sehr sicher: Es liegt sicher / bestimmt daran, dass …\nMit dem Konjunktiv II spekulieren Sie über irreale oder zukünftige Situationen: Wenn die Stadt mehr Geld hätte, könnte sie mehr Radwege bauen. Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren. Es sieht so aus, als ob … leitet eine Vermutung ein, die auf etwas Sichtbarem beruht.",
+      "examplesDe": [
+        "Ich vermute, dass die Firma bald neue Mitarbeiter sucht.",
+        "Es könnte sein, dass der Zug Verspätung hat.",
+        "Wenn die Stadt mehr Geld hätte, könnte sie mehr Radwege bauen.",
+        "Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren."
+      ]
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "writing",
+      "title": "Giving Criticism Tactfully: A Semi-Formal Feedback E-Mail",
+      "explanation": "In the telc B2 writing part you write an e-mail of 150 to 200 words and deal with four guiding points. A common task is a semi-formal e-mail with feedback, where you must criticise something without offending the reader. Open with something positive: Vielen Dank für das interessante Seminar. Describe the problem as your own observation: Mir ist aufgefallen, dass die Pausen etwas kurz waren. Soften it with leider, etwas, vielleicht or Konjunktiv II: Es wäre schön, wenn die Unterlagen früher verschickt würden. Then suggest an improvement and close in a friendly way.\nWhen you receive criticism, thank the person, stay factual and promise action: Danke für Ihr Feedback. Das tut mir leid. Ich werde mich darum kümmern.",
+      "examples": [
+        "Mir ist aufgefallen, dass die Pausen etwas kurz waren.",
+        "Leider kamen die Unterlagen erst am zweiten Tag.",
+        "Es wäre schön, wenn das Programm früher beginnen würde.",
+        "Danke für Ihr Feedback. Ich werde mich darum kümmern."
+      ],
+      "titleDe": "Taktvoll Kritik üben: Eine halbformelle Feedback-E-Mail",
+      "explanationDe": "Im Schreibteil der telc-B2-Prüfung schreiben Sie eine E-Mail mit 150 bis 200 Wörtern und behandeln vier Leitpunkte. Eine häufige Aufgabe ist eine halbformelle E-Mail mit einer Rückmeldung, in der Sie etwas kritisieren, ohne den Leser zu verletzen. Beginnen Sie mit etwas Positivem: Vielen Dank für das interessante Seminar. Beschreiben Sie das Problem als Ihre eigene Beobachtung: Mir ist aufgefallen, dass die Pausen etwas kurz waren. Machen Sie es mit leider, etwas, vielleicht oder dem Konjunktiv II weicher: Es wäre schön, wenn die Unterlagen früher verschickt würden. Machen Sie dann einen Verbesserungsvorschlag und schließen Sie freundlich.\nWenn Sie selbst Kritik bekommen, bedanken Sie sich, bleiben Sie sachlich und versprechen Sie etwas: Danke für Ihr Feedback. Das tut mir leid. Ich werde mich darum kümmern.",
+      "examplesDe": [
+        "Mir ist aufgefallen, dass die Pausen etwas kurz waren.",
+        "Leider kamen die Unterlagen erst am zweiten Tag.",
+        "Es wäre schön, wenn das Programm früher beginnen würde.",
+        "Danke für Ihr Feedback. Ich werde mich darum kümmern."
+      ]
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "listening",
+      "title": "telc Hörverstehen Teil 3: Five Short Texts Heard Twice (True/False)",
+      "explanation": "In Hörverstehen Teil 3 you hear five short texts, for example announcements, news items, voicemail messages and tips. You hear each text twice. For every text there is one statement, and you decide whether it is richtig or falsch.\nRead the statements in the preparation time and mark the key words. Use the first listening to understand the main message and the second listening to check the detail in the statement. Watch out for traps: numbers and times, words such as nur, alle, erst and statt, and statements that use different words from the text. If the text says something different, or does not say it, the statement is falsch.",
+      "examples": [
+        "Die Ausstellung ist während des Umbaus im Rathaus zu sehen.",
+        "Der Handwerker kommt erst am Donnerstag statt am Dienstag.",
+        "Karten gibt es nur an der Abendkasse.",
+        "Der Raum bleibt derselbe."
+      ],
+      "titleDe": "telc Hörverstehen Teil 3: Fünf kurze Texte, zweimal gehört (richtig/falsch)",
+      "explanationDe": "In Hörverstehen Teil 3 hören Sie fünf kurze Texte, zum Beispiel Ansagen, Nachrichten, Nachrichten auf dem Anrufbeantworter und Tipps. Sie hören jeden Text zweimal. Zu jedem Text gibt es eine Aussage, und Sie entscheiden, ob sie richtig oder falsch ist.\nLesen Sie die Aussagen in der Vorbereitungszeit und markieren Sie die Schlüsselwörter. Beim ersten Hören verstehen Sie die Hauptaussage, beim zweiten Hören prüfen Sie das Detail in der Aussage. Achten Sie auf Fallen: Zahlen und Uhrzeiten, Wörter wie nur, alle, erst und statt, und Aussagen mit anderen Wörtern als im Text. Wenn im Text etwas anderes steht oder nichts davon steht, ist die Aussage falsch.",
+      "examplesDe": [
+        "Die Ausstellung ist während des Umbaus im Rathaus zu sehen.",
+        "Der Handwerker kommt erst am Donnerstag statt am Dienstag.",
+        "Karten gibt es nur an der Abendkasse.",
+        "Der Raum bleibt derselbe."
       ]
     }
   ],
@@ -4033,6 +4125,470 @@
         "front": "die Ausstellung",
         "back": "exhibition (Kunstwerke werden gezeigt)"
       }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex0",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr Partner sagt: „Ein Tempolimit schadet der Wirtschaft.“ Welche Antwort entkräftet den Einwand höflich?",
+        "options": [
+          "Das ist völliger Unsinn.",
+          "Darüber möchte ich nicht sprechen.",
+          "Das mag sein, aber Studien zeigen, dass ein Tempolimit kaum Zeit kostet und Unfälle verringert.",
+          "Ja, genau, und ich sage nichts mehr."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex1",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das ist ein ___ Einwand, aber man muss auch die Kosten bedenken. (justified)",
+        "correctAnswer": "berechtigter"
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex2",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Wendung eignet sich, um das Wort zu ergreifen?",
+        "options": [
+          "Darf ich kurz etwas dazu sagen?",
+          "Halt den Mund, jetzt rede ich.",
+          "Ich sage jetzt einfach, was ich will.",
+          "Hören Sie bitte auf zu reden."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex3",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir sind etwas vom Thema abgekommen. ___ wir noch einmal auf die Kosten zurück. (Let's get back to)",
+        "correctAnswer": "Kommen"
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex4",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten Ihren Partner höflich unterbrechen. Was sagen Sie?",
+        "options": [
+          "Sei still, du redest zu lang.",
+          "Das interessiert doch niemanden.",
+          "Du hast keine Ahnung.",
+          "Entschuldigung, wenn ich kurz unterbrechen darf: Das stimmt so nicht ganz."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex5",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das mag ___ , trotzdem überzeugt mich das Argument nicht. (to be correct)",
+        "correctAnswer": "stimmen",
+        "acceptableVariants": [
+          "sein"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex6",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Your partner raises an objection. Acknowledge it and counter it with facts or an example.",
+          "de": "Ihr Partner nennt einen Einwand. Erkennen Sie ihn an und entkräften Sie ihn mit Tatsachen oder einem Beispiel."
+        },
+        "prompt": "Thema: „Sollten Smartphones im Unterricht verboten werden?“ Sie sind dafür. Ihr Partner sagt: „Ohne Smartphone können Schüler nicht modern lernen.“ Reagieren Sie auf diesen Einwand.",
+        "modelAnswer": "Das ist ein berechtigter Einwand, denn digitale Medien gehören heute zum Lernen. Allerdings muss nicht jeder Schüler dafür sein eigenes Smartphone im Unterricht benutzen. Die Schule könnte Tablets bereitstellen, die nur für den Unterricht freigeschaltet sind. Studien zeigen außerdem, dass Schüler weniger abgelenkt sind, wenn private Handys ausgeschaltet bleiben. Deshalb halte ich ein Verbot im Unterricht trotzdem für sinnvoll. Wie siehst du das?",
+        "minSeconds": 45
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex7",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Take the floor politely, bring the discussion back to the topic and hand the floor over.",
+          "de": "Ergreifen Sie höflich das Wort, führen Sie die Diskussion zum Thema zurück und geben Sie das Wort weiter."
+        },
+        "prompt": "Sie diskutieren mit Ihrem Partner über Homeoffice. Ihr Partner spricht schon lange über die Kosten für Büromöbel. Unterbrechen Sie höflich, führen Sie das Gespräch zurück zur Frage, ob man zu Hause produktiver arbeitet, und geben Sie das Wort zurück.",
+        "modelAnswer": "Entschuldige, wenn ich dich kurz unterbrechen darf. Die Kosten für die Möbel sind sicher wichtig, aber wir sind etwas vom eigentlichen Thema abgekommen. Kommen wir noch einmal auf die Frage zurück, ob man zu Hause produktiver arbeitet. Ich finde, dass viele Menschen dort konzentrierter sind, weil sie weniger gestört werden. Wie siehst du das?",
+        "minSeconds": 40
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex0",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Wendung drückt die größte Unsicherheit aus?",
+        "options": [
+          "Es liegt sicher am Preis.",
+          "Vielleicht liegt es am Preis.",
+          "Es liegt bestimmt am Preis.",
+          "Es liegt ganz klar am Preis."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex1",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ an, dass die Firma bald neue Mitarbeiter sucht. (to assume)",
+        "correctAnswer": "nehme"
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex2",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist eine Spekulation über die Zukunft?",
+        "options": [
+          "Heute fahren viele Autos elektrisch.",
+          "Gestern habe ich ein Elektroauto gesehen.",
+          "Elektroautos sind oft teurer.",
+          "Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex3",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Es könnte ___ , dass der Zug Verspätung hat. (to be)",
+        "correctAnswer": "sein"
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex4",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wenn die Stadt mehr Geld hätte, ___ sie mehr Radwege bauen.",
+        "options": [
+          "kann",
+          "konnte",
+          "könnte",
+          "können"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex5",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Give at least three assumptions and show how sure you are of each.",
+          "de": "Nennen Sie mindestens drei Vermutungen und zeigen Sie, wie sicher Sie jeweils sind."
+        },
+        "prompt": "Ein bekanntes Café in Ihrer Stadt hat plötzlich geschlossen. Ihr Partner fragt: „Warum, glauben Sie, ist das passiert?“ Äußern Sie mindestens drei Vermutungen.",
+        "modelAnswer": "Ich vermute, dass die Miete zu hoch war, denn in der Innenstadt sind die Preise in den letzten Jahren stark gestiegen. Es könnte auch sein, dass es zu wenige Gäste gab, weil in der Nähe zwei neue Cafés eröffnet haben. Möglicherweise hat der Besitzer aber auch einfach keine Lust mehr gehabt oder ist in den Ruhestand gegangen. Am wahrscheinlichsten finde ich die erste Erklärung. Was meinst du?",
+        "minSeconds": 40
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex6",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Speculate about the future and use Konjunktiv II for unreal situations.",
+          "de": "Spekulieren Sie über die Zukunft und verwenden Sie den Konjunktiv II für irreale Situationen."
+        },
+        "prompt": "Spekulieren Sie: Wie könnte sich die Arbeitswelt in zwanzig Jahren verändern? Sprechen Sie über mögliche Entwicklungen und sagen Sie, was passieren würde, wenn die Technik noch weiter fortschreitet.",
+        "modelAnswer": "Ich könnte mir vorstellen, dass viele Menschen in zwanzig Jahren hauptsächlich von zu Hause arbeiten. Künstliche Intelligenz wird wahrscheinlich viele Routineaufgaben übernehmen. Wenn die Technik noch weiter fortschreiten würde, könnten sogar ganze Berufe verschwinden. Andererseits würden vermutlich auch neue Berufe entstehen, die wir heute noch nicht kennen. Es sieht so aus, als ob lebenslanges Lernen dann noch wichtiger wäre.",
+        "minSeconds": 40
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex0",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Formulierung übt Kritik taktvoll?",
+        "options": [
+          "Ihre Organisation war schlecht.",
+          "Das ist ja wohl ein Witz.",
+          "Sie haben alles falsch gemacht.",
+          "Mir ist aufgefallen, dass die Pausen etwas kurz waren. Es wäre schön, wenn man sie verlängern könnte."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex1",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Veranstaltung war insgesamt gelungen. ___ waren die Pausen etwas kurz. (unfortunately)",
+        "correctAnswer": "Leider",
+        "acceptableVariants": [
+          "Allerdings"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex2",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr Kollege kritisiert Ihren Bericht. Welche Antwort reagiert sachlich?",
+        "options": [
+          "Das ist nicht mein Fehler.",
+          "Danke für Ihr Feedback. Ich werde die Zahlen noch einmal prüfen.",
+          "Sie verstehen den Bericht nicht.",
+          "Dazu sage ich nichts."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex3",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Es ___ schön, wenn das Programm früher beginnen würde. (sein, Konjunktiv II)",
+        "correctAnswer": "wäre"
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex4",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "Formulieren Sie einen Satz, der die lange Wartezeit am Eingang höflich kritisiert.",
+        "modelAnswer": "Mir ist aufgefallen, dass die Wartezeit am Eingang recht lang war; vielleicht ließe sich das mit einem zweiten Schalter verbessern."
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex5",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "letter",
+      "content": {
+        "instruction": {
+          "en": "Write a semi-formal feedback e-mail of about 170 words. Deal with all four points and criticise tactfully.",
+          "de": "Schreiben Sie eine halbformelle Feedback-E-Mail (ca. 170 Wörter). Behandeln Sie alle vier Punkte und üben Sie taktvoll Kritik."
+        },
+        "tasks": [
+          {
+            "situation": "Sie haben letzte Woche an einem zweitägigen Seminar zum Thema „Zeitmanagement“ der Weiterbildungsakademie Nordlicht teilgenommen. Der Inhalt war gut. Die Räume waren aber zu klein, die Pausen zu kurz, und die Unterlagen kamen erst am zweiten Tag. Schreiben Sie eine E-Mail an die Seminarleiterin, Frau Weber.",
+            "leitpunkte": [
+              "Dank und positiver Gesamteindruck",
+              "Kritik an den Räumen und den Pausen",
+              "Kritik an den Unterlagen",
+              "Ihr Verbesserungsvorschlag"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 150,
+              "max": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex0",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie oft hören Sie in telc B2 Hörverstehen Teil 3 jeden Text?",
+        "options": [
+          "einmal",
+          "dreimal",
+          "zweimal",
+          "nur den ersten Text zweimal"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex1",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Aussage lautet: „Alle Kunden bekommen einen Gutschein.“ Im Text heißt es: „Kunden mit einem Einkauf ab fünfzig Euro bekommen einen Gutschein.“ Was ist richtig?",
+        "options": [
+          "Falsch, denn nur ein Teil der Kunden bekommt einen Gutschein.",
+          "Richtig, denn Kunden bekommen einen Gutschein.",
+          "Richtig, weil fünfzig Euro viel Geld ist.",
+          "Nicht entscheidbar, weil kein Preis genannt wird."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex2",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "Wie gehen Sie beim ersten und beim zweiten Hören vor?",
+        "modelAnswer": "Beim ersten Hören konzentriere ich mich auf die Hauptaussage, beim zweiten Hören prüfe ich Zahlen, Zeiten und Einschränkungen wie nur oder erst in der Aussage."
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex3",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear five short texts, each twice. Decide whether the statements are true or false.",
+          "de": "Sie hören fünf kurze Texte, jeden zweimal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind."
+        },
+        "transcript": "[Ansage f] Text 1.\n[Moderator m] Das Stadtmuseum bleibt wegen Umbauarbeiten bis Ende März geschlossen. Die Dauerausstellung kann in dieser Zeit im Rathaus besichtigt werden. Der Eintritt dort ist frei.\n[Ansage f] Text 2.\n[Moderatorin f] Autofahrer müssen am Samstag mit Behinderungen rechnen. Wegen des Stadtlaufs sind die Straßen im Zentrum von acht bis vierzehn Uhr gesperrt. Busse und Bahnen fahren normal.\n[Ansage f] Text 3.\n[Frau Brandt f] Hallo Herr Keller, hier ist Brandt von der Bürogemeinschaft. Der Handwerker kommt leider erst am Donnerstag statt am Dienstag, um die Heizung zu reparieren. Bitte rufen Sie mich zurück, falls Ihnen der Termin nicht passt.\n[Ansage f] Text 4.\n[Moderator m] Ein Tipp für Pendler: Die Bahn bietet ab nächstem Monat ein günstigeres Monatsticket an. Wer es online kauft, spart rund zehn Prozent.\n[Ansage f] Text 5.\n[Moderatorin f] Die Stadtbibliothek verlängert ihre Öffnungszeiten. Ab Montag ist sie auch abends bis zwanzig Uhr geöffnet, am Wochenende aber weiterhin nur bis sechzehn Uhr.",
+        "questions": [
+          {
+            "question": "Die Ausstellung des Stadtmuseums ist in dieser Zeit im Rathaus zu sehen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Dauerausstellung kann in dieser Zeit im Rathaus besichtigt werden"
+          },
+          {
+            "question": "Während des Stadtlaufs fahren keine Busse und Bahnen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Busse und Bahnen fahren normal"
+          },
+          {
+            "question": "Der Handwerker kommt früher als geplant.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "erst am Donnerstag statt am Dienstag"
+          },
+          {
+            "question": "Das neue Monatsticket ist beim Online-Kauf billiger.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Wer es online kauft, spart rund zehn Prozent"
+          },
+          {
+            "question": "Am Wochenende ist die Bibliothek bis zwanzig Uhr geöffnet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "am Wochenende aber weiterhin nur bis sechzehn Uhr"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex4",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear five more short texts, each twice. Decide whether the statements are true or false.",
+          "de": "Sie hören fünf weitere kurze Texte, jeden zweimal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind."
+        },
+        "transcript": "[Ansage f] Text 1.\n[Moderator m] Der Wetterdienst warnt vor starkem Wind in Norddeutschland. Am Nachmittag sind Böen bis zu hundert Kilometer pro Stunde möglich. Der Fährverkehr zu den Inseln wird deshalb eingestellt.\n[Ansage f] Text 2.\n[Herr Albrecht m] Guten Tag, hier spricht Albrecht vom Reisebüro Sonnenschein. Ihre gebuchte Reise nach Lissabon findet statt, aber der Abflug verschiebt sich um zwei Stunden.\n[Ansage f] Text 3.\n[Moderatorin f] Das Stadttheater zeigt am Freitag erstmals ein Stück in leichter Sprache. Karten gibt es nur an der Abendkasse; eine Reservierung ist nicht möglich.\n[Ansage f] Text 4.\n[Moderator m] Im Landkreis Mühlbach bekommen alle Haushalte bis Ende des Jahres einen Anschluss ans schnelle Internet. Die Kosten übernimmt zum größten Teil das Land.\n[Ansage f] Text 5.\n[Frau Seidel f] Liebe Kolleginnen und Kollegen, die Betriebsversammlung beginnt nicht wie geplant um neun, sondern erst um zehn Uhr. Der Raum bleibt derselbe.",
+        "questions": [
+          {
+            "question": "Wegen des Windes fahren die Fähren zu den Inseln nicht.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Der Fährverkehr zu den Inseln wird deshalb eingestellt"
+          },
+          {
+            "question": "Die gebuchte Reise nach Lissabon wurde abgesagt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Ihre gebuchte Reise nach Lissabon findet statt"
+          },
+          {
+            "question": "Man kann die Karten für das Theaterstück im Voraus reservieren.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "eine Reservierung ist nicht möglich"
+          },
+          {
+            "question": "Das Land bezahlt den größten Teil der Kosten für den Internetanschluss.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Kosten übernimmt zum größten Teil das Land"
+          },
+          {
+            "question": "Die Betriebsversammlung beginnt eine Stunde später als geplant.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "sondern erst um zehn Uhr"
+          }
+        ]
+      }
     }
   ],
   "prerequisites": [
@@ -4071,6 +4627,22 @@
     {
       "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
       "prerequisiteLessonId": "b2-telc-konzessive-adversative-verbindungen"
+    },
+    {
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "prerequisiteLessonId": "b2-telc-sprechen-teil2-diskussion"
+    },
+    {
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "prerequisiteLessonId": "b2-telc-subjektive-modalverben-futur-vermutung"
+    },
+    {
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "prerequisiteLessonId": "b2-telc-schreiben-informationsbitte-anfrage"
+    },
+    {
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "prerequisiteLessonId": "b2-telc-hoerverstehen-teil3-ansagen-nachrichten"
     }
   ],
   "milestones": [
@@ -4119,7 +4691,8 @@
         "b2-telc-subjektive-modalverben-futur-vermutung",
         "b2-telc-relativsaetze-dessen-deren-wer",
         "b2-telc-modalpartikeln-doch-ja-mal-eben",
-        "b2-telc-vocab-karriere-bildung"
+        "b2-telc-vocab-karriere-bildung",
+        "b2-telc-hoerverstehen-teil3-kurztexte-zweimal"
       ]
     },
     {
@@ -4148,7 +4721,10 @@
         "b2-telc-vocab-demografie-ehrenamt",
         "b2-telc-vocab-migration-politik",
         "b2-telc-vocab-gesundheit-lebensstil",
-        "b2-telc-vocab-wohnen-kultur"
+        "b2-telc-vocab-wohnen-kultur",
+        "b2-telc-sprechen-einwaende-gespraech-steuern",
+        "b2-telc-sprechen-vermuten-spekulieren",
+        "b2-telc-schreiben-kritik-feedback-mail"
       ]
     },
     {
