@@ -19,7 +19,7 @@ type Coverage = Record<string, string[]> & { _new?: string[] };
 type Exercise = SeedFile['exercises'][number];
 
 // Each content task adds its key here once its coverage map is complete (Task 16 removes the gate).
-const DONE = new Set(['telc-b1']);
+const DONE = new Set(['telc-b1', 'telc-a1']);
 
 const TYPES_BY_SKILL: Record<string, string[]> = {
   grammar: ['multiple_choice', 'fill_blank', 'cloze'],

@@ -1,5 +1,5 @@
 {
-  "seedVersion": "12",
+  "seedVersion": "13",
   "formatVersion": 3,
   "track": "telc",
   "level": "A1",
@@ -860,6 +860,163 @@
         "Im Winter brauche ich eine Mütze für den Kopf.",
         "Haben Sie die Hose in einer anderen Größe?",
         "Meine Füße sind kalt, ich brauche warme Socken."
+      ]
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Greeting, Saying Goodbye and Introducing People",
+      "explanation": "Greet people according to the time of day: Guten Morgen (until about ten), Guten Tag (during the day) and Guten Abend (in the evening). Friends say Hallo. Ask Wie geht es Ihnen? (formal) or Wie geht's? (informal) and answer Danke, gut. Und Ihnen? or Und dir?\nIntroduce yourself with Ich heiße … or Mein Name ist …, and another person with Das ist … (Das ist mein Freund Paul. Das ist Frau Meyer.). When you meet someone say Freut mich!\nSay goodbye with Auf Wiedersehen (formal), Tschüss (informal) or Bis morgen. At night people say Gute Nacht.",
+      "examples": [
+        "Guten Tag, ich heiße Lara Weiß. Freut mich!",
+        "Das ist mein Freund Paul. Er kommt aus Polen.",
+        "Wie geht es Ihnen? – Danke, gut. Und Ihnen?",
+        "Tschüss, bis morgen!"
+      ],
+      "titleDe": "Begrüßen, sich verabschieden und vorstellen",
+      "explanationDe": "Sie begrüßen Menschen passend zur Tageszeit: Guten Morgen (bis ungefähr zehn Uhr), Guten Tag (tagsüber) und Guten Abend (am Abend). Freunde sagen Hallo. Sie fragen Wie geht es Ihnen? (höflich) oder Wie geht's? (privat) und antworten Danke, gut. Und Ihnen? oder Und dir?\nSie stellen sich vor mit Ich heiße … oder Mein Name ist … und eine andere Person mit Das ist … (Das ist mein Freund Paul. Das ist Frau Meyer.). Wenn Sie jemanden kennenlernen, sagen Sie Freut mich!\nSie verabschieden sich mit Auf Wiedersehen (höflich), Tschüss (privat) oder Bis morgen. In der Nacht sagt man Gute Nacht.",
+      "examplesDe": [
+        "Guten Tag, ich heiße Lara Weiß. Freut mich!",
+        "Das ist mein Freund Paul. Er kommt aus Polen.",
+        "Wie geht es Ihnen? – Danke, gut. Und Ihnen?",
+        "Tschüss, bis morgen!"
+      ]
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Saying What You Like and Dislike",
+      "explanation": "Say what you like to do with gern after the verb: Ich spiele gern Fußball. Say what you do not like with nicht gern: Ich koche nicht gern.\nWith nouns use the verb mögen: ich mag, du magst, er/sie mag, wir mögen, ihr mögt, sie/Sie mögen. Ich mag Käse. Ich mag keinen Fisch. Use lieber to say what you prefer: Ich trinke lieber Tee als Kaffee.\nAsk the same questions back: Was machst du gern? Magst du Musik? Und du?",
+      "examples": [
+        "Ich spiele gern Fußball, aber ich koche nicht gern.",
+        "Ich mag Käse, aber ich mag keinen Fisch.",
+        "Ich trinke lieber Tee als Kaffee.",
+        "Was machst du gern? – Ich höre gern Musik."
+      ],
+      "titleDe": "Sagen, was man mag und nicht mag",
+      "explanationDe": "Mit gern nach dem Verb sagen Sie, was Sie gern machen: Ich spiele gern Fußball. Mit nicht gern sagen Sie, was Sie nicht gern machen: Ich koche nicht gern.\nBei Nomen benutzen Sie das Verb mögen: ich mag, du magst, er/sie mag, wir mögen, ihr mögt, sie/Sie mögen. Ich mag Käse. Ich mag keinen Fisch. Mit lieber sagen Sie, was Sie besser finden: Ich trinke lieber Tee als Kaffee.\nSie können dieselben Fragen zurückgeben: Was machst du gern? Magst du Musik? Und du?",
+      "examplesDe": [
+        "Ich spiele gern Fußball, aber ich koche nicht gern.",
+        "Ich mag Käse, aber ich mag keinen Fisch.",
+        "Ich trinke lieber Tee als Kaffee.",
+        "Was machst du gern? – Ich höre gern Musik."
+      ]
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Ordering Food and Buying Things",
+      "explanation": "In a café or shop say what you want with Ich möchte … or Ich nehme …, and add bitte: Ich möchte einen Kaffee, bitte. Ich nehme das Brot.\nAsk if something is available with Haben Sie …? and ask the price with Was kostet das? or Wie viel kostet das?\nThe waiter or seller asks Was möchten Sie? and Möchten Sie noch etwas? In a restaurant you may hear Zusammen oder getrennt? (one bill or separate bills). At the end you hear Das macht zwölf Euro fünfzig. Say Hier, bitte. and Stimmt so (keep the change). Finish with Danke and Auf Wiedersehen.",
+      "examples": [
+        "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.",
+        "Haben Sie auch Brötchen? – Ja, hier bitte.",
+        "Was kostet das? – Das macht drei Euro fünfzig.",
+        "Zusammen oder getrennt? – Zusammen, bitte."
+      ],
+      "titleDe": "Essen bestellen und einkaufen",
+      "explanationDe": "Im Café oder im Geschäft sagen Sie mit Ich möchte … oder Ich nehme …, was Sie wollen, und Sie sagen bitte: Ich möchte einen Kaffee, bitte. Ich nehme das Brot.\nMit Haben Sie …? fragen Sie, ob es etwas gibt, und mit Was kostet das? oder Wie viel kostet das? fragen Sie nach dem Preis.\nDer Kellner oder die Verkäuferin fragt Was möchten Sie? und Möchten Sie noch etwas? Im Restaurant hören Sie Zusammen oder getrennt? (eine Rechnung oder getrennte Rechnungen). Am Ende hören Sie Das macht zwölf Euro fünfzig. Sie sagen Hier, bitte. und Stimmt so (das Restgeld ist für Sie). Zum Schluss sagen Sie Danke und Auf Wiedersehen.",
+      "examplesDe": [
+        "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.",
+        "Haben Sie auch Brötchen? – Ja, hier bitte.",
+        "Was kostet das? – Das macht drei Euro fünfzig.",
+        "Zusammen oder getrennt? – Zusammen, bitte."
+      ]
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Saying You Don't Understand and Asking for Repetition",
+      "explanation": "Say at once when you do not understand: Ich verstehe das nicht. or Entschuldigung, ich verstehe Sie nicht.\nAsk the other person to repeat with Wie bitte? or Können Sie das bitte wiederholen? Ask for a slower speed with Können Sie bitte langsamer sprechen?\nAsk about words with Was bedeutet das Wort Termin? and about spelling with Wie schreibt man das? or Können Sie das bitte buchstabieren? These phrases are polite and very useful in the telc speaking exam.",
+      "examples": [
+        "Entschuldigung, ich verstehe das nicht. Können Sie das bitte wiederholen?",
+        "Können Sie bitte langsamer sprechen?",
+        "Was bedeutet das Wort Termin?",
+        "Wie schreibt man Ihren Namen? – Müller: M-Ü-L-L-E-R."
+      ],
+      "titleDe": "Sagen, dass man nicht versteht, und um Wiederholung bitten",
+      "explanationDe": "Sagen Sie sofort, wenn Sie nicht verstehen: Ich verstehe das nicht. oder Entschuldigung, ich verstehe Sie nicht.\nBitten Sie um Wiederholung mit Wie bitte? oder Können Sie das bitte wiederholen? Bitten Sie um langsameres Sprechen mit Können Sie bitte langsamer sprechen?\nFragen Sie nach Wörtern mit Was bedeutet das Wort Termin? und nach der Schreibweise mit Wie schreibt man das? oder Können Sie das bitte buchstabieren? Diese Sätze sind höflich und in der mündlichen telc-Prüfung sehr nützlich.",
+      "examplesDe": [
+        "Entschuldigung, ich verstehe das nicht. Können Sie das bitte wiederholen?",
+        "Können Sie bitte langsamer sprechen?",
+        "Was bedeutet das Wort Termin?",
+        "Wie schreibt man Ihren Namen? – Müller: M-Ü-L-L-E-R."
+      ]
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "writing",
+      "title": "Arranging to Meet: Day, Time and Place",
+      "explanation": "To arrange a meeting you need three things: the day, the time and the place. Use am for days, um for clock times and in or vor for places: Wollen wir uns am Samstag um 15 Uhr im Café treffen?\nSuggest with Wollen wir …? or Hast du am … Zeit? Accept with Ja, gern! or Das passt gut. Say no with Leider kann ich nicht. and suggest another time: Geht es auch am Sonntag?\nIn a short message to a friend start with Hallo … or Liebe … and end with Bis bald! or Viele Grüße.",
+      "examples": [
+        "Hast du am Samstag Zeit? Wollen wir uns um 15 Uhr im Café treffen?",
+        "Ja, gern! Das passt gut.",
+        "Leider kann ich am Samstag nicht. Geht es auch am Sonntag?",
+        "Bis Samstag! Viele Grüße, Anna"
+      ],
+      "titleDe": "Sich verabreden: Tag, Uhrzeit und Ort",
+      "explanationDe": "Für eine Verabredung brauchen Sie drei Dinge: den Tag, die Uhrzeit und den Ort. Sie sagen am für Tage, um für Uhrzeiten und in oder vor für Orte: Wollen wir uns am Samstag um 15 Uhr im Café treffen?\nSie schlagen etwas vor mit Wollen wir …? oder Hast du am … Zeit? Sie sagen zu mit Ja, gern! oder Das passt gut. Sie sagen ab mit Leider kann ich nicht. und schlagen eine andere Zeit vor: Geht es auch am Sonntag?\nIn einer kurzen Nachricht an einen Freund beginnen Sie mit Hallo … oder Liebe … und schreiben am Ende Bis bald! oder Viele Grüße.",
+      "examplesDe": [
+        "Hast du am Samstag Zeit? Wollen wir uns um 15 Uhr im Café treffen?",
+        "Ja, gern! Das passt gut.",
+        "Leider kann ich am Samstag nicht. Geht es auch am Sonntag?",
+        "Bis Samstag! Viele Grüße, Anna"
+      ]
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "listening",
+      "title": "Listening Part 1: Short Everyday Conversations (telc)",
+      "explanation": "In telc Hören Teil 1 you hear six short conversations, each one twice. After each conversation you answer one question and choose a, b or c.\nBefore you listen, read the question and the three answers and think of the key word: a time, a price, a place or a person. In the conversation the speakers often mention a second number or place that is wrong, or they correct themselves, so the last information usually counts.\nListen the first time for the topic and the second time to check your answer. Always tick an answer, even if you are not sure.",
+      "examples": [
+        "Frage: Wann beginnt der Film? – Schlüsselwort: Uhrzeit.",
+        "Frage: Wie viel kostet das Brot? – Schlüsselwort: Preis.",
+        "Frage: Wo ist die Post? – Schlüsselwort: Ort."
+      ],
+      "titleDe": "Hören Teil 1: Kurze Alltagsgespräche (telc)",
+      "explanationDe": "In telc Hören Teil 1 hören Sie sechs kurze Gespräche, jedes zweimal. Nach jedem Gespräch beantworten Sie eine Frage und kreuzen a, b oder c an.\nLesen Sie vor dem Hören die Frage und die drei Antworten und überlegen Sie: Was ist das Schlüsselwort, zum Beispiel eine Uhrzeit, ein Preis, ein Ort oder eine Person? Im Gespräch kommt oft noch eine zweite Zahl oder ein zweiter Ort vor, der nicht stimmt, oder die Sprecher verbessern sich. Meistens zählt die letzte Information.\nBeim ersten Hören achten Sie auf das Thema, beim zweiten Hören prüfen Sie Ihre Antwort. Kreuzen Sie immer etwas an, auch wenn Sie nicht sicher sind.",
+      "examplesDe": [
+        "Frage: Wann beginnt der Film? – Schlüsselwort: Uhrzeit.",
+        "Frage: Wie viel kostet das Brot? – Schlüsselwort: Preis.",
+        "Frage: Wo ist die Post? – Schlüsselwort: Ort."
+      ]
+    },
+    {
+      "id": "a1-telc-reading-teil3-short-messages",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "reading",
+      "title": "Reading Part 3: Emails, Messages and Notices (telc)",
+      "explanation": "In telc Lesen Teil 3 you read short everyday texts, for example an email, a text message or a notice. Then you decide for five statements: richtig or falsch.\nRead the statements first, so you know what to look for. Then find the matching place in the text. The statement often uses other words than the text, and numbers, days and times are often changed.\nWatch for small words such as nicht and kein. If the text says the opposite or gives a different number, time or day, the statement is falsch.",
+      "examples": [
+        "Text: Ich komme um Viertel nach drei. – Aussage: Er kommt um 15.15 Uhr. → richtig.",
+        "Text: Leider kann ich am Samstag nicht kommen. – Aussage: Sie kommt am Samstag. → falsch.",
+        "Text: Obst und Gemüse sind im Angebot. – Aussage: Obst ist billiger. → richtig."
+      ],
+      "titleDe": "Lesen Teil 3: E-Mails, Nachrichten und Aushänge (telc)",
+      "explanationDe": "In telc Lesen Teil 3 lesen Sie kurze Alltagstexte, zum Beispiel eine E-Mail, eine SMS oder einen Aushang. Dann entscheiden Sie bei fünf Aussagen: richtig oder falsch.\nLesen Sie zuerst die Aussagen, dann wissen Sie, was Sie suchen. Suchen Sie dann die passende Stelle im Text. Die Aussage benutzt oft andere Wörter als der Text, und Zahlen, Tage und Uhrzeiten sind oft verändert.\nAchten Sie auf kleine Wörter wie nicht und kein. Wenn im Text das Gegenteil steht oder eine andere Zahl, Uhrzeit oder ein anderer Tag, ist die Aussage falsch.",
+      "examplesDe": [
+        "Text: Ich komme um Viertel nach drei. – Aussage: Er kommt um 15.15 Uhr. → richtig.",
+        "Text: Leider kann ich am Samstag nicht kommen. – Aussage: Sie kommt am Samstag. → falsch.",
+        "Text: Obst und Gemüse sind im Angebot. – Aussage: Obst ist billiger. → richtig."
       ]
     }
   ],
@@ -4717,6 +4874,711 @@
           "Hand"
         ]
       }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex0",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es ist zwanzig Uhr. Was sagen Sie zu Ihrer Nachbarin?",
+        "options": [
+          "Guten Morgen!",
+          "Guten Tag!",
+          "Guten Abend!",
+          "Gute Nacht!"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex1",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Guten Tag, ich ___ Lara Weiß. (heißen)",
+        "correctAnswer": "heiße",
+        "acceptableVariants": [
+          "heisse"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex2",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie treffen Ihren Chef, Herrn Berger. Wie fragen Sie höflich nach dem Befinden?",
+        "options": [
+          "Wie geht es Ihnen?",
+          "Wie geht's dir?",
+          "Wie heißt du?",
+          "Wer bist du?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex3",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Das ist mein Freund Paul. Er kommt aus Polen und wohnt in Köln.",
+        "instruction": {
+          "en": "Introduce your friend Paul in two sentences: say where he comes from and where he lives.",
+          "de": "Stellen Sie Ihren Freund Paul in zwei Sätzen vor: Woher kommt er? Wo wohnt er?"
+        }
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex4",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "You meet your new neighbour in the afternoon. Greet her, introduce yourself, ask politely how she is and say goodbye.",
+          "de": "Sie treffen Ihre neue Nachbarin am Nachmittag. Begrüßen Sie sie, stellen Sie sich vor, fragen Sie höflich nach ihrem Befinden und verabschieden Sie sich."
+        },
+        "prompt": "Sie treffen Ihre neue Nachbarin, Frau Keller. Begrüßen Sie sie, stellen Sie sich vor und fragen Sie: Wie geht es Ihnen? Verabschieden Sie sich dann.",
+        "modelAnswer": "Guten Tag, Frau Keller! Ich heiße Ali Demir und wohne im zweiten Stock. Freut mich! Wie geht es Ihnen? – Danke, mir geht es auch gut. Ich muss jetzt zur Arbeit. Auf Wiedersehen, Frau Keller!",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex5",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Introduce your friend to your colleague: say his name, where he comes from and his job.",
+          "de": "Stellen Sie Ihrem Kollegen Ihren Freund vor: Name, Land und Beruf."
+        },
+        "prompt": "Ihr Freund Paul besucht Sie bei der Arbeit. Stellen Sie Paul Ihrem Kollegen Herrn Braun vor. Sagen Sie: Name, Land, Beruf.",
+        "modelAnswer": "Herr Braun, das ist mein Freund Paul. Er kommt aus Polen und ist Koch von Beruf. Paul, das ist mein Kollege, Herr Braun. Freut mich!",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex0",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ Schokolade. (mögen)",
+        "correctAnswer": "mag"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex1",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir spielen ___ Fußball. Das macht uns Spaß.",
+        "correctAnswer": "gern",
+        "acceptableVariants": [
+          "gerne"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex2",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihnen macht Kochen keinen Spaß. Was sagen Sie?",
+        "options": [
+          "Ich koche gern.",
+          "Ich koche nicht gern.",
+          "Ich nicht koche gern.",
+          "Ich gern nicht koche."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex3",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Frage passt? '___ – Ja, ich mag Musik.'",
+        "options": [
+          "Magst du Musik?",
+          "Wo ist die Musik?",
+          "Wann kommt Musik?",
+          "Wer ist Musik?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex4",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Ich mag Käse und Obst. Ich mag keinen Fisch.",
+        "instruction": {
+          "en": "Write what you like to eat and what you do not like to eat.",
+          "de": "Schreiben Sie, was Sie gern essen und was Sie nicht gern essen."
+        }
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex5",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Say three things you like to do and one thing you do not like to do. Then ask your partner a question.",
+          "de": "Sagen Sie drei Dinge, die Sie gern machen, und eine Sache, die Sie nicht gern machen. Fragen Sie dann Ihren Partner."
+        },
+        "prompt": "Sagen Sie, was Sie gern machen (drei Dinge) und was Sie nicht gern machen (eine Sache). Fragen Sie dann: Und du?",
+        "modelAnswer": "Ich spiele gern Fußball, ich höre gern Musik und ich gehe gern spazieren. Ich koche nicht gern. Und du? Was machst du gern?",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex6",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "At a party a guest asks you about food and sport. Answer, say what you prefer and ask back.",
+          "de": "Auf einer Party fragt ein Gast Sie nach Essen und Sport. Antworten Sie, sagen Sie, was Sie lieber mögen, und fragen Sie zurück."
+        },
+        "prompt": "Ein Gast fragt: Was isst du gern? Magst du Sport? Antworten Sie. Sagen Sie auch: Was trinken Sie lieber, Tee oder Kaffee? Fragen Sie dann zurück.",
+        "modelAnswer": "Ich esse gern Pizza und Obst. Ich mag Sport, besonders Schwimmen. Ich trinke lieber Tee als Kaffee. Und du? Was magst du?",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex0",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Café: Welche Bestellung ist höflich?",
+        "options": [
+          "Ich will einen Tee.",
+          "Einen Tee, ich brauche!",
+          "Ich möchte einen Tee, bitte.",
+          "Gib mir Tee!"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex1",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Was ___ das? – Zwei Euro. (kosten)",
+        "correctAnswer": "kostet"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex2",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Verkäuferin: Möchten Sie noch ___? Kunde: Nein, danke. Das ist alles.",
+        "correctAnswer": "etwas"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex3",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Kellner fragt: Zusammen oder getrennt? Was bedeutet das?",
+        "options": [
+          "Zahlen Sie alles zusammen oder jeder für sich?",
+          "Sitzen Sie zusammen oder allein?",
+          "Essen Sie hier oder zum Mitnehmen?",
+          "Möchten Sie Wasser oder Saft?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex4",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.",
+        "instruction": {
+          "en": "Order a coffee and a piece of cake politely.",
+          "de": "Bestellen Sie höflich einen Kaffee und ein Stück Kuchen."
+        }
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex5",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "You are in a café. Order a drink and something to eat, ask for the price and pay.",
+          "de": "Sie sind in einem Café. Bestellen Sie ein Getränk und etwas zu essen, fragen Sie nach dem Preis und bezahlen Sie."
+        },
+        "prompt": "Sie sind im Café. Bestellen Sie einen Tee und ein Stück Kuchen. Fragen Sie: Was kostet das? Bezahlen Sie und verabschieden Sie sich.",
+        "modelAnswer": "Guten Tag! Ich möchte einen Tee und ein Stück Apfelkuchen, bitte. Was kostet das? – Vier Euro fünfzig. Hier, bitte. Stimmt so. Danke! Auf Wiedersehen!",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex6",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "You are at the bakery. Ask if they have rolls, buy six and a loaf of bread, and ask how much it is.",
+          "de": "Sie sind in der Bäckerei. Fragen Sie nach Brötchen, kaufen Sie sechs Brötchen und ein Brot und fragen Sie nach dem Preis."
+        },
+        "prompt": "Sie sind in der Bäckerei. Fragen Sie: Haben Sie Brötchen? Kaufen Sie sechs Brötchen und ein Brot. Fragen Sie nach dem Preis.",
+        "modelAnswer": "Guten Morgen! Haben Sie Brötchen? Ich möchte sechs Brötchen und ein Brot, bitte. Wie viel kostet das zusammen? – Vier Euro achtzig? Hier sind fünf Euro. Danke, auf Wiedersehen!",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex0",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie verstehen die Frage nicht. Was sagen Sie?",
+        "options": [
+          "Wie bitte? Können Sie das wiederholen?",
+          "Ich habe Hunger.",
+          "Auf Wiedersehen!",
+          "Das ist teuer."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex1",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich verstehe das Wort nicht. Was ___ das? (bedeuten)",
+        "correctAnswer": "bedeutet"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex2",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Können Sie bitte langsamer ___? (sprechen)",
+        "correctAnswer": "sprechen"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex3",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie fragen Sie nach der Schreibweise?",
+        "options": [
+          "Wie schreibt man das?",
+          "Wie spät ist das?",
+          "Wo ist das?",
+          "Wer schreibt das?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex4",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Entschuldigung, können Sie das bitte noch einmal sagen? Langsamer, bitte.",
+        "instruction": {
+          "en": "Ask the clerk politely to repeat the information more slowly.",
+          "de": "Bitten Sie die Mitarbeiterin höflich, die Information langsamer zu wiederholen."
+        }
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex5",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "A clerk speaks too fast. Say that you do not understand, ask her to repeat it more slowly and ask how to spell her name.",
+          "de": "Eine Mitarbeiterin spricht zu schnell. Sagen Sie, dass Sie nicht verstehen, bitten Sie um Wiederholung und fragen Sie, wie man ihren Namen schreibt."
+        },
+        "prompt": "Im Amt spricht die Mitarbeiterin sehr schnell. Sagen Sie, dass Sie nicht verstehen. Bitten Sie um Wiederholung und um langsameres Sprechen. Fragen Sie: Wie schreibt man Ihren Namen?",
+        "modelAnswer": "Entschuldigung, ich verstehe Sie nicht. Können Sie das bitte wiederholen? Und können Sie bitte langsamer sprechen? Danke. Wie schreibt man Ihren Namen, bitte?",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex0",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist eine Absage?",
+        "options": [
+          "Ja, gern! Das passt gut.",
+          "Leider kann ich am Samstag nicht.",
+          "Um 15 Uhr im Café.",
+          "Bis morgen!"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex1",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wollen wir uns ___ Samstag treffen?",
+        "correctAnswer": "am"
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex2",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir treffen uns ___ 15 Uhr vor dem Kino.",
+        "correctAnswer": "um"
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex3",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Leider kann ich am Samstag nicht. Geht es auch am Sonntag um 16 Uhr?",
+        "instruction": {
+          "en": "Answer the invitation: you cannot come on Saturday, so suggest Sunday at four.",
+          "de": "Antworten Sie auf die Einladung: Sie können am Samstag nicht. Schlagen Sie Sonntag um 16 Uhr vor."
+        }
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex4",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "letter",
+      "content": {
+        "instruction": {
+          "en": "Write a short message to a friend (about 30 words) and cover all three points.",
+          "de": "Schreiben Sie Ihrer Freundin eine kurze Nachricht (ca. 30 Wörter). Schreiben Sie zu allen drei Punkten."
+        },
+        "tasks": [
+          {
+            "situation": "Sie möchten am Wochenende mit Ihrer Freundin Maria ins Kino gehen. Schreiben Sie Maria eine kurze Nachricht.",
+            "leitpunkte": [
+              "Laden Sie Maria ins Kino ein.",
+              "Schlagen Sie einen Tag und eine Uhrzeit vor.",
+              "Wo treffen Sie sich?"
+            ],
+            "register": "informal",
+            "wordTarget": {
+              "min": 24,
+              "max": 40
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex0",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was machen Sie vor dem Hören?",
+        "options": [
+          "Ich lese die Frage und die drei Antworten.",
+          "Ich schließe die Augen.",
+          "Ich schreibe eine E-Mail.",
+          "Ich warte und lese nichts."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex1",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Sprecher nennt zuerst eine falsche Uhrzeit und verbessert sich dann. Welche Information gilt?",
+        "options": [
+          "Die erste Information",
+          "Die verbesserte, zweite Information",
+          "Keine von beiden",
+          "Beide"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex2",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear two short conversations. Choose a, b or c for each. In the exam you hear each text twice.",
+          "de": "Sie hören zwei kurze Gespräche. Kreuzen Sie bei jeder Aufgabe a, b oder c an."
+        },
+        "transcript": "[Ansage f] Text 1.\n[Verkäuferin f] Guten Morgen! Was möchten Sie?\n[Kunde m] Ich möchte sechs Brötchen und ein Brot, bitte.\n[Verkäuferin f] Das macht vier Euro achtzig.\n[Kunde m] Hier sind fünf Euro. Stimmt so.\n[Ansage f] Text 2.\n[Lena f] Jonas, wann beginnt der Film?\n[Jonas m] Um acht Uhr. Aber wir treffen uns schon um halb acht vor dem Kino.\n[Lena f] Gut. Dann bis später!",
+        "questions": [
+          {
+            "question": "Was kostet alles zusammen?",
+            "options": [
+              "Vier Euro fünfzig",
+              "Vier Euro achtzig",
+              "Fünf Euro"
+            ],
+            "correctIndex": 1,
+            "evidence": "Das macht vier Euro achtzig."
+          },
+          {
+            "question": "Wann treffen sich Lena und Jonas?",
+            "options": [
+              "Um acht Uhr",
+              "Um halb acht",
+              "Um halb neun"
+            ],
+            "correctIndex": 1,
+            "evidence": "Aber wir treffen uns schon um halb acht vor dem Kino."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex3",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear two short conversations. Choose a, b or c for each. In the exam you hear each text twice.",
+          "de": "Sie hören zwei kurze Gespräche. Kreuzen Sie bei jeder Aufgabe a, b oder c an."
+        },
+        "transcript": "[Ansage f] Text 3.\n[Tourist m] Entschuldigung, wo ist die Post?\n[Frau Roth f] Gehen Sie hier geradeaus. Dann links. Die Post ist neben der Bank.\n[Tourist m] Vielen Dank!\n[Ansage f] Text 4.\n[Sekretärin f] Praxis Doktor Weber, guten Tag.\n[Herr Klein m] Guten Tag, ich brauche einen Termin. Ich habe seit gestern Kopfschmerzen.\n[Sekretärin f] Geht es am Mittwoch um zehn Uhr?\n[Herr Klein m] Ja, das passt. Vielen Dank.",
+        "questions": [
+          {
+            "question": "Wo ist die Post?",
+            "options": [
+              "Neben der Bank",
+              "Neben der Apotheke",
+              "Neben dem Bahnhof"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Post ist neben der Bank."
+          },
+          {
+            "question": "Wann hat Herr Klein den Termin?",
+            "options": [
+              "Am Mittwoch um zehn Uhr",
+              "Am Dienstag um zehn Uhr",
+              "Am Mittwoch um elf Uhr"
+            ],
+            "correctIndex": 0,
+            "evidence": "Geht es am Mittwoch um zehn Uhr?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex4",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear two short conversations. Choose a, b or c for each. In the exam you hear each text twice.",
+          "de": "Sie hören zwei kurze Gespräche. Kreuzen Sie bei jeder Aufgabe a, b oder c an."
+        },
+        "transcript": "[Ansage f] Text 5.\n[Paul m] Anna, wie ist deine Handynummer?\n[Anna f] Meine Nummer ist null eins fünf eins, zwei drei vier, fünf sechs.\n[Paul m] Null eins fünf eins, zwei drei vier, fünf sechs. Danke!\n[Ansage f] Text 6.\n[Herr Klein m] Wie ist das Wetter morgen?\n[Frau Roth f] Morgen regnet es den ganzen Tag. Es sind nur acht Grad.\n[Herr Klein m] Dann nehme ich einen Schirm mit.",
+        "questions": [
+          {
+            "question": "Welche Handynummer hat Anna?",
+            "options": [
+              "Null eins fünf eins, zwei drei vier, fünf sechs",
+              "Null eins fünf zwei, zwei drei vier, fünf sechs",
+              "Null eins fünf eins, zwei vier drei, fünf sechs"
+            ],
+            "correctIndex": 0,
+            "evidence": "Meine Nummer ist null eins fünf eins, zwei drei vier, fünf sechs."
+          },
+          {
+            "question": "Wie ist das Wetter morgen?",
+            "options": [
+              "Die Sonne scheint.",
+              "Es regnet.",
+              "Es schneit."
+            ],
+            "correctIndex": 1,
+            "evidence": "Morgen regnet es den ganzen Tag."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-short-messages__ex0",
+      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was machen Sie zuerst bei Lesen Teil 3?",
+        "options": [
+          "Ich lese zuerst die fünf Aussagen.",
+          "Ich schreibe zuerst eine E-Mail.",
+          "Ich lese nur den letzten Satz.",
+          "Ich rate alle Antworten."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-short-messages__ex1",
+      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Text steht: Ich komme um Viertel nach drei. Welche Aussage ist richtig?",
+        "options": [
+          "Die Person kommt um 15.15 Uhr.",
+          "Die Person kommt um 14.45 Uhr.",
+          "Die Person kommt um 15.45 Uhr.",
+          "Die Person kommt um 16.15 Uhr."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-short-messages__ex2",
+      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Text steht: Leider kann ich nicht kommen. Was bedeutet das?",
+        "options": [
+          "Die Person kommt nicht.",
+          "Die Person kommt gern.",
+          "Die Person kommt später.",
+          "Die Person kommt mit Freunden."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-short-messages__ex3",
+      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the two texts. Are the statements right or wrong?",
+          "de": "Lesen Sie die zwei Texte. Sind die Aussagen richtig oder falsch?"
+        },
+        "passage": "Text A – E-Mail\nLiebe Sara,\nvielen Dank für die Einladung. Leider kann ich am Samstag nicht kommen, denn ich muss arbeiten. Aber am Sonntag habe ich Zeit. Gehen wir zusammen ins Schwimmbad? Ich bringe meine Schwester mit.\nViele Grüße\nNina\n\nText B – SMS\nHallo Tom, ich stehe am Bahnhof, aber der Zug hat zehn Minuten Verspätung. Ich komme um Viertel nach drei. Bitte warte im Café! Lukas",
+        "questions": [
+          {
+            "question": "Nina arbeitet am Samstag.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Nina kommt allein ins Schwimmbad.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Lukas kommt um Viertel nach drei.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-short-messages__ex4",
+      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the two texts. Are the statements right or wrong?",
+          "de": "Lesen Sie die zwei Texte. Sind die Aussagen richtig oder falsch?"
+        },
+        "passage": "Text C – Aushang im Supermarkt\nAchtung! Am Samstag, den 14. Juni, ist unser Supermarkt nur bis 14 Uhr geöffnet. Am Montag sind wir wieder von 8 bis 20 Uhr für Sie da. Obst und Gemüse sind diese Woche im Angebot.\n\nText D – E-Mail\nHallo Herr Berger,\nich möchte den Deutschkurs am Dienstag nicht verpassen. Leider bin ich krank und habe Fieber. Ich bleibe zu Hause. Können Sie mir bitte die Hausaufgaben per E-Mail schicken?\nMit freundlichen Grüßen\nIvan Petrov",
+        "questions": [
+          {
+            "question": "Der Supermarkt ist am Samstag den ganzen Tag geöffnet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Obst und Gemüse sind diese Woche billiger.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Ivan Petrov ist am Dienstag im Deutschkurs.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
     }
   ],
   "prerequisites": [
@@ -4883,6 +5745,54 @@
     {
       "lessonId": "a1-telc-clothes-colours-body-vocab",
       "prerequisiteLessonId": "a1-telc-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "prerequisiteLessonId": "a1-telc-personal-pronouns-sein-haben"
+    },
+    {
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "prerequisiteLessonId": "a1-telc-free-time-hobbies-vocab"
+    },
+    {
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "prerequisiteLessonId": "a1-telc-food-drinks-meals-vocab"
+    },
+    {
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "prerequisiteLessonId": "a1-telc-modal-verbs-wollen-moechten"
+    },
+    {
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "prerequisiteLessonId": "a1-telc-food-drinks-meals-vocab"
+    },
+    {
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "prerequisiteLessonId": "a1-telc-shopping-prices-furniture-vocab"
+    },
+    {
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "prerequisiteLessonId": "a1-telc-imperative-polite-requests"
+    },
+    {
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "prerequisiteLessonId": "a1-telc-prepositions-time-appointments"
+    },
+    {
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "prerequisiteLessonId": "a1-telc-numbers-prices-clock-dates"
+    },
+    {
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "prerequisiteLessonId": "a1-telc-prepositions-time-appointments"
+    },
+    {
+      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "prerequisiteLessonId": "a1-telc-reading-public-notices-signs"
+    },
+    {
+      "lessonId": "a1-telc-reading-teil3-short-messages",
+      "prerequisiteLessonId": "a1-telc-prepositions-time-appointments"
     }
   ],
   "milestones": [
@@ -4892,10 +5802,10 @@
         "track": "telc",
         "level": "A1",
         "title": "Personal details and daily needs",
-        "description": "Give your personal details, spell your name, fill in a registration form and use present-tense verbs and housing words.",
+        "description": "Give personal details, greet and introduce people, and use pronouns, sein and haben, articles, plurals, numbers and the present tense, with vocabulary for housing, family, food and shopping. Fill in a registration form.",
         "difficultyRank": 1,
         "titleDe": "Persönliche Daten und Alltag",
-        "descriptionDe": "Sie sagen Ihre Daten, buchstabieren Ihren Namen, füllen ein Anmeldeformular aus und lernen Verben im Präsens und Wörter zum Wohnen."
+        "descriptionDe": "Persönliche Angaben machen, begrüßen und vorstellen, dazu Pronomen, sein und haben, Artikel, Plural, Zahlen und Präsens, mit Wortschatz zu Wohnung, Familie, Essen und Einkaufen. Ein Anmeldeformular ausfüllen."
       },
       "lessonIds": [
         "a1-telc-housing-neighborhood-vocab",
@@ -4909,7 +5819,8 @@
         "a1-telc-numbers-prices-clock-dates",
         "a1-telc-family-and-friends-vocab",
         "a1-telc-food-drinks-meals-vocab",
-        "a1-telc-shopping-prices-furniture-vocab"
+        "a1-telc-shopping-prices-furniture-vocab",
+        "a1-telc-speaking-greeting-introducing"
       ]
     },
     {
@@ -4918,10 +5829,10 @@
         "track": "telc",
         "level": "A1",
         "title": "Shopping, work and asking",
-        "description": "Use the accusative when shopping, ask questions at offices, make polite requests and talk about work.",
+        "description": "Use the accusative, negation, separable verbs, possessive articles, wollen and möchten, prepositions of place and the imperative, with vocabulary for work, daily routine, hobbies, town, weather and clothes. Ask questions and make requests, order and buy things, say what you like and ask people to repeat.",
         "difficultyRank": 2,
         "titleDe": "Einkaufen, Arbeit und Fragen",
-        "descriptionDe": "Sie benutzen den Akkusativ beim Einkaufen, fragen im Amt, bitten höflich und sprechen über die Arbeit."
+        "descriptionDe": "Akkusativ, Verneinung, trennbare Verben, Possessivartikel, wollen und möchten, Ortspräpositionen und Imperativ, mit Wortschatz zu Arbeit, Tagesablauf, Hobbys, Stadt, Wetter und Kleidung. Fragen stellen und Bitten äußern, bestellen und einkaufen, sagen, was man mag, und um Wiederholung bitten."
       },
       "lessonIds": [
         "a1-telc-accusative-shopping-supplies",
@@ -4940,7 +5851,10 @@
         "a1-telc-free-time-hobbies-vocab",
         "a1-telc-town-places-transport-vocab",
         "a1-telc-weather-seasons-vocab",
-        "a1-telc-clothes-colours-body-vocab"
+        "a1-telc-clothes-colours-body-vocab",
+        "a1-telc-speaking-likes-dislikes",
+        "a1-telc-speaking-ordering-buying",
+        "a1-telc-speaking-asking-to-repeat"
       ]
     },
     {
@@ -4949,10 +5863,10 @@
         "track": "telc",
         "level": "A1",
         "title": "Appointments and house rules",
-        "description": "Say when things happen, understand rules with modal verbs, read notices and housing ads, and write a short note.",
+        "description": "Say when things happen, understand rules with modal verbs, practise gap-fill texts, read notices, ads and short messages, listen to short conversations, arrange to meet and write a short note.",
         "difficultyRank": 3,
         "titleDe": "Termine und Hausordnung",
-        "descriptionDe": "Sie sagen, wann etwas passiert, verstehen Regeln mit Modalverben, lesen Aushänge und Wohnungsanzeigen und schreiben eine kurze Nachricht."
+        "descriptionDe": "Sagen, wann etwas passiert, Regeln mit Modalverben verstehen, Lückentexte üben, Aushänge, Anzeigen und kurze Nachrichten lesen, kurze Gespräche hören, sich verabreden und eine kurze Notiz schreiben."
       },
       "lessonIds": [
         "a1-telc-modal-verbs-regulations",
@@ -4960,7 +5874,10 @@
         "a1-telc-reading-classifieds-housing",
         "a1-telc-reading-public-notices-signs",
         "a1-telc-writing-short-appointment-note",
-        "a1-telc-sprachbausteine-grammar-practice"
+        "a1-telc-sprachbausteine-grammar-practice",
+        "a1-telc-writing-arranging-to-meet",
+        "a1-telc-listening-teil1-short-conversations",
+        "a1-telc-reading-teil3-short-messages"
       ]
     },
     {

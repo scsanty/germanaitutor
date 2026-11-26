@@ -87,7 +87,9 @@
   "t-kleidung-farben": [
     "a1-telc-clothes-colours-body-vocab"
   ],
-  "k-begruessen-vorstellen": [],
+  "k-begruessen-vorstellen": [
+    "a1-telc-speaking-greeting-introducing"
+  ],
   "k-angaben-buchstabieren": [
     "a1-telc-speaking-personal-disclosure",
     "a1-telc-writing-registration-form"
@@ -100,11 +102,21 @@
     "a1-telc-w-questions-official-inquiries",
     "a1-telc-speaking-asking-requesting"
   ],
-  "k-vorlieben": [],
-  "k-bestellen-kaufen": [],
-  "k-nachfragen": [],
-  "k-verabreden": [],
-  "e-hoeren-1": [],
+  "k-vorlieben": [
+    "a1-telc-speaking-likes-dislikes"
+  ],
+  "k-bestellen-kaufen": [
+    "a1-telc-speaking-ordering-buying"
+  ],
+  "k-nachfragen": [
+    "a1-telc-speaking-asking-to-repeat"
+  ],
+  "k-verabreden": [
+    "a1-telc-writing-arranging-to-meet"
+  ],
+  "e-hoeren-1": [
+    "a1-telc-listening-teil1-short-conversations"
+  ],
   "e-hoeren-2": [
     "a1-telc-listening-station-store-announcements"
   ],
@@ -117,7 +129,9 @@
   "e-lesen-2": [
     "a1-telc-reading-classifieds-housing"
   ],
-  "e-lesen-3": [],
+  "e-lesen-3": [
+    "a1-telc-reading-teil3-short-messages"
+  ],
   "e-schreiben-1": [
     "a1-telc-writing-registration-form"
   ],
@@ -156,6 +170,13 @@
     "a1-telc-free-time-hobbies-vocab",
     "a1-telc-town-places-transport-vocab",
     "a1-telc-weather-seasons-vocab",
-    "a1-telc-clothes-colours-body-vocab"
+    "a1-telc-clothes-colours-body-vocab",
+    "a1-telc-speaking-greeting-introducing",
+    "a1-telc-speaking-likes-dislikes",
+    "a1-telc-speaking-ordering-buying",
+    "a1-telc-speaking-asking-to-repeat",
+    "a1-telc-writing-arranging-to-meet",
+    "a1-telc-listening-teil1-short-conversations",
+    "a1-telc-reading-teil3-short-messages"
   ]
 }
