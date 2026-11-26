@@ -60,21 +60,33 @@
   "t-tagesablauf-uhrzeit": [
     "a1-telc-daily-routine-vocab"
   ],
-  "t-lebensmittel-mahlzeiten": [],
-  "t-einkaufen-preise": [],
+  "t-lebensmittel-mahlzeiten": [
+    "a1-telc-food-drinks-meals-vocab"
+  ],
+  "t-einkaufen-preise": [
+    "a1-telc-shopping-prices-furniture-vocab"
+  ],
   "t-wohnung-zimmer": [
     "a1-telc-housing-neighborhood-vocab"
   ],
-  "t-freizeit-hobbys": [],
+  "t-freizeit-hobbys": [
+    "a1-telc-free-time-hobbies-vocab"
+  ],
   "t-beruf-arbeitsplatz": [
     "a1-telc-work-professions-vocab"
   ],
   "t-koerper-befinden": [
     "a1-telc-health-doctor-vocab"
   ],
-  "t-stadt-orte-wege": [],
-  "t-wetter-jahreszeiten": [],
-  "t-kleidung-farben": [],
+  "t-stadt-orte-wege": [
+    "a1-telc-town-places-transport-vocab"
+  ],
+  "t-wetter-jahreszeiten": [
+    "a1-telc-weather-seasons-vocab"
+  ],
+  "t-kleidung-farben": [
+    "a1-telc-clothes-colours-body-vocab"
+  ],
   "k-begruessen-vorstellen": [],
   "k-angaben-buchstabieren": [
     "a1-telc-speaking-personal-disclosure",
@@ -138,6 +150,12 @@
     "a1-telc-modal-verbs-wollen-moechten",
     "a1-telc-imperative-du-ihr",
     "a1-telc-family-and-friends-vocab",
-    "a1-telc-daily-routine-vocab"
+    "a1-telc-daily-routine-vocab",
+    "a1-telc-food-drinks-meals-vocab",
+    "a1-telc-shopping-prices-furniture-vocab",
+    "a1-telc-free-time-hobbies-vocab",
+    "a1-telc-town-places-transport-vocab",
+    "a1-telc-weather-seasons-vocab",
+    "a1-telc-clothes-colours-body-vocab"
   ]
 }
