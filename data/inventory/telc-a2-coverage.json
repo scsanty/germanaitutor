@@ -23,25 +23,41 @@
   "g-wechselpraepositionen": [
     "a2-telc-two-way-prepositions"
   ],
-  "g-praepositionen-zeit-dativ": [],
-  "g-komparation-grundlagen": [],
+  "g-praepositionen-zeit-dativ": [
+    "a2-telc-time-prepositions-dative"
+  ],
+  "g-komparation-grundlagen": [
+    "a2-telc-comparison-choosing"
+  ],
   "g-adjektivendungen-grundlagen": [
-    "a2-telc-adjective-endings-accusative-dative"
+    "a2-telc-adjective-endings-accusative-dative",
+    "a2-telc-adjective-endings-definite-describing"
   ],
   "g-weil-denn": [
     "a2-telc-subordinating-conjunctions-weil-denn"
   ],
-  "g-dass-saetze": [],
-  "g-wenn-saetze-grundlagen": [
-    "a2-telc-conditional-wenn-clauses"
+  "g-dass-saetze": [
+    "a2-telc-dass-wenn-clauses"
   ],
-  "g-indirekte-fragen-hoeflich": [],
+  "g-wenn-saetze-grundlagen": [
+    "a2-telc-conditional-wenn-clauses",
+    "a2-telc-dass-wenn-clauses"
+  ],
+  "g-indirekte-fragen-hoeflich": [
+    "a2-telc-indirect-questions-directions"
+  ],
   "g-reflexive-verben-grundlagen": [
     "a2-telc-reflexive-verbs-work-social"
   ],
-  "g-konjunktiv-2-hoeflichkeit": [],
-  "g-indefinitpronomen": [],
-  "g-welcher-dieser": [],
+  "g-konjunktiv-2-hoeflichkeit": [
+    "a2-telc-konjunktiv-2-polite-requests"
+  ],
+  "g-indefinitpronomen": [
+    "a2-telc-indefinite-pronouns-welcher-dieser"
+  ],
+  "g-welcher-dieser": [
+    "a2-telc-indefinite-pronouns-welcher-dieser"
+  ],
   "t-urlaub-ausfluege": [],
   "t-bahn-bus-tickets": [
     "a2-telc-vocab-mobility-trains-buses"
@@ -68,15 +84,21 @@
   "k-gruende-nennen": [
     "a2-telc-subordinating-conjunctions-weil-denn"
   ],
-  "k-vergleichen-auswaehlen": [],
+  "k-vergleichen-auswaehlen": [
+    "a2-telc-comparison-choosing"
+  ],
   "k-einladen-zusagen-absagen": [],
   "k-gemeinsam-planen": [
     "a2-telc-speaking-teil3-joint-planning"
   ],
-  "k-wegbeschreibung": [],
+  "k-wegbeschreibung": [
+    "a2-telc-indirect-questions-directions"
+  ],
   "k-sich-entschuldigen": [],
   "k-gratulieren-danken": [],
-  "k-beschreiben": [],
+  "k-beschreiben": [
+    "a2-telc-adjective-endings-definite-describing"
+  ],
   "e-hoeren-1": [
     "a2-telc-listening-teil1-voicemail-notes"
   ],
@@ -120,6 +142,13 @@
     "a2-telc-dative-pronouns-verbs",
     "a2-telc-dative-accusative-objects",
     "a2-telc-accusative-prepositions",
-    "a2-telc-two-way-prepositions"
+    "a2-telc-two-way-prepositions",
+    "a2-telc-comparison-choosing",
+    "a2-telc-adjective-endings-definite-describing",
+    "a2-telc-dass-wenn-clauses",
+    "a2-telc-time-prepositions-dative",
+    "a2-telc-indirect-questions-directions",
+    "a2-telc-konjunktiv-2-polite-requests",
+    "a2-telc-indefinite-pronouns-welcher-dieser"
   ]
 }
