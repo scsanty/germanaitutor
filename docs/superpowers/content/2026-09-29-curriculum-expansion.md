@@ -343,3 +343,117 @@ None for telc B2. Concept links across tracks are added in the final task of the
 - The Schreiben part counts the two formal-letter lessons and the new semi-formal feedback e-mail, so the semi-formal register of the real task is taught. The Sprechen Teil 2 lesson input is a quotation in the old lesson, a newspaper article in the format file; the new objections and steering lesson practises the discussion skills either way.
 - Answer positions of the multiple-choice questions in the new lessons are balanced across all four positions, and the true/false answers in the new listening lesson split five and five.
 - Placement: grammar and vocabulary lessons sit in ranks 1 to 4 by difficulty; the new speaking, writing and listening lessons sit in ranks 2 and 3 after the lessons they build on.
+
+## telc C1
+
+The telc C1 seed now has 42 lessons in 4 milestones; 22 of them are new in this expansion. Every one of the 43 inventory items and all 11 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | University vocabulary and presenting / Hochschulwortschatz und Präsentieren | 12 | 6 | Vocabulary for university life and academic terms, word formation, themes from business, language and literature to psychology, medicine and energy, discourse markers, and giving an academic presentation, summarising a partner's talk and answering questions on it. |
+| 2 | Features of academic language / Merkmale der Wissenschaftssprache | 16 | 10 | How academic German works: nominal style, register, advanced connectors and complex sentences, fixed phrases, genitive prepositions and degrees of certainty, with vocabulary on law, technology, media, history and values, hedging and recommending, lecture notes, selective reading, the language elements and a written statement. |
+| 3 | Complex structures and detailed texts / Komplexe Strukturen und anspruchsvolle Texte | 11 | 6 | The gerundive, participial attributes, complex conditionals, reported speech, the subjectless passive and information structure, with reporting sources, moderating and persuading, text reconstruction, detailed reading with right, wrong and not in the text, and expert interviews. |
+| 4 | Data analysis and academic debate / Datenanalyse und akademische Debatte | 3 | 0 | Describe and synthesise data from charts, match short lectures to speakers and hold an academic debate. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Switching between nominal and verbal style | grammar | **`c1-telc-nominalstil-funktionsverbgefuege`** |
+| Extended participial constructions (multi-level, left-branching attributes) | grammar | **`c1-telc-partizipialattribute-substantivierung`** |
+| Konjunktiv I in reported speech (forming and using it, Konjunktiv II as substitute) | grammar | **`c1-telc-konjunktiv-1-redewiedergabe`** |
+| Quoting and distancing (laut, zufolge, angeblich, wie … berichtet) | grammar | **`c1-telc-konjunktiv-1-redewiedergabe`** |
+| Advanced connectors (zumal, insofern … als, wenngleich, sofern, es sei denn, geschweige denn) | grammar | **`c1-telc-konnektoren-komplexe-satzgefuege`**<br>`c1-telc-diskursmarker-ergaenzungen` |
+| Function verb constructions with passive and aspect meaning (kommen/bringen, setzen/geraten pairs: zur Anwendung kommen, in Gang setzen, unter Druck geraten) | grammar | **`c1-telc-nominalstil-funktionsverbgefuege`** |
+| Register: choosing formal, neutral and colloquial forms | grammar | **`c1-telc-register-formell-neutral-umgangssprachlich`**<br>`c1-telc-wissenschaftssprache-merkmale` |
+| Degrees of certainty (modal verbs in the past: muss gewesen sein; modal adverbs: vermutlich, zweifellos) | grammar | **`c1-telc-vermutungsgrade-modalpartikeln`** |
+| Gerundive (die zu lösende Aufgabe) | grammar | `c1-telc-modale-infinitive-und-gerundiv` |
+| Subjectless passive and impersonal constructions (Es wird gearbeitet; Hier wird nicht geraucht) | grammar | **`c1-telc-subjektloses-passiv-informationsstruktur`** |
+| Complex sentences with several levels of subordinate clauses | grammar | **`c1-telc-konnektoren-komplexe-satzgefuege`** |
+| Conditionals without wenn (Sollten Sie Fragen haben, …; Hätte ich das gewusst, …) | grammar | `c1-telc-konditionale-satzgefuege-irreales` |
+| Fixed prepositional phrases (im Hinblick auf, in Bezug auf, unter Berücksichtigung) | grammar | **`c1-telc-feste-praepositionalphrasen`** |
+| Formal genitive prepositions (zwecks, mangels, seitens, ungeachtet, zugunsten, kraft) | grammar | `c1-telc-angaben-praepositionen-genitiv` |
+| Word formation: complex compounds, derivation and verb prefixes | grammar | **`c1-telc-wortbildung-komposita-ableitung-praefixe`** |
+| Modal particles in combination and for nuance (doch mal, ja wohl, schon, bloß, etwa) | grammar | **`c1-telc-vermutungsgrade-modalpartikeln`** |
+| Information structure: the front field, topic and focus, emphasis through word order | grammar | **`c1-telc-subjektloses-passiv-informationsstruktur`** |
+| Nominalised adjectives and participles (der Betroffene, das Erreichte, die Beteiligten) | grammar | **`c1-telc-partizipialattribute-substantivierung`** |
+| Science, research and the scientific method | theme | `c1-telc-abstrahierende-adjektive-und-nomen`<br>`c1-telc-funktionsverbgefuege-wissenschaft` |
+| University study and academic life | theme | `c1-telc-fachwortschatz-hochschulkontext` |
+| The economy, globalisation and trade | theme | **`c1-telc-vocab-wirtschaft-unternehmen`** |
+| Business, management and leadership | theme | **`c1-telc-vocab-wirtschaft-unternehmen`** |
+| The ethics of technology and AI | theme | **`c1-telc-vocab-technikethik-medienwandel`** |
+| Language, multilingualism and identity | theme | **`c1-telc-vocab-sprache-literatur`** |
+| Literature, criticism and cultural debate | theme | **`c1-telc-vocab-sprache-literatur`** |
+| Psychology and human behaviour | theme | **`c1-telc-vocab-psychologie-medizin`** |
+| Law, justice and rights | theme | **`c1-telc-vocab-recht-demokratie`** |
+| Democracy, civil society and political theory | theme | **`c1-telc-vocab-recht-demokratie`** |
+| Journalism and the changing media landscape | theme | **`c1-telc-vocab-technikethik-medienwandel`** |
+| Medicine, health systems and bioethics | theme | **`c1-telc-vocab-psychologie-medizin`** |
+| Energy, resources and environmental policy | theme | **`c1-telc-vocab-energie-umweltpolitik`** |
+| History and remembrance culture | theme | **`c1-telc-vocab-geschichte-werte`** |
+| Values, ethics and philosophy | theme | **`c1-telc-vocab-geschichte-werte`** |
+| Arguing a nuanced position and weighing evidence | communication | `c1-telc-schriftlicher-ausdruck-stellungnahme`<br>`c1-telc-muendlicher-ausdruck-teil2-diskussion` |
+| Giving an academic presentation | communication | `c1-telc-muendlicher-ausdruck-teil1a-praesentation` |
+| Asking follow-up questions and giving feedback on a talk | communication | `c1-telc-muendlicher-ausdruck-teil1b-nachfragen` |
+| Paraphrasing, quoting and synthesising sources | communication | **`c1-telc-schreiben-quellen-umformulieren`** |
+| Describing and interpreting charts and data | communication | `c1-telc-grafikbeschreibung-und-synthese` |
+| Moderating a discussion and building consensus | communication | **`c1-telc-sprechen-moderieren-ueberzeugen`** |
+| Hedging and qualifying statements (einschränken, abschwächen) | communication | **`c1-telc-sprechen-relativieren-schlussfolgern`** |
+| Reformulating a text for another register or audience | communication | **`c1-telc-schreiben-quellen-umformulieren`** |
+| Drawing conclusions and making recommendations | communication | **`c1-telc-sprechen-relativieren-schlussfolgern`** |
+| Persuading with rhetorical devices | communication | **`c1-telc-sprechen-moderieren-ueberzeugen`** |
+| Reading Part 1 | exam | `c1-telc-leseverstehen-teil2-textrekonstruktion` |
+| Reading Part 2 | exam | **`c1-telc-lesen-selektiv-fragen-absaetze`**<br>`c1-telc-leseverstehen-teil1-sachtext-global` |
+| Reading Part 3 | exam | **`c1-telc-lesen-richtig-falsch-nicht-im-text`**<br>`c1-telc-leseverstehen-teil3-selektiv-detail` |
+| Language elements | exam | `c1-telc-sprachbausteine-grammatik-kollokationen` |
+| Listening Part 1 | exam | `c1-telc-hoerverstehen-teil3-kurzvortraege` |
+| Listening Part 2 | exam | `c1-telc-hoerverstehen-teil2-fachgespraech-interview` |
+| Listening Part 3 | exam | `c1-telc-hoerverstehen-teil1-vorlesungsmitschrift` |
+| Writing | exam | `c1-telc-schriftlicher-ausdruck-stellungnahme` |
+| Speaking Part 1A | exam | `c1-telc-muendlicher-ausdruck-teil1a-praesentation` |
+| Speaking Part 1B | exam | **`c1-telc-sprechen-zusammenfassung-anschlussfrage`** |
+| Speaking Part 2 | exam | `c1-telc-muendlicher-ausdruck-teil2-diskussion` |
+| Sprachbausteine-style gap-fill practice | exam | `c1-telc-sprachbausteine-grammatik-kollokationen` |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `c1-telc-konjunktiv-1-redewiedergabe` | Reported Speech with Konjunktiv I, and Distancing from a Claim / Indirekte Rede mit Konjunktiv I und Distanzierung | 3. Complex structures and detailed texts | grammar | 7 | Konjunktiv I lets you report what someone else said without vouching for it. |
+| `c1-telc-partizipialattribute-substantivierung` | Extended Participial Attributes and Nominalised Adjectives / Erweiterte Partizipialattribute und substantivierte Adjektive | 3. Complex structures and detailed texts | grammar | 7 | Participles can stand before a noun like adjectives and take adjective endings. |
+| `c1-telc-nominalstil-funktionsverbgefuege` | Nominal Style and Function Verb Constructions / Nominalstil und Funktionsverbgefüge | 2. Features of academic language | grammar | 7 | Nominal style packs information into nouns, which is typical of academic and official German. |
+| `c1-telc-konnektoren-komplexe-satzgefuege` | Advanced Connectors and Multi-Level Complex Sentences / Fortgeschrittene Konnektoren und komplexe Satzgefüge | 2. Features of academic language | grammar | 8 | Advanced connectors let you weigh arguments precisely. |
+| `c1-telc-vermutungsgrade-modalpartikeln` | Degrees of Certainty and Modal Particles / Grade der Gewissheit und Modalpartikeln | 2. Features of academic language | grammar | 8 | German expresses how sure the speaker is with modal verbs and modal adverbs. |
+| `c1-telc-subjektloses-passiv-informationsstruktur` | The Subjectless Passive and Information Structure / Das subjektlose Passiv und die Informationsstruktur | 3. Complex structures and detailed texts | grammar | 8 | Verbs without an accusative object can form a passive that has no subject at all: Hier wird nicht geraucht, Es wird gearbeitet. |
+| `c1-telc-feste-praepositionalphrasen` | Fixed Prepositional Phrases in Formal Texts / Feste Präpositionalverbindungen in formellen Texten | 2. Features of academic language | grammar | 7 | Formal and academic German likes fixed prepositional phrases that work like single prepositions. |
+| `c1-telc-register-formell-neutral-umgangssprachlich` | Register: Formal, Neutral and Colloquial German / Register: formelles, neutrales und umgangssprachliches Deutsch | 2. Features of academic language | grammar | 7 | The same message can be said in three registers, and at C1 you are expected to choose the right one for the situation. |
+| `c1-telc-wortbildung-komposita-ableitung-praefixe` | Word Formation: Compounds, Derivation and Verb Prefixes / Wortbildung: Komposita, Ableitung und Verbpräfixe | 1. University vocabulary and presenting | grammar | 7 | German builds long words from short parts, and understanding the parts lets you decode unknown words. |
+| `c1-telc-vocab-wirtschaft-unternehmen` | Vocabulary: The Economy, Globalisation and Business Leadership / Wortschatz: Wirtschaft, Globalisierung und Unternehmensführung | 1. University vocabulary and presenting | vocabulary | 8 | The economy and globalisation: die Globalisierung, die Lieferkette (supply chain), die Wertschöpfung (value creation), der Protektionismus (protecting domestic business through tariffs), das Handelsabkommen (trade agreement), die Inflation, die Wettbewerbsfähigkeit (competitiveness). |
+| `c1-telc-vocab-recht-demokratie` | Vocabulary: Law, Justice and Democratic Society / Wortschatz: Recht, Gerechtigkeit und demokratische Gesellschaft | 2. Features of academic language | vocabulary | 8 | Law and justice: der Rechtsstaat (state governed by law), die Grundrechte (fundamental rights), die Unschuldsvermutung (presumption of innocence), das Urteil (judgment), die Klage (lawsuit), die Berufung (appeal), der Grundsatz (principle). |
+| `c1-telc-vocab-technikethik-medienwandel` | Vocabulary: Technology Ethics, AI and the Changing Media / Wortschatz: Technikethik, künstliche Intelligenz und Medienwandel | 2. Features of academic language | vocabulary | 8 | Technology ethics and AI: der Algorithmus, die Verzerrung (bias), die Transparenz, die Nachvollziehbarkeit (traceability), die Haftung (liability), der Datenschutz (data protection), die Überwachung (surveillance), autonome Systeme. |
+| `c1-telc-vocab-sprache-literatur` | Vocabulary: Language, Identity, Literature and Cultural Debate / Wortschatz: Sprache, Identität, Literatur und Kulturdebatte | 1. University vocabulary and presenting | vocabulary | 8 | Language and identity: die Mehrsprachigkeit (multilingualism), zweisprachig, der Dialekt, der Spracherwerb (language acquisition), der Sprachwandel (language change), der Anglizismus, die Zugehörigkeit (belonging), die Herkunftssprache (heritage language). |
+| `c1-telc-vocab-psychologie-medizin` | Vocabulary: Psychology, Behaviour, Medicine and Bioethics / Wortschatz: Psychologie, Verhalten, Medizin und Bioethik | 1. University vocabulary and presenting | vocabulary | 8 | Psychology and behaviour: die Wahrnehmung (perception), die Resilienz (resilience), das Vorurteil (prejudice), der Gruppendruck (peer pressure), die Motivation, das Gedächtnis (memory), die Selbstwirksamkeit (self-efficacy). |
+| `c1-telc-vocab-geschichte-werte` | Vocabulary: History, Remembrance Culture, Values and Ethics / Wortschatz: Geschichte, Erinnerungskultur, Werte und Ethik | 2. Features of academic language | vocabulary | 8 | History and remembrance: die Erinnerungskultur (the way a society remembers its past), die Aufarbeitung (critical examination of the past), der Zeitzeuge (eyewitness), die Gedenkstätte (memorial site), die Zäsur (turning point), die Verdrängung (repression, denial), die Wiedervereinigung (reunification). |
+| `c1-telc-vocab-energie-umweltpolitik` | Vocabulary: Energy, Resources and Environmental Policy / Wortschatz: Energie, Ressourcen und Umweltpolitik | 1. University vocabulary and presenting | vocabulary | 7 | Energy policy: die Energiewende (shift from fossil to renewable energy), erneuerbare Energien (renewable energy), der Kohleausstieg (coal phase-out), der Netzausbau (expansion of the grid), die Versorgungssicherheit (security of supply), die Subvention (subsidy), die Emissionen (emissions). |
+| `c1-telc-sprechen-moderieren-ueberzeugen` | Moderating a Discussion and Persuading with Rhetorical Devices / Eine Diskussion moderieren und mit rhetorischen Mitteln überzeugen | 3. Complex structures and detailed texts | speaking | 8 | A moderator opens, steers and closes a discussion without taking sides. |
+| `c1-telc-schreiben-quellen-umformulieren` | Reporting Sources and Reformulating a Text for Another Audience / Quellen wiedergeben und einen Text für ein anderes Publikum umformulieren | 3. Complex structures and detailed texts | writing | 7 | When you report a source, you paraphrase: you keep the meaning but change the wording and the structure. |
+| `c1-telc-sprechen-relativieren-schlussfolgern` | Hedging Statements and Drawing Conclusions with Recommendations / Aussagen relativieren und Schlussfolgerungen mit Empfehlungen ziehen | 2. Features of academic language | speaking | 8 | At C1 you rarely state something as absolute truth. |
+| `c1-telc-lesen-selektiv-fragen-absaetze` | telc Reading Part 2: Matching Questions to Paragraphs (Selective Reading) / telc Leseverstehen Teil 2: Fragen den Absätzen zuordnen (Selektives Verstehen) | 2. Features of academic language | reading | 4 | In telc C1 Reading Part 2 (Selektives Verstehen, 25 minutes, 12 points) you read one text divided into the paragraphs a to e, plus six questions. |
+| `c1-telc-lesen-richtig-falsch-nicht-im-text` | telc Reading Part 3: Right, Wrong or Not in the Text, and Choosing a Heading / telc Leseverstehen Teil 3: richtig, falsch oder nicht im Text, und die passende Überschrift | 3. Complex structures and detailed texts | reading | 5 | In telc C1 Reading Part 3 (Detail- und Globalverstehen, 25 minutes, 24 points) you read one long text and eleven statements. |
+| `c1-telc-sprechen-zusammenfassung-anschlussfrage` | telc Speaking Part 1B: Summarising Your Partner's Talk and Asking a Follow-up Question / telc Mündlicher Ausdruck Teil 1B: Den Vortrag des Partners zusammenfassen und eine Anschlussfrage stellen | 1. University vocabulary and presenting | speaking | 6 | In telc C1 Speaking Part 1B (about 4 minutes, 12 points) you listen to your partner's presentation from Part 1A. |
+
+### 3. Concept links added
+
+None for telc C1. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- The existing lessons were credited only where their explanation teaches the item (and every part its label names) and at least 2 exercises practise it. Items whose label names a part the old lesson does not teach (advanced connectors, function verb constructions, register) have a new lesson alongside the existing one.
+- Existing exam lessons are credited by the format their explanation teaches, not by their title. Three carry a different Teil label from the part they cover: `c1-telc-leseverstehen-teil2-textrekonstruktion` (labelled Teil 2) covers Reading Part 1 (text reconstruction); `c1-telc-hoerverstehen-teil3-kurzvortraege` (labelled Teil 3) covers Listening Part 1 (matching eight opinions); `c1-telc-hoerverstehen-teil1-vorlesungsmitschrift` (labelled Teil 1) covers Listening Part 3 (lecture and note-taking). Smaller deviations from the format file are left as they were: the writing lesson speaks of two quotations where the real task offers a choice of two topics, and the discussion lesson gives 5 minutes where the format file says about 6.
+- Partial listings: `c1-telc-wissenschaftssprache-merkmale` (register) and `c1-telc-diskursmarker-ergaenzungen` (advanced connectors) teach only part of their item and are listed beside the new lesson that covers it. `c1-telc-leseverstehen-teil1-sachtext-global` (global heading matching) is listed beside Reading Part 2, and `c1-telc-leseverstehen-teil3-selektiv-detail` (three-option multiple choice) beside Reading Part 3; neither teaches the real selective-matching or right/wrong/not-in-the-text format, so the new exam lessons carry the credit.
+- Pairs: many new lessons cover two inventory items, each with its own explanation section and at least 2 practices of its own (for example Konjunktiv I + distancing, participial attributes + nominalised adjectives, nominal style + function verb constructions, and six vocabulary pairs). The communication pairs (moderating + rhetoric, sources + register, hedging + recommending) were written through the merge script.
+- The Sprachbausteine lesson (`c1-telc-sprachbausteine-grammatik-kollokationen`) uses multiple choice and fill_blank, not cloze. By preflight ruling N3 (provisional default) it counts for the gap-fill practice item and the Sprachbausteine part; no new cloze lesson was written.
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are balanced across all four positions (position 0: 18 of 84), and the right/wrong/not-in-the-text answers in the new Reading Part 3 lesson split three, three and three across the statements.
+- Placement: lessons sit by prerequisites and difficulty. Rank 2 is crowded (16 lessons) because most academic-language lessons build on the academic-language base lesson of that rank.

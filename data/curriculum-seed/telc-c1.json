@@ -1,5 +1,5 @@
 {
-  "seedVersion": "15",
+  "seedVersion": "16",
   "formatVersion": 3,
   "track": "telc",
   "level": "C1",
@@ -837,6 +837,71 @@
         "Das trifft nur bis zu einem gewissen Grad zu.",
         "Aus diesen Zahlen lässt sich schließen, dass das Angebot gut genutzt wird.",
         "Es empfiehlt sich, das Angebot zunächst in einer Pilotphase zu testen."
+      ]
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "reading",
+      "title": "telc Reading Part 2: Matching Questions to Paragraphs (Selective Reading)",
+      "explanation": "In telc C1 Reading Part 2 (Selektives Verstehen, 25 minutes, 12 points) you read one text divided into the paragraphs a to e, plus six questions. For each question you decide in which paragraph the answer is found. There is only one right solution per question, but each paragraph can answer several questions, and a paragraph may answer none.\nThe questions paraphrase the text, so identical words are often a trap. Read a question first and underline the kind of information it wants (a reason, a number, a criticism, a solution, a condition). Then scan the paragraphs for that kind of information and compare the meaning, not the words. Do not read every paragraph word by word: this part tests selective reading, not global understanding. If two paragraphs seem to fit, check which one answers the question completely.",
+      "examples": [
+        "Frage: Wo wird ein Vorschlag zur Finanzierung gemacht? Gesucht ist ein Vorschlag, kein bestimmtes Wort.",
+        "Ein Absatz kann zwei Fragen beantworten, zum Beispiel eine zu Kosten und eine zu Kritik an der Finanzierung.",
+        "Frage: In welchem Absatz geht es um Nachteile für Anwohner? Gesucht ist eine Auswirkung auf eine Gruppe."
+      ],
+      "titleDe": "telc Leseverstehen Teil 2: Fragen den Absätzen zuordnen (Selektives Verstehen)",
+      "explanationDe": "Im telc-C1-Leseverstehen Teil 2 (Selektives Verstehen, 25 Minuten, 12 Punkte) lesen Sie einen Text mit den Absätzen a bis e und sechs Fragen. Zu jeder Frage entscheiden Sie, in welchem Absatz die Antwort steht. Pro Frage gibt es nur eine richtige Lösung, aber ein Absatz kann mehrere Fragen beantworten, und ein Absatz kann auch keine Frage beantworten.\nDie Fragen umschreiben den Text, deshalb sind gleiche Wörter oft eine Falle. Lesen Sie zuerst die Frage und unterstreichen Sie, welche Art von Information gesucht wird (ein Grund, eine Zahl, eine Kritik, eine Lösung, eine Bedingung). Suchen Sie dann in den Absätzen nach dieser Information und vergleichen Sie die Bedeutung, nicht die Wörter. Lesen Sie nicht jeden Absatz Wort für Wort: Dieser Teil prüft das selektive Lesen, nicht das globale Verstehen. Wenn zwei Absätze passen, prüfen Sie, welcher die Frage vollständig beantwortet.",
+      "examplesDe": [
+        "Frage: Wo wird ein Vorschlag zur Finanzierung gemacht? Gesucht ist ein Vorschlag, kein bestimmtes Wort.",
+        "Ein Absatz kann zwei Fragen beantworten, zum Beispiel eine zu Kosten und eine zu Kritik an der Finanzierung.",
+        "Frage: In welchem Absatz geht es um Nachteile für Anwohner? Gesucht ist eine Auswirkung auf eine Gruppe."
+      ]
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "reading",
+      "title": "telc Reading Part 3: Right, Wrong or Not in the Text, and Choosing a Heading",
+      "explanation": "In telc C1 Reading Part 3 (Detail- und Globalverstehen, 25 minutes, 24 points) you read one long text and eleven statements. For each statement you decide: richtig (+), falsch (–) or nicht im Text (x). In task 12 you choose the heading (a, b or c) that best matches the message of the whole text.\nChoose + when the text says the same in other words. Choose – when the text says the opposite or gives a different detail (a number, a reason, a person). Choose x when the topic sounds plausible but the text says nothing about it: never use your own knowledge. A common trap is a statement that adds a word like immer, ausschließlich or bereits that the text does not support. For the heading, ask which one covers the whole text; wrong headings are too narrow (one detail), too extreme, or about another topic.",
+      "examples": [
+        "Text: „Das Museum ist montags geschlossen.“ Aussage: „Das Museum ist am Montag geöffnet.“ Lösung: falsch (–).",
+        "Text: „Das Museum ist montags geschlossen.“ Aussage: „Das Museum besitzt einen Skulpturengarten.“ Lösung: nicht im Text (x).",
+        "Die Aussage „Alle Besucher kommen aus dem Ausland“ ist verdächtig, weil „alle“ selten im Text steht."
+      ],
+      "titleDe": "telc Leseverstehen Teil 3: richtig, falsch oder nicht im Text, und die passende Überschrift",
+      "explanationDe": "Im telc-C1-Leseverstehen Teil 3 (Detail- und Globalverstehen, 25 Minuten, 24 Punkte) lesen Sie einen langen Text und elf Aussagen. Zu jeder Aussage entscheiden Sie: richtig (+), falsch (–) oder nicht im Text (x). In Aufgabe 12 wählen Sie die Überschrift (a, b oder c), die zur Aussage des ganzen Textes am besten passt.\nWählen Sie +, wenn der Text dasselbe mit anderen Worten sagt. Wählen Sie –, wenn der Text das Gegenteil sagt oder ein anderes Detail nennt (eine Zahl, einen Grund, eine Person). Wählen Sie x, wenn das Thema möglich klingt, der Text aber nichts dazu sagt: Benutzen Sie nie Ihr eigenes Wissen. Eine häufige Falle ist eine Aussage mit einem Wort wie immer, ausschließlich oder bereits, das der Text nicht stützt. Bei der Überschrift fragen Sie, welche den ganzen Text abdeckt. Falsche Überschriften sind zu eng (nur ein Detail), zu extrem oder passen zu einem anderen Thema.",
+      "examplesDe": [
+        "Text: „Das Museum ist montags geschlossen.“ Aussage: „Das Museum ist am Montag geöffnet.“ Lösung: falsch (–).",
+        "Text: „Das Museum ist montags geschlossen.“ Aussage: „Das Museum besitzt einen Skulpturengarten.“ Lösung: nicht im Text (x).",
+        "Die Aussage „Alle Besucher kommen aus dem Ausland“ ist verdächtig, weil „alle“ selten im Text steht."
+      ]
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "speaking",
+      "title": "telc Speaking Part 1B: Summarising Your Partner's Talk and Asking a Follow-up Question",
+      "explanation": "In telc C1 Speaking Part 1B (about 4 minutes, 12 points) you listen to your partner's presentation from Part 1A. Afterwards you summarise what he or she said (about 2 minutes) and ask at least one follow-up question (Anschlussfrage). The summary is assessed for completeness and accuracy, so make notes while you listen: the topic, three main points and the conclusion.\nStructure the summary clearly and report, do not comment: Du hast in deinem Vortrag dargestellt, dass … Als erstes Argument hast du genannt, … Dein Fazit war, dass … Keep your own opinion out of the summary. Then ask a real question that goes beyond the talk, for example about consequences, a counter-position or a missing aspect: Mich würde interessieren, wie du … einschätzt. Trivial questions such as asking for a repetition lose points.",
+      "examples": [
+        "Du hast in deinem Vortrag dargestellt, dass sich Kinder Sprachen früh besonders leicht aneignen.",
+        "Als zweites Argument hast du genannt, dass frühe Mehrsprachigkeit die Konzentration fördert.",
+        "Dein Fazit war, dass der Staat die Ausbildung der Fachkräfte fördern sollte.",
+        "Mich würde interessieren, wie du die Kosten für kleinere Gemeinden einschätzt."
+      ],
+      "titleDe": "telc Mündlicher Ausdruck Teil 1B: Den Vortrag des Partners zusammenfassen und eine Anschlussfrage stellen",
+      "explanationDe": "Im telc-C1-Mündlichen-Ausdruck Teil 1B (etwa 4 Minuten, 12 Punkte) hören Sie die Präsentation Ihres Partners aus Teil 1A. Danach fassen Sie zusammen, was er oder sie gesagt hat (etwa 2 Minuten), und stellen mindestens eine Anschlussfrage. Die Zusammenfassung wird nach Vollständigkeit und Genauigkeit bewertet. Machen Sie sich deshalb beim Zuhören Notizen: das Thema, drei Hauptpunkte und das Fazit.\nGliedern Sie die Zusammenfassung klar und berichten Sie, ohne zu kommentieren: Du hast in deinem Vortrag dargestellt, dass … Als erstes Argument hast du genannt, … Dein Fazit war, dass … Ihre eigene Meinung gehört nicht in die Zusammenfassung. Stellen Sie danach eine echte Frage, die über den Vortrag hinausgeht, zum Beispiel nach Folgen, nach einer Gegenposition oder nach einem fehlenden Aspekt: Mich würde interessieren, wie du … einschätzt. Banale Fragen, etwa die Bitte um eine Wiederholung, bringen keine Punkte.",
+      "examplesDe": [
+        "Du hast in deinem Vortrag dargestellt, dass sich Kinder Sprachen früh besonders leicht aneignen.",
+        "Als zweites Argument hast du genannt, dass frühe Mehrsprachigkeit die Konzentration fördert.",
+        "Dein Fazit war, dass der Staat die Ausbildung der Fachkräfte fördern sollte.",
+        "Mich würde interessieren, wie du die Kosten für kleinere Gemeinden einschätzt."
       ]
     }
   ],
@@ -4331,6 +4396,365 @@
         "modelAnswer": "Aus diesen Zahlen lässt sich schließen, dass die Studierenden das Angebot gut annehmen, die Lehrenden es aber noch zu wenig in die Lehre einbinden. Daraus folgt, dass vor allem die Lehrenden besser informiert werden müssen. Ich schlage deshalb vor, kurze Schulungen für Lehrende anzubieten. Außerdem empfiehlt es sich, die Bibliothek in die Kursbeschreibungen aufzunehmen, damit die Nutzung selbstverständlich wird.",
         "minSeconds": 40
       }
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze__ex0",
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie gehen Sie in Leseverstehen Teil 2 am besten vor?",
+        "options": [
+          "Alle Absätze zuerst Wort für Wort übersetzen",
+          "Zuerst die Frage lesen, die gesuchte Information bestimmen und die Absätze danach gezielt durchsuchen",
+          "Nur nach Wörtern suchen, die in Frage und Absatz identisch sind",
+          "Die Absätze der Reihe nach den Fragen zuweisen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze__ex1",
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Laut Aufgabenstellung kann jeder Absatz ...",
+        "options": [
+          "höchstens eine Frage beantworten.",
+          "genau zwei Fragen beantworten.",
+          "Antworten auf mehrere Fragen enthalten.",
+          "nie mehrfach gewählt werden."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze__ex2",
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "type": "matching",
+      "content": {
+        "instruction": {
+          "en": "In which paragraph (a–e) do you find the answer to each question? Each paragraph can answer several questions.",
+          "de": "In welchem Absatz (a–e) finden Sie die Antwort auf die Fragen? Jeder Absatz kann Antworten auf mehrere Fragen enthalten."
+        },
+        "items": [
+          "Welcher Absatz benennt Bedingungen, unter denen neu gepflanzte Bäume in der Stadt häufig eingehen?",
+          "In welchem Absatz wird erklärt, wie Bäume ihre Umgebung abkühlen?",
+          "Wo wird eine bauliche Lösung beschrieben, die Regenwasser für die Wurzeln aufbewahrt?",
+          "In welchem Absatz geht es um die Frage, wer die laufenden Pflegearbeiten übernimmt?",
+          "Wo wird erwähnt, dass sich die Eignung neuer Baumarten erst spät abschätzen lässt?",
+          "Wo wird Kritik an der Verlagerung einer öffentlichen Aufgabe geübt?"
+        ],
+        "targets": [
+          "Absatz a: Ein ausgewachsener Straßenbaum verdunstet an heißen Tagen mehrere hundert Liter Wasser und entzieht seiner Umgebung dabei Wärme. Messungen in dicht bebauten Vierteln zeigen, dass die Lufttemperatur unter Baumkronen um bis zu vier Grad niedriger liegt als auf einer unbeschatteten Fläche. Dieser Effekt setzt allerdings voraus, dass die Wurzeln genug Feuchtigkeit finden; trocknet der Boden aus, schließt der Baum seine Poren und kühlt kaum noch.",
+          "Absatz b: Der Straßenraum ist für junge Bäume ein feindlicher Standort. Asphalt und Pflaster lassen kaum Regen in den Boden sickern, die Wurzeln finden in schmalen Baumscheiben wenig Platz, und im Winter belastet Streusalz das Erdreich. In manchen Städten überlebt deshalb nicht einmal die Hälfte der neu gepflanzten Bäume die ersten zehn Jahre.",
+          "Absatz c: Pflanzen ist vergleichsweise günstig, die jahrelange Pflege dagegen nicht. Da viele Kommunen bei den Grünflächenämtern sparen müssen, fehlt häufig das Personal zum Wässern. Einige Städte setzen daher auf Gießpatenschaften, bei denen Anwohner freiwillig Wasser zu den Bäumen vor ihrer Haustür tragen. Kritiker bemängeln, dass damit eine öffentliche Aufgabe auf Ehrenamtliche abgewälzt werde.",
+          "Absatz d: Weil klassische Arten wie Linde oder Ahorn unter zunehmender Trockenheit leiden, testen Forschende robustere Sorten, etwa Zerr-Eiche, Ginkgo oder Zürgelbaum. Dazu wurden in mehreren Städten Versuchsflächen angelegt. Wie gut die Arten tatsächlich zurechtkommen, wird sich jedoch erst nach Jahrzehnten beurteilen lassen, denn Bäume reagieren langsam auf Veränderungen.",
+          "Absatz e: Vielversprechend ist das Konzept der Schwammstadt. Unter dem Straßenbelag werden Speicher aus grobem Schotter angelegt, die bei Starkregen Wasser aufnehmen und es später an die Wurzeln abgeben. Voraussetzung ist, dass Verkehrs-, Wasser- und Grünplaner das Vorhaben von Beginn an gemeinsam entwerfen; ein nachträglicher Einbau gilt als kaum bezahlbar."
+        ],
+        "answers": [
+          1,
+          0,
+          4,
+          2,
+          3,
+          2
+        ],
+        "allowNone": false
+      }
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze__ex3",
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "type": "matching",
+      "content": {
+        "instruction": {
+          "en": "In which paragraph (a–d) do you find the answer to each question? Each paragraph can answer several questions.",
+          "de": "In welchem Absatz (a–d) finden Sie die Antwort auf die Fragen? Jeder Absatz kann Antworten auf mehrere Fragen enthalten."
+        },
+        "items": [
+          "Welcher Absatz erläutert, warum das bisherige Bezahlmodell für Bibliotheken teuer ist?",
+          "Wo ist von einem Nachteil die Rede, der vor allem Forschende ohne eigene Projektgelder trifft?",
+          "In welchem Absatz geht es darum, woran man seriöse Zeitschriften erkennen kann?",
+          "Wo wird beschrieben, dass sich der Zugang für Wissenschaftler in ärmeren Ländern verbessert?",
+          "In welchem Absatz wird die Befürchtung genannt, dass Texte ohne fachliche Prüfung erscheinen?"
+        ],
+        "targets": [
+          "Absatz a: Wissenschaftliche Zeitschriften finanzierten sich lange über Abonnements. Hochschulbibliotheken müssen dafür Jahr für Jahr Millionenbeträge aufbringen, obwohl die Forschung, die dort erscheint, meist mit öffentlichen Mitteln entstanden ist. Open Access kehrt die Logik um: Die Artikel sind für alle kostenlos lesbar.",
+          "Absatz b: Das Modell hat jedoch einen Haken. Häufig zahlen nun die Autoren eine Veröffentlichungsgebühr, die mehrere tausend Euro betragen kann. Wer über keine Drittmittel verfügt, etwa Promovierende an kleinen Instituten, steht dadurch vor einer finanziellen Hürde.",
+          "Absatz c: Kritiker warnen zudem vor unseriösen Anbietern, die gegen Bezahlung nahezu jeden Beitrag drucken, ohne ihn fachlich zu begutachten. Als Orientierung dienen Verzeichnisse, in denen Zeitschriften aufgeführt sind, die bestimmte Qualitätsstandards einhalten.",
+          "Absatz d: Für Forschende in ärmeren Ländern bedeutet freier Zugang einen enormen Gewinn, denn sie konnten sich die teuren Abonnements bisher oft nicht leisten. Damit sie umgekehrt nicht an den Gebühren scheitern, haben viele Verlage Erlassregelungen eingeführt."
+        ],
+        "answers": [
+          0,
+          1,
+          2,
+          3,
+          2
+        ],
+        "allowNone": false
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex0",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Text steht: „Das Museum ist montags geschlossen.“ Wie bewerten Sie die Aussage „Das Museum besitzt einen Skulpturengarten“?",
+        "options": [
+          "richtig (+)",
+          "falsch (–)",
+          "nicht im Text (x)"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex1",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wann wählen Sie „nicht im Text (x)“?",
+        "options": [
+          "Wenn der Text der Aussage widerspricht.",
+          "Wenn der Text die Aussage mit anderen Worten bestätigt.",
+          "Wenn Sie die Aussage für unwahrscheinlich halten.",
+          "Wenn der Text zu der Aussage weder Zustimmung noch Widerspruch enthält."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex2",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Kriterium ist für Aufgabe 12 (Überschrift) am wichtigsten?",
+        "options": [
+          "Die Überschrift enthält viele Wörter aus dem ersten Absatz.",
+          "Die Überschrift fasst den ganzen Text zusammen, nicht nur ein Detail.",
+          "Die Überschrift ist die kürzeste.",
+          "Die Überschrift enthält eine Zahl."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex3",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the text and the statements. Is each statement right (+), wrong (–) or not in the text at all (x)? Then choose the best heading.",
+          "de": "Lesen Sie den Text und die Aussagen. Ist die Aussage richtig (+), falsch (–) oder gar nicht im Text enthalten (x)? Wählen Sie dann die passende Überschrift."
+        },
+        "passage": "Das Recht auf Reparatur\n\nLange galt es als unvermeidlich: Ein defektes Smartphone oder eine kaputte Waschmaschine wird ersetzt, nicht repariert. Hersteller verbauen Akkus fest im Gehäuse, verwenden Spezialschrauben und halten Ersatzteile zurück. Verbraucherschützer sprechen von „geplanter Obsoleszenz“, auch wenn sich eine Absicht der Industrie nur selten nachweisen lässt.\n\nDie Europäische Union will diese Praxis eindämmen. Nach einer neuen Regelung müssen Hersteller bestimmte Geräte auch nach Ablauf der Garantie reparieren oder zumindest Ersatzteile zu angemessenen Preisen liefern. Ob dies im Alltag genügt, bezweifeln Fachleute: Wenn eine Reparatur annähernd so viel kostet wie ein Neugerät, entscheiden sich die meisten Kunden trotzdem für den Neukauf.\n\nUnabhängige Werkstätten beobachten dennoch ein wachsendes Interesse. In Repair-Cafés, die von Freiwilligen betrieben werden, kommen jede Woche Hunderte Menschen zusammen, um gemeinsam Toaster, Lampen und Fahrräder instand zu setzen. Der Trend, so eine Soziologin, sei weniger ökonomisch als kulturell begründet: Wer selbst repariert, erlebt sich wieder als Handelnder und nicht nur als Konsument.",
+        "questions": [
+          {
+            "question": "Die neue EU-Regelung verpflichtet Hersteller auch nach der Garantiezeit zu einer Reparatur oder zur Lieferung von Ersatzteilen.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Verbraucherschützer können beweisen, dass Hersteller ihre Geräte absichtlich kurzlebig bauen.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Die meisten Besucher der Repair-Cafés sind älter als sechzig Jahre.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "In den Repair-Cafés arbeiten ausschließlich bezahlte Fachkräfte.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Fachleute halten es für möglich, dass eine Reparatur im Alltag unattraktiv bleibt, weil sie fast so viel kostet wie ein neues Gerät.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Die Regelung hat die Zahl der Neukäufe bereits spürbar gesenkt.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Aufgabe 12: Welche Überschrift trifft die Aussage des Textes am besten?",
+            "options": [
+              "Warum Smartphones immer billiger werden",
+              "Reparieren statt wegwerfen: Zwischen Gesetz, Geldbeutel und neuem Selbstverständnis",
+              "Hersteller verlieren Prozess um Ersatzteile"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex4",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the text and the statements. Is each statement right (+), wrong (–) or not in the text at all (x)? Then choose the best heading.",
+          "de": "Lesen Sie den Text und die Aussagen. Ist die Aussage richtig (+), falsch (–) oder gar nicht im Text enthalten (x)? Wählen Sie dann die passende Überschrift."
+        },
+        "passage": "Ehrenamt im Wandel\n\nRund 40 Prozent der Menschen in Deutschland engagieren sich ehrenamtlich, doch die Formen verändern sich. Traditionelle Vereine klagen über Nachwuchsmangel: Wer den Vorsitz übernimmt, muss sich oft langfristig binden, Gremienarbeit leisten und für Fehler haften. Viele jüngere Menschen scheuen diese Verpflichtungen.\n\nDagegen wächst die Zahl projektbezogener Engagements. Man hilft für ein Wochenende in einer Flüchtlingsunterkunft oder organisiert über digitale Plattformen eine einmalige Aufräumaktion am Flussufer. Das Engagement wird kurzfristiger, dafür oft gezielter. Wohlfahrtsverbände sehen darin eine Chance, fürchten aber, dass Aufgaben, die Kontinuität erfordern, etwa die Pflege Kranker, auf der Strecke bleiben.\n\nDie Politik reagiert mit Förderprogrammen, die vor allem bürokratische Hürden senken sollen. Ob dadurch tatsächlich mehr Menschen gewonnen werden, ist umstritten.",
+        "questions": [
+          {
+            "question": "Wohlfahrtsverbände lehnen projektbezogenes Engagement grundsätzlich ab.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Vereine haben Schwierigkeiten, jüngere Menschen für leitende Ämter zu gewinnen.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Die meisten Ehrenamtlichen engagieren sich in Sportvereinen.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Aufgabe 12: Welche Überschrift trifft die Aussage des Textes am besten?",
+            "options": [
+              "Politik schafft das Ehrenamt ab",
+              "Ehrenamt in der Krise: Warum sich niemand mehr engagiert",
+              "Weniger Bindung, mehr Projekte: Das Ehrenamt verändert sein Gesicht"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex0",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz leitet eine Zusammenfassung des Vortrags passend ein?",
+        "options": [
+          "Zu deiner Präsentation fällt mir nichts ein.",
+          "Ich habe etwas ganz anderes vorbereitet.",
+          "Du hast in deinem Vortrag dargestellt, dass …",
+          "Das war leider ziemlich langweilig."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex1",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Anschlussfrage ist für Teil 1B geeignet?",
+        "options": [
+          "Wie spät ist es?",
+          "Hast du Hunger?",
+          "Wiederholst du bitte deinen Namen?",
+          "Du hast die Kosten betont. Wie siehst du die Auswirkungen auf kleinere Betriebe?"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex2",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Als zentrales Argument hast du ___ , dass die Kosten sinken würden. (nennen, Partizip II)",
+        "correctAnswer": "genannt"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex3",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mich ___ interessieren, ob das auch für kleinere Städte gilt. (werden, Konjunktiv II)",
+        "correctAnswer": "würde"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex4",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Summarise your partner's talk in about two minutes without adding your own opinion, then ask a well-founded follow-up question.",
+          "de": "Fassen Sie den Vortrag Ihres Partners in etwa zwei Minuten zusammen, ohne Ihre eigene Meinung einzubringen, und stellen Sie dann eine fundierte Anschlussfrage."
+        },
+        "prompt": "Ihr Partner hat Folgendes vorgetragen. Thema: Fremdsprachen im Kindergarten. Argument 1: Kinder lernen spielerisch und ohne Akzent. Argument 2: Frühe Mehrsprachigkeit verbessert die Konzentration. Problem: Es fehlen qualifizierte Erzieherinnen und Erzieher. Fazit: Der Staat sollte deren Ausbildung fördern. Fassen Sie den Vortrag zusammen und stellen Sie eine Anschlussfrage.",
+        "modelAnswer": "Du hast in deiner Präsentation dafür plädiert, Fremdsprachen schon im Kindergarten einzuführen. Als erstes Argument hast du genannt, dass Kinder spielerisch und ohne Akzent lernen. Zweitens hast du erklärt, dass frühe Mehrsprachigkeit die Konzentration verbessert. Als Problem hast du den Mangel an qualifizierten Erzieherinnen und Erziehern angesprochen. Dein Fazit war, dass der Staat deren Ausbildung fördern sollte. Mich würde interessieren, wie du verhindern willst, dass Kinder aus sprachlich benachteiligten Familien durch das frühe Angebot zusätzlich unter Druck geraten.",
+        "minSeconds": 60
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex5",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Summarise your partner's talk completely and accurately, then ask a follow-up question about the consequences.",
+          "de": "Fassen Sie den Vortrag Ihres Partners vollständig und genau zusammen und stellen Sie dann eine Anschlussfrage zu den Folgen."
+        },
+        "prompt": "Ihr Partner hat Folgendes vorgetragen. Thema: Weniger Autos in den Innenstädten. Argument 1: Die Luft wird sauberer und der Lärm sinkt. Argument 2: Plätze und Straßen werden zu Orten, an denen man sich gern aufhält. Einwand: Handwerker und Menschen mit Behinderung sind auf das Auto angewiesen. Fazit: Die Einschränkungen sollten schrittweise und mit Ausnahmen eingeführt werden. Fassen Sie den Vortrag zusammen und stellen Sie eine Anschlussfrage zu den Folgen.",
+        "modelAnswer": "Du hast in deinem Vortrag dargelegt, warum es in den Innenstädten weniger Autos geben sollte. Als erstes Argument hast du genannt, dass die Luft sauberer wird und der Lärm sinkt. Zweitens hast du betont, dass Plätze und Straßen zu Orten werden, an denen man sich gern aufhält. Als Einwand hast du erwähnt, dass Handwerker und Menschen mit Behinderung auf das Auto angewiesen sind. Dein Fazit war, dass die Einschränkungen schrittweise und mit Ausnahmen eingeführt werden sollten. Mich würde interessieren, was du für die Geschäfte in der Innenstadt erwartest, wenn weniger Kunden mit dem Auto kommen.",
+        "minSeconds": 60
+      }
     }
   ],
   "prerequisites": [
@@ -4509,6 +4933,18 @@
     {
       "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
       "prerequisiteLessonId": "c1-telc-muendlicher-ausdruck-teil1a-praesentation"
+    },
+    {
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "prerequisiteLessonId": "c1-telc-leseverstehen-teil1-sachtext-global"
+    },
+    {
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "prerequisiteLessonId": "c1-telc-leseverstehen-teil3-selektiv-detail"
+    },
+    {
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "prerequisiteLessonId": "c1-telc-muendlicher-ausdruck-teil1b-nachfragen"
     }
   ],
   "milestones": [
@@ -4518,10 +4954,10 @@
         "track": "telc",
         "level": "C1",
         "title": "University vocabulary and presenting",
-        "description": "Vocabulary for university life and academic terms, discourse markers, and giving an academic presentation and answering questions on it.",
+        "description": "Vocabulary for university life and academic terms, word formation, themes from business, language and literature to psychology, medicine and energy, discourse markers, and giving an academic presentation, summarising a partner's talk and answering questions on it.",
         "difficultyRank": 1,
         "titleDe": "Hochschulwortschatz und Präsentieren",
-        "descriptionDe": "Wortschatz für das Studium und wissenschaftliche Fachbegriffe, Diskursmarker sowie eine wissenschaftliche Präsentation mit anschließenden Fragen."
+        "descriptionDe": "Wortschatz für das Studium und wissenschaftliche Fachbegriffe, Wortbildung, Themen von Wirtschaft, Sprache und Literatur bis zu Psychologie, Medizin und Energie, Diskursmarker sowie eine wissenschaftliche Präsentation, die Zusammenfassung des Vortrags eines Partners und das Beantworten von Fragen."
       },
       "lessonIds": [
         "c1-telc-abstrahierende-adjektive-und-nomen",
@@ -4530,6 +4966,7 @@
         "c1-telc-funktionsverbgefuege-wissenschaft",
         "c1-telc-muendlicher-ausdruck-teil1a-praesentation",
         "c1-telc-muendlicher-ausdruck-teil1b-nachfragen",
+        "c1-telc-sprechen-zusammenfassung-anschlussfrage",
         "c1-telc-vocab-energie-umweltpolitik",
         "c1-telc-vocab-psychologie-medizin",
         "c1-telc-vocab-sprache-literatur",
@@ -4543,16 +4980,17 @@
         "track": "telc",
         "level": "C1",
         "title": "Features of academic language",
-        "description": "How academic German works, genitive prepositions and collocations, with lecture notes, global reading, the language elements and a written statement.",
+        "description": "How academic German works: nominal style, register, advanced connectors and complex sentences, fixed phrases, genitive prepositions and degrees of certainty, with vocabulary on law, technology, media, history and values, hedging and recommending, lecture notes, selective reading, the language elements and a written statement.",
         "difficultyRank": 2,
         "titleDe": "Merkmale der Wissenschaftssprache",
-        "descriptionDe": "Wie wissenschaftliches Deutsch funktioniert, Präpositionen mit Genitiv und Kollokationen, dazu Mitschriften von Vorlesungen, globales Lesen, die Sprachbausteine und eine schriftliche Stellungnahme."
+        "descriptionDe": "Wie wissenschaftliches Deutsch funktioniert: Nominalstil, Register, fortgeschrittene Konnektoren und komplexe Satzgefüge, feste Wendungen, Präpositionen mit Genitiv und Grade der Gewissheit, dazu Wortschatz zu Recht, Technik, Medien, Geschichte und Werten, Relativieren und Empfehlen, Mitschriften von Vorlesungen, selektives Lesen, die Sprachbausteine und eine schriftliche Stellungnahme."
       },
       "lessonIds": [
         "c1-telc-angaben-praepositionen-genitiv",
         "c1-telc-feste-praepositionalphrasen",
         "c1-telc-hoerverstehen-teil1-vorlesungsmitschrift",
         "c1-telc-konnektoren-komplexe-satzgefuege",
+        "c1-telc-lesen-selektiv-fragen-absaetze",
         "c1-telc-leseverstehen-teil1-sachtext-global",
         "c1-telc-nominalstil-funktionsverbgefuege",
         "c1-telc-register-formell-neutral-umgangssprachlich",
@@ -4572,15 +5010,16 @@
         "track": "telc",
         "level": "C1",
         "title": "Complex structures and detailed texts",
-        "description": "The gerundive, modal infinitives and complex conditionals, with text reconstruction, detailed reading and expert interviews.",
+        "description": "The gerundive, participial attributes, complex conditionals, reported speech, the subjectless passive and information structure, with reporting sources, moderating and persuading, text reconstruction, detailed reading with right, wrong and not in the text, and expert interviews.",
         "difficultyRank": 3,
         "titleDe": "Komplexe Strukturen und anspruchsvolle Texte",
-        "descriptionDe": "Gerundivum, modale Infinitive und komplexe Bedingungssätze, dazu Textrekonstruktion, genaues Lesen und Interviews mit Fachleuten."
+        "descriptionDe": "Gerundivum, Partizipialattribute, komplexe Bedingungssätze, indirekte Rede, subjektloses Passiv und Informationsstruktur, dazu Quellen wiedergeben, Moderieren und Überzeugen, Textrekonstruktion, genaues Lesen mit richtig, falsch und nicht im Text sowie Interviews mit Fachleuten."
       },
       "lessonIds": [
         "c1-telc-hoerverstehen-teil2-fachgespraech-interview",
         "c1-telc-konditionale-satzgefuege-irreales",
         "c1-telc-konjunktiv-1-redewiedergabe",
+        "c1-telc-lesen-richtig-falsch-nicht-im-text",
         "c1-telc-leseverstehen-teil2-textrekonstruktion",
         "c1-telc-leseverstehen-teil3-selektiv-detail",
         "c1-telc-modale-infinitive-und-gerundiv",
