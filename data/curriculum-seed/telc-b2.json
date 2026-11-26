@@ -2254,7 +2254,7 @@
       "track": "telc",
       "type": "multiple_choice",
       "content": {
-        "question": "Welcher Satz ist richtig? (Das Subjekt wechselt.)",
+        "question": "Der Chef kommt nicht selbst, sondern schickt seinen Assistenten. Welcher Satz sagt das mit statt dass?",
         "options": [
           "Statt der Chef selbst zu kommen, schickt er seinen Assistenten.",
           "Statt dass der Chef selbst kommt, schickt er seinen Assistenten.",
@@ -2652,7 +2652,7 @@
       "track": "telc",
       "type": "multiple_choice",
       "content": {
-        "question": "Wo ist Tom? Vielleicht steht er im Stau. = Er ___ im Stau stehen.",
+        "question": "Wo ist Tom? Vielleicht steht er im Stau, aber ich bin nicht sicher. = Er ___ im Stau stehen.",
         "options": [
           "muss",
           "soll",
@@ -3879,8 +3879,7 @@
         "textWithBlank": "Wer in Deutschland leben möchte, braucht oft eine ___ . (residence permit)",
         "correctAnswer": "Aufenthaltserlaubnis",
         "acceptableVariants": [
-          "Aufenthaltsgenehmigung",
-          "Aufenthaltstitel"
+          "Aufenthaltsgenehmigung"
         ]
       }
     },
