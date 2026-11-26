@@ -17,8 +17,12 @@
   "g-als-ob": [
     "b2-telc-konjunktiv-2-vergangenheit-als-ob"
   ],
-  "g-partizipialattribute": [],
-  "g-nominalisierung": [],
+  "g-partizipialattribute": [
+    "b2-telc-partizipialattribute-nominalisierung"
+  ],
+  "g-nominalisierung": [
+    "b2-telc-partizipialattribute-nominalisierung"
+  ],
   "g-konnektoren-modal-konsekutiv": [
     "b2-telc-konnektoren-indem-sodass-ohne-statt"
   ],
@@ -26,24 +30,36 @@
     "b2-telc-konzessive-adversative-verbindungen",
     "b2-telc-zwar-aber-einerseits-pro-contra"
   ],
-  "g-modalpartikeln": [],
-  "g-n-deklination-wiederholung": [],
+  "g-modalpartikeln": [
+    "b2-telc-modalpartikeln-doch-ja-mal-eben"
+  ],
+  "g-n-deklination-wiederholung": [
+    "b2-telc-n-deklination-wiederholung"
+  ],
   "g-modalverben-subjektiv": [
     "b2-telc-subjektive-modalverben-futur-vermutung"
   ],
   "g-futur-vermutung": [
     "b2-telc-subjektive-modalverben-futur-vermutung"
   ],
-  "g-relativsaetze-erweitert": [],
+  "g-relativsaetze-erweitert": [
+    "b2-telc-relativsaetze-dessen-deren-wer"
+  ],
   "g-praepositionen-genitiv-erweitert": [
     "b2-telc-praepositionen-genitiv"
   ],
   "g-nomen-verb-verbindungen-formell": [
     "b2-telc-nomen-verb-verbindungen-beruf"
   ],
-  "g-nomen-adjektive-praepositionen": [],
-  "g-infinitiv-vergangenheit-passiv": [],
-  "g-textverweise": [],
+  "g-nomen-adjektive-praepositionen": [
+    "b2-telc-nomen-adjektive-feste-praepositionen"
+  ],
+  "g-infinitiv-vergangenheit-passiv": [
+    "b2-telc-infinitiv-vergangenheit-passiv"
+  ],
+  "g-textverweise": [
+    "b2-telc-textverweise-dies-letzteres-da-woerter"
+  ],
   "t-karriere-arbeitswelt": [],
   "t-kommunikation-beruf": [
     "b2-telc-vocab-berufsalltag-verhandlung"
@@ -134,6 +150,13 @@
     "b2-telc-zwar-aber-einerseits-pro-contra",
     "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
     "b2-telc-konjunktiv-2-vergangenheit-als-ob",
-    "b2-telc-subjektive-modalverben-futur-vermutung"
+    "b2-telc-subjektive-modalverben-futur-vermutung",
+    "b2-telc-partizipialattribute-nominalisierung",
+    "b2-telc-relativsaetze-dessen-deren-wer",
+    "b2-telc-textverweise-dies-letzteres-da-woerter",
+    "b2-telc-modalpartikeln-doch-ja-mal-eben",
+    "b2-telc-n-deklination-wiederholung",
+    "b2-telc-nomen-adjektive-feste-praepositionen",
+    "b2-telc-infinitiv-vergangenheit-passiv"
   ]
 }

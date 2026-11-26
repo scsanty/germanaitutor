@@ -553,6 +553,167 @@
         "Er muss den Bus verpasst haben.",
         "Sie wird die E-Mail wohl nicht gesehen haben."
       ]
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Participial Attributes and Nominalisation: Compact Written Style",
+      "explanation": "A participle can stand before a noun like an adjective and carry the same endings. Partizip I (infinitive + d) is active and happens at the same time: der lesende Student = der Student, der liest. Partizip II is usually passive or finished: das gelöste Problem = das Problem, das gelöst wurde. The participle can take complements, which then stand between the article and the participle: das vom Chef unterschriebene Dokument = das Dokument, das vom Chef unterschrieben wurde. To check the meaning, turn the attribute back into a relative clause.\nNominalisation turns verbs and adjectives into nouns, which makes texts more compact and formal. Verbs often take -ung (entscheiden – die Entscheidung, erhöhen – die Erhöhung), some use the stem (der Besuch, der Beginn), and the infinitive can become a neuter noun (das Lesen). Adjectives take -keit or -heit (schwierig – die Schwierigkeit, frei – die Freiheit). Nouns in -ung, -keit and -heit are feminine. The doer or the object then often moves into the genitive: die Entscheidung des Gremiums.",
+      "examples": [
+        "Die wartenden Fahrgäste ärgerten sich.",
+        "Das vom Chef unterschriebene Dokument liegt auf dem Tisch.",
+        "Wir haben die Entscheidung des Gremiums akzeptiert.",
+        "Die Schwierigkeit des Problems wurde unterschätzt."
+      ],
+      "titleDe": "Partizipialattribute und Nominalisierung: Der kompakte Schriftstil",
+      "explanationDe": "Ein Partizip kann wie ein Adjektiv vor einem Nomen stehen und hat dieselben Endungen. Das Partizip I (Infinitiv + d) ist aktiv und gleichzeitig: der lesende Student = der Student, der liest. Das Partizip II ist meistens passiv oder abgeschlossen: das gelöste Problem = das Problem, das gelöst wurde. Das Partizip kann Ergänzungen haben, die dann zwischen dem Artikel und dem Partizip stehen: das vom Chef unterschriebene Dokument = das Dokument, das vom Chef unterschrieben wurde. Zur Kontrolle machen Sie aus dem Attribut wieder einen Relativsatz.\nBei der Nominalisierung werden Verben und Adjektive zu Nomen. Dadurch werden Texte kürzer und formeller. Verben bekommen oft -ung (entscheiden – die Entscheidung, erhöhen – die Erhöhung), manche nehmen den Stamm (der Besuch, der Beginn), und der Infinitiv kann ein neutrales Nomen werden (das Lesen). Adjektive bekommen -keit oder -heit (schwierig – die Schwierigkeit, frei – die Freiheit). Nomen auf -ung, -keit und -heit sind feminin. Wer etwas tut oder was betroffen ist, steht dann oft im Genitiv: die Entscheidung des Gremiums.",
+      "examplesDe": [
+        "Die wartenden Fahrgäste ärgerten sich.",
+        "Das vom Chef unterschriebene Dokument liegt auf dem Tisch.",
+        "Wir haben die Entscheidung des Gremiums akzeptiert.",
+        "Die Schwierigkeit des Problems wurde unterschätzt."
+      ]
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Relative Clauses with dessen/deren and wer … der",
+      "explanation": "Dessen and deren show possession in a relative clause (\"whose\"). They refer back to the noun before the comma: dessen for masculine and neuter nouns, deren for feminine and plural nouns. The noun that follows has no article, and dessen/deren never change for case: Der Kollege, dessen Auto kaputt ist, kommt später. Die Firma, deren Mitarbeiter streiken, schließt heute. Die Nachbarn, mit deren Kindern wir spielen, sind nett.\nWer begins a general relative clause for \"anyone who\". The main clause often repeats the person with der, den or dem, according to its own case: Wer nicht pünktlich zahlt, der muss Gebühren bezahlen. Wer das Formular nicht ausfüllt, dem kann nicht geholfen werden. If the case is the same in both clauses, the pronoun can be left out.",
+      "examples": [
+        "Der Mann, dessen Tasche gestohlen wurde, rief die Polizei.",
+        "Die Firma, deren Mitarbeiter streiken, schließt heute.",
+        "Wer nicht pünktlich zahlt, muss Gebühren bezahlen.",
+        "Wer das Formular nicht ausfüllt, dem kann nicht geholfen werden."
+      ],
+      "titleDe": "Relativsätze mit dessen/deren und wer … der",
+      "explanationDe": "Dessen und deren zeigen in einem Relativsatz, wem etwas gehört („dessen Auto“). Sie beziehen sich auf das Nomen vor dem Komma: dessen bei maskulinen und neutralen Nomen, deren bei femininen Nomen und im Plural. Das Nomen danach hat keinen Artikel, und dessen/deren ändern sich nie nach dem Kasus: Der Kollege, dessen Auto kaputt ist, kommt später. Die Firma, deren Mitarbeiter streiken, schließt heute. Die Nachbarn, mit deren Kindern wir spielen, sind nett.\nWer leitet einen allgemeinen Relativsatz ein („jeder, der …“). Im Hauptsatz steht oft noch einmal der, den oder dem, je nach Kasus: Wer nicht pünktlich zahlt, der muss Gebühren bezahlen. Wer das Formular nicht ausfüllt, dem kann nicht geholfen werden. Wenn der Kasus in beiden Sätzen gleich ist, kann das Pronomen fehlen.",
+      "examplesDe": [
+        "Der Mann, dessen Tasche gestohlen wurde, rief die Polizei.",
+        "Die Firma, deren Mitarbeiter streiken, schließt heute.",
+        "Wer nicht pünktlich zahlt, muss Gebühren bezahlen.",
+        "Wer das Formular nicht ausfüllt, dem kann nicht geholfen werden."
+      ]
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Text Cohesion: dies, Letzteres and da-Words as Reference Words",
+      "explanation": "Reference words connect sentences and avoid repetition. Dies (or das) refers back to a whole idea in the previous sentence: Der Chef hat die Kündigung zurückgenommen. Dies hat alle überrascht. Ersteres and Letzteres point to the first or the last of two things just named and agree in gender: Frau Klein und Herr Braun wurden eingeladen. Letzterer hat abgesagt.\nDa-compounds (darüber, damit, dafür, darauf, daran) combine da- with the preposition that the verb or noun needs. They refer back to a thing or an idea: Das Unternehmen führt die Vier-Tage-Woche ein. Darüber freuen sich viele. They can also point forward to a following clause or infinitive: Darauf kommt es an: dass wir pünktlich liefern. Ich bitte darum, dass Sie pünktlich sind.\nIn the telc reading and Sprachbausteine parts, ask yourself what a reference word points to before you choose.",
+      "examples": [
+        "Der Chef hat die Kündigung zurückgenommen. Dies hat alle überrascht.",
+        "Frau Klein und Herr Braun wurden eingeladen. Letzterer hat abgesagt.",
+        "Das Unternehmen führt die Vier-Tage-Woche ein. Darüber freuen sich viele.",
+        "Darauf kommt es an: dass wir pünktlich liefern."
+      ],
+      "titleDe": "Textkohärenz: dies, Letzteres und da-Wörter als Verweiswörter",
+      "explanationDe": "Verweiswörter verbinden Sätze und vermeiden Wiederholungen. Dies (oder das) bezieht sich auf einen ganzen Gedanken im vorigen Satz: Der Chef hat die Kündigung zurückgenommen. Dies hat alle überrascht. Ersteres und Letzteres zeigen auf das Erste oder das Letzte von zwei genannten Dingen und passen im Genus: Frau Klein und Herr Braun wurden eingeladen. Letzterer hat abgesagt.\nDa-Wörter (darüber, damit, dafür, darauf, daran) bestehen aus da- und der Präposition, die das Verb oder das Nomen braucht. Sie verweisen zurück auf eine Sache oder einen Gedanken: Das Unternehmen führt die Vier-Tage-Woche ein. Darüber freuen sich viele. Sie können auch nach vorn auf einen folgenden Satz oder Infinitiv zeigen: Darauf kommt es an: dass wir pünktlich liefern. Ich bitte darum, dass Sie pünktlich sind.\nIn den Teilen Lesen und Sprachbausteine der telc-Prüfung fragen Sie sich zuerst, worauf sich ein Verweiswort bezieht.",
+      "examplesDe": [
+        "Der Chef hat die Kündigung zurückgenommen. Dies hat alle überrascht.",
+        "Frau Klein und Herr Braun wurden eingeladen. Letzterer hat abgesagt.",
+        "Das Unternehmen führt die Vier-Tage-Woche ein. Darüber freuen sich viele.",
+        "Darauf kommt es an: dass wir pünktlich liefern."
+      ]
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Modal Particles: doch, ja, mal, eben, halt, eigentlich, wohl",
+      "explanation": "Modal particles are small words that show the speaker's attitude. They have no direct translation and belong mainly to spoken German. They do not change the facts, but they change the tone.\nDoch and mal make requests and suggestions friendlier: Komm doch mal vorbei! Ja shows surprise or something known: Das ist ja interessant! Eben and halt express that something cannot be changed: Das ist eben so. (halt is more colloquial.) Eigentlich asks in a relaxed way or changes the topic: Was machst du eigentlich beruflich? Wohl expresses an assumption: Er ist wohl krank.\nIn the telc oral exam particles make your German sound natural, but use them in moderation. Avoid them in formal letters and e-mails.",
+      "examples": [
+        "Komm doch mal vorbei!",
+        "Das ist ja interessant!",
+        "Was machst du eigentlich beruflich?",
+        "Er ist wohl krank."
+      ],
+      "titleDe": "Modalpartikeln: doch, ja, mal, eben, halt, eigentlich, wohl",
+      "explanationDe": "Modalpartikeln sind kleine Wörter, die die Haltung des Sprechers zeigen. Man kann sie nicht direkt übersetzen, und sie gehören vor allem zur gesprochenen Sprache. Sie ändern nicht die Fakten, aber den Ton.\nDoch und mal machen Bitten und Vorschläge freundlicher: Komm doch mal vorbei! Ja zeigt Überraschung oder etwas Bekanntes: Das ist ja interessant! Eben und halt drücken aus, dass man etwas nicht ändern kann: Das ist eben so. (halt ist umgangssprachlicher.) Eigentlich fragt entspannt nach oder wechselt das Thema: Was machst du eigentlich beruflich? Wohl drückt eine Vermutung aus: Er ist wohl krank.\nIn der mündlichen telc-Prüfung klingt Ihr Deutsch mit Partikeln natürlich, aber verwenden Sie sie nur mäßig. In formellen Briefen und E-Mails vermeiden Sie sie.",
+      "examplesDe": [
+        "Komm doch mal vorbei!",
+        "Das ist ja interessant!",
+        "Was machst du eigentlich beruflich?",
+        "Er ist wohl krank."
+      ]
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "n-Declension Review: Kunde, Student, Journalist, Praktikant",
+      "explanation": "A group of masculine nouns takes the ending -(e)n in every case except the nominative singular. These nouns are people or animals, and most belong to four groups: nouns in -e (der Kunde, der Kollege, der Junge), in -ent (der Student, der Patient, der Präsident), in -ist (der Journalist, der Tourist) and in -ant (der Praktikant, der Lieferant). Der Mensch and der Herr also belong here.\nCompare: Der Kunde ruft an. (nominative) Ich rufe den Kunden an. (accusative) Ich helfe dem Kunden. (dative) Die Wünsche des Kunden sind wichtig. (genitive). Der Name adds -ns in the genitive: der Name – des Namens. Most other masculine nouns, such as der Tisch, do not follow this pattern.",
+      "examples": [
+        "Ich habe den Kunden angerufen.",
+        "Sie hilft dem Studenten bei der Arbeit.",
+        "Wir arbeiten mit einem Praktikanten zusammen.",
+        "Die Fragen des Journalisten waren sehr kritisch."
+      ],
+      "titleDe": "n-Deklination: Wiederholung mit Kunde, Student, Journalist und Praktikant",
+      "explanationDe": "Eine Gruppe maskuliner Nomen hat in allen Fällen außer im Nominativ Singular die Endung -(e)n. Das sind Personen oder Tiere, und die meisten gehören zu vier Gruppen: Nomen auf -e (der Kunde, der Kollege, der Junge), auf -ent (der Student, der Patient, der Präsident), auf -ist (der Journalist, der Tourist) und auf -ant (der Praktikant, der Lieferant). Auch der Mensch und der Herr gehören dazu.\nVergleichen Sie: Der Kunde ruft an. (Nominativ) Ich rufe den Kunden an. (Akkusativ) Ich helfe dem Kunden. (Dativ) Die Wünsche des Kunden sind wichtig. (Genitiv). Der Name hat im Genitiv -ns: der Name – des Namens. Die meisten anderen maskulinen Nomen, zum Beispiel der Tisch, folgen diesem Muster nicht.",
+      "examplesDe": [
+        "Ich habe den Kunden angerufen.",
+        "Sie hilft dem Studenten bei der Arbeit.",
+        "Wir arbeiten mit einem Praktikanten zusammen.",
+        "Die Fragen des Journalisten waren sehr kritisch."
+      ]
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Nouns and Adjectives with Fixed Prepositions",
+      "explanation": "Many nouns and adjectives are always used with one fixed preposition, and the preposition decides the case. You have to learn each combination together with its case. Examples with the dative: Interesse an, Angst vor, abhängig von, zufrieden mit, interessiert an. Examples with the accusative: Hoffnung auf, stolz auf, neugierig auf, verantwortlich für, typisch für.\nMany of them match the verb: sich interessieren für, but Interesse an. Do not transfer the preposition from your own language. With a thing you can use a da-word (Dafür bin ich nicht verantwortlich.), and you ask with wo-: Worauf bist du stolz? With a person you ask with the preposition and the question word: Auf wen bist du stolz?",
+      "examples": [
+        "Ich habe Interesse an dieser Stelle.",
+        "Sie ist stolz auf ihren Erfolg.",
+        "Die Kosten sind abhängig vom Preis der Rohstoffe.",
+        "Er hat Angst vor der Prüfung."
+      ],
+      "titleDe": "Nomen und Adjektive mit festen Präpositionen",
+      "explanationDe": "Viele Nomen und Adjektive stehen immer mit einer festen Präposition, und die Präposition bestimmt den Kasus. Sie müssen jede Verbindung mit ihrem Kasus lernen. Beispiele mit Dativ: Interesse an, Angst vor, abhängig von, zufrieden mit, interessiert an. Beispiele mit Akkusativ: Hoffnung auf, stolz auf, neugierig auf, verantwortlich für, typisch für.\nViele passen zum Verb: sich interessieren für, aber Interesse an. Übertragen Sie die Präposition nicht aus Ihrer Muttersprache. Bei einer Sache können Sie ein da-Wort verwenden (Dafür bin ich nicht verantwortlich.), und Sie fragen mit wo-: Worauf bist du stolz? Bei einer Person fragen Sie mit der Präposition und dem Fragewort: Auf wen bist du stolz?",
+      "examplesDe": [
+        "Ich habe Interesse an dieser Stelle.",
+        "Sie ist stolz auf ihren Erfolg.",
+        "Die Kosten sind abhängig vom Preis der Rohstoffe.",
+        "Er hat Angst vor der Prüfung."
+      ]
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Infinitive Clauses in the Past and in the Passive",
+      "explanation": "An infinitive clause with zu can express an earlier action. Use the Partizip II + haben or sein + zu: Er freut sich, den Wettbewerb gewonnen zu haben. Sie ist froh, rechtzeitig angekommen zu sein. The auxiliary is the same as in the Perfekt. This form needs the same subject in both clauses and shows that the action in the infinitive clause happened before the action in the main clause.\nThe passive infinitive is Partizip II + zu werden: Er hofft, bald befördert zu werden. For an earlier passive action use Partizip II + worden zu sein: Sie behauptet, nicht informiert worden zu sein. Note that worden stays before zu sein.",
+      "examples": [
+        "Er freut sich, den Wettbewerb gewonnen zu haben.",
+        "Sie ist froh, rechtzeitig angekommen zu sein.",
+        "Er hofft, bald befördert zu werden.",
+        "Sie behauptet, nicht informiert worden zu sein."
+      ],
+      "titleDe": "Infinitivsätze in der Vergangenheit und im Passiv",
+      "explanationDe": "Ein Infinitivsatz mit zu kann eine frühere Handlung ausdrücken. Dafür nehmen Sie Partizip II + haben oder sein + zu: Er freut sich, den Wettbewerb gewonnen zu haben. Sie ist froh, rechtzeitig angekommen zu sein. Das Hilfsverb ist dasselbe wie im Perfekt. Diese Form braucht in beiden Sätzen dasselbe Subjekt und zeigt, dass die Handlung im Infinitivsatz vor der Handlung im Hauptsatz passiert ist.\nDer Passiv-Infinitiv heißt Partizip II + zu werden: Er hofft, bald befördert zu werden. Für eine frühere Handlung im Passiv nehmen Sie Partizip II + worden zu sein: Sie behauptet, nicht informiert worden zu sein. Worden bleibt vor zu sein.",
+      "examplesDe": [
+        "Er freut sich, den Wettbewerb gewonnen zu haben.",
+        "Sie ist froh, rechtzeitig angekommen zu sein.",
+        "Er hofft, bald befördert zu werden.",
+        "Sie behauptet, nicht informiert worden zu sein."
+      ]
     }
   ],
   "exercises": [
@@ -2267,6 +2428,734 @@
         ],
         "correctIndex": 2
       }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex0",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie löst man „die wartenden Fahrgäste“ auf?",
+        "options": [
+          "die Fahrgäste, die gewartet wurden",
+          "die Fahrgäste, die wartet",
+          "die Fahrgäste, die Warten sind",
+          "die Fahrgäste, die warten"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex1",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "das gelöste Problem = das Problem, das ___ wurde. (lösen)",
+        "correctAnswer": "gelöst"
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex2",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das vom Chef ___ Dokument liegt auf dem Tisch.",
+        "options": [
+          "unterschreibende",
+          "unterschriebene",
+          "unterschreiben",
+          "unterschriebenes"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex3",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der ___ Student sitzt in der Bibliothek. (lesen, Partizip I)",
+        "correctAnswer": "lesende"
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex4",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Nomen passt? „Die ___ des Gremiums wurde akzeptiert.“",
+        "options": [
+          "Entscheider",
+          "entscheidend",
+          "Entscheidung",
+          "Entschiedenheit"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex5",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die ___ des Problems wurde unterschätzt. (schwierig)",
+        "correctAnswer": "Schwierigkeit"
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex6",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Artikel passt zu Freiheit?",
+        "options": [
+          "die",
+          "der",
+          "das",
+          "dem"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex7",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben die ___ der Preise beobachtet. (erhöhen, Nomen)",
+        "correctAnswer": "Erhöhung"
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex0",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Kollegin, ___ Projekt erfolgreich war, wurde befördert.",
+        "options": [
+          "dessen",
+          "deren",
+          "die",
+          "der"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex1",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Mann, ___ Tasche gestohlen wurde, rief die Polizei.",
+        "correctAnswer": "dessen"
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex2",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Kunden, ___ Beschwerden wir bearbeiten, warten auf eine Antwort.",
+        "options": [
+          "dessen",
+          "denen",
+          "die",
+          "deren"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex3",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Unternehmen, ___ Produkte weltweit verkauft werden, sucht neue Mitarbeiter.",
+        "correctAnswer": "dessen"
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex4",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "___ nicht pünktlich zahlt, muss Gebühren bezahlen.",
+        "options": [
+          "Wer",
+          "Wen",
+          "Wem",
+          "Der"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex5",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wer das Formular nicht ausfüllt, ___ kann nicht geholfen werden.",
+        "correctAnswer": "dem"
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex6",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wer fragt, ___ bekommt eine Antwort.",
+        "options": [
+          "den",
+          "dem",
+          "der",
+          "dessen"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex7",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Nachbarn, mit ___ Kindern wir oft spielen, ziehen nächstes Jahr um.",
+        "correctAnswer": "deren"
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex0",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Zug hatte zwei Stunden Verspätung. ___ ärgerte viele Fahrgäste.",
+        "options": [
+          "Dazu",
+          "Darauf",
+          "Dies",
+          "Dessen"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex1",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Unternehmen führt die Vier-Tage-Woche ein. ___ freuen sich die Mitarbeiter. (da-word with über)",
+        "correctAnswer": "Darüber"
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex2",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Frau Klein und Herr Braun wurden eingeladen. ___ hat abgesagt.",
+        "options": [
+          "Letzterer",
+          "Letztere",
+          "Letzteres",
+          "Ersterer"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex3",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Preise steigen. ___ müssen wir rechnen. (da-word with mit)",
+        "correctAnswer": "Damit"
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex4",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Worauf kommt es an? ___ kommt es an: dass wir pünktlich liefern.",
+        "options": [
+          "Dazu",
+          "Daran",
+          "Darin",
+          "Darauf"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex5",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich bitte ___ , dass Sie pünktlich sind. (da-word with um)",
+        "correctAnswer": "darum"
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex6",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie hat ein Buch und eine Zeitung gekauft. ___ hat sie sofort gelesen.",
+        "options": [
+          "Letzterer",
+          "Letztere",
+          "Letzteres",
+          "Letzteren"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex7",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben ein neues Büro. ___ haben wir lange gespart. (da-word with für)",
+        "correctAnswer": "Dafür"
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex0",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz klingt wie eine freundliche Einladung?",
+        "options": [
+          "Komm wohl mal vorbei!",
+          "Komm eigentlich mal vorbei!",
+          "Komm nicht mal vorbei!",
+          "Komm doch mal vorbei!"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex1",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er ist nicht da. Er ist ___ krank. (Modalpartikel: probably)",
+        "correctAnswer": "wohl"
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex2",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das ist ___ interessant! (Sie sind überrascht.)",
+        "options": [
+          "eben",
+          "mal",
+          "ja",
+          "halt"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex3",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Was machst du ___ beruflich? (Modalpartikel: by the way)",
+        "correctAnswer": "eigentlich"
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex4",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Man kann nichts ändern: Das ist ___ so.",
+        "options": [
+          "mal",
+          "eben",
+          "bitte",
+          "denn"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex5",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Komm ___ mal her! (Modalpartikel: friendly request)",
+        "correctAnswer": "doch"
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex6",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo sind Modalpartikeln NICHT passend?",
+        "options": [
+          "in einem formellen Beschwerdebrief",
+          "im Gespräch mit Freunden",
+          "im Prüfungsgespräch zu zweit",
+          "in einer Nachricht an Kollegen"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex7",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sag ___ , wie spät ist es? (Modalpartikel: casual question)",
+        "correctAnswer": "mal"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex0",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben den ___ gestern angerufen. (der Kunde)",
+        "correctAnswer": "Kunden"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex1",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Sie hilft dem Student bei der Arbeit.",
+          "Sie hilft den Student bei der Arbeit.",
+          "Sie hilft dem Studenten bei der Arbeit.",
+          "Sie hilft dem Studente bei der Arbeit."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex2",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das ist die Bewerbung des ___ . (der Praktikant)",
+        "correctAnswer": "Praktikanten"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex3",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Nomen gehört NICHT zur n-Deklination?",
+        "options": [
+          "der Kollege",
+          "der Tisch",
+          "der Tourist",
+          "der Patient"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex4",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Fragen des ___ waren sehr kritisch. (der Journalist)",
+        "correctAnswer": "Journalisten"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex5",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich sehe den ___ dort drüben.",
+        "options": [
+          "Präsident",
+          "Präsidente",
+          "Präsidentes",
+          "Präsidenten"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex6",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Chef spricht mit dem neuen ___ . (der Kollege)",
+        "correctAnswer": "Kollegen"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex7",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Name des ___ ist unbekannt. (der Mensch)",
+        "options": [
+          "Menschen",
+          "Mensch",
+          "Menschs",
+          "Menschens"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex0",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er hat großes Interesse ___ dieser Stelle.",
+        "correctAnswer": "an"
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex1",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie ist stolz ___ ihre Tochter.",
+        "options": [
+          "von",
+          "auf",
+          "für",
+          "an"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex2",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Entscheidung ist abhängig ___ den Kosten.",
+        "correctAnswer": "von"
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex3",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Er hat Angst vor ___ Prüfung.",
+        "options": [
+          "die",
+          "den",
+          "der",
+          "das"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex4",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Hoffnung ___ eine baldige Lösung ist groß.",
+        "correctAnswer": "auf"
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex5",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wer ist ___ das Projekt verantwortlich?",
+        "options": [
+          "für",
+          "an",
+          "auf",
+          "von"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex6",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie ist mit ihrer Arbeit sehr zufrieden. = Sie ist sehr zufrieden ___ ihrer Arbeit.",
+        "correctAnswer": "mit"
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex7",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Frage passt zu „Ich bin stolz auf meinen Sohn“?",
+        "options": [
+          "Worauf bist du stolz?",
+          "Wofür bist du stolz?",
+          "Wovon bist du stolz?",
+          "Auf wen bist du stolz?"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex0",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er freut sich, den Wettbewerb gewonnen zu ___ .",
+        "correctAnswer": "haben"
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex1",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie ist froh, rechtzeitig ___ .",
+        "options": [
+          "angekommen zu sein",
+          "angekommen zu haben",
+          "ankommen zu sein",
+          "angekommen sein zu"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex2",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er hofft, bald befördert zu ___ . (Passiv)",
+        "correctAnswer": "werden"
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex3",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Sie behauptet, nicht informiert zu worden sein.",
+          "Sie behauptet, nicht worden informiert zu sein.",
+          "Sie behauptet, nicht informiert geworden zu sein.",
+          "Sie behauptet, nicht informiert worden zu sein."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex4",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er bedauert, den Termin vergessen zu ___ .",
+        "correctAnswer": "haben"
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex5",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was drückt „gesehen zu haben“ im Vergleich zum Hauptsatz aus?",
+        "options": [
+          "Die Handlung passiert gleichzeitig.",
+          "Die Handlung kommt danach.",
+          "Die Handlung liegt davor.",
+          "Die Handlung ist ein Befehl."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex6",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie ist stolz, als Erste ins Ziel gekommen zu ___ . (kommen: haben oder sein?)",
+        "correctAnswer": "sein"
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex7",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz sagt, dass er in der Zukunft auf eine Einladung hofft?",
+        "options": [
+          "Er hofft, eingeladen worden zu sein.",
+          "Er hofft, eingeladen zu werden.",
+          "Er hofft, eingeladen zu haben.",
+          "Er hofft, einladen zu werden."
+        ],
+        "correctIndex": 1
+      }
     }
   ],
   "prerequisites": [
@@ -2326,7 +3215,9 @@
         "b2-telc-schreiben-beschwerdebrief",
         "b2-telc-vocab-medien-konsumgesellschaft",
         "b2-telc-vocab-reklamation-dienstleistung",
-        "b2-telc-passiv-zeitformen-zustandspassiv"
+        "b2-telc-passiv-zeitformen-zustandspassiv",
+        "b2-telc-n-deklination-wiederholung",
+        "b2-telc-nomen-adjektive-feste-praepositionen"
       ]
     },
     {
@@ -2348,7 +3239,9 @@
         "b2-telc-vocab-berufsalltag-verhandlung",
         "b2-telc-passiversatzformen",
         "b2-telc-konnektoren-indem-sodass-ohne-statt",
-        "b2-telc-subjektive-modalverben-futur-vermutung"
+        "b2-telc-subjektive-modalverben-futur-vermutung",
+        "b2-telc-relativsaetze-dessen-deren-wer",
+        "b2-telc-modalpartikeln-doch-ja-mal-eben"
       ]
     },
     {
@@ -2370,7 +3263,8 @@
         "b2-telc-sprechen-teil2-diskussion",
         "b2-telc-zwar-aber-einerseits-pro-contra",
         "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
-        "b2-telc-konjunktiv-2-vergangenheit-als-ob"
+        "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+        "b2-telc-infinitiv-vergangenheit-passiv"
       ]
     },
     {
@@ -2387,7 +3281,9 @@
       "lessonIds": [
         "b2-telc-leseverstehen-teil2-detail",
         "b2-telc-sprachbausteine-1-grammatik",
-        "b2-telc-sprachbausteine-2-wortschatz"
+        "b2-telc-sprachbausteine-2-wortschatz",
+        "b2-telc-partizipialattribute-nominalisierung",
+        "b2-telc-textverweise-dies-letzteres-da-woerter"
       ]
     }
   ]
