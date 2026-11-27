@@ -1,6 +1,7 @@
 {
   "g-perfekt-haben-sein": [
-    "a2-goethe-perfekt-past-tense"
+    "a2-goethe-perfekt-past-tense",
+    "a2-goethe-perfekt-separable-inseparable-telling-the-past"
   ],
   "g-praeteritum-sein-haben-modalverben": [
     "a2-goethe-praeteritum-auxiliaries-modals"
@@ -8,11 +9,15 @@
   "g-dativ": [
     "a2-goethe-dative-articles-pronouns-verbs"
   ],
-  "g-verben-dativ-akkusativ": [],
+  "g-verben-dativ-akkusativ": [
+    "a2-goethe-two-objects-congratulating-thanking"
+  ],
   "g-praepositionen-dativ": [
     "a2-goethe-dative-and-time-prepositions"
   ],
-  "g-praepositionen-akkusativ": [],
+  "g-praepositionen-akkusativ": [
+    "a2-goethe-accusative-prepositions-directions"
+  ],
   "g-wechselpraepositionen": [
     "a2-goethe-two-way-prepositions-local"
   ],
@@ -20,10 +25,12 @@
     "a2-goethe-dative-and-time-prepositions"
   ],
   "g-komparation-grundlagen": [
-    "a2-goethe-comparative-superlative"
+    "a2-goethe-comparative-superlative",
+    "a2-goethe-so-wie-comparing-choosing"
   ],
   "g-adjektivendungen-grundlagen": [
-    "a2-goethe-adjective-declension-basics"
+    "a2-goethe-adjective-declension-basics",
+    "a2-goethe-adjective-endings-definite-describing"
   ],
   "g-weil-denn": [
     "a2-goethe-subordinating-conjunctions-weil-dass",
@@ -39,7 +46,9 @@
     "a2-goethe-indirect-questions-polite"
   ],
   "g-reflexive-verben-grundlagen": [],
-  "g-konjunktiv-2-hoeflichkeit": [],
+  "g-konjunktiv-2-hoeflichkeit": [
+    "a2-goethe-konjunktiv-2-polite-inviting"
+  ],
   "g-indefinitpronomen": [
     "a2-goethe-indefinite-pronouns"
   ],
@@ -66,19 +75,31 @@
   "t-lebenslauf-biografie": [],
   "t-termine-kalender": [],
   "t-stadt-land": [],
-  "k-vergangenes-erzaehlen": [],
+  "k-vergangenes-erzaehlen": [
+    "a2-goethe-perfekt-separable-inseparable-telling-the-past"
+  ],
   "k-gruende-nennen": [
     "a2-goethe-subordinating-conjunctions-weil-dass"
   ],
-  "k-vergleichen-auswaehlen": [],
-  "k-einladen-zusagen-absagen": [],
+  "k-vergleichen-auswaehlen": [
+    "a2-goethe-so-wie-comparing-choosing"
+  ],
+  "k-einladen-zusagen-absagen": [
+    "a2-goethe-konjunktiv-2-polite-inviting"
+  ],
   "k-gemeinsam-planen": [
     "a2-goethe-speaking-teil3-joint-negotiation"
   ],
-  "k-wegbeschreibung": [],
+  "k-wegbeschreibung": [
+    "a2-goethe-accusative-prepositions-directions"
+  ],
   "k-sich-entschuldigen": [],
-  "k-gratulieren-danken": [],
-  "k-beschreiben": [],
+  "k-gratulieren-danken": [
+    "a2-goethe-two-objects-congratulating-thanking"
+  ],
+  "k-beschreiben": [
+    "a2-goethe-adjective-endings-definite-describing"
+  ],
   "e-lesen-1": [
     "a2-goethe-reading-teil3-newspaper-report"
   ],
@@ -125,6 +146,12 @@
     "a2-goethe-dative-and-time-prepositions",
     "a2-goethe-denn-and-dass-clauses",
     "a2-goethe-wenn-clauses-conditions-repeated-events",
-    "a2-goethe-indefinite-pronouns"
+    "a2-goethe-indefinite-pronouns",
+    "a2-goethe-perfekt-separable-inseparable-telling-the-past",
+    "a2-goethe-two-objects-congratulating-thanking",
+    "a2-goethe-accusative-prepositions-directions",
+    "a2-goethe-so-wie-comparing-choosing",
+    "a2-goethe-adjective-endings-definite-describing",
+    "a2-goethe-konjunktiv-2-polite-inviting"
   ]
 }
