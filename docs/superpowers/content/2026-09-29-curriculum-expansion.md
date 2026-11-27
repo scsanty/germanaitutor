@@ -739,7 +739,7 @@ The goethe A1 seed now has 41 lessons in 4 milestones; 23 of them are new in thi
 | Writing Part 2 | exam | `a1-goethe-writing-teil2-short-letter` |
 | Speaking Part 1 | exam | **`a1-goethe-speaking-teil1-introduce-spell`** |
 | Speaking Part 2 | exam | **`a1-goethe-speaking-teil2-ask-answer`** |
-| Speaking Part 3 | exam | `a1-goethe-imperative-polite-forms`<br>`a1-goethe-speaking-teil1-teil2-teil3` |
+| Speaking Part 3 | exam | `a1-goethe-imperative-polite-forms`<br>**`a1-goethe-speaking-teil2-ask-answer`** |
 | Sprachbausteine-style gap-fill practice | exam | **`a1-goethe-sprachbausteine-grammar-practice`** |
 
 ### 2. New lessons
@@ -768,7 +768,7 @@ The goethe A1 seed now has 41 lessons in 4 milestones; 23 of them are new in thi
 | `a1-goethe-town-places-transport` | Places in Town and Getting Around / Orte in der Stadt und Verkehrsmittel | 2. Times, places and questions | vocabulary | 8 | Important places in town are der Bahnhof, die Haltestelle (stop), die Post, die Bank, die Apotheke, das Krankenhaus, das Rathaus (town hall), der Park, das Kino and das Museum. |
 | `a1-goethe-speaking-asking-for-repetition` | When You Don't Understand: Asking Again / Nachfragen, wenn man nicht versteht | 2. Times, places and questions | speaking | 7 | When you do not understand something, say so politely: Wie bitte? |
 | `a1-goethe-speaking-teil1-introduce-spell` | Goethe Sprechen Teil 1: Introducing Yourself, Spelling and Numbers / Goethe Sprechen Teil 1: Sich vorstellen, buchstabieren und Zahlen | 4. Requests, notices and exam speaking | speaking | 7 | In Goethe A1 Sprechen Teil 1 you introduce yourself to the group with seven keywords on a sheet: Name, Alter, Land, Wohnort, Sprachen, Beruf and Hobby; say one or two sentences for each. |
-| `a1-goethe-speaking-teil2-ask-answer` | Goethe Sprechen Teil 2: Asking and Answering with Word Cards / Goethe Sprechen Teil 2: Fragen und Antworten mit Wortkarten | 4. Requests, notices and exam speaking | speaking | 7 | In Goethe A1 Sprechen Teil 2 the group gets a topic, for example Einkaufen or Freizeit, and each person draws word cards; there are two rounds. |
+| `a1-goethe-speaking-teil2-ask-answer` | Goethe Sprechen Teil 2 and 3: Word Cards and Picture Cards / Goethe Sprechen Teil 2 und 3: Wortkarten und Bildkarten | 4. Requests, notices and exam speaking | speaking | 8 | In Goethe A1 Sprechen Teil 2 the group gets a topic, for example Einkaufen or Freizeit, and each person draws word cards; there are two rounds. |
 
 ### 3. Concept links added
 
@@ -783,10 +783,10 @@ None for goethe A1. Concept links across tracks are added in the final task of t
   - time prepositions (im, von … bis);
   - family and friends (friends);
   - ordering food and buying things (buying).
-- Partial listings (existing lessons that fully cover one key and only part of another): `a1-goethe-speaking-teil1-teil2-teil3` is listed under personal details and Speaking Part 3 only. It introduces the three Sprechen parts, but it never practises spelling and the number (Part 1) or answering the partner's question (Part 2), so the new `a1-goethe-speaking-teil1-introduce-spell` and `a1-goethe-speaking-teil2-ask-answer` carry those exam keys. `a1-goethe-question-formation` (Part 2 asking, 3 practices) stays under W- and yes/no questions only. `a1-goethe-vocab-food-restaurants` is listed under ordering and buying (ordering part), not under food, drinks and meals.
-- Speaking Part 3 is credited to `a1-goethe-imperative-polite-forms`, which teaches the card format (picture card, make a request, react to the partner's request) and practises it in ex0–ex2, and to the combined speaking lesson (card request, ex2 and the spoken Teil 3 part). The new `a1-goethe-imperative-du-ihr-sie` is a grammar lesson and is mapped only under the imperative.
+- Partial listings (existing lessons that fully cover one key and only part of another): `a1-goethe-speaking-teil1-teil2-teil3` is listed under personal details only. It introduces the three Sprechen parts, but it never practises spelling and the number (Part 1), answering the partner's question (Part 2) or reacting to the partner's request (Part 3), so the new `a1-goethe-speaking-teil1-introduce-spell` and `a1-goethe-speaking-teil2-ask-answer` carry those exam keys. `a1-goethe-question-formation` (Part 2 asking, 3 practices) stays under W- and yes/no questions only. `a1-goethe-vocab-food-restaurants` is listed under ordering and buying (ordering part), not under food, drinks and meals.
+- Speaking Part 3 is credited to `a1-goethe-imperative-polite-forms`, which teaches the card format (picture card, make a request, react to the partner's request) and practises it in ex0–ex2, and to `a1-goethe-speaking-teil2-ask-answer`, whose Teil 3 section practises reacting to a partner's card request (ex6) and whose spoken_response asks for a card request and a reaction. The new `a1-goethe-imperative-du-ihr-sie` is a grammar lesson and is mapped only under the imperative.
 - Writing Part 1 stays with `a1-goethe-writing-teil1-form-completion`, which is already in `FORM_LESSONS`. No new form lesson was needed.
-- Exam lessons teach the formats in `data/exam-formats/goethe-a1.json`. Sprechen Teil 1 (seven keywords, then spell a word and say a number) and Sprechen Teil 2 (topic, word cards, two rounds: ask with your card, answer your partner) each have their own lesson, with a section of their own, at least 2 practices and a spoken_response. The spoken_responses were written through the merge script. Each speaking lesson keeps auto-graded and free_text exercises for review and test-out.
+- Exam lessons teach the formats in `data/exam-formats/goethe-a1.json`. Sprechen Teil 1 (seven keywords, then spell a word and say a number) and Sprechen Teil 2 (topic, word cards, two rounds: ask with your card, answer your partner) each have their own lesson; the Teil 2 lesson also has a short Teil 3 section (picture cards: request and react). Each part has a section of its own, at least 2 practices and a spoken_response. The spoken_responses were written through the merge script. Each speaking lesson keeps auto-graded and free_text exercises for review and test-out.
 - Pairs: several new lessons cover two inventory items, each with its own explanation section and at least 2 practices of its own:
   - pronouns + sein/haben;
   - word order + questions;
