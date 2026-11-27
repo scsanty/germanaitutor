@@ -22,28 +22,41 @@
   "g-plural-nomen": [
     "a1-goethe-articles-gender-plurals"
   ],
-  "g-akkusativ": [],
+  "g-akkusativ": [
+    "a1-goethe-accusative-es-gibt-possessives"
+  ],
   "g-negation-nicht-kein": [
     "a1-goethe-negation-nicht-kein"
   ],
-  "g-modalverben-grundlagen": [],
+  "g-modalverben-grundlagen": [
+    "a1-goethe-modal-verbs"
+  ],
   "g-trennbare-verben": [
     "a1-goethe-separable-verbs"
   ],
   "g-possessivartikel": [
-    "a1-goethe-possessive-determiners"
+    "a1-goethe-possessive-determiners",
+    "a1-goethe-accusative-es-gibt-possessives"
   ],
-  "g-imperativ": [],
-  "g-zahlen-uhrzeit-datum": [],
+  "g-imperativ": [
+    "a1-goethe-imperative-du-ihr-sie"
+  ],
+  "g-zahlen-uhrzeit-datum": [
+    "a1-goethe-numbers-prices-times-dates"
+  ],
   "g-praepositionen-zeit-grundlagen": [
-    "a1-goethe-prepositions-local-temporal"
+    "a1-goethe-prepositions-local-temporal",
+    "a1-goethe-prepositions-time-place"
   ],
-  "g-praepositionen-ort-grundlagen": [],
+  "g-praepositionen-ort-grundlagen": [
+    "a1-goethe-prepositions-time-place"
+  ],
   "t-person-herkunft": [
     "a1-goethe-speaking-teil1-teil2-teil3"
   ],
   "t-familie-freunde": [
-    "a1-goethe-vocab-family-friends"
+    "a1-goethe-vocab-family-friends",
+    "a1-goethe-friends-greetings-introductions"
   ],
   "t-tagesablauf-uhrzeit": [],
   "t-lebensmittel-mahlzeiten": [],
@@ -57,7 +70,9 @@
   "t-stadt-orte-wege": [],
   "t-wetter-jahreszeiten": [],
   "t-kleidung-farben": [],
-  "k-begruessen-vorstellen": [],
+  "k-begruessen-vorstellen": [
+    "a1-goethe-friends-greetings-introductions"
+  ],
   "k-angaben-buchstabieren": [],
   "k-bitten-auffordern": [
     "a1-goethe-imperative-polite-forms"
@@ -108,6 +123,12 @@
     "a1-goethe-stem-changing-verbs",
     "a1-goethe-word-order-and-w-questions",
     "a1-goethe-articles-gender-plurals",
-    "a1-goethe-negation-nicht-kein"
+    "a1-goethe-negation-nicht-kein",
+    "a1-goethe-accusative-es-gibt-possessives",
+    "a1-goethe-modal-verbs",
+    "a1-goethe-imperative-du-ihr-sie",
+    "a1-goethe-numbers-prices-times-dates",
+    "a1-goethe-prepositions-time-place",
+    "a1-goethe-friends-greetings-introductions"
   ]
 }
