@@ -71,13 +71,20 @@
     "a1-food-shopping-vocabulary",
     "a1-listening-dialogues-numbers-prices"
   ],
-  "t-wohnung-zimmer": [],
+  "t-wohnung-zimmer": [
+    "a1-home-rooms-furniture"
+  ],
   "t-freizeit-hobbys": [],
   "t-beruf-arbeitsplatz": [
-    "a1-speaking-self-introduction"
+    "a1-speaking-self-introduction",
+    "a1-jobs-and-workplace"
   ],
-  "t-koerper-befinden": [],
-  "t-stadt-orte-wege": [],
+  "t-koerper-befinden": [
+    "a1-body-and-feelings"
+  ],
+  "t-stadt-orte-wege": [
+    "a1-town-places-transport"
+  ],
   "t-wetter-jahreszeiten": [
     "a1-weather-clothes-colours"
   ],
@@ -133,6 +140,10 @@
     "a1-imperative-and-requests",
     "a1-dates-and-time-prepositions",
     "a1-place-prepositions",
-    "a1-weather-clothes-colours"
+    "a1-weather-clothes-colours",
+    "a1-home-rooms-furniture",
+    "a1-jobs-and-workplace",
+    "a1-body-and-feelings",
+    "a1-town-places-transport"
   ]
 }
