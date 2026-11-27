@@ -5,14 +5,20 @@
   "g-praeteritum-sein-haben-modalverben": [
     "a2-goethe-praeteritum-auxiliaries-modals"
   ],
-  "g-dativ": [],
+  "g-dativ": [
+    "a2-goethe-dative-articles-pronouns-verbs"
+  ],
   "g-verben-dativ-akkusativ": [],
-  "g-praepositionen-dativ": [],
+  "g-praepositionen-dativ": [
+    "a2-goethe-dative-and-time-prepositions"
+  ],
   "g-praepositionen-akkusativ": [],
   "g-wechselpraepositionen": [
     "a2-goethe-two-way-prepositions-local"
   ],
-  "g-praepositionen-zeit-dativ": [],
+  "g-praepositionen-zeit-dativ": [
+    "a2-goethe-dative-and-time-prepositions"
+  ],
   "g-komparation-grundlagen": [
     "a2-goethe-comparative-superlative"
   ],
@@ -20,16 +26,23 @@
     "a2-goethe-adjective-declension-basics"
   ],
   "g-weil-denn": [
-    "a2-goethe-subordinating-conjunctions-weil-dass"
+    "a2-goethe-subordinating-conjunctions-weil-dass",
+    "a2-goethe-denn-and-dass-clauses"
   ],
-  "g-dass-saetze": [],
-  "g-wenn-saetze-grundlagen": [],
+  "g-dass-saetze": [
+    "a2-goethe-denn-and-dass-clauses"
+  ],
+  "g-wenn-saetze-grundlagen": [
+    "a2-goethe-wenn-clauses-conditions-repeated-events"
+  ],
   "g-indirekte-fragen-hoeflich": [
     "a2-goethe-indirect-questions-polite"
   ],
   "g-reflexive-verben-grundlagen": [],
   "g-konjunktiv-2-hoeflichkeit": [],
-  "g-indefinitpronomen": [],
+  "g-indefinitpronomen": [
+    "a2-goethe-indefinite-pronouns"
+  ],
   "g-welcher-dieser": [],
   "t-urlaub-ausfluege": [
     "a2-goethe-vocab-travel-vacation-nature"
@@ -103,6 +116,15 @@
   "e-sprechen-3": [
     "a2-goethe-speaking-teil3-joint-negotiation"
   ],
-  "e-sprachbausteine-practice": [],
-  "_new": []
+  "e-sprachbausteine-practice": [
+    "a2-goethe-sprachbausteine-grammar-practice"
+  ],
+  "_new": [
+    "a2-goethe-sprachbausteine-grammar-practice",
+    "a2-goethe-dative-articles-pronouns-verbs",
+    "a2-goethe-dative-and-time-prepositions",
+    "a2-goethe-denn-and-dass-clauses",
+    "a2-goethe-wenn-clauses-conditions-repeated-events",
+    "a2-goethe-indefinite-pronouns"
+  ]
 }
