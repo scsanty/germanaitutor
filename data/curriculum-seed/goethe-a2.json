@@ -1,5 +1,5 @@
 {
-  "seedVersion": "19",
+  "seedVersion": "20",
   "formatVersion": 3,
   "track": "goethe",
   "level": "A2",
@@ -877,6 +877,96 @@
         "In Hannover müssen Sie umsteigen.",
         "Heute hat die S-Bahn zehn Minuten Verspätung.",
         "Meine Eltern wohnen auf dem Land, ich wohne lieber in der Stadt."
+      ]
+    },
+    {
+      "id": "a2-goethe-bank-post-office-errands",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "vocabulary",
+      "title": "Running Errands: Bank, Post Office and Local Offices",
+      "explanation": "At the bank you open a Konto (account): ein Konto eröffnen. With your Karte and your Geheimzahl (PIN) you can Geld abheben (withdraw money) at the Geldautomat.\nYou pay rent or bills with an Überweisung (bank transfer): Geld überweisen.\nAt the post office you send a Brief or a Paket. A letter needs a Briefmarke (stamp). If you were not at home, you abholen (pick up) the parcel at the Postfiliale.\nAt a local office such as the Bürgerbüro you often need a Termin and your Personalausweis (ID card). When you move to a new town you must sich anmelden (register your address).\nYou fill in a Formular (ein Formular ausfüllen) and unterschreiben (sign) it at the end.",
+      "examples": [
+        "Ich möchte bitte ein Konto eröffnen.",
+        "Am Geldautomaten habe ich 100 Euro abgehoben.",
+        "Ich muss noch ein Paket zur Post bringen.",
+        "Bitte füllen Sie das Formular aus und unterschreiben Sie hier."
+      ],
+      "titleDe": "Erledigungen: Bank, Post und Ämter",
+      "explanationDe": "Bei der Bank eröffnet man ein Konto. Mit der Karte und der Geheimzahl kann man am Geldautomaten Geld abheben.\nMiete oder Rechnungen bezahlt man mit einer Überweisung: Man überweist das Geld.\nBei der Post schickt man einen Brief oder ein Paket. Ein Brief braucht eine Briefmarke. Waren Sie nicht zu Hause, holen Sie das Paket in der Postfiliale ab.\nBei einem Amt wie dem Bürgerbüro braucht man oft einen Termin und den Personalausweis. Wenn man in eine neue Stadt zieht, muss man sich anmelden.\nMan füllt ein Formular aus und unterschreibt es am Ende.",
+      "examplesDe": [
+        "Ich möchte bitte ein Konto eröffnen.",
+        "Am Geldautomaten habe ich 100 Euro abgehoben.",
+        "Ich muss noch ein Paket zur Post bringen.",
+        "Bitte füllen Sie das Formular aus und unterschreiben Sie hier."
+      ]
+    },
+    {
+      "id": "a2-goethe-appointments-calendar-apologising",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "vocabulary",
+      "title": "Appointments and the Calendar, and Apologising",
+      "explanation": "Part 1, appointments. You write your Termine (appointments) in your Kalender. You can einen Termin vereinbaren (make), bestätigen (confirm), verschieben (move to another time: auf Donnerstag verschieben) or absagen (cancel).\nSay times with um (um 10 Uhr), am (am Montag, am Vormittag) and von … bis (von 8 bis 12 Uhr). Useful words are übermorgen (the day after tomorrow), nächste Woche and frei sein / Zeit haben.\nPart 2, apologising. Say Entschuldigung! or, more formally, Entschuldigen Sie bitte! For something you did, say Es tut mir leid, dass ich zu spät komme.\nGive a short excuse: Mein Bus hatte Verspätung. Ich muss leider arbeiten, denn mein Kollege ist krank.\nWhen someone apologises to you, answer kindly: Kein Problem! Das macht nichts. Schon gut.",
+      "examples": [
+        "Können wir den Termin auf Freitag verschieben?",
+        "Die Sprechstunde ist von 8 bis 12 Uhr.",
+        "Es tut mir leid, dass ich zu spät komme.",
+        "Entschuldigung! – Kein Problem, das macht nichts."
+      ],
+      "titleDe": "Termine und Kalender – sich entschuldigen",
+      "explanationDe": "Teil 1, Termine. Seine Termine schreibt man in den Kalender. Man kann einen Termin vereinbaren, bestätigen, verschieben (auf eine andere Zeit legen: auf Donnerstag verschieben) oder absagen.\nZeiten nennt man mit um (um 10 Uhr), am (am Montag, am Vormittag) und von … bis (von 8 bis 12 Uhr). Nützlich sind übermorgen, nächste Woche und frei sein / Zeit haben.\nTeil 2, sich entschuldigen. Man sagt Entschuldigung! oder höflicher Entschuldigen Sie bitte! Für etwas, das man gemacht hat, sagt man: Es tut mir leid, dass ich zu spät komme.\nNennen Sie kurz einen Grund: Mein Bus hatte Verspätung. Ich muss leider arbeiten, denn mein Kollege ist krank.\nWenn sich jemand bei Ihnen entschuldigt, antworten Sie freundlich: Kein Problem! Das macht nichts. Schon gut.",
+      "examplesDe": [
+        "Können wir den Termin auf Freitag verschieben?",
+        "Die Sprechstunde ist von 8 bis 12 Uhr.",
+        "Es tut mir leid, dass ich zu spät komme.",
+        "Entschuldigung! – Kein Problem, das macht nichts."
+      ]
+    },
+    {
+      "id": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "listening",
+      "title": "Goethe Hören Teil 1 and Teil 3: Radio Texts and Short Conversations",
+      "explanation": "Part 1, Hören Teil 1. You hear five short texts from the radio: a weather report, traffic news, an advert, a tip for an event or news about the programme. You hear each text twice, and for each text you answer one question with a, b or c.\nBefore you listen, read the question and find the key word: a day, a time, a place, a price or a thing. Radio texts often name several days or places, but the question asks about only one.\nUse the first listening to choose and the second to check.\nPart 2, Hören Teil 3. You hear five short everyday conversations, for example in a shop, at work or between friends, and you hear each conversation only once. Again there is one question with a, b or c per conversation.\nBecause there is no second chance, read the question and the three options before each conversation and decide straight away.\nPeople in these conversations often change their plan (Aber …, Dann … lieber …). The last decision is the answer.",
+      "examples": [
+        "Hören Teil 1: fünf Radiotexte, jeder Text zweimal, Lösung a, b oder c.",
+        "Hören Teil 3: fünf Gespräche, jedes Gespräch nur einmal, Lösung a, b oder c.",
+        "Dann gehen wir lieber am Sonntag."
+      ],
+      "titleDe": "Goethe Hören Teil 1 und Teil 3: Radiotexte und kurze Gespräche",
+      "explanationDe": "Teil 1, Hören Teil 1. Sie hören fünf kurze Texte aus dem Radio: einen Wetterbericht, Verkehrsmeldungen, Werbung, einen Tipp für eine Veranstaltung oder Informationen zum Programm. Sie hören jeden Text zweimal und lösen zu jedem Text eine Aufgabe mit a, b oder c.\nLesen Sie vor dem Hören die Aufgabe und suchen Sie das wichtige Wort: einen Tag, eine Uhrzeit, einen Ort, einen Preis oder eine Sache. Radiotexte nennen oft mehrere Tage oder Orte, aber die Aufgabe fragt nur nach einem.\nBeim ersten Hören wählen Sie, beim zweiten Hören prüfen Sie.\nTeil 2, Hören Teil 3. Sie hören fünf kurze Gespräche aus dem Alltag, zum Beispiel im Geschäft, bei der Arbeit oder unter Freunden. Sie hören jedes Gespräch nur einmal. Auch hier gibt es zu jedem Gespräch eine Aufgabe mit a, b oder c.\nEs gibt keine zweite Chance. Lesen Sie deshalb vor jedem Gespräch die Aufgabe und die drei Lösungen und entscheiden Sie sofort.\nIn den Gesprächen ändern Personen oft ihren Plan (Aber …, Dann … lieber …). Die letzte Entscheidung ist die Lösung.",
+      "examplesDe": [
+        "Hören Teil 1: fünf Radiotexte, jeder Text zweimal, Lösung a, b oder c.",
+        "Hören Teil 3: fünf Gespräche, jedes Gespräch nur einmal, Lösung a, b oder c.",
+        "Dann gehen wir lieber am Sonntag."
+      ]
+    },
+    {
+      "id": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "listening",
+      "title": "Goethe Hören Teil 2: Matching Pictures, and Everyday Work",
+      "explanation": "Part 1, Hören Teil 2. You hear one conversation between two people, and you hear it only once. There are five tasks, for example five days of the week or five people, and nine pictures a to i.\nFor each task you choose the picture that fits. You can use each letter only once, so four pictures are left over. Here the pictures are shown as short labels a) to i).\nBefore you listen, look at all nine pictures and think of the German words for them. The tasks come in the order of the conversation.\nBe careful: the speakers also talk about things that did not happen or were cancelled (Die Besprechung ist ausgefallen; Das wollte sie zuerst, aber …). Those pictures are traps.\nPart 2, everyday work. At work you have Kollegen and a Chef or Chefin, a Besprechung (meeting), a Schulung (training course) and a Pause, often in the Kantine (canteen).\nYou beraten Kunden (advise customers), beantworten E-Mails and sometimes machen Überstunden (work overtime). Some people work im Homeoffice. When work ends, you have Feierabend.",
+      "examples": [
+        "Die Besprechung beginnt um zehn Uhr.",
+        "Mittags essen wir zusammen in der Kantine.",
+        "Gestern habe ich zwei Stunden Überstunden gemacht.",
+        "Um fünf habe ich Feierabend."
+      ],
+      "titleDe": "Goethe Hören Teil 2: Bilder zuordnen – Arbeitsalltag",
+      "explanationDe": "Teil 1, Hören Teil 2. Sie hören ein Gespräch zwischen zwei Personen, und Sie hören es nur einmal. Es gibt fünf Aufgaben, zum Beispiel fünf Wochentage oder fünf Personen, und neun Bilder von a bis i.\nZu jeder Aufgabe wählen Sie das passende Bild. Jeden Buchstaben können Sie nur einmal wählen, also bleiben vier Bilder übrig. Hier sehen Sie die Bilder als kurze Texte a) bis i).\nSehen Sie vor dem Hören alle neun Bilder an und denken Sie an die deutschen Wörter. Die Aufgaben kommen in der Reihenfolge des Gesprächs.\nVorsicht: Die Personen sprechen auch über Dinge, die nicht passiert sind oder ausgefallen sind (Die Besprechung ist ausgefallen; Das wollte sie zuerst, aber …). Diese Bilder sind Fallen.\nTeil 2, Arbeitsalltag. Bei der Arbeit hat man Kollegen und einen Chef oder eine Chefin, eine Besprechung, eine Schulung und eine Pause, oft in der Kantine.\nMan berät Kunden, beantwortet E-Mails und macht manchmal Überstunden. Manche Leute arbeiten im Homeoffice. Am Ende der Arbeit hat man Feierabend.",
+      "examplesDe": [
+        "Die Besprechung beginnt um zehn Uhr.",
+        "Mittags essen wir zusammen in der Kantine.",
+        "Gestern habe ich zwei Stunden Überstunden gemacht.",
+        "Um fünf habe ich Feierabend."
       ]
     }
   ],
@@ -5038,6 +5128,723 @@
           }
         ]
       }
+    },
+    {
+      "id": "a2-goethe-bank-post-office-errands__ex0",
+      "lessonId": "a2-goethe-bank-post-office-errands",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "Geld abheben (hat abgehoben)",
+        "back": "to withdraw money"
+      }
+    },
+    {
+      "id": "a2-goethe-bank-post-office-errands__ex1",
+      "lessonId": "a2-goethe-bank-post-office-errands",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie brauchen 200 Euro Bargeld von Ihrem Konto. Wohin gehen Sie?",
+        "options": [
+          "zum Briefkasten",
+          "zum Geldautomaten",
+          "ins Fundbüro",
+          "zum Paketschalter"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-goethe-bank-post-office-errands__ex2",
+      "lessonId": "a2-goethe-bank-post-office-errands",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Für einen Brief nach Spanien brauche ich eine ___ für 1,10 Euro. (stamp)",
+        "correctAnswer": "Briefmarke"
+      }
+    },
+    {
+      "id": "a2-goethe-bank-post-office-errands__ex3",
+      "lessonId": "a2-goethe-bank-post-office-errands",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie bezahlen die Miete jeden Monat von Ihrem Konto an den Vermieter. Was machen Sie?",
+        "options": [
+          "eine Anmeldung",
+          "eine Unterschrift",
+          "eine Überweisung",
+          "eine Briefmarke"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-goethe-bank-post-office-errands__ex4",
+      "lessonId": "a2-goethe-bank-post-office-errands",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie sind neu in der Stadt. Im Bürgerbüro müssen Sie sich ___ . (to register your new address)",
+        "correctAnswer": "anmelden"
+      }
+    },
+    {
+      "id": "a2-goethe-bank-post-office-errands__ex5",
+      "lessonId": "a2-goethe-bank-post-office-errands",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was macht man am Ende eines Formulars oft?",
+        "options": [
+          "unterschreiben",
+          "abheben",
+          "überweisen",
+          "abschicken"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-goethe-bank-post-office-errands__ex6",
+      "lessonId": "a2-goethe-bank-post-office-errands",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich war gestern nicht zu Hause. Jetzt muss ich das Paket in der Postfiliale ___ . (to pick up)",
+        "correctAnswer": "abholen"
+      }
+    },
+    {
+      "id": "a2-goethe-bank-post-office-errands__ex7",
+      "lessonId": "a2-goethe-bank-post-office-errands",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the conversation at the bank. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch in der Bank. Welches Wort passt in die Lücke?"
+        },
+        "text": "Kunde: Guten Tag, ich möchte ein {{1}} eröffnen.\nBankangestellte: Gern. Haben Sie Ihren {{2}} dabei?\nKunde: Ja, hier, bitte. Bekomme ich auch eine Karte für den {{3}}?\nBankangestellte: Ja, die Karte kommt in einer Woche mit der Post. Die {{4}} bekommen Sie in einem zweiten Brief. Und bitte {{5}} Sie hier unten.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Paket",
+              "Konto",
+              "Formular"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Personalausweis",
+              "Geldautomaten",
+              "Briefkasten"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Briefkasten",
+              "Schalter",
+              "Geldautomaten"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Wartenummer",
+              "Geheimzahl",
+              "Briefmarke"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "unterschreiben",
+              "abheben",
+              "überweisen"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-goethe-appointments-calendar-apologising__ex0",
+      "lessonId": "a2-goethe-appointments-calendar-apologising",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "einen Termin verschieben",
+        "back": "to move an appointment to another time"
+      }
+    },
+    {
+      "id": "a2-goethe-appointments-calendar-apologising__ex1",
+      "lessonId": "a2-goethe-appointments-calendar-apologising",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie können morgen nicht zum Termin kommen und möchten einen anderen Tag. Was möchten Sie mit dem Termin machen?",
+        "options": [
+          "ihn bestätigen",
+          "ihn verschieben",
+          "ihn notieren",
+          "ihn vergessen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-goethe-appointments-calendar-apologising__ex2",
+      "lessonId": "a2-goethe-appointments-calendar-apologising",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich schreibe alle Termine in meinen ___ . (dort stehen alle Tage des Jahres)",
+        "correctAnswer": "Kalender",
+        "acceptableVariants": [
+          "Terminkalender"
+        ]
+      }
+    },
+    {
+      "id": "a2-goethe-appointments-calendar-apologising__ex3",
+      "lessonId": "a2-goethe-appointments-calendar-apologising",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Die Praxis hat mittwochs nur ___ 8 ___ 12 Uhr geöffnet.'",
+        "options": [
+          "von … bis",
+          "um … um",
+          "am … am",
+          "seit … bis"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-goethe-appointments-calendar-apologising__ex4",
+      "lessonId": "a2-goethe-appointments-calendar-apologising",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie kommen 15 Minuten zu spät zum Kurs. Was sagen Sie?",
+        "options": [
+          "Herzlichen Glückwunsch!",
+          "Entschuldigung, dass ich zu spät komme. Mein Bus hatte Verspätung.",
+          "Kein Problem, das macht nichts.",
+          "Gute Besserung!"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-goethe-appointments-calendar-apologising__ex5",
+      "lessonId": "a2-goethe-appointments-calendar-apologising",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihre Kollegin sagt: 'Entschuldigung, ich habe aus Versehen deinen Kuli mitgenommen.' Was antworten Sie freundlich?",
+        "options": [
+          "Herzlichen Dank!",
+          "Gern geschehen!",
+          "Es tut mir leid.",
+          "Das macht nichts."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-goethe-appointments-calendar-apologising__ex6",
+      "lessonId": "a2-goethe-appointments-calendar-apologising",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Es tut mir ___ , dass ich dich gestern nicht angerufen habe. (I am sorry: Es tut mir …)",
+        "correctAnswer": "leid"
+      }
+    },
+    {
+      "id": "a2-goethe-appointments-calendar-apologising__ex7",
+      "lessonId": "a2-goethe-appointments-calendar-apologising",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the email to a doctor's practice. Choose the right word for each gap.",
+          "de": "Lesen Sie die E-Mail an eine Arztpraxis. Welches Wort passt in die Lücke?"
+        },
+        "text": "Sehr geehrte Frau Dr. Roth,\nleider muss ich meinen {{1}} am Dienstag um 10 Uhr absagen. {{2}} Sie bitte, aber mein Sohn ist krank, und ich muss bei ihm bleiben. Könnten wir den Termin auf Donnerstag {{3}}? Am Donnerstag habe ich den ganzen Tag {{4}}. Es tut mir sehr {{5}}.\nMit freundlichen Grüßen\nKarin Wolf",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Kalender",
+              "Termin",
+              "Urlaub"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Entschuldigen",
+              "Danken",
+              "Gratulieren"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "absagen",
+              "verschieben",
+              "bestätigen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Kalender",
+              "Termin",
+              "Zeit"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "gut",
+              "leid",
+              "schön"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations__ex0",
+      "lessonId": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Hören Teil 1: Was hören Sie, und wie oft?",
+        "options": [
+          "fünf kurze Texte aus dem Radio, jeden Text zweimal",
+          "ein langes Interview, einmal",
+          "fünf kurze Gespräche, jedes Gespräch einmal",
+          "ein Gespräch mit Bildern, einmal"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations__ex1",
+      "lessonId": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Hören Teil 3: Wie oft hören Sie jedes Gespräch?",
+        "options": [
+          "zweimal",
+          "einmal",
+          "dreimal",
+          "so oft Sie möchten"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations__ex2",
+      "lessonId": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "In einem Gespräch in Teil 3 ändert eine Person ihren Plan. Welche Information ist die Lösung?",
+        "options": [
+          "die erste Information",
+          "beide Informationen",
+          "die letzte Information",
+          "keine Information"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations__ex3",
+      "lessonId": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 1. You will hear four short radio texts. Which answer (a, b or c) is right? In the exam you hear each text twice.",
+          "de": "Hören Teil 1. Sie hören vier kurze Texte aus dem Radio. Welche Lösung (a, b oder c) ist richtig? In der Prüfung hören Sie jeden Text zweimal."
+        },
+        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Moderatorin f] Und nun das Wetter für morgen. Am Vormittag regnet es noch in ganz Norddeutschland.\n[Moderatorin f] Aber am Nachmittag scheint überall die Sonne, und es wird bis zu zwanzig Grad warm.\n[Ansage f] Text 2.\n[Sprecher m] Eine Meldung für Autofahrer in Bremen: Die Brückenstraße ist ab heute für zwei Wochen gesperrt.\n[Sprecher m] Bitte fahren Sie über den Ring. Dort gibt es im Moment keinen Stau.\n[Ansage f] Text 3.\n[Moderatorin f] Das Sportgeschäft Fit und Froh feiert Geburtstag! Am Samstag sind alle Laufschuhe zwanzig Prozent billiger.\n[Moderatorin f] Und für jedes Kind gibt es einen Luftballon. Am Sonntag ist das Geschäft geschlossen.\n[Ansage f] Text 4.\n[Sprecher m] Noch ein Tipp für heute Abend: Im Stadtpark gibt es um einundzwanzig Uhr ein Konzert mit Musik aus Brasilien.\n[Sprecher m] Bei Regen spielt die Band in der Stadthalle. Der Eintritt ist frei.",
+        "questions": [
+          {
+            "question": "Wie wird das Wetter morgen am Nachmittag?",
+            "options": [
+              "sonnig",
+              "regnerisch",
+              "windig und kalt"
+            ],
+            "correctIndex": 0,
+            "evidence": "am Nachmittag scheint überall die Sonne"
+          },
+          {
+            "question": "Was sollen Autofahrer in Bremen machen?",
+            "options": [
+              "durch die Brückenstraße fahren",
+              "zu Hause bleiben",
+              "über den Ring fahren"
+            ],
+            "correctIndex": 2,
+            "evidence": "Bitte fahren Sie über den Ring."
+          },
+          {
+            "question": "Was ist am Samstag im Sportgeschäft billiger?",
+            "options": [
+              "alle Fahrräder",
+              "alle Laufschuhe",
+              "alle Luftballons"
+            ],
+            "correctIndex": 1,
+            "evidence": "sind alle Laufschuhe zwanzig Prozent billiger"
+          },
+          {
+            "question": "Wo ist das Konzert, wenn es regnet?",
+            "options": [
+              "im Stadtpark",
+              "in einem Café",
+              "in der Stadthalle"
+            ],
+            "correctIndex": 2,
+            "evidence": "Bei Regen spielt die Band in der Stadthalle."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations__ex4",
+      "lessonId": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 3. You will hear four short conversations. Which answer (a, b or c) is right? In the exam you hear each conversation only once.",
+          "de": "Hören Teil 3. Sie hören vier kurze Gespräche. Welche Lösung (a, b oder c) ist richtig? In der Prüfung hören Sie jedes Gespräch nur einmal."
+        },
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Frau f] Wollen wir am Samstag zusammen schwimmen gehen?\n[Mann m] Am Samstag muss ich leider arbeiten. Aber am Sonntag habe ich frei.\n[Frau f] Sonntag ist gut. Aber das Schwimmbad ist am Sonntag geschlossen. Gehen wir lieber in den Park joggen.\n[Mann m] Einverstanden. Dann bis Sonntag!\n[Ansage f] Text 2.\n[Kunde m] Guten Morgen. Ich hätte gern sechs Brötchen und ein Vollkornbrot.\n[Verkäuferin f] Das Vollkornbrot ist leider schon weg. Wir haben aber noch Roggenbrot.\n[Kunde m] Dann nehme ich heute kein Brot, nur die Brötchen. Und zwei Stück Apfelkuchen, bitte.\n[Ansage f] Text 3.\n[Mann m] Frau Schulz, beginnt die Besprechung morgen wieder um neun?\n[Frau f] Nein, morgen erst um halb elf. Der Chef kommt später, er hat früh einen Arzttermin.\n[Mann m] Gut, dann kann ich vorher noch meine E-Mails beantworten.\n[Ansage f] Text 4.\n[Verkäuferin f] Diese Schuhe gibt es in Schwarz und in Braun. Welche Farbe möchten Sie?\n[Kunde m] Schwarze Schuhe habe ich schon. Ich nehme die braunen, in Größe dreiundvierzig.\n[Verkäuferin f] In dreiundvierzig haben wir nur noch die schwarzen. Die braunen bestelle ich Ihnen gern, die sind am Freitag da.\n[Kunde m] Gut, dann bestellen Sie sie bitte.",
+        "questions": [
+          {
+            "question": "Was machen die beiden am Sonntag?",
+            "options": [
+              "Sie gehen schwimmen.",
+              "Sie gehen joggen.",
+              "Sie arbeiten."
+            ],
+            "correctIndex": 1,
+            "evidence": "Gehen wir lieber in den Park joggen."
+          },
+          {
+            "question": "Was kauft der Mann?",
+            "options": [
+              "Brötchen und Kuchen",
+              "Brötchen und Roggenbrot",
+              "Vollkornbrot und Kuchen"
+            ],
+            "correctIndex": 0,
+            "evidence": "nur die Brötchen. Und zwei Stück Apfelkuchen"
+          },
+          {
+            "question": "Wann beginnt die Besprechung morgen?",
+            "options": [
+              "um 9 Uhr",
+              "um 11:30 Uhr",
+              "um 10:30 Uhr"
+            ],
+            "correctIndex": 2,
+            "evidence": "morgen erst um halb elf"
+          },
+          {
+            "question": "Was passiert mit den braunen Schuhen?",
+            "options": [
+              "Der Mann nimmt sie gleich mit.",
+              "Die Verkäuferin bestellt sie.",
+              "Der Mann kauft lieber die schwarzen."
+            ],
+            "correctIndex": 1,
+            "evidence": "Gut, dann bestellen Sie sie bitte."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil2-picture-matching-work__ex0",
+      "lessonId": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Hören Teil 2: Was ist richtig?",
+        "options": [
+          "Sie hören fünf Radiotexte zweimal.",
+          "Sie hören ein Gespräch einmal und wählen für fünf Aufgaben je ein Bild aus a bis i.",
+          "Sie hören ein Interview und entscheiden: Ja oder Nein?",
+          "Sie hören fünf Gespräche und wählen a, b oder c."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil2-picture-matching-work__ex1",
+      "lessonId": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Hören Teil 2 hat neun Bilder und fünf Aufgaben. Was stimmt?",
+        "options": [
+          "Jedes Bild passt zu einer Aufgabe.",
+          "Sie können ein Bild zweimal wählen.",
+          "Jedes Bild wählen Sie nur einmal, und vier Bilder bleiben übrig.",
+          "Sie wählen für jede Aufgabe zwei Bilder."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil2-picture-matching-work__ex2",
+      "lessonId": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? 'Um 12 Uhr essen viele Kollegen zusammen in der ___.'",
+        "options": [
+          "Kantine",
+          "Besprechung",
+          "Schulung",
+          "Überstunde"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil2-picture-matching-work__ex3",
+      "lessonId": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? 'Heute habe ich bis 20 Uhr gearbeitet, zwei Stunden länger als normal. Ich habe ___ gemacht.'",
+        "options": [
+          "Feierabend",
+          "Pause",
+          "Überstunden",
+          "Urlaub"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil2-picture-matching-work__ex4",
+      "lessonId": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 2. You will hear a conversation. What did Lena do on each day? Choose a picture (a–i) for each day. Use each letter only once. In the exam you hear the conversation once.",
+          "de": "Hören Teil 2. Sie hören ein Gespräch. Was hat Lena an welchem Tag gemacht? Wählen Sie für jeden Tag ein Bild aus a bis i. Wählen Sie jeden Buchstaben nur einmal. In der Prüfung hören Sie das Gespräch einmal."
+        },
+        "transcript": "@filter none\n[Jonas m] Hallo Lena! Du hast doch letzte Woche die neue Stelle angefangen. Wie war die erste Woche?\n[Lena f] Sehr gut, danke! Am Montag hat mir die Chefin zuerst das ganze Büro gezeigt, und ich habe alle Kollegen kennengelernt.\n[Jonas m] Und am Dienstag? Konntest du da schon richtig arbeiten?\n[Lena f] Noch nicht. Am Dienstag war mein Computer endlich da, und ich habe den ganzen Tag Programme installiert und alles eingerichtet.\n[Jonas m] Typisch! Am Mittwoch hattest du doch eine Besprechung mit dem Team, oder?\n[Lena f] Die Besprechung ist ausgefallen. Dafür war ich am Mittwoch den ganzen Tag bei einer Schulung für das neue Programm.\n[Jonas m] Und am Donnerstag?\n[Lena f] Am Donnerstag habe ich zum ersten Mal Kunden am Telefon beraten. Das war am Anfang ein bisschen schwer.\n[Jonas m] Musstest du auch schon Überstunden machen?\n[Lena f] Nein, zum Glück nicht. Ich hatte jeden Tag pünktlich um fünf Feierabend.\n[Jonas m] Und am Freitag warst du wieder im Büro?\n[Lena f] Nein, am Freitag habe ich von zu Hause gearbeitet. Bei uns darf man einmal pro Woche ins Homeoffice.\n[Jonas m] Super. Und nächste Woche?\n[Lena f] Nächste Woche geht die Chefin mit allen neuen Kollegen essen. Darauf freue ich mich schon.",
+        "questions": [
+          {
+            "question": "Was hat Lena am Montag gemacht?",
+            "options": [
+              "a) Kunden am Telefon beraten",
+              "b) in der Kantine essen",
+              "c) an einer Besprechung teilnehmen",
+              "d) den Computer einrichten",
+              "e) im Homeoffice arbeiten",
+              "f) eine Schulung machen",
+              "g) Überstunden machen",
+              "h) Kollegen kennenlernen",
+              "i) mit der Chefin essen gehen"
+            ],
+            "correctIndex": 7,
+            "evidence": "ich habe alle Kollegen kennengelernt"
+          },
+          {
+            "question": "Was hat Lena am Dienstag gemacht?",
+            "options": [
+              "a) Kunden am Telefon beraten",
+              "b) in der Kantine essen",
+              "c) an einer Besprechung teilnehmen",
+              "d) den Computer einrichten",
+              "e) im Homeoffice arbeiten",
+              "f) eine Schulung machen",
+              "g) Überstunden machen",
+              "h) Kollegen kennenlernen",
+              "i) mit der Chefin essen gehen"
+            ],
+            "correctIndex": 3,
+            "evidence": "Programme installiert und alles eingerichtet"
+          },
+          {
+            "question": "Was hat Lena am Mittwoch gemacht?",
+            "options": [
+              "a) Kunden am Telefon beraten",
+              "b) in der Kantine essen",
+              "c) an einer Besprechung teilnehmen",
+              "d) den Computer einrichten",
+              "e) im Homeoffice arbeiten",
+              "f) eine Schulung machen",
+              "g) Überstunden machen",
+              "h) Kollegen kennenlernen",
+              "i) mit der Chefin essen gehen"
+            ],
+            "correctIndex": 5,
+            "evidence": "den ganzen Tag bei einer Schulung"
+          },
+          {
+            "question": "Was hat Lena am Donnerstag gemacht?",
+            "options": [
+              "a) Kunden am Telefon beraten",
+              "b) in der Kantine essen",
+              "c) an einer Besprechung teilnehmen",
+              "d) den Computer einrichten",
+              "e) im Homeoffice arbeiten",
+              "f) eine Schulung machen",
+              "g) Überstunden machen",
+              "h) Kollegen kennenlernen",
+              "i) mit der Chefin essen gehen"
+            ],
+            "correctIndex": 0,
+            "evidence": "zum ersten Mal Kunden am Telefon beraten"
+          },
+          {
+            "question": "Was hat Lena am Freitag gemacht?",
+            "options": [
+              "a) Kunden am Telefon beraten",
+              "b) in der Kantine essen",
+              "c) an einer Besprechung teilnehmen",
+              "d) den Computer einrichten",
+              "e) im Homeoffice arbeiten",
+              "f) eine Schulung machen",
+              "g) Überstunden machen",
+              "h) Kollegen kennenlernen",
+              "i) mit der Chefin essen gehen"
+            ],
+            "correctIndex": 4,
+            "evidence": "am Freitag habe ich von zu Hause gearbeitet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil2-picture-matching-work__ex5",
+      "lessonId": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 2. You will hear a conversation about the office summer party. What does each person do? Choose a picture (a–i) for each person. Use each letter only once. In the exam you hear the conversation once.",
+          "de": "Hören Teil 2. Sie hören ein Gespräch über das Sommerfest in der Firma. Was macht welche Person? Wählen Sie für jede Person ein Bild aus a bis i. Wählen Sie jeden Buchstaben nur einmal. In der Prüfung hören Sie das Gespräch einmal."
+        },
+        "transcript": "@filter none\n[Frau Ott f] Herr Krämer, haben wir für das Sommerfest am Freitag jetzt alles organisiert?\n[Herr Krämer m] Fast. Aylin hat schon die Einladungen geschrieben und an alle Kollegen geschickt.\n[Frau Ott f] Sehr gut. Und wer bringt den Grill mit?\n[Herr Krämer m] Herr Weber. Er hat einen großen Grill im Garten, den bringt er mit dem Auto.\n[Frau Ott f] Frau Lang wollte doch Salate machen, oder?\n[Herr Krämer m] Das wollte sie zuerst, aber jetzt backt sie lieber zwei Kuchen. Die Salate macht die Kantine.\n[Frau Ott f] Und die Getränke?\n[Herr Krämer m] Die kauft Tim am Freitagmorgen im Supermarkt.\n[Frau Ott f] Wer macht die Fotos? Max hat doch eine gute Kamera.\n[Herr Krämer m] Genau, Max fotografiert. Musik brauchen wir nicht, wir haben ja das Radio. Und am Ende räumen wir alle zusammen auf.",
+        "questions": [
+          {
+            "question": "Was macht Aylin?",
+            "options": [
+              "a) Getränke kaufen",
+              "b) Musik machen",
+              "c) Salate machen",
+              "d) Fotos machen",
+              "e) den Raum dekorieren",
+              "f) Einladungen schreiben",
+              "g) den Grill mitbringen",
+              "h) Kuchen backen",
+              "i) allein aufräumen"
+            ],
+            "correctIndex": 5,
+            "evidence": "Aylin hat schon die Einladungen geschrieben"
+          },
+          {
+            "question": "Was macht Herr Weber?",
+            "options": [
+              "a) Getränke kaufen",
+              "b) Musik machen",
+              "c) Salate machen",
+              "d) Fotos machen",
+              "e) den Raum dekorieren",
+              "f) Einladungen schreiben",
+              "g) den Grill mitbringen",
+              "h) Kuchen backen",
+              "i) allein aufräumen"
+            ],
+            "correctIndex": 6,
+            "evidence": "Er hat einen großen Grill im Garten"
+          },
+          {
+            "question": "Was macht Frau Lang?",
+            "options": [
+              "a) Getränke kaufen",
+              "b) Musik machen",
+              "c) Salate machen",
+              "d) Fotos machen",
+              "e) den Raum dekorieren",
+              "f) Einladungen schreiben",
+              "g) den Grill mitbringen",
+              "h) Kuchen backen",
+              "i) allein aufräumen"
+            ],
+            "correctIndex": 7,
+            "evidence": "jetzt backt sie lieber zwei Kuchen"
+          },
+          {
+            "question": "Was macht Tim?",
+            "options": [
+              "a) Getränke kaufen",
+              "b) Musik machen",
+              "c) Salate machen",
+              "d) Fotos machen",
+              "e) den Raum dekorieren",
+              "f) Einladungen schreiben",
+              "g) den Grill mitbringen",
+              "h) Kuchen backen",
+              "i) allein aufräumen"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die kauft Tim am Freitagmorgen"
+          },
+          {
+            "question": "Was macht Max?",
+            "options": [
+              "a) Getränke kaufen",
+              "b) Musik machen",
+              "c) Salate machen",
+              "d) Fotos machen",
+              "e) den Raum dekorieren",
+              "f) Einladungen schreiben",
+              "g) den Grill mitbringen",
+              "h) Kuchen backen",
+              "i) allein aufräumen"
+            ],
+            "correctIndex": 3,
+            "evidence": "Max fotografiert"
+          }
+        ]
+      }
     }
   ],
   "prerequisites": [
@@ -5204,6 +6011,18 @@
     {
       "lessonId": "a2-goethe-transport-tickets-city-country",
       "prerequisiteLessonId": "a2-goethe-dative-and-time-prepositions"
+    },
+    {
+      "lessonId": "a2-goethe-appointments-calendar-apologising",
+      "prerequisiteLessonId": "a2-goethe-dative-and-time-prepositions"
+    },
+    {
+      "lessonId": "a2-goethe-hoeren-teil1-teil3-radio-and-conversations",
+      "prerequisiteLessonId": "a2-goethe-listening-teil1-everyday-dialogues"
+    },
+    {
+      "lessonId": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "prerequisiteLessonId": "a2-goethe-listening-teil2-guided-monologues"
     }
   ],
   "milestones": [
@@ -5213,10 +6032,10 @@
         "track": "goethe",
         "level": "A2",
         "title": "Past experiences and celebrations",
-        "description": "Talk about the past with the Perfekt and Präteritum, with vocabulary for celebrations and holidays, in short messages and dialogues.",
+        "description": "Talk about the past with the Perfekt (including separable and inseparable verbs) and war/hatte, tell life stories, use the dative, its prepositions and two objects, and indefinite pronouns, with vocabulary for celebrations, holidays, sport, clothes shopping, health, transport, errands and appointments; listen to radio texts and short conversations.",
         "difficultyRank": 1,
         "titleDe": "Erlebnisse und Feste",
-        "descriptionDe": "Sie sprechen mit Perfekt und Präteritum über die Vergangenheit und lernen Wörter für Feste und Urlaub, in kurzen Nachrichten und Gesprächen."
+        "descriptionDe": "Sie sprechen mit Perfekt (auch trennbare und untrennbare Verben) und war/hatte über die Vergangenheit, erzählen Lebensgeschichten, benutzen den Dativ, seine Präpositionen und zwei Objekte sowie Indefinitpronomen. Sie lernen Wörter für Feste, Urlaub, Sport, Kleidung, Gesundheit, Verkehr, Erledigungen und Termine und hören Radiotexte und kurze Gespräche."
       },
       "lessonIds": [
         "a2-goethe-listening-teil1-everyday-dialogues",
@@ -5235,7 +6054,10 @@
         "a2-goethe-sport-fitness-reflexive-verbs",
         "a2-goethe-clothes-shopping-welcher-dieser-jeder",
         "a2-goethe-illness-doctors-appointment",
-        "a2-goethe-transport-tickets-city-country"
+        "a2-goethe-transport-tickets-city-country",
+        "a2-goethe-bank-post-office-errands",
+        "a2-goethe-appointments-calendar-apologising",
+        "a2-goethe-hoeren-teil1-teil3-radio-and-conversations"
       ]
     },
     {
@@ -5244,10 +6066,10 @@
         "track": "goethe",
         "level": "A2",
         "title": "Describing places and people",
-        "description": "Adjective endings, two-way prepositions and comparisons, media vocabulary, and exam tasks with directories, monologues and question cards.",
+        "description": "Adjective endings after ein and der, two-way prepositions with stellen/stehen and legen/liegen, comparisons with so … wie and choosing, accusative prepositions and directions, polite Konjunktiv II and invitations, vocabulary for media, flats and everyday work, and exam tasks with directories, picture matching and question cards.",
         "difficultyRank": 2,
         "titleDe": "Orte und Personen beschreiben",
-        "descriptionDe": "Adjektivendungen, Wechselpräpositionen und Vergleiche, Wörter zu Medien und Prüfungsaufgaben mit Infotafeln, Monologen und Fragekarten."
+        "descriptionDe": "Adjektivendungen nach ein und der, Wechselpräpositionen mit stellen/stehen und legen/liegen, Vergleiche mit so … wie und auswählen, Präpositionen mit Akkusativ und Wegbeschreibungen, höflicher Konjunktiv II und Einladungen, Wörter zu Medien, Wohnung und Arbeitsalltag und Prüfungsaufgaben mit Infotafeln, Bildern und Fragekarten."
       },
       "lessonIds": [
         "a2-goethe-adjective-declension-basics",
@@ -5261,7 +6083,8 @@
         "a2-goethe-so-wie-comparing-choosing",
         "a2-goethe-adjective-endings-definite-describing",
         "a2-goethe-konjunktiv-2-polite-inviting",
-        "a2-goethe-flat-moving-stellen-stehen"
+        "a2-goethe-flat-moving-stellen-stehen",
+        "a2-goethe-hoeren-teil2-picture-matching-work"
       ]
     },
     {
@@ -5270,10 +6093,10 @@
         "track": "goethe",
         "level": "A2",
         "title": "Work, media and giving reasons",
-        "description": "Link clauses with weil, dass and wenn, talk about education and careers, and handle news reports, ads, a radio interview and a short monologue.",
+        "description": "Link clauses with weil, denn, dass and wenn, practise grammar in short connected texts, talk about education and careers, and handle news reports, emails, ads, a radio interview and a short monologue.",
         "difficultyRank": 3,
         "titleDe": "Arbeit, Medien und Gründe",
-        "descriptionDe": "Sie verbinden Sätze mit weil, dass und wenn, sprechen über Ausbildung und Beruf und verstehen Zeitungsartikel, Anzeigen, ein Radiointerview und einen kurzen Monolog."
+        "descriptionDe": "Sie verbinden Sätze mit weil, denn, dass und wenn, üben Grammatik in kurzen Texten, sprechen über Ausbildung und Beruf und verstehen Zeitungsartikel, E-Mails, Anzeigen, ein Radiointerview und einen kurzen Monolog."
       },
       "lessonIds": [
         "a2-goethe-listening-teil4-radio-interview",

@@ -806,3 +806,158 @@ None for goethe A1. Concept links across tracks are added in the final task of t
   - the new imperative lesson, because it builds on the existing rank 4 imperative lesson;
   - the two Sprechen lessons, because they are exam tasks and sit beside the existing speaking lesson.
   The rank 2 milestone holds 16 lessons, because most theme lessons build on the rank 2 grammar.
+
+## goethe A2
+
+The goethe A2 seed now has 45 lessons in 4 milestones; 22 of them are new in this expansion. Every one of the 41 inventory items and all 13 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Past experiences and celebrations / Erlebnisse und Feste | 20 | 13 | Talk about the past with the Perfekt (including separable and inseparable verbs) and war/hatte, tell life stories, use the dative, its prepositions and two objects, and indefinite pronouns, with vocabulary for celebrations, holidays, sport, clothes shopping, health, transport, errands and appointments; listen to radio texts and short conversations. |
+| 2 | Describing places and people / Orte und Personen beschreiben | 13 | 6 | Adjective endings after ein and der, two-way prepositions with stellen/stehen and legen/liegen, comparisons with so … wie and choosing, accusative prepositions and directions, polite Konjunktiv II and invitations, vocabulary for media, flats and everyday work, and exam tasks with directories, picture matching and question cards. |
+| 3 | Work, media and giving reasons / Arbeit, Medien und Gründe | 9 | 3 | Link clauses with weil, denn, dass and wenn, practise grammar in short connected texts, talk about education and careers, and handle news reports, emails, ads, a radio interview and a short monologue. |
+| 4 | Polite requests and planning together / Höflich fragen und gemeinsam planen | 3 | 0 | Ask indirect, polite questions, plan an event with a partner and write a semi-formal message. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Perfekt with haben and sein (regular, irregular, separable and inseparable verbs) | grammar | `a2-goethe-perfekt-past-tense`<br>**`a2-goethe-perfekt-separable-inseparable-telling-the-past`** |
+| Präteritum of sein, haben and the modal verbs | grammar | `a2-goethe-praeteritum-auxiliaries-modals`<br>**`a2-goethe-life-stories-war-hatte`** |
+| Dative: articles, personal pronouns and verbs with the dative (helfen, gefallen, gehören) | grammar | **`a2-goethe-dative-articles-pronouns-verbs`** |
+| Verbs with a dative and an accusative object (geben, schenken) and their order | grammar | **`a2-goethe-two-objects-congratulating-thanking`** |
+| Prepositions with the dative (mit, nach, bei, von, zu, aus) | grammar | **`a2-goethe-dative-and-time-prepositions`** |
+| Prepositions with the accusative (für, ohne, durch, um, gegen) | grammar | **`a2-goethe-accusative-prepositions-directions`** |
+| Two-way prepositions (wo? and wohin?; stellen/stehen, legen/liegen, hängen) | grammar | `a2-goethe-two-way-prepositions-local`<br>**`a2-goethe-flat-moving-stellen-stehen`** |
+| Prepositions of time with the dative (vor, nach, seit, ab, in) | grammar | **`a2-goethe-dative-and-time-prepositions`** |
+| Comparison basics (-er als, so … wie, am …sten) | grammar | `a2-goethe-comparative-superlative`<br>**`a2-goethe-so-wie-comparing-choosing`** |
+| Adjective endings basics (after definite and indefinite articles) | grammar | `a2-goethe-adjective-declension-basics`<br>**`a2-goethe-adjective-endings-definite-describing`** |
+| Giving reasons with weil and denn | grammar | `a2-goethe-subordinating-conjunctions-weil-dass`<br>**`a2-goethe-denn-and-dass-clauses`** |
+| dass clauses | grammar | **`a2-goethe-denn-and-dass-clauses`** |
+| wenn clauses basics (conditions and repeated events) | grammar | **`a2-goethe-wenn-clauses-conditions-repeated-events`** |
+| Polite indirect questions (Können Sie mir sagen, wann/ob …?) | grammar | `a2-goethe-indirect-questions-polite` |
+| Reflexive verbs basics (sich waschen, sich freuen; accusative reflexive pronouns) | grammar | **`a2-goethe-sport-fitness-reflexive-verbs`** |
+| Polite forms with Konjunktiv II (ich hätte gern, könnten Sie, würden Sie) | grammar | **`a2-goethe-konjunktiv-2-polite-inviting`** |
+| Indefinite pronouns (man, jemand, niemand, etwas, nichts, alle) | grammar | **`a2-goethe-indefinite-pronouns`** |
+| Question and demonstrative articles (welcher, dieser, jeder) | grammar | **`a2-goethe-clothes-shopping-welcher-dieser-jeder`** |
+| Holidays, excursions and nature | theme | `a2-goethe-vocab-travel-vacation-nature` |
+| Public transport: tickets, timetables and delays | theme | **`a2-goethe-transport-tickets-city-country`** |
+| Furnishing a flat, flat-hunting and moving house | theme | **`a2-goethe-flat-moving-stellen-stehen`** |
+| Common illnesses, symptoms and booking a doctor's appointment | theme | **`a2-goethe-illness-doctors-appointment`** |
+| Clothes shopping: sizes, trying on and exchanging | theme | **`a2-goethe-clothes-shopping-welcher-dieser-jeder`** |
+| Celebrations, parties and invitations | theme | `a2-goethe-vocab-celebrations-social-events` |
+| School, training and career paths | theme | `a2-goethe-vocab-education-professions-career` |
+| Everyday work: tasks, schedules and colleagues | theme | **`a2-goethe-hoeren-teil2-picture-matching-work`** |
+| Internet, mobile phones and messages | theme | `a2-goethe-vocab-media-communication` |
+| Running errands: at the bank, post office and local offices | theme | **`a2-goethe-bank-post-office-errands`** |
+| Sport and keeping fit | theme | **`a2-goethe-sport-fitness-reflexive-verbs`** |
+| Life stories and biographies | theme | **`a2-goethe-life-stories-war-hatte`** |
+| Appointments and the calendar | theme | **`a2-goethe-appointments-calendar-apologising`** |
+| City life and country life | theme | **`a2-goethe-transport-tickets-city-country`** |
+| Telling what you did (weekend, holiday, past events) | communication | **`a2-goethe-perfekt-separable-inseparable-telling-the-past`** |
+| Giving reasons and explanations | communication | `a2-goethe-subordinating-conjunctions-weil-dass` |
+| Comparing and choosing between options | communication | **`a2-goethe-so-wie-comparing-choosing`** |
+| Inviting, and accepting or declining with a reason | communication | **`a2-goethe-konjunktiv-2-polite-inviting`** |
+| Planning an activity together (time, place, tasks) | communication | `a2-goethe-speaking-teil3-joint-negotiation` |
+| Asking for and giving directions | communication | **`a2-goethe-accusative-prepositions-directions`** |
+| Apologising and making excuses | communication | **`a2-goethe-appointments-calendar-apologising`** |
+| Congratulating, wishing well and thanking | communication | **`a2-goethe-two-objects-congratulating-thanking`** |
+| Describing people, things and places | communication | **`a2-goethe-adjective-endings-definite-describing`** |
+| Reading Part 1 | exam | `a2-goethe-reading-teil3-newspaper-report` |
+| Reading Part 2 | exam | `a2-goethe-reading-teil2-service-directory` |
+| Reading Part 3 | exam | `a2-goethe-reading-teil1-personal-email` |
+| Reading Part 4 | exam | `a2-goethe-reading-teil4-advertisement-matching` |
+| Listening Part 1 | exam | **`a2-goethe-hoeren-teil1-teil3-radio-and-conversations`** |
+| Listening Part 2 | exam | `a2-goethe-listening-teil2-guided-monologues`<br>**`a2-goethe-hoeren-teil2-picture-matching-work`** |
+| Listening Part 3 | exam | `a2-goethe-listening-teil1-everyday-dialogues`<br>**`a2-goethe-hoeren-teil1-teil3-radio-and-conversations`** |
+| Listening Part 4 | exam | `a2-goethe-listening-teil4-radio-interview` |
+| Writing Part 1 | exam | `a2-goethe-writing-teil1-informal-note` |
+| Writing Part 2 | exam | `a2-goethe-writing-teil2-semi-formal-message` |
+| Speaking Part 1 | exam | `a2-goethe-speaking-teil1-question-exchange` |
+| Speaking Part 2 | exam | `a2-goethe-speaking-teil2-monologic-topic` |
+| Speaking Part 3 | exam | `a2-goethe-speaking-teil3-joint-negotiation` |
+| Sprachbausteine-style gap-fill practice | exam | **`a2-goethe-sprachbausteine-grammar-practice`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `a2-goethe-sprachbausteine-grammar-practice` | Sprachbausteine Practice: Grammar in Short Texts / Sprachbausteine: Grammatik in kurzen Texten | 3. Work, media and giving reasons | grammar | 5 | In a Sprachbausteine task a few words are missing from a short connected text, such as an email, a notice or a phone call. The Goethe A2 exam has no separate Sprachbausteine part, but this kind of practice trains the grammar you need in every part. |
+| `a2-goethe-dative-articles-pronouns-verbs` | The Dative: Articles, Pronouns, and helfen, gefallen, gehören / Der Dativ: Artikel, Pronomen und helfen, gefallen, gehören | 1. Past experiences and celebrations | grammar | 8 | The dative answers the question Wem? (to whom, for whom). It is often the person who receives something or who is helped. |
+| `a2-goethe-dative-and-time-prepositions` | Prepositions with the Dative: Place and Time / Präpositionen mit Dativ: Ort und Zeit | 1. Past experiences and celebrations | grammar | 8 | The prepositions mit, nach, bei, von, zu and aus always take the dative. |
+| `a2-goethe-denn-and-dass-clauses` | Giving Reasons with denn, and dass Clauses / Gründe mit denn und Sätze mit dass | 3. Work, media and giving reasons | grammar | 8 | Like weil, denn gives a reason, but the word order is different. |
+| `a2-goethe-wenn-clauses-conditions-repeated-events` | wenn Clauses: Conditions and Repeated Events / Sätze mit wenn: Bedingungen und Wiederholungen | 3. Work, media and giving reasons | grammar | 8 | A wenn clause has two common meanings at A2. |
+| `a2-goethe-indefinite-pronouns` | Indefinite Pronouns: man, jemand, niemand, etwas, nichts, alle / Indefinitpronomen: man, jemand, niemand, etwas, nichts, alle | 1. Past experiences and celebrations | grammar | 8 | Indefinite pronouns talk about people or things without naming them. |
+| `a2-goethe-perfekt-separable-inseparable-telling-the-past` | Separable and Inseparable Verbs in the Perfekt, and Telling What You Did / Trennbare und untrennbare Verben im Perfekt – vom Wochenende erzählen | 1. Past experiences and celebrations | grammar | 8 | With a separable verb, ge- goes between the prefix and the stem: einkaufen → eingekauft, anrufen → angerufen, aufstehen → aufgestanden. |
+| `a2-goethe-two-objects-congratulating-thanking` | Giving Things to People: Two Objects, Congratulations and Thanks / Jemandem etwas schenken: zwei Objekte, Glückwünsche und Dank | 1. Past experiences and celebrations | grammar | 8 | Verbs like geben, schenken, zeigen, bringen and schicken have a person in the dative (Wem?) and a thing in the accusative (Was?): Ich schenke meiner Schwester ein Buch. |
+| `a2-goethe-accusative-prepositions-directions` | Accusative Prepositions, and Asking for and Giving Directions / Präpositionen mit Akkusativ – nach dem Weg fragen und den Weg beschreiben | 2. Describing places and people | grammar | 8 | für, ohne, durch, um and gegen always take the accusative: für meinen Bruder, ohne dich, durch den Park, um die Ecke, gegen einen Baum. |
+| `a2-goethe-so-wie-comparing-choosing` | so … wie, and Choosing between Options / so … wie – vergleichen und auswählen | 2. Describing places and people | grammar | 8 | When two things are equal, use so + the basic adjective + wie: Tim ist so groß wie Paul. Der Bus ist so schnell wie das Fahrrad. |
+| `a2-goethe-adjective-endings-definite-describing` | Adjective Endings after der, die, das, and Describing People, Things and Places / Adjektivendungen nach der, die, das – Personen, Sachen und Orte beschreiben | 2. Describing places and people | grammar | 8 | After der, die, das (and dieser, welcher) the adjective has only two endings: -e or -en. |
+| `a2-goethe-konjunktiv-2-polite-inviting` | Polite Konjunktiv II, and Inviting, Accepting and Declining / Höflich mit Konjunktiv II – einladen, zusagen und absagen | 2. Describing places and people | grammar | 8 | German makes requests and wishes softer with the Konjunktiv II forms hätte, könnte and würde. |
+| `a2-goethe-life-stories-war-hatte` | Life Stories and Biographies, with war and hatte / Lebensgeschichten und Biografien mit war und hatte | 1. Past experiences and celebrations | vocabulary | 8 | Start with birth and childhood: Ich bin 1990 in Porto geboren. Ich bin in einem Dorf aufgewachsen (aufwachsen = to grow up). die Kindheit is childhood, die Jugend is youth. |
+| `a2-goethe-sport-fitness-reflexive-verbs` | Sport and Keeping Fit, with Reflexive Verbs / Sport und Fitness mit reflexiven Verben | 1. Past experiences and celebrations | vocabulary | 8 | Sport treiben means to do sport. Common activities are joggen, schwimmen, Rad fahren, wandern, Fußball spielen and ins Fitnessstudio gehen. |
+| `a2-goethe-clothes-shopping-welcher-dieser-jeder` | Clothes Shopping: Sizes, Trying On and Exchanging, with welcher, dieser, jeder / Kleidung kaufen: Größe, anprobieren, umtauschen – mit welcher, dieser, jeder | 1. Past experiences and celebrations | vocabulary | 8 | Ask about the size with Welche Größe haben Sie? – Ich habe Größe 38 / M. |
+| `a2-goethe-flat-moving-stellen-stehen` | Flat-Hunting, Furniture and Moving, with stellen/stehen, legen/liegen, hängen / Wohnungssuche, Möbel und Umzug mit stellen/stehen, legen/liegen, hängen | 2. Describing places and people | vocabulary | 8 | When you look for a flat you read an Anzeige (advert) and check the Miete (rent) and the Nebenkosten (heating, water). Warm means with these costs, kalt without them. |
+| `a2-goethe-illness-doctors-appointment` | Illness, Symptoms and Booking a Doctor's Appointment / Krankheit, Symptome und ein Termin beim Arzt | 1. Past experiences and celebrations | vocabulary | 8 | Common illnesses are die Erkältung (a cold), die Grippe (flu) and Fieber (a temperature). Ich bin erkältet means I have a cold. |
+| `a2-goethe-transport-tickets-city-country` | Getting Around: Tickets, Timetables and Delays, City Life and Country Life / Unterwegs: Fahrkarten, Fahrplan und Verspätung – Leben in der Stadt und auf dem Land | 1. Past experiences and celebrations | vocabulary | 8 | You buy a Fahrkarte (ticket) at the Fahrkartenautomat or in an app: an Einzelfahrkarte for one trip, a Tageskarte for one day, a Monatskarte for a month. |
+| `a2-goethe-bank-post-office-errands` | Running Errands: Bank, Post Office and Local Offices / Erledigungen: Bank, Post und Ämter | 1. Past experiences and celebrations | vocabulary | 8 | At the bank you open a Konto (account): ein Konto eröffnen. With your Karte and your Geheimzahl (PIN) you can Geld abheben (withdraw money) at the Geldautomat. |
+| `a2-goethe-appointments-calendar-apologising` | Appointments and the Calendar, and Apologising / Termine und Kalender – sich entschuldigen | 1. Past experiences and celebrations | vocabulary | 8 | You write your Termine (appointments) in your Kalender. You can einen Termin vereinbaren (make), bestätigen (confirm), verschieben (move to another time: auf Donnerstag verschieben) or absagen (cancel). |
+| `a2-goethe-hoeren-teil1-teil3-radio-and-conversations` | Goethe Hören Teil 1 and Teil 3: Radio Texts and Short Conversations / Goethe Hören Teil 1 und Teil 3: Radiotexte und kurze Gespräche | 1. Past experiences and celebrations | listening | 5 | You hear five short texts from the radio: a weather report, traffic news, an advert, a tip for an event or news about the programme. You hear each text twice, and for each text you answer one question with a, b or c. |
+| `a2-goethe-hoeren-teil2-picture-matching-work` | Goethe Hören Teil 2: Matching Pictures, and Everyday Work / Goethe Hören Teil 2: Bilder zuordnen – Arbeitsalltag | 2. Describing places and people | listening | 6 | You hear one conversation between two people, and you hear it only once. There are five tasks, for example five days of the week or five people, and nine pictures a to i. |
+
+### 3. Concept links added
+
+None for goethe A2. Concept links across tracks are added in the final task of the expansion.
+### 4. Notes
+
+- The existing lessons were credited only where their explanation teaches the item (and every part its label names) and at least 2 exercises practise it. A named part with only 1 practice counted as a gap (war and hatte in the Präteritum, and dass clauses). Items whose label names a part the old lesson does not teach have a new lesson alongside the existing one:
+  - Perfekt (separable and inseparable participles);
+  - Präteritum (sein and haben);
+  - two-way prepositions (stellen/stehen, legen/liegen, hängen);
+  - comparison (so … wie);
+  - adjective endings (after der, die, das);
+  - giving reasons (denn).
+- **Lesen label mismatch.** Two existing reading lessons name the wrong Teil in their titles and explanations, but each teaches a real Goethe A2 format and practises it with five a/b/c questions. By controller ruling, they are credited by the format they teach:
+  - `a2-goethe-reading-teil1-personal-email` is titled Lesen Teil 1 but teaches the email, which is Teil 3 in the exam (`data/exam-formats/goethe-a2.json`). It is mapped under Reading Part 3.
+  - `a2-goethe-reading-teil3-newspaper-report` is titled Lesen Teil 3 but teaches the newspaper text, which is Teil 1. It is mapped under Reading Part 1.
+  
+  The existing lessons were not edited, so a learner sees the old Teil numbers in these two titles.
+- **Partial listings** (existing lessons listed under one key that they cover only in part; the new lesson beside them completes the item):
+  - `a2-goethe-perfekt-past-tense`, `a2-goethe-praeteritum-auxiliaries-modals`, `a2-goethe-two-way-prepositions-local`, `a2-goethe-comparative-superlative` and `a2-goethe-adjective-declension-basics` are each listed under their own grammar item.
+  - `a2-goethe-subordinating-conjunctions-weil-dass` is listed under weil and denn (weil part only). It fully covers giving reasons.
+  - `a2-goethe-listening-teil1-everyday-dialogues` is listed under Listening Part 3 only. It teaches short conversations with a/b/c, but as "Teil 1" and heard twice; in the exam, Teil 3 is heard once and Teil 1 is radio texts. The new `a2-goethe-hoeren-teil1-teil3-radio-and-conversations` carries both parts.
+  - `a2-goethe-listening-teil2-guided-monologues` is listed under Listening Part 2 only. It teaches a monologue with a/b/c questions, while the exam part is one conversation heard once and matched to pictures. The new `a2-goethe-hoeren-teil2-picture-matching-work` carries the part.
+  
+  No partial listing is repeated under a second key.
+- Reading Part 4 stays credited to `a2-goethe-reading-teil4-advertisement-matching`, although its explanation says "six individuals" where the format has five people and ads a–f. This is a quality note only.
+- **Listening lessons.** Both new listening lessons teach the formats in `data/exam-formats/goethe-a2.json`, with one section per part, and were written through the merge script.
+  - Teil 1 is radio texts (weather, traffic, an advert, an event tip), heard twice, with a/b/c.
+  - Teil 3 is short conversations, heard once, with a/b/c. The last decision counts.
+  - Teil 2 is one conversation heard once, with five items matched to nine pictures a–i, each letter used once. As in the Teil sets, the pictures are written as nine shared labels "a) … i)".
+  
+  Each part has at least 4 questions with evidence from its transcript, plus format questions. The a/b/c answers are spread over all three positions.
+- **Pairs:** several new lessons cover two inventory items, each with its own explanation section and at least 2 practices of its own:
+  - dative and time prepositions;
+  - denn + dass;
+  - Perfekt + telling what you did;
+  - two objects + congratulating, wishing well and thanking;
+  - accusative prepositions + directions;
+  - so … wie + choosing;
+  - definite-article endings + describing;
+  - Konjunktiv II + inviting, accepting and declining;
+  - life stories + war/hatte;
+  - sport + reflexive verbs;
+  - clothes shopping + welcher/dieser/jeder;
+  - flat and moving + stellen/stehen, legen/liegen, hängen;
+  - transport + city and country;
+  - appointments + apologising;
+  - Hören Teil 1 + Teil 3;
+  - Hören Teil 2 + everyday work.
+- The Sprachbausteine lesson (`a2-goethe-sprachbausteine-grammar-practice`) has two select-mode clozes and one bank-mode cloze over short connected texts (an email, a notice to colleagues and a phone call to a doctor's practice). The bank is not in gap order.
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds 25% of the answers.
+- **Placement:** lessons sit at the lowest rank their prerequisites and difficulty allow. Most new lessons build on rank 1 lessons or on A1, so rank 1 now holds 20 lessons.
+  - The Konjunktiv II lesson goes in rank 2 for difficulty.
+  - Flat and moving, accusative prepositions + directions and Hören Teil 2 build on rank 2 lessons.
+  - denn/dass, wenn and the Sprachbausteine lesson build on the rank 3 weil/dass lesson.
