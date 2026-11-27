@@ -1,17 +1,31 @@
 {
-  "g-personalpronomen-nominativ": [],
+  "g-personalpronomen-nominativ": [
+    "a1-goethe-pronouns-du-sie-sein-haben"
+  ],
   "g-praesens": [
-    "a1-goethe-personal-pronouns-verbs"
+    "a1-goethe-personal-pronouns-verbs",
+    "a1-goethe-stem-changing-verbs"
   ],
-  "g-sein-haben": [],
+  "g-sein-haben": [
+    "a1-goethe-pronouns-du-sie-sein-haben"
+  ],
   "g-w-fragen-ja-nein-fragen": [
-    "a1-goethe-question-formation"
+    "a1-goethe-question-formation",
+    "a1-goethe-word-order-and-w-questions"
   ],
-  "g-verbzweitstellung": [],
-  "g-artikel-genus": [],
-  "g-plural-nomen": [],
+  "g-verbzweitstellung": [
+    "a1-goethe-word-order-and-w-questions"
+  ],
+  "g-artikel-genus": [
+    "a1-goethe-articles-gender-plurals"
+  ],
+  "g-plural-nomen": [
+    "a1-goethe-articles-gender-plurals"
+  ],
   "g-akkusativ": [],
-  "g-negation-nicht-kein": [],
+  "g-negation-nicht-kein": [
+    "a1-goethe-negation-nicht-kein"
+  ],
   "g-modalverben-grundlagen": [],
   "g-trennbare-verben": [
     "a1-goethe-separable-verbs"
@@ -85,6 +99,15 @@
     "a1-goethe-imperative-polite-forms",
     "a1-goethe-speaking-teil1-teil2-teil3"
   ],
-  "e-sprachbausteine-practice": [],
-  "_new": []
+  "e-sprachbausteine-practice": [
+    "a1-goethe-sprachbausteine-grammar-practice"
+  ],
+  "_new": [
+    "a1-goethe-sprachbausteine-grammar-practice",
+    "a1-goethe-pronouns-du-sie-sein-haben",
+    "a1-goethe-stem-changing-verbs",
+    "a1-goethe-word-order-and-w-questions",
+    "a1-goethe-articles-gender-plurals",
+    "a1-goethe-negation-nicht-kein"
+  ]
 }
