@@ -557,16 +557,16 @@
       "conceptId": null,
       "sourceLevel": "A2",
       "skill": "grammar",
-      "title": "Verbs with Two Objects: Dative Person, Accusative Thing",
-      "explanation": "Some verbs take two objects: a person in the dative (Wem?) and a thing in the accusative (Wen? or Was?).\nTypical verbs are geben, schenken, zeigen, bringen, schicken, leihen, erklären and empfehlen.\nWhen both objects are nouns, the dative person usually comes first: Ich gebe dem Kind einen Apfel.\nA pronoun comes before a noun, so a dative pronoun also comes first: Ich zeige dir die Fotos.\nWhen the accusative thing is a pronoun (ihn, sie, es), it moves to the front and comes before the dative: Ich gebe ihn dem Kind, Ich gebe ihn ihm.\nSo the short rule is: noun + noun → dative first; accusative pronoun → accusative first.",
+      "title": "Verbs with Two Objects, and gefallen with the Dative",
+      "explanation": "Some verbs take two objects: a person in the dative (Wem?) and a thing in the accusative (Wen? or Was?).\nTypical verbs are geben, schenken, zeigen, bringen, schicken, leihen, erklären and empfehlen.\nWhen both objects are nouns, the dative person usually comes first: Ich gebe dem Kind einen Apfel.\nA pronoun comes before a noun, so a dative pronoun also comes first: Ich zeige dir die Fotos.\nWhen the accusative thing is a pronoun (ihn, sie, es), it moves to the front and comes before the dative: Ich gebe ihn dem Kind, Ich gebe ihn ihm.\nSo the short rule is: noun + noun → dative first; accusative pronoun → accusative first.\nSome verbs take only a dative object and no accusative, for example helfen, gehören and gefallen.\nWith gefallen, the thing you like is the subject and the person is in the dative: Die Jacke gefällt mir, Die Schuhe gefallen mir, Gefällt Ihnen die Stadt?",
       "examples": [
         "Ich gebe dem Kind einen Apfel.",
         "Wir schenken unserem Lehrer Blumen.",
         "Den Apfel? Ich gebe ihn dem Kind.",
         "Ich zeige dir die Fotos."
       ],
-      "titleDe": "Verben mit zwei Objekten: Person im Dativ, Sache im Akkusativ",
-      "explanationDe": "Manche Verben haben zwei Objekte: eine Person im Dativ (Wem?) und eine Sache im Akkusativ (Wen? oder Was?).\nTypische Verben sind geben, schenken, zeigen, bringen, schicken, leihen, erklären und empfehlen.\nSind beide Objekte Nomen, steht die Person im Dativ meistens zuerst: Ich gebe dem Kind einen Apfel.\nEin Pronomen steht vor einem Nomen. Darum steht auch ein Dativpronomen vorne: Ich zeige dir die Fotos.\nIst die Sache ein Pronomen (ihn, sie, es), steht sie zuerst, also vor dem Dativ: Ich gebe ihn dem Kind. Ich gebe ihn ihm.\nKurz: Nomen + Nomen → Dativ zuerst. Akkusativpronomen → Akkusativ zuerst.",
+      "titleDe": "Verben mit zwei Objekten und gefallen mit Dativ",
+      "explanationDe": "Manche Verben haben zwei Objekte: eine Person im Dativ (Wem?) und eine Sache im Akkusativ (Wen? oder Was?).\nTypische Verben sind geben, schenken, zeigen, bringen, schicken, leihen, erklären und empfehlen.\nSind beide Objekte Nomen, steht die Person im Dativ meistens zuerst: Ich gebe dem Kind einen Apfel.\nEin Pronomen steht vor einem Nomen. Darum steht auch ein Dativpronomen vorne: Ich zeige dir die Fotos.\nIst die Sache ein Pronomen (ihn, sie, es), steht sie zuerst, also vor dem Dativ: Ich gebe ihn dem Kind. Ich gebe ihn ihm.\nKurz: Nomen + Nomen → Dativ zuerst. Akkusativpronomen → Akkusativ zuerst.\nManche Verben haben nur ein Dativobjekt und kein Akkusativobjekt, zum Beispiel helfen, gehören und gefallen.\nBei gefallen ist die Sache das Subjekt, und die Person steht im Dativ: Die Jacke gefällt mir. Die Schuhe gefallen mir. Gefällt Ihnen die Stadt?",
       "examplesDe": [
         "Ich gebe dem Kind einen Apfel.",
         "Wir schenken unserem Lehrer Blumen.",
@@ -595,6 +595,98 @@
         "Wir gehen durch den Park nach Hause.",
         "Ohne dich fahre ich nicht in den Urlaub.",
         "Ich komme gegen sieben Uhr nach Hause."
+      ]
+    },
+    {
+      "id": "a2-denn-and-dass-clauses",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Giving Reasons with denn, and Reporting with dass",
+      "explanation": "Denn means because, like weil, but it joins two main clauses, so the word order does not change: Ich bleibe zu Hause, denn ich bin krank.\nDenn stands in position 0 and the verb comes straight after the subject in second place, while weil sends the verb to the end (…, weil ich krank bin).\nA denn clause always comes second and never starts the sentence.\nDass (that) starts a subordinate clause after verbs of saying, thinking and feeling, such as sagen, glauben, denken, hoffen, wissen and finden.\nIn a dass clause the conjugated verb goes to the very end: Ich hoffe, dass du bald kommst.\nA separable verb joins up again at the end (dass der Zug um neun ankommt), and with a modal verb the modal comes last (dass ich morgen kommen kann).",
+      "examples": [
+        "Wir gehen nicht spazieren, denn es regnet.",
+        "Ich nehme den Bus, denn mein Fahrrad ist kaputt.",
+        "Ich finde, dass der Film zu lang ist.",
+        "Er sagt, dass er morgen nicht kommen kann."
+      ],
+      "titleDe": "Gründe mit denn, Aussagen mit dass",
+      "explanationDe": "Denn bedeutet wie weil einen Grund. Aber nach denn kommt ein Hauptsatz, die Wortstellung bleibt normal: Ich bleibe zu Hause, denn ich bin krank.\nDenn steht auf Position 0, das Verb steht auf Position 2. Nach weil steht das Verb am Ende (…, weil ich krank bin).\nEin Satz mit denn steht immer an zweiter Stelle, nie am Anfang.\nDass steht nach Verben wie sagen, glauben, denken, hoffen, wissen und finden.\nIm dass-Satz steht das konjugierte Verb ganz am Ende: Ich hoffe, dass du bald kommst.\nTrennbare Verben stehen am Ende zusammen (dass der Zug um neun ankommt). Mit Modalverb steht das Modalverb ganz am Ende (dass ich morgen kommen kann).",
+      "examplesDe": [
+        "Wir gehen nicht spazieren, denn es regnet.",
+        "Ich nehme den Bus, denn mein Fahrrad ist kaputt.",
+        "Ich finde, dass der Film zu lang ist.",
+        "Er sagt, dass er morgen nicht kommen kann."
+      ]
+    },
+    {
+      "id": "a2-wenn-clauses-daily-routine",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "wenn Clauses and the Daily Routine (sich waschen)",
+      "explanation": "Wenn starts a subordinate clause, so its verb goes to the end: …, wenn ich Zeit habe.\nWenn has two meanings: a condition (if: Wenn es regnet, bleiben wir zu Hause) and a repeated event (whenever, every time: Wenn ich nach Hause komme, koche ich immer Tee).\nWhen the wenn clause comes first, the main clause begins with its verb: Wenn ich müde bin, gehe ich ins Bett.\nDaily-routine verbs are often reflexive: sich waschen, sich duschen, sich anziehen, sich kämmen.\nSich waschen has a stem change in the du and er/sie/es forms: ich wasche mich, du wäschst dich, er wäscht sich, wir waschen uns, ihr wascht euch.\nIn the du imperative the pronoun stays: Wasch dich! or Wasche dich!\nWith a body part, the reflexive pronoun changes to the dative: Ich wasche mir die Hände.",
+      "examples": [
+        "Wenn ich Zeit habe, lese ich gern.",
+        "Wenn der Wecker klingelt, stehe ich sofort auf.",
+        "Morgens dusche ich mich und ziehe mich an.",
+        "Die Kinder waschen sich vor dem Schlafen."
+      ],
+      "titleDe": "wenn-Sätze und der Tagesablauf (sich waschen)",
+      "explanationDe": "Wenn beginnt einen Nebensatz. Das Verb steht am Ende: …, wenn ich Zeit habe.\nWenn hat zwei Bedeutungen: eine Bedingung (Wenn es regnet, bleiben wir zu Hause) und etwas, das immer wieder passiert (Wenn ich nach Hause komme, koche ich immer Tee).\nSteht der wenn-Satz vorne, beginnt der Hauptsatz mit dem Verb: Wenn ich müde bin, gehe ich ins Bett.\nVerben für den Tagesablauf sind oft reflexiv: sich waschen, sich duschen, sich anziehen, sich kämmen.\nBei sich waschen ändert sich der Vokal bei du und er/sie/es: ich wasche mich, du wäschst dich, er wäscht sich, wir waschen uns, ihr wascht euch.\nIm Imperativ mit du bleibt das Pronomen: Wasch dich! oder Wasche dich!\nMit einem Körperteil steht das Pronomen im Dativ: Ich wasche mir die Hände.",
+      "examplesDe": [
+        "Wenn ich Zeit habe, lese ich gern.",
+        "Wenn der Wecker klingelt, stehe ich sofort auf.",
+        "Morgens dusche ich mich und ziehe mich an.",
+        "Die Kinder waschen sich vor dem Schlafen."
+      ]
+    },
+    {
+      "id": "a2-konjunktiv-2-polite-requests",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Polite Requests with Konjunktiv II: hätte, könnte, würde",
+      "explanation": "German uses Konjunktiv II forms to sound polite, for example when you order, ask for help or say what you would like.\nThe forms look like the Präteritum with an umlaut: hatte → hätte, konnte → könnte, wurde → würde.\nThe endings are the same as in the Präteritum: ich hätte, du hättest, er/sie hätte, wir hätten, ihr hättet, Sie hätten.\nUse ich hätte gern … to order or ask for something in a shop or café.\nUse Könnten Sie … ? or Würden Sie … ? with an infinitive at the end for a polite request; with friends say Könntest du … ? or Würdest du … ?\nUse ich würde gern … with an infinitive to say what you would like to do.",
+      "examples": [
+        "Ich hätte gern zwei Brötchen, bitte.",
+        "Könnten Sie mir bitte helfen?",
+        "Würdest du mir kurz dein Handy geben?",
+        "Wir würden gern einen Tisch für vier Personen reservieren."
+      ],
+      "titleDe": "Höfliche Bitten mit Konjunktiv II: hätte, könnte, würde",
+      "explanationDe": "Mit Konjunktiv II klingt man höflich, zum Beispiel beim Bestellen, bei einer Bitte oder bei einem Wunsch.\nDie Formen sind wie das Präteritum, aber mit Umlaut: hatte → hätte, konnte → könnte, wurde → würde.\nDie Endungen sind wie im Präteritum: ich hätte, du hättest, er/sie hätte, wir hätten, ihr hättet, Sie hätten.\nIm Geschäft oder im Café sagt man: Ich hätte gern …\nFür eine höfliche Bitte sagt man Könnten Sie … ? oder Würden Sie … ? Der Infinitiv steht am Ende. Mit Freunden sagt man Könntest du … ? oder Würdest du … ?\nFür einen Wunsch sagt man: Ich würde gern … (mit Infinitiv).",
+      "examplesDe": [
+        "Ich hätte gern zwei Brötchen, bitte.",
+        "Könnten Sie mir bitte helfen?",
+        "Würdest du mir kurz dein Handy geben?",
+        "Wir würden gern einen Tisch für vier Personen reservieren."
+      ]
+    },
+    {
+      "id": "a2-indefinite-pronouns",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Indefinite Pronouns: man, jemand, niemand, etwas, nichts, alle",
+      "explanation": "Indefinite pronouns talk about people or things without naming them.\nMan means people in general (one, you) and always takes the er/sie/es form of the verb: In Deutschland isst man gern Brot.\nJemand (someone) and niemand (no one) also take the singular verb; as objects you can say jemanden and niemanden, but jemand and niemand are common in speech too.\nEtwas (something) and nichts (nothing) never change their form: Ich habe etwas gekauft. Ich habe nichts gesehen.\nAlle (everyone, all of them) is plural and takes the plural verb: Alle sind da. Alles (everything) is singular: Alles ist gut.",
+      "examples": [
+        "Hier darf man nicht parken.",
+        "Hat jemand Fragen?",
+        "Ich kenne hier niemanden.",
+        "Alle haben mir zum Geburtstag gratuliert."
+      ],
+      "titleDe": "Indefinitpronomen: man, jemand, niemand, etwas, nichts, alle",
+      "explanationDe": "Mit Indefinitpronomen spricht man über Personen oder Sachen, ohne sie zu nennen.\nMan bedeutet alle Leute allgemein. Das Verb steht in der er/sie/es-Form: In Deutschland isst man gern Brot.\nAuch jemand und niemand haben das Verb im Singular. Als Objekt sagt man jemanden und niemanden, aber im Gespräch hört man auch jemand und niemand.\nEtwas und nichts ändern sich nie: Ich habe etwas gekauft. Ich habe nichts gesehen.\nAlle ist Plural und hat das Verb im Plural: Alle sind da. Alles ist Singular: Alles ist gut.",
+      "examplesDe": [
+        "Hier darf man nicht parken.",
+        "Hat jemand Fragen?",
+        "Ich kenne hier niemanden.",
+        "Alle haben mir zum Geburtstag gratuliert."
       ]
     }
   ],
@@ -2303,8 +2395,8 @@
       "track": "generic",
       "type": "fill_blank",
       "content": {
-        "textWithBlank": "Ich schicke ___ Freundin eine Postkarte aus Rom. (meine, Dativ)",
-        "correctAnswer": "meiner"
+        "textWithBlank": "Die neue Wohnung ___ uns sehr gut. Sie ist hell und groß. (to please, er/sie/es-Form)",
+        "correctAnswer": "gefällt"
       }
     },
     {
@@ -2323,8 +2415,8 @@
       "track": "generic",
       "type": "fill_blank",
       "content": {
-        "textWithBlank": "Der Arzt hat ___ Patienten ein Medikament empfohlen. (der Patient, Singular, Dativ)",
-        "correctAnswer": "dem"
+        "textWithBlank": "Wie gefällt ___ die Stadt, Herr Kaya? (Sie, Dativ)",
+        "correctAnswer": "Ihnen"
       }
     },
     {
@@ -2429,6 +2521,434 @@
       "content": {
         "textWithBlank": "Wir fahren mit dem Fahrrad einmal ___ den ganzen See. (around)",
         "correctAnswer": "um"
+      }
+    },
+    {
+      "id": "a2-denn-and-dass-clauses__ex0",
+      "lessonId": "a2-denn-and-dass-clauses",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich komme heute nicht, denn ich krank bin.",
+          "Ich komme heute nicht, denn bin ich krank.",
+          "Ich komme heute nicht, weil ich bin krank.",
+          "Ich komme heute nicht, denn ich bin krank."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-denn-and-dass-clauses__ex1",
+      "lessonId": "a2-denn-and-dass-clauses",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? „Wir nehmen ein Taxi, ___ der letzte Bus ist schon weg.“",
+        "options": [
+          "weil",
+          "dass",
+          "denn",
+          "ob"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-denn-and-dass-clauses__ex2",
+      "lessonId": "a2-denn-and-dass-clauses",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich hoffe, dass du bald wieder gesund bist.",
+          "Ich hoffe, dass du bist bald wieder gesund.",
+          "Ich hoffe, dass bist du bald wieder gesund.",
+          "Ich hoffe, dass du bald wieder gesund sein."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-denn-and-dass-clauses__ex3",
+      "lessonId": "a2-denn-and-dass-clauses",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? „Sie sagt, dass der Zug um neun Uhr ___.“",
+        "options": [
+          "kommt an",
+          "ankommt",
+          "an kommt",
+          "ankommen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-denn-and-dass-clauses__ex4",
+      "lessonId": "a2-denn-and-dass-clauses",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich trinke abends keinen Kaffee mehr, ___ ich schlafe sonst schlecht. (because, with main-clause word order)",
+        "correctAnswer": "denn"
+      }
+    },
+    {
+      "id": "a2-denn-and-dass-clauses__ex5",
+      "lessonId": "a2-denn-and-dass-clauses",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich glaube, ___ Anna heute nicht zum Kurs kommt. (that)",
+        "correctAnswer": "dass"
+      }
+    },
+    {
+      "id": "a2-denn-and-dass-clauses__ex6",
+      "lessonId": "a2-denn-and-dass-clauses",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir wissen, dass ihr morgen keine Zeit ___ . (haben, ihr-Form)",
+        "correctAnswer": "habt"
+      }
+    },
+    {
+      "id": "a2-denn-and-dass-clauses__ex7",
+      "lessonId": "a2-denn-and-dass-clauses",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Paul ist sehr müde, denn er ___ heute zehn Stunden gearbeitet. (haben, er-Form)",
+        "correctAnswer": "hat"
+      }
+    },
+    {
+      "id": "a2-wenn-clauses-daily-routine__ex0",
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Wenn es morgen regnet, wir fahren mit dem Bus.",
+          "Wenn es morgen regnet, fahren wir mit dem Bus.",
+          "Wenn regnet es morgen, fahren wir mit dem Bus.",
+          "Wenn es morgen regnet, mit dem Bus wir fahren."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-wenn-clauses-daily-routine__ex1",
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet „wenn“ in diesem Satz? „Wenn meine Oma kommt, backt sie immer einen Kuchen.“",
+        "options": [
+          "Es passiert nur einmal.",
+          "Es passiert nie.",
+          "Es passiert jedes Mal, immer wieder.",
+          "Es ist nur ein Wunsch."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-wenn-clauses-daily-routine__ex2",
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? „Mein Sohn ___ sich jeden Abend vor dem Schlafen.“",
+        "options": [
+          "waschen",
+          "wascht",
+          "wäschst",
+          "wäscht"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-wenn-clauses-daily-routine__ex3",
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? „Ich stehe um sechs Uhr auf und wasche ___ im Bad. Dann frühstücke ich.“",
+        "options": [
+          "mich",
+          "mir",
+          "sich",
+          "meine"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-wenn-clauses-daily-routine__ex4",
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ du heute Abend Zeit hast, ruf mich bitte an! (if)",
+        "correctAnswer": "Wenn",
+        "acceptableVariants": [
+          "Falls"
+        ]
+      }
+    },
+    {
+      "id": "a2-wenn-clauses-daily-routine__ex5",
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wenn das Wetter am Samstag schön ___ , machen wir ein Picknick. (sein)",
+        "correctAnswer": "ist"
+      }
+    },
+    {
+      "id": "a2-wenn-clauses-daily-routine__ex6",
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wenn ich abends müde bin, ___ ich früh ins Bett. (gehen, ich-Form)",
+        "correctAnswer": "gehe"
+      }
+    },
+    {
+      "id": "a2-wenn-clauses-daily-routine__ex7",
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Du hast ganz schmutzige Hände. ___ dich bitte vor dem Essen! (waschen, du-Imperativ)",
+        "correctAnswer": "Wasch",
+        "acceptableVariants": [
+          "Wasche"
+        ]
+      }
+    },
+    {
+      "id": "a2-konjunktiv-2-polite-requests__ex0",
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie sitzen im Zug neben einer fremden Person. Was ist am höflichsten?",
+        "options": [
+          "Mach das Fenster auf!",
+          "Ich will das Fenster offen haben.",
+          "Könnten Sie bitte das Fenster öffnen?",
+          "Fenster auf!"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-konjunktiv-2-polite-requests__ex1",
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? „Ich ___ gern ein Stück Apfelkuchen, bitte.“",
+        "options": [
+          "hatte",
+          "hättest",
+          "hätten",
+          "hätte"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-konjunktiv-2-polite-requests__ex2",
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? „___ Sie bitte die Tür zumachen? Es ist kalt.“",
+        "options": [
+          "Wurden",
+          "Würden",
+          "Wird",
+          "Würdest"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-konjunktiv-2-polite-requests__ex3",
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? „___ du mir bitte kurz helfen?“",
+        "options": [
+          "Könntest",
+          "Könnte",
+          "Könnten",
+          "Könntet"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-konjunktiv-2-polite-requests__ex4",
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Guten Tag, ich ___ gern eine Fahrkarte nach Bonn. (haben, Konjunktiv II, ich-Form)",
+        "correctAnswer": "hätte"
+      }
+    },
+    {
+      "id": "a2-konjunktiv-2-polite-requests__ex5",
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ Sie mir bitte die Rechnung bringen? (können, Konjunktiv II, Sie-Form)",
+        "correctAnswer": "Könnten"
+      }
+    },
+    {
+      "id": "a2-konjunktiv-2-polite-requests__ex6",
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ am Wochenende gern ans Meer fahren. (werden, Konjunktiv II, ich-Form)",
+        "correctAnswer": "würde"
+      }
+    },
+    {
+      "id": "a2-konjunktiv-2-polite-requests__ex7",
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Würden Sie bitte etwas langsamer ___ ? Ich verstehe nicht alles. (to speak)",
+        "correctAnswer": "sprechen",
+        "acceptableVariants": [
+          "reden"
+        ]
+      }
+    },
+    {
+      "id": "a2-indefinite-pronouns__ex0",
+      "lessonId": "a2-indefinite-pronouns",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? „In Österreich ___ man oft Kaffee mit Kuchen.“",
+        "options": [
+          "trinken",
+          "trinkt",
+          "trinkst",
+          "trinke"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-indefinite-pronouns__ex1",
+      "lessonId": "a2-indefinite-pronouns",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? „Ich habe geklingelt, aber ___ hat die Tür aufgemacht. Die Wohnung war leer.“",
+        "options": [
+          "jemand",
+          "etwas",
+          "alle",
+          "niemand"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-indefinite-pronouns__ex2",
+      "lessonId": "a2-indefinite-pronouns",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? „Alle ___ heute pünktlich gekommen.“",
+        "options": [
+          "ist",
+          "bin",
+          "sind",
+          "seid"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-indefinite-pronouns__ex3",
+      "lessonId": "a2-indefinite-pronouns",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? „Ich habe Hunger, aber im Kühlschrank ist ___. Er ist ganz leer.“",
+        "options": [
+          "nichts",
+          "etwas",
+          "alles",
+          "jemand"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-indefinite-pronouns__ex4",
+      "lessonId": "a2-indefinite-pronouns",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Hast du ___ zu trinken für mich? Ich habe Durst. (something)",
+        "correctAnswer": "etwas"
+      }
+    },
+    {
+      "id": "a2-indefinite-pronouns__ex5",
+      "lessonId": "a2-indefinite-pronouns",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Im Museum darf ___ nicht fotografieren. (people in general)",
+        "correctAnswer": "man"
+      }
+    },
+    {
+      "id": "a2-indefinite-pronouns__ex6",
+      "lessonId": "a2-indefinite-pronouns",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Kennst du ___ , der gut Englisch spricht? (someone)",
+        "correctAnswer": "jemanden",
+        "acceptableVariants": [
+          "jemand"
+        ]
+      }
+    },
+    {
+      "id": "a2-indefinite-pronouns__ex7",
+      "lessonId": "a2-indefinite-pronouns",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Prüfung war leicht. ___ haben bestanden. (everybody)",
+        "correctAnswer": "Alle"
       }
     }
   ],
@@ -2540,6 +3060,26 @@
     {
       "lessonId": "a2-dative-accusative-objects",
       "prerequisiteLessonId": "a2-dative-personal-pronouns"
+    },
+    {
+      "lessonId": "a2-denn-and-dass-clauses",
+      "prerequisiteLessonId": "a2-subordinate-clauses-weil-dass"
+    },
+    {
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "prerequisiteLessonId": "a2-subordinate-clauses-weil-dass"
+    },
+    {
+      "lessonId": "a2-wenn-clauses-daily-routine",
+      "prerequisiteLessonId": "a2-reflexive-verbs-intro"
+    },
+    {
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "prerequisiteLessonId": "a2-praeteritum-sein-haben"
+    },
+    {
+      "lessonId": "a2-konjunktiv-2-polite-requests",
+      "prerequisiteLessonId": "a2-praeteritum-modal-verbs"
     }
   ],
   "milestones": [
@@ -2561,7 +3101,9 @@
         "a2-vocab-clothing-shopping",
         "a2-vocab-housing-furniture",
         "a2-vocab-travel-transportation",
-        "a2-accusative-prepositions"
+        "a2-accusative-prepositions",
+        "a2-denn-and-dass-clauses",
+        "a2-indefinite-pronouns"
       ]
     },
     {
@@ -2583,7 +3125,8 @@
         "a2-praeteritum-sein-haben",
         "a2-speaking-reporting-past-weekend",
         "a2-writing-informal-email-vacation",
-        "a2-perfekt-separable-inseparable-verbs"
+        "a2-perfekt-separable-inseparable-verbs",
+        "a2-konjunktiv-2-polite-requests"
       ]
     },
     {
@@ -2604,7 +3147,8 @@
         "a2-listening-weather-traffic-announcements",
         "a2-reading-travel-itineraries",
         "a2-reflexive-verbs-intro",
-        "a2-dative-accusative-objects"
+        "a2-dative-accusative-objects",
+        "a2-wenn-clauses-daily-routine"
       ]
     },
     {

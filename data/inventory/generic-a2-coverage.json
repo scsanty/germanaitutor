@@ -10,7 +10,8 @@
   ],
   "g-dativ": [
     "a2-dative-personal-pronouns",
-    "a2-dative-prepositions"
+    "a2-dative-prepositions",
+    "a2-dative-accusative-objects"
   ],
   "g-verben-dativ-akkusativ": [
     "a2-dative-accusative-objects"
@@ -34,20 +35,29 @@
     "a2-adjective-declension-definite-articles"
   ],
   "g-weil-denn": [
-    "a2-subordinate-clauses-weil-dass"
+    "a2-subordinate-clauses-weil-dass",
+    "a2-denn-and-dass-clauses"
   ],
   "g-dass-saetze": [
-    "a2-subordinate-clauses-weil-dass"
+    "a2-subordinate-clauses-weil-dass",
+    "a2-denn-and-dass-clauses"
   ],
-  "g-wenn-saetze-grundlagen": [],
+  "g-wenn-saetze-grundlagen": [
+    "a2-wenn-clauses-daily-routine"
+  ],
   "g-indirekte-fragen-hoeflich": [
     "a2-indirect-questions-ob-w-fragen"
   ],
   "g-reflexive-verben-grundlagen": [
-    "a2-reflexive-verbs-intro"
+    "a2-reflexive-verbs-intro",
+    "a2-wenn-clauses-daily-routine"
   ],
-  "g-konjunktiv-2-hoeflichkeit": [],
-  "g-indefinitpronomen": [],
+  "g-konjunktiv-2-hoeflichkeit": [
+    "a2-konjunktiv-2-polite-requests"
+  ],
+  "g-indefinitpronomen": [
+    "a2-indefinite-pronouns"
+  ],
   "g-welcher-dieser": [],
   "t-urlaub-ausfluege": [
     "a2-listening-weather-traffic-announcements"
@@ -109,6 +119,10 @@
     "a2-sprachbausteine-grammar-practice",
     "a2-perfekt-separable-inseparable-verbs",
     "a2-dative-accusative-objects",
-    "a2-accusative-prepositions"
+    "a2-accusative-prepositions",
+    "a2-denn-and-dass-clauses",
+    "a2-wenn-clauses-daily-routine",
+    "a2-konjunktiv-2-polite-requests",
+    "a2-indefinite-pronouns"
   ]
 }
