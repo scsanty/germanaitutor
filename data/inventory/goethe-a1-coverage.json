@@ -58,18 +58,32 @@
     "a1-goethe-vocab-family-friends",
     "a1-goethe-friends-greetings-introductions"
   ],
-  "t-tagesablauf-uhrzeit": [],
-  "t-lebensmittel-mahlzeiten": [],
-  "t-einkaufen-preise": [],
-  "t-wohnung-zimmer": [],
+  "t-tagesablauf-uhrzeit": [
+    "a1-goethe-daily-routine-making-plans"
+  ],
+  "t-lebensmittel-mahlzeiten": [
+    "a1-goethe-food-drinks-likes"
+  ],
+  "t-einkaufen-preise": [
+    "a1-goethe-shopping-prices-buying"
+  ],
+  "t-wohnung-zimmer": [
+    "a1-goethe-home-rooms-furniture"
+  ],
   "t-freizeit-hobbys": [
     "a1-goethe-vocab-leisure-hobbies"
   ],
-  "t-beruf-arbeitsplatz": [],
+  "t-beruf-arbeitsplatz": [
+    "a1-goethe-jobs-workplace"
+  ],
   "t-koerper-befinden": [],
   "t-stadt-orte-wege": [],
-  "t-wetter-jahreszeiten": [],
-  "t-kleidung-farben": [],
+  "t-wetter-jahreszeiten": [
+    "a1-goethe-weather-seasons-clothes"
+  ],
+  "t-kleidung-farben": [
+    "a1-goethe-weather-seasons-clothes"
+  ],
   "k-begruessen-vorstellen": [
     "a1-goethe-friends-greetings-introductions"
   ],
@@ -78,12 +92,17 @@
     "a1-goethe-imperative-polite-forms"
   ],
   "k-informationen-erfragen": [],
-  "k-vorlieben": [],
+  "k-vorlieben": [
+    "a1-goethe-food-drinks-likes"
+  ],
   "k-bestellen-kaufen": [
-    "a1-goethe-vocab-food-restaurants"
+    "a1-goethe-vocab-food-restaurants",
+    "a1-goethe-shopping-prices-buying"
   ],
   "k-nachfragen": [],
-  "k-verabreden": [],
+  "k-verabreden": [
+    "a1-goethe-daily-routine-making-plans"
+  ],
   "e-hoeren-1": [
     "a1-goethe-listening-teil1-dialogues-with-images"
   ],
@@ -129,6 +148,12 @@
     "a1-goethe-imperative-du-ihr-sie",
     "a1-goethe-numbers-prices-times-dates",
     "a1-goethe-prepositions-time-place",
-    "a1-goethe-friends-greetings-introductions"
+    "a1-goethe-friends-greetings-introductions",
+    "a1-goethe-daily-routine-making-plans",
+    "a1-goethe-food-drinks-likes",
+    "a1-goethe-shopping-prices-buying",
+    "a1-goethe-home-rooms-furniture",
+    "a1-goethe-jobs-workplace",
+    "a1-goethe-weather-seasons-clothes"
   ]
 }
