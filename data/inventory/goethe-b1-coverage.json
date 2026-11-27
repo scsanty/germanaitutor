@@ -5,8 +5,12 @@
   "g-plusquamperfekt": [
     "b1-goethe-praeteritum-plusquamperfekt-stories"
   ],
-  "g-futur-1": [],
-  "g-passiv": [],
+  "g-futur-1": [
+    "b1-goethe-futur-i-plans-intentions"
+  ],
+  "g-passiv": [
+    "b1-goethe-passive-processes-and-rules"
+  ],
   "g-konjunktiv-2": [
     "b1-goethe-subjunctive-ii-advice-opinions",
     "b1-goethe-conditions-wenn-falls-konjunktiv-ii"
@@ -34,13 +38,27 @@
     "b1-goethe-infinitive-with-zu-um-zu"
   ],
   "g-zweiteilige-konnektoren": [],
-  "g-adjektivdeklination": [],
-  "g-komparation": [],
-  "g-genitiv": [],
-  "g-n-deklination": [],
-  "g-reflexive-verben": [],
-  "g-verben-praepositionen": [],
-  "g-lassen-brauchen": [],
+  "g-adjektivdeklination": [
+    "b1-goethe-adjective-endings-comparison"
+  ],
+  "g-komparation": [
+    "b1-goethe-adjective-endings-comparison"
+  ],
+  "g-genitiv": [
+    "b1-goethe-genitive-prepositions-n-declension"
+  ],
+  "g-n-deklination": [
+    "b1-goethe-genitive-prepositions-n-declension"
+  ],
+  "g-reflexive-verben": [
+    "b1-goethe-reflexive-and-prepositional-verbs"
+  ],
+  "g-verben-praepositionen": [
+    "b1-goethe-reflexive-and-prepositional-verbs"
+  ],
+  "g-lassen-brauchen": [
+    "b1-goethe-lassen-and-brauchen-zu"
+  ],
   "g-nomen-verb": [],
   "g-partizip-adjektiv": [
     "b1-goethe-participles-as-adjectives"
@@ -77,7 +95,9 @@
   "k-erfahrungen": [
     "b1-goethe-writing-aufgabe1-personal-email"
   ],
-  "k-plaene": [],
+  "k-plaene": [
+    "b1-goethe-futur-i-plans-intentions"
+  ],
   "k-gefuehle": [],
   "k-telefonieren": [],
   "k-termine": [],
@@ -135,6 +155,12 @@
     "b1-goethe-temporal-clauses-when-before-after",
     "b1-goethe-conditions-wenn-falls-konjunktiv-ii",
     "b1-goethe-relative-clauses-cases-prepositions",
-    "b1-goethe-infinitive-with-zu-um-zu"
+    "b1-goethe-infinitive-with-zu-um-zu",
+    "b1-goethe-passive-processes-and-rules",
+    "b1-goethe-adjective-endings-comparison",
+    "b1-goethe-genitive-prepositions-n-declension",
+    "b1-goethe-reflexive-and-prepositional-verbs",
+    "b1-goethe-futur-i-plans-intentions",
+    "b1-goethe-lassen-and-brauchen-zu"
   ]
 }
