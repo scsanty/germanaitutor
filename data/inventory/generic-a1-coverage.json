@@ -41,16 +41,22 @@
   "g-possessivartikel": [
     "a1-possessive-articles"
   ],
-  "g-imperativ": [],
+  "g-imperativ": [
+    "a1-imperative-and-requests"
+  ],
   "g-zahlen-uhrzeit-datum": [
     "a1-alphabet-greetings-numbers",
     "a1-listening-dialogues-numbers-prices",
-    "a1-listening-public-announcements"
+    "a1-listening-public-announcements",
+    "a1-dates-and-time-prepositions"
   ],
   "g-praepositionen-zeit-grundlagen": [
-    "a1-daily-routine-vocabulary"
+    "a1-daily-routine-vocabulary",
+    "a1-dates-and-time-prepositions"
   ],
-  "g-praepositionen-ort-grundlagen": [],
+  "g-praepositionen-ort-grundlagen": [
+    "a1-place-prepositions"
+  ],
   "t-person-herkunft": [
     "a1-speaking-self-introduction"
   ],
@@ -72,8 +78,12 @@
   ],
   "t-koerper-befinden": [],
   "t-stadt-orte-wege": [],
-  "t-wetter-jahreszeiten": [],
-  "t-kleidung-farben": [],
+  "t-wetter-jahreszeiten": [
+    "a1-weather-clothes-colours"
+  ],
+  "t-kleidung-farben": [
+    "a1-weather-clothes-colours"
+  ],
   "k-begruessen-vorstellen": [
     "a1-alphabet-greetings-numbers",
     "a1-speaking-self-introduction"
@@ -82,7 +92,9 @@
     "a1-alphabet-greetings-numbers",
     "a1-speaking-self-introduction"
   ],
-  "k-bitten-auffordern": [],
+  "k-bitten-auffordern": [
+    "a1-imperative-and-requests"
+  ],
   "k-informationen-erfragen": [
     "a1-reading-classified-ads-notices"
   ],
@@ -117,6 +129,10 @@
     "a1-questions-du-and-sie",
     "a1-es-gibt-accusative-pronouns",
     "a1-modal-verbs-muessen-wollen-duerfen",
-    "a1-possessive-articles"
+    "a1-possessive-articles",
+    "a1-imperative-and-requests",
+    "a1-dates-and-time-prepositions",
+    "a1-place-prepositions",
+    "a1-weather-clothes-colours"
   ]
 }
