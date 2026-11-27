@@ -457,3 +457,108 @@ None for telc C1. Concept links across tracks are added in the final task of the
 - The Sprachbausteine lesson (`c1-telc-sprachbausteine-grammatik-kollokationen`) uses multiple choice and fill_blank, not cloze. By preflight ruling N3 (provisional default) it counts for the gap-fill practice item and the Sprachbausteine part; no new cloze lesson was written.
 - Answer positions of the multiple-choice questions and select gaps in the new lessons are balanced across all four positions (position 0: 19 of 88), and the right/wrong/not-in-the-text answers in the new Reading Part 3 lesson split three, three and three across the statements.
 - Placement: lessons sit by prerequisites and difficulty. Rank 2 is crowded (16 lessons) because most academic-language lessons build on the academic-language base lesson of that rank.
+
+## generic A1
+
+The generic A1 seed now has 42 lessons in 4 milestones; 24 of them are new in this expansion. Every one of the 36 inventory items and all 7 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | First steps / Erste Schritte | 6 | 1 | Greetings, numbers, articles and noun plurals, pronouns and your first present-tense verbs, including sein and haben. |
+| 2 | Shopping and daily routine / Einkaufen und Alltag | 19 | 13 | Talk about food, meals, prices, your day, your family, home, job, health, hobbies, the weather, clothes and the town; use stem-changing verbs, the accusative, es gibt, possessives, dates and prepositions of time and place; say no with nicht and kein; order in a café. |
+| 3 | Questions and word order / Fragen und Satzstellung | 12 | 8 | Build statements and questions with du and Sie, link sentences with und, aber and oder, use separable verbs and the imperative, ask for repetition and information, practise gap-fill texts, and read and hear everyday texts in the exam formats. |
+| 4 | Introductions and invitations / Vorstellen und Einladen | 5 | 2 | Say what you can, must, want and are allowed to do, introduce yourself aloud, write a short invitation and plan something together with a partner. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Personal pronouns in the nominative (du and Sie) | grammar | `a1-personal-pronouns`<br>**`a1-questions-du-and-sie`** |
+| Present tense (regular and stem-changing verbs) | grammar | `a1-regular-verbs-present`<br>**`a1-stem-changing-verbs-present`** |
+| sein and haben in the present | grammar | `a1-verb-sein-haben` |
+| W-questions and yes/no questions | grammar | `a1-sentence-structure-w-questions`<br>**`a1-questions-du-and-sie`** |
+| Statement word order: the verb in second place, and linking with und, aber, oder | grammar | `a1-sentence-structure-w-questions`<br>**`a1-word-order-und-aber-oder`** |
+| Definite and indefinite articles and noun gender (nominative) | grammar | `a1-definite-indefinite-articles` |
+| Noun plurals | grammar | **`a1-noun-plurals`** |
+| Accusative: articles, personal pronouns, haben and es gibt | grammar | `a1-accusative-case-articles`<br>**`a1-es-gibt-accusative-pronouns`** |
+| Negation with nicht and kein | grammar | `a1-negation-nicht-kein` |
+| Modal verbs basics (können, müssen, wollen, dürfen, möchte) | grammar | `a1-modal-verbs-koennen-moechten`<br>**`a1-modal-verbs-muessen-wollen-duerfen`** |
+| Separable verbs in the present | grammar | `a1-separable-verbs` |
+| Possessive articles (mein, dein, Ihr …) in the nominative and accusative | grammar | **`a1-possessive-articles`** |
+| Imperative (Sie, du, ihr) | grammar | **`a1-imperative-and-requests`** |
+| Numbers, prices, clock times and dates | grammar | `a1-alphabet-greetings-numbers`<br>`a1-listening-dialogues-numbers-prices`<br>`a1-listening-public-announcements`<br>**`a1-dates-and-time-prepositions`** |
+| Prepositions of time basics (am, um, im, von … bis) | grammar | `a1-daily-routine-vocabulary`<br>**`a1-dates-and-time-prepositions`** |
+| Prepositions of place basics (in, aus, nach, bei, zu Hause) | grammar | **`a1-place-prepositions`** |
+| Personal details and origin | theme | `a1-speaking-self-introduction` |
+| Family and friends | theme | **`a1-family-friends-introducing`** |
+| Daily routine and times of day | theme | `a1-daily-routine-vocabulary` |
+| Food, drinks and meals | theme | `a1-food-shopping-vocabulary`<br>**`a1-meals-and-ordering`** |
+| Shopping and prices | theme | `a1-food-shopping-vocabulary`<br>`a1-listening-dialogues-numbers-prices` |
+| Home, rooms and furniture basics | theme | **`a1-home-rooms-furniture`** |
+| Free time and hobbies | theme | **`a1-hobbies-likes-dislikes`** |
+| Jobs and the workplace | theme | `a1-speaking-self-introduction`<br>**`a1-jobs-and-workplace`** |
+| Body parts and saying how you feel | theme | **`a1-body-and-feelings`** |
+| Places in town and means of transport | theme | **`a1-town-places-transport`** |
+| Weather and seasons | theme | **`a1-weather-clothes-colours`** |
+| Clothes and colours | theme | **`a1-weather-clothes-colours`** |
+| Greeting, saying goodbye and introducing yourself and others | communication | `a1-alphabet-greetings-numbers`<br>`a1-speaking-self-introduction`<br>**`a1-family-friends-introducing`** |
+| Giving personal details and spelling | communication | `a1-alphabet-greetings-numbers`<br>`a1-speaking-self-introduction`<br>**`a1-speaking-asking-to-repeat-spelling`** |
+| Making simple requests and asking someone to do something | communication | **`a1-imperative-and-requests`** |
+| Asking for and giving simple information (prices, times, places) | communication | `a1-reading-classified-ads-notices`<br>**`a1-speaking-asking-for-information`** |
+| Saying what you like and dislike | communication | **`a1-hobbies-likes-dislikes`** |
+| Ordering food and buying things | communication | `a1-food-shopping-vocabulary`<br>**`a1-meals-and-ordering`** |
+| Saying you don't understand and asking for repetition | communication | **`a1-speaking-asking-to-repeat-spelling`** |
+| Arranging to meet (day, time, place) | communication | `a1-writing-short-invitation`<br>`a1-reading-short-messages` |
+| Reading Part 1 | exam | **`a1-reading-exam-parts-1-2`**<br>`a1-reading-short-messages` |
+| Reading Part 2 | exam | **`a1-reading-exam-parts-1-2`**<br>`a1-reading-short-messages`<br>`a1-reading-classified-ads-notices` |
+| Listening Part 1 | exam | **`a1-listening-exam-parts-1-2`**<br>`a1-listening-public-announcements` |
+| Listening Part 2 | exam | **`a1-listening-exam-parts-1-2`**<br>`a1-listening-dialogues-numbers-prices` |
+| Writing | exam | `a1-writing-short-invitation` |
+| Speaking Part 1 | exam | `a1-speaking-self-introduction` |
+| Speaking Part 2 | exam | **`a1-speaking-exam-part-2-planning`** |
+| Sprachbausteine-style gap-fill practice | exam | **`a1-sprachbausteine-grammar-practice`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `a1-stem-changing-verbs-present` | Stem-Changing Verbs in the Present Tense / Verben mit Vokalwechsel im Präsens | 2. Shopping and daily routine | grammar | 8 | Some common verbs change the vowel of their stem in the present tense, but only in the du form and the er/sie/es form. |
+| `a1-word-order-und-aber-oder` | Verb in Second Place and Linking with Und, Aber, Oder / Das Verb auf Position 2 und die Wörter und, aber, oder | 3. Questions and word order | grammar | 8 | In a German statement the conjugated verb always stands in second place. |
+| `a1-noun-plurals` | Forming the Plural of Nouns / Der Plural von Nomen | 1. First steps | grammar | 8 | In the plural the definite article is always die, for every gender: der Tisch – die Tische. |
+| `a1-sprachbausteine-grammar-practice` | Gap-Fill Texts: Grammar in Context (Sprachbausteine Practice) / Lückentexte: Grammatik im Text (Sprachbausteine-Übung) | 3. Questions and word order | grammar | 5 | In a gap-fill text (Sprachbausteine) a few words are missing from a short connected text, such as an email, a message or a conversation. |
+| `a1-questions-du-and-sie` | Asking Questions with Du and Sie / Fragen mit du und Sie | 3. Questions and word order | grammar | 8 | Du or Sie: say du to family, friends and children, and Sie to adults you do not know, for example in a shop, at the doctor's or in an office. |
+| `a1-es-gibt-accusative-pronouns` | Es gibt, Haben and Accusative Pronouns / Es gibt, haben und Personalpronomen im Akkusativ | 2. Shopping and daily routine | grammar | 8 | Use es gibt to say that something exists in a place: In meiner Straße gibt es einen Supermarkt. |
+| `a1-modal-verbs-muessen-wollen-duerfen` | Modal Verbs: Müssen, Wollen and Dürfen / Modalverben: müssen, wollen und dürfen | 4. Introductions and invitations | grammar | 8 | Müssen expresses a necessity or duty: ich muss, du musst, er/sie/es muss, wir müssen, ihr müsst, sie/Sie müssen. |
+| `a1-possessive-articles` | Possessive Articles: Mein, Dein, Ihr and More / Possessivartikel: mein, dein, Ihr und andere | 2. Shopping and daily routine | grammar | 8 | Possessive articles say who something belongs to: mein (my), dein (your, du), sein (his, its), ihr (her), unser (our), euer (your, ihr), ihr (their) and Ihr (your, Sie). |
+| `a1-imperative-and-requests` | The Imperative and Making Requests / Der Imperativ und Bitten | 3. Questions and word order | grammar | 8 | The imperative gives instructions and makes requests. |
+| `a1-dates-and-time-prepositions` | Dates and the Prepositions Am, Um, Im, Von … Bis / Das Datum und die Präpositionen am, um, im, von … bis | 2. Shopping and daily routine | grammar | 8 | Dates use ordinal numbers. |
+| `a1-place-prepositions` | Prepositions of Place: In, Aus, Nach, Bei, Zu Hause / Präpositionen für Orte: in, aus, nach, bei, zu Hause | 2. Shopping and daily routine | grammar | 8 | Use aus for where someone comes from (Woher?): Ich komme aus Polen. |
+| `a1-weather-clothes-colours` | Weather, Seasons, Clothes and Colours / Wetter, Jahreszeiten, Kleidung und Farben | 2. Shopping and daily routine | vocabulary | 8 | To talk about the weather, ask Wie ist das Wetter? |
+| `a1-home-rooms-furniture` | Home, Rooms and Furniture / Wohnung, Zimmer und Möbel | 2. Shopping and daily routine | vocabulary | 8 | The rooms of a flat are das Wohnzimmer (living room), das Schlafzimmer (bedroom), das Kinderzimmer, die Küche (kitchen), das Bad (bathroom), der Flur (hall) and der Balkon. |
+| `a1-jobs-and-workplace` | Jobs and the Workplace / Berufe und Arbeitsplatz | 2. Shopping and daily routine | vocabulary | 8 | Most job titles have a female form with -in, sometimes with an umlaut: der Lehrer – die Lehrerin, der Verkäufer – die Verkäuferin, der Arzt – die Ärztin, der Koch – die Köchin. |
+| `a1-body-and-feelings` | Body Parts and Saying How You Feel / Der Körper und wie es mir geht | 2. Shopping and daily routine | vocabulary | 8 | Important body parts are der Kopf, das Auge (die Augen), das Ohr, die Nase, der Mund, der Zahn (die Zähne), der Hals, der Arm, die Hand, der Bauch, der Rücken, das Bein and der Fuß (die Füße). |
+| `a1-town-places-transport` | Places in Town and Means of Transport / Orte in der Stadt und Verkehrsmittel | 2. Shopping and daily routine | vocabulary | 8 | Important places in town are der Bahnhof, die Haltestelle, die Post, die Bank, die Apotheke, der Supermarkt, das Krankenhaus, die Schule, das Rathaus, der Park, das Kino and das Museum. |
+| `a1-family-friends-introducing` | Family, Friends and Introducing Others / Familie, Freunde und andere vorstellen | 2. Shopping and daily routine | vocabulary | 8 | Family words: die Eltern (die Mutter, der Vater), die Geschwister (der Bruder, die Schwester), die Kinder (der Sohn, die Tochter), die Großeltern (die Großmutter or Oma, der Großvater or Opa), and der Mann or die Frau for husband and wife. |
+| `a1-hobbies-likes-dislikes` | Free Time, Hobbies, Likes and Dislikes / Freizeit, Hobbys, was ich mag und nicht mag | 2. Shopping and daily routine | vocabulary | 8 | Free-time activities include lesen, schwimmen, Fußball spielen, Rad fahren, kochen, tanzen, Musik hören, fotografieren, wandern, ins Kino gehen and Freunde treffen. |
+| `a1-meals-and-ordering` | Meals, Drinks and Ordering in a Café / Mahlzeiten, Getränke und Bestellen im Café | 2. Shopping and daily routine | vocabulary | 8 | The three main meals are das Frühstück (breakfast), das Mittagessen (lunch) and das Abendessen (dinner); you say zum Frühstück, zum Mittagessen. |
+| `a1-speaking-asking-to-repeat-spelling` | Asking for Repetition and Spelling Names / Nachfragen und Namen buchstabieren | 3. Questions and word order | speaking | 8 | When you do not understand, say so politely: Wie bitte? |
+| `a1-speaking-asking-for-information` | Asking for and Giving Simple Information / Nach einfachen Informationen fragen und Auskunft geben | 3. Questions and word order | speaking | 8 | Start a question to a stranger politely with Entschuldigung, … and use Sie. |
+| `a1-reading-exam-parts-1-2` | Exam Reading Parts 1 and 2: Headings and Multiple Choice / Prüfung Lesen Teil 1 und 2: Überschriften und Mehrfachauswahl | 3. Questions and word order | reading | 4 | Reading Part 1 (about 10 minutes): you read five short everyday texts of about 40 to 60 words each, such as notes, emails, notices and ads, and seven headings. |
+| `a1-listening-exam-parts-1-2` | Exam Listening Parts 1 and 2: True or False, and One Conversation / Prüfung Hören Teil 1 und 2: Richtig oder falsch und ein Gespräch | 3. Questions and word order | listening | 4 | Listening Part 1 (about 8 minutes): you hear five short texts, such as announcements, phone messages or short conversations, and you hear each text twice. |
+| `a1-speaking-exam-part-2-planning` | Exam Speaking Part 2: Planning Something Together / Prüfung Sprechen Teil 2: Zusammen etwas planen | 4. Introductions and invitations | speaking | 8 | Speaking Part 2 (about 4 minutes): you and a partner plan something together, for example a party, a trip or a visit. |
+
+### 3. Concept links added
+
+None for generic A1. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- The existing lessons were credited only where their explanation teaches the item (and every part its label names) and at least 2 exercises practise it; an item with only 1 practice for a named part (formal Sie, W- and yes/no questions, spelling) counted as a gap. Items whose label names a part the old lesson does not teach have a new lesson alongside the existing one: present tense (stem-changing verbs), verb-second word order (und, aber, oder), accusative (es gibt, pronouns), modal verbs (müssen, wollen, dürfen), numbers and dates, time prepositions (im, von … bis), food and meals, jobs and the workplace, greeting and introducing others, and buying and ordering.
+- Partial listings: `a1-listening-public-announcements` and `a1-listening-dialogues-numbers-prices` are listed under numbers, times and dates (spoken times, platforms and prices) and beside the new exam listening lesson under Listening Part 1 and Part 2; `a1-reading-short-messages` is listed under arranging to meet and beside the new exam reading lesson under Reading Part 1 and Part 2; `a1-reading-classified-ads-notices` is listed under asking for information and under Reading Part 2. None of these four teaches its Teil format, so `a1-reading-exam-parts-1-2` and `a1-listening-exam-parts-1-2` carry the exam credit.
+- Exam lessons teach the formats in `data/exam-formats/generic-a1.json`: Reading Part 1 (five short texts, seven headings, two left over) and Part 2 (one text of about 150 words, five a/b/c tasks) in one lesson, each with its own explanation paragraph and task; Listening Part 1 (five short texts, right or wrong; 3 right, 2 wrong) and Part 2 (one conversation, five a/b/c tasks) in one lesson with one `audio_questions` each; Speaking Part 2 (suggest, react, agree) in its own lesson. The texts are new and do not reuse Teil-set or reserved-exam material.
+- Pairs: several new lessons cover two inventory items, each with its own explanation section and at least 2 practices of its own (pronouns + questions, dates + time prepositions, imperative + requests, weather + clothes, family + introducing others, hobbies + likes, meals + ordering, asking for repetition + spelling). Speaking task exercises were written through the merge script, and each speaking lesson keeps auto-graded or free_text exercises for review and test-out.
+- The Sprachbausteine lesson (`a1-sprachbausteine-grammar-practice`) has two select-mode clozes and one bank-mode cloze over short connected texts; the bank is not in gap order.
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are balanced across all four positions (position 0 holds under a third of the answers); the a/b/c answers in the exam passage and conversation are spread over all three options.
+- Placement: lessons sit at the lowest rank their prerequisites and difficulty allow. Rank 2 is crowded (19 lessons) because most theme lessons build on the rank 2 grammar (accusative, possessives, place prepositions).

@@ -1,5 +1,5 @@
 {
-  "seedVersion": "16",
+  "seedVersion": "17",
   "formatVersion": 3,
   "track": "generic",
   "level": "A1",
@@ -887,6 +887,71 @@
         "Wie viel kostet die Fahrkarte nach Bonn?",
         "Um wie viel Uhr beginnt der Film?",
         "Der Zug fährt von Gleis vier."
+      ]
+    },
+    {
+      "id": "a1-reading-exam-parts-1-2",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "reading",
+      "title": "Exam Reading Parts 1 and 2: Headings and Multiple Choice",
+      "explanation": "Reading Part 1 (about 10 minutes): you read five short everyday texts of about 40 to 60 words each, such as notes, emails, notices and ads, and seven headings. Match each text to one heading. Each heading fits only once, and two headings are left over.\nFor Part 1, read the headings first, then read each text and ask who writes and why. Be careful: a heading that repeats a word from the text is often a trap, so check the whole meaning.\nReading Part 2 (about 12 minutes): you read one text of about 150 words and answer five tasks, each with the options a, b and c. Only one option is right.\nFor Part 2, read the tasks first. They follow the order of the text, so find the place in the text for each task.\nThe wrong options often use words from the text but change one detail, such as the time, the person or the place.",
+      "examples": [
+        "Überschrift: „Ein Nachbar sucht seine Katze.“ – passt zu einem Aushang",
+        "Aufgabe 1 steht im ersten Absatz, Aufgabe 5 am Ende.",
+        "„Um 17 Uhr fahren wir zurück.“ – Die Antwort „um 8.52 Uhr“ ist falsch."
+      ],
+      "titleDe": "Prüfung Lesen Teil 1 und 2: Überschriften und Mehrfachauswahl",
+      "explanationDe": "Lesen Teil 1 (etwa 10 Minuten): Sie lesen fünf kurze Alltagstexte mit etwa 40 bis 60 Wörtern, zum Beispiel Nachrichten, E-Mails, Aushänge und Anzeigen, und sieben Überschriften. Welche Überschrift passt zu welchem Text? Jede Überschrift passt nur einmal. Zwei Überschriften bleiben übrig.\nLesen Sie in Teil 1 zuerst die Überschriften. Lesen Sie dann jeden Text: Wer schreibt? Warum? Achtung: Eine Überschrift mit einem Wort aus dem Text ist oft eine Falle. Prüfen Sie den ganzen Inhalt.\nLesen Teil 2 (etwa 12 Minuten): Sie lesen einen Text mit etwa 150 Wörtern und lösen fünf Aufgaben mit a, b und c. Nur eine Lösung ist richtig.\nLesen Sie in Teil 2 zuerst die Aufgaben. Sie kommen in der Reihenfolge vom Text. Suchen Sie für jede Aufgabe die Stelle im Text.\nDie falschen Lösungen haben oft Wörter aus dem Text, aber ein Detail ist anders: die Zeit, die Person oder der Ort.",
+      "examplesDe": [
+        "Überschrift: „Ein Nachbar sucht seine Katze.“ – passt zu einem Aushang",
+        "Aufgabe 1 steht im ersten Absatz, Aufgabe 5 am Ende.",
+        "„Um 17 Uhr fahren wir zurück.“ – Die Antwort „um 8.52 Uhr“ ist falsch."
+      ]
+    },
+    {
+      "id": "a1-listening-exam-parts-1-2",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "listening",
+      "title": "Exam Listening Parts 1 and 2: True or False, and One Conversation",
+      "explanation": "Listening Part 1 (about 8 minutes): you hear five short texts, such as announcements, phone messages or short conversations, and you hear each text twice. For each text you read one statement and decide whether it is richtig (right) or falsch (wrong).\nFor Part 1, read the statement before you listen and mark the key detail, such as a time, a day, a place or a number. The text often says something similar but not the same, for example with nicht or a different day.\nListening Part 2 (about 8 minutes): you hear one longer conversation twice and answer five tasks with the options a, b and c. The tasks follow the order of the conversation.\nFor Part 2, read all five tasks first. Choose your answers the first time you listen and check them the second time.\nSpeakers sometimes change their mind (Nein, lieber …), and then only their final decision counts.",
+      "examples": [
+        "Aussage: „Der Kurs beginnt am Montag.“ – Im Text: „Der Kurs beginnt erst am Dienstag.“ → falsch",
+        "Gespräch: „Gehen wir ins Kino? – Nein, lieber ins Café.“ → Sie gehen ins Café.",
+        "Lesen Sie zuerst alle Aufgaben."
+      ],
+      "titleDe": "Prüfung Hören Teil 1 und 2: Richtig oder falsch und ein Gespräch",
+      "explanationDe": "Hören Teil 1 (etwa 8 Minuten): Sie hören fünf kurze Texte, zum Beispiel Durchsagen, Nachrichten am Telefon oder kurze Gespräche. Sie hören jeden Text zweimal. Zu jedem Text lesen Sie eine Aussage: Ist sie richtig oder falsch?\nLesen Sie in Teil 1 die Aussage vor dem Hören und markieren Sie das wichtige Detail: eine Uhrzeit, einen Tag, einen Ort oder eine Zahl. Der Text sagt oft etwas Ähnliches, aber nicht dasselbe, zum Beispiel mit nicht oder mit einem anderen Tag.\nHören Teil 2 (etwa 8 Minuten): Sie hören ein längeres Gespräch zweimal und lösen fünf Aufgaben mit a, b und c. Die Aufgaben kommen in der Reihenfolge vom Gespräch.\nLesen Sie in Teil 2 zuerst alle fünf Aufgaben. Beim ersten Hören wählen Sie die Lösungen, beim zweiten Hören prüfen Sie sie.\nManchmal ändern die Personen ihre Meinung (Nein, lieber …). Dann zählt nur die letzte Entscheidung.",
+      "examplesDe": [
+        "Aussage: „Der Kurs beginnt am Montag.“ – Im Text: „Der Kurs beginnt erst am Dienstag.“ → falsch",
+        "Gespräch: „Gehen wir ins Kino? – Nein, lieber ins Café.“ → Sie gehen ins Café.",
+        "Lesen Sie zuerst alle Aufgaben."
+      ]
+    },
+    {
+      "id": "a1-speaking-exam-part-2-planning",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Exam Speaking Part 2: Planning Something Together",
+      "explanation": "Speaking Part 2 (about 4 minutes): you and a partner plan something together, for example a party, a trip or a visit. You make your own suggestions, react to your partner's suggestions and agree in the end.\nTo make a suggestion, say Wollen wir …?, Wir können …, Wie wäre es mit …? or Lass uns …!\nTo accept, say Gute Idee!, Ja, gern, Das finde ich gut or Einverstanden.\nTo say no politely, give a reason and offer something else: Das geht leider nicht, da habe ich keine Zeit. Ich möchte lieber …\nTo agree at the end, sum up the plan: Also, dann treffen wir uns am Samstag um drei Uhr.\nTalk with your partner, not only about yourself, and ask back: Und du? Was meinst du?",
+      "examples": [
+        "Wollen wir am Samstag zusammen kochen?",
+        "Gute Idee! Ich bringe einen Salat mit.",
+        "Montag geht leider nicht. Wie wäre es mit Dienstag?",
+        "Also, dann machen wir das so."
+      ],
+      "titleDe": "Prüfung Sprechen Teil 2: Zusammen etwas planen",
+      "explanationDe": "Sprechen Teil 2 (etwa 4 Minuten): Sie planen mit einer Partnerin oder einem Partner etwas zusammen, zum Beispiel eine Party, einen Ausflug oder einen Besuch. Sie machen eigene Vorschläge, reagieren auf die Vorschläge vom Partner und einigen sich am Ende.\nEinen Vorschlag machen Sie so: Wollen wir …? Wir können … Wie wäre es mit …? Lass uns …!\nSie finden den Vorschlag gut? Sagen Sie: Gute Idee! Ja, gern. Das finde ich gut. Einverstanden.\nSie sagen höflich Nein? Nennen Sie einen Grund und machen Sie einen anderen Vorschlag: Das geht leider nicht, da habe ich keine Zeit. Ich möchte lieber …\nAm Ende sagen Sie den Plan noch einmal: Also, dann treffen wir uns am Samstag um drei Uhr.\nSprechen Sie mit dem Partner, nicht nur über sich. Fragen Sie auch: Und du? Was meinst du?",
+      "examplesDe": [
+        "Wollen wir am Samstag zusammen kochen?",
+        "Gute Idee! Ich bringe einen Salat mit.",
+        "Montag geht leider nicht. Wie wäre es mit Dienstag?",
+        "Also, dann machen wir das so."
       ]
     }
   ],
@@ -5234,6 +5299,417 @@
         "modelAnswer": "Guten Tag, Frau Kühn! Entschuldigung, wo ist hier ein Supermarkt? Und wann öffnet der Supermarkt am Morgen? Was kostet eine Monatskarte für den Bus? Ich fahre morgens um halb acht zur Arbeit.",
         "minSeconds": 20
       }
+    },
+    {
+      "id": "a1-reading-exam-parts-1-2__ex0",
+      "lessonId": "a1-reading-exam-parts-1-2",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Reading Part 1: what do you do first?",
+          "de": "Lesen Teil 1: Was machen Sie zuerst?"
+        },
+        "question": "Lesen Teil 1: Was machen Sie zuerst?",
+        "options": [
+          "Ich suche schwere Wörter im Wörterbuch.",
+          "Ich lese nur den ersten Text.",
+          "Ich lese zuerst die Überschriften.",
+          "Ich wähle sofort eine Überschrift."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-reading-exam-parts-1-2__ex1",
+      "lessonId": "a1-reading-exam-parts-1-2",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Reading Part 2: in which order do the tasks come?",
+          "de": "Lesen Teil 2: In welcher Reihenfolge kommen die Aufgaben?"
+        },
+        "question": "Lesen Teil 2: In welcher Reihenfolge kommen die Aufgaben?",
+        "options": [
+          "in einer zufälligen Reihenfolge",
+          "in der Reihenfolge vom Text",
+          "vom Ende zum Anfang vom Text",
+          "zuerst die schweren Aufgaben"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-reading-exam-parts-1-2__ex2",
+      "lessonId": "a1-reading-exam-parts-1-2",
+      "track": "generic",
+      "type": "matching",
+      "content": {
+        "instruction": {
+          "en": "Reading Part 1. Read texts 1 to 5 and the headings. Which heading fits which text? Use each heading only once. Two headings are left over.",
+          "de": "Lesen Teil 1. Lesen Sie die Texte 1 bis 5 und die Überschriften. Welche Überschrift passt zu welchem Text? Sie können jede Überschrift nur einmal verwenden. Zwei Überschriften passen nicht."
+        },
+        "items": [
+          "Liebe Nachbarn, am Samstag feiern wir den fünften Geburtstag von unserem Sohn Max im Garten. Es wird vielleicht ein bisschen laut. Wir hoffen, das ist kein Problem für Sie. Kommen Sie doch auch auf ein Stück Kuchen vorbei! Viele Grüße, Familie Brandt aus dem zweiten Stock",
+          "Achtung! Ab Montag, 3. März, ist die Stadtbibliothek wegen Bauarbeiten geschlossen. Bücher können Sie in dieser Zeit im Rathaus, Zimmer 12, zurückgeben. Ab dem 17. März sind wir wieder für Sie da. Wir danken für Ihr Verständnis. Ihre Stadtbibliothek",
+          "Hallo Sara, ich habe ein Problem: Mein Fahrrad ist kaputt, und ich muss morgen früh zur Arbeit. Kannst du mir dein Fahrrad bis morgen Abend geben? Ich kann es heute um 18 Uhr bei dir holen und bringe es morgen zurück. Danke! Deine Lea",
+          "Sprachcafé im Jugendzentrum: Jeden Mittwoch von 18 bis 20 Uhr treffen sich hier Menschen aus vielen Ländern. Wir sprechen Deutsch, trinken Tee und spielen Spiele. Alle sind willkommen, und der Eintritt ist frei. Sie brauchen keine Anmeldung, kommen Sie einfach vorbei!",
+          "Verkaufe einen Kinderwagen, blau, nur ein Jahr alt und sehr gut erhalten. Preis: 80 Euro. Sie können ihn in der Weststadt abholen. Bitte rufen Sie nach 17 Uhr an: 0176 55 44 33. Ich schicke Ihnen auch gern Fotos auf das Handy."
+        ],
+        "targets": [
+          "Deutsch üben mit anderen Leuten",
+          "Das Fahrradgeschäft hat neue Öffnungszeiten",
+          "Ein gebrauchter Artikel ist zu verkaufen",
+          "Eine Familie lädt die Nachbarn zu einem Fest ein",
+          "Für den neuen Deutschkurs braucht man eine Anmeldung",
+          "Eine Freundin möchte etwas leihen",
+          "Die Bibliothek ist für zwei Wochen zu"
+        ],
+        "answers": [
+          3,
+          6,
+          5,
+          0,
+          2
+        ],
+        "allowNone": false
+      }
+    },
+    {
+      "id": "a1-reading-exam-parts-1-2__ex3",
+      "lessonId": "a1-reading-exam-parts-1-2",
+      "track": "generic",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Reading Part 2. Read the email and tasks 1 to 5. Which answer (a, b or c) is right?",
+          "de": "Lesen Teil 2. Lesen Sie die E-Mail und die Aufgaben 1 bis 5. Welche Lösung (a, b oder c) ist richtig?"
+        },
+        "passage": "Liebe Kursteilnehmerinnen und Kursteilnehmer,\nunser Deutschkurs A1 macht am Freitag, 20. Juni, einen Ausflug nach Heidelberg. Wir treffen uns um 8.30 Uhr am Hauptbahnhof vor der Information. Der Zug fährt um 8.52 Uhr ab, bitte kommen Sie pünktlich! Die Fahrkarte kostet für Sie nur 12 Euro, denn die Schule bezahlt den Rest. Bitte bringen Sie das Geld bis Mittwoch mit in den Kurs.\nIn Heidelberg besuchen wir zuerst das Schloss. Am Mittag essen wir zusammen in einem Restaurant in der Altstadt. Das Essen bezahlt jeder selbst. Am Nachmittag haben Sie frei: Sie können einkaufen oder am Fluss spazieren gehen. Um 17 Uhr fahren wir zurück.\nBitte ziehen Sie bequeme Schuhe an, wir laufen viel. Haben Sie Fragen? Dann schreiben Sie mir eine E-Mail oder rufen Sie im Büro an.\nViele Grüße\nPetra Hahn",
+        "questions": [
+          {
+            "question": "Wo trifft sich die Gruppe am Freitag?",
+            "options": [
+              "im Kursraum",
+              "am Hauptbahnhof",
+              "am Schloss"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was müssen die Teilnehmer bis Mittwoch machen?",
+            "options": [
+              "12 Euro in den Kurs mitbringen",
+              "eine Fahrkarte am Bahnhof kaufen",
+              "Frau Hahn eine E-Mail schreiben"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was macht die Gruppe am Mittag?",
+            "options": [
+              "Sie besucht das Schloss.",
+              "Sie geht am Fluss spazieren.",
+              "Sie isst zusammen in der Altstadt."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Wer bezahlt das Essen?",
+            "options": [
+              "die Schule",
+              "jede Person selbst",
+              "Frau Hahn"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was sollen die Teilnehmer anziehen?",
+            "options": [
+              "bequeme Schuhe",
+              "eine Regenjacke",
+              "warme Kleidung"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-listening-exam-parts-1-2__ex0",
+      "lessonId": "a1-listening-exam-parts-1-2",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 1: how often do you hear each text in the exam?",
+          "de": "Hören Teil 1: Wie oft hören Sie jeden Text in der Prüfung?"
+        },
+        "question": "Hören Teil 1: Wie oft hören Sie jeden Text?",
+        "options": [
+          "einmal",
+          "zweimal",
+          "dreimal",
+          "viermal"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-listening-exam-parts-1-2__ex1",
+      "lessonId": "a1-listening-exam-parts-1-2",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 2: what do you read before you listen?",
+          "de": "Hören Teil 2: Was lesen Sie vor dem Hören?"
+        },
+        "question": "Hören Teil 2: Was lesen Sie vor dem Hören?",
+        "options": [
+          "nichts",
+          "nur die letzte Aufgabe",
+          "die Aufgaben 1 bis 5",
+          "eine Wortliste"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-listening-exam-parts-1-2__ex2",
+      "lessonId": "a1-listening-exam-parts-1-2",
+      "track": "generic",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 1. You will hear five short texts. Is each statement right or wrong? In the exam you hear each text twice.",
+          "de": "Hören Teil 1. Sie hören fünf kurze Texte. Sind die Aussagen richtig oder falsch? In der Prüfung hören Sie jeden Text zweimal."
+        },
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Paul m] Hallo Tina, hier ist Paul. Ich komme heute leider später nach Hause, so gegen acht Uhr. Kannst du bitte schon mit dem Essen anfangen?\n[Ansage f] Text 2.\n[Durchsage m] Liebe Fahrgäste, wegen Bauarbeiten hält die Linie fünf heute nicht am Marktplatz. Bitte steigen Sie am Rathaus aus.\n[Ansage f] Text 3.\n[Praxis f] Guten Tag, hier ist die Praxis Doktor Weiß. Ihr Termin am Donnerstag ist leider nicht möglich. Können Sie am Freitag um zehn Uhr kommen? Bitte rufen Sie uns zurück.\n[Ansage f] Text 4.\n[Durchsage m] Liebe Kunden, unsere Milch finden Sie ab heute ganz hinten links, neben dem Käse.\n[Ansage f] Text 5.\n[Durchsage m] Eine Information für alle Kunden: Heute ist unser Geschäft bis zweiundzwanzig Uhr geöffnet.",
+        "questions": [
+          {
+            "question": "Text 1: Paul kommt heute gegen acht Uhr nach Hause.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "so gegen acht Uhr"
+          },
+          {
+            "question": "Text 2: Die Linie 5 hält heute am Marktplatz.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "hält die Linie fünf heute nicht am Marktplatz"
+          },
+          {
+            "question": "Text 3: Der neue Termin ist am Freitag.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Können Sie am Freitag um zehn Uhr kommen?"
+          },
+          {
+            "question": "Text 4: Die Milch ist neben dem Brot.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "neben dem Käse"
+          },
+          {
+            "question": "Text 5: Das Geschäft ist heute bis 22 Uhr offen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "bis zweiundzwanzig Uhr geöffnet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-listening-exam-parts-1-2__ex3",
+      "lessonId": "a1-listening-exam-parts-1-2",
+      "track": "generic",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 2. You will hear a conversation. Which answer (a, b or c) is right? In the exam you hear the conversation twice.",
+          "de": "Hören Teil 2. Sie hören ein Gespräch. Welche Lösung (a, b oder c) ist richtig? In der Prüfung hören Sie das Gespräch zweimal."
+        },
+        "transcript": "@filter none\n[Anna f] Hallo Murat! Wie war dein erster Tag in der neuen Firma?\n[Murat m] Hallo Anna! Sehr gut, danke. Meine Kollegen sind sehr nett.\n[Anna f] Und wie kommst du zur Arbeit? Mit dem Auto?\n[Murat m] Nein, ich fahre mit der S-Bahn. Das dauert nur zwanzig Minuten.\n[Anna f] Super. Wann fängst du morgens an?\n[Murat m] Um halb neun. Und am Freitag arbeite ich nur bis dreizehn Uhr.\n[Anna f] Toll! Hast du am Freitagnachmittag Zeit? Wir können zusammen ins Schwimmbad gehen.\n[Murat m] Gern, aber nicht ins Schwimmbad. Ich möchte lieber in den Park gehen, das Wetter soll schön sein.\n[Anna f] Gute Idee. Dann treffen wir uns um drei Uhr am Parkeingang.",
+        "questions": [
+          {
+            "question": "Wie findet Murat seine Kollegen?",
+            "options": [
+              "langweilig",
+              "nett",
+              "unfreundlich"
+            ],
+            "correctIndex": 1,
+            "evidence": "Meine Kollegen sind sehr nett."
+          },
+          {
+            "question": "Wie fährt Murat zur Arbeit?",
+            "options": [
+              "mit der S-Bahn",
+              "mit dem Auto",
+              "mit dem Fahrrad"
+            ],
+            "correctIndex": 0,
+            "evidence": "ich fahre mit der S-Bahn"
+          },
+          {
+            "question": "Wann beginnt Murat morgens mit der Arbeit?",
+            "options": [
+              "um 8 Uhr",
+              "um 9.30 Uhr",
+              "um 8.30 Uhr"
+            ],
+            "correctIndex": 2,
+            "evidence": "Um halb neun."
+          },
+          {
+            "question": "Was machen Anna und Murat am Freitag?",
+            "options": [
+              "Sie gehen schwimmen.",
+              "Sie gehen in den Park.",
+              "Sie arbeiten zusammen."
+            ],
+            "correctIndex": 1,
+            "evidence": "Ich möchte lieber in den Park gehen"
+          },
+          {
+            "question": "Wo treffen sich Anna und Murat?",
+            "options": [
+              "am Parkeingang",
+              "an der S-Bahn",
+              "am Schwimmbad"
+            ],
+            "correctIndex": 0,
+            "evidence": "am Parkeingang"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-speaking-exam-part-2-planning__ex0",
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie machen Ihrer Partnerin einen Vorschlag. Was sagen Sie?",
+        "options": [
+          "Am Samstag grille ich nie.",
+          "Wollen wir am Samstag grillen?",
+          "Grillen ist hier verboten.",
+          "Ich grille nicht gern."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-speaking-exam-part-2-planning__ex1",
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihre Partnerin sagt: 'Wir können ins Kino gehen.' Sie finden das gut. Was sagen Sie?",
+        "options": [
+          "Das geht leider nicht.",
+          "Nein, lieber nicht.",
+          "Gute Idee!",
+          "Ich weiß nicht."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-speaking-exam-part-2-planning__ex2",
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr Partner möchte am Montag einkaufen gehen. Sie haben am Montag keine Zeit. Was sagen Sie?",
+        "options": [
+          "Montag geht leider nicht. Wie wäre es mit Dienstag?",
+          "Ja, Montag ist super.",
+          "Gute Idee, am Montag!",
+          "Montag ist ein Wochentag."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-speaking-exam-part-2-planning__ex3",
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ wir am Sonntag zusammen Fahrrad fahren? (shall we …?)",
+        "correctAnswer": "Wollen",
+        "acceptableVariants": [
+          "Sollen"
+        ]
+      }
+    },
+    {
+      "id": "a1-speaking-exam-part-2-planning__ex4",
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das finde ich gut. Ich bin ___. (I agree)",
+        "correctAnswer": "einverstanden"
+      }
+    },
+    {
+      "id": "a1-speaking-exam-part-2-planning__ex5",
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich möchte nicht schwimmen gehen. Ich gehe ___ in den Park. (rather)",
+        "correctAnswer": "lieber"
+      }
+    },
+    {
+      "id": "a1-speaking-exam-part-2-planning__ex6",
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "track": "generic",
+      "type": "free_text",
+      "content": {
+        "instruction": {
+          "en": "Your friend suggests a time that does not work for you. Say no politely with a reason, suggest another time and a place.",
+          "de": "Ihr Freund schlägt eine Zeit vor, aber sie passt nicht. Sagen Sie höflich Nein mit einem Grund und schlagen Sie eine andere Zeit und einen Ort vor."
+        },
+        "prompt": "Ihr Freund sagt: „Treffen wir uns am Samstag um zehn Uhr?“",
+        "modelAnswer": "Samstag um zehn Uhr geht leider nicht, da arbeite ich. Wie wäre es mit Samstag um drei Uhr? Wir treffen uns im Café am Markt, okay?"
+      }
+    },
+    {
+      "id": "a1-speaking-exam-part-2-planning__ex7",
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "track": "generic",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Speaking Part 2. You and a classmate plan a goodbye party for your teacher. React to her suggestions, make your own suggestions for the food and the time, and agree on a plan at the end.",
+          "de": "Sprechen Teil 2. Sie und eine Kurspartnerin planen ein Abschiedsfest für Ihre Lehrerin. Reagieren Sie auf ihre Vorschläge, machen Sie eigene Vorschläge zum Essen und zur Uhrzeit und einigen Sie sich am Ende."
+        },
+        "prompt": "Sie und Ihre Kurspartnerin Eva planen ein Abschiedsfest für Ihre Lehrerin. Eva sagt: „Wir können das Fest am Freitag im Kursraum machen. Und als Geschenk kaufen wir Blumen.“ Reagieren Sie auf Evas Vorschläge. Machen Sie selbst Vorschläge zum Essen und zur Uhrzeit. Sagen Sie am Ende den Plan.",
+        "modelAnswer": "Freitag im Kursraum ist eine gute Idee. Aber Blumen finde ich ein bisschen langweilig. Wie wäre es mit einem Buch? Wir können auch einen Kuchen backen und Kaffee mitbringen. Wollen wir um drei Uhr anfangen? Also gut, dann machen wir das Fest am Freitag um drei Uhr im Kursraum.",
+        "minSeconds": 30
+      }
     }
   ],
   "prerequisites": [
@@ -5464,6 +5940,30 @@
     {
       "lessonId": "a1-speaking-asking-for-information",
       "prerequisiteLessonId": "a1-dates-and-time-prepositions"
+    },
+    {
+      "lessonId": "a1-reading-exam-parts-1-2",
+      "prerequisiteLessonId": "a1-reading-short-messages"
+    },
+    {
+      "lessonId": "a1-reading-exam-parts-1-2",
+      "prerequisiteLessonId": "a1-reading-classified-ads-notices"
+    },
+    {
+      "lessonId": "a1-listening-exam-parts-1-2",
+      "prerequisiteLessonId": "a1-listening-public-announcements"
+    },
+    {
+      "lessonId": "a1-listening-exam-parts-1-2",
+      "prerequisiteLessonId": "a1-listening-dialogues-numbers-prices"
+    },
+    {
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "prerequisiteLessonId": "a1-speaking-self-introduction"
+    },
+    {
+      "lessonId": "a1-speaking-exam-part-2-planning",
+      "prerequisiteLessonId": "a1-modal-verbs-muessen-wollen-duerfen"
     }
   ],
   "milestones": [
@@ -5473,10 +5973,10 @@
         "track": "generic",
         "level": "A1",
         "title": "First steps",
-        "description": "Greetings, numbers, articles, pronouns and your first present-tense verbs, including sein and haben.",
+        "description": "Greetings, numbers, articles and noun plurals, pronouns and your first present-tense verbs, including sein and haben.",
         "difficultyRank": 1,
         "titleDe": "Erste Schritte",
-        "descriptionDe": "Begrüßungen, Zahlen, Artikel, Pronomen und deine ersten Verben im Präsens, auch sein und haben."
+        "descriptionDe": "Begrüßungen, Zahlen, Artikel und Plural, Pronomen und deine ersten Verben im Präsens, auch sein und haben."
       },
       "lessonIds": [
         "a1-alphabet-greetings-numbers",
@@ -5493,10 +5993,10 @@
         "track": "generic",
         "level": "A1",
         "title": "Shopping and daily routine",
-        "description": "Talk about food, prices and your day, use the accusative and say no with nicht and kein.",
+        "description": "Talk about food, meals, prices, your day, your family, home, job, health, hobbies, the weather, clothes and the town; use stem-changing verbs, the accusative, es gibt, possessives, dates and prepositions of time and place; say no with nicht and kein; order in a café.",
         "difficultyRank": 2,
         "titleDe": "Einkaufen und Alltag",
-        "descriptionDe": "Du sprichst über Essen, Preise und deinen Tag, benutzt den Akkusativ und sagst Nein mit nicht und kein."
+        "descriptionDe": "Du sprichst über Essen, Mahlzeiten, Preise, deinen Tag, deine Familie, die Wohnung, den Beruf, die Gesundheit, Hobbys, das Wetter, Kleidung und die Stadt. Du benutzt Verben mit Vokalwechsel, den Akkusativ, es gibt, Possessivartikel, das Datum und Präpositionen für Zeit und Ort, sagst Nein mit nicht und kein und bestellst im Café."
       },
       "lessonIds": [
         "a1-accusative-case-articles",
@@ -5526,10 +6026,10 @@
         "track": "generic",
         "level": "A1",
         "title": "Questions and word order",
-        "description": "Build statements and questions with correct word order, use separable verbs, and read and hear short everyday texts.",
+        "description": "Build statements and questions with du and Sie, link sentences with und, aber and oder, use separable verbs and the imperative, ask for repetition and information, practise gap-fill texts, and read and hear everyday texts in the exam formats.",
         "difficultyRank": 3,
         "titleDe": "Fragen und Satzstellung",
-        "descriptionDe": "Du bildest Aussagen und Fragen mit der richtigen Satzstellung, benutzt trennbare Verben und liest und hörst kurze Alltagstexte."
+        "descriptionDe": "Du bildest Aussagen und Fragen mit du und Sie, verbindest Sätze mit und, aber und oder, benutzt trennbare Verben und den Imperativ, fragst nach und fragst nach Informationen, übst Lückentexte und liest und hörst Alltagstexte wie in der Prüfung."
       },
       "lessonIds": [
         "a1-listening-public-announcements",
@@ -5541,7 +6041,9 @@
         "a1-questions-du-and-sie",
         "a1-imperative-and-requests",
         "a1-speaking-asking-to-repeat-spelling",
-        "a1-speaking-asking-for-information"
+        "a1-speaking-asking-for-information",
+        "a1-reading-exam-parts-1-2",
+        "a1-listening-exam-parts-1-2"
       ]
     },
     {
@@ -5550,16 +6052,17 @@
         "track": "generic",
         "level": "A1",
         "title": "Introductions and invitations",
-        "description": "Say what you can and would like to do, introduce yourself aloud and write a short invitation.",
+        "description": "Say what you can, must, want and are allowed to do, introduce yourself aloud, write a short invitation and plan something together with a partner.",
         "difficultyRank": 4,
         "titleDe": "Vorstellen und Einladen",
-        "descriptionDe": "Du sagst, was du kannst und möchtest, stellst dich vor und schreibst eine kurze Einladung."
+        "descriptionDe": "Du sagst, was du kannst, musst, willst und darfst, stellst dich vor, schreibst eine kurze Einladung und planst mit einem Partner zusammen etwas."
       },
       "lessonIds": [
         "a1-modal-verbs-koennen-moechten",
         "a1-speaking-self-introduction",
         "a1-writing-short-invitation",
-        "a1-modal-verbs-muessen-wollen-duerfen"
+        "a1-modal-verbs-muessen-wollen-duerfen",
+        "a1-speaking-exam-part-2-planning"
       ]
     }
   ]
