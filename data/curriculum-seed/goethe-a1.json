@@ -1,5 +1,5 @@
 {
-  "seedVersion": "18",
+  "seedVersion": "19",
   "formatVersion": 3,
   "track": "goethe",
   "level": "A1",
@@ -794,6 +794,121 @@
         "Heute sind es 30 Grad. Es ist heiß!",
         "Anna trägt einen grauen Mantel.",
         "Welche Farbe hat dein Auto? – Es ist rot."
+      ]
+    },
+    {
+      "id": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "The Body and Saying How You Feel",
+      "explanation": "Important body parts are der Kopf, das Auge, das Ohr, die Nase, der Mund, der Zahn, der Hals, der Arm, die Hand, der Bauch, der Rücken, das Bein and der Fuß; some plurals are die Augen, die Zähne, die Hände and die Füße.\nTo say that something hurts, use weh tun: Mein Kopf tut weh; with a plural subject the verb is tun: Meine Füße tun weh.\nYou can also use the compound noun with Schmerzen: Ich habe Kopfschmerzen, Bauchschmerzen, Rückenschmerzen.\nTo ask how someone is, say Wie geht es dir? (du) or Wie geht es Ihnen? (Sie), or simply Wie geht's?\nPossible answers are Sehr gut, danke! – Gut. – Es geht. – Nicht so gut. – Schlecht.\nUseful adjectives are krank (ill), gesund (healthy), müde (tired) and fit.",
+      "examples": [
+        "Mein Rücken tut weh.",
+        "Ich habe Zahnschmerzen.",
+        "Wie geht es Ihnen? – Danke, sehr gut.",
+        "Ich bin müde und gehe ins Bett."
+      ],
+      "titleDe": "Der Körper und wie es mir geht",
+      "explanationDe": "Wichtige Körperteile sind der Kopf, das Auge, das Ohr, die Nase, der Mund, der Zahn, der Hals, der Arm, die Hand, der Bauch, der Rücken, das Bein und der Fuß. Einige Plurale: die Augen, die Zähne, die Hände, die Füße.\nWenn etwas wehtut, sagt man weh tun: Mein Kopf tut weh. Im Plural heißt das Verb tun: Meine Füße tun weh.\nMan kann auch Schmerzen sagen: Ich habe Kopfschmerzen, Bauchschmerzen, Rückenschmerzen.\nMan fragt: Wie geht es dir? (du) oder Wie geht es Ihnen? (Sie), kurz: Wie geht's?\nAntworten sind: Sehr gut, danke! – Gut. – Es geht. – Nicht so gut. – Schlecht.\nWichtige Adjektive sind krank, gesund, müde und fit.",
+      "examplesDe": [
+        "Mein Rücken tut weh.",
+        "Ich habe Zahnschmerzen.",
+        "Wie geht es Ihnen? – Danke, sehr gut.",
+        "Ich bin müde und gehe ins Bett."
+      ]
+    },
+    {
+      "id": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Places in Town and Getting Around",
+      "explanation": "Important places in town are der Bahnhof, die Haltestelle (stop), die Post, die Bank, die Apotheke, das Krankenhaus, das Rathaus (town hall), der Park, das Kino and das Museum.\nMeans of transport are der Bus, die U-Bahn, die S-Bahn, die Straßenbahn (tram), der Zug, das Taxi, das Auto, das Fahrrad and das Flugzeug.\nFor transport use mit: mit dem Bus, mit dem Zug, mit der U-Bahn; on foot is zu Fuß: Ich gehe zu Fuß.\nYou need eine Fahrkarte (ticket) for the bus or the train.\nTo ask the way, say Entschuldigung, wie komme ich zum Bahnhof? or Wo ist die Post?\nThe answer often uses geradeaus (straight on), links (left) and rechts (right): Gehen Sie geradeaus und dann rechts.",
+      "examples": [
+        "Die Haltestelle ist vor dem Rathaus.",
+        "Ich fahre mit der Straßenbahn zur Arbeit.",
+        "Wie komme ich zum Museum?",
+        "Gehen Sie hier links."
+      ],
+      "titleDe": "Orte in der Stadt und Verkehrsmittel",
+      "explanationDe": "Wichtige Orte in der Stadt sind der Bahnhof, die Haltestelle, die Post, die Bank, die Apotheke, das Krankenhaus, das Rathaus, der Park, das Kino und das Museum.\nVerkehrsmittel sind der Bus, die U-Bahn, die S-Bahn, die Straßenbahn, der Zug, das Taxi, das Auto, das Fahrrad und das Flugzeug.\nBei Verkehrsmitteln sagt man mit: mit dem Bus, mit dem Zug, mit der U-Bahn. Ohne Verkehrsmittel geht man zu Fuß.\nFür den Bus oder den Zug braucht man eine Fahrkarte.\nNach dem Weg fragt man: Entschuldigung, wie komme ich zum Bahnhof? oder: Wo ist die Post?\nIn der Antwort hört man oft geradeaus, links und rechts: Gehen Sie geradeaus und dann rechts.",
+      "examplesDe": [
+        "Die Haltestelle ist vor dem Rathaus.",
+        "Ich fahre mit der Straßenbahn zur Arbeit.",
+        "Wie komme ich zum Museum?",
+        "Gehen Sie hier links."
+      ]
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "When You Don't Understand: Asking Again",
+      "explanation": "When you do not understand something, say so politely: Wie bitte? or Entschuldigung, das verstehe ich nicht.\nAsk the other person to repeat: Können Sie das bitte wiederholen? or Noch einmal, bitte; to a friend: Kannst du das noch mal sagen?\nIf someone speaks too fast or too quietly, say Langsamer, bitte! or Können Sie bitte lauter sprechen?\nFor a word you do not know, ask Was bedeutet …?, and for the spelling, ask Wie schreibt man das?\nTo check an important detail, repeat it as a question: Am Dienstag? Um halb neun?\nThese phrases are also useful in the exam: if you do not understand your partner's question, you may ask again.",
+      "examples": [
+        "Wie bitte? Ich verstehe Sie nicht.",
+        "Können Sie das bitte wiederholen?",
+        "Langsamer, bitte!",
+        "Was bedeutet Flohmarkt?"
+      ],
+      "titleDe": "Nachfragen, wenn man nicht versteht",
+      "explanationDe": "Wenn Sie etwas nicht verstehen, sagen Sie es höflich: Wie bitte? oder: Entschuldigung, das verstehe ich nicht.\nBitten Sie um Wiederholung: Können Sie das bitte wiederholen? oder: Noch einmal, bitte. Zu Freunden: Kannst du das noch mal sagen?\nSpricht jemand zu schnell oder zu leise, sagen Sie: Langsamer, bitte! oder: Können Sie bitte lauter sprechen?\nFür ein neues Wort fragen Sie: Was bedeutet …? Für die Schreibweise: Wie schreibt man das?\nEine wichtige Information prüfen Sie mit einer Frage: Am Dienstag? Um halb neun?\nAuch in der Prüfung helfen diese Sätze: Verstehen Sie die Frage von Ihrem Partner nicht, dann fragen Sie nach.",
+      "examplesDe": [
+        "Wie bitte? Ich verstehe Sie nicht.",
+        "Können Sie das bitte wiederholen?",
+        "Langsamer, bitte!",
+        "Was bedeutet Flohmarkt?"
+      ]
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Goethe Sprechen Teil 1: Introducing Yourself, Spelling and Numbers",
+      "explanation": "In Goethe A1 Sprechen Teil 1 you introduce yourself to the group with seven keywords on a sheet: Name, Alter, Land, Wohnort, Sprachen, Beruf and Hobby; say one or two sentences for each.\nThen the examiner asks you to spell a word, usually your name, and to say a number, for example your telephone number or your house number.\nFor your personal details use simple, fixed sentences: Ich heiße …, Ich bin … Jahre alt, Ich komme aus …, Ich wohne in …, Ich spreche …, Ich bin … von Beruf, Mein Hobby ist … .\nTo spell, say each letter by its German name; some differ from English: J is jot, V is fau, W is we, Y is ypsilon, Z is tset and ß is eszett, and for Ä, Ö, Ü say a-Umlaut, o-Umlaut, u-Umlaut.\nTelephone numbers are said digit by digit or in pairs (null eins sieben sechs – zweiunddreißig), and house numbers as one number (siebenundvierzig).\nSpeak slowly and clearly; if you do not understand the examiner, ask: Können Sie das bitte wiederholen?",
+      "examples": [
+        "Ich heiße Lina Haddad. Ich komme aus dem Libanon.",
+        "Mein Familienname ist Haddad: Ha – A – De – De – A – De.",
+        "Meine Telefonnummer ist null eins fünf zwei, dreiundvierzig, achtzehn.",
+        "Mein Hobby ist Schwimmen."
+      ],
+      "titleDe": "Goethe Sprechen Teil 1: Sich vorstellen, buchstabieren und Zahlen",
+      "explanationDe": "In Goethe A1 Sprechen Teil 1 stellen Sie sich der Gruppe vor. Auf einem Blatt stehen sieben Wörter: Name, Alter, Land, Wohnort, Sprachen, Beruf und Hobby. Sagen Sie zu jedem Wort ein oder zwei Sätze.\nDann bittet der Prüfer Sie, ein Wort zu buchstabieren, meistens Ihren Namen, und eine Zahl zu nennen, zum Beispiel Ihre Telefonnummer oder Ihre Hausnummer.\nFür Ihre Angaben gibt es feste Sätze: Ich heiße …, Ich bin … Jahre alt, Ich komme aus …, Ich wohne in …, Ich spreche …, Ich bin … von Beruf, Mein Hobby ist … .\nBeim Buchstabieren sagen Sie jeden Buchstaben mit dem deutschen Namen. Achtung: J ist jot, V ist fau, W ist we, Y ist ypsilon, Z ist tset und ß ist eszett. Ä, Ö, Ü sind a-Umlaut, o-Umlaut, u-Umlaut.\nTelefonnummern sagt man Zahl für Zahl oder in Paaren (null eins sieben sechs – zweiunddreißig), Hausnummern als eine Zahl (siebenundvierzig).\nSprechen Sie langsam und deutlich. Verstehen Sie den Prüfer nicht, fragen Sie: Können Sie das bitte wiederholen?",
+      "examplesDe": [
+        "Ich heiße Lina Haddad. Ich komme aus dem Libanon.",
+        "Mein Familienname ist Haddad: Ha – A – De – De – A – De.",
+        "Meine Telefonnummer ist null eins fünf zwei, dreiundvierzig, achtzehn.",
+        "Mein Hobby ist Schwimmen."
+      ]
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Goethe Sprechen Teil 2: Asking and Answering with Word Cards",
+      "explanation": "In Goethe A1 Sprechen Teil 2 the group gets a topic, for example Einkaufen or Freizeit, and each person draws word cards; there are two rounds.\nIn each round you ask your partner a question with the word on your card, your partner answers, and then you answer your partner's question.\nAsk a real, simple question that uses the word: card Wochenende – Was machst du am Wochenende? Card Fahrrad – Hast du ein Fahrrad?\nWhen you answer, give a full short sentence with the information asked for: Am Wochenende besuche ich meine Eltern.\nMany cards ask for practical information: for prices ask Was kostet …? or Wie viel kostet …?, for times Wann …? or Um wie viel Uhr …?, and for places Wo …? or Wo gibt es …?\nGive the information clearly: Das kostet drei Euro. – Um neun Uhr. – In der Goethestraße, neben der Post.",
+      "examples": [
+        "Thema Einkaufen, Karte Markt: Wann gehst du auf den Markt?",
+        "Am Samstag gehe ich auf den Markt.",
+        "Wie viel kostet ein Kaffee hier? – Zwei Euro.",
+        "Wo gibt es hier einen Supermarkt? – Gleich da vorne."
+      ],
+      "titleDe": "Goethe Sprechen Teil 2: Fragen und Antworten mit Wortkarten",
+      "explanationDe": "In Goethe A1 Sprechen Teil 2 bekommt die Gruppe ein Thema, zum Beispiel Einkaufen oder Freizeit. Jede Person zieht Wortkarten. Es gibt zwei Runden.\nIn jeder Runde stellen Sie Ihrem Partner eine Frage mit dem Wort auf Ihrer Karte. Ihr Partner antwortet. Dann antworten Sie auf die Frage von Ihrem Partner.\nStellen Sie eine einfache, echte Frage mit dem Wort: Karte Wochenende – Was machst du am Wochenende? Karte Fahrrad – Hast du ein Fahrrad?\nAntworten Sie mit einem kurzen, ganzen Satz mit der Information: Am Wochenende besuche ich meine Eltern.\nViele Karten fragen nach Informationen: nach dem Preis mit Was kostet …? oder Wie viel kostet …?, nach der Zeit mit Wann …? oder Um wie viel Uhr …?, nach dem Ort mit Wo …? oder Wo gibt es …?\nGeben Sie die Information deutlich: Das kostet drei Euro. – Um neun Uhr. – In der Goethestraße, neben der Post.",
+      "examplesDe": [
+        "Thema Einkaufen, Karte Markt: Wann gehst du auf den Markt?",
+        "Am Samstag gehe ich auf den Markt.",
+        "Wie viel kostet ein Kaffee hier? – Zwei Euro.",
+        "Wo gibt es hier einen Supermarkt? – Gleich da vorne."
       ]
     }
   ],
@@ -4699,8 +4814,8 @@
       "track": "goethe",
       "type": "flashcard",
       "content": {
-        "front": "der Herbst",
-        "back": "autumn"
+        "front": "die Hose",
+        "back": "the trousers"
       }
     },
     {
@@ -4848,6 +4963,622 @@
             "correctIndex": 2
           }
         ]
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex0",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "der Rücken",
+        "back": "the back"
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex1",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Womit sieht man?",
+        "options": [
+          "mit den Ohren",
+          "mit den Augen",
+          "mit der Nase",
+          "mit dem Mund"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex2",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Ich höre nicht gut. Mein ___ tut weh.'",
+        "options": [
+          "Ohr",
+          "Bein",
+          "Auge",
+          "Bauch"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex3",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich habe Fieber und Husten. Ich bin ___. (Gegenteil von gesund)",
+        "correctAnswer": "krank"
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex4",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr Freund fragt: 'Wie geht's?' Sie haben Kopfschmerzen. Was antworten Sie?",
+        "options": [
+          "Danke, sehr gut!",
+          "Nicht so gut. Ich habe Kopfschmerzen.",
+          "Ich heiße Paul.",
+          "Es ist 10 Uhr."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex5",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Ich gehe heute sehr viel zu Fuß. Meine Füße ___ weh.'",
+        "options": [
+          "tust",
+          "tut",
+          "tun"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex6",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Guten Tag, Frau Berg! Wie geht es ___? – Danke, gut. (you, formal)",
+        "correctAnswer": "Ihnen"
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex7",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Jan's email to his teacher. Choose the right word for each gap.",
+          "de": "Lesen Sie die E-Mail von Jan an seine Lehrerin. Welches Wort passt in die Lücke?"
+        },
+        "text": "Liebe Frau Klein,\nleider komme ich heute nicht zum Kurs. Es geht mir nicht {{1}}. Ich habe Fieber, und mein {{2}} tut sehr weh. Ich kann kaum sprechen. Auch meine {{3}} tun weh, ich kann nicht schreiben. Ich bin sehr {{4}} und schlafe viel. Morgen gehe ich zum Arzt. Hoffentlich bin ich am Montag wieder {{5}}.\nViele Grüße\nJan",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "gut",
+              "schlecht",
+              "krank"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Fuß",
+              "Hals",
+              "Bein"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Füße",
+              "Hände",
+              "Ohren"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "müde",
+              "gesund",
+              "glücklich"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "krank",
+              "müde",
+              "gesund"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex0",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "die Haltestelle",
+        "back": "the (bus or tram) stop"
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex1",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo bekommt man Geld vom Konto?",
+        "options": [
+          "im Kino",
+          "im Park",
+          "im Museum",
+          "in der Bank"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex2",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten einen Film sehen. Wohin gehen Sie?",
+        "options": [
+          "ins Rathaus",
+          "ins Kino",
+          "in die Post",
+          "ins Krankenhaus"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex3",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich fahre mit dem ___ zur Arbeit. Es hat zwei Räder, und ich brauche kein Benzin. (Verkehrsmittel)",
+        "correctAnswer": "Fahrrad",
+        "acceptableVariants": [
+          "Rad"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex4",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie reisen in zwei Stunden von Berlin nach Madrid. Womit reisen Sie?",
+        "options": [
+          "mit dem Bus",
+          "mit dem Flugzeug",
+          "mit dem Fahrrad",
+          "mit der U-Bahn"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex5",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Bahnhof ist direkt vor Ihnen. Sie gehen nicht nach links und nicht nach rechts. Sie gehen ___.",
+        "options": [
+          "links",
+          "rechts",
+          "geradeaus",
+          "zurück"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex6",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich habe kein Auto. Ich gehe ___ Fuß zur Arbeit. (on)",
+        "correctAnswer": "zu"
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex7",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the conversation in the street. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch auf der Straße. Welches Wort passt in die Lücke?"
+        },
+        "text": "Tourist: Entschuldigung, wie komme ich zum {{1}}? Ich möchte den Zug nach Köln nehmen.\nFrau: Das ist nicht weit. Gehen Sie hier {{2}} und dann die zweite Straße links.\nTourist: Kann ich auch mit dem {{3}} fahren?\nFrau: Ja, die {{4}} ist dort drüben. Der Bus Nummer 5 fährt zum Bahnhof.\nTourist: Und wo kaufe ich eine {{5}}?\nFrau: Im Bus, beim Fahrer.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Bahnhof",
+              "Rathaus",
+              "Park"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "weit",
+              "geradeaus",
+              "gern"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Flugzeug",
+              "Schiff",
+              "Bus"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Haltestelle",
+              "Apotheke",
+              "Post"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Briefmarke",
+              "Fahrkarte",
+              "Postkarte"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex0",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie hören Ihre Freundin am Telefon nicht gut. Was sagen Sie?",
+        "options": [
+          "Sprich bitte leiser.",
+          "Kannst du bitte lauter sprechen?",
+          "Ich höre gern Musik.",
+          "Tschüss!"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex1",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Kollege sagt: 'Die Besprechung ist im Raum 3.' Sie kennen das Wort 'Besprechung' nicht. Was fragen Sie?",
+        "options": [
+          "Wie geht es dir?",
+          "Wo ist Raum 3?",
+          "Was bedeutet 'Besprechung'?",
+          "Wie spät ist es?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex2",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Entschuldigung, ich verstehe Sie nicht. Können Sie das bitte noch einmal ___? (say)",
+        "correctAnswer": "sagen",
+        "acceptableVariants": [
+          "wiederholen"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex3",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Verkäuferin spricht sehr schnell. Was sagen Sie?",
+        "options": [
+          "Langsamer, bitte!",
+          "Schneller, bitte!",
+          "Lauter, bitte!",
+          "Danke, gut!"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex4",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie verstehen eine Zahl nicht gut: 'Wie ___? Fünfzehn oder fünfzig?' (pardon)",
+        "correctAnswer": "bitte"
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex5",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "free_text",
+      "content": {
+        "instruction": {
+          "en": "A friend uses a word you do not know. Say that you do not understand and ask what it means.",
+          "de": "Ein Freund sagt ein Wort, das Sie nicht kennen. Sagen Sie, dass Sie es nicht verstehen, und fragen Sie, was es bedeutet."
+        },
+        "prompt": "Ihr Freund sagt: „Ich gehe morgen zum Flohmarkt.“ Sie kennen das Wort „Flohmarkt“ nicht.",
+        "modelAnswer": "Wie bitte? Das verstehe ich nicht. Was bedeutet Flohmarkt?"
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex6",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "A woman from the language school phones you and speaks very fast. Say that you do not understand, ask her to repeat it slowly, and check the day and the room.",
+          "de": "Eine Frau von der Sprachschule ruft Sie an und spricht sehr schnell. Sagen Sie, dass Sie nicht verstehen. Bitten Sie um Wiederholung und um langsames Sprechen. Fragen Sie dann nach dem Tag und dem Raum."
+        },
+        "prompt": "Die Sprachschule ruft an: „Hallo, hier ist die Sprachschule Lingua. Ihr Kurs beginnt nicht am Montag, sondern am Dienstag um halb neun in Raum vierzehn.“ Sie verstehen nicht alles.",
+        "modelAnswer": "Entschuldigung, ich verstehe Sie nicht. Können Sie das bitte wiederholen? Bitte sprechen Sie langsamer. Beginnt der Kurs am Dienstag? Und in welchem Raum ist der Kurs?",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex0",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Mann buchstabiert seinen Namen: 'We – E – Be – E – Er'. Wie heißt er?",
+        "options": [
+          "Weber",
+          "Veber",
+          "Wever",
+          "Webber"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex1",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie buchstabieren den Namen 'Jung'. Was sagen Sie?",
+        "options": [
+          "Je – U – En – Ge",
+          "Jot – U – En – Ge",
+          "Ge – U – En – Jot",
+          "Jot – U – Em – Ge"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex2",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Prüferin fragt nach Ihrer Hausnummer. Sie wohnen in der Bergstraße 47. Sie sagen: 'Meine Hausnummer ist ___.' (47, als Wort)",
+        "correctAnswer": "siebenundvierzig"
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex3",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Prüferin fragt: 'Welche Sprachen sprechen Sie?' Was antworten Sie?",
+        "options": [
+          "Ich spreche Arabisch, Englisch und ein bisschen Deutsch.",
+          "Ich wohne in Ägypten.",
+          "Ich komme aus Englisch.",
+          "Mein Hobby ist Sprache."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex4",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was machen Sie in Sprechen Teil 1 nach der Vorstellung?",
+        "options": [
+          "Sie schreiben eine E-Mail.",
+          "Sie buchstabieren ein Wort und nennen eine Zahl.",
+          "Sie formulieren eine Bitte zu einer Karte.",
+          "Sie lesen einen Text vor."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex5",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "free_text",
+      "content": {
+        "instruction": {
+          "en": "Introduce yourself with the seven keywords from Sprechen Teil 1. Write one sentence for each keyword.",
+          "de": "Stellen Sie sich mit den sieben Wörtern aus Sprechen Teil 1 vor. Schreiben Sie zu jedem Wort einen Satz."
+        },
+        "prompt": "Name? – Alter? – Land? – Wohnort? – Sprachen? – Beruf? – Hobby?",
+        "modelAnswer": "Ich heiße Ana Costa. Ich bin 31 Jahre alt. Ich komme aus Brasilien. Ich wohne in Hannover. Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch. Ich bin Krankenpflegerin. Mein Hobby ist Tanzen."
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex6",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Do Sprechen Teil 1: introduce yourself with the seven keywords, then spell your family name and say your telephone number.",
+          "de": "Machen Sie Sprechen Teil 1: Stellen Sie sich mit den sieben Wörtern vor. Buchstabieren Sie dann Ihren Familiennamen und nennen Sie Ihre Telefonnummer."
+        },
+        "prompt": "Name? – Alter? – Land? – Wohnort? – Sprachen? – Beruf? – Hobby? Danach fragt die Prüferin: „Buchstabieren Sie bitte Ihren Familiennamen.“ und „Wie ist Ihre Telefonnummer?“",
+        "modelAnswer": "Ich heiße Ali Demir. Ich bin 34 Jahre alt. Ich komme aus der Türkei und wohne in Stuttgart. Ich spreche Türkisch, Englisch und ein bisschen Deutsch. Ich bin Taxifahrer von Beruf. Mein Hobby ist Fußball. Mein Familienname ist Demir: De – E – Em – I – Er. Meine Telefonnummer ist null eins sieben sechs, dreiundzwanzig, fünfundvierzig, siebenundsechzig.",
+        "minSeconds": 30
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex0",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Thema 'Einkaufen', Karte 'Brot'. Ihr Partner fragt: 'Wo kaufst du Brot?' Was antworten Sie?",
+        "options": [
+          "In der Bäckerei an der Ecke.",
+          "Ich esse gern Brot.",
+          "Das Brot ist frisch.",
+          "Ja, ich kaufe Brot."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex1",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Thema 'Freizeit', Ihre Karte: 'Wochenende'. Welche Frage stellen Sie Ihrem Partner?",
+        "options": [
+          "Wie heißt du?",
+          "Wochenende, bitte!",
+          "Was machst du am Wochenende?",
+          "Wo ist das Wochenende?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex2",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ kostet eine Fahrkarte nach Hamburg? – 39 Euro. (one word)",
+        "correctAnswer": "Was"
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex3",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten wissen, wann das Museum öffnet. Was fragen Sie?",
+        "options": [
+          "Wo ist das Museum?",
+          "Was kostet das Museum?",
+          "Wann öffnet das Museum?",
+          "Ist das Museum schön?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex4",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Mann fragt Sie: 'Entschuldigung, wo gibt es hier eine Apotheke?' Was antworten Sie?",
+        "options": [
+          "Um 8 Uhr.",
+          "Gleich da vorne, neben der Post.",
+          "Sie kostet 5 Euro.",
+          "Ich bin nicht krank."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex5",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "free_text",
+      "content": {
+        "instruction": {
+          "en": "Topic 'Wohnen', your card: 'Küche'. Ask your partner a question with the word. Then answer your partner's question.",
+          "de": "Thema „Wohnen“, Ihre Karte: „Küche“. Stellen Sie Ihrem Partner eine Frage mit dem Wort. Antworten Sie dann auf die Frage von Ihrem Partner."
+        },
+        "prompt": "Ihre Karte: „Küche“. Ihr Partner fragt dann: „Wie groß ist deine Wohnung?“",
+        "modelAnswer": "Kochst du oft in deiner Küche? Meine Wohnung ist nicht groß, sie hat zwei Zimmer."
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex6",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Do Sprechen Teil 2 on the topic 'Einkaufen': ask your partner a question with each of your two cards, then answer your partner's two questions.",
+          "de": "Machen Sie Sprechen Teil 2 zum Thema „Einkaufen“: Stellen Sie mit jeder Karte eine Frage an Ihren Partner. Antworten Sie dann auf die zwei Fragen von Ihrem Partner."
+        },
+        "prompt": "Thema „Einkaufen“. Ihre Karten: „Supermarkt“ und „Preis“. Ihr Partner fragt Sie: „Wann gehst du einkaufen?“ und „Was kaufst du gern?“",
+        "modelAnswer": "Wo gibt es hier einen Supermarkt? Was kostet bei dir ein Kilo Äpfel? Ich gehe am Samstagvormittag einkaufen. Ich kaufe gern Obst und Gemüse.",
+        "minSeconds": 25
       }
     }
   ],
@@ -5051,6 +5782,38 @@
     {
       "lessonId": "a1-goethe-weather-seasons-clothes",
       "prerequisiteLessonId": "a1-goethe-prepositions-time-place"
+    },
+    {
+      "lessonId": "a1-goethe-body-feelings",
+      "prerequisiteLessonId": "a1-goethe-pronouns-du-sie-sein-haben"
+    },
+    {
+      "lessonId": "a1-goethe-body-feelings",
+      "prerequisiteLessonId": "a1-goethe-possessive-determiners"
+    },
+    {
+      "lessonId": "a1-goethe-town-places-transport",
+      "prerequisiteLessonId": "a1-goethe-prepositions-time-place"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "prerequisiteLessonId": "a1-goethe-modal-verbs"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "prerequisiteLessonId": "a1-goethe-pronouns-du-sie-sein-haben"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "prerequisiteLessonId": "a1-goethe-numbers-prices-times-dates"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "prerequisiteLessonId": "a1-goethe-word-order-and-w-questions"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "prerequisiteLessonId": "a1-goethe-question-formation"
     }
   ],
   "milestones": [
@@ -5060,10 +5823,10 @@
         "track": "goethe",
         "level": "A1",
         "title": "Me, my family and free time",
-        "description": "Pronouns and present-tense verbs, my and your, and words for family, food and hobbies.",
+        "description": "Pronouns with du and Sie, sein and haben, present-tense verbs (also with a vowel change), articles and plurals, my and your, and words for family, friends, food, home, jobs, the body and hobbies; greet and introduce people and say what you like.",
         "difficultyRank": 1,
         "titleDe": "Ich, meine Familie und meine Freizeit",
-        "descriptionDe": "Pronomen und Verben im Präsens, mein und dein und Wörter für Familie, Essen und Hobbys."
+        "descriptionDe": "Pronomen mit du und Sie, sein und haben, Verben im Präsens (auch mit Vokalwechsel), Artikel und Plural, mein und dein und Wörter für Familie, Freunde, Essen, Wohnung, Beruf, Körper und Hobbys; Menschen begrüßen und vorstellen und sagen, was man mag."
       },
       "lessonIds": [
         "a1-goethe-personal-pronouns-verbs",
@@ -5077,7 +5840,8 @@
         "a1-goethe-friends-greetings-introductions",
         "a1-goethe-food-drinks-likes",
         "a1-goethe-home-rooms-furniture",
-        "a1-goethe-jobs-workplace"
+        "a1-goethe-jobs-workplace",
+        "a1-goethe-body-feelings"
       ]
     },
     {
@@ -5086,10 +5850,10 @@
         "track": "goethe",
         "level": "A1",
         "title": "Times, places and questions",
-        "description": "Prepositions of time and place, asking questions and separable verbs, plus the first reading and form-filling tasks.",
+        "description": "Word order and questions, nicht and kein, the accusative and es gibt, modal verbs, separable verbs, numbers, prices, times and dates, and prepositions of time and place; words for your day, shopping, weather, clothes and the town; arrange to meet, buy things and ask again when you do not understand; plus the first reading and form-filling tasks.",
         "difficultyRank": 2,
         "titleDe": "Zeit, Orte und Fragen",
-        "descriptionDe": "Präpositionen für Zeit und Ort, Fragen und trennbare Verben, dazu die ersten Aufgaben zum Lesen und zum Formular."
+        "descriptionDe": "Satzstellung und Fragen, nicht und kein, der Akkusativ und es gibt, Modalverben, trennbare Verben, Zahlen, Preise, Uhrzeiten und Daten und Präpositionen für Zeit und Ort; Wörter für den Tag, das Einkaufen, das Wetter, die Kleidung und die Stadt; sich verabreden, einkaufen und nachfragen; dazu die ersten Aufgaben zum Lesen und zum Formular."
       },
       "lessonIds": [
         "a1-goethe-prepositions-local-temporal",
@@ -5105,7 +5869,9 @@
         "a1-goethe-prepositions-time-place",
         "a1-goethe-daily-routine-making-plans",
         "a1-goethe-shopping-prices-buying",
-        "a1-goethe-weather-seasons-clothes"
+        "a1-goethe-weather-seasons-clothes",
+        "a1-goethe-town-places-transport",
+        "a1-goethe-speaking-asking-for-repetition"
       ]
     },
     {
@@ -5114,10 +5880,10 @@
         "track": "goethe",
         "level": "A1",
         "title": "Listening and finding information",
-        "description": "The exam's short dialogues, announcements and phone messages, and searching texts for practical information.",
+        "description": "The exam's short dialogues, announcements and phone messages, searching texts for practical information, and gap-fill texts (Sprachbausteine).",
         "difficultyRank": 3,
         "titleDe": "Hören und Informationen finden",
-        "descriptionDe": "Kurze Gespräche, Durchsagen und Telefonnachrichten aus der Prüfung und die Suche nach Informationen in Texten."
+        "descriptionDe": "Kurze Gespräche, Durchsagen und Telefonnachrichten aus der Prüfung, die Suche nach Informationen in Texten und Lückentexte (Sprachbausteine)."
       },
       "lessonIds": [
         "a1-goethe-listening-teil1-dialogues-with-images",
@@ -5133,17 +5899,19 @@
         "track": "goethe",
         "level": "A1",
         "title": "Requests, notices and exam speaking",
-        "description": "Imperatives and polite requests, public signs, a short email, and all three parts of the speaking exam.",
+        "description": "The imperative with du, ihr and Sie, polite requests, public signs, a short email, and the three parts of the speaking exam: introducing yourself with spelling and a number, asking and answering with word cards, and making requests.",
         "difficultyRank": 4,
         "titleDe": "Bitten, Schilder und Sprechen",
-        "descriptionDe": "Imperativ und höfliche Bitten, Schilder, eine kurze E-Mail und alle drei Teile der Sprechprüfung."
+        "descriptionDe": "Der Imperativ mit du, ihr und Sie, höfliche Bitten, Schilder, eine kurze E-Mail und die drei Teile der Sprechprüfung: sich vorstellen mit Buchstabieren und einer Zahl, Fragen und Antworten mit Wortkarten und Bitten formulieren."
       },
       "lessonIds": [
         "a1-goethe-imperative-polite-forms",
         "a1-goethe-reading-teil3-public-signs-notices",
         "a1-goethe-speaking-teil1-teil2-teil3",
         "a1-goethe-writing-teil2-short-letter",
-        "a1-goethe-imperative-du-ihr-sie"
+        "a1-goethe-imperative-du-ihr-sie",
+        "a1-goethe-speaking-teil1-introduce-spell",
+        "a1-goethe-speaking-teil2-ask-answer"
       ]
     }
   ]

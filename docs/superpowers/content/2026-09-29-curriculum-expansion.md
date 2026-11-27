@@ -675,3 +675,134 @@ None for generic A2. Concept links across tracks are added in the final task of 
 - The Sprachbausteine lesson (`a2-sprachbausteine-grammar-practice`) has two select-mode clozes and one bank-mode cloze over short connected texts; the bank is not in gap order.
 - Answer positions of the multiple-choice questions and select gaps in the new lessons are balanced across all four positions (position 0 holds about a quarter of the answers); the a/b/c answers in the exam passage and conversation are spread over all three options.
 - Placement: lessons sit at the lowest rank their prerequisites and difficulty allow. Rank 1 is the largest (18 lessons) because most theme lessons need no grammar from this level.
+
+## goethe A1
+
+The goethe A1 seed now has 41 lessons in 4 milestones; 23 of them are new in this expansion. Every one of the 36 inventory items and all 11 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Me, my family and free time / Ich, meine Familie und meine Freizeit | 13 | 8 | Pronouns with du and Sie, sein and haben, present-tense verbs (also with a vowel change), articles and plurals, my and your, and words for family, friends, food, home, jobs, the body and hobbies; greet and introduce people and say what you like. |
+| 2 | Times, places and questions / Zeit, Orte und Fragen | 16 | 11 | Word order and questions, nicht and kein, the accusative and es gibt, modal verbs, separable verbs, numbers, prices, times and dates, and prepositions of time and place; words for your day, shopping, weather, clothes and the town; arrange to meet, buy things and ask again when you do not understand; plus the first reading and form-filling tasks. |
+| 3 | Listening and finding information / Hören und Informationen finden | 5 | 1 | The exam's short dialogues, announcements and phone messages, searching texts for practical information, and gap-fill texts (Sprachbausteine). |
+| 4 | Requests, notices and exam speaking / Bitten, Schilder und Sprechen | 7 | 3 | The imperative with du, ihr and Sie, polite requests, public signs, a short email, and the three parts of the speaking exam: introducing yourself with spelling and a number, asking and answering with word cards, and making requests. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Personal pronouns in the nominative (du and Sie) | grammar | **`a1-goethe-pronouns-du-sie-sein-haben`** |
+| Present tense (regular and stem-changing verbs) | grammar | `a1-goethe-personal-pronouns-verbs`<br>**`a1-goethe-stem-changing-verbs`** |
+| sein and haben in the present | grammar | **`a1-goethe-pronouns-du-sie-sein-haben`** |
+| W-questions and yes/no questions | grammar | `a1-goethe-question-formation`<br>**`a1-goethe-word-order-and-w-questions`** |
+| Statement word order: the verb in second place, and linking with und, aber, oder | grammar | **`a1-goethe-word-order-and-w-questions`** |
+| Definite and indefinite articles and noun gender (nominative) | grammar | **`a1-goethe-articles-gender-plurals`** |
+| Noun plurals | grammar | **`a1-goethe-articles-gender-plurals`** |
+| Accusative: articles, personal pronouns, haben and es gibt | grammar | **`a1-goethe-accusative-es-gibt-possessives`** |
+| Negation with nicht and kein | grammar | **`a1-goethe-negation-nicht-kein`** |
+| Modal verbs basics (können, müssen, wollen, dürfen, möchte) | grammar | **`a1-goethe-modal-verbs`** |
+| Separable verbs in the present | grammar | `a1-goethe-separable-verbs` |
+| Possessive articles (mein, dein, Ihr …) in the nominative and accusative | grammar | `a1-goethe-possessive-determiners`<br>**`a1-goethe-accusative-es-gibt-possessives`** |
+| Imperative (Sie, du, ihr) | grammar | **`a1-goethe-imperative-du-ihr-sie`** |
+| Numbers, prices, clock times and dates | grammar | **`a1-goethe-numbers-prices-times-dates`** |
+| Prepositions of time basics (am, um, im, von … bis) | grammar | `a1-goethe-prepositions-local-temporal`<br>**`a1-goethe-prepositions-time-place`** |
+| Prepositions of place basics (in, aus, nach, bei, zu Hause) | grammar | **`a1-goethe-prepositions-time-place`** |
+| Personal details and origin | theme | `a1-goethe-speaking-teil1-teil2-teil3` |
+| Family and friends | theme | `a1-goethe-vocab-family-friends`<br>**`a1-goethe-friends-greetings-introductions`** |
+| Daily routine and times of day | theme | **`a1-goethe-daily-routine-making-plans`** |
+| Food, drinks and meals | theme | **`a1-goethe-food-drinks-likes`** |
+| Shopping and prices | theme | **`a1-goethe-shopping-prices-buying`** |
+| Home, rooms and furniture basics | theme | **`a1-goethe-home-rooms-furniture`** |
+| Free time and hobbies | theme | `a1-goethe-vocab-leisure-hobbies` |
+| Jobs and the workplace | theme | **`a1-goethe-jobs-workplace`** |
+| Body parts and saying how you feel | theme | **`a1-goethe-body-feelings`** |
+| Places in town and means of transport | theme | **`a1-goethe-town-places-transport`** |
+| Weather and seasons | theme | **`a1-goethe-weather-seasons-clothes`** |
+| Clothes and colours | theme | **`a1-goethe-weather-seasons-clothes`** |
+| Greeting, saying goodbye and introducing yourself and others | communication | **`a1-goethe-friends-greetings-introductions`** |
+| Giving personal details and spelling | communication | **`a1-goethe-speaking-teil1-introduce-spell`** |
+| Making simple requests and asking someone to do something | communication | `a1-goethe-imperative-polite-forms` |
+| Asking for and giving simple information (prices, times, places) | communication | **`a1-goethe-speaking-teil2-ask-answer`** |
+| Saying what you like and dislike | communication | **`a1-goethe-food-drinks-likes`** |
+| Ordering food and buying things | communication | `a1-goethe-vocab-food-restaurants`<br>**`a1-goethe-shopping-prices-buying`** |
+| Saying you don't understand and asking for repetition | communication | **`a1-goethe-speaking-asking-for-repetition`** |
+| Arranging to meet (day, time, place) | communication | **`a1-goethe-daily-routine-making-plans`** |
+| Listening Part 1 | exam | `a1-goethe-listening-teil1-dialogues-with-images` |
+| Listening Part 2 | exam | `a1-goethe-listening-teil2-announcements` |
+| Listening Part 3 | exam | `a1-goethe-listening-teil3-phone-messages` |
+| Reading Part 1 | exam | `a1-goethe-reading-teil1-personal-messages` |
+| Reading Part 2 | exam | `a1-goethe-reading-teil2-information-matching` |
+| Reading Part 3 | exam | `a1-goethe-reading-teil3-public-signs-notices` |
+| Writing Part 1 | exam | `a1-goethe-writing-teil1-form-completion` |
+| Writing Part 2 | exam | `a1-goethe-writing-teil2-short-letter` |
+| Speaking Part 1 | exam | **`a1-goethe-speaking-teil1-introduce-spell`** |
+| Speaking Part 2 | exam | **`a1-goethe-speaking-teil2-ask-answer`** |
+| Speaking Part 3 | exam | `a1-goethe-imperative-polite-forms`<br>`a1-goethe-speaking-teil1-teil2-teil3` |
+| Sprachbausteine-style gap-fill practice | exam | **`a1-goethe-sprachbausteine-grammar-practice`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `a1-goethe-sprachbausteine-grammar-practice` | Sprachbausteine Practice: Short Texts with Gaps / Sprachbausteine: Kurze Texte mit Lücken | 3. Listening and finding information | grammar | 5 | In a Sprachbausteine task a few words are missing from a short connected text, such as an email, a message or a phone call. |
+| `a1-goethe-pronouns-du-sie-sein-haben` | Du or Sie? Personal Pronouns with sein and haben / Du oder Sie? Personalpronomen mit sein und haben | 1. Me, my family and free time | grammar | 8 | German has these subject pronouns: ich, du, er, sie, es, wir, ihr, sie (they) and Sie (formal you). |
+| `a1-goethe-stem-changing-verbs` | Present Tense Verbs with a Vowel Change / Verben mit Vokalwechsel im Präsens | 1. Me, my family and free time | grammar | 8 | Most verbs keep their stem in the present tense, but some very common verbs change their stem vowel. |
+| `a1-goethe-word-order-and-w-questions` | Verb in Second Place, und/aber/oder and W-Questions / Verb auf Position 2, und/aber/oder und W-Fragen | 2. Times, places and questions | grammar | 8 | In a German statement the conjugated verb is always in position 2. |
+| `a1-goethe-articles-gender-plurals` | Articles, Noun Gender and Plurals / Artikel, Genus und Plural der Nomen | 1. Me, my family and free time | grammar | 8 | Every German noun has a gender: masculine (der), feminine (die) or neuter (das); the indefinite articles are ein, eine and ein. |
+| `a1-goethe-negation-nicht-kein` | Saying No: nicht and kein / Verneinung mit nicht und kein | 2. Times, places and questions | grammar | 8 | Use kein for a noun with ein or with no article: Ich habe ein Auto. |
+| `a1-goethe-accusative-es-gibt-possessives` | Accusative, es gibt and Possessives (dein, deinen) / Akkusativ, es gibt und Possessivartikel (dein, deinen) | 2. Times, places and questions | grammar | 8 | The accusative is the case of the direct object, the person or thing that the action is done to: Ich kaufe einen Tisch. |
+| `a1-goethe-modal-verbs` | Modal Verbs: können, müssen, wollen, dürfen, möchte / Modalverben: können, müssen, wollen, dürfen, möchte | 2. Times, places and questions | grammar | 8 | Modal verbs add a meaning to another verb: können (can, be able to), müssen (must, have to), wollen (want to), dürfen (may, be allowed to) and möchte (would like to). |
+| `a1-goethe-imperative-du-ihr-sie` | The Imperative: du, ihr and Sie / Der Imperativ: du, ihr und Sie | 4. Requests, notices and exam speaking | grammar | 8 | The imperative is used for instructions, requests and advice; bitte makes it polite. |
+| `a1-goethe-numbers-prices-times-dates` | Numbers, Prices, Clock Times and Dates / Zahlen, Preise, Uhrzeiten und Daten | 2. Times, places and questions | grammar | 8 | The numbers 13 to 19 add -zehn (dreizehn, but sechzehn, siebzehn), and the tens end in -zig (zwanzig, vierzig), except dreißig. |
+| `a1-goethe-prepositions-time-place` | Time and Place: im, von … bis, aus, nach, bei, zu Hause / Zeit und Ort: im, von … bis, aus, nach, bei, zu Hause | 2. Times, places and questions | grammar | 8 | Time: um is for clock times, am for days and parts of the day (am Montag, am Abend), and im for months and seasons (im Mai, im Winter). |
+| `a1-goethe-friends-greetings-introductions` | Friends and Neighbours: Greeting and Introducing People / Freunde und Nachbarn: Begrüßen und Vorstellen | 1. Me, my family and free time | vocabulary | 8 | Besides your family, you talk about the people around you: der Freund and die Freundin (friend, also boyfriend or girlfriend), die Freunde (friends), der Kollege and die Kollegin (colleague), and der Nachbar and die Nachbarin (neighbour). |
+| `a1-goethe-daily-routine-making-plans` | My Day and Arranging to Meet / Mein Tag und Verabredungen | 2. Times, places and questions | vocabulary | 8 | Many everyday activities are separable verbs: aufstehen (get up), einkaufen (go shopping), fernsehen (watch TV); others are simple verbs: frühstücken, arbeiten, kochen, schlafen, ins Bett gehen. |
+| `a1-goethe-food-drinks-likes` | Food, Drinks and Meals: What I Like and Don't Like / Essen, Trinken und Mahlzeiten: Was ich mag und was nicht | 1. Me, my family and free time | vocabulary | 8 | Common food words are das Brot, das Brötchen, der Käse, die Wurst, das Ei, das Fleisch, der Fisch, der Reis and die Nudeln; das Obst (der Apfel, die Banane) and das Gemüse (die Tomate, die Kartoffel) are group words. |
+| `a1-goethe-shopping-prices-buying` | Shopping and Prices: Buying Things in a Shop / Einkaufen und Preise: Im Geschäft kaufen | 2. Times, places and questions | vocabulary | 8 | Typical places to shop are der Supermarkt, die Bäckerei (bread), die Apotheke (medicine), der Markt and das Kaufhaus (department store). |
+| `a1-goethe-home-rooms-furniture` | My Home: Rooms and Furniture / Meine Wohnung: Zimmer und Möbel | 1. Me, my family and free time | vocabulary | 8 | People live in eine Wohnung (a flat) or ein Haus (a house), and the monthly rent is die Miete. |
+| `a1-goethe-jobs-workplace` | Jobs and the Workplace / Berufe und Arbeitsplatz | 1. Me, my family and free time | vocabulary | 8 | To ask about someone's job, say Was sind Sie von Beruf? |
+| `a1-goethe-weather-seasons-clothes` | Weather, Seasons, Clothes and Colours / Wetter, Jahreszeiten, Kleidung und Farben | 2. Times, places and questions | vocabulary | 8 | Ask Wie ist das Wetter? |
+| `a1-goethe-body-feelings` | The Body and Saying How You Feel / Der Körper und wie es mir geht | 1. Me, my family and free time | vocabulary | 8 | Important body parts are der Kopf, das Auge, das Ohr, die Nase, der Mund, der Zahn, der Hals, der Arm, die Hand, der Bauch, der Rücken, das Bein and der Fuß; some plurals are die Augen, die Zähne, die Hände and die Füße. |
+| `a1-goethe-town-places-transport` | Places in Town and Getting Around / Orte in der Stadt und Verkehrsmittel | 2. Times, places and questions | vocabulary | 8 | Important places in town are der Bahnhof, die Haltestelle (stop), die Post, die Bank, die Apotheke, das Krankenhaus, das Rathaus (town hall), der Park, das Kino and das Museum. |
+| `a1-goethe-speaking-asking-for-repetition` | When You Don't Understand: Asking Again / Nachfragen, wenn man nicht versteht | 2. Times, places and questions | speaking | 7 | When you do not understand something, say so politely: Wie bitte? |
+| `a1-goethe-speaking-teil1-introduce-spell` | Goethe Sprechen Teil 1: Introducing Yourself, Spelling and Numbers / Goethe Sprechen Teil 1: Sich vorstellen, buchstabieren und Zahlen | 4. Requests, notices and exam speaking | speaking | 7 | In Goethe A1 Sprechen Teil 1 you introduce yourself to the group with seven keywords on a sheet: Name, Alter, Land, Wohnort, Sprachen, Beruf and Hobby; say one or two sentences for each. |
+| `a1-goethe-speaking-teil2-ask-answer` | Goethe Sprechen Teil 2: Asking and Answering with Word Cards / Goethe Sprechen Teil 2: Fragen und Antworten mit Wortkarten | 4. Requests, notices and exam speaking | speaking | 7 | In Goethe A1 Sprechen Teil 2 the group gets a topic, for example Einkaufen or Freizeit, and each person draws word cards; there are two rounds. |
+
+### 3. Concept links added
+
+None for goethe A1. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- The existing lessons were credited only where their explanation teaches the item (and every part its label names) and at least 2 exercises practise it. An item with only 1 practice for a named part counted as a gap: W-questions and possessives in the accusative. Items whose label names a part the old lesson does not teach have a new lesson alongside the existing one:
+  - present tense (stem-changing verbs);
+  - W- and yes/no questions (W-questions);
+  - possessive articles (dein, accusative);
+  - time prepositions (im, von … bis);
+  - family and friends (friends);
+  - ordering food and buying things (buying).
+- Partial listings (existing lessons that fully cover one key and only part of another): `a1-goethe-speaking-teil1-teil2-teil3` is listed under personal details and Speaking Part 3 only. It introduces the three Sprechen parts, but it never practises spelling and the number (Part 1) or answering the partner's question (Part 2), so the new `a1-goethe-speaking-teil1-introduce-spell` and `a1-goethe-speaking-teil2-ask-answer` carry those exam keys. `a1-goethe-question-formation` (Part 2 asking, 3 practices) stays under W- and yes/no questions only. `a1-goethe-vocab-food-restaurants` is listed under ordering and buying (ordering part), not under food, drinks and meals.
+- Speaking Part 3 is credited to `a1-goethe-imperative-polite-forms`, which teaches the card format (picture card, make a request, react to the partner's request) and practises it in ex0–ex2, and to the combined speaking lesson (card request, ex2 and the spoken Teil 3 part). The new `a1-goethe-imperative-du-ihr-sie` is a grammar lesson and is mapped only under the imperative.
+- Writing Part 1 stays with `a1-goethe-writing-teil1-form-completion`, which is already in `FORM_LESSONS`. No new form lesson was needed.
+- Exam lessons teach the formats in `data/exam-formats/goethe-a1.json`. Sprechen Teil 1 (seven keywords, then spell a word and say a number) and Sprechen Teil 2 (topic, word cards, two rounds: ask with your card, answer your partner) each have their own lesson, with a section of their own, at least 2 practices and a spoken_response. The spoken_responses were written through the merge script. Each speaking lesson keeps auto-graded and free_text exercises for review and test-out.
+- Pairs: several new lessons cover two inventory items, each with its own explanation section and at least 2 practices of its own:
+  - pronouns + sein/haben;
+  - word order + questions;
+  - articles + plurals;
+  - accusative + possessives;
+  - time + place prepositions;
+  - friends + greeting and introducing;
+  - daily routine + arranging to meet;
+  - food + likes and dislikes;
+  - shopping + buying;
+  - weather + clothes and colours;
+  - Sprechen Teil 1 + personal details and spelling;
+  - Sprechen Teil 2 + asking for information.
+- The Sprachbausteine lesson (`a1-goethe-sprachbausteine-grammar-practice`) has two select-mode clozes and one bank-mode cloze over short connected texts (an email, a message and a phone call). The bank is not in gap order.
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds 29% of the answers. Neither bank is in gap order.
+- Placement: lessons sit at the lowest rank their prerequisites and difficulty allow. Three new lessons go in rank 4:
+  - the new imperative lesson, because it builds on the existing rank 4 imperative lesson;
+  - the two Sprechen lessons, because they are exam tasks and sit beside the existing speaking lesson.
+  The rank 2 milestone holds 16 lessons, because most theme lessons build on the rank 2 grammar.

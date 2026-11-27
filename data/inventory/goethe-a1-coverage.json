@@ -76,8 +76,12 @@
   "t-beruf-arbeitsplatz": [
     "a1-goethe-jobs-workplace"
   ],
-  "t-koerper-befinden": [],
-  "t-stadt-orte-wege": [],
+  "t-koerper-befinden": [
+    "a1-goethe-body-feelings"
+  ],
+  "t-stadt-orte-wege": [
+    "a1-goethe-town-places-transport"
+  ],
   "t-wetter-jahreszeiten": [
     "a1-goethe-weather-seasons-clothes"
   ],
@@ -87,11 +91,15 @@
   "k-begruessen-vorstellen": [
     "a1-goethe-friends-greetings-introductions"
   ],
-  "k-angaben-buchstabieren": [],
+  "k-angaben-buchstabieren": [
+    "a1-goethe-speaking-teil1-introduce-spell"
+  ],
   "k-bitten-auffordern": [
     "a1-goethe-imperative-polite-forms"
   ],
-  "k-informationen-erfragen": [],
+  "k-informationen-erfragen": [
+    "a1-goethe-speaking-teil2-ask-answer"
+  ],
   "k-vorlieben": [
     "a1-goethe-food-drinks-likes"
   ],
@@ -99,7 +107,9 @@
     "a1-goethe-vocab-food-restaurants",
     "a1-goethe-shopping-prices-buying"
   ],
-  "k-nachfragen": [],
+  "k-nachfragen": [
+    "a1-goethe-speaking-asking-for-repetition"
+  ],
   "k-verabreden": [
     "a1-goethe-daily-routine-making-plans"
   ],
@@ -127,8 +137,12 @@
   "e-schreiben-2": [
     "a1-goethe-writing-teil2-short-letter"
   ],
-  "e-sprechen-1": [],
-  "e-sprechen-2": [],
+  "e-sprechen-1": [
+    "a1-goethe-speaking-teil1-introduce-spell"
+  ],
+  "e-sprechen-2": [
+    "a1-goethe-speaking-teil2-ask-answer"
+  ],
   "e-sprechen-3": [
     "a1-goethe-imperative-polite-forms",
     "a1-goethe-speaking-teil1-teil2-teil3"
@@ -154,6 +168,11 @@
     "a1-goethe-shopping-prices-buying",
     "a1-goethe-home-rooms-furniture",
     "a1-goethe-jobs-workplace",
-    "a1-goethe-weather-seasons-clothes"
+    "a1-goethe-weather-seasons-clothes",
+    "a1-goethe-body-feelings",
+    "a1-goethe-town-places-transport",
+    "a1-goethe-speaking-asking-for-repetition",
+    "a1-goethe-speaking-teil1-introduce-spell",
+    "a1-goethe-speaking-teil2-ask-answer"
   ]
 }
