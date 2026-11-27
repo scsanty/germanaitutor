@@ -1,7 +1,8 @@
 {
   "g-perfekt-haben-sein": [
     "a2-perfekt-haben-regular",
-    "a2-perfekt-sein-movement"
+    "a2-perfekt-sein-movement",
+    "a2-perfekt-separable-inseparable-verbs"
   ],
   "g-praeteritum-sein-haben-modalverben": [
     "a2-praeteritum-sein-haben",
@@ -11,11 +12,15 @@
     "a2-dative-personal-pronouns",
     "a2-dative-prepositions"
   ],
-  "g-verben-dativ-akkusativ": [],
+  "g-verben-dativ-akkusativ": [
+    "a2-dative-accusative-objects"
+  ],
   "g-praepositionen-dativ": [
     "a2-dative-prepositions"
   ],
-  "g-praepositionen-akkusativ": [],
+  "g-praepositionen-akkusativ": [
+    "a2-accusative-prepositions"
+  ],
   "g-wechselpraepositionen": [
     "a2-two-way-prepositions-location-direction"
   ],
@@ -97,6 +102,13 @@
   ],
   "e-sprechen-1": [],
   "e-sprechen-2": [],
-  "e-sprachbausteine-practice": [],
-  "_new": []
+  "e-sprachbausteine-practice": [
+    "a2-sprachbausteine-grammar-practice"
+  ],
+  "_new": [
+    "a2-sprachbausteine-grammar-practice",
+    "a2-perfekt-separable-inseparable-verbs",
+    "a2-dative-accusative-objects",
+    "a2-accusative-prepositions"
+  ]
 }

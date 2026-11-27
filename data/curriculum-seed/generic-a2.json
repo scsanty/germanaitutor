@@ -506,6 +506,96 @@
         "Am Samstag habe ich zuerst lange geschlafen. Danach habe ich eingekauft und am Nachmittag habe ich Freunde getroffen.",
         "Am Sonntag bin ich im Wald spazieren gegangen, weil das Wetter sehr schön war."
       ]
+    },
+    {
+      "id": "a2-sprachbausteine-grammar-practice",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Gap-Fill Texts: A2 Grammar in Context (Sprachbausteine Practice)",
+      "explanation": "In a gap-fill text (Sprachbausteine) a few words are missing from a short connected text, such as an email, a message or a conversation.\nRead the whole text first, so that you know who is writing, to whom, and whether it is about the past, the present or a plan.\nThen ask what kind of word each gap needs: a verb form, a pronoun, an article or adjective ending, a preposition or a linking word.\nLook for signal words: gestern or letzte Woche call for a past form (war, hatte, musste, bin … gefahren); weil, dass and ob send the verb to the end; Wo? takes the dative and Wohin? the accusative.\nIn a select gap you choose one of three words. With a word bank each word fits only one gap, and some words are left over, so cross out the words you have used.\nAt the end, read the finished text again and check that every sentence makes sense.",
+      "examples": [
+        "Gestern hatte ich keine Zeit. (gestern → Präteritum)",
+        "Ich rufe an, weil ich eine Frage habe. (weil → Verb am Ende)",
+        "Das Bild hängt an der Wand. (Wo? → Dativ)"
+      ],
+      "titleDe": "Lückentexte: A2-Grammatik im Text (Sprachbausteine-Übung)",
+      "explanationDe": "In einem Lückentext (Sprachbausteine) fehlen einige Wörter in einem kurzen Text, zum Beispiel in einer E-Mail, einer Nachricht oder einem Gespräch.\nLesen Sie zuerst den ganzen Text. Wer schreibt an wen? Geht es um die Vergangenheit, um heute oder um einen Plan?\nFragen Sie dann bei jeder Lücke: Was fehlt? Eine Verbform, ein Pronomen, ein Artikel oder eine Adjektivendung, eine Präposition oder ein Wort wie weil oder ob?\nAchten Sie auf Signalwörter: Nach gestern oder letzte Woche steht eine Vergangenheitsform (war, hatte, musste, bin … gefahren). Nach weil, dass und ob steht das Verb am Ende. Wo? braucht den Dativ, Wohin? den Akkusativ.\nBei einer Auswahl-Lücke wählen Sie eines von drei Wörtern. Bei einem Wortkasten passt jedes Wort nur in eine Lücke, und einige Wörter bleiben übrig. Streichen Sie die benutzten Wörter durch.\nLesen Sie am Ende den fertigen Text noch einmal. Passt jeder Satz?",
+      "examplesDe": [
+        "Gestern hatte ich keine Zeit. (gestern → Präteritum)",
+        "Ich rufe an, weil ich eine Frage habe. (weil → Verb am Ende)",
+        "Das Bild hängt an der Wand. (Wo? → Dativ)"
+      ]
+    },
+    {
+      "id": "a2-perfekt-separable-inseparable-verbs",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Perfekt of Separable and Inseparable Verbs",
+      "explanation": "Separable verbs (aufmachen, anfangen, einsteigen) put ge- between the prefix and the verb: aufgemacht, angefangen, eingestiegen.\nThe participle is written as one word, and the stressed prefix stays at the front.\nInseparable verbs begin with an unstressed prefix such as be-, ver-, er-, ent-, emp- or zer-, and their participle has no ge- at all: bezahlen → bezahlt, erklären → erklärt.\nIrregular inseparable verbs keep the -en ending: bekommen → bekommen, verstehen → verstanden.\nThe auxiliary follows the usual rule: most verbs take haben, and verbs of movement or change take sein (Wir sind in den Bus eingestiegen).\nTo decide, look at the prefix first: a prefix that can stand alone at the end of a present-tense sentence (Ich mache das Fenster auf) means ge- goes in the middle.",
+      "examples": [
+        "Ich habe das Fenster aufgemacht.",
+        "Der Film hat um acht Uhr angefangen.",
+        "Wir haben gestern ein Paket bekommen.",
+        "Hast du die Aufgabe verstanden?"
+      ],
+      "titleDe": "Perfekt von trennbaren und untrennbaren Verben",
+      "explanationDe": "Bei trennbaren Verben (aufmachen, anfangen, einsteigen) steht ge- zwischen Vorsilbe und Verb: aufgemacht, angefangen, eingestiegen.\nDas Partizip schreibt man in einem Wort.\nUntrennbare Verben beginnen mit be-, ver-, er-, ent-, emp- oder zer-. Ihr Partizip hat kein ge-: bezahlen → bezahlt, erklären → erklärt.\nUnregelmäßige untrennbare Verben enden auf -en: bekommen → bekommen, verstehen → verstanden.\nDas Hilfsverb ist wie immer: meistens haben, bei Bewegung oder Veränderung sein (Wir sind in den Bus eingestiegen).\nTipp: Steht die Vorsilbe im Präsens am Satzende (Ich mache das Fenster auf)? Dann steht ge- in der Mitte.",
+      "examplesDe": [
+        "Ich habe das Fenster aufgemacht.",
+        "Der Film hat um acht Uhr angefangen.",
+        "Wir haben gestern ein Paket bekommen.",
+        "Hast du die Aufgabe verstanden?"
+      ]
+    },
+    {
+      "id": "a2-dative-accusative-objects",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Verbs with Two Objects: Dative Person, Accusative Thing",
+      "explanation": "Some verbs take two objects: a person in the dative (Wem?) and a thing in the accusative (Wen? or Was?).\nTypical verbs are geben, schenken, zeigen, bringen, schicken, leihen, erklären and empfehlen.\nWhen both objects are nouns, the dative person usually comes first: Ich gebe dem Kind einen Apfel.\nA pronoun comes before a noun, so a dative pronoun also comes first: Ich zeige dir die Fotos.\nWhen the accusative thing is a pronoun (ihn, sie, es), it moves to the front and comes before the dative: Ich gebe ihn dem Kind, Ich gebe ihn ihm.\nSo the short rule is: noun + noun → dative first; accusative pronoun → accusative first.",
+      "examples": [
+        "Ich gebe dem Kind einen Apfel.",
+        "Wir schenken unserem Lehrer Blumen.",
+        "Den Apfel? Ich gebe ihn dem Kind.",
+        "Ich zeige dir die Fotos."
+      ],
+      "titleDe": "Verben mit zwei Objekten: Person im Dativ, Sache im Akkusativ",
+      "explanationDe": "Manche Verben haben zwei Objekte: eine Person im Dativ (Wem?) und eine Sache im Akkusativ (Wen? oder Was?).\nTypische Verben sind geben, schenken, zeigen, bringen, schicken, leihen, erklären und empfehlen.\nSind beide Objekte Nomen, steht die Person im Dativ meistens zuerst: Ich gebe dem Kind einen Apfel.\nEin Pronomen steht vor einem Nomen. Darum steht auch ein Dativpronomen vorne: Ich zeige dir die Fotos.\nIst die Sache ein Pronomen (ihn, sie, es), steht sie zuerst, also vor dem Dativ: Ich gebe ihn dem Kind. Ich gebe ihn ihm.\nKurz: Nomen + Nomen → Dativ zuerst. Akkusativpronomen → Akkusativ zuerst.",
+      "examplesDe": [
+        "Ich gebe dem Kind einen Apfel.",
+        "Wir schenken unserem Lehrer Blumen.",
+        "Den Apfel? Ich gebe ihn dem Kind.",
+        "Ich zeige dir die Fotos."
+      ]
+    },
+    {
+      "id": "a2-accusative-prepositions",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Prepositions with the Accusative: für, ohne, durch, um, gegen",
+      "explanation": "Five common prepositions are always followed by the accusative: für (for), ohne (without), durch (through), um (around, and at with clock times) and gegen (against, and around with approximate times).\nOnly the masculine singular changes its form: der → den, ein → einen, kein → keinen, mein → meinen. Feminine, neuter and plural forms look the same as in the nominative.\nPersonal pronouns take their accusative forms: für mich, ohne dich, gegen ihn, für Sie.\nWith times, um gives an exact time (um 8 Uhr) and gegen an approximate one (gegen 8 Uhr, around eight).\nIn spoken German, für das, durch das and um das are often shortened to fürs, durchs and ums.",
+      "examples": [
+        "Das Geschenk ist für meinen Vater.",
+        "Wir gehen durch den Park nach Hause.",
+        "Ohne dich fahre ich nicht in den Urlaub.",
+        "Ich komme gegen sieben Uhr nach Hause."
+      ],
+      "titleDe": "Präpositionen mit Akkusativ: für, ohne, durch, um, gegen",
+      "explanationDe": "Fünf wichtige Präpositionen haben immer den Akkusativ: für, ohne, durch, um und gegen.\nNur maskulin Singular ändert sich: der → den, ein → einen, kein → keinen, mein → meinen. Feminin, neutral und Plural sind wie im Nominativ.\nPersonalpronomen stehen im Akkusativ: für mich, ohne dich, gegen ihn, für Sie.\nBei der Uhrzeit ist um genau (um 8 Uhr) und gegen ungefähr (gegen 8 Uhr).\nIm Gespräch sagt man oft fürs, durchs und ums statt für das, durch das und um das.",
+      "examplesDe": [
+        "Das Geschenk ist für meinen Vater.",
+        "Wir gehen durch den Park nach Hause.",
+        "Ohne dich fahre ich nicht in den Urlaub.",
+        "Ich komme gegen sieben Uhr nach Hause."
+      ]
     }
   ],
   "exercises": [
@@ -1837,6 +1927,509 @@
         "modelAnswer": "Mein Wochenende war super! Am Samstag habe ich lange geschlafen und dann bin ich mit meiner Schwester in die Stadt gefahren. Wir haben Kleidung gekauft und in einem Café Kuchen gegessen. Am Sonntag habe ich meine Wohnung geputzt und am Abend habe ich einen Film gesehen. Nächstes Wochenende möchte ich mit Freunden wandern gehen, wenn das Wetter gut ist.",
         "minSeconds": 30
       }
+    },
+    {
+      "id": "a2-sprachbausteine-grammar-practice__ex0",
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "track": "generic",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the email. Choose the right word for each gap.",
+          "de": "Lesen Sie die E-Mail. Welches Wort passt in die Lücke?"
+        },
+        "text": "Liebe Sara,\nvielen Dank für deine Nachricht! Letzte Woche {{1}} ich leider krank und konnte nicht arbeiten. Jetzt geht es {{2}} wieder gut. Am Samstag {{3}} ich mit meinem Bruder nach Hamburg gefahren. Wir haben den Hafen besucht und sind {{4}} dem Schiff über die Elbe gefahren. Ich schreibe dir heute, {{5}} ich dich im Mai besuchen möchte. Hast du dann Zeit?\nViele Grüße\nMia",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "hatte",
+              "bin",
+              "war"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "mir",
+              "mich",
+              "ich"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "habe",
+              "bin",
+              "hat"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "aus",
+              "seit",
+              "mit"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "denn",
+              "weil",
+              "oder"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-sprachbausteine-grammar-practice__ex1",
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "track": "generic",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the message. Fill each gap with a word from the box. Three words are extra.",
+          "de": "Lesen Sie die Nachricht. Welches Wort aus dem Kasten passt? Drei Wörter bleiben übrig."
+        },
+        "text": "Hallo Jonas,\nvielen Dank für deine Hilfe beim Umzug! Ich {{1}} gestern noch bis Mitternacht Kisten auspacken. Jetzt steht das Sofa endlich im {{2}} Wohnzimmer, und die Lampe hängt auch schon. Ich habe sie an {{3}} Decke über dem Tisch gehängt. Die leeren Kisten stehen jetzt {{4}} Keller. Kommst du am Freitag zum Essen? Dann zeige ich {{5}} die ganze Wohnung.\nLiebe Grüße\nLena",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 7
+          },
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 6
+          },
+          {
+            "mode": "bank",
+            "answer": 1
+          }
+        ],
+        "bank": [
+          "neue",
+          "dir",
+          "musste",
+          "ins",
+          "die",
+          "mich",
+          "im",
+          "neuen"
+        ]
+      }
+    },
+    {
+      "id": "a2-sprachbausteine-grammar-practice__ex2",
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "track": "generic",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the conversation at the ticket counter. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch am Fahrkartenschalter. Welches Wort passt in die Lücke?"
+        },
+        "text": "Kundin: Guten Tag. Können Sie mir sagen, wann der nächste Zug nach Köln {{1}}?\nMitarbeiter: Um 10:15 Uhr. Aber der ICE um 10:40 Uhr ist {{2}} als der Regionalzug.\nKundin: Dann nehme ich den ICE. Ich muss {{3}} beeilen, mein Termin ist um zwölf.\nMitarbeiter: Möchten Sie einen Sitzplatz reservieren? Gestern {{4}} der Zug sehr voll.\nKundin: Ja, gern. Und wissen Sie, {{5}} es im Zug ein Bistro gibt?",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "fährt ab",
+              "ab fährt",
+              "abfährt"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "schnell",
+              "schneller",
+              "am schnellsten"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "mich",
+              "mir",
+              "sich"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "ist",
+              "war",
+              "hatte"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "weil",
+              "denn",
+              "ob"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-sprachbausteine-grammar-practice__ex3",
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Lückentext steht: „Gestern ___ ich keine Zeit.“ Was hilft Ihnen bei der Lücke?",
+        "options": [
+          "Der Name am Ende der Nachricht.",
+          "Das Wort „Gestern“: Hier passt hatte, nicht habe.",
+          "Die Zahl der Lücken im Text.",
+          "Die Überschrift des Textes."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-sprachbausteine-grammar-practice__ex4",
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich bleibe heute zu Hause, weil ich Kopfschmerzen ___ . (haben, ich-Form)",
+        "correctAnswer": "habe"
+      }
+    },
+    {
+      "id": "a2-perfekt-separable-inseparable-verbs__ex0",
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist das Partizip II von „einkaufen“?",
+        "options": [
+          "einkaufen",
+          "eingekauft",
+          "kaufte ein",
+          "einkauft"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-perfekt-separable-inseparable-verbs__ex1",
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Wir haben am Sonntag unsere Oma besuchen.",
+          "Wir sind am Sonntag unsere Oma besucht.",
+          "Wir haben am Sonntag unsere Oma besuchte.",
+          "Wir haben am Sonntag unsere Oma besucht."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-perfekt-separable-inseparable-verbs__ex2",
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Hilfsverb passt? „Der Zug ___ pünktlich in Berlin angekommen.“",
+        "options": [
+          "ist",
+          "hat",
+          "habt",
+          "sind"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-perfekt-separable-inseparable-verbs__ex3",
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist das Partizip II von „vergessen“?",
+        "options": [
+          "vergaß",
+          "vergisst",
+          "vergessen",
+          "vergesst"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-perfekt-separable-inseparable-verbs__ex4",
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich habe dich gestern dreimal ___ , aber du warst nicht zu Hause. (anrufen)",
+        "correctAnswer": "angerufen"
+      }
+    },
+    {
+      "id": "a2-perfekt-separable-inseparable-verbs__ex5",
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben unser altes Auto im Internet ___ . (verkaufen)",
+        "correctAnswer": "verkauft"
+      }
+    },
+    {
+      "id": "a2-perfekt-separable-inseparable-verbs__ex6",
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Am Sonntag bin ich erst um elf Uhr ___ . (aufstehen)",
+        "correctAnswer": "aufgestanden"
+      }
+    },
+    {
+      "id": "a2-perfekt-separable-inseparable-verbs__ex7",
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Hat dir Paul die Geschichte schon ___ ? (erzählen)",
+        "correctAnswer": "erzählt"
+      }
+    },
+    {
+      "id": "a2-dative-accusative-objects__ex0",
+      "lessonId": "a2-dative-accusative-objects",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich schenke meine Mutter ein Buch.",
+          "Ich schenke meiner Mutter ein Buch.",
+          "Ich schenke meiner Mutter einem Buch.",
+          "Ich schenke meine Mutter einen Buch."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-dative-accusative-objects__ex1",
+      "lessonId": "a2-dative-accusative-objects",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "„Hast du Lisa das Foto schon gezeigt?“ – „Ja, ich habe ___ gestern gezeigt.“",
+        "options": [
+          "ihr es",
+          "sie es",
+          "es sie",
+          "es ihr"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-dative-accusative-objects__ex2",
+      "lessonId": "a2-dative-accusative-objects",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? „Der Kellner bringt ___ die Speisekarte.“ (die Gäste, Plural)",
+        "options": [
+          "die Gäste",
+          "dem Gast",
+          "den Gästen",
+          "der Gäste"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-dative-accusative-objects__ex3",
+      "lessonId": "a2-dative-accusative-objects",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "„Wo ist der Schlüssel?“ – „Ich habe ___ gegeben.“",
+        "options": [
+          "ihn dem Hausmeister",
+          "dem Hausmeister ihn",
+          "den Hausmeister ihn",
+          "ihm den Hausmeister"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-dative-accusative-objects__ex4",
+      "lessonId": "a2-dative-accusative-objects",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Kannst du ___ bitte das Salz geben? (ich, Dativ)",
+        "correctAnswer": "mir"
+      }
+    },
+    {
+      "id": "a2-dative-accusative-objects__ex5",
+      "lessonId": "a2-dative-accusative-objects",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich schicke ___ Freundin eine Postkarte aus Rom. (meine, Dativ)",
+        "correctAnswer": "meiner"
+      }
+    },
+    {
+      "id": "a2-dative-accusative-objects__ex6",
+      "lessonId": "a2-dative-accusative-objects",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Buch? Ich leihe ___ dir gern. (das Buch → Pronomen)",
+        "correctAnswer": "es"
+      }
+    },
+    {
+      "id": "a2-dative-accusative-objects__ex7",
+      "lessonId": "a2-dative-accusative-objects",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Arzt hat ___ Patienten ein Medikament empfohlen. (der Patient, Singular, Dativ)",
+        "correctAnswer": "dem"
+      }
+    },
+    {
+      "id": "a2-accusative-prepositions__ex0",
+      "lessonId": "a2-accusative-prepositions",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? „Ich kaufe ein Geschenk für ___ Bruder.“",
+        "options": [
+          "meinem",
+          "meinen",
+          "meiner",
+          "mein"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-accusative-prepositions__ex1",
+      "lessonId": "a2-accusative-prepositions",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Präposition passt? „Der Zug fährt ___ einen langen Tunnel.“",
+        "options": [
+          "ohne",
+          "gegen",
+          "für",
+          "durch"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-accusative-prepositions__ex2",
+      "lessonId": "a2-accusative-prepositions",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Pronomen passt? „Der Kaffee ist für ___ , Frau Weber.“",
+        "options": [
+          "Ihnen",
+          "ihr",
+          "Sie",
+          "Ihre"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-accusative-prepositions__ex3",
+      "lessonId": "a2-accusative-prepositions",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Präposition passt? „Der Film beginnt genau ___ 20 Uhr. Komm bitte pünktlich!“",
+        "options": [
+          "um",
+          "ohne",
+          "für",
+          "durch"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-accusative-prepositions__ex4",
+      "lessonId": "a2-accusative-prepositions",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir machen am Sonntag einen Spaziergang durch ___ Stadtpark. (der Stadtpark)",
+        "correctAnswer": "den"
+      }
+    },
+    {
+      "id": "a2-accusative-prepositions__ex5",
+      "lessonId": "a2-accusative-prepositions",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Bruder hat morgen Geburtstag. Ich habe schon ein Geschenk für ___ . (er, Pronomen)",
+        "correctAnswer": "ihn"
+      }
+    },
+    {
+      "id": "a2-accusative-prepositions__ex6",
+      "lessonId": "a2-accusative-prepositions",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Unsere Mannschaft spielt am Samstag ___ eine Mannschaft aus Köln. (against)",
+        "correctAnswer": "gegen"
+      }
+    },
+    {
+      "id": "a2-accusative-prepositions__ex7",
+      "lessonId": "a2-accusative-prepositions",
+      "track": "generic",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir fahren mit dem Fahrrad einmal ___ den ganzen See. (around)",
+        "correctAnswer": "um"
+      }
     }
   ],
   "prerequisites": [
@@ -1915,6 +2508,38 @@
     {
       "lessonId": "a2-speaking-reporting-past-weekend",
       "prerequisiteLessonId": "a2-perfekt-sein-movement"
+    },
+    {
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a2-praeteritum-modal-verbs"
+    },
+    {
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a2-perfekt-sein-movement"
+    },
+    {
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a2-adjective-declension-definite-articles"
+    },
+    {
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a2-two-way-prepositions-location-direction"
+    },
+    {
+      "lessonId": "a2-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a2-indirect-questions-ob-w-fragen"
+    },
+    {
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "prerequisiteLessonId": "a2-perfekt-haben-regular"
+    },
+    {
+      "lessonId": "a2-perfekt-separable-inseparable-verbs",
+      "prerequisiteLessonId": "a2-perfekt-sein-movement"
+    },
+    {
+      "lessonId": "a2-dative-accusative-objects",
+      "prerequisiteLessonId": "a2-dative-personal-pronouns"
     }
   ],
   "milestones": [
@@ -1935,7 +2560,8 @@
         "a2-vocab-body-health-illness",
         "a2-vocab-clothing-shopping",
         "a2-vocab-housing-furniture",
-        "a2-vocab-travel-transportation"
+        "a2-vocab-travel-transportation",
+        "a2-accusative-prepositions"
       ]
     },
     {
@@ -1956,7 +2582,8 @@
         "a2-praeteritum-modal-verbs",
         "a2-praeteritum-sein-haben",
         "a2-speaking-reporting-past-weekend",
-        "a2-writing-informal-email-vacation"
+        "a2-writing-informal-email-vacation",
+        "a2-perfekt-separable-inseparable-verbs"
       ]
     },
     {
@@ -1976,7 +2603,8 @@
         "a2-dative-prepositions",
         "a2-listening-weather-traffic-announcements",
         "a2-reading-travel-itineraries",
-        "a2-reflexive-verbs-intro"
+        "a2-reflexive-verbs-intro",
+        "a2-dative-accusative-objects"
       ]
     },
     {
@@ -1994,7 +2622,8 @@
         "a2-indirect-questions-ob-w-fragen",
         "a2-reading-short-news-reports",
         "a2-temporal-prepositions-vor-nach-seit",
-        "a2-two-way-prepositions-location-direction"
+        "a2-two-way-prepositions-location-direction",
+        "a2-sprachbausteine-grammar-practice"
       ]
     }
   ]
