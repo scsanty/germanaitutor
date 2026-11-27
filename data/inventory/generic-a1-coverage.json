@@ -60,12 +60,15 @@
   "t-person-herkunft": [
     "a1-speaking-self-introduction"
   ],
-  "t-familie-freunde": [],
+  "t-familie-freunde": [
+    "a1-family-friends-introducing"
+  ],
   "t-tagesablauf-uhrzeit": [
     "a1-daily-routine-vocabulary"
   ],
   "t-lebensmittel-mahlzeiten": [
-    "a1-food-shopping-vocabulary"
+    "a1-food-shopping-vocabulary",
+    "a1-meals-and-ordering"
   ],
   "t-einkaufen-preise": [
     "a1-food-shopping-vocabulary",
@@ -74,7 +77,9 @@
   "t-wohnung-zimmer": [
     "a1-home-rooms-furniture"
   ],
-  "t-freizeit-hobbys": [],
+  "t-freizeit-hobbys": [
+    "a1-hobbies-likes-dislikes"
+  ],
   "t-beruf-arbeitsplatz": [
     "a1-speaking-self-introduction",
     "a1-jobs-and-workplace"
@@ -93,23 +98,31 @@
   ],
   "k-begruessen-vorstellen": [
     "a1-alphabet-greetings-numbers",
-    "a1-speaking-self-introduction"
+    "a1-speaking-self-introduction",
+    "a1-family-friends-introducing"
   ],
   "k-angaben-buchstabieren": [
     "a1-alphabet-greetings-numbers",
-    "a1-speaking-self-introduction"
+    "a1-speaking-self-introduction",
+    "a1-speaking-asking-to-repeat-spelling"
   ],
   "k-bitten-auffordern": [
     "a1-imperative-and-requests"
   ],
   "k-informationen-erfragen": [
-    "a1-reading-classified-ads-notices"
+    "a1-reading-classified-ads-notices",
+    "a1-speaking-asking-for-information"
   ],
-  "k-vorlieben": [],
+  "k-vorlieben": [
+    "a1-hobbies-likes-dislikes"
+  ],
   "k-bestellen-kaufen": [
-    "a1-food-shopping-vocabulary"
+    "a1-food-shopping-vocabulary",
+    "a1-meals-and-ordering"
   ],
-  "k-nachfragen": [],
+  "k-nachfragen": [
+    "a1-speaking-asking-to-repeat-spelling"
+  ],
   "k-verabreden": [
     "a1-writing-short-invitation",
     "a1-reading-short-messages"
@@ -144,6 +157,11 @@
     "a1-home-rooms-furniture",
     "a1-jobs-and-workplace",
     "a1-body-and-feelings",
-    "a1-town-places-transport"
+    "a1-town-places-transport",
+    "a1-family-friends-introducing",
+    "a1-hobbies-likes-dislikes",
+    "a1-meals-and-ordering",
+    "a1-speaking-asking-to-repeat-spelling",
+    "a1-speaking-asking-for-information"
   ]
 }
