@@ -84,18 +84,31 @@
     "a2-vocab-clothing-shopping",
     "a2-vocab-exchanging-clothes-welcher-dieser"
   ],
-  "t-feiern-einladungen": [],
-  "t-schule-ausbildung": [],
-  "t-arbeitsalltag": [],
-  "t-internet-handy": [],
-  "t-bank-post-amt": [],
-  "t-sport-fitness": [],
+  "t-feiern-einladungen": [
+    "a2-vocab-celebrations-congratulating"
+  ],
+  "t-schule-ausbildung": [
+    "a2-vocab-school-training-work"
+  ],
+  "t-arbeitsalltag": [
+    "a2-vocab-school-training-work"
+  ],
+  "t-internet-handy": [
+    "a2-vocab-internet-phone-messages"
+  ],
+  "t-bank-post-amt": [
+    "a2-vocab-bank-post-offices"
+  ],
+  "t-sport-fitness": [
+    "a2-vocab-sport-fitness"
+  ],
   "t-lebenslauf-biografie": [],
   "t-termine-kalender": [
     "a2-vocab-appointments-calendar"
   ],
   "t-stadt-land": [
-    "a2-reading-short-news-reports"
+    "a2-reading-short-news-reports",
+    "a2-vocab-city-country-directions"
   ],
   "k-vergangenes-erzaehlen": [
     "a2-speaking-reporting-past-weekend",
@@ -111,9 +124,13 @@
   ],
   "k-einladen-zusagen-absagen": [],
   "k-gemeinsam-planen": [],
-  "k-wegbeschreibung": [],
+  "k-wegbeschreibung": [
+    "a2-vocab-city-country-directions"
+  ],
   "k-sich-entschuldigen": [],
-  "k-gratulieren-danken": [],
+  "k-gratulieren-danken": [
+    "a2-vocab-celebrations-congratulating"
+  ],
   "k-beschreiben": [
     "a2-adjective-endings-indefinite-describing"
   ],
@@ -143,6 +160,12 @@
     "a2-vocab-flat-hunting-moving",
     "a2-vocab-appointments-calendar",
     "a2-vocab-exchanging-clothes-welcher-dieser",
-    "a2-vocab-doctors-appointment"
+    "a2-vocab-doctors-appointment",
+    "a2-vocab-celebrations-congratulating",
+    "a2-vocab-school-training-work",
+    "a2-vocab-internet-phone-messages",
+    "a2-vocab-bank-post-offices",
+    "a2-vocab-sport-fitness",
+    "a2-vocab-city-country-directions"
   ]
 }
