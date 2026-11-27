@@ -953,19 +953,19 @@
       "sourceLevel": "A2",
       "skill": "listening",
       "title": "Goethe Hören Teil 2: Matching Pictures, and Everyday Work",
-      "explanation": "Part 1, Hören Teil 2. You hear one conversation between two people, and you hear it only once. There are five tasks, for example five days of the week or five people, and nine pictures a to i.\nFor each task you choose the picture that fits. You can use each letter only once, so four pictures are left over. Here the pictures are shown as short labels a) to i).\nBefore you listen, look at all nine pictures and think of the German words for them. The tasks come in the order of the conversation.\nBe careful: the speakers also talk about things that did not happen or were cancelled (Die Besprechung ist ausgefallen; Das wollte sie zuerst, aber …). Those pictures are traps.\nPart 2, everyday work. At work you have Kollegen and a Chef or Chefin, a Besprechung (meeting), a Schulung (training course) and a Pause, often in the Kantine (canteen).\nYou beraten Kunden (advise customers), beantworten E-Mails and sometimes machen Überstunden (work overtime). Some people work im Homeoffice. When work ends, you have Feierabend.",
+      "explanation": "Part 1, Hören Teil 2. You hear one conversation between two people, and you hear it only once. There are five tasks, for example five days of the week or five people, and nine pictures a to i.\nFor each task you choose the picture that fits. You can use each letter only once, so four pictures are left over. Here the pictures are shown as short labels a) to i).\nBefore you listen, look at all nine pictures and think of the German words for them. The tasks come in the order of the conversation.\nBe careful: the speakers also talk about things that did not happen or were cancelled (Das Training ist leider ausgefallen; Eigentlich wollte er …, aber …). Those pictures are traps.\nPart 2, everyday work. At work you have Kollegen and a Chef or Chefin, a Besprechung (meeting), a Schulung (training course) and a Pause, often in the Kantine (canteen).\nYou beraten Kunden (advise customers), beantworten E-Mails and sometimes machen Überstunden (work overtime). Some people work im Homeoffice. When work ends, you have Feierabend.",
       "examples": [
         "Die Besprechung beginnt um zehn Uhr.",
         "Mittags essen wir zusammen in der Kantine.",
-        "Gestern habe ich zwei Stunden Überstunden gemacht.",
+        "Gestern habe ich zwei Überstunden gemacht.",
         "Um fünf habe ich Feierabend."
       ],
       "titleDe": "Goethe Hören Teil 2: Bilder zuordnen – Arbeitsalltag",
-      "explanationDe": "Teil 1, Hören Teil 2. Sie hören ein Gespräch zwischen zwei Personen, und Sie hören es nur einmal. Es gibt fünf Aufgaben, zum Beispiel fünf Wochentage oder fünf Personen, und neun Bilder von a bis i.\nZu jeder Aufgabe wählen Sie das passende Bild. Jeden Buchstaben können Sie nur einmal wählen, also bleiben vier Bilder übrig. Hier sehen Sie die Bilder als kurze Texte a) bis i).\nSehen Sie vor dem Hören alle neun Bilder an und denken Sie an die deutschen Wörter. Die Aufgaben kommen in der Reihenfolge des Gesprächs.\nVorsicht: Die Personen sprechen auch über Dinge, die nicht passiert sind oder ausgefallen sind (Die Besprechung ist ausgefallen; Das wollte sie zuerst, aber …). Diese Bilder sind Fallen.\nTeil 2, Arbeitsalltag. Bei der Arbeit hat man Kollegen und einen Chef oder eine Chefin, eine Besprechung, eine Schulung und eine Pause, oft in der Kantine.\nMan berät Kunden, beantwortet E-Mails und macht manchmal Überstunden. Manche Leute arbeiten im Homeoffice. Am Ende der Arbeit hat man Feierabend.",
+      "explanationDe": "Teil 1, Hören Teil 2. Sie hören ein Gespräch zwischen zwei Personen, und Sie hören es nur einmal. Es gibt fünf Aufgaben, zum Beispiel fünf Wochentage oder fünf Personen, und neun Bilder von a bis i.\nZu jeder Aufgabe wählen Sie das passende Bild. Jeden Buchstaben können Sie nur einmal wählen, also bleiben vier Bilder übrig. Hier sehen Sie die Bilder als kurze Texte a) bis i).\nSehen Sie vor dem Hören alle neun Bilder an und denken Sie an die deutschen Wörter. Die Aufgaben kommen in der Reihenfolge des Gesprächs.\nVorsicht: Die Personen sprechen auch über Dinge, die nicht passiert sind oder ausgefallen sind (Das Training ist leider ausgefallen; Eigentlich wollte er …, aber …). Diese Bilder sind Fallen.\nTeil 2, Arbeitsalltag. Bei der Arbeit hat man Kollegen und einen Chef oder eine Chefin, eine Besprechung, eine Schulung und eine Pause, oft in der Kantine.\nMan berät Kunden, beantwortet E-Mails und macht manchmal Überstunden. Manche Leute arbeiten im Homeoffice. Am Ende der Arbeit hat man Feierabend.",
       "examplesDe": [
         "Die Besprechung beginnt um zehn Uhr.",
         "Mittags essen wir zusammen in der Kantine.",
-        "Gestern habe ich zwei Stunden Überstunden gemacht.",
+        "Gestern habe ich zwei Überstunden gemacht.",
         "Um fünf habe ich Feierabend."
       ]
     }
@@ -3749,8 +3749,17 @@
           "en": "Read the conversation in the street. Choose the right word for each gap.",
           "de": "Lesen Sie das Gespräch auf der Straße. Welches Wort passt in die Lücke?"
         },
-        "text": "Frau Lang: Entschuldigung, wo ist hier die Post?\nHerr Weiß: Gehen Sie hier {{1}} bis zur Ampel. An der Ampel gehen Sie {{2}} links. Dann gehen Sie {{3}} den Park. Die Post ist gleich {{4}} die Ecke, {{5}} vom Supermarkt.\nFrau Lang: Vielen Dank!",
+        "text": "Frau Lang: Entschuldigung, {{1}} komme ich zur Post?\nHerr Weiß: Gehen Sie hier {{2}} bis zur Ampel. An der Ampel gehen Sie {{3}} links. Dann gehen Sie {{4}} den Park. Die Post ist gleich {{5}} die Ecke, {{6}} vom Supermarkt.\nFrau Lang: Vielen Dank!",
         "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "wo",
+              "was",
+              "wie"
+            ],
+            "correctIndex": 2
+          },
           {
             "mode": "select",
             "options": [
@@ -4048,7 +4057,7 @@
           "en": "Read the message to the lost property office. Choose the right word for each gap.",
           "de": "Lesen Sie die Nachricht an das Fundbüro. Welches Wort passt in die Lücke?"
         },
-        "text": "Guten Tag,\nich habe gestern im Bus Linie 5 meine Tasche verloren. Die Tasche ist {{1}} und ziemlich groß. Vorne an der Tasche hängt der {{2}} Schlüsselanhänger von meiner Tochter, ein Bär. In der Tasche ist auch die {{3}} Mütze von meinem Sohn. Bitte rufen Sie mich an, wenn Sie die Tasche finden. Sie ist mir sehr {{4}}.\nViele Grüße\nNadia Haddad",
+        "text": "Guten Tag,\nich habe gestern im Bus Linie 5 meine Tasche verloren. Die Tasche ist {{1}} und ziemlich groß. Vorne an der Tasche hängt der {{2}} Schlüsselanhänger von meiner Tochter, ein Bär. In der Tasche ist auch die {{3}} Mütze von meinem Sohn. Bitte rufen Sie mich an, wenn Sie die Tasche finden. Sie ist mir sehr {{4}}.\nSie können die Tasche auch gern zu mir bringen. Ich bin nicht groß, und meine Haare sind {{5}}. Ich wohne in der Gartenstraße 5. Die Straße ist {{6}} und liegt direkt am Park.\nViele Grüße\nNadia Haddad",
         "gaps": [
           {
             "mode": "select",
@@ -4085,6 +4094,24 @@
               "wichtigen"
             ],
             "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "lockige",
+              "lockig",
+              "lockigen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "ruhigen",
+              "ruhige",
+              "ruhig"
+            ],
+            "correctIndex": 2
           }
         ]
       }
@@ -4465,7 +4492,7 @@
         "options": [
           "mir",
           "mich",
-          "dich",
+          "ihr",
           "sich"
         ],
         "correctIndex": 1
@@ -4556,10 +4583,7 @@
       "type": "fill_blank",
       "content": {
         "textWithBlank": "Ich möchte diese Jacke ___ . Sie ist mir zu groß. Hier ist der Kassenbon. (to exchange)",
-        "correctAnswer": "umtauschen",
-        "acceptableVariants": [
-          "zurückgeben"
-        ]
+        "correctAnswer": "umtauschen"
       }
     },
     {
@@ -5079,7 +5103,7 @@
           "en": "Read the blog post. Choose the right word for each gap.",
           "de": "Lesen Sie den Blogtext. Welches Wort passt in die Lücke?"
         },
-        "text": "Stadt oder Land?\nSeit einem Jahr wohne ich auf dem {{1}}, in einem kleinen Dorf. Hier ist es ruhig, aber zur Arbeit brauche ich eine Stunde. Ich fahre zuerst mit dem Bus zum Bahnhof und {{2}} dann in den Zug um. Der Zug fährt immer von {{3}} 2 ab. Leider hat er oft {{4}}, dann komme ich zu spät. In der {{5}} war alles näher, aber die Wohnung war teuer und laut.",
+        "text": "Stadt oder Land?\nSeit einem Jahr wohne ich auf dem {{1}}, in einem kleinen Dorf. Hier ist es ruhig, aber zur Arbeit brauche ich eine Stunde. Ich fahre zuerst mit dem Bus zum Bahnhof und {{2}} dann in den Zug um. Meine Fahrkarte kaufe ich immer am {{3}}. Nach dem {{4}} fährt der Zug um sieben Uhr zwölf von {{5}} 2 ab. Um acht Uhr ist dann die {{6}} in der Stadt, so bin ich pünktlich im Büro. Leider hat der Zug oft {{7}}, dann komme ich zu spät. In der {{8}} war alles näher, aber die Wohnung war teuer und laut.",
         "gaps": [
           {
             "mode": "select",
@@ -5102,8 +5126,35 @@
           {
             "mode": "select",
             "options": [
+              "Fahrplan",
+              "Fahrkartenautomaten",
+              "Haltestelle"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Fahrplan",
+              "Verspätung",
+              "Ankunft"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
               "Haltestelle",
               "Gleis",
+              "Fahrkarte"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Abfahrt",
+              "Ankunft",
               "Fahrkarte"
             ],
             "correctIndex": 1
@@ -5197,7 +5248,7 @@
       "track": "goethe",
       "type": "multiple_choice",
       "content": {
-        "question": "Was macht man am Ende eines Formulars oft?",
+        "question": "Was machen Sie unten auf einem Papierformular mit Ihrem Namen?",
         "options": [
           "unterschreiben",
           "abheben",
@@ -5384,7 +5435,7 @@
           "en": "Read the email to a doctor's practice. Choose the right word for each gap.",
           "de": "Lesen Sie die E-Mail an eine Arztpraxis. Welches Wort passt in die Lücke?"
         },
-        "text": "Sehr geehrte Frau Dr. Roth,\nleider muss ich meinen {{1}} am Dienstag um 10 Uhr absagen. {{2}} Sie bitte, aber mein Sohn ist krank, und ich muss bei ihm bleiben. Könnten wir den Termin auf Donnerstag {{3}}? Am Donnerstag habe ich den ganzen Tag {{4}}. Es tut mir sehr {{5}}.\nMit freundlichen Grüßen\nKarin Wolf",
+        "text": "Sehr geehrte Frau Dr. Roth,\nleider muss ich meinen {{1}} am Dienstag um 10 Uhr absagen. {{2}} Sie bitte. Ich muss zu Hause bleiben, {{3}} mein Sohn ist krank. Könnten wir den Termin auf Donnerstag {{4}}? Am Donnerstag habe ich den ganzen Tag {{5}}. Es tut mir sehr {{6}}.\nMit freundlichen Grüßen\nKarin Wolf",
         "gaps": [
           {
             "mode": "select",
@@ -5403,6 +5454,15 @@
               "Gratulieren"
             ],
             "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "weil",
+              "dass",
+              "denn"
+            ],
+            "correctIndex": 2
           },
           {
             "mode": "select",
@@ -5844,6 +5904,38 @@
             "evidence": "Max fotografiert"
           }
         ]
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil2-picture-matching-work__ex6",
+      "lessonId": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? 'Ich arbeite von 8 bis 16 Uhr. Um 16 Uhr habe ich ___ und gehe nach Hause.'",
+        "options": [
+          "Pause",
+          "Feierabend",
+          "Besprechung",
+          "Schulung"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-goethe-hoeren-teil2-picture-matching-work__ex7",
+      "lessonId": "a2-goethe-hoeren-teil2-picture-matching-work",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Frau Meier und ich machen die gleiche Arbeit im gleichen Team. Was ist Frau Meier für mich?",
+        "options": [
+          "meine Kundin",
+          "meine Vermieterin",
+          "meine Kollegin",
+          "meine Ärztin"
+        ],
+        "correctIndex": 2
       }
     }
   ],
