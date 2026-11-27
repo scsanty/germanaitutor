@@ -1,24 +1,38 @@
 {
-  "g-praeteritum": [],
-  "g-plusquamperfekt": [],
+  "g-praeteritum": [
+    "b1-goethe-praeteritum-plusquamperfekt-stories"
+  ],
+  "g-plusquamperfekt": [
+    "b1-goethe-praeteritum-plusquamperfekt-stories"
+  ],
   "g-futur-1": [],
   "g-passiv": [],
   "g-konjunktiv-2": [
-    "b1-goethe-subjunctive-ii-advice-opinions"
+    "b1-goethe-subjunctive-ii-advice-opinions",
+    "b1-goethe-conditions-wenn-falls-konjunktiv-ii"
   ],
   "g-relativsaetze": [
-    "b1-goethe-relative-clauses-indefinite-pronouns"
+    "b1-goethe-relative-clauses-indefinite-pronouns",
+    "b1-goethe-relative-clauses-cases-prepositions"
   ],
   "g-kausal-konzessiv": [
-    "b1-goethe-causal-concessive-connectors"
+    "b1-goethe-causal-concessive-connectors",
+    "b1-goethe-sprachbausteine-connectors-in-texts"
   ],
   "g-final": [
-    "b1-goethe-subordinate-clauses-final-consecutive"
+    "b1-goethe-subordinate-clauses-final-consecutive",
+    "b1-goethe-infinitive-with-zu-um-zu"
   ],
-  "g-temporal": [],
-  "g-konditional": [],
+  "g-temporal": [
+    "b1-goethe-temporal-clauses-when-before-after"
+  ],
+  "g-konditional": [
+    "b1-goethe-conditions-wenn-falls-konjunktiv-ii"
+  ],
   "g-indirekte-fragen": [],
-  "g-infinitiv-zu": [],
+  "g-infinitiv-zu": [
+    "b1-goethe-infinitive-with-zu-um-zu"
+  ],
   "g-zweiteilige-konnektoren": [],
   "g-adjektivdeklination": [],
   "g-komparation": [],
@@ -112,6 +126,15 @@
   "e-sprechen-3": [
     "b1-goethe-speaking-teil3-feedback-and-questions"
   ],
-  "e-sprachbausteine-practice": [],
-  "_new": []
+  "e-sprachbausteine-practice": [
+    "b1-goethe-sprachbausteine-connectors-in-texts"
+  ],
+  "_new": [
+    "b1-goethe-sprachbausteine-connectors-in-texts",
+    "b1-goethe-praeteritum-plusquamperfekt-stories",
+    "b1-goethe-temporal-clauses-when-before-after",
+    "b1-goethe-conditions-wenn-falls-konjunktiv-ii",
+    "b1-goethe-relative-clauses-cases-prepositions",
+    "b1-goethe-infinitive-with-zu-um-zu"
+  ]
 }
