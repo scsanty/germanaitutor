@@ -562,3 +562,116 @@ None for generic A1. Concept links across tracks are added in the final task of 
 - The Sprachbausteine lesson (`a1-sprachbausteine-grammar-practice`) has two select-mode clozes and one bank-mode cloze over short connected texts; the bank is not in gap order.
 - Answer positions of the multiple-choice questions and select gaps in the new lessons are balanced across all four positions (position 0 holds under a third of the answers); the a/b/c answers in the exam passage and conversation are spread over all three options.
 - Placement: lessons sit at the lowest rank their prerequisites and difficulty allow. Rank 2 is crowded (19 lessons) because most theme lessons build on the rank 2 grammar (accusative, possessives, place prepositions).
+
+## generic A2
+
+The generic A2 seed now has 49 lessons in 4 milestones; 26 of them are new in this expansion. Every one of the 41 inventory items and all 7 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Everyday topics and reasons / Alltagsthemen und Gründe | 18 | 12 | Vocabulary for health and the doctor's, clothes and exchanging them, home, travel and holidays, celebrations, school and work, the internet, errands, sport and free time; compare and choose, give reasons with weil, denn and dass, and use accusative prepositions and indefinite pronouns. |
+| 2 | Talking about the past / Über die Vergangenheit sprechen | 12 | 5 | Tell others what happened using the Perfekt (including separable and inseparable verbs) and the Präteritum, make polite requests, reply to invitations and apologise in writing, and talk about yourself and plan together in the speaking exam. |
+| 3 | The dative case / Der Dativ | 11 | 5 | Use dative pronouns and prepositions, verbs with two objects, reflexive verbs, wenn clauses and adjective endings, describe people and places, give directions, and follow travel information, reports and the exam listening parts. |
+| 4 | Prepositions and complex sentences / Präpositionen und längere Sätze | 8 | 4 | Say where and when with two-way and time prepositions, talk about flat-hunting, moving and appointments, ask indirect questions, practise gap-fill texts, and read short news and the exam reading parts. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Perfekt with haben and sein (regular, irregular, separable and inseparable verbs) | grammar | `a2-perfekt-haben-regular`<br>`a2-perfekt-sein-movement`<br>**`a2-perfekt-separable-inseparable-verbs`** |
+| Präteritum of sein, haben and the modal verbs | grammar | `a2-praeteritum-sein-haben`<br>`a2-praeteritum-modal-verbs` |
+| Dative: articles, personal pronouns and verbs with the dative (helfen, gefallen, gehören) | grammar | `a2-dative-personal-pronouns`<br>`a2-dative-prepositions`<br>**`a2-dative-accusative-objects`** |
+| Verbs with a dative and an accusative object (geben, schenken) and their order | grammar | **`a2-dative-accusative-objects`** |
+| Prepositions with the dative (mit, nach, bei, von, zu, aus) | grammar | `a2-dative-prepositions` |
+| Prepositions with the accusative (für, ohne, durch, um, gegen) | grammar | **`a2-accusative-prepositions`** |
+| Two-way prepositions (wo? and wohin?; stellen/stehen, legen/liegen, hängen) | grammar | `a2-two-way-prepositions-location-direction`<br>**`a2-vocab-flat-hunting-moving`** |
+| Prepositions of time with the dative (vor, nach, seit, ab, in) | grammar | `a2-temporal-prepositions-vor-nach-seit`<br>**`a2-vocab-appointments-calendar`** |
+| Comparison basics (-er als, so … wie, am …sten) | grammar | `a2-comparative-and-superlative`<br>**`a2-comparison-so-wie-and-choosing`** |
+| Adjective endings basics (after definite and indefinite articles) | grammar | `a2-adjective-declension-definite-articles`<br>**`a2-adjective-endings-indefinite-describing`** |
+| Giving reasons with weil and denn | grammar | `a2-subordinate-clauses-weil-dass`<br>**`a2-denn-and-dass-clauses`** |
+| dass clauses | grammar | `a2-subordinate-clauses-weil-dass`<br>**`a2-denn-and-dass-clauses`** |
+| wenn clauses basics (conditions and repeated events) | grammar | **`a2-wenn-clauses-daily-routine`** |
+| Polite indirect questions (Können Sie mir sagen, wann/ob …?) | grammar | `a2-indirect-questions-ob-w-fragen` |
+| Reflexive verbs basics (sich waschen, sich freuen; accusative reflexive pronouns) | grammar | `a2-reflexive-verbs-intro`<br>**`a2-wenn-clauses-daily-routine`** |
+| Polite forms with Konjunktiv II (ich hätte gern, könnten Sie, würden Sie) | grammar | **`a2-konjunktiv-2-polite-requests`** |
+| Indefinite pronouns (man, jemand, niemand, etwas, nichts, alle) | grammar | **`a2-indefinite-pronouns`** |
+| Question and demonstrative articles (welcher, dieser, jeder) | grammar | **`a2-vocab-exchanging-clothes-welcher-dieser`** |
+| Holidays, excursions and nature | theme | `a2-listening-weather-traffic-announcements`<br>**`a2-vocab-holidays-excursions-nature`** |
+| Public transport: tickets, timetables and delays | theme | `a2-vocab-travel-transportation`<br>`a2-reading-travel-itineraries` |
+| Furnishing a flat, flat-hunting and moving house | theme | `a2-vocab-housing-furniture`<br>**`a2-vocab-flat-hunting-moving`** |
+| Common illnesses, symptoms and booking a doctor's appointment | theme | `a2-vocab-body-health-illness`<br>**`a2-vocab-doctors-appointment`** |
+| Clothes shopping: sizes, trying on and exchanging | theme | `a2-vocab-clothing-shopping`<br>**`a2-vocab-exchanging-clothes-welcher-dieser`** |
+| Celebrations, parties and invitations | theme | **`a2-vocab-celebrations-congratulating`** |
+| School, training and career paths | theme | **`a2-vocab-school-training-work`** |
+| Everyday work: tasks, schedules and colleagues | theme | **`a2-vocab-school-training-work`** |
+| Internet, mobile phones and messages | theme | **`a2-vocab-internet-phone-messages`** |
+| Running errands: at the bank, post office and local offices | theme | **`a2-vocab-bank-post-offices`** |
+| Sport and keeping fit | theme | **`a2-vocab-sport-fitness`** |
+| Life stories and biographies | theme | **`a2-speaking-exam-part-1-life-story`** |
+| Appointments and the calendar | theme | **`a2-vocab-appointments-calendar`** |
+| City life and country life | theme | `a2-reading-short-news-reports`<br>**`a2-vocab-city-country-directions`** |
+| Telling what you did (weekend, holiday, past events) | communication | `a2-speaking-reporting-past-weekend`<br>`a2-writing-informal-email-vacation`<br>`a2-listening-conversations-past-events` |
+| Giving reasons and explanations | communication | `a2-subordinate-clauses-weil-dass` |
+| Comparing and choosing between options | communication | `a2-comparative-and-superlative`<br>**`a2-comparison-so-wie-and-choosing`** |
+| Inviting, and accepting or declining with a reason | communication | **`a2-writing-invitations-declining-apologising`** |
+| Planning an activity together (time, place, tasks) | communication | **`a2-speaking-exam-part-2-planning`** |
+| Asking for and giving directions | communication | **`a2-vocab-city-country-directions`** |
+| Apologising and making excuses | communication | **`a2-writing-invitations-declining-apologising`** |
+| Congratulating, wishing well and thanking | communication | **`a2-vocab-celebrations-congratulating`** |
+| Describing people, things and places | communication | **`a2-adjective-endings-indefinite-describing`** |
+| Reading Part 1 | exam | **`a2-reading-exam-parts-1-2`**<br>`a2-reading-short-news-reports` |
+| Reading Part 2 | exam | **`a2-reading-exam-parts-1-2`**<br>`a2-reading-travel-itineraries` |
+| Listening Part 1 | exam | **`a2-listening-exam-parts-1-2`**<br>`a2-listening-weather-traffic-announcements` |
+| Listening Part 2 | exam | **`a2-listening-exam-parts-1-2`**<br>`a2-listening-conversations-past-events` |
+| Writing | exam | `a2-writing-informal-email-vacation` |
+| Speaking Part 1 | exam | **`a2-speaking-exam-part-1-life-story`**<br>`a2-speaking-reporting-past-weekend` |
+| Speaking Part 2 | exam | **`a2-speaking-exam-part-2-planning`** |
+| Sprachbausteine-style gap-fill practice | exam | **`a2-sprachbausteine-grammar-practice`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `a2-sprachbausteine-grammar-practice` | Gap-Fill Texts: A2 Grammar in Context (Sprachbausteine Practice) / Lückentexte: A2-Grammatik im Text (Sprachbausteine-Übung) | 4. Prepositions and complex sentences | grammar | 5 | In a gap-fill text (Sprachbausteine) a few words are missing from a short connected text, such as an email, a message or a conversation. |
+| `a2-perfekt-separable-inseparable-verbs` | Perfekt of Separable and Inseparable Verbs / Perfekt von trennbaren und untrennbaren Verben | 2. Talking about the past | grammar | 8 | Separable verbs (aufmachen, anfangen, einsteigen) put ge- between the prefix and the verb: aufgemacht, angefangen, eingestiegen. |
+| `a2-dative-accusative-objects` | Verbs with Two Objects, and gefallen with the Dative / Verben mit zwei Objekten und gefallen mit Dativ | 3. The dative case | grammar | 8 | Some verbs take two objects: a person in the dative (Wem?) and a thing in the accusative (Wen? |
+| `a2-accusative-prepositions` | Prepositions with the Accusative: für, ohne, durch, um, gegen / Präpositionen mit Akkusativ: für, ohne, durch, um, gegen | 1. Everyday topics and reasons | grammar | 8 | Five common prepositions are always followed by the accusative: für (for), ohne (without), durch (through), um (around, and at with clock times) and gegen (against, and around with approximate times). |
+| `a2-denn-and-dass-clauses` | Giving Reasons with denn, and Reporting with dass / Gründe mit denn, Aussagen mit dass | 1. Everyday topics and reasons | grammar | 8 | Denn means because, like weil, but it joins two main clauses, so the word order does not change: Ich bleibe zu Hause, denn ich bin krank. |
+| `a2-wenn-clauses-daily-routine` | wenn Clauses and the Daily Routine (sich waschen) / wenn-Sätze und der Tagesablauf (sich waschen) | 3. The dative case | grammar | 8 | Wenn starts a subordinate clause, so its verb goes to the end: …, wenn ich Zeit habe. |
+| `a2-konjunktiv-2-polite-requests` | Polite Requests with Konjunktiv II: hätte, könnte, würde / Höfliche Bitten mit Konjunktiv II: hätte, könnte, würde | 2. Talking about the past | grammar | 8 | German uses Konjunktiv II forms to sound polite, for example when you order, ask for help or say what you would like. |
+| `a2-indefinite-pronouns` | Indefinite Pronouns: man, jemand, niemand, etwas, nichts, alle / Indefinitpronomen: man, jemand, niemand, etwas, nichts, alle | 1. Everyday topics and reasons | grammar | 8 | Indefinite pronouns talk about people or things without naming them. |
+| `a2-adjective-endings-indefinite-describing` | Adjective Endings after ein and kein, and Describing People, Things and Places / Adjektivendungen nach ein und kein – Personen, Dinge und Orte beschreiben | 3. The dative case | grammar | 8 | After ein, kein and the possessives (mein, dein, Ihr …), the adjective shows the gender wherever the article has no ending: ein alter Tisch (masculine -er), ein kleines Bild (neuter -es). |
+| `a2-comparison-so-wie-and-choosing` | Comparing with so … wie, and Choosing between Options / Vergleichen mit so … wie und sich entscheiden | 1. Everyday topics and reasons | grammar | 8 | To say that two things are equal, use so + the basic adjective + wie: Mein Bruder ist so groß wie ich. |
+| `a2-vocab-flat-hunting-moving` | Flat-Hunting, Moving House and Hanging Things Up / Wohnungssuche, Umzug und etwas aufhängen | 4. Prepositions and complex sentences | vocabulary | 8 | When you look for a flat, you read a Wohnungsanzeige (flat advert) and arrange a Besichtigung (viewing) with the Vermieter or Vermieterin (landlord). |
+| `a2-vocab-appointments-calendar` | Appointments, the Calendar and the Preposition in for Time / Termine, Kalender und die Präposition in für die Zeit | 4. Prepositions and complex sentences | vocabulary | 8 | A Termin is an appointment or a fixed date; you write it in your Kalender (or Terminkalender). |
+| `a2-vocab-exchanging-clothes-welcher-dieser` | Exchanging Clothes, and the Articles welcher, dieser and jeder / Kleidung umtauschen und die Artikel welcher, dieser und jeder | 1. Everyday topics and reasons | vocabulary | 8 | If something does not fit or is broken, you can umtauschen (exchange) it or zurückgeben (return) it and get your money back (das Geld zurückbekommen). |
+| `a2-vocab-doctors-appointment` | Booking a Doctor's Appointment and Visiting the Practice / Einen Arzttermin vereinbaren und in der Praxis | 1. Everyday topics and reasons | vocabulary | 8 | In Germany you usually phone the Arztpraxis (doctor's practice) or book online to get a Termin; the Hausarzt or Hausärztin is your family doctor. |
+| `a2-vocab-celebrations-congratulating` | Celebrations and Invitations; Congratulating and Thanking / Feste und Einladungen – gratulieren und sich bedanken | 1. Everyday topics and reasons | vocabulary | 8 | People feiern (celebrate) a Geburtstag, a Hochzeit (wedding), Weihnachten, Silvester (New Year's Eve) or a Jubiläum (anniversary), often with a Party or a Fest. |
+| `a2-vocab-school-training-work` | School, Vocational Training and Everyday Work / Schule, Ausbildung und Arbeitsalltag | 1. Everyday topics and reasons | vocabulary | 8 | German children start at the Grundschule and then go to another school, for example the Gymnasium, which ends with the Abitur; every school ends with a Schulabschluss (school-leaving qualification). |
+| `a2-vocab-internet-phone-messages` | The Internet, Mobile Phones and Messages / Internet, Handy und Nachrichten | 1. Everyday topics and reasons | vocabulary | 8 | The Handy (mobile phone) needs a charged Akku (battery): you aufladen it when der Akku ist leer. |
+| `a2-vocab-bank-post-offices` | Errands at the Bank, the Post Office and Local Offices / Erledigungen bei Bank, Post und Amt | 1. Everyday topics and reasons | vocabulary | 8 | At the bank you ein Konto eröffnen (open an account) and get a Bankkarte with a secret PIN. |
+| `a2-vocab-sport-fitness` | Sport and Keeping Fit / Sport und Fitness | 1. Everyday topics and reasons | vocabulary | 8 | To say that you do sport in general, use Sport machen or Sport treiben: Mein Vater treibt jeden Tag Sport. |
+| `a2-vocab-city-country-directions` | City Life and Country Life; Asking for and Giving Directions / Leben in der Stadt und auf dem Land – nach dem Weg fragen | 3. The dative case | vocabulary | 8 | In der Stadt there is a lot of Verkehr (traffic), many Geschäfte, Kinos and Restaurants, and good public transport, but it is often laut (noisy) and the Mieten (rents) are high. |
+| `a2-vocab-holidays-excursions-nature` | Holidays, Day Trips and Nature / Urlaub, Ausflüge und Natur | 1. Everyday topics and reasons | vocabulary | 8 | To talk about holidays, say Urlaub machen, in den Urlaub fahren or verreisen; before you go you buchen (book) the trip and packen your Koffer (suitcase). |
+| `a2-writing-invitations-declining-apologising` | Writing: Inviting, Accepting, Declining and Apologising / Schreiben: einladen, zusagen, absagen und sich entschuldigen | 2. Talking about the past | writing | 7 | To invite someone, say Ich lade dich (Sie) zu … ein, Hast du Lust, am Samstag …? |
+| `a2-reading-exam-parts-1-2` | Exam Reading Parts 1 and 2: Headings and Multiple Choice / Prüfung Lesen Teil 1 und 2: Überschriften und Mehrfachauswahl | 4. Prepositions and complex sentences | reading | 5 | Reading Part 1 (about 12 minutes): you read six short texts of about 60 to 80 words each, such as notices, emails, ads and short news, and eight headings. |
+| `a2-listening-exam-parts-1-2` | Exam Listening Parts 1 and 2: True or False, and One Conversation / Prüfung Hören Teil 1 und 2: Richtig oder falsch und ein Gespräch | 3. The dative case | listening | 4 | Listening Part 1 (about 10 minutes): you hear five short texts, such as phone messages, announcements at the station or in a shop, and radio news, and you hear each text twice. |
+| `a2-speaking-exam-part-1-life-story` | Exam Speaking Part 1: Introducing Yourself and Your Life Story / Prüfung Sprechen Teil 1: Sich vorstellen und vom eigenen Leben erzählen | 2. Talking about the past | speaking | 7 | Speaking Part 1 (about 4 minutes): you introduce yourself and then answer the examiner's questions about your life, for example your family, your work or school, your languages and your free time. |
+| `a2-speaking-exam-part-2-planning` | Exam Speaking Part 2: Planning Something Together / Prüfung Sprechen Teil 2: Gemeinsam etwas planen | 2. Talking about the past | speaking | 7 | Speaking Part 2 (about 5 minutes): you and a partner plan something together, for example a party, an outing or a visit. |
+
+### 3. Concept links added
+
+None for generic A2. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- Existing lessons were credited only where their explanation teaches the item (and every part its label names) and at least 2 exercises practise it. Items whose label names a part the old lesson does not teach have a new lesson alongside the existing one: the Perfekt (separable and inseparable verbs), the dative (gefallen), two-way prepositions (hängen), time prepositions (temporal in), comparison (so … wie), adjective endings (after ein and kein), weil and denn (denn), dass clauses (only 1 practice before), reflexive verbs (sich waschen), furnishing a flat (flat-hunting and moving), illnesses (booking an appointment), clothes shopping (exchanging) and comparing (choosing).
+- Partial listings: `a2-listening-weather-traffic-announcements` is listed under holidays and excursions (weather and traffic for trips) and beside the new exam listening lesson under Listening Part 1; `a2-reading-short-news-reports` is listed under city and country life (local city news) and beside the new exam reading lesson under Reading Part 1. `a2-reading-travel-itineraries` (Reading Part 2), `a2-listening-conversations-past-events` (Listening Part 2) and `a2-speaking-reporting-past-weekend` (Speaking Part 1) are also listed beside the new exam lessons. None of these five teaches its Teil format, so the new exam lessons carry the exam credit; each of the five is fully credited elsewhere except the first two.
+- Exam lessons teach the formats in `data/exam-formats/generic-a2.json`: Reading Part 1 (six texts of about 60 words, eight headings, two left over) and Part 2 (one text of about 250 words, five a/b/c tasks) in one lesson, each with its own explanation paragraph and task; Listening Part 1 (five short texts, right or wrong; 3 right, 2 wrong) and Part 2 (one conversation, six a/b/c tasks, two answers per option) in one lesson with one `audio_questions` each; Speaking Part 1 (introducing yourself, answering questions) paired with life stories, and Speaking Part 2 (suggest, react, agree) paired with planning time, place and tasks. Writing was already covered by `a2-writing-informal-email-vacation`. The texts are new and do not reuse Teil-set or reserved-exam material.
+- Pairs: many new lessons cover two inventory items, each with its own explanation section and at least 2 practices of its own (denn + dass, wenn + sich waschen, adjective endings + describing, so … wie + choosing, flat-hunting + hängen, calendar + temporal in, exchanging clothes + welcher/dieser/jeder, celebrations + congratulating, school + everyday work, city and country + directions, invitations + apologising, and the two speaking exam lessons). `a2-dative-accusative-objects` also teaches gefallen and is listed under the dative.
+- Skill task exercises (the letter, the matching and passage tasks, both `audio_questions` and both spoken responses) were written through the merge script. Each writing and speaking lesson keeps auto-graded or free_text exercises for review and test-out. The letter asks for 40–60 words in a semi-formal register.
+- The Sprachbausteine lesson (`a2-sprachbausteine-grammar-practice`) has two select-mode clozes and one bank-mode cloze over short connected texts; the bank is not in gap order.
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are balanced across all four positions (position 0 holds about a quarter of the answers); the a/b/c answers in the exam passage and conversation are spread over all three options.
+- Placement: lessons sit at the lowest rank their prerequisites and difficulty allow. Rank 1 is the largest (18 lessons) because most theme lessons need no grammar from this level.
