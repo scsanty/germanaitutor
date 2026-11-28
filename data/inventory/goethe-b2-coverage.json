@@ -18,17 +18,24 @@
     "b2-goethe-konjunktiv-2-vergangenheit-als-ob"
   ],
   "g-partizipialattribute": [
-    "b2-goethe-partizipialkonstruktionen-verdichtung"
+    "b2-goethe-partizipialkonstruktionen-verdichtung",
+    "b2-goethe-partizipialattribute-nominalisierung"
   ],
-  "g-nominalisierung": [],
+  "g-nominalisierung": [
+    "b2-goethe-partizipialattribute-nominalisierung"
+  ],
   "g-konnektoren-modal-konsekutiv": [
     "b2-goethe-konnektoren-indem-sodass-ohne-statt"
   ],
   "g-konnektoren-adversativ-konzessiv": [
     "b2-goethe-sprachbausteine-gegensatz-konnektoren"
   ],
-  "g-modalpartikeln": [],
-  "g-n-deklination-wiederholung": [],
+  "g-modalpartikeln": [
+    "b2-goethe-modalpartikeln-doch-ja-mal-eben-halt"
+  ],
+  "g-n-deklination-wiederholung": [
+    "b2-goethe-n-deklination-relativsaetze-dessen-deren-wer"
+  ],
   "g-modalverben-subjektiv": [
     "b2-goethe-subjektive-bedeutung-modalverben",
     "b2-goethe-vermutungen-modalverben-futur"
@@ -36,15 +43,25 @@
   "g-futur-vermutung": [
     "b2-goethe-vermutungen-modalverben-futur"
   ],
-  "g-relativsaetze-erweitert": [],
-  "g-praepositionen-genitiv-erweitert": [],
-  "g-nomen-verb-verbindungen-formell": [
-    "b2-goethe-feste-nomen-verb-gefuege"
+  "g-relativsaetze-erweitert": [
+    "b2-goethe-n-deklination-relativsaetze-dessen-deren-wer"
   ],
-  "g-nomen-adjektive-praepositionen": [],
-  "g-infinitiv-vergangenheit-passiv": [],
+  "g-praepositionen-genitiv-erweitert": [
+    "b2-goethe-genitivpraepositionen-nomen-verb-verbindungen"
+  ],
+  "g-nomen-verb-verbindungen-formell": [
+    "b2-goethe-feste-nomen-verb-gefuege",
+    "b2-goethe-genitivpraepositionen-nomen-verb-verbindungen"
+  ],
+  "g-nomen-adjektive-praepositionen": [
+    "b2-goethe-textverweise-feste-praepositionen"
+  ],
+  "g-infinitiv-vergangenheit-passiv": [
+    "b2-goethe-infinitiv-vergangenheit-passiv"
+  ],
   "g-textverweise": [
-    "b2-goethe-textkohaesion-satzverflechtung"
+    "b2-goethe-textkohaesion-satzverflechtung",
+    "b2-goethe-textverweise-feste-praepositionen"
   ],
   "t-karriere-arbeitswelt": [],
   "t-kommunikation-beruf": [],
@@ -131,6 +148,12 @@
     "b2-goethe-passiversatzformen-man-lassen-zu-bar",
     "b2-goethe-konjunktiv-2-vergangenheit-als-ob",
     "b2-goethe-vermutungen-modalverben-futur",
-    "b2-goethe-konnektoren-indem-sodass-ohne-statt"
+    "b2-goethe-konnektoren-indem-sodass-ohne-statt",
+    "b2-goethe-partizipialattribute-nominalisierung",
+    "b2-goethe-genitivpraepositionen-nomen-verb-verbindungen",
+    "b2-goethe-textverweise-feste-praepositionen",
+    "b2-goethe-modalpartikeln-doch-ja-mal-eben-halt",
+    "b2-goethe-n-deklination-relativsaetze-dessen-deren-wer",
+    "b2-goethe-infinitiv-vergangenheit-passiv"
   ]
 }
