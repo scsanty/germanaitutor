@@ -33,11 +33,15 @@
   "g-konditional": [
     "b1-goethe-conditions-wenn-falls-konjunktiv-ii"
   ],
-  "g-indirekte-fragen": [],
+  "g-indirekte-fragen": [
+    "b1-goethe-indirect-questions-phone-calls"
+  ],
   "g-infinitiv-zu": [
     "b1-goethe-infinitive-with-zu-um-zu"
   ],
-  "g-zweiteilige-konnektoren": [],
+  "g-zweiteilige-konnektoren": [
+    "b1-goethe-two-part-connectors"
+  ],
   "g-adjektivdeklination": [
     "b1-goethe-adjective-endings-comparison"
   ],
@@ -59,16 +63,22 @@
   "g-lassen-brauchen": [
     "b1-goethe-lassen-and-brauchen-zu"
   ],
-  "g-nomen-verb": [],
+  "g-nomen-verb": [
+    "b1-goethe-noun-verb-combinations"
+  ],
   "g-partizip-adjektiv": [
     "b1-goethe-participles-as-adjectives"
   ],
-  "g-wortstellung": [],
+  "g-wortstellung": [
+    "b1-goethe-word-order-middle-field-bracket"
+  ],
   "t-arbeit": [],
   "t-wohnen": [],
   "t-gesundheit": [],
   "t-reisen": [],
-  "t-einkaufen": [],
+  "t-einkaufen": [
+    "b1-goethe-vocab-shopping-and-complaints"
+  ],
   "t-essen": [],
   "t-geld": [],
   "t-behoerden": [],
@@ -82,7 +92,8 @@
   "t-technik": [],
   "t-freizeit": [],
   "t-familie": [
-    "b1-goethe-vocab-social-trends-relationships"
+    "b1-goethe-vocab-social-trends-relationships",
+    "b1-goethe-vocab-family-and-feelings"
   ],
   "t-feste": [],
   "k-meinung": [
@@ -90,7 +101,9 @@
   ],
   "k-zustimmen-widersprechen": [],
   "k-vorschlaege": [],
-  "k-beschwerde": [],
+  "k-beschwerde": [
+    "b1-goethe-vocab-shopping-and-complaints"
+  ],
   "k-rat": [],
   "k-erfahrungen": [
     "b1-goethe-writing-aufgabe1-personal-email"
@@ -98,8 +111,12 @@
   "k-plaene": [
     "b1-goethe-futur-i-plans-intentions"
   ],
-  "k-gefuehle": [],
-  "k-telefonieren": [],
+  "k-gefuehle": [
+    "b1-goethe-vocab-family-and-feelings"
+  ],
+  "k-telefonieren": [
+    "b1-goethe-indirect-questions-phone-calls"
+  ],
   "k-termine": [],
   "e-lesen-1": [
     "b1-goethe-reading-teil1-blog-narrative"
@@ -161,6 +178,12 @@
     "b1-goethe-genitive-prepositions-n-declension",
     "b1-goethe-reflexive-and-prepositional-verbs",
     "b1-goethe-futur-i-plans-intentions",
-    "b1-goethe-lassen-and-brauchen-zu"
+    "b1-goethe-lassen-and-brauchen-zu",
+    "b1-goethe-indirect-questions-phone-calls",
+    "b1-goethe-two-part-connectors",
+    "b1-goethe-noun-verb-combinations",
+    "b1-goethe-word-order-middle-field-bracket",
+    "b1-goethe-vocab-family-and-feelings",
+    "b1-goethe-vocab-shopping-and-complaints"
   ]
 }
