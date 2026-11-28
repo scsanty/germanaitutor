@@ -110,20 +110,35 @@
   "k-wissenschaftlich-praesentieren": [
     "c1-goethe-sprechen-teil1-monologischer-vortrag"
   ],
-  "k-nachfragen-feedback": [],
-  "k-quellen-wiedergeben": [],
-  "k-grafiken-beschreiben": [],
-  "k-diskussion-moderieren": [],
-  "k-relativieren-einschraenken": [],
+  "k-nachfragen-feedback": [
+    "c1-goethe-sprechen-teil1-nachfragen-und-feedback"
+  ],
+  "k-quellen-wiedergeben": [
+    "c1-goethe-schreiben-quellen-und-grafiken-auswerten"
+  ],
+  "k-grafiken-beschreiben": [
+    "c1-goethe-schreiben-quellen-und-grafiken-auswerten"
+  ],
+  "k-diskussion-moderieren": [
+    "c1-goethe-sprechen-moderieren-und-ueberzeugen"
+  ],
+  "k-relativieren-einschraenken": [
+    "c1-goethe-sprechen-relativieren-und-schlussfolgern"
+  ],
   "k-text-umformulieren-register": [
     "c1-goethe-schreiben-teil2-textumformung-register"
   ],
-  "k-schlussfolgern-empfehlen": [],
+  "k-schlussfolgern-empfehlen": [
+    "c1-goethe-sprechen-relativieren-und-schlussfolgern"
+  ],
   "k-ueberzeugen-rhetorik": [
     "c1-goethe-metaphorische-ausdrucksweise",
-    "c1-goethe-idiomatische-wendungen-und-redewendungen"
+    "c1-goethe-idiomatische-wendungen-und-redewendungen",
+    "c1-goethe-sprechen-moderieren-und-ueberzeugen"
   ],
-  "e-lesen-1": [],
+  "e-lesen-1": [
+    "c1-goethe-lesen-teil1-wortluecken-im-artikel"
+  ],
   "e-lesen-2": [
     "c1-goethe-lesen-teil3-sachtext-detail",
     "c1-goethe-lesen-teil1-kommentar-und-essay"
@@ -132,7 +147,8 @@
     "c1-goethe-lesen-teil2-textrekonstruktion"
   ],
   "e-lesen-4": [
-    "c1-goethe-lesen-teil4-kurzinformationen-abgleich"
+    "c1-goethe-lesen-teil4-kurzinformationen-abgleich",
+    "c1-goethe-lesen-teil4-wer-aeussert-das"
   ],
   "e-hoeren-1": [],
   "e-hoeren-2": [],
@@ -149,7 +165,8 @@
     "c1-goethe-schreiben-teil2-textumformung-register"
   ],
   "e-sprechen-1": [
-    "c1-goethe-sprechen-teil1-monologischer-vortrag"
+    "c1-goethe-sprechen-teil1-monologischer-vortrag",
+    "c1-goethe-sprechen-teil1-nachfragen-und-feedback"
   ],
   "e-sprechen-2": [
     "c1-goethe-sprechen-teil2-partnerdiskussion-konsens"
@@ -175,6 +192,12 @@
     "c1-goethe-vocab-psychologie-und-gesundheitswesen",
     "c1-goethe-vocab-technikethik-und-medienwandel",
     "c1-goethe-vocab-recht-und-demokratie",
-    "c1-goethe-vocab-erinnerungskultur-und-philosophie"
+    "c1-goethe-vocab-erinnerungskultur-und-philosophie",
+    "c1-goethe-sprechen-teil1-nachfragen-und-feedback",
+    "c1-goethe-sprechen-moderieren-und-ueberzeugen",
+    "c1-goethe-sprechen-relativieren-und-schlussfolgern",
+    "c1-goethe-schreiben-quellen-und-grafiken-auswerten",
+    "c1-goethe-lesen-teil1-wortluecken-im-artikel",
+    "c1-goethe-lesen-teil4-wer-aeussert-das"
   ]
 }
