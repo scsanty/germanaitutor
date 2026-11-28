@@ -87,9 +87,15 @@
   "t-einkaufen": [
     "b1-goethe-vocab-shopping-and-complaints"
   ],
-  "t-essen": [],
-  "t-geld": [],
-  "t-behoerden": [],
+  "t-essen": [
+    "b1-goethe-vocab-food-restaurants-festivals"
+  ],
+  "t-geld": [
+    "b1-goethe-vocab-money-banking-technology"
+  ],
+  "t-behoerden": [
+    "b1-goethe-vocab-offices-and-forms"
+  ],
   "t-medien": [
     "b1-goethe-vocab-media-agreeing-disagreeing"
   ],
@@ -99,7 +105,9 @@
   "t-umwelt": [
     "b1-goethe-vocab-consumerism-environment"
   ],
-  "t-technik": [],
+  "t-technik": [
+    "b1-goethe-vocab-money-banking-technology"
+  ],
   "t-freizeit": [
     "b1-goethe-vocab-leisure-and-suggestions"
   ],
@@ -107,7 +115,9 @@
     "b1-goethe-vocab-social-trends-relationships",
     "b1-goethe-vocab-family-and-feelings"
   ],
-  "t-feste": [],
+  "t-feste": [
+    "b1-goethe-vocab-food-restaurants-festivals"
+  ],
   "k-meinung": [
     "b1-goethe-writing-aufgabe2-forum-opinion"
   ],
@@ -181,7 +191,8 @@
     "b1-goethe-speaking-teil2-monologic-presentation"
   ],
   "e-sprechen-3": [
-    "b1-goethe-speaking-teil3-feedback-and-questions"
+    "b1-goethe-speaking-teil3-feedback-and-questions",
+    "b1-goethe-speaking-teil3-react-and-answer"
   ],
   "e-sprachbausteine-practice": [
     "b1-goethe-sprachbausteine-connectors-in-texts"
@@ -210,6 +221,10 @@
     "b1-goethe-vocab-leisure-and-suggestions",
     "b1-goethe-vocab-media-agreeing-disagreeing",
     "b1-goethe-vocab-housing-renting",
-    "b1-goethe-vocab-travel-transport"
+    "b1-goethe-vocab-travel-transport",
+    "b1-goethe-vocab-food-restaurants-festivals",
+    "b1-goethe-vocab-money-banking-technology",
+    "b1-goethe-vocab-offices-and-forms",
+    "b1-goethe-speaking-teil3-react-and-answer"
   ]
 }

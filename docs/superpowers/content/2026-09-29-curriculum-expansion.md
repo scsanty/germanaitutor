@@ -961,3 +961,168 @@ None for goethe A2. Concept links across tracks are added in the final task of t
   - The Konjunktiv II lesson goes in rank 2 for difficulty.
   - Flat and moving, accusative prepositions + directions and Hören Teil 2 build on rank 2 lessons.
   - denn/dass, wenn and the Sprachbausteine lesson build on the rank 3 weil/dass lesson.
+
+## goethe B1
+
+The goethe B1 seed now has 51 lessons in 4 milestones; 28 of them are new in this expansion. Every one of the 48 inventory items and all 15 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Reasons, purposes and personal stories / Gründe, Ziele und persönliche Geschichten | 15 | 8 | Connect ideas with weil, da, obwohl, trotzdem and deshalb (also in short gap texts), with purpose clauses and zu-infinitives, tell stories in the Präteritum and Plusquamperfekt, describe plans with Futur I, and use vocabulary for family and feelings, leisure and suggestions, travel, food and festivals; handle blogs, a personal email, announcements and casual conversation. |
+| 2 | Education, work and consumption / Bildung, Arbeit und Konsum | 18 | 12 | Temporal and relative clauses, the passive, adjective endings and comparison, reflexive and prepositional verbs, lassen and brauchen … zu, indirect questions on the phone and word order, with vocabulary for education, work and appointments, shopping and complaints, housing, money and technology; press articles, classified ads, a guided tour and a short presentation. |
+| 3 | Opinions and advice / Meinungen und Ratschläge | 13 | 7 | Give advice and opinions with Konjunktiv II, real and unreal conditions, relative clauses, two-part connectors, the genitive and noun-verb combinations, with vocabulary for health and advice, media and agreeing or disagreeing, and offices and forms; forum comments, a radio discussion and joint planning. |
+| 4 | Formal texts and feedback / Formelle Texte und Feedback | 5 | 1 | Participles used as adjectives, rules and regulations, a formal message, and Sprechen Teil 3: giving feedback and a question on your partner's presentation, and reacting and answering questions on your own. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Präteritum (regular, irregular, modal verbs) | grammar | **`b1-goethe-praeteritum-plusquamperfekt-stories`** |
+| Plusquamperfekt | grammar | **`b1-goethe-praeteritum-plusquamperfekt-stories`** |
+| Futur I | grammar | **`b1-goethe-futur-i-plans-intentions`** |
+| Passive (present, preterite, perfect, with modal verbs) | grammar | **`b1-goethe-passive-processes-and-rules`** |
+| Konjunktiv II (würde, hätte, wäre, modal verbs: wishes, advice, unreal conditions) | grammar | `b1-goethe-subjunctive-ii-advice-opinions`<br>**`b1-goethe-conditions-wenn-falls-konjunktiv-ii`** |
+| Relative clauses (nom., acc., dat., with prepositions; wo, was) | grammar | `b1-goethe-relative-clauses-indefinite-pronouns`<br>**`b1-goethe-relative-clauses-cases-prepositions`** |
+| weil, da, obwohl, trotzdem, deshalb | grammar | `b1-goethe-causal-concessive-connectors`<br>**`b1-goethe-sprachbausteine-connectors-in-texts`** |
+| damit, um … zu | grammar | `b1-goethe-subordinate-clauses-final-consecutive`<br>**`b1-goethe-infinitive-with-zu-um-zu`** |
+| als, wenn, während, bevor, nachdem, seit, bis, sobald | grammar | **`b1-goethe-temporal-clauses-when-before-after`** |
+| wenn, falls | grammar | **`b1-goethe-conditions-wenn-falls-konjunktiv-ii`** |
+| Indirect questions (ob, W-words) | grammar | **`b1-goethe-indirect-questions-phone-calls`** |
+| Infinitive with zu | grammar | **`b1-goethe-infinitive-with-zu-um-zu`** |
+| sowohl … als auch, weder … noch, entweder … oder, nicht nur … sondern auch, je … desto | grammar | **`b1-goethe-two-part-connectors`** |
+| Adjective endings (all three types) | grammar | **`b1-goethe-adjective-endings-comparison`** |
+| Comparative and superlative | grammar | **`b1-goethe-adjective-endings-comparison`** |
+| Genitive, and wegen, trotz, während, statt | grammar | **`b1-goethe-genitive-prepositions-n-declension`** |
+| n-declension | grammar | **`b1-goethe-genitive-prepositions-n-declension`** |
+| Reflexive verbs (acc./dat.) | grammar | **`b1-goethe-reflexive-and-prepositional-verbs`** |
+| Verbs with prepositions, and da-/wo-compounds | grammar | **`b1-goethe-reflexive-and-prepositional-verbs`** |
+| lassen, and brauchen … zu | grammar | **`b1-goethe-lassen-and-brauchen-zu`** |
+| Noun-verb combinations (Antrag stellen, Entscheidung treffen …) | grammar | **`b1-goethe-noun-verb-combinations`** |
+| Participles as adjectives (recognition) | grammar | `b1-goethe-participles-as-adjectives` |
+| Word order in the middle field and the sentence bracket | grammar | **`b1-goethe-word-order-middle-field-bracket`** |
+| Work and jobs | theme | **`b1-goethe-vocab-work-and-appointments`** |
+| Housing | theme | **`b1-goethe-vocab-housing-renting`** |
+| Health and the doctor | theme | **`b1-goethe-vocab-health-and-advice`** |
+| Travel and transport | theme | **`b1-goethe-vocab-travel-transport`** |
+| Shopping and complaints | theme | **`b1-goethe-vocab-shopping-and-complaints`** |
+| Food and restaurants | theme | **`b1-goethe-vocab-food-restaurants-festivals`** |
+| Money and banking | theme | **`b1-goethe-vocab-money-banking-technology`** |
+| Offices and forms | theme | **`b1-goethe-vocab-offices-and-forms`** |
+| Media and communication | theme | **`b1-goethe-vocab-media-agreeing-disagreeing`** |
+| Education and learning | theme | `b1-goethe-vocab-education-career-training` |
+| Environment and nature | theme | `b1-goethe-vocab-consumerism-environment` |
+| Technology and the internet | theme | **`b1-goethe-vocab-money-banking-technology`** |
+| Leisure and culture | theme | **`b1-goethe-vocab-leisure-and-suggestions`** |
+| Family and relationships | theme | `b1-goethe-vocab-social-trends-relationships`<br>**`b1-goethe-vocab-family-and-feelings`** |
+| Festivals and traditions | theme | **`b1-goethe-vocab-food-restaurants-festivals`** |
+| Giving and justifying an opinion | communication | `b1-goethe-writing-aufgabe2-forum-opinion` |
+| Agreeing and disagreeing politely | communication | **`b1-goethe-vocab-media-agreeing-disagreeing`** |
+| Making, accepting and rejecting suggestions | communication | **`b1-goethe-vocab-leisure-and-suggestions`** |
+| Complaining | communication | **`b1-goethe-vocab-shopping-and-complaints`** |
+| Asking for and giving advice | communication | **`b1-goethe-vocab-health-and-advice`** |
+| Reporting experiences | communication | `b1-goethe-writing-aufgabe1-personal-email` |
+| Describing plans and intentions | communication | **`b1-goethe-futur-i-plans-intentions`** |
+| Expressing feelings | communication | **`b1-goethe-vocab-family-and-feelings`** |
+| Phone calls and voicemails | communication | **`b1-goethe-indirect-questions-phone-calls`** |
+| Making and moving appointments | communication | **`b1-goethe-vocab-work-and-appointments`** |
+| Reading Part 1 | exam | `b1-goethe-reading-teil1-blog-narrative` |
+| Reading Part 2 | exam | `b1-goethe-reading-teil2-press-articles` |
+| Reading Part 3 | exam | `b1-goethe-reading-teil3-classifieds-matching` |
+| Reading Part 4 | exam | `b1-goethe-reading-teil4-forum-comments` |
+| Reading Part 5 | exam | `b1-goethe-reading-teil5-rules-regulations` |
+| Listening Part 1 | exam | `b1-goethe-listening-teil1-daily-announcements` |
+| Listening Part 2 | exam | `b1-goethe-listening-teil2-guided-tour-presentation` |
+| Listening Part 3 | exam | `b1-goethe-listening-teil3-casual-conversation` |
+| Listening Part 4 | exam | `b1-goethe-listening-teil4-radio-discussion` |
+| Writing Part 1 | exam | `b1-goethe-writing-aufgabe1-personal-email` |
+| Writing Part 2 | exam | `b1-goethe-writing-aufgabe2-forum-opinion` |
+| Writing Part 3 | exam | `b1-goethe-writing-aufgabe3-formal-apology-request` |
+| Speaking Part 1 | exam | `b1-goethe-speaking-teil1-planning-together` |
+| Speaking Part 2 | exam | `b1-goethe-speaking-teil2-monologic-presentation` |
+| Speaking Part 3 | exam | `b1-goethe-speaking-teil3-feedback-and-questions`<br>**`b1-goethe-speaking-teil3-react-and-answer`** |
+| Sprachbausteine-style gap-fill practice | exam | **`b1-goethe-sprachbausteine-connectors-in-texts`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `b1-goethe-sprachbausteine-connectors-in-texts` | Sprachbausteine Practice: weil, da, obwohl, trotzdem, deshalb in Short Texts / Sprachbausteine: weil, da, obwohl, trotzdem, deshalb in kurzen Texten | 1. Reasons, purposes and personal stories | grammar | 6 | In this task some words are missing from a short connected text, such as an email or a chat. |
+| `b1-goethe-praeteritum-plusquamperfekt-stories` | Telling Stories: Präteritum and Plusquamperfekt / Geschichten erzählen: Präteritum und Plusquamperfekt | 1. Reasons, purposes and personal stories | grammar | 8 | Written stories, blogs and reports (as in Lesen Teil 1) mostly use the Präteritum; in speech it is normal for sein, haben and the modal verbs. |
+| `b1-goethe-temporal-clauses-when-before-after` | Temporal Clauses: als, wenn, während, bevor, nachdem, seit, bis, sobald / Temporalsätze: als, wenn, während, bevor, nachdem, seit, bis, sobald | 2. Education, work and consumption | grammar | 7 | Temporal clauses say when something happens, and the conjugated verb goes to the end. |
+| `b1-goethe-conditions-wenn-falls-konjunktiv-ii` | Real and Unreal Conditions: wenn, falls and Konjunktiv II / Reale und irreale Bedingungen: wenn, falls und Konjunktiv II | 3. Opinions and advice | grammar | 8 | wenn and falls introduce a condition that can really happen, with the verb at the end and the indicative: Wenn du Hunger hast, iss etwas. |
+| `b1-goethe-relative-clauses-cases-prepositions` | Relative Clauses: der, die, das in Every Case, with Prepositions and wo / Relativsätze: der, die, das in allen Fällen, mit Präpositionen und wo | 2. Education, work and consumption | grammar | 7 | A relative clause describes a noun more closely, and its conjugated verb goes to the end. |
+| `b1-goethe-infinitive-with-zu-um-zu` | Infinitive with zu, and Purpose with um … zu and damit / Infinitiv mit zu und Ziel mit um … zu und damit | 1. Reasons, purposes and personal stories | grammar | 7 | Many verbs, nouns and adjectives are followed by zu + infinitive at the end of the clause: versuchen, vergessen, anfangen, vorhaben; Lust haben, Zeit haben; es ist wichtig, es ist schwer. |
+| `b1-goethe-passive-processes-and-rules` | The Passive: Processes, History and Rules / Das Passiv: Abläufe, Geschichte und Regeln | 2. Education, work and consumption | grammar | 8 | The passive puts the action in focus, not the person who does it, so it is common in reports, instructions and rules. |
+| `b1-goethe-adjective-endings-comparison` | Describing and Comparing: Adjective Endings, Comparative and Superlative / Beschreiben und vergleichen: Adjektivendungen, Komparativ und Superlativ | 2. Education, work and consumption | grammar | 8 | An adjective before a noun takes an ending, and there are three types. |
+| `b1-goethe-genitive-prepositions-n-declension` | Genitive with wegen, trotz, während, statt, and the n-Declension / Genitiv mit wegen, trotz, während, statt und die n-Deklination | 3. Opinions and advice | grammar | 8 | The genitive shows who something belongs to, and it is common in written texts. |
+| `b1-goethe-reflexive-and-prepositional-verbs` | Reflexive Verbs (Accusative and Dative) and Verbs with Prepositions / Reflexive Verben (Akkusativ und Dativ) und Verben mit Präpositionen | 2. Education, work and consumption | grammar | 7 | A reflexive pronoun refers back to the subject. It is usually accusative: mich, dich, sich, uns, euch, sich (Ich ärgere mich). |
+| `b1-goethe-futur-i-plans-intentions` | Futur I and Talking about Plans and Intentions / Futur I und über Pläne und Absichten sprechen | 1. Reasons, purposes and personal stories | grammar | 8 | Form it with werden + infinitive at the end of the clause: ich werde, du wirst, er/sie wird, wir werden, ihr werdet, sie werden. |
+| `b1-goethe-lassen-and-brauchen-zu` | lassen (have done, allow, leave) and nicht/nur brauchen … zu / lassen (machen lassen, erlauben, nicht mitnehmen) und nicht/nur brauchen … zu | 2. Education, work and consumption | grammar | 7 | lassen + infinitive means that someone else does the job for you: Ich lasse meine Jacke reinigen. |
+| `b1-goethe-indirect-questions-phone-calls` | Indirect Questions, Phone Calls and Voicemails / Indirekte Fragen, Telefongespräche und Nachrichten auf der Mailbox | 2. Education, work and consumption | grammar | 7 | An indirect question sounds more polite and follows phrases like Können Sie mir sagen, …, Ich möchte wissen, … or Wissen Sie, …. |
+| `b1-goethe-two-part-connectors` | Two-Part Connectors: sowohl … als auch, weder … noch, entweder … oder, nicht nur … sondern auch, je … desto / Zweiteilige Konnektoren: sowohl … als auch, weder … noch, entweder … oder, nicht nur … sondern auch, je … desto | 3. Opinions and advice | grammar | 8 | Two-part connectors link two words or phrases, and they make arguments in Schreiben and Sprechen clearer. |
+| `b1-goethe-noun-verb-combinations` | Noun-Verb Combinations: einen Antrag stellen, eine Entscheidung treffen … / Nomen-Verb-Verbindungen: einen Antrag stellen, eine Entscheidung treffen … | 3. Opinions and advice | grammar | 6 | In a noun-verb combination the noun carries the meaning and the verb is fixed, so you cannot swap it for a similar verb: you stellen a request (einen Antrag stellen), but you treffen a decision (eine Entscheidung treffen). |
+| `b1-goethe-word-order-middle-field-bracket` | Word Order: the Sentence Bracket and the Middle Field / Wortstellung: die Satzklammer und das Mittelfeld | 2. Education, work and consumption | grammar | 7 | In a main clause the conjugated verb is in position 2, and the second part of the verb goes to the very end: the infinitive after a modal verb or werden, the Partizip II in the Perfekt and the passive, and the prefix of a separable verb. |
+| `b1-goethe-vocab-family-and-feelings` | Family and Relationships, and Expressing Feelings / Familie und Beziehungen und Gefühle ausdrücken | 1. Reasons, purposes and personal stories | vocabulary | 8 | Besides die Eltern and die Geschwister (brothers and sisters), you need words for the wider family: die Großeltern, der Enkel / die Enkelin, der Onkel, die Tante, and the in-laws: die Schwiegermutter, der Schwager / die Schwägerin. |
+| `b1-goethe-vocab-shopping-and-complaints` | Shopping, Returns and Making a Complaint / Einkaufen, Umtausch und Beschwerden | 2. Education, work and consumption | vocabulary | 8 | In a shop you can try clothes on (anprobieren) and pay in cash (bar) or by card (mit Karte). |
+| `b1-goethe-vocab-health-and-advice` | Health and the Doctor, and Asking for and Giving Advice / Gesundheit und Arztbesuch, um Rat fragen und Rat geben | 3. Opinions and advice | vocabulary | 8 | When you are ill, you go to your Hausarzt during the Sprechstunde and bring your Versichertenkarte. |
+| `b1-goethe-vocab-work-and-appointments` | Work and Jobs, and Making and Moving Appointments / Arbeit und Beruf, Termine vereinbaren und verschieben | 2. Education, work and consumption | vocabulary | 8 | To get a new Stelle, you write a Bewerbung (sich bewerben um) and are invited to a Vorstellungsgespräch. |
+| `b1-goethe-vocab-leisure-and-suggestions` | Leisure and Culture, and Making, Accepting and Rejecting Suggestions / Freizeit und Kultur, Vorschläge machen, annehmen und ablehnen | 1. Reasons, purposes and personal stories | vocabulary | 8 | In your free time you can go to a concert, the theatre or an Ausstellung (exhibition), or take a trip (einen Ausflug machen). |
+| `b1-goethe-vocab-media-agreeing-disagreeing` | Media and Communication, and Agreeing and Disagreeing Politely / Medien und Kommunikation, höflich zustimmen und widersprechen | 3. Opinions and advice | vocabulary | 8 | You read the news (die Nachrichten) in a Zeitung, a Zeitschrift or an app, and you watch a Sendung on a TV or radio Sender. |
+| `b1-goethe-vocab-housing-renting` | Housing: Finding, Renting and Moving / Wohnen: suchen, mieten und umziehen | 2. Education, work and consumption | vocabulary | 7 | When you look for a flat, you read an Anzeige and arrange to besichtigen (view) it. |
+| `b1-goethe-vocab-travel-transport` | Travel and Transport: Trains, Flights and Bookings / Reisen und Verkehr: Zug, Flugzeug und Buchungen | 1. Reasons, purposes and personal stories | vocabulary | 7 | For a train journey, you look for a good Verbindung and buy a Fahrkarte; a Rückfahrkarte takes you there and back. |
+| `b1-goethe-vocab-food-restaurants-festivals` | Food and Restaurants, Festivals and Traditions / Essen und Restaurant, Feste und Traditionen | 1. Reasons, purposes and personal stories | vocabulary | 8 | In a restaurant you can reserve a table, ask for the Speisekarte and order a Vorspeise, a Hauptgericht and a Nachspeise. |
+| `b1-goethe-vocab-money-banking-technology` | Money and Banking, Technology and the Internet / Geld und Bank, Technik und Internet | 2. Education, work and consumption | vocabulary | 8 | At a bank you open a Konto and get a Bankkarte. At the Geldautomat you can Geld abheben (withdraw cash), and with an Überweisung you send money to another account using its IBAN. |
+| `b1-goethe-vocab-offices-and-forms` | Offices and Forms: Registering, Applying and Deadlines / Ämter und Formulare: anmelden, beantragen und Fristen | 3. Opinions and advice | vocabulary | 7 | When you move into a new flat, you have to sich anmelden at the Bürgeramt, and you get a Meldebescheinigung (proof of address). |
+| `b1-goethe-speaking-teil3-react-and-answer` | Goethe Sprechen Teil 3: Giving Feedback, and Reacting and Answering / Goethe Sprechen Teil 3: Rückmeldung geben, reagieren und antworten | 4. Formal texts and feedback | speaking | 8 | In Sprechen Teil 3 you talk about the two presentations from Teil 2, and the task has two halves. |
+
+### 3. Concept links added
+
+None for goethe B1. Concept links across tracks are added in the final task of the expansion.
+### 4. Notes
+
+- The existing lessons were credited only where their explanation teaches the item and at least 2 exercises practise it. Every part a label names needs at least 2 keyed practices.
+- **Supplements:** four existing grammar lessons cover their item only in part. Each has a new lesson beside it:
+  - g-kausal-konzessiv: weil and da were not keyed, and obwohl and deshalb only once. Completed by the Sprachbausteine lesson.
+  - g-final: um … zu was keyed once. Completed by `b1-goethe-infinitive-with-zu-um-zu`.
+  - g-relativsaetze: nominative, accusative, dative, with prepositions and wo were missing. Completed by `b1-goethe-relative-clauses-cases-prepositions`.
+  - g-konjunktiv-2: würde, hätte, wäre, wishes and unreal conditions were missing. Completed by `b1-goethe-conditions-wenn-falls-konjunktiv-ii`.
+- **Partial listings** (existing lessons listed under one key that they cover only in part; no partial listing is repeated under a second key):
+  - `b1-goethe-causal-concessive-connectors`, `b1-goethe-subordinate-clauses-final-consecutive`, `b1-goethe-relative-clauses-indefinite-pronouns` and `b1-goethe-subjunctive-ii-advice-opinions` are each listed under their own grammar item (see Supplements).
+  - `b1-goethe-vocab-social-trends-relationships` is listed under Family and relationships. It keys cohabitation and social trends; the core family words are carried by the new `b1-goethe-vocab-family-and-feelings`.
+  - `b1-goethe-speaking-teil3-feedback-and-questions` is listed under Speaking Part 3 only. It practises giving feedback and asking a question several times, but answering a question on your own presentation only once (one prompt part of its spoken response). The new `b1-goethe-speaking-teil3-react-and-answer` teaches both halves of the part in their own sections, with at least 2 practices each. It went through the merge script: 6 classic exercises, including 2 free_text for test-out and review, and 2 spoken responses.
+  - `b1-goethe-speaking-teil1-planning-together` is listed under Speaking Part 1 only. It practises making suggestions; accepting and rejecting them are carried by `b1-goethe-vocab-leisure-and-suggestions`.
+  - `b1-goethe-listening-teil1-daily-announcements` is listed under Listening Part 1 only. Its voicemail is receptive; phone calls and voicemails as a communication item are carried by `b1-goethe-indirect-questions-phone-calls`.
+  - `b1-goethe-writing-aufgabe3-formal-apology-request` is listed under Writing Part 3 only. It moves an appointment once; making and moving appointments are carried by `b1-goethe-vocab-work-and-appointments`.
+- **Label mismatch notes.**
+  - The three writing lessons are named "Aufgabe 1–3" in their ids and titles, while `data/exam-formats/goethe-b1.json` calls the parts Schreiben Teil 1–3. Each teaches the real format of its part (informal email of about 80 words, forum opinion of about 80 words, polite formal email of about 40 words), so it is credited to that part.
+  - `b1-goethe-listening-teil1-daily-announcements` is named for announcements, but its audio is a voicemail with R/F and a/b/c questions, as in the Hören Teil 1 format.
+  - The existing lessons were not edited.
+- All 5 reading parts, all 4 listening parts, all 3 writing parts and Speaking Parts 1 and 2 were already covered by the existing skill lessons, with their real task formats and replay rules.
+- **Pairs:** several new lessons cover two inventory items, each with its own explanation section and at least 2 practices of its own:
+  - Präteritum + Plusquamperfekt;
+  - wenn/falls + Konjunktiv II;
+  - zu-infinitive + um … zu;
+  - adjective endings + comparison;
+  - genitive + n-declension;
+  - reflexive + prepositional verbs;
+  - Futur I + plans;
+  - indirect questions + phone calls;
+  - family + feelings;
+  - shopping + complaints;
+  - health + advice;
+  - work + appointments;
+  - leisure + suggestions;
+  - media + agreeing and disagreeing;
+  - food + festivals;
+  - money + technology.
+- The Sprachbausteine lesson (`b1-goethe-sprachbausteine-connectors-in-texts`) has a select-mode cloze over an email and a bank-mode cloze over a chat message. The bank has 7 words for 5 gaps and is not in gap order.
+- **Word order:** te-ka-mo-lo is taught as a tendency. Every word-order distractor is clearly ungrammatical: a misplaced finite verb, a broken sentence bracket or a misplaced part of the bracket.
+- **Connectors:** where connectors can replace each other (weil/da, wenn/sobald, als/nachdem), the lessons use select gaps or gloss cues so that only one answer fits. True synonyms are accepted as variants (da for weil, ehe for bevor, sowie for sobald, umso for desto).
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about a quarter of the answers.
+- **Placement:** lessons sit at the lowest rank their prerequisites and difficulty allow.
+  - Rank 1 takes the story, purpose, plan and everyday-theme lessons.
+  - Rank 2 takes the clause grammar and the work, consumption, housing and money themes.
+  - Rank 3 takes Konjunktiv II conditions, two-part connectors, the genitive, noun-verb combinations, and the advice, media and offices themes. Offices builds on noun-verb combinations.
+  - Rank 4 takes the new Sprechen Teil 3 lesson, which builds on the existing Teil 3 lesson.
