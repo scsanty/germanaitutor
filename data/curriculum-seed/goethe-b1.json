@@ -7926,7 +7926,7 @@
           "en": "Fill in the word (plural).",
           "de": "Ergänzen Sie das Wort (Plural)."
         },
-        "textWithBlank": "Bitte reichen Sie alle ___ für Ihren Antrag bis zum 30. Juni ein. (Papiere wie Ausweis, Zeugnisse und Bescheinigungen)",
+        "textWithBlank": "Bitte reichen Sie alle ___ für Ihren Antrag bis zum 30. Juni ein. (alles, was man für den Antrag mitbringen oder abgeben muss: Ausweis, Zeugnisse, Bescheinigungen)",
         "correctAnswer": "Unterlagen",
         "acceptableVariants": [
           "Dokumente",
@@ -8063,7 +8063,10 @@
           "de": "Teil 3, Teil 2: Reagieren Sie auf die Rückmeldung Ihrer Partnerin. Ergänzen Sie das fehlende Wort."
         },
         "textWithBlank": "Vielen Dank für deine ___ ! Schön, dass dir meine Beispiele gefallen haben. (das, was deine Partnerin über deine Präsentation gesagt hat)",
-        "correctAnswer": "Rückmeldung"
+        "correctAnswer": "Rückmeldung",
+        "acceptableVariants": [
+          "Meinung"
+        ]
       }
     },
     {
