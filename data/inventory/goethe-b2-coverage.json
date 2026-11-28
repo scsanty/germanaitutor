@@ -64,42 +64,65 @@
     "b2-goethe-textverweise-feste-praepositionen"
   ],
   "t-karriere-arbeitswelt": [],
-  "t-kommunikation-beruf": [],
+  "t-kommunikation-beruf": [
+    "b2-goethe-sprechen-kritik-besprechung-beruf"
+  ],
   "t-nachhaltigkeit-klima": [
     "b2-goethe-vocab-nachhaltigkeit-umweltschutz"
   ],
-  "t-digitalisierung": [],
-  "t-medienkompetenz-werbung": [],
-  "t-konsum-verbraucherrechte": [],
+  "t-digitalisierung": [
+    "b2-goethe-sprechen-vermuten-digitalisierung-ki"
+  ],
+  "t-medienkompetenz-werbung": [
+    "b2-goethe-sprechen-zusammenfassen-medien-werbung"
+  ],
+  "t-konsum-verbraucherrechte": [
+    "b2-goethe-schreiben-reklamation-verbraucherrechte"
+  ],
   "t-gesellschaft-demografie": [],
   "t-ehrenamt-zusammenleben": [
     "b2-goethe-vocab-gesellschaft-zusammenleben"
   ],
   "t-migration-integration": [],
   "t-bildungschancen": [
-    "b2-goethe-vocab-bildung-arbeitswelt"
+    "b2-goethe-vocab-bildung-arbeitswelt",
+    "b2-goethe-schreiben-anfrage-bildungssystem"
   ],
   "t-gesundheit-lebensstil": [],
   "t-wohnen-stadtentwicklung": [],
-  "t-mobilitaet": [],
+  "t-mobilitaet": [
+    "b2-goethe-sprechen-einwaende-mobilitaet"
+  ],
   "t-kultur-kunst": [],
   "t-politik-beteiligung": [],
   "k-argumentieren-pro-contra": [
     "b2-goethe-meinungsausdruck-argumentationsstrukturen"
   ],
-  "k-einwaende-entkraeften": [],
+  "k-einwaende-entkraeften": [
+    "b2-goethe-sprechen-einwaende-mobilitaet"
+  ],
   "k-praesentation-halten": [
     "b2-goethe-sprechen-teil1-vortrag"
   ],
   "k-gespraech-steuern": [],
-  "k-vermuten-spekulieren": [],
+  "k-vermuten-spekulieren": [
+    "b2-goethe-sprechen-vermuten-digitalisierung-ki"
+  ],
   "k-kompromiss-aushandeln": [
     "b2-goethe-sprechen-teil2-diskussion"
   ],
-  "k-formelle-anfrage": [],
-  "k-reklamation-forderungen": [],
-  "k-zusammenfassen-berichten": [],
-  "k-kritik-aeussern": [],
+  "k-formelle-anfrage": [
+    "b2-goethe-schreiben-anfrage-bildungssystem"
+  ],
+  "k-reklamation-forderungen": [
+    "b2-goethe-schreiben-reklamation-verbraucherrechte"
+  ],
+  "k-zusammenfassen-berichten": [
+    "b2-goethe-sprechen-zusammenfassen-medien-werbung"
+  ],
+  "k-kritik-aeussern": [
+    "b2-goethe-sprechen-kritik-besprechung-beruf"
+  ],
   "e-lesen-1": [
     "b2-goethe-lesen-teil1-forenbeitraege-zuordnen"
   ],
@@ -154,6 +177,12 @@
     "b2-goethe-textverweise-feste-praepositionen",
     "b2-goethe-modalpartikeln-doch-ja-mal-eben-halt",
     "b2-goethe-n-deklination-relativsaetze-dessen-deren-wer",
-    "b2-goethe-infinitiv-vergangenheit-passiv"
+    "b2-goethe-infinitiv-vergangenheit-passiv",
+    "b2-goethe-schreiben-reklamation-verbraucherrechte",
+    "b2-goethe-schreiben-anfrage-bildungssystem",
+    "b2-goethe-sprechen-zusammenfassen-medien-werbung",
+    "b2-goethe-sprechen-vermuten-digitalisierung-ki",
+    "b2-goethe-sprechen-einwaende-mobilitaet",
+    "b2-goethe-sprechen-kritik-besprechung-beruf"
   ]
 }
