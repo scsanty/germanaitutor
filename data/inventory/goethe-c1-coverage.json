@@ -19,7 +19,9 @@
   "g-funktionsverbgefuege": [
     "c1-goethe-nominalstil-und-funktionsverbgefuege"
   ],
-  "g-register": [],
+  "g-register": [
+    "c1-goethe-register-formell-neutral-umgangssprachlich"
+  ],
   "g-modalitaet-vermutungsgrade": [
     "c1-goethe-subjektive-modalverben",
     "c1-goethe-gewissheitsgrade-und-modalpartikeln"
@@ -31,15 +33,22 @@
     "c1-goethe-subjektloses-passiv-und-informationsstruktur"
   ],
   "g-komplexe-satzgefuege": [
-    "c1-goethe-komplexe-adverbiale-nebensaetze"
+    "c1-goethe-komplexe-adverbiale-nebensaetze",
+    "c1-goethe-mehrstufige-satzgefuege-und-konditional-ohne-wenn"
   ],
-  "g-konditional-ohne-wenn": [],
+  "g-konditional-ohne-wenn": [
+    "c1-goethe-mehrstufige-satzgefuege-und-konditional-ohne-wenn"
+  ],
   "g-praepositionalphrasen-fest": [
-    "c1-goethe-feste-nomen-praepositions-verbindungen"
+    "c1-goethe-feste-nomen-praepositions-verbindungen",
+    "c1-goethe-genitivpraepositionen-und-feste-praepositionalphrasen"
   ],
-  "g-praepositionen-genitiv-gehoben": [],
+  "g-praepositionen-genitiv-gehoben": [
+    "c1-goethe-genitivpraepositionen-und-feste-praepositionalphrasen"
+  ],
   "g-wortbildung": [
-    "c1-goethe-komposita-und-wortbildung-c1"
+    "c1-goethe-komposita-und-wortbildung-c1",
+    "c1-goethe-wortbildung-und-substantivierung"
   ],
   "g-modalpartikeln-nuancen": [
     "c1-goethe-gewissheitsgrade-und-modalpartikeln"
@@ -47,11 +56,21 @@
   "g-informationsstruktur": [
     "c1-goethe-subjektloses-passiv-und-informationsstruktur"
   ],
-  "g-substantivierte-adjektive-partizipien": [],
-  "t-wissenschaft-forschung": [],
-  "t-hochschule-studium": [],
-  "t-wirtschaft-globalisierung": [],
-  "t-unternehmen-fuehrung": [],
+  "g-substantivierte-adjektive-partizipien": [
+    "c1-goethe-wortbildung-und-substantivierung"
+  ],
+  "t-wissenschaft-forschung": [
+    "c1-goethe-vocab-wissenschaft-und-hochschule"
+  ],
+  "t-hochschule-studium": [
+    "c1-goethe-vocab-wissenschaft-und-hochschule"
+  ],
+  "t-wirtschaft-globalisierung": [
+    "c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung"
+  ],
+  "t-unternehmen-fuehrung": [
+    "c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung"
+  ],
   "t-technikethik-ki": [],
   "t-sprache-identitaet": [],
   "t-literatur-kulturdebatte": [],
@@ -122,6 +141,12 @@
     "c1-goethe-erweiterte-partizipialattribute-gerundiv",
     "c1-goethe-nominalstil-und-funktionsverbgefuege",
     "c1-goethe-gewissheitsgrade-und-modalpartikeln",
-    "c1-goethe-subjektloses-passiv-und-informationsstruktur"
+    "c1-goethe-subjektloses-passiv-und-informationsstruktur",
+    "c1-goethe-mehrstufige-satzgefuege-und-konditional-ohne-wenn",
+    "c1-goethe-genitivpraepositionen-und-feste-praepositionalphrasen",
+    "c1-goethe-wortbildung-und-substantivierung",
+    "c1-goethe-register-formell-neutral-umgangssprachlich",
+    "c1-goethe-vocab-wissenschaft-und-hochschule",
+    "c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung"
   ]
 }
