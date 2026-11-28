@@ -1,20 +1,35 @@
 {
-  "g-nominalstil-verbalstil": [],
-  "g-partizipialattribute-erweitert": [],
-  "g-konjunktiv-1-indirekte-rede": [],
+  "g-nominalstil-verbalstil": [
+    "c1-goethe-nominalstil-und-funktionsverbgefuege"
+  ],
+  "g-partizipialattribute-erweitert": [
+    "c1-goethe-erweiterte-partizipialattribute-gerundiv"
+  ],
+  "g-konjunktiv-1-indirekte-rede": [
+    "c1-goethe-konjunktiv-1-und-quellenangaben"
+  ],
   "g-redewiedergabe-distanzierung": [
-    "c1-goethe-indirekte-rede-und-distanzierung"
+    "c1-goethe-indirekte-rede-und-distanzierung",
+    "c1-goethe-konjunktiv-1-und-quellenangaben"
   ],
   "g-konnektoren-fortgeschritten": [
-    "c1-goethe-differenzierte-konnektoren"
+    "c1-goethe-differenzierte-konnektoren",
+    "c1-goethe-sprachbausteine-konnektoren-fortgeschritten"
   ],
-  "g-funktionsverbgefuege": [],
+  "g-funktionsverbgefuege": [
+    "c1-goethe-nominalstil-und-funktionsverbgefuege"
+  ],
   "g-register": [],
   "g-modalitaet-vermutungsgrade": [
-    "c1-goethe-subjektive-modalverben"
+    "c1-goethe-subjektive-modalverben",
+    "c1-goethe-gewissheitsgrade-und-modalpartikeln"
   ],
-  "g-gerundiv": [],
-  "g-subjektloses-passiv": [],
+  "g-gerundiv": [
+    "c1-goethe-erweiterte-partizipialattribute-gerundiv"
+  ],
+  "g-subjektloses-passiv": [
+    "c1-goethe-subjektloses-passiv-und-informationsstruktur"
+  ],
   "g-komplexe-satzgefuege": [
     "c1-goethe-komplexe-adverbiale-nebensaetze"
   ],
@@ -26,8 +41,12 @@
   "g-wortbildung": [
     "c1-goethe-komposita-und-wortbildung-c1"
   ],
-  "g-modalpartikeln-nuancen": [],
-  "g-informationsstruktur": [],
+  "g-modalpartikeln-nuancen": [
+    "c1-goethe-gewissheitsgrade-und-modalpartikeln"
+  ],
+  "g-informationsstruktur": [
+    "c1-goethe-subjektloses-passiv-und-informationsstruktur"
+  ],
   "g-substantivierte-adjektive-partizipien": [],
   "t-wissenschaft-forschung": [],
   "t-hochschule-studium": [],
@@ -94,6 +113,15 @@
   "e-sprechen-2": [
     "c1-goethe-sprechen-teil2-partnerdiskussion-konsens"
   ],
-  "e-sprachbausteine-practice": [],
-  "_new": []
+  "e-sprachbausteine-practice": [
+    "c1-goethe-sprachbausteine-konnektoren-fortgeschritten"
+  ],
+  "_new": [
+    "c1-goethe-sprachbausteine-konnektoren-fortgeschritten",
+    "c1-goethe-konjunktiv-1-und-quellenangaben",
+    "c1-goethe-erweiterte-partizipialattribute-gerundiv",
+    "c1-goethe-nominalstil-und-funktionsverbgefuege",
+    "c1-goethe-gewissheitsgrade-und-modalpartikeln",
+    "c1-goethe-subjektloses-passiv-und-informationsstruktur"
+  ]
 }
