@@ -1126,3 +1126,148 @@ None for goethe B1. Concept links across tracks are added in the final task of t
   - Rank 2 takes the clause grammar and the work, consumption, housing and money themes.
   - Rank 3 takes Konjunktiv II conditions, two-part connectors, the genitive, noun-verb combinations, and the advice, media and offices themes. Offices builds on noun-verb combinations.
   - Rank 4 takes the new Sprechen Teil 3 lesson, which builds on the existing Teil 3 lesson.
+
+## goethe B2
+
+The goethe B2 seed now has 47 lessons in 4 milestones; 25 of them are new in this expansion. Every one of the 45 inventory items and all 13 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Opinions and everyday listening / Meinungen und Hören im Alltag | 16 | 10 | Express, argue and weigh opinions with contrast and result connectors (also in short gap texts), the passive in all tenses and modal particles; vocabulary for society, generations, education, careers and migration, health, and arts and culture; everyday listening, forum posts to read and write, and giving and taking criticism in a meeting. |
+| 2 | Interviews, reports and modal meaning / Interviews, Berichte und Modalverben | 17 | 11 | Reported speech, assumptions with modal verbs and Futur, Konjunktiv II in the past and als ob, passive alternatives, past and passive infinitives, relative clauses with dessen, deren and wer, weak nouns, reference words and fixed prepositions; sustainability and climate vocabulary; expert interviews, readers’ opinions, and speaking tasks to summarise, speculate, counter objections and steer a discussion. |
+| 3 | Formal language and presenting / Formelle Sprache und Präsentieren | 9 | 4 | Formal language: noun-verb phrases, genitive prepositions, participial attributes and nominalisation; a work message, a formal complaint and a formal enquiry; rules and regulations, a structured talk and a three-speaker panel. |
+| 4 | Dense texts and lectures / Dichte Texte und Vorträge | 5 | 0 | Participle constructions and text cohesion, reconstructing texts, analysing an author's intent and following an academic lecture. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Passive in all tenses and in subordinate clauses with modal verbs | grammar | **`b2-goethe-passiv-zeitformen-zustandspassiv`** |
+| Stative passive (sein + Partizip II) | grammar | **`b2-goethe-passiv-zeitformen-zustandspassiv`** |
+| Passive alternatives (man, sich lassen, sein + zu, -bar/-lich) | grammar | **`b2-goethe-passiversatzformen-man-lassen-zu-bar`** |
+| Konjunktiv I in reported speech (recognition) | grammar | `b2-goethe-indirekte-rede-konjunktiv-i` |
+| Konjunktiv II in the past (hätte/wäre + Partizip II, hätte … machen müssen) | grammar | **`b2-goethe-konjunktiv-2-vergangenheit-als-ob`** |
+| Unreal comparisons with als ob and als wenn | grammar | **`b2-goethe-konjunktiv-2-vergangenheit-als-ob`** |
+| Participial attributes (Partizip I and II with complements) and resolving them into relative clauses | grammar | `b2-goethe-partizipialkonstruktionen-verdichtung`<br>**`b2-goethe-partizipialattribute-nominalisierung`** |
+| Nominalisation: turning verbs and adjectives into nouns | grammar | **`b2-goethe-partizipialattribute-nominalisierung`** |
+| indem, sodass, so … dass, ohne … zu / ohne dass, statt … zu / statt dass | grammar | **`b2-goethe-konnektoren-indem-sodass-ohne-statt`** |
+| Contrast and concession (während, wohingegen, zwar … aber, einerseits … andererseits, dennoch, obgleich) | grammar | **`b2-goethe-sprachbausteine-gegensatz-konnektoren`** |
+| Modal particles (doch, ja, mal, eben, halt, eigentlich, wohl) | grammar | **`b2-goethe-modalpartikeln-doch-ja-mal-eben-halt`** |
+| n-declension review (masculine nouns in -e, -ent, -ist, -ant) | grammar | **`b2-goethe-n-deklination-relativsaetze-dessen-deren-wer`** |
+| Subjective modal verbs (muss, dürfte, kann for assumptions; soll, will for claims) | grammar | `b2-goethe-subjektive-bedeutung-modalverben`<br>**`b2-goethe-vermutungen-modalverben-futur`** |
+| Futur I and II for assumptions | grammar | **`b2-goethe-vermutungen-modalverben-futur`** |
+| Relative clauses: dessen/deren and wer … (der) | grammar | **`b2-goethe-n-deklination-relativsaetze-dessen-deren-wer`** |
+| Genitive prepositions (aufgrund, infolge, innerhalb, außerhalb, angesichts, bezüglich) | grammar | **`b2-goethe-genitivpraepositionen-nomen-verb-verbindungen`** |
+| Noun-verb combinations in formal writing (zur Verfügung stellen, in Frage kommen, in Kauf nehmen) | grammar | `b2-goethe-feste-nomen-verb-gefuege`<br>**`b2-goethe-genitivpraepositionen-nomen-verb-verbindungen`** |
+| Nouns and adjectives with fixed prepositions (Interesse an, abhängig von, stolz auf) | grammar | **`b2-goethe-textverweise-feste-praepositionen`** |
+| Infinitive clauses in the past and passive (gesehen zu haben, eingeladen zu werden) | grammar | **`b2-goethe-infinitiv-vergangenheit-passiv`** |
+| Text cohesion: reference words (dies, Letzteres, da-compounds pointing back and forward) | grammar | `b2-goethe-textkohaesion-satzverflechtung`<br>**`b2-goethe-textverweise-feste-praepositionen`** |
+| Careers and the changing world of work | theme | **`b2-goethe-vocab-karriere-migration`** |
+| Workplace communication, meetings and negotiation | theme | **`b2-goethe-sprechen-kritik-besprechung-beruf`** |
+| Sustainability and climate protection | theme | `b2-goethe-vocab-nachhaltigkeit-umweltschutz`<br>**`b2-goethe-vocab-klimawandel-klimaschutz`** |
+| Digitalisation and artificial intelligence | theme | **`b2-goethe-sprechen-vermuten-digitalisierung-ki`** |
+| Media literacy and advertising | theme | **`b2-goethe-sprechen-zusammenfassen-medien-werbung`** |
+| Consumption, customer service and consumer rights | theme | **`b2-goethe-schreiben-reklamation-verbraucherrechte`** |
+| Social change and demographics | theme | **`b2-goethe-vocab-demografie-generationen`** |
+| Volunteering, generations and social cohesion | theme | `b2-goethe-vocab-gesellschaft-zusammenleben`<br>**`b2-goethe-vocab-demografie-generationen`** |
+| Migration and integration | theme | **`b2-goethe-vocab-karriere-migration`** |
+| Education systems and equal opportunities | theme | `b2-goethe-vocab-bildung-arbeitswelt`<br>**`b2-goethe-schreiben-anfrage-bildungssystem`** |
+| Healthy lifestyle, nutrition and stress | theme | **`b2-goethe-vocab-gesundheit-ernaehrung-stress`** |
+| The housing market and urban development | theme | **`b2-goethe-schreiben-abwaegen-wohnen-stadt`** |
+| Mobility and transport policy | theme | **`b2-goethe-sprechen-einwaende-mobilitaet`** |
+| Arts and culture | theme | **`b2-goethe-vocab-kunst-kultur`** |
+| Politics and civic participation | theme | **`b2-goethe-sprechen-gespraech-steuern-politik`** |
+| Weighing pros and cons and arguing a position | communication | `b2-goethe-meinungsausdruck-argumentationsstrukturen`<br>**`b2-goethe-schreiben-abwaegen-wohnen-stadt`** |
+| Responding to objections and countering arguments | communication | **`b2-goethe-sprechen-einwaende-mobilitaet`** |
+| Giving a structured presentation | communication | `b2-goethe-sprechen-teil1-vortrag` |
+| Taking the floor, interrupting politely and keeping a conversation on track | communication | **`b2-goethe-sprechen-gespraech-steuern-politik`** |
+| Making assumptions and speculating | communication | **`b2-goethe-sprechen-vermuten-digitalisierung-ki`** |
+| Negotiating and reaching a compromise | communication | `b2-goethe-sprechen-teil2-diskussion` |
+| Making formal enquiries and requests in writing | communication | **`b2-goethe-schreiben-anfrage-bildungssystem`** |
+| Making a formal complaint and stating demands | communication | **`b2-goethe-schreiben-reklamation-verbraucherrechte`** |
+| Summarising and reporting what others said | communication | **`b2-goethe-sprechen-zusammenfassen-medien-werbung`** |
+| Giving and responding to criticism tactfully | communication | **`b2-goethe-sprechen-kritik-besprechung-beruf`** |
+| Reading Part 1 | exam | `b2-goethe-lesen-teil1-forenbeitraege-zuordnen` |
+| Reading Part 2 | exam | `b2-goethe-lesen-teil2-textrekonstruktion` |
+| Reading Part 3 | exam | `b2-goethe-lesen-teil3-sachtext-standpunkte` |
+| Reading Part 4 | exam | `b2-goethe-lesen-teil4-lesermeinungen-ueberschriften` |
+| Reading Part 5 | exam | `b2-goethe-lesen-teil5-richtlinien-ordnungen` |
+| Listening Part 1 | exam | `b2-goethe-hoeren-teil1-alltag-nachrichten` |
+| Listening Part 2 | exam | `b2-goethe-hoeren-teil2-experteninterview` |
+| Listening Part 3 | exam | `b2-goethe-hoeren-teil3-drei-sprecher-zuordnen` |
+| Listening Part 4 | exam | `b2-goethe-hoeren-teil4-fachvortrag` |
+| Writing Part 1 | exam | `b2-goethe-schreiben-teil1-forumsbeitrag` |
+| Writing Part 2 | exam | `b2-goethe-schreiben-teil2-formelle-mitteilung` |
+| Speaking Part 1 | exam | `b2-goethe-sprechen-teil1-vortrag` |
+| Speaking Part 2 | exam | `b2-goethe-sprechen-teil2-diskussion` |
+| Sprachbausteine-style gap-fill practice | exam | **`b2-goethe-sprachbausteine-gegensatz-konnektoren`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `b2-goethe-sprachbausteine-gegensatz-konnektoren` | Sprachbausteine Practice: Contrast and Concession Connectors in Short Texts / Sprachbausteine: Gegensatz und Einräumung in kurzen Texten | 1. Opinions and everyday listening | grammar | 8 | während, wohingegen, zwar … aber, einerseits … andererseits, dennoch and obgleich, practised in a select cloze (email) and a bank cloze (news report), as Sprachbausteine practice. |
+| `b2-goethe-passiv-zeitformen-zustandspassiv` | The Passive in All Tenses, with Modal Verbs, and the Stative Passive / Das Passiv in allen Zeitformen, mit Modalverben und das Zustandspassiv | 1. Opinions and everyday listening | grammar | 8 | The werden-passive in every tense and with modal verbs in subordinate clauses, and the stative passive (sein + Partizip II). |
+| `b2-goethe-passiversatzformen-man-lassen-zu-bar` | Alternatives to the Passive: man, sich lassen, sein + zu, -bar and -lich / Passiversatzformen: man, sich lassen, sein + zu, -bar und -lich | 2. Interviews, reports and modal meaning | grammar | 7 | Passive alternatives: man, sich lassen, sein + zu, and adjectives in -bar and -lich. |
+| `b2-goethe-konjunktiv-2-vergangenheit-als-ob` | Konjunktiv II in the Past and Unreal Comparisons with als ob and als wenn / Konjunktiv II der Vergangenheit und irreale Vergleiche mit als ob und als wenn | 2. Interviews, reports and modal meaning | grammar | 8 | Konjunktiv II in the past (hätte/wäre + Partizip II, double infinitive with modals) and unreal comparisons with als ob, als wenn and als. |
+| `b2-goethe-vermutungen-modalverben-futur` | Assumptions and Claims: muss, dürfte, kann, soll, will and Futur I and II / Vermutungen und Behauptungen: muss, dürfte, kann, soll, will und Futur I und II | 2. Interviews, reports and modal meaning | grammar | 8 | Subjective modals (muss, dürfte, kann for assumptions; soll, will for claims) and Futur I and II for assumptions. |
+| `b2-goethe-konnektoren-indem-sodass-ohne-statt` | Manner and Result: indem, sodass, so … dass, ohne … zu / ohne dass, statt … zu / statt dass / Art und Weise und Folge: indem, sodass, so … dass, ohne … zu / ohne dass, statt … zu / statt dass | 1. Opinions and everyday listening | grammar | 8 | indem, sodass, so … dass, ohne … zu / ohne dass and statt … zu / statt dass, with the zu/dass choice by subject. |
+| `b2-goethe-partizipialattribute-nominalisierung` | Participial Attributes and Nominalisation in Formal Texts / Partizipialattribute und Nominalisierung in formellen Texten | 3. Formal language and presenting | grammar | 8 | Partizip I and II attributes with complements, resolving them into relative clauses, and nominalising verbs and adjectives. |
+| `b2-goethe-genitivpraepositionen-nomen-verb-verbindungen` | Formal Writing: Genitive Prepositions and zur Verfügung stellen, in Frage kommen, in Kauf nehmen / Formell schreiben: Genitivpräpositionen und zur Verfügung stellen, in Frage kommen, in Kauf nehmen | 3. Formal language and presenting | grammar | 8 | aufgrund, infolge, innerhalb, außerhalb, angesichts and bezüglich, plus zur Verfügung stellen, in Frage kommen and in Kauf nehmen. |
+| `b2-goethe-textverweise-feste-praepositionen` | Reference Words (dies, Letzteres, da-Words) and Nouns and Adjectives with Fixed Prepositions / Textverweise (dies, Letzteres, da-Wörter) und Nomen und Adjektive mit festen Präpositionen | 2. Interviews, reports and modal meaning | grammar | 8 | dies, Letzteres and da-words pointing back and forward, with Interesse an, abhängig von, stolz auf and other fixed prepositions. |
+| `b2-goethe-modalpartikeln-doch-ja-mal-eben-halt` | Modal Particles: doch, ja, mal, eben, halt, eigentlich, wohl / Modalpartikeln: doch, ja, mal, eben, halt, eigentlich, wohl | 1. Opinions and everyday listening | grammar | 8 | doch, ja, mal, eben, halt, eigentlich and wohl by function, in a chat cloze with function cues. |
+| `b2-goethe-n-deklination-relativsaetze-dessen-deren-wer` | Describing People: Weak Masculine Nouns and Relative Clauses with dessen, deren and wer / Personen beschreiben: n-Deklination und Relativsätze mit dessen, deren und wer | 2. Interviews, reports and modal meaning | grammar | 8 | Weak masculine nouns in -e, -ent, -ist and -ant, and relative clauses with dessen, deren and wer … der. |
+| `b2-goethe-infinitiv-vergangenheit-passiv` | Infinitive Clauses in the Past and in the Passive: gesehen zu haben, eingeladen zu werden / Infinitivsätze in der Vergangenheit und im Passiv: gesehen zu haben, eingeladen zu werden | 2. Interviews, reports and modal meaning | grammar | 7 | Past infinitives (gesehen zu haben, gegangen zu sein) and passive infinitives (eingeladen zu werden, aufgenommen worden zu sein). |
+| `b2-goethe-schreiben-reklamation-verbraucherrechte` | Consumer Rights and a Formal Complaint with Clear Demands / Verbraucherrechte und eine formelle Reklamation mit klaren Forderungen | 3. Formal language and presenting | writing | 8 | Consumption, customer-service and consumer-rights vocabulary, and a formal complaint letter with a demand and a deadline. |
+| `b2-goethe-schreiben-anfrage-bildungssystem` | Formal Enquiries and Requests about Education and Training / Formelle Anfragen und Bitten zu Schule, Ausbildung und Studium | 3. Formal language and presenting | writing | 8 | The German school and training system, and a formal enquiry letter with indirect questions and polite requests. |
+| `b2-goethe-sprechen-zusammenfassen-medien-werbung` | Summarising and Reporting a News Item on Media and Advertising / Eine Meldung über Medien und Werbung zusammenfassen und wiedergeben | 2. Interviews, reports and modal meaning | speaking | 8 | Media-literacy and advertising vocabulary, and summarising a news item while reporting others with laut, reporting verbs and Konjunktiv I. |
+| `b2-goethe-sprechen-vermuten-digitalisierung-ki` | Speculating about Digitalisation and Artificial Intelligence / Über Digitalisierung und künstliche Intelligenz spekulieren | 2. Interviews, reports and modal meaning | speaking | 8 | Digitalisation and AI vocabulary, and making assumptions with degrees of certainty and speculating with Konjunktiv II. |
+| `b2-goethe-sprechen-einwaende-mobilitaet` | Mobility and Transport Policy: Responding to Objections in a Discussion / Mobilität und Verkehrspolitik: in der Diskussion auf Einwände reagieren | 2. Interviews, reports and modal meaning | speaking | 8 | Mobility and transport-policy vocabulary, and acknowledging and countering objections in a discussion. |
+| `b2-goethe-sprechen-kritik-besprechung-beruf` | Workplace Meetings and Negotiation: Giving and Taking Criticism Tactfully / Besprechungen und Verhandlungen im Beruf: taktvoll Kritik üben und annehmen | 1. Opinions and everyday listening | speaking | 8 | Meeting, negotiation and workplace-communication vocabulary, and giving and responding to criticism tactfully. |
+| `b2-goethe-sprechen-gespraech-steuern-politik` | Politics and Civic Participation: Taking the Floor and Steering a Discussion / Politik und Bürgerbeteiligung: das Wort ergreifen und ein Gespräch steuern | 2. Interviews, reports and modal meaning | speaking | 8 | Politics and civic-participation vocabulary, and taking the floor, interrupting politely and leading a discussion back to the topic. |
+| `b2-goethe-schreiben-abwaegen-wohnen-stadt` | Housing and Urban Development: Weighing Pros and Cons in a Forum Post / Wohnen und Stadtentwicklung: in einem Forumsbeitrag Vor- und Nachteile abwägen | 1. Opinions and everyday listening | writing | 8 | Housing-market and urban-development vocabulary, and weighing pros and cons before a conclusion in a forum post. |
+| `b2-goethe-vocab-karriere-migration` | Vocabulary: Careers, the Changing World of Work, Migration and Integration / Wortschatz: Karriere, Wandel der Arbeitswelt, Migration und Integration | 1. Opinions and everyday listening | vocabulary | 8 | Careers and the changing world of work, migration and integration. |
+| `b2-goethe-vocab-demografie-generationen` | Vocabulary: Social Change, Demographics, Generations and Cohesion / Wortschatz: gesellschaftlicher Wandel, Demografie, Generationen und Zusammenhalt | 1. Opinions and everyday listening | vocabulary | 8 | Social change and demographics, generations and social cohesion. |
+| `b2-goethe-vocab-klimawandel-klimaschutz` | Vocabulary: Climate Change and Climate Protection / Wortschatz: Klimawandel und Klimaschutz | 2. Interviews, reports and modal meaning | vocabulary | 6 | Climate change and climate protection, completing the sustainability vocabulary. |
+| `b2-goethe-vocab-gesundheit-ernaehrung-stress` | Vocabulary: Healthy Lifestyle, Nutrition and Stress / Wortschatz: gesunder Lebensstil, Ernährung und Stress | 1. Opinions and everyday listening | vocabulary | 7 | Healthy lifestyle, nutrition and stress. |
+| `b2-goethe-vocab-kunst-kultur` | Vocabulary: Arts and Culture / Wortschatz: Kunst und Kultur | 1. Opinions and everyday listening | vocabulary | 7 | Arts and culture: exhibitions, performances, reviews, cultural funding and heritage. |
+
+### 3. Concept links added
+
+None for goethe B2. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- The existing lessons were credited only where their explanation teaches the item and at least 2 exercises practise it. Every part a label names needs at least 2 keyed practices.
+- **Supplements:** eight existing lessons cover their item only in part. Each has a new lesson mapped beside it:
+  - g-partizipialattribute (`b2-goethe-partizipialkonstruktionen-verdichtung`): Partizip I and resolving into relative clauses were under 2. Completed by `b2-goethe-partizipialattribute-nominalisierung`.
+  - g-modalverben-subjektiv (`b2-goethe-subjektive-bedeutung-modalverben`): every modal was keyed at most once, and dürfte and kann not at all. Completed by `b2-goethe-vermutungen-modalverben-futur`.
+  - g-nomen-verb-verbindungen-formell (`b2-goethe-feste-nomen-verb-gefuege`): zur Verfügung stellen, in Frage kommen and in Kauf nehmen were not keyed twice. Completed by `b2-goethe-genitivpraepositionen-nomen-verb-verbindungen`.
+  - g-textverweise (`b2-goethe-textkohaesion-satzverflechtung`): Letzteres and da-words were missing. Completed by `b2-goethe-textverweise-feste-praepositionen`.
+  - t-nachhaltigkeit-klima (`b2-goethe-vocab-nachhaltigkeit-umweltschutz`): climate protection was missing. Completed by `b2-goethe-vocab-klimawandel-klimaschutz`.
+  - t-ehrenamt-zusammenleben (`b2-goethe-vocab-gesellschaft-zusammenleben`): generations and cohesion were keyed once each. Completed by `b2-goethe-vocab-demografie-generationen`.
+  - t-bildungschancen (`b2-goethe-vocab-bildung-arbeitswelt`): education systems was keyed once. Completed by `b2-goethe-schreiben-anfrage-bildungssystem`.
+  - k-argumentieren-pro-contra (`b2-goethe-meinungsausdruck-argumentationsstrukturen`): weighing pros and cons was not keyed. Completed by `b2-goethe-schreiben-abwaegen-wohnen-stadt`.
+- **Partial listings** (existing lessons listed under one key only; none is repeated under an exam key):
+  - The eight lessons above are each listed under their own item only.
+  - `b2-goethe-schreiben-teil2-formelle-mitteilung` keys one request and one demand, but is listed under Writing Part 2 only. Formal enquiries and complaints are carried by the two new writing lessons.
+  - `b2-goethe-indirekte-rede-konjunktiv-i` keys reporting, but not summarising. It is listed under Konjunktiv I only, and summarising and reporting are carried by `b2-goethe-sprechen-zusammenfassen-medien-werbung`.
+  - `b2-goethe-sprechen-teil2-diskussion` is listed under Speaking Part 2 and under negotiating a compromise, where it meets the rule with exactly 2 keys (a compromise proposal and the conclusion part of its spoken response). Responding to objections and steering the conversation are carried by new speaking lessons.
+  - `b2-goethe-sprechen-teil1-vortrag` is listed under Speaking Part 1 and under giving a presentation, meeting the rule for both.
+- **Label mismatch notes** (existing lessons, not edited):
+  - `b2-goethe-lesen-teil4-lesermeinungen-ueberschriften` gives the wrong counts in its explanation (8 statements, 6 of 7 headings). Its matching exercise uses the real format (headings onto opinions, one opinion left over), so it is credited to Reading Part 4.
+  - `b2-goethe-hoeren-teil3-drei-sprecher-zuordnen` says 7 statements, while the format has 6. Its exercise is the real who-says-what task, played once.
+  - `b2-goethe-vocab-bildung-arbeitswelt` has "Digitalisation" in its English title but teaches none; digitalisation is carried by `b2-goethe-sprechen-vermuten-digitalisierung-ki`.
+- All 5 reading parts, all 4 listening parts, both writing parts and both speaking parts were already covered by the existing skill lessons, with their real task formats and replay rules.
+- **Pairs:** most new lessons cover two inventory items, each with its own explanation section and at least 2 practices of its own. The grammar pairs are passive + stative passive, Konjunktiv II past + als ob, modals + Futur, participles + nominalisation, genitive prepositions + noun-verb phrases, reference words + fixed prepositions, and n-declension + relative clauses. The theme-function pairs are consumer rights + complaint, education + enquiry, media + summarising, digitalisation + speculating, mobility + objections, workplace + criticism, politics + steering a discussion, and housing + weighing pros and cons. The theme pairs are careers + migration, and demographics + generations.
+- The Sprachbausteine lesson (`b2-goethe-sprachbausteine-gegensatz-konnektoren`) has a select-mode cloze over an email and a bank-mode cloze over a local news report. The bank has 8 words for 5 gaps and is not in gap order. The Goethe B2 exam has no Sprachbausteine part; the lesson says so.
+- **Close synonyms:** aufgrund, infolge and angesichts; während and wohingegen; eben and halt; and the modal particles are never offered together where two would fit. The particle cloze names the function of every gap.
+- All 8 new writing and speaking lessons went through the merge script. Each keeps 7 auto-graded exercises for test-out and review. The letters are within the B2 range (100–150 or 150–200 words).
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about a quarter of the answers.
+- **Placement:** lessons sit at the lowest rank their prerequisites and difficulty allow.
+  - Rank 1 takes the connector, passive and particle grammar, the society, careers, health and culture themes, criticism at work, and the forum post.
+  - Rank 2 takes the modal, Konjunktiv, infinitive, relative-clause and reference-word grammar, the climate supplement, and the speaking lessons built on the existing discussion and reported-speech lessons.
+  - Rank 3 takes the formal-language grammar and the two formal letters, which build on the existing Schreiben Teil 2 lesson.
+  - Rank 4 is unchanged.

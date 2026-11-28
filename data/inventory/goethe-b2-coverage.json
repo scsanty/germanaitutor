@@ -63,12 +63,15 @@
     "b2-goethe-textkohaesion-satzverflechtung",
     "b2-goethe-textverweise-feste-praepositionen"
   ],
-  "t-karriere-arbeitswelt": [],
+  "t-karriere-arbeitswelt": [
+    "b2-goethe-vocab-karriere-migration"
+  ],
   "t-kommunikation-beruf": [
     "b2-goethe-sprechen-kritik-besprechung-beruf"
   ],
   "t-nachhaltigkeit-klima": [
-    "b2-goethe-vocab-nachhaltigkeit-umweltschutz"
+    "b2-goethe-vocab-nachhaltigkeit-umweltschutz",
+    "b2-goethe-vocab-klimawandel-klimaschutz"
   ],
   "t-digitalisierung": [
     "b2-goethe-sprechen-vermuten-digitalisierung-ki"
@@ -79,24 +82,38 @@
   "t-konsum-verbraucherrechte": [
     "b2-goethe-schreiben-reklamation-verbraucherrechte"
   ],
-  "t-gesellschaft-demografie": [],
-  "t-ehrenamt-zusammenleben": [
-    "b2-goethe-vocab-gesellschaft-zusammenleben"
+  "t-gesellschaft-demografie": [
+    "b2-goethe-vocab-demografie-generationen"
   ],
-  "t-migration-integration": [],
+  "t-ehrenamt-zusammenleben": [
+    "b2-goethe-vocab-gesellschaft-zusammenleben",
+    "b2-goethe-vocab-demografie-generationen"
+  ],
+  "t-migration-integration": [
+    "b2-goethe-vocab-karriere-migration"
+  ],
   "t-bildungschancen": [
     "b2-goethe-vocab-bildung-arbeitswelt",
     "b2-goethe-schreiben-anfrage-bildungssystem"
   ],
-  "t-gesundheit-lebensstil": [],
-  "t-wohnen-stadtentwicklung": [],
+  "t-gesundheit-lebensstil": [
+    "b2-goethe-vocab-gesundheit-ernaehrung-stress"
+  ],
+  "t-wohnen-stadtentwicklung": [
+    "b2-goethe-schreiben-abwaegen-wohnen-stadt"
+  ],
   "t-mobilitaet": [
     "b2-goethe-sprechen-einwaende-mobilitaet"
   ],
-  "t-kultur-kunst": [],
-  "t-politik-beteiligung": [],
+  "t-kultur-kunst": [
+    "b2-goethe-vocab-kunst-kultur"
+  ],
+  "t-politik-beteiligung": [
+    "b2-goethe-sprechen-gespraech-steuern-politik"
+  ],
   "k-argumentieren-pro-contra": [
-    "b2-goethe-meinungsausdruck-argumentationsstrukturen"
+    "b2-goethe-meinungsausdruck-argumentationsstrukturen",
+    "b2-goethe-schreiben-abwaegen-wohnen-stadt"
   ],
   "k-einwaende-entkraeften": [
     "b2-goethe-sprechen-einwaende-mobilitaet"
@@ -104,7 +121,9 @@
   "k-praesentation-halten": [
     "b2-goethe-sprechen-teil1-vortrag"
   ],
-  "k-gespraech-steuern": [],
+  "k-gespraech-steuern": [
+    "b2-goethe-sprechen-gespraech-steuern-politik"
+  ],
   "k-vermuten-spekulieren": [
     "b2-goethe-sprechen-vermuten-digitalisierung-ki"
   ],
@@ -183,6 +202,13 @@
     "b2-goethe-sprechen-zusammenfassen-medien-werbung",
     "b2-goethe-sprechen-vermuten-digitalisierung-ki",
     "b2-goethe-sprechen-einwaende-mobilitaet",
-    "b2-goethe-sprechen-kritik-besprechung-beruf"
+    "b2-goethe-sprechen-kritik-besprechung-beruf",
+    "b2-goethe-sprechen-gespraech-steuern-politik",
+    "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+    "b2-goethe-vocab-karriere-migration",
+    "b2-goethe-vocab-demografie-generationen",
+    "b2-goethe-vocab-klimawandel-klimaschutz",
+    "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+    "b2-goethe-vocab-kunst-kultur"
   ]
 }

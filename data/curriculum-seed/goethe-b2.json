@@ -1,5 +1,5 @@
 {
-  "seedVersion": "21",
+  "seedVersion": "22",
   "formatVersion": 3,
   "track": "goethe",
   "level": "B2",
@@ -846,6 +846,167 @@
         "Ich gebe Ihnen Bescheid, sobald ich mit der Abteilung gesprochen habe.",
         "Der Bericht ist sehr gründlich. Es wäre aber gut, wenn er etwas kürzer wäre.",
         "Danke für den Hinweis, das werde ich beim nächsten Mal berücksichtigen."
+      ]
+    },
+    {
+      "id": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "speaking",
+      "title": "Politics and Civic Participation: Taking the Floor and Steering a Discussion",
+      "explanation": "Part 1, politics and civic participation. Politics: die Wahl, die Wahlbeteiligung (the share of people who vote), die Regierung, die Opposition (the parties that check and criticise the government), die Partei, das Wahlalter. Participation: sich engagieren, die Bürgerinitiative (citizens organising around a local issue), der Bürgerentscheid (a direct local vote), die Demonstration, eine Petition unterschreiben.\nPart 2, steering a conversation. To take the floor, ask or announce politely: Darf ich dazu auch etwas sagen? Ich würde gern etwas ergänzen. To interrupt politely, apologise and be brief: Entschuldigung, wenn ich Sie kurz unterbreche, aber … Darf ich da kurz einhaken? To keep the conversation on track, name the digression and lead back: Das ist ein interessanter Punkt, aber kommen wir doch wieder auf unsere eigentliche Frage zurück. In the Goethe discussion this shows active interaction, but don't dominate: let your partner finish.",
+      "examples": [
+        "Ich würde dazu gern etwas ergänzen.",
+        "Darf ich da kurz einhaken?",
+        "Die Wahlbeteiligung bei jungen Menschen ist oft niedrig.",
+        "Eine Bürgerinitiative sammelt Unterschriften gegen die neue Straße."
+      ],
+      "titleDe": "Politik und Bürgerbeteiligung: das Wort ergreifen und ein Gespräch steuern",
+      "explanationDe": "Teil 1, Politik und Bürgerbeteiligung. Politik: die Wahl, die Wahlbeteiligung (der Anteil der Menschen, die wählen), die Regierung, die Opposition (die Parteien, die die Regierung kontrollieren und kritisieren), die Partei, das Wahlalter. Beteiligung: sich engagieren, die Bürgerinitiative (Bürger organisieren sich für ein Thema vor Ort), der Bürgerentscheid (eine direkte Abstimmung in der Gemeinde), die Demonstration, eine Petition unterschreiben.\nTeil 2, ein Gespräch steuern. Um das Wort zu ergreifen, fragen oder sagen Sie es höflich: Darf ich dazu auch etwas sagen? Ich würde gern etwas ergänzen. Um höflich zu unterbrechen, entschuldigen Sie sich und fassen sich kurz: Entschuldigung, wenn ich Sie kurz unterbreche, aber … Darf ich da kurz einhaken? Um beim Thema zu bleiben, nennen Sie die Abschweifung und führen zurück: Das ist ein interessanter Punkt, aber kommen wir doch wieder auf unsere eigentliche Frage zurück. In der Goethe-Diskussion zeigt das aktive Interaktion, aber dominieren Sie nicht: Lassen Sie Ihren Partner ausreden.",
+      "examplesDe": [
+        "Ich würde dazu gern etwas ergänzen.",
+        "Darf ich da kurz einhaken?",
+        "Die Wahlbeteiligung bei jungen Menschen ist oft niedrig.",
+        "Eine Bürgerinitiative sammelt Unterschriften gegen die neue Straße."
+      ]
+    },
+    {
+      "id": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "writing",
+      "title": "Housing and Urban Development: Weighing Pros and Cons in a Forum Post",
+      "explanation": "Part 1, the housing market and urban development. Housing market: die Miete, die Mieterhöhung, die Mietpreisbremse (a rule that limits rent rises in new contracts), die Wohnungsnot (a shortage of housing), der Sozialwohnungsbau, die Eigentumswohnung. Urban development: die Gentrifizierung (a district is upgraded, rents rise and poorer residents move away), das Neubaugebiet, die Grünfläche (green space), ein Gelände umnutzen, das Stadtviertel aufwerten.\nPart 2, weighing pros and cons. A good argument shows both sides before it decides. Introduce the advantages (Für … spricht, dass …; Ein Vorteil ist …) and the disadvantages (Dagegen spricht, dass …; Ein Nachteil besteht darin, dass …), or put them side by side with einerseits … andererseits. Then draw a conclusion and take a position: Wägt man alle Argumente ab, überwiegen meiner Meinung nach die Vorteile. This weighing is what Goethe Schreiben Teil 1 asks for in its point on advantages and disadvantages.",
+      "examples": [
+        "Ein Vorteil der Mietpreisbremse ist, dass Mieten in der Stadt bezahlbar bleiben.",
+        "Dagegen spricht, dass private Investoren dann weniger neue Wohnungen bauen.",
+        "In vielen Großstädten führt die Gentrifizierung zu sozialen Konflikten.",
+        "Wägt man alle Argumente ab, ist ein Park für das Viertel wichtiger als ein Parkhaus."
+      ],
+      "titleDe": "Wohnen und Stadtentwicklung: in einem Forumsbeitrag Vor- und Nachteile abwägen",
+      "explanationDe": "Teil 1, Wohnungsmarkt und Stadtentwicklung. Wohnungsmarkt: die Miete, die Mieterhöhung, die Mietpreisbremse (eine Regel, die Mieterhöhungen bei neuen Verträgen begrenzt), die Wohnungsnot, der Sozialwohnungsbau, die Eigentumswohnung. Stadtentwicklung: die Gentrifizierung (ein Viertel wird aufgewertet, die Mieten steigen, und ärmere Bewohner ziehen weg), das Neubaugebiet, die Grünfläche, ein Gelände umnutzen, das Stadtviertel aufwerten.\nTeil 2, Vor- und Nachteile abwägen. Eine gute Argumentation zeigt beide Seiten, bevor sie entscheidet. Nennen Sie die Vorteile (Für … spricht, dass …; Ein Vorteil ist …) und die Nachteile (Dagegen spricht, dass …; Ein Nachteil besteht darin, dass …) oder stellen Sie sie mit einerseits … andererseits gegenüber. Ziehen Sie dann ein Fazit und beziehen Sie Stellung: Wägt man alle Argumente ab, überwiegen meiner Meinung nach die Vorteile. Genau dieses Abwägen verlangt Goethe Schreiben Teil 1 im Punkt zu Vor- und Nachteilen.",
+      "examplesDe": [
+        "Ein Vorteil der Mietpreisbremse ist, dass Mieten in der Stadt bezahlbar bleiben.",
+        "Dagegen spricht, dass private Investoren dann weniger neue Wohnungen bauen.",
+        "In vielen Großstädten führt die Gentrifizierung zu sozialen Konflikten.",
+        "Wägt man alle Argumente ab, ist ein Park für das Viertel wichtiger als ein Parkhaus."
+      ]
+    },
+    {
+      "id": "b2-goethe-vocab-karriere-migration",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Careers, the Changing World of Work, Migration and Integration",
+      "explanation": "Part 1, careers and the changing world of work. Careers: die Karriere, die Beförderung (a promotion to a higher position), die Weiterbildung or Fortbildung, sich beruflich neu orientieren, der Quereinstieg. The world of work is changing: der Fachkräftemangel (a shortage of skilled workers), flexible Arbeitszeiten, mobiles Arbeiten, die Projektarbeit, die Automatisierung. Many people no longer stay in one company for their whole working life.\nPart 2, migration and integration. Migration: die Zuwanderung, der Zuwanderer or die Zugewanderte, die Flucht, das Asyl (protection for people fleeing war or persecution), der Aufenthaltstitel (permission to live in a country), die Anerkennung von Abschlüssen. Integration: der Integrationskurs (an official course with German lessons and lessons on society), am gesellschaftlichen Leben teilnehmen, die Vielfalt, die Chancengleichheit. Germany recruits skilled workers abroad, so the two topics are closely connected.",
+      "examples": [
+        "Wegen des Fachkräftemangels suchen viele Kliniken Pflegekräfte im Ausland.",
+        "Nach ihrer Beförderung leitet sie ein Team von zwölf Personen.",
+        "Die Anerkennung seines Abschlusses hat fast ein Jahr gedauert.",
+        "Im Integrationskurs hat sie viele Menschen aus anderen Ländern kennengelernt."
+      ],
+      "titleDe": "Wortschatz: Karriere, Wandel der Arbeitswelt, Migration und Integration",
+      "explanationDe": "Teil 1, Karriere und Wandel der Arbeitswelt. Karriere: die Karriere, die Beförderung (eine höhere Position im Unternehmen), die Weiterbildung oder Fortbildung, sich beruflich neu orientieren, der Quereinstieg. Die Arbeitswelt verändert sich: der Fachkräftemangel (es fehlen gut ausgebildete Arbeitskräfte), flexible Arbeitszeiten, mobiles Arbeiten, die Projektarbeit, die Automatisierung. Viele Menschen bleiben nicht mehr ihr ganzes Arbeitsleben in einer Firma.\nTeil 2, Migration und Integration. Migration: die Zuwanderung, der Zuwanderer oder die Zugewanderte, die Flucht, das Asyl (Schutz für Menschen, die vor Krieg oder Verfolgung fliehen), der Aufenthaltstitel (die Erlaubnis, in einem Land zu leben), die Anerkennung von Abschlüssen. Integration: der Integrationskurs (ein offizieller Kurs mit Deutschunterricht und Informationen über die Gesellschaft), am gesellschaftlichen Leben teilnehmen, die Vielfalt, die Chancengleichheit. Deutschland wirbt Fachkräfte im Ausland an, deshalb hängen beide Themen eng zusammen.",
+      "examplesDe": [
+        "Wegen des Fachkräftemangels suchen viele Kliniken Pflegekräfte im Ausland.",
+        "Nach ihrer Beförderung leitet sie ein Team von zwölf Personen.",
+        "Die Anerkennung seines Abschlusses hat fast ein Jahr gedauert.",
+        "Im Integrationskurs hat sie viele Menschen aus anderen Ländern kennengelernt."
+      ]
+    },
+    {
+      "id": "b2-goethe-vocab-demografie-generationen",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Social Change, Demographics, Generations and Cohesion",
+      "explanation": "Part 1, social change and demographics. Social change: der gesellschaftliche Wandel, neue Lebensformen (living alone, single parents, patchwork families), die Individualisierung, die Gleichberechtigung. Demographics: der demografische Wandel (the population is getting older and fewer children are born), die Lebenserwartung (how long people live on average), die Geburtenrate, die alternde Gesellschaft, der Anteil der über Achtzigjährigen.\nPart 2, generations and social cohesion. Generations: Jung und Alt, der Generationenkonflikt (a dispute between young and old about values or interests), der Generationenvertrag (younger people's contributions pay the pensions of older people), das Mehrgenerationenhaus. Cohesion: der Zusammenhalt, die Nachbarschaftshilfe, das Miteinander, die Solidarität, der Einsamkeit entgegenwirken.",
+      "examples": [
+        "Die Geburtenrate ist in Deutschland seit Jahren niedrig.",
+        "Wegen des demografischen Wandels fehlen in vielen Regionen junge Familien.",
+        "Beim Erzählcafé treffen sich Jung und Alt jeden Donnerstag.",
+        "Die Nachbarschaftshilfe stärkt das Miteinander im Dorf."
+      ],
+      "titleDe": "Wortschatz: gesellschaftlicher Wandel, Demografie, Generationen und Zusammenhalt",
+      "explanationDe": "Teil 1, gesellschaftlicher Wandel und Demografie. Wandel: der gesellschaftliche Wandel, neue Lebensformen (allein leben, Alleinerziehende, Patchworkfamilien), die Individualisierung, die Gleichberechtigung. Demografie: der demografische Wandel (die Bevölkerung wird älter, und es werden weniger Kinder geboren), die Lebenserwartung (wie lange Menschen im Durchschnitt leben), die Geburtenrate, die alternde Gesellschaft, der Anteil der über Achtzigjährigen.\nTeil 2, Generationen und Zusammenhalt. Generationen: Jung und Alt, der Generationenkonflikt (ein Streit zwischen Jung und Alt über Werte oder Interessen), der Generationenvertrag (die Beiträge der Jüngeren bezahlen die Renten der Älteren), das Mehrgenerationenhaus. Zusammenhalt: der Zusammenhalt, die Nachbarschaftshilfe, das Miteinander, die Solidarität, der Einsamkeit entgegenwirken.",
+      "examplesDe": [
+        "Die Geburtenrate ist in Deutschland seit Jahren niedrig.",
+        "Wegen des demografischen Wandels fehlen in vielen Regionen junge Familien.",
+        "Beim Erzählcafé treffen sich Jung und Alt jeden Donnerstag.",
+        "Die Nachbarschaftshilfe stärkt das Miteinander im Dorf."
+      ]
+    },
+    {
+      "id": "b2-goethe-vocab-klimawandel-klimaschutz",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Climate Change and Climate Protection",
+      "explanation": "This lesson adds the climate words to the sustainability vocabulary. Climate change: der Klimawandel, die Erderwärmung (the warming of the earth), die Treibhausgase (gases such as CO₂ that heat the atmosphere), der Ausstoß (the amount released into the air), die Dürre, das Extremwetter, schmelzende Gletscher. Climate protection: der Klimaschutz, die erneuerbaren Energien (energy from sun, wind and water that does not run out), der Kohleausstieg, die Wärmedämmung of buildings, klimaneutral (no more greenhouse gases are released than are offset), den CO₂-Ausstoß senken, die Klimaziele erreichen.",
+      "examples": [
+        "Im letzten Sommer hat eine lange Dürre die Ernte stark beschädigt.",
+        "Die Stadt möchte bis 2040 klimaneutral sein.",
+        "Der Kohleausstieg ist ein wichtiger Schritt für den Klimaschutz.",
+        "Extremwetter wie Starkregen wird durch den Klimawandel häufiger."
+      ],
+      "titleDe": "Wortschatz: Klimawandel und Klimaschutz",
+      "explanationDe": "Diese Lektion ergänzt den Wortschatz zur Nachhaltigkeit um Wörter zum Klima. Klimawandel: der Klimawandel, die Erderwärmung, die Treibhausgase (Gase wie CO₂, die die Atmosphäre erwärmen), der Ausstoß (die Menge, die in die Luft gelangt), die Dürre, das Extremwetter, schmelzende Gletscher. Klimaschutz: der Klimaschutz, die erneuerbaren Energien (Energie aus Sonne, Wind und Wasser, die nicht ausgeht), der Kohleausstieg, die Wärmedämmung von Gebäuden, klimaneutral (es werden nicht mehr Treibhausgase ausgestoßen, als ausgeglichen werden), den CO₂-Ausstoß senken, die Klimaziele erreichen.",
+      "examplesDe": [
+        "Im letzten Sommer hat eine lange Dürre die Ernte stark beschädigt.",
+        "Die Stadt möchte bis 2040 klimaneutral sein.",
+        "Der Kohleausstieg ist ein wichtiger Schritt für den Klimaschutz.",
+        "Extremwetter wie Starkregen wird durch den Klimawandel häufiger."
+      ]
+    },
+    {
+      "id": "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Healthy Lifestyle, Nutrition and Stress",
+      "explanation": "Healthy lifestyle: der Lebensstil, sich bewegen (to be physically active), regelmäßig Sport treiben, ausreichend schlafen, auf seine Gesundheit achten, die Vorsorgeuntersuchung. Nutrition: die Ernährung, sich ausgewogen ernähren (eating the right amount of all important nutrients), vegetarisch (no meat or fish) and vegan (no animal products at all), die Vollkornprodukte, der Zucker, das Übergewicht. Stress: unter Stress stehen, der Leistungsdruck, das Burn-out (complete exhaustion, often after long-term stress), Stress abbauen, sich entspannen, die Work-Life-Balance (the balance between work and private life).",
+      "examples": [
+        "Seit ich mich ausgewogen ernähre, bin ich viel seltener krank.",
+        "Viele Schüler stehen vor den Prüfungen unter großem Leistungsdruck.",
+        "Er geht einmal im Jahr zur Vorsorgeuntersuchung.",
+        "Am Wochenende entspanne ich mich am liebsten im Garten."
+      ],
+      "titleDe": "Wortschatz: gesunder Lebensstil, Ernährung und Stress",
+      "explanationDe": "Gesunder Lebensstil: der Lebensstil, sich bewegen, regelmäßig Sport treiben, ausreichend schlafen, auf seine Gesundheit achten, die Vorsorgeuntersuchung. Ernährung: die Ernährung, sich ausgewogen ernähren (von allen wichtigen Nährstoffen die richtige Menge essen), vegetarisch (ohne Fleisch und Fisch) und vegan (ganz ohne tierische Produkte), die Vollkornprodukte, der Zucker, das Übergewicht. Stress: unter Stress stehen, der Leistungsdruck, das Burn-out (völlige Erschöpfung, oft nach langem Stress), Stress abbauen, sich entspannen, die Work-Life-Balance (das Gleichgewicht zwischen Beruf und Privatleben).",
+      "examplesDe": [
+        "Seit ich mich ausgewogen ernähre, bin ich viel seltener krank.",
+        "Viele Schüler stehen vor den Prüfungen unter großem Leistungsdruck.",
+        "Er geht einmal im Jahr zur Vorsorgeuntersuchung.",
+        "Am Wochenende entspanne ich mich am liebsten im Garten."
+      ]
+    },
+    {
+      "id": "b2-goethe-vocab-kunst-kultur",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Arts and Culture",
+      "explanation": "Arts: die Kunst, das Gemälde (a painting), die Skulptur, die Ausstellung, die Vernissage (the opening of an art exhibition), der Maler and die Künstlerin, die Aufführung (a play, concert or opera in front of an audience), die Inszenierung, die Kritik (a review) written by a Kritiker. Culture: das Kulturangebot of a city, die Kulturförderung (the state or foundations support theatres, museums and artists with money), das kulturelle Erbe (buildings, traditions and art left by earlier generations), die Eintrittskarte, ausverkauft, das Publikum.",
+      "examples": [
+        "Die neue Inszenierung hat beim Publikum viel Beifall bekommen.",
+        "Die Ausstellung zeigt Skulpturen aus drei Jahrhunderten.",
+        "Ohne Kulturförderung müssten viele kleine Theater schließen.",
+        "Das Kulturangebot in unserer Stadt ist erstaunlich groß."
+      ],
+      "titleDe": "Wortschatz: Kunst und Kultur",
+      "explanationDe": "Kunst: die Kunst, das Gemälde, die Skulptur, die Ausstellung, die Vernissage (die Eröffnung einer Kunstausstellung), der Maler und die Künstlerin, die Aufführung (ein Theaterstück, Konzert oder eine Oper vor Publikum), die Inszenierung, die Kritik, die ein Kritiker schreibt. Kultur: das Kulturangebot einer Stadt, die Kulturförderung (der Staat oder Stiftungen unterstützen Theater, Museen und Künstler mit Geld), das kulturelle Erbe (Bauwerke, Traditionen und Kunst, die frühere Generationen hinterlassen haben), die Eintrittskarte, ausverkauft, das Publikum.",
+      "examplesDe": [
+        "Die neue Inszenierung hat beim Publikum viel Beifall bekommen.",
+        "Die Ausstellung zeigt Skulpturen aus drei Jahrhunderten.",
+        "Ohne Kulturförderung müssten viele kleine Theater schließen.",
+        "Das Kulturangebot in unserer Stadt ist erstaunlich groß."
       ]
     }
   ],
@@ -5114,6 +5275,738 @@
         "modelAnswer": "Herr Simon, vielen Dank für die Präsentation. Das Projekt finde ich sehr überzeugend, und die Grafiken waren klar. Mir ist allerdings aufgefallen, dass Sie sehr schnell gesprochen haben, sodass ich nicht allen Punkten folgen konnte. Außerdem hat die Präsentation länger gedauert als geplant. Vielleicht könnten Sie beim nächsten Mal ein, zwei Folien weglassen. Zu Ihrem Hinweis: Da haben Sie recht, die Zahlen kamen spät. Ich musste noch auf Daten aus der Buchhaltung warten, aber ich hätte Ihnen früher Bescheid geben sollen. Nächstes Mal schicke ich Ihnen die Unterlagen spätestens zwei Tage vorher.",
         "minSeconds": 60
       }
+    },
+    {
+      "id": "b2-goethe-sprechen-gespraech-steuern-politik__ex0",
+      "lessonId": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie ergreifen Sie in einer Diskussion höflich das Wort?",
+        "options": [
+          "Darf ich dazu auch etwas sagen?",
+          "Sei jetzt endlich still!",
+          "Ich rede jetzt.",
+          "Hören Sie sofort auf!"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-goethe-sprechen-gespraech-steuern-politik__ex1",
+      "lessonId": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Entschuldigung, wenn ich Sie kurz ___, aber das stimmt so nicht ganz. (unterbrechen, ich)",
+        "correctAnswer": "unterbreche"
+      }
+    },
+    {
+      "id": "b2-goethe-sprechen-gespraech-steuern-politik__ex2",
+      "lessonId": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Diskussion schweift vom Thema ab. Welcher Satz führt zur Frage zurück?",
+        "options": [
+          "Was gibt es heute eigentlich zum Mittagessen?",
+          "Kommen wir doch wieder auf unsere eigentliche Frage zurück.",
+          "Das ist mir alles zu langweilig.",
+          "Ich muss leider gleich gehen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-goethe-sprechen-gespraech-steuern-politik__ex3",
+      "lessonId": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist ein „Bürgerentscheid“?",
+        "options": [
+          "Der Bürgermeister entscheidet allein.",
+          "Eine Partei wählt ihren Vorsitzenden.",
+          "Die Bürger einer Gemeinde stimmen direkt über eine Frage ab.",
+          "Das Parlament beschließt ein Gesetz."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-goethe-sprechen-gespraech-steuern-politik__ex4",
+      "lessonId": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Bei der letzten Bundestagswahl lag die ___ bei über 70 Prozent. (the share of people who voted)",
+        "correctAnswer": "Wahlbeteiligung"
+      }
+    },
+    {
+      "id": "b2-goethe-sprechen-gespraech-steuern-politik__ex5",
+      "lessonId": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was macht eine Partei in der Opposition?",
+        "options": [
+          "Sie regiert das Land.",
+          "Sie organisiert die Wahlen.",
+          "Sie spricht Urteile vor Gericht.",
+          "Sie kontrolliert und kritisiert die Regierung."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-goethe-sprechen-gespraech-steuern-politik__ex6",
+      "lessonId": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Viele Anwohner engagieren sich in einer ___, um gegen den Bau einer Autobahn zu protestieren. (a group of citizens who organise around a local issue)",
+        "correctAnswer": "Bürgerinitiative"
+      }
+    },
+    {
+      "id": "b2-goethe-sprechen-gespraech-steuern-politik__ex7",
+      "lessonId": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "track": "goethe",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Take part in the discussion: take the floor politely, interrupt your partner politely when he moves off the topic, and lead the conversation back to the question.",
+          "de": "Beteiligen Sie sich an der Diskussion: Ergreifen Sie höflich das Wort, unterbrechen Sie Ihren Partner höflich, wenn er vom Thema abschweift, und führen Sie das Gespräch zur Frage zurück."
+        },
+        "prompt": "Diskussionsfrage: „Sollten junge Menschen schon mit sechzehn Jahren bei Bundestagswahlen wählen dürfen?“ Ihr Partner hat lange gesprochen und erzählt jetzt von seinem Urlaub in Italien und den Wahlplakaten dort. Ergreifen Sie das Wort, unterbrechen Sie höflich und bringen Sie das Gespräch zurück zum Thema. Sagen Sie dann Ihre Meinung.",
+        "modelAnswer": "Entschuldigung, wenn ich Sie kurz unterbreche. Das klingt nach einem schönen Urlaub, aber darf ich dazu auch etwas sagen? Kommen wir doch wieder auf unsere eigentliche Frage zurück, nämlich das Wahlalter. Ich bin dafür, dass Jugendliche ab sechzehn wählen dürfen. Viele politische Entscheidungen, zum Beispiel beim Klimaschutz oder bei der Bildung, betreffen junge Menschen am längsten. Wer früh wählen darf, interessiert sich vielleicht auch früher für Politik, und die Wahlbeteiligung könnte langfristig steigen. Was meinen Sie dazu?",
+        "minSeconds": 60
+      }
+    },
+    {
+      "id": "b2-goethe-schreiben-abwaegen-wohnen-stadt__ex0",
+      "lessonId": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet „Mietpreisbremse“?",
+        "options": [
+          "ein Rabatt für Studierende",
+          "eine Regel, die starke Mieterhöhungen bei neuen Verträgen begrenzt",
+          "eine Strafe für Mieter, die zu spät zahlen",
+          "ein Kredit für den Kauf eines Hauses"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-goethe-schreiben-abwaegen-wohnen-stadt__ex1",
+      "lessonId": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "In vielen Großstädten gibt es zu wenige Wohnungen für zu viele Interessenten. Man spricht von ___. (a severe shortage of housing)",
+        "correctAnswer": "Wohnungsnot",
+        "acceptableVariants": [
+          "Wohnungsmangel",
+          "Wohnraummangel"
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-schreiben-abwaegen-wohnen-stadt__ex2",
+      "lessonId": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist „Gentrifizierung“?",
+        "options": [
+          "Ein Stadtviertel wird aufgewertet, die Mieten steigen, und ärmere Bewohner ziehen weg.",
+          "Eine Stadt baut neue Autobahnen.",
+          "Ein Dorf wird offiziell zur Stadt.",
+          "Alte Häuser werden abgerissen und nicht ersetzt."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-goethe-schreiben-abwaegen-wohnen-stadt__ex3",
+      "lessonId": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Parks und andere ___ sind wichtig für das Klima in der Stadt. (green spaces, plural)",
+        "correctAnswer": "Grünflächen",
+        "acceptableVariants": [
+          "Grünanlagen"
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-schreiben-abwaegen-wohnen-stadt__ex4",
+      "lessonId": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Formulierung wägt Vor- und Nachteile ab?",
+        "options": [
+          "Hochhäuser finde ich einfach toll.",
+          "Hochhäuser gibt es in jeder Großstadt.",
+          "Einerseits schaffen Hochhäuser viel Wohnraum, andererseits wirken sie oft anonym.",
+          "Ich mag keine Hochhäuser."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-goethe-schreiben-abwaegen-wohnen-stadt__ex5",
+      "lessonId": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Für den Neubau ___, dass viele Familien endlich eine bezahlbare Wohnung bekommen. (to speak in favour; sprechen, es)",
+        "correctAnswer": "spricht"
+      }
+    },
+    {
+      "id": "b2-goethe-schreiben-abwaegen-wohnen-stadt__ex6",
+      "lessonId": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Mit welchem Satz zieht man nach dem Abwägen ein Fazit?",
+        "options": [
+          "Und dann gibt es noch etwas anderes.",
+          "Ich weiß nicht, was ich schreiben soll.",
+          "Zuerst möchte ich ein Beispiel nennen.",
+          "Wägt man alle Argumente ab, überwiegen meiner Meinung nach die Vorteile."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-goethe-schreiben-abwaegen-wohnen-stadt__ex7",
+      "lessonId": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "track": "goethe",
+      "type": "letter",
+      "content": {
+        "instruction": {
+          "en": "Write a forum post (about 150 words). Deal with all four points and weigh the pros and cons before you draw a conclusion.",
+          "de": "Schreiben Sie einen Forumsbeitrag (ca. 150 Wörter). Behandeln Sie alle vier Punkte und wägen Sie Vor- und Nachteile ab, bevor Sie ein Fazit ziehen."
+        },
+        "tasks": [
+          {
+            "situation": "Im Online-Forum Ihrer Stadt wird diskutiert: Auf einem alten Fabrikgelände in der Nähe des Zentrums sollen teure Eigentumswohnungen und ein Parkhaus entstehen. Eine Bürgerinitiative wünscht sich stattdessen günstige Mietwohnungen und einen Park. Schreiben Sie einen Beitrag für das Forum.",
+            "leitpunkte": [
+              "Ihre Meinung zu den Plänen und eine Begründung",
+              "Vorteile der Pläne der Stadt",
+              "Nachteile der Pläne der Stadt",
+              "Ein eigener Vorschlag für das Gelände"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 150,
+              "max": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-karriere-migration__ex0",
+      "lessonId": "b2-goethe-vocab-karriere-migration",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "der Fachkräftemangel",
+        "back": "Es fehlen gut ausgebildete Arbeitskräfte."
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-karriere-migration__ex1",
+      "lessonId": "b2-goethe-vocab-karriere-migration",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist eine „Beförderung“?",
+        "options": [
+          "Man wird entlassen.",
+          "Man bekommt eine höhere Position im Unternehmen.",
+          "Man wechselt in Teilzeit.",
+          "Man geht in Rente."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-karriere-migration__ex2",
+      "lessonId": "b2-goethe-vocab-karriere-migration",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nach fünf Jahren als Verkäuferin hat sie eine ___ zur Filialleiterin gemacht. (further vocational training)",
+        "correctAnswer": "Weiterbildung",
+        "acceptableVariants": [
+          "Fortbildung"
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-karriere-migration__ex3",
+      "lessonId": "b2-goethe-vocab-karriere-migration",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz beschreibt den Wandel der Arbeitswelt?",
+        "options": [
+          "Alle Menschen arbeiten heute im selben Beruf wie ihre Eltern.",
+          "Im Büro nutzt niemand mehr einen Computer.",
+          "Immer mehr Menschen arbeiten flexibel, mobil und in Projekten statt ein Leben lang im selben Betrieb.",
+          "Die Arbeitszeiten werden überall länger."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-karriere-migration__ex4",
+      "lessonId": "b2-goethe-vocab-karriere-migration",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist ein „Aufenthaltstitel“?",
+        "options": [
+          "ein Reisepass für Kinder",
+          "ein Zimmer in einer Unterkunft",
+          "eine Arbeitsstelle im Ausland",
+          "die Erlaubnis, in einem Land zu leben"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-karriere-migration__ex5",
+      "lessonId": "b2-goethe-vocab-karriere-migration",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Menschen, die vor Krieg oder Verfolgung fliehen, können in Deutschland einen Antrag auf ___ stellen. (protection for people fleeing persecution)",
+        "correctAnswer": "Asyl"
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-karriere-migration__ex6",
+      "lessonId": "b2-goethe-vocab-karriere-migration",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "In einem ___ lernen Zugewanderte Deutsch und erfahren etwas über Geschichte und Politik in Deutschland. (an official course for newcomers)",
+        "correctAnswer": "Integrationskurs"
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-karriere-migration__ex7",
+      "lessonId": "b2-goethe-vocab-karriere-migration",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was gehört zur Integration?",
+        "options": [
+          "die Sprache lernen und am gesellschaftlichen Leben teilnehmen",
+          "die eigene Kultur vollständig aufgeben",
+          "nur Kontakt zu Menschen aus dem Herkunftsland haben",
+          "nie eine Arbeit suchen"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-demografie-generationen__ex0",
+      "lessonId": "b2-goethe-vocab-demografie-generationen",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet „demografischer Wandel“?",
+        "options": [
+          "Alle Menschen ziehen aufs Land.",
+          "Die Regierung wechselt nach einer Wahl.",
+          "Die Bevölkerung wird älter, und es werden weniger Kinder geboren.",
+          "Die Preise steigen jedes Jahr."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-demografie-generationen__ex1",
+      "lessonId": "b2-goethe-vocab-demografie-generationen",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Weil die Menschen dank besserer Medizin immer länger leben, steigt die ___. (how long people live on average)",
+        "correctAnswer": "Lebenserwartung"
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-demografie-generationen__ex2",
+      "lessonId": "b2-goethe-vocab-demografie-generationen",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz beschreibt einen gesellschaftlichen Wandel?",
+        "options": [
+          "Heute leben viel mehr Menschen allein als vor fünfzig Jahren.",
+          "Der Montag ist der erste Tag der Woche.",
+          "Im Winter ist es meistens kalt.",
+          "Berlin ist die Hauptstadt Deutschlands."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-demografie-generationen__ex3",
+      "lessonId": "b2-goethe-vocab-demografie-generationen",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Früher war die Großfamilie normal. Heute gibt es viele verschiedene ___: Alleinerziehende, Patchworkfamilien und Paare ohne Kinder. (ways in which people live together)",
+        "correctAnswer": "Lebensformen",
+        "acceptableVariants": [
+          "Familienformen",
+          "Lebensmodelle"
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-demografie-generationen__ex4",
+      "lessonId": "b2-goethe-vocab-demografie-generationen",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist ein „Generationenkonflikt“?",
+        "options": [
+          "ein Streit zwischen zwei Nachbarn",
+          "ein Streit zwischen Jung und Alt über Werte oder Interessen",
+          "ein Krieg zwischen zwei Ländern",
+          "ein technisches Problem mit dem Computer"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-demografie-generationen__ex5",
+      "lessonId": "b2-goethe-vocab-demografie-generationen",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "der Generationenvertrag",
+        "back": "Die Beiträge der Jüngeren bezahlen die Renten der Älteren."
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-demografie-generationen__ex6",
+      "lessonId": "b2-goethe-vocab-demografie-generationen",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was stärkt den gesellschaftlichen Zusammenhalt?",
+        "options": [
+          "dass jeder nur an sich selbst denkt",
+          "möglichst wenig Kontakt zu anderen",
+          "Streit in sozialen Netzwerken",
+          "Nachbarschaftsfeste und gegenseitige Hilfe im Viertel"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-demografie-generationen__ex7",
+      "lessonId": "b2-goethe-vocab-demografie-generationen",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "In unserem Viertel ist der ___ groß: Die Nachbarn kennen sich und helfen einander. (a sense of sticking together)",
+        "correctAnswer": "Zusammenhalt",
+        "acceptableVariants": [
+          "Gemeinschaftssinn",
+          "Gemeinschaftsgeist"
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-klimawandel-klimaschutz__ex0",
+      "lessonId": "b2-goethe-vocab-klimawandel-klimaschutz",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was sind „Treibhausgase“?",
+        "options": [
+          "Gase, die man zum Kochen braucht",
+          "Gase wie CO₂, die die Atmosphäre erwärmen",
+          "Gase in einem Gewächshaus für Tomaten",
+          "Gase, die die Luft abkühlen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-klimawandel-klimaschutz__ex1",
+      "lessonId": "b2-goethe-vocab-klimawandel-klimaschutz",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Um das Klima zu schützen, will das Land weniger Kohle verbrennen und den ___ von CO₂ senken. (the amount released into the air)",
+        "correctAnswer": "Ausstoß"
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-klimawandel-klimaschutz__ex2",
+      "lessonId": "b2-goethe-vocab-klimawandel-klimaschutz",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was sind „erneuerbare Energien“?",
+        "options": [
+          "Energie aus Kohle und Öl",
+          "Energie, die man im Supermarkt kauft",
+          "Atomenergie aus Kraftwerken",
+          "Energie aus Sonne, Wind und Wasser, die nicht ausgeht"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-klimawandel-klimaschutz__ex3",
+      "lessonId": "b2-goethe-vocab-klimawandel-klimaschutz",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wegen der ___ schmelzen die Gletscher in den Alpen immer schneller. (the warming of the earth)",
+        "correctAnswer": "Erderwärmung",
+        "acceptableVariants": [
+          "Klimaerwärmung",
+          "globalen Erwärmung"
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-klimawandel-klimaschutz__ex4",
+      "lessonId": "b2-goethe-vocab-klimawandel-klimaschutz",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "klimaneutral",
+        "back": "Es werden nicht mehr Treibhausgase ausgestoßen, als ausgeglichen werden."
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-klimawandel-klimaschutz__ex5",
+      "lessonId": "b2-goethe-vocab-klimawandel-klimaschutz",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Maßnahme dient dem Klimaschutz?",
+        "options": [
+          "Wärmedämmung von Häusern und mehr Solaranlagen",
+          "mehr Flüge auf kurzen Strecken",
+          "große Waldflächen abholzen",
+          "neue Kohlekraftwerke bauen"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-gesundheit-ernaehrung-stress__ex0",
+      "lessonId": "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was gehört zu einem gesunden Lebensstil?",
+        "options": [
+          "jeden Abend Fast Food",
+          "möglichst wenig schlafen",
+          "regelmäßige Bewegung und ausreichend Schlaf",
+          "rauchen, um sich zu beruhigen"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-gesundheit-ernaehrung-stress__ex1",
+      "lessonId": "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Arzt hat mir geraten, mich mehr zu ___: Ich soll jeden Tag eine halbe Stunde spazieren gehen. (to be physically active)",
+        "correctAnswer": "bewegen"
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-gesundheit-ernaehrung-stress__ex2",
+      "lessonId": "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet „ausgewogene Ernährung“?",
+        "options": [
+          "nur Obst und Gemüse essen",
+          "von allen wichtigen Nährstoffen die richtige Menge essen",
+          "nur eine Mahlzeit pro Tag essen",
+          "möglichst viel Fleisch essen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-gesundheit-ernaehrung-stress__ex3",
+      "lessonId": "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Meine Schwester isst kein Fleisch und keinen Fisch, aber Käse und Eier. Sie ernährt sich ___. (without meat and fish, but with milk and eggs)",
+        "correctAnswer": "vegetarisch"
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-gesundheit-ernaehrung-stress__ex4",
+      "lessonId": "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist ein „Burn-out“?",
+        "options": [
+          "ein Sonnenbrand im Urlaub",
+          "ein Feuer in der Küche",
+          "eine kurze Pause bei der Arbeit",
+          "ein Zustand völliger Erschöpfung, oft nach langem Stress"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-gesundheit-ernaehrung-stress__ex5",
+      "lessonId": "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Um Stress ___, macht sie jeden Abend eine halbe Stunde Yoga. (to reduce; zu-infinitive)",
+        "correctAnswer": "abzubauen",
+        "acceptableVariants": [
+          "zu reduzieren",
+          "zu verringern"
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-gesundheit-ernaehrung-stress__ex6",
+      "lessonId": "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "die Work-Life-Balance",
+        "back": "das Gleichgewicht zwischen Beruf und Privatleben"
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-kunst-kultur__ex0",
+      "lessonId": "b2-goethe-vocab-kunst-kultur",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist eine „Vernissage“?",
+        "options": [
+          "die Eröffnung einer Kunstausstellung",
+          "ein Theaterstück für Kinder",
+          "ein altes Musikinstrument",
+          "eine kleine Buchhandlung"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-kunst-kultur__ex1",
+      "lessonId": "b2-goethe-vocab-kunst-kultur",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Im Museum hängen ___ von bekannten Malerinnen und Malern. (paintings)",
+        "correctAnswer": "Gemälde",
+        "acceptableVariants": [
+          "Bilder"
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-kunst-kultur__ex2",
+      "lessonId": "b2-goethe-vocab-kunst-kultur",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet „Kulturförderung“?",
+        "options": [
+          "Man kauft Eintrittskarten im Internet.",
+          "Der Staat oder Stiftungen unterstützen Theater, Museen und Künstler mit Geld.",
+          "Ein Museum schließt im Sommer.",
+          "Künstler bezahlen ihre Steuern."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-kunst-kultur__ex3",
+      "lessonId": "b2-goethe-vocab-kunst-kultur",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Konzert war ausverkauft; an der Kasse gab es keine ___ mehr. (tickets for getting in)",
+        "correctAnswer": "Eintrittskarten",
+        "acceptableVariants": [
+          "Karten",
+          "Tickets"
+        ]
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-kunst-kultur__ex4",
+      "lessonId": "b2-goethe-vocab-kunst-kultur",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wer schreibt in der Zeitung eine Kritik über eine Aufführung?",
+        "options": [
+          "die Schauspielerin auf der Bühne",
+          "der Regisseur des Stücks",
+          "der Kritiker oder die Kritikerin",
+          "das Publikum an der Garderobe"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-kunst-kultur__ex5",
+      "lessonId": "b2-goethe-vocab-kunst-kultur",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist „das kulturelle Erbe“?",
+        "options": [
+          "die neuesten Kinofilme",
+          "das Geld eines bekannten Künstlers",
+          "eine moderne Fernsehserie",
+          "Bauwerke, Traditionen und Kunst, die frühere Generationen hinterlassen haben"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-goethe-vocab-kunst-kultur__ex6",
+      "lessonId": "b2-goethe-vocab-kunst-kultur",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "die Aufführung",
+        "back": "ein Theaterstück, ein Konzert oder eine Oper vor Publikum"
+      }
     }
   ],
   "prerequisites": [
@@ -5176,6 +6069,18 @@
     {
       "lessonId": "b2-goethe-sprechen-einwaende-mobilitaet",
       "prerequisiteLessonId": "b2-goethe-sprechen-teil2-diskussion"
+    },
+    {
+      "lessonId": "b2-goethe-sprechen-gespraech-steuern-politik",
+      "prerequisiteLessonId": "b2-goethe-sprechen-teil2-diskussion"
+    },
+    {
+      "lessonId": "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+      "prerequisiteLessonId": "b2-goethe-schreiben-teil1-forumsbeitrag"
+    },
+    {
+      "lessonId": "b2-goethe-vocab-klimawandel-klimaschutz",
+      "prerequisiteLessonId": "b2-goethe-vocab-nachhaltigkeit-umweltschutz"
     }
   ],
   "milestones": [
@@ -5185,10 +6090,10 @@
         "track": "goethe",
         "level": "B2",
         "title": "Opinions and everyday listening",
-        "description": "Express and argue opinions, with vocabulary for society and education, everyday listening, forum posts to read and a forum post to write.",
+        "description": "Express, argue and weigh opinions with contrast and result connectors (also in short gap texts), the passive in all tenses and modal particles; vocabulary for society, generations, education, careers and migration, health, and arts and culture; everyday listening, forum posts to read and write, and giving and taking criticism in a meeting.",
         "difficultyRank": 1,
         "titleDe": "Meinungen und Hören im Alltag",
-        "descriptionDe": "Sie äußern und begründen Meinungen, mit Wortschatz zu Gesellschaft und Bildung, Hörtexten aus dem Alltag, Forumsbeiträgen zum Lesen und einem eigenen Forumsbeitrag."
+        "descriptionDe": "Sie äußern, begründen und wägen Meinungen ab, mit Gegensatz- und Folgekonnektoren (auch in kurzen Lückentexten), dem Passiv in allen Zeitformen und Modalpartikeln; Wortschatz zu Gesellschaft, Generationen, Bildung, Karriere und Migration, Gesundheit sowie Kunst und Kultur; Hörtexte aus dem Alltag, Forumsbeiträge zum Lesen und Schreiben und Kritik in einer Besprechung."
       },
       "lessonIds": [
         "b2-goethe-hoeren-teil1-alltag-nachrichten",
@@ -5201,7 +6106,12 @@
         "b2-goethe-passiv-zeitformen-zustandspassiv",
         "b2-goethe-konnektoren-indem-sodass-ohne-statt",
         "b2-goethe-modalpartikeln-doch-ja-mal-eben-halt",
-        "b2-goethe-sprechen-kritik-besprechung-beruf"
+        "b2-goethe-sprechen-kritik-besprechung-beruf",
+        "b2-goethe-schreiben-abwaegen-wohnen-stadt",
+        "b2-goethe-vocab-karriere-migration",
+        "b2-goethe-vocab-demografie-generationen",
+        "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+        "b2-goethe-vocab-kunst-kultur"
       ]
     },
     {
@@ -5210,10 +6120,10 @@
         "track": "goethe",
         "level": "B2",
         "title": "Interviews, reports and modal meaning",
-        "description": "Reported speech and the subjective use of modal verbs, sustainability vocabulary, expert interviews, readers' opinions and a partner discussion.",
+        "description": "Reported speech, assumptions with modal verbs and Futur, Konjunktiv II in the past and als ob, passive alternatives, past and passive infinitives, relative clauses with dessen, deren and wer, weak nouns, reference words and fixed prepositions; sustainability and climate vocabulary; expert interviews, readers’ opinions, and speaking tasks to summarise, speculate, counter objections and steer a discussion.",
         "difficultyRank": 2,
         "titleDe": "Interviews, Berichte und Modalverben",
-        "descriptionDe": "Indirekte Rede und die subjektive Bedeutung der Modalverben, Wortschatz zur Nachhaltigkeit, Experteninterviews, Lesermeinungen und eine Diskussion mit dem Partner."
+        "descriptionDe": "Indirekte Rede, Vermutungen mit Modalverben und Futur, Konjunktiv II der Vergangenheit und als ob, Passiversatzformen, Infinitiv Perfekt und Passiv, Relativsätze mit dessen, deren und wer, n-Deklination, Textverweise und feste Präpositionen; Wortschatz zu Nachhaltigkeit und Klima; Experteninterviews, Lesermeinungen und Sprechaufgaben: zusammenfassen, spekulieren, Einwände entkräften und ein Gespräch steuern."
       },
       "lessonIds": [
         "b2-goethe-hoeren-teil2-experteninterview",
@@ -5230,7 +6140,9 @@
         "b2-goethe-infinitiv-vergangenheit-passiv",
         "b2-goethe-sprechen-zusammenfassen-medien-werbung",
         "b2-goethe-sprechen-vermuten-digitalisierung-ki",
-        "b2-goethe-sprechen-einwaende-mobilitaet"
+        "b2-goethe-sprechen-einwaende-mobilitaet",
+        "b2-goethe-sprechen-gespraech-steuern-politik",
+        "b2-goethe-vocab-klimawandel-klimaschutz"
       ]
     },
     {
@@ -5239,10 +6151,10 @@
         "track": "goethe",
         "level": "B2",
         "title": "Formal language and presenting",
-        "description": "Formal noun-verb phrases for a work message, rules and regulations, a structured talk and a three-speaker panel.",
+        "description": "Formal language: noun-verb phrases, genitive prepositions, participial attributes and nominalisation; a work message, a formal complaint and a formal enquiry; rules and regulations, a structured talk and a three-speaker panel.",
         "difficultyRank": 3,
         "titleDe": "Formelle Sprache und Präsentieren",
-        "descriptionDe": "Funktionsverbgefüge für eine berufliche Mitteilung, Richtlinien und Ordnungen, ein strukturierter Vortrag und ein Gespräch mit drei Sprechern."
+        "descriptionDe": "Formelle Sprache: Funktionsverbgefüge, Genitivpräpositionen, Partizipialattribute und Nominalisierung; eine berufliche Mitteilung, eine formelle Reklamation und eine formelle Anfrage; Richtlinien und Ordnungen, ein strukturierter Vortrag und ein Gespräch mit drei Sprechern."
       },
       "lessonIds": [
         "b2-goethe-feste-nomen-verb-gefuege",
