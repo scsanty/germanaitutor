@@ -1184,7 +1184,7 @@ The goethe B2 seed now has 47 lessons in 4 milestones; 25 of them are new in thi
 | Giving a structured presentation | communication | `b2-goethe-sprechen-teil1-vortrag` |
 | Taking the floor, interrupting politely and keeping a conversation on track | communication | **`b2-goethe-sprechen-gespraech-steuern-politik`** |
 | Making assumptions and speculating | communication | **`b2-goethe-sprechen-vermuten-digitalisierung-ki`** |
-| Negotiating and reaching a compromise | communication | `b2-goethe-sprechen-teil2-diskussion` |
+| Negotiating and reaching a compromise | communication | `b2-goethe-sprechen-teil2-diskussion`<br>**`b2-goethe-sprechen-kritik-besprechung-beruf`** |
 | Making formal enquiries and requests in writing | communication | **`b2-goethe-schreiben-anfrage-bildungssystem`** |
 | Making a formal complaint and stating demands | communication | **`b2-goethe-schreiben-reklamation-verbraucherrechte`** |
 | Summarising and reporting what others said | communication | **`b2-goethe-sprechen-zusammenfassen-medien-werbung`** |
@@ -1254,7 +1254,7 @@ None for goethe B2. Concept links across tracks are added in the final task of t
   - The eight lessons above are each listed under their own item only.
   - `b2-goethe-schreiben-teil2-formelle-mitteilung` keys one request and one demand, but is listed under Writing Part 2 only. Formal enquiries and complaints are carried by the two new writing lessons.
   - `b2-goethe-indirekte-rede-konjunktiv-i` keys reporting, but not summarising. It is listed under Konjunktiv I only, and summarising and reporting are carried by `b2-goethe-sprechen-zusammenfassen-medien-werbung`.
-  - `b2-goethe-sprechen-teil2-diskussion` is listed under Speaking Part 2 and under negotiating a compromise, where it meets the rule with exactly 2 keys (a compromise proposal and the conclusion part of its spoken response). Responding to objections and steering the conversation are carried by new speaking lessons.
+  - `b2-goethe-sprechen-teil2-diskussion` is listed under Speaking Part 2 and under negotiating a compromise, where it keys reaching a compromise twice (a compromise proposal and the conclusion part of its spoken response). Negotiating has its own keys in `b2-goethe-sprechen-kritik-besprechung-beruf` (the salary-negotiation MC and the negotiation part of its spoken response), which is mapped beside it. Responding to objections and steering the conversation are carried by new speaking lessons.
   - `b2-goethe-sprechen-teil1-vortrag` is listed under Speaking Part 1 and under giving a presentation, meeting the rule for both.
 - **Label mismatch notes** (existing lessons, not edited):
   - `b2-goethe-lesen-teil4-lesermeinungen-ueberschriften` gives the wrong counts in its explanation (8 statements, 6 of 7 headings). Its matching exercise uses the real format (headings onto opinions, one opinion left over), so it is credited to Reading Part 4.
