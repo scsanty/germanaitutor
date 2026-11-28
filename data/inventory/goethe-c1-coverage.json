@@ -71,17 +71,39 @@
   "t-unternehmen-fuehrung": [
     "c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung"
   ],
-  "t-technikethik-ki": [],
-  "t-sprache-identitaet": [],
-  "t-literatur-kulturdebatte": [],
-  "t-psychologie-verhalten": [],
-  "t-recht-gerechtigkeit": [],
-  "t-demokratie-zivilgesellschaft": [],
-  "t-journalismus-medienwandel": [],
-  "t-gesundheitssystem-medizin": [],
-  "t-energie-ressourcen": [],
-  "t-geschichte-erinnerung": [],
-  "t-werte-philosophie": [],
+  "t-technikethik-ki": [
+    "c1-goethe-vocab-technikethik-und-medienwandel"
+  ],
+  "t-sprache-identitaet": [
+    "c1-goethe-vocab-sprache-identitaet-und-literatur"
+  ],
+  "t-literatur-kulturdebatte": [
+    "c1-goethe-vocab-sprache-identitaet-und-literatur"
+  ],
+  "t-psychologie-verhalten": [
+    "c1-goethe-vocab-psychologie-und-gesundheitswesen"
+  ],
+  "t-recht-gerechtigkeit": [
+    "c1-goethe-vocab-recht-und-demokratie"
+  ],
+  "t-demokratie-zivilgesellschaft": [
+    "c1-goethe-vocab-recht-und-demokratie"
+  ],
+  "t-journalismus-medienwandel": [
+    "c1-goethe-vocab-technikethik-und-medienwandel"
+  ],
+  "t-gesundheitssystem-medizin": [
+    "c1-goethe-vocab-psychologie-und-gesundheitswesen"
+  ],
+  "t-energie-ressourcen": [
+    "c1-goethe-vocab-energie-und-umweltpolitik"
+  ],
+  "t-geschichte-erinnerung": [
+    "c1-goethe-vocab-erinnerungskultur-und-philosophie"
+  ],
+  "t-werte-philosophie": [
+    "c1-goethe-vocab-erinnerungskultur-und-philosophie"
+  ],
   "k-standpunkt-differenziert": [
     "c1-goethe-sprechen-teil1-monologischer-vortrag"
   ],
@@ -147,6 +169,12 @@
     "c1-goethe-wortbildung-und-substantivierung",
     "c1-goethe-register-formell-neutral-umgangssprachlich",
     "c1-goethe-vocab-wissenschaft-und-hochschule",
-    "c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung"
+    "c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung",
+    "c1-goethe-vocab-energie-und-umweltpolitik",
+    "c1-goethe-vocab-sprache-identitaet-und-literatur",
+    "c1-goethe-vocab-psychologie-und-gesundheitswesen",
+    "c1-goethe-vocab-technikethik-und-medienwandel",
+    "c1-goethe-vocab-recht-und-demokratie",
+    "c1-goethe-vocab-erinnerungskultur-und-philosophie"
   ]
 }
