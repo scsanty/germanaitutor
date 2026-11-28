@@ -480,7 +480,7 @@
       "sourceLevel": "B1",
       "skill": "grammar",
       "title": "Sprachbausteine Practice: weil, da, obwohl, trotzdem, deshalb in Short Texts",
-      "explanation": "Part 1, Sprachbausteine. In this task some words are missing from a short connected text, such as an email or a chat. The Goethe B1 exam has no separate Sprachbausteine part, but the practice trains the connectors you need for Schreiben and Sprechen. Read the whole text first, then check the word order after each gap: is the verb at the end, or does it come straight after the gap? With a word bank each word fits only one gap, and two words are left over.\nPart 2, connectors. weil and da give a reason and send the verb to the end; da often starts the sentence when the reason is already known. obwohl means 'although' and also sends the verb to the end. deshalb (a result) and trotzdem (a contrast) are adverbs: the verb comes straight after them, and trotzdem can also stand in the middle of the sentence.",
+      "explanation": "Part 1, Sprachbausteine. In this task some words are missing from a short connected text, such as an email or a chat. The Goethe B1 exam has no separate Sprachbausteine part, but the practice trains the connectors you need for Schreiben and Sprechen. Read the whole text first, then check the word order after each gap: is the verb at the end, or does it come straight after the gap? With a word bank each word fits only one gap, and two words are left over.\nPart 2, connectors. weil and da give a reason and send the verb to the end; da often starts the sentence when the reason is already known. obwohl means 'although' and also sends the verb to the end. deshalb (a result) and trotzdem (a contrast) are adverbs: the verb comes straight after them, and trotzdem can also stand in the middle of the sentence. denn also gives a reason, but it keeps normal main-clause order with the verb in second position: …, denn ich bin krank.",
       "examples": [
         "Er bleibt zu Hause, weil er Fieber hat.",
         "Da das Museum montags geschlossen ist, gehen wir am Dienstag.",
@@ -488,7 +488,7 @@
         "Es regnet, deshalb nehmen wir den Bus."
       ],
       "titleDe": "Sprachbausteine: weil, da, obwohl, trotzdem, deshalb in kurzen Texten",
-      "explanationDe": "Teil 1, Sprachbausteine. Bei dieser Aufgabe fehlen Wörter in einem kurzen Text, zum Beispiel in einer E-Mail oder einem Chat. In der Prüfung Goethe B1 gibt es keinen eigenen Teil Sprachbausteine, aber die Übung trainiert die Konnektoren für Schreiben und Sprechen. Lesen Sie zuerst den ganzen Text. Prüfen Sie dann nach jeder Lücke die Wortstellung: Steht das Verb am Ende oder direkt nach der Lücke? Im Wortkasten passt jedes Wort nur in eine Lücke, und zwei Wörter bleiben übrig.\nTeil 2, Konnektoren. weil und da nennen einen Grund, das Verb steht am Ende; da steht oft am Satzanfang, wenn der Grund schon bekannt ist. obwohl bedeutet einen Gegensatz, auch hier steht das Verb am Ende. deshalb (eine Folge) und trotzdem (ein Gegensatz) sind Adverbien: Das Verb steht direkt danach, und trotzdem kann auch in der Satzmitte stehen.",
+      "explanationDe": "Teil 1, Sprachbausteine. Bei dieser Aufgabe fehlen Wörter in einem kurzen Text, zum Beispiel in einer E-Mail oder einem Chat. In der Prüfung Goethe B1 gibt es keinen eigenen Teil Sprachbausteine, aber die Übung trainiert die Konnektoren für Schreiben und Sprechen. Lesen Sie zuerst den ganzen Text. Prüfen Sie dann nach jeder Lücke die Wortstellung: Steht das Verb am Ende oder direkt nach der Lücke? Im Wortkasten passt jedes Wort nur in eine Lücke, und zwei Wörter bleiben übrig.\nTeil 2, Konnektoren. weil und da nennen einen Grund, das Verb steht am Ende; da steht oft am Satzanfang, wenn der Grund schon bekannt ist. obwohl bedeutet einen Gegensatz, auch hier steht das Verb am Ende. deshalb (eine Folge) und trotzdem (ein Gegensatz) sind Adverbien: Das Verb steht direkt danach, und trotzdem kann auch in der Satzmitte stehen. denn nennt auch einen Grund, aber danach bleibt die normale Wortstellung mit dem Verb auf Position 2: …, denn ich bin krank.",
       "examplesDe": [
         "Er bleibt zu Hause, weil er Fieber hat.",
         "Da das Museum montags geschlossen ist, gehen wir am Dienstag.",
@@ -2990,11 +2990,11 @@
         "question": "Ich komme heute etwas später, ___ mein Zug Verspätung hat.",
         "options": [
           "deshalb",
-          "weil",
+          "obwohl",
           "trotzdem",
-          "obwohl"
+          "weil"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -3362,7 +3362,7 @@
           "en": "Fill in the temporal connector.",
           "de": "Ergänzen Sie den temporalen Konnektor."
         },
-        "textWithBlank": "Bitte schalten Sie alle Geräte aus, ___ Sie das Büro verlassen. (before)",
+        "textWithBlank": "Bitte schalten Sie alle Geräte aus, ___ Sie das Büro verlassen. (zeitlich vorher)",
         "correctAnswer": "bevor",
         "acceptableVariants": [
           "ehe"
@@ -3765,11 +3765,11 @@
         "question": "Wie heißt die Firma, ___ dein Bruder arbeitet?",
         "options": [
           "die",
-          "bei der",
+          "der",
           "bei die",
-          "der"
+          "bei der"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -4366,11 +4366,11 @@
         "question": "Mit dem Zug bin ich schneller in Hamburg ___ mit dem Bus.",
         "options": [
           "wie",
-          "als",
+          "dann",
           "so",
-          "dann"
+          "als"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -4934,11 +4934,11 @@
         "question": "",
         "options": [
           "Ich werde nächstes Jahr studieren in Berlin.",
-          "Ich werde nächstes Jahr in Berlin studieren.",
+          "Ich werde studieren nächstes Jahr in Berlin.",
           "Ich nächstes Jahr werde in Berlin studieren.",
-          "Ich werde studieren nächstes Jahr in Berlin."
+          "Ich werde nächstes Jahr in Berlin studieren."
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -5131,11 +5131,11 @@
         "question": "„Sie brauchen das Formular nur zu unterschreiben.“",
         "options": [
           "Sie dürfen das Formular nicht unterschreiben.",
-          "Sie müssen nur unterschreiben, sonst nichts.",
+          "Sie brauchen ein neues Formular.",
           "Sie müssen das Formular selbst schreiben.",
-          "Sie brauchen ein neues Formular."
+          "Sie müssen nur unterschreiben, sonst nichts."
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -6006,9 +6006,9 @@
           {
             "mode": "select",
             "options": [
-              "verheiratet",
+              "ledig",
               "geschieden",
-              "verlobt"
+              "verwitwet"
             ],
             "correctIndex": 1
           },
@@ -6167,11 +6167,11 @@
         "question": "Die Jacke kostet heute 30 Prozent weniger. Sie ist ___ .",
         "options": [
           "ausverkauft",
-          "reduziert",
+          "umgetauscht",
           "bestellt",
-          "umgetauscht"
+          "reduziert"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -6184,7 +6184,7 @@
           "en": "Fill in the shopping word.",
           "de": "Ergänzen Sie das Wort zum Einkaufen."
         },
-        "textWithBlank": "Bitte heben Sie den ___ auf, sonst können Sie die Ware nicht zurückgeben. (der Zettel von der Kasse)",
+        "textWithBlank": "Bitte heben Sie den ___ auf, sonst können Sie die Ware nicht zurückgeben. (das kleine Papier, das man nach dem Bezahlen bekommt)",
         "correctAnswer": "Kassenbon",
         "acceptableVariants": [
           "Kassenzettel",
@@ -6478,7 +6478,7 @@
           "en": "Fill in the word.",
           "de": "Ergänzen Sie das Wort."
         },
-        "textWithBlank": "Bitte bringen Sie zu jedem Arztbesuch Ihre ___ mit. (die Karte von der Krankenkasse)",
+        "textWithBlank": "Bitte bringen Sie zu jedem Arztbesuch Ihre ___ mit. (sie zeigt in der Praxis, dass Sie versichert sind)",
         "correctAnswer": "Versichertenkarte",
         "acceptableVariants": [
           "Gesundheitskarte",
@@ -7047,11 +7047,11 @@
         "question": "Wo kann man Beiträge posten und mit Freunden teilen?",
         "options": [
           "im Radio",
-          "in sozialen Netzwerken",
+          "im Fernsehprogramm",
           "in einer gedruckten Zeitschrift",
-          "im Fernsehprogramm"
+          "in sozialen Netzwerken"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -7165,11 +7165,11 @@
         "question": "Die Miete ohne Heizung, Wasser und Müll heißt ___ .",
         "options": [
           "Warmmiete",
-          "Kaltmiete",
+          "Nebenkosten",
           "Kaution",
-          "Nebenkosten"
+          "Kaltmiete"
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -7611,11 +7611,11 @@
         "question": "„Möchten Sie noch etwas Suppe?“",
         "options": [
           "Ja, gern, ich habe noch Hunger.",
-          "Nein danke, ich bin satt.",
+          "Guten Appetit!",
           "Das ist mir zu teuer.",
-          "Guten Appetit!"
+          "Nein danke, ich bin satt."
         ],
-        "correctIndex": 1
+        "correctIndex": 3
       }
     },
     {
@@ -7806,7 +7806,7 @@
           "en": "Fill in the word (how you pay).",
           "de": "Ergänzen Sie das Wort (wie Sie bezahlen)."
         },
-        "textWithBlank": "Ich habe kein Bargeld dabei. Kann ich hier mit ___ bezahlen? (card)",
+        "textWithBlank": "Ich habe kein Bargeld dabei. Kann ich hier mit ___ bezahlen? (nicht bar, sondern mit Plastik)",
         "correctAnswer": "Karte",
         "acceptableVariants": [
           "EC-Karte",
@@ -7926,10 +7926,11 @@
           "en": "Fill in the word (plural).",
           "de": "Ergänzen Sie das Wort (Plural)."
         },
-        "textWithBlank": "Bitte reichen Sie alle ___ für Ihren Antrag bis zum 30. Juni ein. (documents)",
+        "textWithBlank": "Bitte reichen Sie alle ___ für Ihren Antrag bis zum 30. Juni ein. (Papiere wie Ausweis, Zeugnisse und Bescheinigungen)",
         "correctAnswer": "Unterlagen",
         "acceptableVariants": [
-          "Dokumente"
+          "Dokumente",
+          "Papiere"
         ]
       }
     },
@@ -7963,7 +7964,7 @@
           "en": "Fill in the form word.",
           "de": "Ergänzen Sie das Wort aus dem Formular."
         },
-        "textWithBlank": "Im Formular fragt man nach Ihrer ___ – zum Beispiel deutsch, polnisch oder türkisch. (nationality)",
+        "textWithBlank": "Im Formular fragt man nach Ihrer ___ – zum Beispiel deutsch, polnisch oder türkisch. (zu welchem Staat man als Bürger gehört)",
         "correctAnswer": "Staatsangehörigkeit",
         "acceptableVariants": [
           "Nationalität",
@@ -8061,11 +8062,8 @@
           "en": "Teil 3, Part 2: react to your partner's feedback. Fill in the missing word.",
           "de": "Teil 3, Teil 2: Reagieren Sie auf die Rückmeldung Ihrer Partnerin. Ergänzen Sie das fehlende Wort."
         },
-        "textWithBlank": "Vielen Dank für deine ___ ! Schön, dass dir meine Beispiele gefallen haben. (feedback)",
-        "correctAnswer": "Rückmeldung",
-        "acceptableVariants": [
-          "Feedback"
-        ]
+        "textWithBlank": "Vielen Dank für deine ___ ! Schön, dass dir meine Beispiele gefallen haben. (das, was deine Partnerin über deine Präsentation gesagt hat)",
+        "correctAnswer": "Rückmeldung"
       }
     },
     {
