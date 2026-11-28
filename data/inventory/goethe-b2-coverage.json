@@ -1,24 +1,41 @@
 {
-  "g-passiv-erweitert": [],
-  "g-zustandspassiv": [],
-  "g-passiv-ersatzformen": [],
+  "g-passiv-erweitert": [
+    "b2-goethe-passiv-zeitformen-zustandspassiv"
+  ],
+  "g-zustandspassiv": [
+    "b2-goethe-passiv-zeitformen-zustandspassiv"
+  ],
+  "g-passiv-ersatzformen": [
+    "b2-goethe-passiversatzformen-man-lassen-zu-bar"
+  ],
   "g-konjunktiv-1-erkennen": [
     "b2-goethe-indirekte-rede-konjunktiv-i"
   ],
-  "g-konjunktiv-2-vergangenheit": [],
-  "g-als-ob": [],
+  "g-konjunktiv-2-vergangenheit": [
+    "b2-goethe-konjunktiv-2-vergangenheit-als-ob"
+  ],
+  "g-als-ob": [
+    "b2-goethe-konjunktiv-2-vergangenheit-als-ob"
+  ],
   "g-partizipialattribute": [
     "b2-goethe-partizipialkonstruktionen-verdichtung"
   ],
   "g-nominalisierung": [],
-  "g-konnektoren-modal-konsekutiv": [],
-  "g-konnektoren-adversativ-konzessiv": [],
+  "g-konnektoren-modal-konsekutiv": [
+    "b2-goethe-konnektoren-indem-sodass-ohne-statt"
+  ],
+  "g-konnektoren-adversativ-konzessiv": [
+    "b2-goethe-sprachbausteine-gegensatz-konnektoren"
+  ],
   "g-modalpartikeln": [],
   "g-n-deklination-wiederholung": [],
   "g-modalverben-subjektiv": [
-    "b2-goethe-subjektive-bedeutung-modalverben"
+    "b2-goethe-subjektive-bedeutung-modalverben",
+    "b2-goethe-vermutungen-modalverben-futur"
   ],
-  "g-futur-vermutung": [],
+  "g-futur-vermutung": [
+    "b2-goethe-vermutungen-modalverben-futur"
+  ],
   "g-relativsaetze-erweitert": [],
   "g-praepositionen-genitiv-erweitert": [],
   "g-nomen-verb-verbindungen-formell": [
@@ -105,6 +122,15 @@
   "e-sprechen-2": [
     "b2-goethe-sprechen-teil2-diskussion"
   ],
-  "e-sprachbausteine-practice": [],
-  "_new": []
+  "e-sprachbausteine-practice": [
+    "b2-goethe-sprachbausteine-gegensatz-konnektoren"
+  ],
+  "_new": [
+    "b2-goethe-sprachbausteine-gegensatz-konnektoren",
+    "b2-goethe-passiv-zeitformen-zustandspassiv",
+    "b2-goethe-passiversatzformen-man-lassen-zu-bar",
+    "b2-goethe-konjunktiv-2-vergangenheit-als-ob",
+    "b2-goethe-vermutungen-modalverben-futur",
+    "b2-goethe-konnektoren-indem-sodass-ohne-statt"
+  ]
 }
