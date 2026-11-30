@@ -1,5 +1,5 @@
 {
-  "seedVersion": "22",
+  "seedVersion": "23",
   "formatVersion": 3,
   "track": "goethe",
   "level": "C1",
@@ -902,6 +902,82 @@
         "Position a: dafür, aber nur unter Bedingungen.",
         "Position b: skeptisch wegen der Kosten.",
         "Aussage: „Das Modell eignet sich nicht für jede Branche.“ – Gedanke im Text: „In der Pflege stößt das Konzept an Grenzen.“"
+      ]
+    },
+    {
+      "id": "c1-goethe-hoeren-teil1-podcast-drei-buecher",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "listening",
+      "title": "Goethe Hören Teil 1: A Podcast About Three Books",
+      "explanation": "Part 1, the format. In Goethe C1 Hören Teil 1 you hear a podcast in which two people talk about three books. You hear the text only once. For each of six statements you decide which of the three books it fits, and one book can fit several statements. The part takes about eight minutes.\nPart 2, strategy. Before listening, read the statements and mark one key idea in each. The speakers almost never use the words of the statement: a phrase such as hat mich von der ersten Seite an gefesselt stands for a gripping start, and liest sich wie ein Sachbericht for a factual style. Keep track of which book is being discussed at each moment, because the speakers move from one book to the next and sometimes refer back. There is no second chance, so decide straight away and keep listening.",
+      "examples": [
+        "Aussage: „Der Anfang ist spannend.“ – im Text: „Das Buch hat mich von der ersten Seite an gefesselt.“",
+        "Aussage: „Der Stil ist nüchtern.“ – im Text: „Es liest sich fast wie ein Sachbericht.“"
+      ],
+      "titleDe": "Goethe Hören Teil 1: Ein Podcast über drei Bücher",
+      "explanationDe": "Teil 1, das Format. In Goethe C1 Hören Teil 1 hören Sie einen Podcast, in dem zwei Personen über drei Bücher sprechen. Sie hören den Text nur einmal. Bei jeder von sechs Aussagen entscheiden Sie, zu welchem der drei Bücher sie passt; ein Buch kann zu mehreren Aussagen passen. Der Teil dauert etwa acht Minuten.\nTeil 2, Strategie. Lesen Sie vor dem Hören die Aussagen und markieren Sie in jeder einen Kerngedanken. Die Sprecher benutzen fast nie die Wörter der Aussage: hat mich von der ersten Seite an gefesselt steht für einen spannenden Anfang, liest sich wie ein Sachbericht für einen sachlichen Stil. Achten Sie darauf, über welches Buch gerade gesprochen wird, denn die Sprecher wechseln von Buch zu Buch und kommen manchmal auf ein früheres zurück. Es gibt keine zweite Chance; entscheiden Sie also sofort und hören Sie weiter.",
+      "examplesDe": [
+        "Aussage: „Der Anfang ist spannend.“ – im Text: „Das Buch hat mich von der ersten Seite an gefesselt.“",
+        "Aussage: „Der Stil ist nüchtern.“ – im Text: „Es liest sich fast wie ein Sachbericht.“"
+      ]
+    },
+    {
+      "id": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "listening",
+      "title": "Goethe Hören Teil 2: Radio Interview – True, False or Not Said",
+      "explanation": "Part 1, the format. Goethe C1 Hören Teil 2 is a radio interview of about ten minutes with an expert. You hear it twice. For each of nine statements you decide whether it is stimmt, stimmt nicht, or dazu wird nichts gesagt.\nPart 2, strategy. Use the first listening for the line of the conversation and the second to check the details of each statement. Stimmt nicht means the interview says something different. Dazu wird nichts gesagt means that the topic may come up, but the statement itself is neither confirmed nor contradicted. Be careful with statements that generalise (die meisten, immer, alle) or that add a detail the speaker never mentions.",
+      "examples": [
+        "Aussage: „Alle Teilnehmenden waren zufrieden.“ – im Interview: „Die meisten waren zufrieden.“ → stimmt nicht",
+        "Aussage: „Das Projekt kostet eine Million Euro.“ – im Interview werden keine Kosten genannt → dazu wird nichts gesagt"
+      ],
+      "titleDe": "Goethe Hören Teil 2: Radiointerview – stimmt, stimmt nicht oder nicht gesagt",
+      "explanationDe": "Teil 1, das Format. Goethe C1 Hören Teil 2 ist ein Radiointerview von etwa zehn Minuten mit einer Expertin oder einem Experten. Sie hören es zweimal. Bei jeder von neun Aussagen entscheiden Sie: stimmt, stimmt nicht oder dazu wird nichts gesagt.\nTeil 2, Strategie. Nutzen Sie das erste Hören für den Verlauf des Gesprächs und das zweite, um die Details jeder Aussage zu prüfen. Stimmt nicht heißt, dass im Interview etwas anderes gesagt wird. Dazu wird nichts gesagt heißt, dass das Thema vielleicht vorkommt, die Aussage selbst aber weder bestätigt noch widerlegt wird. Vorsicht bei Aussagen, die verallgemeinern (die meisten, immer, alle) oder ein Detail hinzufügen, das niemand erwähnt.",
+      "examplesDe": [
+        "Aussage: „Alle Teilnehmenden waren zufrieden.“ – im Interview: „Die meisten waren zufrieden.“ → stimmt nicht",
+        "Aussage: „Das Projekt kostet eine Million Euro.“ – im Interview werden keine Kosten genannt → dazu wird nichts gesagt"
+      ]
+    },
+    {
+      "id": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "listening",
+      "title": "Goethe Hören Teil 3: A Conversation in Four Sections",
+      "explanation": "Part 1, the format. In Goethe C1 Hören Teil 3 you hear a conversation with several people, for example a radio discussion or a meeting. The conversation is divided into four sections, and you hear each section only once. For each section there are two tasks, eight in all, and each task has three options (a, b or c).\nPart 2, strategy. Before each section, read its two tasks and note whose opinion they ask about. In a conversation the speakers agree, object and correct each other, so it is not enough to catch a word: you have to know who said it and whether someone else took it back. Signals such as Da muss ich widersprechen or Das sehe ich ähnlich show the real positions. The next section starts straight away, so answer quickly.",
+      "examples": [
+        "Da muss ich widersprechen: Die Kosten sind nicht das eigentliche Problem.",
+        "Das sehe ich ähnlich, allerdings mit einer Einschränkung."
+      ],
+      "titleDe": "Goethe Hören Teil 3: Ein Gespräch in vier Abschnitten",
+      "explanationDe": "Teil 1, das Format. In Goethe C1 Hören Teil 3 hören Sie ein Gespräch mit mehreren Personen, zum Beispiel eine Gesprächsrunde im Radio oder eine Besprechung. Das Gespräch ist in vier Abschnitte geteilt, und Sie hören jeden Abschnitt nur einmal. Zu jedem Abschnitt gibt es zwei Aufgaben, insgesamt acht, jede mit drei Möglichkeiten (a, b oder c).\nTeil 2, Strategie. Lesen Sie vor jedem Abschnitt die zwei Aufgaben und notieren Sie, nach wessen Meinung gefragt wird. Im Gespräch stimmen die Personen zu, widersprechen und korrigieren sich, deshalb reicht es nicht, ein Wort zu erkennen: Sie müssen wissen, wer es gesagt hat und ob jemand anderes es zurückgenommen hat. Signale wie Da muss ich widersprechen oder Das sehe ich ähnlich zeigen die echten Positionen. Der nächste Abschnitt beginnt sofort; antworten Sie also schnell.",
+      "examplesDe": [
+        "Da muss ich widersprechen: Die Kosten sind nicht das eigentliche Problem.",
+        "Das sehe ich ähnlich, allerdings mit einer Einschränkung."
+      ]
+    },
+    {
+      "id": "c1-goethe-hoeren-teil4-vortrag-zweimal",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "listening",
+      "title": "Goethe Hören Teil 4: A Lecture Heard Twice",
+      "explanation": "Part 1, the format. Goethe C1 Hören Teil 4 is a lecture of about ten minutes, for example on a scientific or social topic. You hear it twice, and you answer seven questions, each with three options (a, b or c).\nPart 2, strategy. Lectures are clearly structured, so listen for signposts that introduce a new point (zunächst, hinzu kommt, deshalb, umstritten ist) and for the speaker's own view (ich halte … für, meiner Ansicht nach). The questions follow the order of the lecture. In the first listening answer what you can and mark the open questions; in the second listening concentrate on those. Wrong options often repeat words from the lecture but change the link between cause and effect.",
+      "examples": [
+        "Zunächst möchte ich die wichtigsten Begriffe klären.",
+        "Meiner Ansicht nach wird dieser Effekt oft überschätzt."
+      ],
+      "titleDe": "Goethe Hören Teil 4: Einen Vortrag zweimal hören",
+      "explanationDe": "Teil 1, das Format. Goethe C1 Hören Teil 4 ist ein Vortrag von etwa zehn Minuten, zum Beispiel zu einem wissenschaftlichen oder gesellschaftlichen Thema. Sie hören ihn zweimal und beantworten sieben Fragen mit jeweils drei Möglichkeiten (a, b oder c).\nTeil 2, Strategie. Vorträge sind klar gegliedert. Achten Sie deshalb auf Signale, die einen neuen Punkt einleiten (zunächst, hinzu kommt, deshalb, umstritten ist), und auf die eigene Meinung des Redners (ich halte … für, meiner Ansicht nach). Die Fragen folgen der Reihenfolge des Vortrags. Beantworten Sie beim ersten Hören, was Sie können, und markieren Sie offene Fragen; beim zweiten Hören konzentrieren Sie sich darauf. Falsche Lösungen wiederholen oft Wörter aus dem Vortrag, verändern aber den Zusammenhang von Ursache und Wirkung.",
+      "examplesDe": [
+        "Zunächst möchte ich die wichtigsten Begriffe klären.",
+        "Meiner Ansicht nach wird dieser Effekt oft überschätzt."
       ]
     }
   ],
@@ -6880,6 +6956,666 @@
         ],
         "allowNone": true
       }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil1-podcast-drei-buecher__ex0",
+      "lessonId": "c1-goethe-hoeren-teil1-podcast-drei-buecher",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "How often do you hear the text in Goethe C1 Hören Teil 1?",
+          "de": "Wie oft hören Sie den Text in Goethe C1 Hören Teil 1?"
+        },
+        "question": "",
+        "options": [
+          "zweimal",
+          "einmal",
+          "dreimal",
+          "so oft man möchte"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil1-podcast-drei-buecher__ex1",
+      "lessonId": "c1-goethe-hoeren-teil1-podcast-drei-buecher",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "What do you do before the podcast starts?",
+          "de": "Was tun Sie, bevor der Podcast beginnt?"
+        },
+        "question": "",
+        "options": [
+          "Ich lerne die Titel der Bücher auswendig.",
+          "Ich schließe die Augen und warte.",
+          "Ich lese die sechs Aussagen und markiere in jeder einen Kerngedanken.",
+          "Ich beantworte schon alle Aufgaben nach meinem Gefühl."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil1-podcast-drei-buecher__ex2",
+      "lessonId": "c1-goethe-hoeren-teil1-podcast-drei-buecher",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "As in Goethe C1 Hören Teil 1: you hear a podcast about three books. You hear the text once. Which book does each statement fit?",
+          "de": "Wie in Goethe C1 Hören Teil 1: Sie hören einen Podcast über drei Bücher. Sie hören den Text einmal. Zu welchem Buch passt die Aussage?"
+        },
+        "transcript": "@filter radio\n[Moderatorin f] Willkommen bei „Neue Seiten“, unserer Sendung über aktuelle Bücher. Heute stellen wir drei Neuerscheinungen vor. Mit mir im Studio ist der Literaturkritiker Paul Berger.\n[Paul Berger m] Hallo. Ich beginne mit „Das Haus am Fluss“. Der Roman erzählt die Geschichte einer Familie über hundert Jahre.\n[Paul Berger m] Ehrlich gesagt brauchte ich etwa hundert Seiten, bis mich die Geschichte gepackt hat.\n[Moderatorin f] Das ging mir genauso. Und das zweite Buch?\n[Paul Berger m] „Grenzgänger“ ist kein Roman, sondern ein Sachbuch. Die Autorin hat zwei Jahre lang Menschen interviewt, die zwischen zwei Ländern pendeln.\n[Moderatorin f] Mich hat besonders beeindruckt, dass sie die Menschen selbst sprechen lässt.\n[Paul Berger m] Genau. Das dritte Buch, „Der letzte Sommer“, ist ein Debüt, ein schmaler Band, den man an einem Abend liest.\n[Paul Berger m] Das Ende bleibt allerdings offen, und das wird nicht allen gefallen.",
+        "questions": [
+          {
+            "question": "In diesem Buch kommen die Betroffenen selbst zu Wort.",
+            "options": [
+              "Das Haus am Fluss",
+              "Grenzgänger",
+              "Der letzte Sommer"
+            ],
+            "correctIndex": 1,
+            "evidence": "dass sie die Menschen selbst sprechen lässt"
+          },
+          {
+            "question": "Der Anfang dieses Buches ist etwas langatmig.",
+            "options": [
+              "Das Haus am Fluss",
+              "Grenzgänger",
+              "Der letzte Sommer"
+            ],
+            "correctIndex": 0,
+            "evidence": "bis mich die Geschichte gepackt hat"
+          },
+          {
+            "question": "Dieses Buch ist das erste Werk seiner Autorin oder seines Autors.",
+            "options": [
+              "Das Haus am Fluss",
+              "Grenzgänger",
+              "Der letzte Sommer"
+            ],
+            "correctIndex": 2,
+            "evidence": "ist ein Debüt"
+          },
+          {
+            "question": "Dieses Buch erzählt von mehreren Generationen.",
+            "options": [
+              "Das Haus am Fluss",
+              "Grenzgänger",
+              "Der letzte Sommer"
+            ],
+            "correctIndex": 0,
+            "evidence": "die Geschichte einer Familie über hundert Jahre"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil1-podcast-drei-buecher__ex3",
+      "lessonId": "c1-goethe-hoeren-teil1-podcast-drei-buecher",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "A second episode in the Teil 1 format: three more books, heard once. Which book does each statement fit?",
+          "de": "Eine zweite Folge im Format von Teil 1: drei weitere Bücher, einmal gehört. Zu welchem Buch passt die Aussage?"
+        },
+        "transcript": "@filter radio\n[Moderator m] Willkommen zurück bei „Neue Seiten“. Bei mir ist heute die Kritikerin Selma Aksoy, und wir sprechen wieder über drei neue Bücher.\n[Selma Aksoy f] Gern. Fangen wir mit „Stille Wasser“ an, einem Krimi, der in Hamburg spielt. Die Spannung ist hoch, aber es treten so viele Figuren auf, dass ich mir eine Liste machen musste.\n[Moderator m] Das klingt anstrengend. Was ist mit „Die Kunst des Wartens“?\n[Selma Aksoy f] Das ist ein Essay über Geduld in einer schnellen Zeit. Die Kapitel sind sehr kurz, man kann das Buch also gut in der Bahn lesen und jederzeit unterbrechen.\n[Moderator m] Und schließlich „Unter Wölfen“, der historische Roman.\n[Selma Aksoy f] Er spielt in Berlin in den Zwanzigerjahren. Der Autor hat jahrelang in Archiven gearbeitet, das merkt man auf jeder Seite.\n[Selma Aksoy f] Übrigens soll das Buch schon bald verfilmt werden.",
+        "questions": [
+          {
+            "question": "Dieses Buch eignet sich gut für kurze Lesepausen unterwegs.",
+            "options": [
+              "Stille Wasser",
+              "Die Kunst des Wartens",
+              "Unter Wölfen"
+            ],
+            "correctIndex": 1,
+            "evidence": "man kann das Buch also gut in der Bahn lesen"
+          },
+          {
+            "question": "Der Autor hat sich intensiv mit historischen Quellen beschäftigt.",
+            "options": [
+              "Stille Wasser",
+              "Die Kunst des Wartens",
+              "Unter Wölfen"
+            ],
+            "correctIndex": 2,
+            "evidence": "jahrelang in Archiven gearbeitet"
+          },
+          {
+            "question": "Bei diesem Buch verliert man leicht den Überblick über die Personen.",
+            "options": [
+              "Stille Wasser",
+              "Die Kunst des Wartens",
+              "Unter Wölfen"
+            ],
+            "correctIndex": 0,
+            "evidence": "dass ich mir eine Liste machen musste"
+          },
+          {
+            "question": "Dieses Buch wird demnächst als Film zu sehen sein.",
+            "options": [
+              "Stille Wasser",
+              "Die Kunst des Wartens",
+              "Unter Wölfen"
+            ],
+            "correctIndex": 2,
+            "evidence": "soll das Buch schon bald verfilmt werden"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht__ex0",
+      "lessonId": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "How often do you hear the radio interview in Goethe C1 Hören Teil 2?",
+          "de": "Wie oft hören Sie das Radiointerview in Goethe C1 Hören Teil 2?"
+        },
+        "question": "",
+        "options": [
+          "einmal",
+          "dreimal",
+          "zweimal",
+          "nur einzelne Ausschnitte zweimal"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht__ex1",
+      "lessonId": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "When do you choose 'dazu wird nichts gesagt'?",
+          "de": "Wann wählen Sie „dazu wird nichts gesagt“?"
+        },
+        "question": "",
+        "options": [
+          "wenn im Interview das Gegenteil gesagt wird",
+          "wenn das Thema vorkommt, die Aussage aber weder bestätigt noch widerlegt wird",
+          "wenn ich ein Wort nicht verstanden habe",
+          "wenn die Aussage andere Wörter benutzt als das Interview"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht__ex2",
+      "lessonId": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "As in Goethe C1 Hören Teil 2: you hear a radio interview twice. For each statement, choose stimmt, stimmt nicht or dazu wird nichts gesagt.",
+          "de": "Wie in Goethe C1 Hören Teil 2: Sie hören ein Radiointerview zweimal. Wählen Sie bei jeder Aussage: stimmt, stimmt nicht oder dazu wird nichts gesagt."
+        },
+        "transcript": "@filter radio\n[Moderatorin f] Herr Lorenz, Sie untersuchen seit Jahren Gemeinschaftsgärten in deutschen Städten. Wie viele gibt es inzwischen?\n[Herr Lorenz m] Genau weiß das niemand, aber wir schätzen, dass es mehr als tausend sind. Vor zwanzig Jahren waren es nur ein paar Dutzend.\n[Moderatorin f] Wer gärtnert dort?\n[Herr Lorenz m] Das Bild vom jungen Studenten mit Gießkanne stimmt nur teilweise. In vielen Gärten sind Rentnerinnen und Rentner sogar in der Mehrheit.\n[Moderatorin f] Geht es dabei vor allem um Gemüse?\n[Herr Lorenz m] Das Gemüse ist eher ein Nebeneffekt. Die meisten erzählen uns, dass sie vor allem Kontakt zu den Nachbarn suchen.\n[Moderatorin f] Und die Städte unterstützen das?\n[Herr Lorenz m] Manche stellen Flächen kostenlos zur Verfügung. Das Problem ist, dass diese Verträge oft nur für ein oder zwei Jahre gelten; danach wird auf dem Gelände häufig gebaut.",
+        "questions": [
+          {
+            "question": "Die Zahl der Gemeinschaftsgärten ist in den letzten zwanzig Jahren stark gestiegen.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "Vor zwanzig Jahren waren es nur ein paar Dutzend"
+          },
+          {
+            "question": "In den meisten Gärten arbeiten vor allem Studierende.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "In vielen Gärten sind Rentnerinnen und Rentner sogar in der Mehrheit"
+          },
+          {
+            "question": "Die Gärtnerinnen und Gärtner verkaufen ihr Gemüse auf Wochenmärkten.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 2,
+            "evidence": "Das Gemüse ist eher ein Nebeneffekt"
+          },
+          {
+            "question": "Für viele ist der Kontakt zur Nachbarschaft wichtiger als die Ernte.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "dass sie vor allem Kontakt zu den Nachbarn suchen"
+          },
+          {
+            "question": "Die Städte überlassen den Gärten ihre Flächen meist auf Dauer.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "oft nur für ein oder zwei Jahre gelten"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht__ex3",
+      "lessonId": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "A second interview in the Teil 2 format, heard twice. For each statement, choose stimmt, stimmt nicht or dazu wird nichts gesagt.",
+          "de": "Ein zweites Interview im Format von Teil 2, zweimal gehört. Wählen Sie bei jeder Aussage: stimmt, stimmt nicht oder dazu wird nichts gesagt."
+        },
+        "transcript": "@filter radio\n[Moderator m] Frau Professorin Weiß, Sie erforschen, wie Menschen am Bildschirm lesen. Lesen wir dort schlechter?\n[Professorin Weiß f] Nicht unbedingt schlechter, aber anders. Bei kurzen Texten gibt es kaum Unterschiede. Bei langen, komplexen Texten verstehen Leserinnen und Leser auf Papier dagegen mehr.\n[Moderator m] Woran liegt das?\n[Professorin Weiß f] Am Bildschirm überfliegen wir eher. Wir springen von Zeile zu Zeile und suchen Schlagwörter, statt Satz für Satz zu lesen.\n[Moderator m] Sollten Schulen dann auf Tablets verzichten?\n[Professorin Weiß f] Nein, das wäre der falsche Schluss. Wichtig ist, dass Kinder beide Formen beherrschen und wissen, wann welche sinnvoll ist.\n[Moderator m] Lesen junge Leute heute insgesamt weniger als früher?\n[Professorin Weiß f] Sie lesen eher mehr, nur eben andere Dinge: Nachrichten, Chats, Beiträge in sozialen Netzwerken. Bücher spielen allerdings eine kleinere Rolle.",
+        "questions": [
+          {
+            "question": "Bei kurzen Texten liest man am Bildschirm deutlich schlechter.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "Bei kurzen Texten gibt es kaum Unterschiede"
+          },
+          {
+            "question": "Am Bildschirm lesen viele Menschen weniger gründlich.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "Am Bildschirm überfliegen wir eher"
+          },
+          {
+            "question": "Die Forscherin rät Schulen, keine Tablets mehr einzusetzen.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "das wäre der falsche Schluss"
+          },
+          {
+            "question": "Ältere Menschen lesen am Bildschirm langsamer als jüngere.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 2,
+            "evidence": "Wir springen von Zeile zu Zeile"
+          },
+          {
+            "question": "Bücher sind für junge Leute weniger wichtig geworden.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "Bücher spielen allerdings eine kleinere Rolle"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten__ex0",
+      "lessonId": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "How is Goethe C1 Hören Teil 3 built?",
+          "de": "Wie ist Goethe C1 Hören Teil 3 aufgebaut?"
+        },
+        "question": "",
+        "options": [
+          "Ein Vortrag, den man zweimal hört.",
+          "Ein Podcast über drei Bücher.",
+          "Fünf kurze Ansagen mit Aufgaben zu richtig oder falsch.",
+          "Ein Gespräch mit mehreren Personen in vier Abschnitten; jeden Abschnitt hört man einmal, dazu gibt es je zwei Aufgaben (a, b oder c)."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten__ex1",
+      "lessonId": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "What matters most when several people speak?",
+          "de": "Worauf kommt es an, wenn mehrere Personen sprechen?"
+        },
+        "question": "",
+        "options": [
+          "Jede Aussage der richtigen Person zuordnen und auf Zustimmung oder Widerspruch achten.",
+          "Nur auf die Moderatorin hören.",
+          "Möglichst viele Wörter mitschreiben.",
+          "Die Namen der Personen auswendig lernen."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten__ex2",
+      "lessonId": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "As in Goethe C1 Hören Teil 3: you hear a conversation in four sections, and each section only once. Choose the right answer (a, b or c) for the two tasks of each section.",
+          "de": "Wie in Goethe C1 Hören Teil 3: Sie hören ein Gespräch in vier Abschnitten, jeden Abschnitt nur einmal. Wählen Sie bei den zwei Aufgaben zu jedem Abschnitt die richtige Lösung (a, b oder c)."
+        },
+        "transcript": "@filter radio\n[Ansage f] Abschnitt eins.\n[Moderatorin f] Herzlich willkommen zu unserer Gesprächsrunde über das geplante Neubaugebiet am Lindenhof. Herr Brandt, warum braucht die Stadt neue Wohnungen?\n[Herr Brandt m] Weil junge Familien abwandern. Sie finden hier keine bezahlbare Wohnung und ziehen in die Nachbargemeinden.\n[Frau Celik f] Das bestreite ich gar nicht. Aber für das Neubaugebiet sollen Wiesen versiegelt werden, auf denen heute Schafe weiden.\n[Ansage f] Abschnitt zwei.\n[Moderatorin f] Herr Brandt, gibt es keine Alternative?\n[Herr Brandt m] Wir haben geprüft, ob man leere Bürogebäude in der Innenstadt umbauen kann. Das ist aber deutlich teurer als ein Neubau.\n[Frau Celik f] Teurer vielleicht, aber man würde keine Natur verlieren. Ich würde mir wünschen, dass die Stadt darüber offen mit uns redet.\n[Ansage f] Abschnitt drei.\n[Moderatorin f] Wie geht es jetzt weiter?\n[Herr Brandt m] Im Herbst gibt es eine Bürgerversammlung. Danach entscheidet der Stadtrat, frühestens im Januar.\n[Frau Celik f] Unsere Initiative hat schon über zweitausend Unterschriften gesammelt. Die werden wir bei der Versammlung übergeben.\n[Ansage f] Abschnitt vier.\n[Moderatorin f] Zum Schluss: Gibt es etwas, worauf Sie sich einigen können?\n[Herr Brandt m] Ich könnte mir vorstellen, das Gebiet kleiner zu planen und einen Teil der Wiesen zu erhalten.\n[Frau Celik f] Das wäre ein Anfang. Wichtig ist mir außerdem, dass ein Drittel der Wohnungen Sozialwohnungen werden.",
+        "questions": [
+          {
+            "question": "Warum plant die Stadt neue Wohnungen?",
+            "options": [
+              "Weil junge Familien wegziehen.",
+              "Weil die Bevölkerung stark wächst.",
+              "Weil alte Häuser abgerissen werden."
+            ],
+            "correctIndex": 0,
+            "evidence": "ziehen in die Nachbargemeinden"
+          },
+          {
+            "question": "Was kritisiert Frau Celik?",
+            "options": [
+              "die hohen Mieten in der Stadt",
+              "dass Grünflächen bebaut werden sollen",
+              "dass Familien bevorzugt werden"
+            ],
+            "correctIndex": 1,
+            "evidence": "sollen Wiesen versiegelt werden"
+          },
+          {
+            "question": "Warum lehnt Herr Brandt den Umbau leerer Büros ab?",
+            "options": [
+              "wegen der höheren Kosten",
+              "weil die Gebäude schon verkauft sind",
+              "weil die Bürger dagegen sind"
+            ],
+            "correctIndex": 0,
+            "evidence": "deutlich teurer als ein Neubau"
+          },
+          {
+            "question": "Was wünscht sich Frau Celik von der Stadt?",
+            "options": [
+              "mehr Wohnungen in der Innenstadt",
+              "einen sofortigen Baustopp",
+              "ein offenes Gespräch mit den Bürgern"
+            ],
+            "correctIndex": 2,
+            "evidence": "dass die Stadt darüber offen mit uns redet"
+          },
+          {
+            "question": "Wann entscheidet der Stadtrat?",
+            "options": [
+              "schon im Herbst",
+              "nicht vor Januar",
+              "noch in diesem Monat"
+            ],
+            "correctIndex": 1,
+            "evidence": "frühestens im Januar"
+          },
+          {
+            "question": "Was hat die Initiative vor?",
+            "options": [
+              "Sie will gegen die Stadt klagen.",
+              "Sie plant eine Demonstration.",
+              "Sie will gesammelte Unterschriften übergeben."
+            ],
+            "correctIndex": 2,
+            "evidence": "Die werden wir bei der Versammlung übergeben"
+          },
+          {
+            "question": "Welchen Kompromiss bietet Herr Brandt an?",
+            "options": [
+              "das Gebiet zu verkleinern",
+              "die Pläne ganz aufzugeben",
+              "die Schafe an einen anderen Ort zu bringen"
+            ],
+            "correctIndex": 0,
+            "evidence": "das Gebiet kleiner zu planen"
+          },
+          {
+            "question": "Was ist Frau Celik zusätzlich wichtig?",
+            "options": [
+              "niedrigere Grundstückspreise",
+              "ein fester Anteil an Sozialwohnungen",
+              "mehr Parkplätze im Neubaugebiet"
+            ],
+            "correctIndex": 1,
+            "evidence": "dass ein Drittel der Wohnungen Sozialwohnungen werden"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten__ex3",
+      "lessonId": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "A shorter meeting in the Teil 3 format: two sections, each heard once, with two tasks each (a, b or c).",
+          "de": "Eine kürzere Besprechung im Format von Teil 3: zwei Abschnitte, jeder einmal gehört, mit je zwei Aufgaben (a, b oder c)."
+        },
+        "transcript": "[Ansage f] Abschnitt eins.\n[Frau Novak f] Wir müssen heute über die Museumsnacht im Mai sprechen. Herr Engel, wie sieht es mit den Anmeldungen aus?\n[Herr Engel m] Bisher haben sich nur zwölf Schulklassen angemeldet, im letzten Jahr waren es fast doppelt so viele.\n[Herr Saridis m] Ich glaube, das liegt am Termin. Die Museumsnacht fällt dieses Jahr in die Prüfungszeit.\n[Ansage f] Abschnitt zwei.\n[Frau Novak f] Den Termin können wir nicht mehr verschieben. Was schlagen Sie vor?\n[Herr Saridis m] Wir könnten zusätzlich einen Vormittag nur für Schulen anbieten, eine Woche nach der Museumsnacht.\n[Herr Engel m] Gute Idee. Dann brauchen wir aber mehr Führungen, und dafür fehlen uns mindestens drei Leute.",
+        "questions": [
+          {
+            "question": "Wie haben sich die Anmeldungen der Schulen entwickelt?",
+            "options": [
+              "Es sind mehr geworden.",
+              "Sie sind etwa gleich geblieben.",
+              "Es sind deutlich weniger geworden."
+            ],
+            "correctIndex": 2,
+            "evidence": "im letzten Jahr waren es fast doppelt so viele"
+          },
+          {
+            "question": "Wie erklärt Herr Saridis die Entwicklung?",
+            "options": [
+              "mit dem Eintrittspreis",
+              "mit dem Zeitpunkt der Veranstaltung",
+              "mit dem schlechten Wetter"
+            ],
+            "correctIndex": 1,
+            "evidence": "das liegt am Termin"
+          },
+          {
+            "question": "Was schlägt Herr Saridis vor?",
+            "options": [
+              "die Museumsnacht zu verschieben",
+              "einen eigenen Termin für Schulklassen",
+              "den Eintritt für Schulen zu senken"
+            ],
+            "correctIndex": 1,
+            "evidence": "einen Vormittag nur für Schulen anbieten"
+          },
+          {
+            "question": "Welches Problem sieht Herr Engel?",
+            "options": [
+              "Es fehlt Personal für Führungen.",
+              "Die Räume sind zu klein.",
+              "Die Schulen haben kein Interesse."
+            ],
+            "correctIndex": 0,
+            "evidence": "dafür fehlen uns mindestens drei Leute"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil4-vortrag-zweimal__ex0",
+      "lessonId": "c1-goethe-hoeren-teil4-vortrag-zweimal",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "How often do you hear the lecture in Goethe C1 Hören Teil 4?",
+          "de": "Wie oft hören Sie den Vortrag in Goethe C1 Hören Teil 4?"
+        },
+        "question": "",
+        "options": [
+          "einmal",
+          "nur den Anfang zweimal",
+          "viermal",
+          "zweimal"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil4-vortrag-zweimal__ex1",
+      "lessonId": "c1-goethe-hoeren-teil4-vortrag-zweimal",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "What helps you most to follow a lecture?",
+          "de": "Was hilft Ihnen am meisten, einem Vortrag zu folgen?"
+        },
+        "question": "",
+        "options": [
+          "jedes Wort mitschreiben",
+          "nur auf Zahlen achten",
+          "auf Wörter achten, die einen neuen Punkt einleiten oder die Meinung des Redners zeigen",
+          "die Fragen erst nach dem zweiten Hören lesen"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil4-vortrag-zweimal__ex2",
+      "lessonId": "c1-goethe-hoeren-teil4-vortrag-zweimal",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "As in Goethe C1 Hören Teil 4: you hear a lecture twice. Choose the right answer (a, b or c) for each question.",
+          "de": "Wie in Goethe C1 Hören Teil 4: Sie hören einen Vortrag zweimal. Wählen Sie bei jeder Aufgabe die richtige Lösung (a, b oder c)."
+        },
+        "transcript": "[Professor Albers m] Meine Damen und Herren, in meinem Vortrag geht es heute um die Frage, wie unsere Wälder auf den Klimawandel reagieren.\n[Professor Albers m] Zunächst zur Lage: Seit den trockenen Sommern ab zweitausendachtzehn sind in Deutschland große Flächen mit Fichten abgestorben.\n[Professor Albers m] Die Fichte wurde lange bevorzugt gepflanzt, weil sie schnell wächst und gutes Bauholz liefert. Mit Hitze und Trockenheit kommt sie aber schlecht zurecht.\n[Professor Albers m] Hinzu kommt der Borkenkäfer, der geschwächte Bäume besonders leicht befällt.\n[Professor Albers m] Die Forstwirtschaft setzt deshalb heute auf Mischwälder. Wo verschiedene Baumarten wachsen, breitet sich ein Schädling langsamer aus.\n[Professor Albers m] Umstritten ist, ob man auch Baumarten aus anderen Erdteilen pflanzen sollte. Ich halte das in kleinem Umfang für vertretbar, aber nur nach sorgfältiger Prüfung.",
+        "questions": [
+          {
+            "question": "Warum wurde die Fichte früher so oft gepflanzt?",
+            "options": [
+              "Weil sie Trockenheit gut verträgt.",
+              "Weil sie schnell wächst und gutes Holz liefert.",
+              "Weil Schädlinge sie meiden."
+            ],
+            "correctIndex": 1,
+            "evidence": "weil sie schnell wächst und gutes Bauholz liefert"
+          },
+          {
+            "question": "Welche Rolle spielt der Borkenkäfer?",
+            "options": [
+              "Er befällt vor allem geschwächte Bäume.",
+              "Er schützt Mischwälder vor anderen Schädlingen.",
+              "Er ist seit den trockenen Sommern verschwunden."
+            ],
+            "correctIndex": 0,
+            "evidence": "der geschwächte Bäume besonders leicht befällt"
+          },
+          {
+            "question": "Warum setzt die Forstwirtschaft heute auf Mischwälder?",
+            "options": [
+              "Weil sie billiger anzulegen sind.",
+              "Weil sie mehr Bauholz liefern.",
+              "Weil sich Schädlinge dort langsamer ausbreiten."
+            ],
+            "correctIndex": 2,
+            "evidence": "breitet sich ein Schädling langsamer aus"
+          },
+          {
+            "question": "Wie steht der Redner zu Baumarten aus anderen Erdteilen?",
+            "options": [
+              "Er lehnt sie grundsätzlich ab.",
+              "Er hält sie in begrenztem Maß für möglich.",
+              "Er möchte künftig vor allem solche Arten pflanzen."
+            ],
+            "correctIndex": 1,
+            "evidence": "Ich halte das in kleinem Umfang für vertretbar"
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-goethe-hoeren-teil4-vortrag-zweimal__ex3",
+      "lessonId": "c1-goethe-hoeren-teil4-vortrag-zweimal",
+      "track": "goethe",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "A second lecture in the Teil 4 format, heard twice. Choose the right answer (a, b or c) for each question.",
+          "de": "Ein zweiter Vortrag im Format von Teil 4, zweimal gehört. Wählen Sie bei jeder Aufgabe die richtige Lösung (a, b oder c)."
+        },
+        "transcript": "[Dozentin f] Guten Abend. Ich möchte Ihnen heute zeigen, warum wir wichtige Entscheidungen so gern aufschieben.\n[Dozentin f] Ein häufiger Grund ist die Angst, sich falsch zu entscheiden. Je mehr Möglichkeiten wir haben, desto größer wird diese Angst.\n[Dozentin f] In einem bekannten Versuch konnten Kundinnen und Kunden zwischen sechs oder vierundzwanzig Sorten Marmelade wählen. Bei der großen Auswahl kauften am Ende deutlich weniger Menschen.\n[Dozentin f] Viele glauben, sie würden später besser entscheiden, weil sie dann mehr wissen. Meist kommen aber kaum neue Informationen hinzu.\n[Dozentin f] Was hilft? Setzen Sie sich eine feste Frist, und begrenzen Sie die Zahl der Möglichkeiten bewusst auf zwei oder drei.",
+        "questions": [
+          {
+            "question": "Was verstärkt nach Ansicht der Rednerin die Angst vor einer falschen Entscheidung?",
+            "options": [
+              "eine große Zahl von Möglichkeiten",
+              "starker Zeitdruck",
+              "fehlende Erfahrung"
+            ],
+            "correctIndex": 0,
+            "evidence": "Je mehr Möglichkeiten wir haben, desto größer wird diese Angst"
+          },
+          {
+            "question": "Was zeigte der Versuch mit der Marmelade?",
+            "options": [
+              "Bei großer Auswahl kauften weniger Menschen.",
+              "Die Kunden bevorzugten bekannte Sorten.",
+              "Bei großer Auswahl wurde mehr gekauft."
+            ],
+            "correctIndex": 0,
+            "evidence": "Bei der großen Auswahl kauften am Ende deutlich weniger Menschen"
+          },
+          {
+            "question": "Warum ist das Warten auf einen späteren Zeitpunkt oft ein Irrtum?",
+            "options": [
+              "Weil man später müder ist.",
+              "Weil die Möglichkeiten verschwinden.",
+              "Weil meist kaum neues Wissen hinzukommt."
+            ],
+            "correctIndex": 2,
+            "evidence": "Meist kommen aber kaum neue Informationen hinzu"
+          },
+          {
+            "question": "Was empfiehlt die Rednerin?",
+            "options": [
+              "möglichst viele Meinungen einzuholen",
+              "wichtige Entscheidungen anderen zu überlassen",
+              "sich eine Frist zu setzen und die Auswahl zu begrenzen"
+            ],
+            "correctIndex": 2,
+            "evidence": "Setzen Sie sich eine feste Frist"
+          }
+        ]
+      }
     }
   ],
   "prerequisites": [
@@ -7042,6 +7778,22 @@
     {
       "lessonId": "c1-goethe-lesen-teil4-wer-aeussert-das",
       "prerequisiteLessonId": "c1-goethe-lesen-teil3-sachtext-detail"
+    },
+    {
+      "lessonId": "c1-goethe-hoeren-teil1-podcast-drei-buecher",
+      "prerequisiteLessonId": "c1-goethe-vocab-sprache-identitaet-und-literatur"
+    },
+    {
+      "lessonId": "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht",
+      "prerequisiteLessonId": "c1-goethe-hoeren-teil1-dialog-notizen"
+    },
+    {
+      "lessonId": "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten",
+      "prerequisiteLessonId": "c1-goethe-hoeren-teil1-dialog-notizen"
+    },
+    {
+      "lessonId": "c1-goethe-hoeren-teil4-vortrag-zweimal",
+      "prerequisiteLessonId": "c1-goethe-hoeren-teil2-radiointerview-monolog"
     }
   ],
   "milestones": [
@@ -7051,10 +7803,10 @@
         "track": "goethe",
         "level": "C1",
         "title": "Idioms, word formation and clauses",
-        "description": "Idioms, compound words, complex adverbial clauses and fixed noun-preposition phrases, with a first selective reading task.",
+        "description": "Idioms, compound words, complex adverbial clauses and fixed noun-preposition phrases, with a first selective reading task; extended participial attributes and the gerundive, nominal style and function verb constructions, the subjectless passive and information structure, formal genitive prepositions and fixed phrases, word formation and nominalised adjectives and participles; vocabulary for science and university life, the economy and leadership, and energy and environmental policy.",
         "difficultyRank": 1,
         "titleDe": "Redewendungen, Wortbildung und Nebensätze",
-        "descriptionDe": "Redewendungen, Komposita, komplexe Adverbialsätze und feste Nomen-Präpositions-Verbindungen, dazu eine erste Aufgabe zum selektiven Lesen."
+        "descriptionDe": "Redewendungen, Komposita, komplexe Adverbialsätze und feste Nomen-Präpositions-Verbindungen, dazu eine erste Aufgabe zum selektiven Lesen; erweiterte Partizipialattribute und Gerundiv, Nominalstil und Funktionsverbgefüge, subjektloses Passiv und Informationsstruktur, gehobene Genitivpräpositionen und feste Verbindungen, Wortbildung und substantivierte Adjektive und Partizipien; Wortschatz zu Wissenschaft und Hochschule, Wirtschaft und Unternehmensführung sowie Energie und Umweltpolitik."
       },
       "lessonIds": [
         "c1-goethe-feste-nomen-praepositions-verbindungen",
@@ -7078,10 +7830,10 @@
         "track": "goethe",
         "level": "C1",
         "title": "Nuance, distance and connectors",
-        "description": "Modal verbs for degrees of certainty, reported speech and distancing, connectors that steer an argument, metaphor, and note-taking from a dialogue.",
+        "description": "Modal verbs for degrees of certainty, reported speech and distancing, connectors that steer an argument, metaphor, and note-taking from a dialogue; Konjunktiv I and naming sources, advanced connectors in short gap texts, modal adverbs and particles, multi-level sentences and conditionals without wenn, and choosing the register; vocabulary for language, identity and literature, and for psychology, medicine and bioethics; a radio interview with true, false or not said.",
         "difficultyRank": 2,
         "titleDe": "Nuancen, Distanz und Konnektoren",
-        "descriptionDe": "Modalverben für Grade der Gewissheit, indirekte Rede und Distanzierung, Konnektoren zur Steuerung der Argumentation, Metaphorik und Notizen zu einem Gespräch."
+        "descriptionDe": "Modalverben für Grade der Gewissheit, indirekte Rede und Distanzierung, Konnektoren zur Steuerung der Argumentation, Metaphorik und Notizen zu einem Gespräch; Konjunktiv I und Quellenangaben, fortgeschrittene Konnektoren in kurzen Lückentexten, Modaladverbien und Modalpartikeln, mehrstufige Satzgefüge und Konditionalsätze ohne wenn sowie die Wahl des Registers; Wortschatz zu Sprache, Identität und Literatur sowie zu Psychologie, Medizin und Bioethik; ein Radiointerview mit stimmt, stimmt nicht oder nicht gesagt."
       },
       "lessonIds": [
         "c1-goethe-differenzierte-konnektoren",
@@ -7095,7 +7847,8 @@
         "c1-goethe-mehrstufige-satzgefuege-und-konditional-ohne-wenn",
         "c1-goethe-register-formell-neutral-umgangssprachlich",
         "c1-goethe-vocab-sprache-identitaet-und-literatur",
-        "c1-goethe-vocab-psychologie-und-gesundheitswesen"
+        "c1-goethe-vocab-psychologie-und-gesundheitswesen",
+        "c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht"
       ]
     },
     {
@@ -7104,10 +7857,10 @@
         "track": "goethe",
         "level": "C1",
         "title": "Commentary and monologue",
-        "description": "Read commentaries and essays, write a detailed statement, give a monologue talk and follow a radio feature.",
+        "description": "Read commentaries and essays, write a detailed statement, give a monologue talk and follow a radio feature; answer and ask questions after a talk, hedge and draw conclusions, use sources and interpret charts in writing, fill word gaps in a magazine article, and follow a podcast about three books and a conversation in four sections; vocabulary for technology ethics and the media, law and democracy, and history and philosophy.",
         "difficultyRank": 3,
         "titleDe": "Kommentar und Vortrag",
-        "descriptionDe": "Sie lesen Kommentare und Essays, verfassen eine ausführliche Stellungnahme, halten einen Vortrag und folgen einem Radiofeature."
+        "descriptionDe": "Sie lesen Kommentare und Essays, verfassen eine ausführliche Stellungnahme, halten einen Vortrag und folgen einem Radiofeature; Sie beantworten und stellen Fragen nach einem Vortrag, schwächen ab und ziehen Schlüsse, geben Quellen wieder und deuten Grafiken, füllen Wortlücken in einem Zeitschriftenartikel und folgen einem Podcast über drei Bücher und einem Gespräch in vier Abschnitten; Wortschatz zu Technikethik und Medien, Recht und Demokratie sowie Geschichte und Philosophie."
       },
       "lessonIds": [
         "c1-goethe-hoeren-teil2-radiointerview-monolog",
@@ -7120,7 +7873,9 @@
         "c1-goethe-sprechen-teil1-nachfragen-und-feedback",
         "c1-goethe-sprechen-relativieren-und-schlussfolgern",
         "c1-goethe-schreiben-quellen-und-grafiken-auswerten",
-        "c1-goethe-lesen-teil1-wortluecken-im-artikel"
+        "c1-goethe-lesen-teil1-wortluecken-im-artikel",
+        "c1-goethe-hoeren-teil1-podcast-drei-buecher",
+        "c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten"
       ]
     },
     {
@@ -7129,10 +7884,10 @@
         "track": "goethe",
         "level": "C1",
         "title": "Text reconstruction and register",
-        "description": "The hardest exam formats: rebuilding texts, detailed science articles, rewriting in another register and a consensus discussion.",
+        "description": "The hardest exam formats: rebuilding texts, detailed science articles, rewriting in another register and a consensus discussion; moderating a discussion and persuading with rhetoric, matching statements to three researchers, and a lecture heard twice.",
         "difficultyRank": 4,
         "titleDe": "Textrekonstruktion und Register",
-        "descriptionDe": "Die anspruchsvollsten Prüfungsformate: Texte rekonstruieren, detaillierte Fachartikel, Umformulieren in ein anderes Register und eine Diskussion mit Konsens."
+        "descriptionDe": "Die anspruchsvollsten Prüfungsformate: Texte rekonstruieren, detaillierte Fachartikel, Umformulieren in ein anderes Register und eine Diskussion mit Konsens; eine Diskussion moderieren und rhetorisch überzeugen, Aussagen drei Forschenden zuordnen und einen Vortrag zweimal hören."
       },
       "lessonIds": [
         "c1-goethe-lesen-teil2-textrekonstruktion",
@@ -7140,7 +7895,8 @@
         "c1-goethe-schreiben-teil2-textumformung-register",
         "c1-goethe-sprechen-teil2-partnerdiskussion-konsens",
         "c1-goethe-sprechen-moderieren-und-ueberzeugen",
-        "c1-goethe-lesen-teil4-wer-aeussert-das"
+        "c1-goethe-lesen-teil4-wer-aeussert-das",
+        "c1-goethe-hoeren-teil4-vortrag-zweimal"
       ]
     }
   ]

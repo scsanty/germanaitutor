@@ -1271,3 +1271,146 @@ None for goethe B2. Concept links across tracks are added in the final task of t
   - Rank 2 takes the modal, Konjunktiv, infinitive, relative-clause and reference-word grammar, the climate supplement, and the speaking lessons built on the existing discussion and reported-speech lessons.
   - Rank 3 takes the formal-language grammar and the two formal letters, which build on the existing Schreiben Teil 2 lesson.
   - Rank 4 is unchanged.
+
+## goethe C1
+
+The goethe C1 seed now has 46 lessons in 4 milestones; 28 of them are new in this expansion. Every one of the 43 inventory items and all 12 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Idioms, word formation and clauses / Redewendungen, Wortbildung und Nebensätze | 13 | 8 | Idioms, compound words, complex adverbial clauses and fixed noun-preposition phrases, with a first selective reading task; extended participial attributes and the gerundive, nominal style and function verb constructions, the subjectless passive and information structure, formal genitive prepositions and fixed phrases, word formation and nominalised adjectives and participles; vocabulary for science and university life, the economy and leadership, and energy and environmental policy. |
+| 2 | Nuance, distance and connectors / Nuancen, Distanz und Konnektoren | 13 | 8 | Modal verbs for degrees of certainty, reported speech and distancing, connectors that steer an argument, metaphor, and note-taking from a dialogue; Konjunktiv I and naming sources, advanced connectors in short gap texts, modal adverbs and particles, multi-level sentences and conditionals without wenn, and choosing the register; vocabulary for language, identity and literature, and for psychology, medicine and bioethics; a radio interview with true, false or not said. |
+| 3 | Commentary and monologue / Kommentar und Vortrag | 13 | 9 | Read commentaries and essays, write a detailed statement, give a monologue talk and follow a radio feature; answer and ask questions after a talk, hedge and draw conclusions, use sources and interpret charts in writing, fill word gaps in a magazine article, and follow a podcast about three books and a conversation in four sections; vocabulary for technology ethics and the media, law and democracy, and history and philosophy. |
+| 4 | Text reconstruction and register / Textrekonstruktion und Register | 7 | 3 | The hardest exam formats: rebuilding texts, detailed science articles, rewriting in another register and a consensus discussion; moderating a discussion and persuading with rhetoric, matching statements to three researchers, and a lecture heard twice. |
+
+### 1. Coverage matrix
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Switching between nominal and verbal style | grammar | **`c1-goethe-nominalstil-und-funktionsverbgefuege`** |
+| Extended participial constructions (multi-level, left-branching attributes) | grammar | **`c1-goethe-erweiterte-partizipialattribute-gerundiv`** |
+| Konjunktiv I in reported speech (forming and using it, Konjunktiv II as substitute) | grammar | **`c1-goethe-konjunktiv-1-und-quellenangaben`** |
+| Quoting and distancing (laut, zufolge, angeblich, wie … berichtet) | grammar | `c1-goethe-indirekte-rede-und-distanzierung`<br>**`c1-goethe-konjunktiv-1-und-quellenangaben`** |
+| Advanced connectors (zumal, insofern … als, wenngleich, sofern, es sei denn, geschweige denn) | grammar | `c1-goethe-differenzierte-konnektoren`<br>**`c1-goethe-sprachbausteine-konnektoren-fortgeschritten`** |
+| Function verb constructions with passive and aspect meaning (kommen/bringen, setzen/geraten pairs: zur Anwendung kommen, in Gang setzen, unter Druck geraten) | grammar | **`c1-goethe-nominalstil-und-funktionsverbgefuege`** |
+| Register: choosing formal, neutral and colloquial forms | grammar | **`c1-goethe-register-formell-neutral-umgangssprachlich`** |
+| Degrees of certainty (modal verbs in the past: muss gewesen sein; modal adverbs: vermutlich, zweifellos) | grammar | `c1-goethe-subjektive-modalverben`<br>**`c1-goethe-gewissheitsgrade-und-modalpartikeln`** |
+| Gerundive (die zu lösende Aufgabe) | grammar | **`c1-goethe-erweiterte-partizipialattribute-gerundiv`** |
+| Subjectless passive and impersonal constructions (Es wird gearbeitet; Hier wird nicht geraucht) | grammar | **`c1-goethe-subjektloses-passiv-und-informationsstruktur`** |
+| Complex sentences with several levels of subordinate clauses | grammar | `c1-goethe-komplexe-adverbiale-nebensaetze`<br>**`c1-goethe-mehrstufige-satzgefuege-und-konditional-ohne-wenn`** |
+| Conditionals without wenn (Sollten Sie Fragen haben, …; Hätte ich das gewusst, …) | grammar | **`c1-goethe-mehrstufige-satzgefuege-und-konditional-ohne-wenn`** |
+| Fixed prepositional phrases (im Hinblick auf, in Bezug auf, unter Berücksichtigung) | grammar | `c1-goethe-feste-nomen-praepositions-verbindungen`<br>**`c1-goethe-genitivpraepositionen-und-feste-praepositionalphrasen`** |
+| Formal genitive prepositions (zwecks, mangels, seitens, ungeachtet, zugunsten, kraft) | grammar | **`c1-goethe-genitivpraepositionen-und-feste-praepositionalphrasen`** |
+| Word formation: complex compounds, derivation and verb prefixes | grammar | `c1-goethe-komposita-und-wortbildung-c1`<br>**`c1-goethe-wortbildung-und-substantivierung`** |
+| Modal particles in combination and for nuance (doch mal, ja wohl, schon, bloß, etwa) | grammar | **`c1-goethe-gewissheitsgrade-und-modalpartikeln`** |
+| Information structure: the front field, topic and focus, emphasis through word order | grammar | **`c1-goethe-subjektloses-passiv-und-informationsstruktur`** |
+| Nominalised adjectives and participles (der Betroffene, das Erreichte, die Beteiligten) | grammar | **`c1-goethe-wortbildung-und-substantivierung`** |
+| Science, research and the scientific method | theme | **`c1-goethe-vocab-wissenschaft-und-hochschule`** |
+| University study and academic life | theme | **`c1-goethe-vocab-wissenschaft-und-hochschule`** |
+| The economy, globalisation and trade | theme | **`c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung`** |
+| Business, management and leadership | theme | **`c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung`** |
+| The ethics of technology and AI | theme | **`c1-goethe-vocab-technikethik-und-medienwandel`** |
+| Language, multilingualism and identity | theme | **`c1-goethe-vocab-sprache-identitaet-und-literatur`** |
+| Literature, criticism and cultural debate | theme | **`c1-goethe-vocab-sprache-identitaet-und-literatur`** |
+| Psychology and human behaviour | theme | **`c1-goethe-vocab-psychologie-und-gesundheitswesen`** |
+| Law, justice and rights | theme | **`c1-goethe-vocab-recht-und-demokratie`** |
+| Democracy, civil society and political theory | theme | **`c1-goethe-vocab-recht-und-demokratie`** |
+| Journalism and the changing media landscape | theme | **`c1-goethe-vocab-technikethik-und-medienwandel`** |
+| Medicine, health systems and bioethics | theme | **`c1-goethe-vocab-psychologie-und-gesundheitswesen`** |
+| Energy, resources and environmental policy | theme | **`c1-goethe-vocab-energie-und-umweltpolitik`** |
+| History and remembrance culture | theme | **`c1-goethe-vocab-erinnerungskultur-und-philosophie`** |
+| Values, ethics and philosophy | theme | **`c1-goethe-vocab-erinnerungskultur-und-philosophie`** |
+| Arguing a nuanced position and weighing evidence | communication | `c1-goethe-sprechen-teil1-monologischer-vortrag` |
+| Giving an academic presentation | communication | `c1-goethe-sprechen-teil1-monologischer-vortrag` |
+| Asking follow-up questions and giving feedback on a talk | communication | **`c1-goethe-sprechen-teil1-nachfragen-und-feedback`** |
+| Paraphrasing, quoting and synthesising sources | communication | **`c1-goethe-schreiben-quellen-und-grafiken-auswerten`** |
+| Describing and interpreting charts and data | communication | **`c1-goethe-schreiben-quellen-und-grafiken-auswerten`** |
+| Moderating a discussion and building consensus | communication | **`c1-goethe-sprechen-moderieren-und-ueberzeugen`** |
+| Hedging and qualifying statements (einschränken, abschwächen) | communication | **`c1-goethe-sprechen-relativieren-und-schlussfolgern`** |
+| Reformulating a text for another register or audience | communication | `c1-goethe-schreiben-teil2-textumformung-register` |
+| Drawing conclusions and making recommendations | communication | **`c1-goethe-sprechen-relativieren-und-schlussfolgern`** |
+| Persuading with rhetorical devices | communication | `c1-goethe-metaphorische-ausdrucksweise`<br>`c1-goethe-idiomatische-wendungen-und-redewendungen`<br>**`c1-goethe-sprechen-moderieren-und-ueberzeugen`** |
+| Reading Part 1 | exam | **`c1-goethe-lesen-teil1-wortluecken-im-artikel`** |
+| Reading Part 2 | exam | `c1-goethe-lesen-teil3-sachtext-detail`<br>`c1-goethe-lesen-teil1-kommentar-und-essay` |
+| Reading Part 3 | exam | `c1-goethe-lesen-teil2-textrekonstruktion` |
+| Reading Part 4 | exam | `c1-goethe-lesen-teil4-kurzinformationen-abgleich`<br>**`c1-goethe-lesen-teil4-wer-aeussert-das`** |
+| Listening Part 1 | exam | **`c1-goethe-hoeren-teil1-podcast-drei-buecher`** |
+| Listening Part 2 | exam | **`c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht`** |
+| Listening Part 3 | exam | `c1-goethe-hoeren-teil1-dialog-notizen`<br>**`c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten`** |
+| Listening Part 4 | exam | `c1-goethe-hoeren-teil2-radiointerview-monolog`<br>**`c1-goethe-hoeren-teil4-vortrag-zweimal`** |
+| Writing Part 1 | exam | `c1-goethe-schreiben-teil1-freie-stellungnahme` |
+| Writing Part 2 | exam | `c1-goethe-schreiben-teil2-textumformung-register` |
+| Speaking Part 1 | exam | `c1-goethe-sprechen-teil1-monologischer-vortrag`<br>**`c1-goethe-sprechen-teil1-nachfragen-und-feedback`** |
+| Speaking Part 2 | exam | `c1-goethe-sprechen-teil2-partnerdiskussion-konsens` |
+| Sprachbausteine-style gap-fill practice | exam | **`c1-goethe-sprachbausteine-konnektoren-fortgeschritten`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `c1-goethe-sprachbausteine-konnektoren-fortgeschritten` | Sprachbausteine Practice: Advanced Connectors in Short Texts / Sprachbausteine: Fortgeschrittene Konnektoren in kurzen Texten | 2. Nuance, distance and connectors | grammar | 8 | zumal, wenngleich, sofern, insofern … als, es sei denn and geschweige denn, in a select cloze (institute notice) and a bank cloze (news report), as Sprachbausteine practice. |
+| `c1-goethe-konjunktiv-1-und-quellenangaben` | Konjunktiv I in Reported Speech and Naming Your Source / Konjunktiv I in der indirekten Rede und Quellenangaben | 2. Nuance, distance and connectors | grammar | 8 | Konjunktiv I forms and the Konjunktiv II substitute in reported speech, and naming sources with laut, zufolge, angeblich and wie … berichtet. |
+| `c1-goethe-erweiterte-partizipialattribute-gerundiv` | Extended Participial Attributes and the Gerundive / Erweiterte Partizipialattribute und Gerundiv | 1. Idioms, word formation and clauses | grammar | 7 | Multi-level, left-branching participial attributes, resolving them into relative clauses, and the gerundive (die zu lösende Aufgabe). |
+| `c1-goethe-nominalstil-und-funktionsverbgefuege` | Nominal and Verbal Style, and Function Verb Constructions / Nominalstil, Verbalstil und Funktionsverbgefüge | 1. Idioms, word formation and clauses | grammar | 8 | Switching between nominal and verbal style, and function verb constructions in kommen/bringen and setzen/geraten pairs. |
+| `c1-goethe-gewissheitsgrade-und-modalpartikeln` | Degrees of Certainty and Modal Particles for Nuance / Grade der Gewissheit und Modalpartikeln für Nuancen | 2. Nuance, distance and connectors | grammar | 8 | Modal verbs with the perfect infinitive and the modal adverbs vermutlich and zweifellos, plus the particles doch mal, ja wohl, schon, bloß and etwa. |
+| `c1-goethe-subjektloses-passiv-und-informationsstruktur` | The Subjectless Passive and Information Structure / Subjektloses Passiv und Informationsstruktur | 1. Idioms, word formation and clauses | grammar | 8 | The subjectless passive with and without es, impersonal es constructions, and the front field, topic, focus and emphasis through word order. |
+| `c1-goethe-mehrstufige-satzgefuege-und-konditional-ohne-wenn` | Multi-Level Sentences and Conditionals Without wenn / Mehrstufige Satzgefüge und Konditionalsätze ohne wenn | 2. Nuance, distance and connectors | grammar | 8 | Sentences with several levels of subordinate clauses, and conditionals without wenn (Sollten Sie …; Hätte ich …). |
+| `c1-goethe-genitivpraepositionen-und-feste-praepositionalphrasen` | Formal Genitive Prepositions and Fixed Prepositional Phrases / Gehobene Genitivpräpositionen und feste Präpositionalverbindungen | 1. Idioms, word formation and clauses | grammar | 8 | zwecks, mangels, seitens, ungeachtet, zugunsten and kraft, and im Hinblick auf, in Bezug auf and unter Berücksichtigung. |
+| `c1-goethe-wortbildung-und-substantivierung` | Word Formation and Nominalised Adjectives and Participles / Wortbildung und substantivierte Adjektive und Partizipien | 1. Idioms, word formation and clauses | grammar | 8 | Complex compounds, derivation and inseparable verb prefixes, and nominalised adjectives and participles with their endings. |
+| `c1-goethe-register-formell-neutral-umgangssprachlich` | Register: Choosing Formal, Neutral and Colloquial Forms / Register: formelle, neutrale und umgangssprachliche Formen wählen | 2. Nuance, distance and connectors | grammar | 8 | Choosing formal, neutral and colloquial forms, in a formal email and a chat message. |
+| `c1-goethe-vocab-wissenschaft-und-hochschule` | Vocabulary: Science, Research and University Life / Wortschatz: Wissenschaft, Forschung und Hochschulalltag | 1. Idioms, word formation and clauses | vocabulary | 8 | Science, research and the scientific method; university study and academic life. |
+| `c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung` | Vocabulary: The Economy, Global Trade and Leadership / Wortschatz: Wirtschaft, Welthandel und Unternehmensführung | 1. Idioms, word formation and clauses | vocabulary | 8 | The economy, globalisation and trade; business, management and leadership. |
+| `c1-goethe-vocab-energie-und-umweltpolitik` | Vocabulary: Energy, Resources and Environmental Policy / Wortschatz: Energie, Rohstoffe und Umweltpolitik | 1. Idioms, word formation and clauses | vocabulary | 8 | Energy, resources and environmental policy. |
+| `c1-goethe-vocab-sprache-identitaet-und-literatur` | Vocabulary: Language, Identity, Literature and Cultural Debate / Wortschatz: Sprache, Identität, Literatur und Kulturdebatte | 2. Nuance, distance and connectors | vocabulary | 8 | Language, multilingualism and identity; literature, criticism and cultural debate. |
+| `c1-goethe-vocab-psychologie-und-gesundheitswesen` | Vocabulary: Psychology, Behaviour, Medicine and Bioethics / Wortschatz: Psychologie, Verhalten, Medizin und Bioethik | 2. Nuance, distance and connectors | vocabulary | 8 | Psychology and behaviour; medicine, the health system and bioethics. |
+| `c1-goethe-vocab-technikethik-und-medienwandel` | Vocabulary: Technology Ethics, AI, Journalism and Media Change / Wortschatz: Technikethik, KI, Journalismus und Medienwandel | 3. Commentary and monologue | vocabulary | 8 | The ethics of technology and AI; journalism and the changing media landscape. |
+| `c1-goethe-vocab-recht-und-demokratie` | Vocabulary: Law, Justice, Rights and Democracy / Wortschatz: Recht, Gerechtigkeit, Grundrechte und Demokratie | 3. Commentary and monologue | vocabulary | 8 | Law, justice and rights; democracy, civil society and political theory. |
+| `c1-goethe-vocab-erinnerungskultur-und-philosophie` | Vocabulary: History, Remembrance, Values and Philosophy / Wortschatz: Geschichte, Erinnerungskultur, Werte und Philosophie | 3. Commentary and monologue | vocabulary | 8 | History and remembrance culture; values, ethics and philosophy. |
+| `c1-goethe-sprechen-teil1-nachfragen-und-feedback` | Goethe Sprechen Teil 1: Answering Questions, Asking Follow-Ups and Giving Feedback / Goethe Sprechen Teil 1: Fragen beantworten, nachfragen und Rückmeldung geben | 3. Commentary and monologue | speaking | 8 | The question round of Sprechen Teil 1: answering the partner's questions, and asking follow-up questions and giving feedback on a talk. |
+| `c1-goethe-sprechen-moderieren-und-ueberzeugen` | Speaking: Moderating a Discussion and Persuading with Rhetoric / Sprechen: Eine Diskussion moderieren und rhetorisch überzeugen | 4. Text reconstruction and register | speaking | 8 | Moderating a discussion and building consensus, and persuading with rhetorical questions, Dreierfiguren and contrast. |
+| `c1-goethe-sprechen-relativieren-und-schlussfolgern` | Speaking: Hedging, Qualifying, Concluding and Recommending / Sprechen: Abschwächen, einschränken, Schlüsse ziehen und empfehlen | 3. Commentary and monologue | speaking | 8 | Hedging and qualifying statements, drawing conclusions and making recommendations. |
+| `c1-goethe-schreiben-quellen-und-grafiken-auswerten` | Writing: Using Sources and Interpreting Charts / Schreiben: Quellen wiedergeben und Grafiken auswerten | 3. Commentary and monologue | writing | 8 | Paraphrasing, quoting and synthesising sources, and describing and interpreting a chart, in a formal magazine contribution. |
+| `c1-goethe-lesen-teil1-wortluecken-im-artikel` | Goethe Lesen Teil 1: Word Gaps in a Magazine Article / Goethe Lesen Teil 1: Wortlücken in einem Zeitschriftenartikel | 3. Commentary and monologue | reading | 5 | The real Lesen Teil 1 format: two magazine articles with 8 word gaps each (a–d). |
+| `c1-goethe-lesen-teil4-wer-aeussert-das` | Goethe Lesen Teil 4: Who Says What in Three Expert Contributions / Goethe Lesen Teil 4: Wer äußert das? Drei Fachbeiträge | 4. Text reconstruction and register | reading | 4 | The real Lesen Teil 4 format: who says what across three researchers' contributions, with reuse and two statements that match nobody. |
+| `c1-goethe-hoeren-teil1-podcast-drei-buecher` | Goethe Hören Teil 1: A Podcast About Three Books / Goethe Hören Teil 1: Ein Podcast über drei Bücher | 3. Commentary and monologue | listening | 4 | The real Hören Teil 1 format: a podcast about three books, heard once, matching statements to books. |
+| `c1-goethe-hoeren-teil2-radiointerview-stimmt-oder-nicht` | Goethe Hören Teil 2: Radio Interview – True, False or Not Said / Goethe Hören Teil 2: Radiointerview – stimmt, stimmt nicht oder nicht gesagt | 2. Nuance, distance and connectors | listening | 4 | The real Hören Teil 2 format: a radio interview heard twice, with stimmt, stimmt nicht or dazu wird nichts gesagt. |
+| `c1-goethe-hoeren-teil3-gespraech-in-vier-abschnitten` | Goethe Hören Teil 3: A Conversation in Four Sections / Goethe Hören Teil 3: Ein Gespräch in vier Abschnitten | 3. Commentary and monologue | listening | 4 | The real Hören Teil 3 format: a conversation with several people in sections, each heard once, two a/b/c tasks per section. |
+| `c1-goethe-hoeren-teil4-vortrag-zweimal` | Goethe Hören Teil 4: A Lecture Heard Twice / Goethe Hören Teil 4: Einen Vortrag zweimal hören | 4. Text reconstruction and register | listening | 4 | The real Hören Teil 4 format: a lecture heard twice, with a/b/c questions. |
+
+### 3. Concept links added
+
+None for goethe C1. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- The existing lessons were credited only where their explanation teaches the item and at least 2 exercises practise it. Every part a label names needs at least 2 keyed practices. The existing goethe C1 grammar and vocabulary lessons have 4 exercises each, so most label parts had 0 or 1 key.
+- **Supplements:** six existing lessons cover their item only in part. Each has a new lesson mapped beside it:
+  - g-redewiedergabe-distanzierung (`c1-goethe-indirekte-rede-und-distanzierung`): laut, zufolge, angeblich and wie … berichtet were not keyed. Completed by `c1-goethe-konjunktiv-1-und-quellenangaben`.
+  - g-konnektoren-fortgeschritten (`c1-goethe-differenzierte-konnektoren`): only zumal was keyed twice. Completed by `c1-goethe-sprachbausteine-konnektoren-fortgeschritten`.
+  - g-modalitaet-vermutungsgrade (`c1-goethe-subjektive-modalverben`): the modal adverbs were not keyed. Completed by `c1-goethe-gewissheitsgrade-und-modalpartikeln`.
+  - g-komplexe-satzgefuege (`c1-goethe-komplexe-adverbiale-nebensaetze`): only one-level clauses were keyed. Completed by `c1-goethe-mehrstufige-satzgefuege-und-konditional-ohne-wenn`.
+  - g-praepositionalphrasen-fest (`c1-goethe-feste-nomen-praepositions-verbindungen`): teaches noun + preposition rection, not the named phrases. Completed by `c1-goethe-genitivpraepositionen-und-feste-praepositionalphrasen`.
+  - g-wortbildung (`c1-goethe-komposita-und-wortbildung-c1`): compounds and verb prefixes were keyed once each. Completed by `c1-goethe-wortbildung-und-substantivierung`.
+- **Partial listings** (existing lessons listed under one key only; each sits beside the new lesson that carries the key):
+  - `c1-goethe-metaphorische-ausdrucksweise` and `c1-goethe-idiomatische-wendungen-und-redewendungen` fit no inventory item. They are listed under k-ueberzeugen-rhetorik, which `c1-goethe-sprechen-moderieren-und-ueberzeugen` carries.
+  - `c1-goethe-lesen-teil1-kommentar-und-essay` uses four options (a–d) where Lesen Teil 2 has three. It is listed beside `c1-goethe-lesen-teil3-sachtext-detail` under Reading Part 2.
+  - `c1-goethe-lesen-teil4-kurzinformationen-abgleich` matches requirements to offers, each used once. It is listed under Reading Part 4 beside `c1-goethe-lesen-teil4-wer-aeussert-das`, which teaches the real who-says-what task.
+  - `c1-goethe-hoeren-teil1-dialog-notizen` (a two-person conversation, played twice) is listed under Listening Part 3 only. `c1-goethe-hoeren-teil2-radiointerview-monolog` (a radio feature, heard once) is listed under Listening Part 4 only. Neither matches its part's replay count or task. The four new Hören lessons carry Listening Parts 1–4.
+  - `c1-goethe-sprechen-teil1-monologischer-vortrag` is listed under Speaking Part 1, where it keyed the question round only once, and under the presentation and nuanced-position items, where it meets the rule. `c1-goethe-sprechen-teil1-nachfragen-und-feedback` completes the question round.
+  - `c1-goethe-schreiben-teil1-freie-stellungnahme` keyed interpreting a chart only once. It is listed under Writing Part 1 only, and charts are carried by `c1-goethe-schreiben-quellen-und-grafiken-auswerten`.
+  - `c1-goethe-sprechen-teil2-partnerdiskussion-konsens` does not teach moderating. It is listed under Speaking Part 2 only.
+- **Label mismatch notes** (existing lessons, not edited):
+  - `c1-goethe-lesen-teil2-textrekonstruktion` is titled Teil 2 but teaches sentence insertion, which is the real Lesen Teil 3. It is credited to Reading Part 3. Its explanation says 6 gaps and 8 sentences; the real part has 8 gaps and 10 sentences.
+  - `c1-goethe-lesen-teil3-sachtext-detail` is titled Teil 3 but teaches a passage with a/b/c questions, which is the real Lesen Teil 2. It is credited to Reading Part 2.
+  - `c1-goethe-lesen-teil1-kommentar-und-essay` describes Teil 1 as multiple choice on a long text. The real Lesen Teil 1 is the 8-gap word cloze in `c1-goethe-lesen-teil1-wortluecken-im-artikel`.
+  - `c1-goethe-sprechen-teil1-monologischer-vortrag` says the talk lasts 3–4 minutes; the format says about 5. `c1-goethe-schreiben-teil1-freie-stellungnahme` adds a chart and calls the text a statement, while the format asks for a forum contribution. Both are still credited by format.
+- **Placement by difficulty** (the batch-2 controller ruling):
+  - Theme lessons have no prerequisites. Energy and resources sit in rank 1. Literature and cultural debate, and medicine and bioethics, sit in rank 2 because they are more abstract. Technology ethics and media, law and political theory, and remembrance culture and philosophy sit in rank 3 as the most abstract C1 topics.
+  - The register lesson sits in rank 2 because it combines rank-1 nominal style with idioms.
+  - Skill lessons sit beside the exam lessons they build on, in ranks 2–4.
+- The Sprachbausteine lesson has a select-mode cloze over an institute notice and a bank-mode cloze over a news report. The bank has 9 words for 6 gaps and is not in gap order. The lesson says that Goethe C1 has no part with this name.
+- **New skill lessons:** all 10 went through the merge script. Every writing and speaking lesson keeps 5–7 auto-graded exercises for test-out and review. The two letters sit inside the C1 range.
+- **Listening transcripts:** numbers are written as words, every evidence string sits in exactly one line, and no transcript has more than 3 voices per gender. The Hören Teil 3 transcripts mark their sections with Abschnitt lines; the lesson exercises are shorter than the exam (two sections in the second set).
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about a fifth of them.
