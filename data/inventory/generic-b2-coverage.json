@@ -73,10 +73,12 @@
     "b2-arbeitswelt-karriere-vocab"
   ],
   "t-kommunikation-beruf": [
-    "b2-kritik-aeussern-besprechungen-beruf"
+    "b2-kritik-aeussern-besprechungen-beruf",
+    "b2-vocab-kundenservice-verbraucherrechte"
   ],
   "t-nachhaltigkeit-klima": [
-    "b2-umwelt-nachhaltigkeit-vocab"
+    "b2-umwelt-nachhaltigkeit-vocab",
+    "b2-vocab-klimaschutz-energiewende"
   ],
   "t-digitalisierung": [
     "b2-digitalisierung-medien-vocab",
@@ -85,24 +87,37 @@
   "t-medienkompetenz-werbung": [
     "b2-zusammenfassen-berichten-medien-werbung"
   ],
-  "t-konsum-verbraucherrechte": [],
-  "t-gesellschaft-demografie": [
-    "b2-gesellschaft-demografie-vocab"
+  "t-konsum-verbraucherrechte": [
+    "b2-vocab-kundenservice-verbraucherrechte"
   ],
-  "t-ehrenamt-zusammenleben": [],
-  "t-migration-integration": [],
+  "t-gesellschaft-demografie": [
+    "b2-gesellschaft-demografie-vocab",
+    "b2-vocab-wertewandel-ehrenamt-generationen"
+  ],
+  "t-ehrenamt-zusammenleben": [
+    "b2-vocab-wertewandel-ehrenamt-generationen"
+  ],
+  "t-migration-integration": [
+    "b2-vocab-migration-integration-kultur"
+  ],
   "t-bildungschancen": [
     "b2-formelle-anfrage-bildungswege"
   ],
-  "t-gesundheit-lebensstil": [],
+  "t-gesundheit-lebensstil": [
+    "b2-vocab-gesundheit-ernaehrung-stress"
+  ],
   "t-wohnen-stadtentwicklung": [
     "b2-kompromiss-aushandeln-wohnen-stadt"
   ],
   "t-mobilitaet": [
     "b2-einwaende-entkraeften-verkehrspolitik"
   ],
-  "t-kultur-kunst": [],
-  "t-politik-beteiligung": [],
+  "t-kultur-kunst": [
+    "b2-vocab-migration-integration-kultur"
+  ],
+  "t-politik-beteiligung": [
+    "b2-gespraech-steuern-politik-beteiligung"
+  ],
   "k-argumentieren-pro-contra": [
     "b2-stellungnahme-erlaeuterung-verfassen"
   ],
@@ -112,7 +127,9 @@
   "k-praesentation-halten": [
     "b2-fachpraesentation-strukturieren"
   ],
-  "k-gespraech-steuern": [],
+  "k-gespraech-steuern": [
+    "b2-gespraech-steuern-politik-beteiligung"
+  ],
   "k-vermuten-spekulieren": [
     "b2-vermuten-spekulieren-kuenstliche-intelligenz"
   ],
@@ -170,6 +187,12 @@
     "b2-vermuten-spekulieren-kuenstliche-intelligenz",
     "b2-einwaende-entkraeften-verkehrspolitik",
     "b2-kompromiss-aushandeln-wohnen-stadt",
-    "b2-zusammenfassen-berichten-medien-werbung"
+    "b2-zusammenfassen-berichten-medien-werbung",
+    "b2-gespraech-steuern-politik-beteiligung",
+    "b2-vocab-kundenservice-verbraucherrechte",
+    "b2-vocab-klimaschutz-energiewende",
+    "b2-vocab-wertewandel-ehrenamt-generationen",
+    "b2-vocab-migration-integration-kultur",
+    "b2-vocab-gesundheit-ernaehrung-stress"
   ]
 }
