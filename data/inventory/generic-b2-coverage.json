@@ -12,7 +12,8 @@
     "b2-passiversatz-man-lassen-zu-bar-lich"
   ],
   "g-konjunktiv-1-erkennen": [
-    "b2-kommentare-standpunkte-erfassen"
+    "b2-kommentare-standpunkte-erfassen",
+    "b2-konjunktiv-1-infinitiv-vergangenheit-passiv"
   ],
   "g-konjunktiv-2-vergangenheit": [
     "b2-konjunktiv-ii-vergangenheit",
@@ -22,10 +23,12 @@
     "b2-konjunktiv-2-vergangenheit-als-ob"
   ],
   "g-partizipialattribute": [
-    "b2-partizipialattribute"
+    "b2-partizipialattribute",
+    "b2-partizipialattribute-nominalisierung-adjektive"
   ],
   "g-nominalisierung": [
-    "b2-nominalisierung-verbalisierung"
+    "b2-nominalisierung-verbalisierung",
+    "b2-partizipialattribute-nominalisierung-adjektive"
   ],
   "g-konnektoren-modal-konsekutiv": [
     "b2-konnektoren-indem-sodass-ohne-statt"
@@ -34,8 +37,12 @@
     "b2-zweiteilige-konnektoren",
     "b2-sprachbausteine-gegensatz-einraeumung"
   ],
-  "g-modalpartikeln": [],
-  "g-n-deklination-wiederholung": [],
+  "g-modalpartikeln": [
+    "b2-modalpartikeln-doch-ja-mal-eben-halt"
+  ],
+  "g-n-deklination-wiederholung": [
+    "b2-relativsaetze-dessen-deren-wer-n-deklination"
+  ],
   "g-modalverben-subjektiv": [
     "b2-vermutung-behauptung-modalverben-futur"
   ],
@@ -43,15 +50,25 @@
     "b2-vermutung-behauptung-modalverben-futur"
   ],
   "g-relativsaetze-erweitert": [
-    "b2-relativsaetze-praepositionen-wer-was"
+    "b2-relativsaetze-praepositionen-wer-was",
+    "b2-relativsaetze-dessen-deren-wer-n-deklination"
   ],
-  "g-praepositionen-genitiv-erweitert": [],
+  "g-praepositionen-genitiv-erweitert": [
+    "b2-genitivpraepositionen-nomen-verb-formell"
+  ],
   "g-nomen-verb-verbindungen-formell": [
-    "b2-nomen-verb-verbindungen-basis"
+    "b2-nomen-verb-verbindungen-basis",
+    "b2-genitivpraepositionen-nomen-verb-formell"
   ],
-  "g-nomen-adjektive-praepositionen": [],
-  "g-infinitiv-vergangenheit-passiv": [],
-  "g-textverweise": [],
+  "g-nomen-adjektive-praepositionen": [
+    "b2-textverweise-feste-praepositionen"
+  ],
+  "g-infinitiv-vergangenheit-passiv": [
+    "b2-konjunktiv-1-infinitiv-vergangenheit-passiv"
+  ],
+  "g-textverweise": [
+    "b2-textverweise-feste-praepositionen"
+  ],
   "t-karriere-arbeitswelt": [
     "b2-arbeitswelt-karriere-vocab"
   ],
@@ -118,6 +135,12 @@
     "b2-passiversatz-man-lassen-zu-bar-lich",
     "b2-konjunktiv-2-vergangenheit-als-ob",
     "b2-vermutung-behauptung-modalverben-futur",
-    "b2-konnektoren-indem-sodass-ohne-statt"
+    "b2-konnektoren-indem-sodass-ohne-statt",
+    "b2-partizipialattribute-nominalisierung-adjektive",
+    "b2-genitivpraepositionen-nomen-verb-formell",
+    "b2-textverweise-feste-praepositionen",
+    "b2-relativsaetze-dessen-deren-wer-n-deklination",
+    "b2-modalpartikeln-doch-ja-mal-eben-halt",
+    "b2-konjunktiv-1-infinitiv-vergangenheit-passiv"
   ]
 }
