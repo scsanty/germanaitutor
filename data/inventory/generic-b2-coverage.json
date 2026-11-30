@@ -1,33 +1,47 @@
 {
   "g-passiv-erweitert": [
     "b2-passiv-formen-zeiten",
-    "b2-passiv-modalverben"
+    "b2-passiv-modalverben",
+    "b2-passiv-zeitformen-zustandspassiv"
   ],
-  "g-zustandspassiv": [],
+  "g-zustandspassiv": [
+    "b2-passiv-zeitformen-zustandspassiv"
+  ],
   "g-passiv-ersatzformen": [
-    "b2-passiv-alternativen"
+    "b2-passiv-alternativen",
+    "b2-passiversatz-man-lassen-zu-bar-lich"
   ],
   "g-konjunktiv-1-erkennen": [
     "b2-kommentare-standpunkte-erfassen"
   ],
   "g-konjunktiv-2-vergangenheit": [
-    "b2-konjunktiv-ii-vergangenheit"
+    "b2-konjunktiv-ii-vergangenheit",
+    "b2-konjunktiv-2-vergangenheit-als-ob"
   ],
-  "g-als-ob": [],
+  "g-als-ob": [
+    "b2-konjunktiv-2-vergangenheit-als-ob"
+  ],
   "g-partizipialattribute": [
     "b2-partizipialattribute"
   ],
   "g-nominalisierung": [
     "b2-nominalisierung-verbalisierung"
   ],
-  "g-konnektoren-modal-konsekutiv": [],
+  "g-konnektoren-modal-konsekutiv": [
+    "b2-konnektoren-indem-sodass-ohne-statt"
+  ],
   "g-konnektoren-adversativ-konzessiv": [
-    "b2-zweiteilige-konnektoren"
+    "b2-zweiteilige-konnektoren",
+    "b2-sprachbausteine-gegensatz-einraeumung"
   ],
   "g-modalpartikeln": [],
   "g-n-deklination-wiederholung": [],
-  "g-modalverben-subjektiv": [],
-  "g-futur-vermutung": [],
+  "g-modalverben-subjektiv": [
+    "b2-vermutung-behauptung-modalverben-futur"
+  ],
+  "g-futur-vermutung": [
+    "b2-vermutung-behauptung-modalverben-futur"
+  ],
   "g-relativsaetze-erweitert": [
     "b2-relativsaetze-praepositionen-wer-was"
   ],
@@ -95,6 +109,15 @@
   "e-sprechen-2": [
     "b2-pro-kontra-diskussion-fuehren"
   ],
-  "e-sprachbausteine-practice": [],
-  "_new": []
+  "e-sprachbausteine-practice": [
+    "b2-sprachbausteine-gegensatz-einraeumung"
+  ],
+  "_new": [
+    "b2-sprachbausteine-gegensatz-einraeumung",
+    "b2-passiv-zeitformen-zustandspassiv",
+    "b2-passiversatz-man-lassen-zu-bar-lich",
+    "b2-konjunktiv-2-vergangenheit-als-ob",
+    "b2-vermutung-behauptung-modalverben-futur",
+    "b2-konnektoren-indem-sodass-ohne-statt"
+  ]
 }
