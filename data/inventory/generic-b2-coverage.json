@@ -72,42 +72,65 @@
   "t-karriere-arbeitswelt": [
     "b2-arbeitswelt-karriere-vocab"
   ],
-  "t-kommunikation-beruf": [],
+  "t-kommunikation-beruf": [
+    "b2-kritik-aeussern-besprechungen-beruf"
+  ],
   "t-nachhaltigkeit-klima": [
     "b2-umwelt-nachhaltigkeit-vocab"
   ],
   "t-digitalisierung": [
-    "b2-digitalisierung-medien-vocab"
+    "b2-digitalisierung-medien-vocab",
+    "b2-vermuten-spekulieren-kuenstliche-intelligenz"
   ],
-  "t-medienkompetenz-werbung": [],
+  "t-medienkompetenz-werbung": [
+    "b2-zusammenfassen-berichten-medien-werbung"
+  ],
   "t-konsum-verbraucherrechte": [],
   "t-gesellschaft-demografie": [
     "b2-gesellschaft-demografie-vocab"
   ],
   "t-ehrenamt-zusammenleben": [],
   "t-migration-integration": [],
-  "t-bildungschancen": [],
+  "t-bildungschancen": [
+    "b2-formelle-anfrage-bildungswege"
+  ],
   "t-gesundheit-lebensstil": [],
-  "t-wohnen-stadtentwicklung": [],
-  "t-mobilitaet": [],
+  "t-wohnen-stadtentwicklung": [
+    "b2-kompromiss-aushandeln-wohnen-stadt"
+  ],
+  "t-mobilitaet": [
+    "b2-einwaende-entkraeften-verkehrspolitik"
+  ],
   "t-kultur-kunst": [],
   "t-politik-beteiligung": [],
   "k-argumentieren-pro-contra": [
     "b2-stellungnahme-erlaeuterung-verfassen"
   ],
-  "k-einwaende-entkraeften": [],
+  "k-einwaende-entkraeften": [
+    "b2-einwaende-entkraeften-verkehrspolitik"
+  ],
   "k-praesentation-halten": [
     "b2-fachpraesentation-strukturieren"
   ],
   "k-gespraech-steuern": [],
-  "k-vermuten-spekulieren": [],
-  "k-kompromiss-aushandeln": [],
-  "k-formelle-anfrage": [],
+  "k-vermuten-spekulieren": [
+    "b2-vermuten-spekulieren-kuenstliche-intelligenz"
+  ],
+  "k-kompromiss-aushandeln": [
+    "b2-kompromiss-aushandeln-wohnen-stadt"
+  ],
+  "k-formelle-anfrage": [
+    "b2-formelle-anfrage-bildungswege"
+  ],
   "k-reklamation-forderungen": [
     "b2-beschwerdebrief-dienstleistung"
   ],
-  "k-zusammenfassen-berichten": [],
-  "k-kritik-aeussern": [],
+  "k-zusammenfassen-berichten": [
+    "b2-zusammenfassen-berichten-medien-werbung"
+  ],
+  "k-kritik-aeussern": [
+    "b2-kritik-aeussern-besprechungen-beruf"
+  ],
   "e-lesen-1": [],
   "e-lesen-2": [
     "b2-sachtexte-global-detailverstehen"
@@ -141,6 +164,12 @@
     "b2-textverweise-feste-praepositionen",
     "b2-relativsaetze-dessen-deren-wer-n-deklination",
     "b2-modalpartikeln-doch-ja-mal-eben-halt",
-    "b2-konjunktiv-1-infinitiv-vergangenheit-passiv"
+    "b2-konjunktiv-1-infinitiv-vergangenheit-passiv",
+    "b2-kritik-aeussern-besprechungen-beruf",
+    "b2-formelle-anfrage-bildungswege",
+    "b2-vermuten-spekulieren-kuenstliche-intelligenz",
+    "b2-einwaende-entkraeften-verkehrspolitik",
+    "b2-kompromiss-aushandeln-wohnen-stadt",
+    "b2-zusammenfassen-berichten-medien-werbung"
   ]
 }
