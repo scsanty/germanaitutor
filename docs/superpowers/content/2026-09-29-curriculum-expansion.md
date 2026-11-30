@@ -1550,3 +1550,132 @@ None for generic B2. Concept links across tracks are added in the final task of 
 - **New skill lessons:** all 10 went through the merge script. Every writing and speaking lesson keeps 4–7 auto-graded or free_text exercises for test-out and review. The new letter (80–120 words) sits inside the B2 range.
 - **Listening transcripts:** numbers are written as words, every evidence string sits in exactly one line, and no transcript has more than 3 voices per gender. The exam lesson's tasks are shorter than the exam (4 short texts instead of 7, 5 questions instead of 8). R/F answers are 2 true and 2 false; the a/b/c answers use every position.
 - Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about a quarter of them.
+
+## generic C1
+
+The generic C1 seed now has 44 lessons in 4 milestones; 24 of them are new in this expansion. Every one of the 43 inventory items and all 8 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Connectors and elevated vocabulary / Konnektoren und gehobener Wortschatz | 10 | 3 | Complex and advanced connectors (zumal, sofern, es sei denn, geschweige denn) in short gap texts (Sprachbausteine practice), elevated and abstract vocabulary, fixed phrases and formal genitive prepositions, degrees of certainty and modal particles in combination, used in live discussion and debate listening. |
+| 2 | Nominal style and complex sentences / Nominalstil und komplexe Satzgefüge | 15 | 9 | Nominal style in both directions and paired function verbs, long nested sentences, multi-level participle phrases and the gerundive, word formation and nominalised adjectives, the front field and conditionals without wenn; vocabulary for science and university, the economy and business, energy, language and literature, and psychology and health; reading complex texts, following lectures and writing commentaries. |
+| 3 | Reported speech and impersonal style / Redewiedergabe und unpersönlicher Stil | 13 | 9 | Report speech with Konjunktiv I and its substitutes and name your sources, choose between passive alternatives and impersonal constructions, and switch between formal, neutral and colloquial registers; vocabulary for technology ethics and the media, law and democracy, and remembrance and values; moderate a discussion and make recommendations, describe and interpret charts, reformulate texts and write a formal e-mail (Writing Part 2), and practise the exam listening parts: short texts and a conversation, each heard once. |
+| 4 | Subtext, rhetoric and academic writing / Subtext, Rhetorik und wissenschaftliches Schreiben | 6 | 3 | Read between the lines, present complex topics persuasively and structure academic reports; present an exam topic, answer questions, ask follow-up questions and give feedback (Speaking Part 1), work with sources and hedge your claims, and practise the exam reading parts: matching headings to texts and a long text with a, b or c. |
+
+### 1. Coverage matrix
+
+Bold lessons are new.
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Switching between nominal and verbal style | grammar | `c1-nominalstil-und-verbalstil`<br>**`c1-verbalstil-und-funktionsverbpaare`** |
+| Extended participial constructions (multi-level, left-branching attributes) | grammar | `c1-partizipialattribute-erweiterte-partizipien`<br>**`c1-mehrstufige-partizipialattribute-und-gerundiv`** |
+| Konjunktiv I in reported speech (forming and using it, Konjunktiv II as substitute) | grammar | `c1-konjunktiv-eins-indirekte-rede`<br>**`c1-konjunktiv-ersatzformen-und-quellenangaben`** |
+| Quoting and distancing (laut, zufolge, angeblich, wie … berichtet) | grammar | **`c1-konjunktiv-ersatzformen-und-quellenangaben`** |
+| Advanced connectors (zumal, insofern … als, wenngleich, sofern, es sei denn, geschweige denn) | grammar | `c1-konnektoren-und-textkohaesion`<br>**`c1-sprachbausteine-konnektoren-fortgeschritten`** |
+| Function verb constructions with passive and aspect meaning (kommen/bringen, setzen/geraten pairs: zur Anwendung kommen, in Gang setzen, unter Druck geraten) | grammar | `c1-nomen-verb-verbindungen`<br>**`c1-verbalstil-und-funktionsverbpaare`** |
+| Register: choosing formal, neutral and colloquial forms | grammar | `c1-stilmittel-und-registervariation`<br>**`c1-register-formell-neutral-umgangssprachlich`** |
+| Degrees of certainty (modal verbs in the past: muss gewesen sein; modal adverbs: vermutlich, zweifellos) | grammar | **`c1-vermutungsgrade-und-partikelkombinationen`** |
+| Gerundive (die zu lösende Aufgabe) | grammar | `c1-passiv-alternativen-konkurrenzformen`<br>**`c1-mehrstufige-partizipialattribute-und-gerundiv`** |
+| Subjectless passive and impersonal constructions (Es wird gearbeitet; Hier wird nicht geraucht) | grammar | `c1-subjektlose-passiv-unpersoenliche-strukturen` |
+| Complex sentences with several levels of subordinate clauses | grammar | `c1-komplexe-satzgefuege-und-satzperiode` |
+| Conditionals without wenn (Sollten Sie Fragen haben, …; Hätte ich das gewusst, …) | grammar | **`c1-vorfeld-fokus-und-konditional-ohne-wenn`** |
+| Fixed prepositional phrases (im Hinblick auf, in Bezug auf, unter Berücksichtigung) | grammar | `c1-feste-praeposition-nomen-wendungen`<br>**`c1-genitivpraepositionen-und-feste-praepositionalphrasen`** |
+| Formal genitive prepositions (zwecks, mangels, seitens, ungeachtet, zugunsten, kraft) | grammar | **`c1-genitivpraepositionen-und-feste-praepositionalphrasen`** |
+| Word formation: complex compounds, derivation and verb prefixes | grammar | **`c1-wortbildung-und-substantivierung`** |
+| Modal particles in combination and for nuance (doch mal, ja wohl, schon, bloß, etwa) | grammar | `c1-modalpartikeln-und-nuancen`<br>**`c1-vermutungsgrade-und-partikelkombinationen`** |
+| Information structure: the front field, topic and focus, emphasis through word order | grammar | **`c1-vorfeld-fokus-und-konditional-ohne-wenn`** |
+| Nominalised adjectives and participles (der Betroffene, das Erreichte, die Beteiligten) | grammar | **`c1-wortbildung-und-substantivierung`** |
+| Science, research and the scientific method | theme | `c1-gehobener-wortschatz-abstrakte-begriffe`<br>`c1-strukturierung-akademischer-abhandlungen`<br>**`c1-wortschatz-wissenschaft-und-hochschule`** |
+| University study and academic life | theme | **`c1-wortschatz-wissenschaft-und-hochschule`** |
+| The economy, globalisation and trade | theme | **`c1-wortschatz-wirtschaft-und-unternehmensfuehrung`** |
+| Business, management and leadership | theme | **`c1-wortschatz-wirtschaft-und-unternehmensfuehrung`** |
+| The ethics of technology and AI | theme | **`c1-wortschatz-technikethik-und-medienwandel`** |
+| Language, multilingualism and identity | theme | **`c1-wortschatz-sprache-identitaet-und-literatur`** |
+| Literature, criticism and cultural debate | theme | **`c1-wortschatz-sprache-identitaet-und-literatur`** |
+| Psychology and human behaviour | theme | **`c1-wortschatz-psychologie-und-gesundheitssystem`** |
+| Law, justice and rights | theme | **`c1-wortschatz-recht-und-demokratie`** |
+| Democracy, civil society and political theory | theme | **`c1-wortschatz-recht-und-demokratie`** |
+| Journalism and the changing media landscape | theme | **`c1-wortschatz-technikethik-und-medienwandel`** |
+| Medicine, health systems and bioethics | theme | **`c1-wortschatz-psychologie-und-gesundheitssystem`** |
+| Energy, resources and environmental policy | theme | **`c1-wortschatz-energie-und-umweltpolitik`** |
+| History and remembrance culture | theme | **`c1-wortschatz-erinnerungskultur-und-werte`** |
+| Values, ethics and philosophy | theme | **`c1-wortschatz-erinnerungskultur-und-werte`** |
+| Arguing a nuanced position and weighing evidence | communication | `c1-verfassen-differenzierter-kommentare` |
+| Giving an academic presentation | communication | `c1-rhetorische-praesentation-komplexer-themen` |
+| Asking follow-up questions and giving feedback on a talk | communication | **`c1-sprechen-teil-1-praesentation-nachfragen-feedback`** |
+| Paraphrasing, quoting and synthesising sources | communication | **`c1-quellen-wiedergeben-und-aussagen-relativieren`** |
+| Describing and interpreting charts and data | communication | **`c1-grafiken-beschreiben-und-deuten`** |
+| Moderating a discussion and building consensus | communication | **`c1-diskussion-moderieren-und-empfehlungen-geben`** |
+| Hedging and qualifying statements (einschränken, abschwächen) | communication | **`c1-quellen-wiedergeben-und-aussagen-relativieren`** |
+| Reformulating a text for another register or audience | communication | **`c1-schreiben-teil-2-formelle-e-mail-umformulieren`** |
+| Drawing conclusions and making recommendations | communication | **`c1-diskussion-moderieren-und-empfehlungen-geben`** |
+| Persuading with rhetorical devices | communication | `c1-rhetorische-praesentation-komplexer-themen` |
+| Reading Part 1 | exam | **`c1-lesen-pruefung-teil-1-2`** |
+| Reading Part 2 | exam | `c1-rezeption-komplexer-sachtexte`<br>`c1-erfassen-impliziter-bedeutungen`<br>**`c1-lesen-pruefung-teil-1-2`** |
+| Listening Part 1 | exam | **`c1-hoeren-pruefung-teil-1-2`** |
+| Listening Part 2 | exam | `c1-rezeption-mehrstimmiger-debatten`<br>`c1-verstaendnis-akademischer-fachvortraege`<br>**`c1-hoeren-pruefung-teil-1-2`** |
+| Writing Part 1 | exam | `c1-verfassen-differenzierter-kommentare` |
+| Writing Part 2 | exam | **`c1-schreiben-teil-2-formelle-e-mail-umformulieren`** |
+| Speaking Part 1 | exam | **`c1-sprechen-teil-1-praesentation-nachfragen-feedback`** |
+| Speaking Part 2 | exam | `c1-spontane-nuancierte-diskussionsfuehrung` |
+| Sprachbausteine-style gap-fill practice | exam | **`c1-sprachbausteine-konnektoren-fortgeschritten`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `c1-sprachbausteine-konnektoren-fortgeschritten` | Sprachbausteine Practice: Advanced Connectors in Short Texts / Sprachbausteine üben: Anspruchsvolle Konnektoren in kurzen Texten | 1. Connectors and elevated vocabulary | grammar | 8 | zumal, insofern … als, wenngleich, sofern, es sei denn and geschweige denn, in a select cloze (library circular) and a bank cloze (news item), as Sprachbausteine practice. |
+| `c1-konjunktiv-ersatzformen-und-quellenangaben` | Reported Speech: Konjunktiv II Substitutes and Naming the Source / Indirekte Rede: Ersatzformen im Konjunktiv II und Quellenangaben | 3. Reported speech and impersonal style | grammar | 8 | Konjunktiv I and its Konjunktiv II substitute in reports, and naming the source with laut, zufolge, angeblich and wie … berichtet. |
+| `c1-mehrstufige-partizipialattribute-und-gerundiv` | Multi-Level Participial Attributes and the Gerundive / Mehrstufige Partizipialattribute und das Gerundiv | 2. Nominal style and complex sentences | grammar | 8 | Nested (multi-level) participle attributes read from the outside in, and the gerundive (die zu lösende Aufgabe). |
+| `c1-verbalstil-und-funktionsverbpaare` | Unpacking Nominal Style and Paired Function Verbs / Nominalstil auflösen und Funktionsverbpaare | 2. Nominal style and complex sentences | grammar | 8 | Unpacking nominal style into verbal style, and paired function verbs (zur Anwendung bringen/kommen, unter Druck setzen/geraten, in Gang setzen/kommen) with their passive and aspect meaning. |
+| `c1-vermutungsgrade-und-partikelkombinationen` | Degrees of Certainty and Modal Particles for Nuance / Grade der Vermutung und Modalpartikeln für Nuancen | 1. Connectors and elevated vocabulary | grammar | 8 | Degrees of certainty with modal verbs in the past and the adverbs vermutlich and zweifellos, and the particles doch mal, ja wohl, schon, bloß and etwa. |
+| `c1-genitivpraepositionen-und-feste-praepositionalphrasen` | Formal Genitive Prepositions and Fixed Prepositional Phrases / Gehobene Genitivpräpositionen und feste Präpositionalphrasen | 1. Connectors and elevated vocabulary | grammar | 8 | zwecks, mangels, seitens, ungeachtet, zugunsten and kraft, and im Hinblick auf, in Bezug auf and unter Berücksichtigung, with two select clozes and a bank cloze. |
+| `c1-wortbildung-und-substantivierung` | Word Formation and Nominalised Adjectives and Participles / Wortbildung und substantivierte Adjektive und Partizipien | 2. Nominal style and complex sentences | grammar | 8 | Complex compounds, derivation and verb prefixes (ent-, zer-, ver-), and nominalised adjectives and participles (der Betroffene, das Erreichte, etwas Neues). |
+| `c1-vorfeld-fokus-und-konditional-ohne-wenn` | The Front Field, Topic and Focus, and Conditionals without wenn / Vorfeld, Thema und Fokus sowie Bedingungssätze ohne wenn | 2. Nominal style and complex sentences | grammar | 8 | The front field, topic and focus, emphasis by word order, and conditionals without wenn (Sollten Sie …, Hätte ich …). |
+| `c1-register-formell-neutral-umgangssprachlich` | Register: Formal, Neutral and Colloquial German / Register: formelles, neutrales und umgangssprachliches Deutsch | 3. Reported speech and impersonal style | grammar | 8 | Recognising and producing formal, neutral and colloquial German, and choosing the register for a context. |
+| `c1-wortschatz-wissenschaft-und-hochschule` | Vocabulary: Research, the Scientific Method and University Life / Wortschatz: Forschung, wissenschaftliche Methode und Hochschulalltag | 2. Nominal style and complex sentences | vocabulary | 8 | Research and the scientific method (Hypothese, Stichprobe, Kontrollgruppe, Drittmittel, Peer-Review) and university life (Immatrikulation, Sprechstunde, Lehrstuhl, Habilitation). |
+| `c1-wortschatz-wirtschaft-und-unternehmensfuehrung` | Vocabulary: The Global Economy, Trade and Leading a Company / Wortschatz: Weltwirtschaft, Handel und Unternehmensführung | 2. Nominal style and complex sentences | vocabulary | 8 | The economy, globalisation and trade (Konjunktur, Lieferketten, Zölle, Freihandelsabkommen), and business, management and leadership (Umsatz, Vorstand, Aufsichtsrat, Führungsstil). |
+| `c1-wortschatz-energie-und-umweltpolitik` | Vocabulary: Energy, Raw Materials and Environmental Policy / Wortschatz: Energie, Rohstoffe und Umweltpolitik | 2. Nominal style and complex sentences | vocabulary | 8 | Energy (erneuerbare Energien, Stromnetz, Speicher), resources (Rohstoffe, Kreislaufwirtschaft) and environmental policy (Emissionshandel, Kohleausstieg, Klimaneutralität). |
+| `c1-wortschatz-technikethik-und-medienwandel` | Vocabulary: AI Ethics, Journalism and the Changing Media / Wortschatz: Technikethik, Journalismus und Medienwandel | 3. Reported speech and impersonal style | vocabulary | 8 | AI and technology ethics (Trainingsdaten, Verzerrungen, Haftung, Überwachung), and journalism and the changing media (Recherche, Pressefreiheit, Bezahlschranke, Filterblase). |
+| `c1-wortschatz-sprache-identitaet-und-literatur` | Vocabulary: Multilingual Identities, Literature and Criticism / Wortschatz: Mehrsprachige Identität, Literatur und Kritik | 2. Nominal style and complex sentences | vocabulary | 8 | Language, multilingualism and identity (Dialekt, Herkunftssprache, Zugehörigkeit), and literature, criticism and cultural debate (Gattung, Rezension, verreißen, Feuilleton, Kanon). |
+| `c1-wortschatz-psychologie-und-gesundheitssystem` | Vocabulary: Psychology, Behaviour, Medicine and the Health System / Wortschatz: Psychologie, Verhalten, Medizin und Gesundheitssystem | 2. Nominal style and complex sentences | vocabulary | 8 | Psychology and behaviour (Wahrnehmung, Gewohnheit, Gruppendruck, Resilienz), and medicine, the health system and bioethics (Diagnose, gesetzlich versichert, Widerspruchslösung, Sterbehilfe). |
+| `c1-wortschatz-recht-und-demokratie` | Vocabulary: Law, Rights, Democracy and Civil Society / Wortschatz: Recht, Grundrechte, Demokratie und Zivilgesellschaft | 3. Reported speech and impersonal style | vocabulary | 8 | Law, justice and rights (Klage, Berufung, Rechtsstaat, Menschenwürde), and democracy, civil society and political theory (Gewaltenteilung, Ehrenamt, Legitimität, Volkssouveränität). |
+| `c1-wortschatz-erinnerungskultur-und-werte` | Vocabulary: History, Remembrance, Values and Philosophy / Wortschatz: Geschichte, Erinnerungskultur, Werte und Philosophie | 3. Reported speech and impersonal style | vocabulary | 8 | History and remembrance culture (Zeitzeuge, Gedenkstätte, Stolpersteine, Aufarbeitung), and values, ethics and philosophy (Solidarität, Dilemma, Gewissen, Aufklärung, kategorischer Imperativ). |
+| `c1-diskussion-moderieren-und-empfehlungen-geben` | Moderating a Discussion, Drawing Conclusions and Recommending / Eine Diskussion moderieren, Schlüsse ziehen und Empfehlungen geben | 3. Reported speech and impersonal style | speaking | 8 | Giving the floor, steering back and finding common ground, then drawing conclusions and making recommendations; a spoken moderation of a parents' council meeting. |
+| `c1-sprechen-teil-1-praesentation-nachfragen-feedback` | Speaking Part 1: Presenting a Topic, Answering, Asking and Giving Feedback / Sprechen Teil 1: Ein Thema präsentieren, Fragen beantworten, nachfragen und Feedback geben | 4. Subtext, rhetoric and academic writing | speaking | 8 | The real Sprechen Teil 1 (presenting the topic on a card, then answering questions), plus asking follow-up questions and giving feedback on a talk; two spoken responses. |
+| `c1-quellen-wiedergeben-und-aussagen-relativieren` | Working with Sources and Hedging Your Claims / Quellen wiedergeben und Aussagen relativieren | 4. Subtext, rhetoric and academic writing | writing | 7 | Hedging and qualifying claims, and paraphrasing, quoting and synthesising sources; a section of a seminar paper (150–230 words). |
+| `c1-grafiken-beschreiben-und-deuten` | Describing and Interpreting Charts and Data / Grafiken beschreiben und deuten | 3. Reported speech and impersonal style | writing | 6 | Describing a chart (um/auf, sich verdoppeln, stagnieren) and interpreting causes and consequences; a short report on a chart (150–230 words). |
+| `c1-schreiben-teil-2-formelle-e-mail-umformulieren` | Writing Part 2: Reformulating Texts and Writing a Formal E-mail / Schreiben Teil 2: Texte umformulieren und eine formelle E-Mail schreiben | 3. Reported speech and impersonal style | writing | 7 | Reformulating texts for another register or audience, and the real Schreiben Teil 2: a formal e-mail of about 150 words (120–180). |
+| `c1-lesen-pruefung-teil-1-2` | Reading Parts 1 and 2: Matching Headings and a Long Text with a, b or c / Lesen Teil 1 und 2: Überschriften zuordnen und ein langer Text mit a, b oder c | 4. Subtext, rhetoric and academic writing | reading | 4 | The real Lesen Teil 1 (headings to texts, each used once, two extra) and Teil 2 (a long text with a, b or c), with lesson-sized tasks. |
+| `c1-hoeren-pruefung-teil-1-2` | Listening Parts 1 and 2: Short Texts True or False and a Conversation, Heard Once / Hören Teil 1 und 2: Kurze Texte richtig oder falsch und ein Gespräch, einmal gehört | 3. Reported speech and impersonal style | listening | 4 | The real Hören Teil 1 (short texts heard once, richtig/falsch) and Teil 2 (a conversation heard once, a, b or c), with lesson-sized tasks. |
+
+### 3. Concept links added
+
+None for generic C1. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- Existing lessons were credited only where the explanation teaches the item and at least 2 exercises practise it. Every part a label names, and each half of an "X and Y" label, needs at least 2 keyed practices of its own; a key shared by two paired items counts for one only. The existing generic C1 grammar and vocabulary lessons have 4 exercises each, so only 2 of the 18 grammar items (subjectless passive, complex sentences) were fully covered, and no theme item was.
+- **Supplements:** these existing lessons cover their item only in part, and each has a new lesson mapped beside it.
+  - g-nominalstil-verbalstil (`c1-nominalstil-und-verbalstil`): nominal → verbal was not keyed. Completed by `c1-verbalstil-und-funktionsverbpaare`.
+  - g-funktionsverbgefuege (`c1-nomen-verb-verbindungen`): only active constructions were keyed; the kommen/bringen and setzen/geraten pairs were not. Completed by `c1-verbalstil-und-funktionsverbpaare`.
+  - g-partizipialattribute-erweitert (`c1-partizipialattribute-erweiterte-partizipien`): multi-level attributes were not keyed. Completed by `c1-mehrstufige-partizipialattribute-und-gerundiv`.
+  - g-konjunktiv-1-indirekte-rede (`c1-konjunktiv-eins-indirekte-rede`): the Konjunktiv II substitute was keyed once. Completed by `c1-konjunktiv-ersatzformen-und-quellenangaben`.
+  - g-konnektoren-fortgeschritten (`c1-konnektoren-und-textkohaesion`): wenngleich and geschweige denn were keyed once each, the other four never. Completed by `c1-sprachbausteine-konnektoren-fortgeschritten`.
+  - g-modalpartikeln-nuancen (`c1-modalpartikeln-und-nuancen`): doch mal, ja wohl, schon and bloß were not keyed, etwa once. Completed by `c1-vermutungsgrade-und-partikelkombinationen`.
+  - g-praepositionalphrasen-fest (`c1-feste-praeposition-nomen-wendungen`): im Hinblick auf and unter Berücksichtigung once each, in Bezug auf never. Completed by `c1-genitivpraepositionen-und-feste-praepositionalphrasen`.
+  - g-register (`c1-stilmittel-und-registervariation`): only the formal direction was keyed. Completed by `c1-register-formell-neutral-umgangssprachlich`.
+- **Partial listings** (existing lessons listed under one key only, beside the new lesson that carries the key):
+  - `c1-passiv-alternativen-konkurrenzformen` teaches sein + zu, the predicative base of the gerundive, but never the attributive gerundive. It is listed under g-gerundiv beside `c1-mehrstufige-partizipialattribute-und-gerundiv`.
+  - `c1-gehobener-wortschatz-abstrakte-begriffe` (abstract academic nouns) and `c1-strukturierung-akademischer-abhandlungen` (research-proposal conventions) are listed under t-wissenschaft-forschung beside `c1-wortschatz-wissenschaft-und-hochschule`.
+  - `c1-rezeption-komplexer-sachtexte` and `c1-erfassen-impliziter-bedeutungen` have passages with a/b/c, but their explanations teach analytical reading and irony, not the Teil format. They are listed under Reading Part 2 beside `c1-lesen-pruefung-teil-1-2`.
+  - `c1-rezeption-mehrstimmiger-debatten` (panel) and `c1-verstaendnis-akademischer-fachvortraege` (lecture) have a/b/c audio questions, but do not teach the Teil format or the replay count. They are listed under Listening Part 2 beside `c1-hoeren-pruefung-teil-1-2`.
+- **Credited by format:** `c1-verfassen-differenzierter-kommentare` asks for a magazine commentary rather than a forum post; the opinion task, the four Leitpunkte and the 176–264 word target match Writing Part 1, so it is credited (generic B2 precedent). `c1-rhetorische-praesentation-komplexer-themen` keys presenting but not the question round, so it sits under k-wissenschaftlich-praesentieren and k-ueberzeugen-rhetorik (separate keys for each); Speaking Part 1 is carried by `c1-sprechen-teil-1-praesentation-nachfragen-feedback`. `c1-spontane-nuancierte-diskussionsfuehrung` covers Speaking Part 2; it keys hedging only once, so k-relativieren-einschraenken is carried by `c1-quellen-wiedergeben-und-aussagen-relativieren`.
+- **Placement by difficulty:** rank 1 already held 7 lessons, so only the three grammar lessons whose prerequisites sit there (Sprachbausteine/connectors, certainty and particles, genitive prepositions) went into it. Grammar lessons follow their prerequisites into ranks 2 and 3. Following the Goethe C1 precedent, the more concrete themes (science/university, economy/business, energy, language/literature, psychology/health) sit in rank 2 and the abstract ones (technology ethics/media, law/democracy, remembrance/values) in rank 3, although their prerequisite would allow rank 1. The moderation, chart, reformulation/Writing Part 2 and listening exam lessons sit in rank 3; the Speaking Part 1, source-work and reading exam lessons follow their prerequisites into rank 4.
+- The Sprachbausteine lesson has a select-mode cloze over a library circular and a bank-mode cloze over a local news item. The bank has 8 words for 5 gaps and is not in gap order. The lesson says that the NaDoch! C1 exam has no part with this name.
+- **New skill lessons:** all 7 (2 speaking, 3 writing, 1 reading and 1 listening, counting the exam lessons) went through the merge script. Every writing and speaking lesson keeps 5–7 auto-graded or free_text exercises for test-out and review. The new letters (120–230 words) sit inside the C1 range.
+- **Listening transcripts:** numbers are written as words, every evidence string sits in exactly one line, and no transcript has more than 3 voices per gender. The exam lesson's tasks are shorter than the exam (4 short texts instead of 8, 5 questions instead of 10). R/F answers are 2 true and 2 false; the a/b/c answers use every position.
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about a quarter of them.
