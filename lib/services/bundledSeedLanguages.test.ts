@@ -15,8 +15,8 @@ function quotedSegments(text: string): string[] {
 }
 
 describe('bundled German content', () => {
-  it.each(seeds)('%s: is seed version 23', (_f, seed) => {
-    expect(seed.seedVersion).toBe('23');
+  it.each(seeds)('%s: is seed version 24', (_f, seed) => {
+    expect(seed.seedVersion).toBe('24');
   });
 
   it.each(seeds)('%s: has real German titles, descriptions and explanations (not English copies)', (_f, seed) => {

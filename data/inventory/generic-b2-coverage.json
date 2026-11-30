@@ -148,13 +148,19 @@
   "k-kritik-aeussern": [
     "b2-kritik-aeussern-besprechungen-beruf"
   ],
-  "e-lesen-1": [],
-  "e-lesen-2": [
-    "b2-sachtexte-global-detailverstehen"
+  "e-lesen-1": [
+    "b2-lesen-pruefung-teil-1-2"
   ],
-  "e-hoeren-1": [],
+  "e-lesen-2": [
+    "b2-sachtexte-global-detailverstehen",
+    "b2-lesen-pruefung-teil-1-2"
+  ],
+  "e-hoeren-1": [
+    "b2-hoeren-pruefung-teil-1-2"
+  ],
   "e-hoeren-2": [
-    "b2-fachvortraege-podcasts-verstehen"
+    "b2-fachvortraege-podcasts-verstehen",
+    "b2-hoeren-pruefung-teil-1-2"
   ],
   "e-schreiben-1": [
     "b2-stellungnahme-erlaeuterung-verfassen"
@@ -162,7 +168,9 @@
   "e-schreiben-2": [
     "b2-beschwerdebrief-dienstleistung"
   ],
-  "e-sprechen-1": [],
+  "e-sprechen-1": [
+    "b2-sprechen-pruefung-teil-1-praesentation-fragen"
+  ],
   "e-sprechen-2": [
     "b2-pro-kontra-diskussion-fuehren"
   ],
@@ -193,6 +201,9 @@
     "b2-vocab-klimaschutz-energiewende",
     "b2-vocab-wertewandel-ehrenamt-generationen",
     "b2-vocab-migration-integration-kultur",
-    "b2-vocab-gesundheit-ernaehrung-stress"
+    "b2-vocab-gesundheit-ernaehrung-stress",
+    "b2-lesen-pruefung-teil-1-2",
+    "b2-hoeren-pruefung-teil-1-2",
+    "b2-sprechen-pruefung-teil-1-praesentation-fragen"
   ]
 }

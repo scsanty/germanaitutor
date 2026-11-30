@@ -1,5 +1,5 @@
 {
-  "seedVersion": "23",
+  "seedVersion": "24",
   "formatVersion": 3,
   "track": "generic",
   "level": "B2",
@@ -994,6 +994,63 @@
         "Viele Schüler leiden unter starkem Leistungsdruck.",
         "Eine ausgewogene Ernährung enthält viel Gemüse und Vollkornprodukte.",
         "Zu wenig Bewegung ist ein Risiko für Herz und Kreislauf."
+      ]
+    },
+    {
+      "id": "b2-lesen-pruefung-teil-1-2",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "reading",
+      "title": "Exam Reading Parts 1 and 2: Headings and a Demanding Text",
+      "explanation": "Reading Part 1 (18 minutes): you read eight texts of about 100–150 words and a list of headings. You match one heading to each text; every heading can be used only once, and two headings do not fit any text.\nFor Part 1, read each text for its main idea and only then look at the headings. A heading fits when it sums up the whole text, not when it repeats a single word from it; the extra headings are often built from such words.\nReading Part 2 (25 minutes): you read one demanding text of about 550 words and answer seven tasks with the options a, b or c. The tasks follow the order of the text.\nFor Part 2, read the task first, find the paragraph it refers to and compare the options with the text sentence by sentence. Wrong options often contain words from the text but change the meaning, for example a cause becomes a consequence.",
+      "examples": [
+        "Text: a club looks for volunteers for its repair café. Heading that fits: 'Helfer für Reparaturtreff gesucht', not 'Neues Café eröffnet'.",
+        "Aufgabe: Was kritisiert die Autorin? – Look for signal words such as 'jedoch', 'allerdings' or 'problematisch ist'."
+      ],
+      "titleDe": "Prüfung Lesen Teil 1 und 2: Überschriften und ein anspruchsvoller Text",
+      "explanationDe": "Lesen Teil 1 (18 Minuten): Sie lesen acht Texte mit etwa 100–150 Wörtern und eine Liste mit Überschriften. Sie ordnen jedem Text eine Überschrift zu; jede Überschrift passt nur einmal, und zwei Überschriften passen zu keinem Text.\nLesen Sie in Teil 1 jeden Text zuerst auf die Hauptaussage und sehen Sie erst dann die Überschriften an. Eine Überschrift passt, wenn sie den ganzen Text zusammenfasst, nicht wenn sie nur ein Wort aus dem Text wiederholt; die überzähligen Überschriften sind oft aus solchen Wörtern gebaut.\nLesen Teil 2 (25 Minuten): Sie lesen einen anspruchsvollen Text mit etwa 550 Wörtern und lösen sieben Aufgaben mit a, b oder c. Die Aufgaben folgen der Reihenfolge des Textes.\nLesen Sie in Teil 2 zuerst die Aufgabe, suchen Sie den passenden Absatz und vergleichen Sie die Lösungen Satz für Satz mit dem Text. Falsche Lösungen enthalten oft Wörter aus dem Text, verändern aber die Bedeutung, zum Beispiel wird aus einem Grund eine Folge.",
+      "examplesDe": [
+        "Text: a club looks for volunteers for its repair café. Heading that fits: 'Helfer für Reparaturtreff gesucht', not 'Neues Café eröffnet'.",
+        "Aufgabe: Was kritisiert die Autorin? – Look for signal words such as 'jedoch', 'allerdings' or 'problematisch ist'."
+      ]
+    },
+    {
+      "id": "b2-hoeren-pruefung-teil-1-2",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "listening",
+      "title": "Exam Listening Parts 1 and 2: Short Texts Once, a Conversation Twice",
+      "explanation": "Listening Part 1 (about 12 minutes): you hear seven short texts, such as announcements, radio reports and phone messages, and you hear each text only once. For each text you decide whether a statement is richtig (true) or falsch (false).\nBecause there is no second chance in Part 1, read the statement before the text starts and decide what detail it depends on: a day, a place, a condition. Statements are often false because one detail is changed, for example Thursday instead of Friday.\nListening Part 2 (about 15 minutes): you hear one longer conversation, for example a radio interview, twice, and answer eight tasks with a, b or c. The tasks follow the order of the conversation.\nFor Part 2, use the first listening to choose your answers and the second to check them. Pay attention to opinions and reasons, and to phrases that correct an earlier statement, such as \"eigentlich … aber\" or \"heute dagegen\".",
+      "examples": [
+        "Aussage: 'Der Kurs findet am Montag statt.' – Im Text: 'jeden Dienstag um achtzehn Uhr' → falsch.",
+        "Ein Sprecher sagt zuerst 'früher …' und dann 'heute dagegen …': Für eine Frage nach heute zählt der zweite Teil."
+      ],
+      "titleDe": "Prüfung Hören Teil 1 und 2: Kurze Texte einmal, ein Gespräch zweimal",
+      "explanationDe": "Hören Teil 1 (etwa 12 Minuten): Sie hören sieben kurze Texte, zum Beispiel Durchsagen, Radiomeldungen und Nachrichten auf dem Anrufbeantworter, und Sie hören jeden Text nur einmal. Zu jedem Text entscheiden Sie, ob eine Aussage richtig oder falsch ist.\nWeil es in Teil 1 keine zweite Chance gibt, lesen Sie die Aussage, bevor der Text beginnt, und überlegen Sie, von welchem Detail sie abhängt: ein Tag, ein Ort, eine Bedingung. Aussagen sind oft falsch, weil ein Detail verändert ist, zum Beispiel Donnerstag statt Freitag.\nHören Teil 2 (etwa 15 Minuten): Sie hören ein längeres Gespräch, zum Beispiel ein Radiointerview, zweimal und lösen acht Aufgaben mit a, b oder c. Die Aufgaben folgen der Reihenfolge des Gesprächs.\nWählen Sie in Teil 2 Ihre Lösungen beim ersten Hören und prüfen Sie sie beim zweiten Hören. Achten Sie auf Meinungen und Gründe und auf Ausdrücke, die eine frühere Aussage korrigieren, wie \"eigentlich … aber\" oder \"heute dagegen\".",
+      "examplesDe": [
+        "Aussage: 'Der Kurs findet am Montag statt.' – Im Text: 'jeden Dienstag um achtzehn Uhr' → falsch.",
+        "Ein Sprecher sagt zuerst 'früher …' und dann 'heute dagegen …': Für eine Frage nach heute zählt der zweite Teil."
+      ]
+    },
+    {
+      "id": "b2-sprechen-pruefung-teil-1-praesentation-fragen",
+      "track": "generic",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "speaking",
+      "title": "Exam Speaking Part 1: Presenting a Topic and Answering Questions",
+      "explanation": "Speaking Part 1 (about 6 minutes) has two halves. First you speak coherently about the topic on your card: introduce it, present two or three aspects with examples, give your own opinion and close. Then the examiners ask you questions about your topic, and you answer them.\nFor the presentation, announce your structure at the start (\"Ich möchte zuerst …, danach …\") and mark each new point, so that the listeners can follow you.\nFor the questions, listen carefully, take a moment to think and answer the question that was actually asked, with a reason or an example. If you do not know an exact answer, say so politely and give your assumption instead of stopping: \"Genaue Zahlen kenne ich nicht, aber ich vermute, dass …\".",
+      "examples": [
+        "Mein Thema lautet: Brauchen wir eine Pflicht zum Ehrenamt? Ich möchte zuerst die Idee kurz vorstellen und dann auf Vor- und Nachteile eingehen.",
+        "Das ist eine gute Frage. Ich glaube, dass es vor allem auf die Finanzierung ankommt."
+      ],
+      "titleDe": "Prüfung Sprechen Teil 1: Ein Thema präsentieren und Fragen beantworten",
+      "explanationDe": "Sprechen Teil 1 (etwa 6 Minuten) hat zwei Hälften. Zuerst sprechen Sie zusammenhängend über das Thema auf Ihrer Karte: Sie führen ein, stellen zwei oder drei Aspekte mit Beispielen vor, sagen Ihre eigene Meinung und kommen zum Schluss. Dann stellen die Prüfenden Ihnen Fragen zu Ihrem Thema, und Sie beantworten sie.\nKündigen Sie in der Präsentation am Anfang Ihre Gliederung an (\"Ich möchte zuerst …, danach …\") und markieren Sie jeden neuen Punkt, damit man Ihnen folgen kann.\nHören Sie bei den Fragen genau zu, überlegen Sie kurz und beantworten Sie die Frage, die wirklich gestellt wurde, mit einem Grund oder einem Beispiel. Wenn Sie keine genaue Antwort wissen, sagen Sie das höflich und nennen Sie Ihre Vermutung, statt aufzuhören: \"Genaue Zahlen kenne ich nicht, aber ich vermute, dass …\".",
+      "examplesDe": [
+        "Mein Thema lautet: Brauchen wir eine Pflicht zum Ehrenamt? Ich möchte zuerst die Idee kurz vorstellen und dann auf Vor- und Nachteile eingehen.",
+        "Das ist eine gute Frage. Ich glaube, dass es vor allem auf die Finanzierung ankommt."
       ]
     }
   ],
@@ -6199,6 +6256,413 @@
         "front": "sich erholen",
         "back": "to recover, to rest: nach Arbeit oder Krankheit wieder Kraft bekommen"
       }
+    },
+    {
+      "id": "b2-lesen-pruefung-teil-1-2__ex0",
+      "lessonId": "b2-lesen-pruefung-teil-1-2",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Reading Part 1: how many headings do not fit any text?",
+          "de": "Lesen Teil 1: Wie viele Überschriften passen zu keinem Text?"
+        },
+        "question": "",
+        "options": [
+          "keine",
+          "eine",
+          "zwei",
+          "drei"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-lesen-pruefung-teil-1-2__ex1",
+      "lessonId": "b2-lesen-pruefung-teil-1-2",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Reading Part 2: how many tasks with a, b or c do you answer about the text?",
+          "de": "Lesen Teil 2: Wie viele Aufgaben mit a, b oder c lösen Sie zu dem Text?"
+        },
+        "question": "",
+        "options": [
+          "sieben",
+          "fünf",
+          "sechs",
+          "acht"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-lesen-pruefung-teil-1-2__ex2",
+      "lessonId": "b2-lesen-pruefung-teil-1-2",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Reading Part 1: when does a heading fit a text?",
+          "de": "Lesen Teil 1: Wann passt eine Überschrift zu einem Text?"
+        },
+        "question": "",
+        "options": [
+          "wenn ein Wort aus dem Text in ihr vorkommt",
+          "wenn sie die Hauptaussage des ganzen Textes trifft",
+          "wenn sie die längste Überschrift ist",
+          "wenn sie zum ersten Satz des Textes passt"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-lesen-pruefung-teil-1-2__ex3",
+      "lessonId": "b2-lesen-pruefung-teil-1-2",
+      "track": "generic",
+      "type": "matching",
+      "content": {
+        "instruction": {
+          "en": "Reading Part 1 (practice): match a heading to each text. Each heading fits only once; two headings are extra.",
+          "de": "Lesen Teil 1 (Übung): Welche Überschrift passt zu welchem Text? Jede Überschrift passt nur einmal; zwei Überschriften bleiben übrig."
+        },
+        "items": [
+          "In der Stadtbibliothek treffen sich ab sofort jeden ersten Samstag im Monat Freiwillige, die kaputte Toaster, Lampen oder Fahrräder reparieren. Wer ein defektes Gerät mitbringt, zahlt nichts, kann aber etwas in die Spendenkasse werfen. Die Organisatoren wollen damit Müll vermeiden und zeigen, dass sich Reparieren lohnt.",
+          "Die Beschäftigten der Stadtverwaltung können ihre Arbeitszeit ab Januar freier einteilen. Statt fester Bürozeiten gilt eine Kernzeit von zehn bis vierzehn Uhr; an zwei Tagen pro Woche ist außerdem Arbeit von zu Hause aus möglich. Für Bürgerinnen und Bürger ändern sich die Öffnungszeiten der Ämter nicht.",
+          "Wer am Wochenende spät aus der Innenstadt nach Hause will, muss nicht mehr auf ein Taxi warten. Die Verkehrsbetriebe setzen ab März freitags und samstags zusätzliche Buslinien ein, die bis vier Uhr morgens im Halbstundentakt fahren. Die Kosten teilen sich die Stadt und die Gastronomie.",
+          "Die Klasse 8b der Gesamtschule Nord hat für ihren Schulgarten den Umweltpreis des Landes gewonnen. Die Jugendlichen bauen dort Gemüse an, das in der Mensa verkocht wird, und haben einen Teich für Insekten angelegt. Das Preisgeld soll in ein Gewächshaus fließen."
+        ],
+        "targets": [
+          "Busfahrer streiken am Wochenende",
+          "Kaputte Geräte bekommen eine zweite Chance",
+          "Schüler ernten Preis für grünes Projekt",
+          "Bibliothek schließt für immer",
+          "Neue Arbeitszeiten im Rathaus",
+          "Mehr Busse in der Nacht"
+        ],
+        "answers": [
+          1,
+          4,
+          5,
+          2
+        ],
+        "allowNone": false
+      }
+    },
+    {
+      "id": "b2-lesen-pruefung-teil-1-2__ex4",
+      "lessonId": "b2-lesen-pruefung-teil-1-2",
+      "track": "generic",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Reading Part 2 (practice, shorter text): read the article and choose a, b or c.",
+          "de": "Lesen Teil 2 (Übung, kürzerer Text): Lesen Sie den Artikel und wählen Sie a, b oder c."
+        },
+        "passage": "Die Rückkehr der Nachtzüge\n\nNoch vor zehn Jahren schienen Nachtzüge in Europa ein Auslaufmodell zu sein. Viele Bahngesellschaften strichen ihre Verbindungen, weil die Wagen alt waren und sich der Betrieb kaum lohnte. Billigflüge waren schneller und oft günstiger. Inzwischen hat sich das Bild gewandelt: Zwischen Städten wie Wien, Berlin, Paris und Brüssel rollen wieder Schlafwagen durch die Nacht, und auf manchen Strecken sind die Betten Wochen im Voraus ausgebucht.\n\nFür die Renaissance gibt es mehrere Gründe. Der wichtigste ist das gewachsene Umweltbewusstsein: Eine Reise mit dem Nachtzug verursacht nur einen Bruchteil der Emissionen eines Fluges. Hinzu kommt ein praktischer Vorteil, den vor allem Geschäftsreisende schätzen. Wer abends einsteigt und morgens im Stadtzentrum ankommt, spart sich eine Hotelübernachtung und den Weg zum Flughafen.\n\nGanz ohne Probleme ist das Comeback jedoch nicht. Die Betreiber klagen über hohe Kosten, denn ein Nachtzug fährt pro Tag nur einmal über seine Strecke, während ein Tageszug sie mehrmals bedienen kann. Außerdem fehlen moderne Schlafwagen; die Hersteller kommen mit der Produktion kaum hinterher. Für Ärger bei den Fahrgästen sorgen zudem Verspätungen, die sich auf langen internationalen Strecken leicht summieren.\n\nVerkehrsexperten fordern deshalb mehr politische Unterstützung. Sie verweisen darauf, dass die Gebühren, die Bahnunternehmen für die Nutzung der Schienen zahlen, in vielen Ländern sehr hoch sind, während auf Flugbenzin keine Steuer erhoben wird. Solange sich daran nichts ändere, bleibe der Nachtzug ein Nischenangebot für Überzeugte. Ob die Politik reagiert, ist offen. Sicher ist nur: Die Nachfrage wäre da.",
+        "questions": [
+          {
+            "question": "Warum wurden viele Nachtzugverbindungen früher eingestellt?",
+            "options": [
+              "Weil die Fahrgäste lieber mit dem Auto fuhren.",
+              "Weil die Wagen veraltet waren und sich der Betrieb kaum rentierte.",
+              "Weil die Strecken zu kurz waren."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Welchen Vorteil schätzen Geschäftsreisende besonders?",
+            "options": [
+              "Sie sparen die Kosten für ein Hotel.",
+              "Sie können im Zug ungestört arbeiten.",
+              "Die Fahrkarten sind billiger als Flüge."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Warum ist der Betrieb von Nachtzügen teuer?",
+            "options": [
+              "Weil das Personal nachts besonders gut bezahlt wird.",
+              "Weil die Schlafwagen sehr viel Strom verbrauchen.",
+              "Weil ein Nachtzug seine Strecke nur einmal am Tag fahren kann."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was kritisieren die Verkehrsexperten?",
+            "options": [
+              "Die Bahngesellschaften investieren zu wenig in Werbung.",
+              "Die Bahn zahlt hohe Gebühren für die Schienen, Flugbenzin wird dagegen nicht besteuert.",
+              "Die Fahrgäste beschweren sich zu oft über Verspätungen."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Welche Aussage passt zum Schluss des Textes?",
+            "options": [
+              "Die Politik hat bereits gehandelt.",
+              "Es gibt zu wenige Interessenten für Nachtzüge.",
+              "Das Interesse ist groß, aber die Zukunft der Nachtzüge hängt von der Politik ab."
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2-hoeren-pruefung-teil-1-2__ex0",
+      "lessonId": "b2-hoeren-pruefung-teil-1-2",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 1: how often do you hear each short text in the exam?",
+          "de": "Hören Teil 1: Wie oft hören Sie jeden kurzen Text in der Prüfung?"
+        },
+        "question": "",
+        "options": [
+          "zweimal",
+          "einmal",
+          "dreimal",
+          "so oft Sie wollen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-hoeren-pruefung-teil-1-2__ex1",
+      "lessonId": "b2-hoeren-pruefung-teil-1-2",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 2: how often do you hear the conversation?",
+          "de": "Hören Teil 2: Wie oft hören Sie das Gespräch?"
+        },
+        "question": "",
+        "options": [
+          "einmal",
+          "dreimal",
+          "zweimal",
+          "nur den Anfang zweimal"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-hoeren-pruefung-teil-1-2__ex2",
+      "lessonId": "b2-hoeren-pruefung-teil-1-2",
+      "track": "generic",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 1 (practice): you hear four short texts, each only once. Are the statements true or false?",
+          "de": "Hören Teil 1 (Übung): Sie hören vier kurze Texte, jeden nur einmal. Sind die Aussagen richtig oder falsch?"
+        },
+        "transcript": "@filter station\n[Ansage f] Text 1.\n[Durchsage m] Sehr geehrte Fahrgäste, wegen Bauarbeiten fährt die Linie drei an diesem Wochenende nur bis zum Hauptbahnhof. Zwischen Hauptbahnhof und Flughafen setzen wir Ersatzbusse ein. Bitte planen Sie etwa zwanzig Minuten mehr Fahrzeit ein.\n[Ansage f] Text 2.\n[Moderatorin f] Und nun zum Wetter: Nach dem sonnigen Start in die Woche ziehen ab Mittwoch kräftige Regenschauer auf. Erst zum Wochenende wird es wieder trockener, die Temperaturen bleiben aber unter fünfzehn Grad.\n[Ansage f] Text 3.\n[Herr Brenner m] Guten Tag, Frau Yilmaz, hier spricht Brenner von der Autowerkstatt Kühn. Ihr Wagen ist leider noch nicht fertig, weil ein Ersatzteil fehlt. Wir rechnen damit, dass es am Donnerstag geliefert wird. Sie können das Auto dann am Freitagvormittag abholen.\n[Ansage f] Text 4.\n[Sprecherin f] Sie hören Informationen der Volkshochschule. Unser Kurs Digital fit im Alter richtet sich an Menschen ab sechzig, die mehr über Smartphone und Internet lernen möchten. Die Teilnahme ist kostenlos, eine Anmeldung ist aber erforderlich.",
+        "questions": [
+          {
+            "question": "Text 1: Zwischen Hauptbahnhof und Flughafen fahren am Wochenende Busse statt der Bahn.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Zwischen Hauptbahnhof und Flughafen setzen wir Ersatzbusse ein."
+          },
+          {
+            "question": "Text 2: Ab Mittwoch wird es sonnig und warm.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "ab Mittwoch kräftige Regenschauer auf"
+          },
+          {
+            "question": "Text 3: Frau Yilmaz kann ihr Auto schon am Donnerstag abholen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Sie können das Auto dann am Freitagvormittag abholen."
+          },
+          {
+            "question": "Text 4: Für den Kurs muss man sich vorher anmelden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "eine Anmeldung ist aber erforderlich."
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2-hoeren-pruefung-teil-1-2__ex3",
+      "lessonId": "b2-hoeren-pruefung-teil-1-2",
+      "track": "generic",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "Listening Part 2 (practice): you hear a radio conversation twice. Choose a, b or c.",
+          "de": "Hören Teil 2 (Übung): Sie hören ein Radiogespräch zweimal. Wählen Sie a, b oder c."
+        },
+        "transcript": "@filter radio\n[Moderator m] Heute ist Frau Petersen bei uns zu Gast. Sie hat vor drei Jahren ihre Stelle in einer Bank gekündigt und führt jetzt einen Laden, in dem man Lebensmittel ohne Verpackung kauft. Frau Petersen, wie kam es dazu?\n[Frau Petersen f] Ehrlich gesagt war es kein plötzlicher Entschluss. Ich habe schon lange gemerkt, wie viel Verpackungsmüll wir zu Hause produzieren, und irgendwann wollte ich beruflich etwas tun, das zu meinen Überzeugungen passt.\n[Moderator m] War der Anfang schwer?\n[Frau Petersen f] Finanziell schon. Die Banken wollten mir keinen Kredit geben, also habe ich das Geld über eine Spendenaktion im Internet gesammelt. Über dreihundert Menschen aus dem Viertel haben mitgemacht.\n[Moderator m] Und wer kauft heute bei Ihnen ein?\n[Frau Petersen f] Anfangs vor allem junge Familien. Inzwischen kommen aber auffallend viele ältere Kundinnen, die sagen, so hätten sie früher auch eingekauft.\n[Moderator m] Was ist die größte Herausforderung?\n[Frau Petersen f] Die Hygienevorschriften. Jeder Behälter, den die Kunden mitbringen, muss sauber sein, und wir müssen genau dokumentieren, wie wir die Spender reinigen. Das kostet jeden Tag fast eine Stunde.\n[Moderator m] Würden Sie den Schritt noch einmal wagen?\n[Frau Petersen f] Auf jeden Fall. Ich verdiene zwar weniger als in der Bank, aber ich gehe jeden Morgen gern zur Arbeit.",
+        "questions": [
+          {
+            "question": "Warum hat Frau Petersen ihren Laden eröffnet?",
+            "options": [
+              "Sie hatte ihre Stelle in der Bank verloren.",
+              "Sie wollte beruflich etwas tun, das zu ihren Überzeugungen passt.",
+              "Ihre Familie besaß schon einen Laden."
+            ],
+            "correctIndex": 1,
+            "evidence": "irgendwann wollte ich beruflich etwas tun, das zu meinen Überzeugungen passt"
+          },
+          {
+            "question": "Wie hat sie den Laden finanziert?",
+            "options": [
+              "mit einem Kredit ihrer Bank",
+              "mit Geld aus ihrer Familie",
+              "mit Geld von vielen Menschen aus dem Viertel"
+            ],
+            "correctIndex": 2,
+            "evidence": "Über dreihundert Menschen aus dem Viertel haben mitgemacht."
+          },
+          {
+            "question": "Was sagt sie über ihre Kundschaft heute?",
+            "options": [
+              "Es kommen auch viele ältere Kundinnen.",
+              "Es kommen nur noch junge Familien.",
+              "Die Kundschaft ist kleiner geworden."
+            ],
+            "correctIndex": 0,
+            "evidence": "Inzwischen kommen aber auffallend viele ältere Kundinnen"
+          },
+          {
+            "question": "Was ist für sie die größte Herausforderung?",
+            "options": [
+              "die hohe Miete",
+              "die Hygienevorschriften",
+              "die Konkurrenz der Supermärkte"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Hygienevorschriften."
+          },
+          {
+            "question": "Wie bewertet sie ihren Berufswechsel?",
+            "options": [
+              "Sie bereut ihn, weil sie weniger verdient.",
+              "Sie möchte bald zurück in die Bank.",
+              "Sie würde ihn wieder machen, obwohl sie weniger verdient."
+            ],
+            "correctIndex": 2,
+            "evidence": "Ich verdiene zwar weniger als in der Bank, aber ich gehe jeden Morgen gern zur Arbeit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2-sprechen-pruefung-teil-1-praesentation-fragen__ex0",
+      "lessonId": "b2-sprechen-pruefung-teil-1-praesentation-fragen",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "Speaking Part 1: what happens after you have presented your topic?",
+          "de": "Sprechen Teil 1: Was passiert, nachdem Sie Ihr Thema präsentiert haben?"
+        },
+        "question": "",
+        "options": [
+          "Sie diskutieren mit einem Partner über eine andere Frage.",
+          "Sie schreiben eine Zusammenfassung.",
+          "Die Prüfung ist sofort zu Ende.",
+          "Sie beantworten Fragen zu Ihrem Thema."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-sprechen-pruefung-teil-1-praesentation-fragen__ex1",
+      "lessonId": "b2-sprechen-pruefung-teil-1-praesentation-fragen",
+      "track": "generic",
+      "type": "free_text",
+      "content": {
+        "instruction": {
+          "en": "Write the opening of your presentation: name the topic and announce your structure.",
+          "de": "Schreiben Sie den Anfang Ihrer Präsentation: Nennen Sie das Thema und kündigen Sie Ihre Gliederung an."
+        },
+        "prompt": "Thema auf Ihrer Karte: „Sollten Kinder schon in der Grundschule programmieren lernen?“",
+        "modelAnswer": "In meiner Präsentation geht es um die Frage, ob Kinder schon in der Grundschule programmieren lernen sollten. Ich möchte zuerst erklären, was damit gemeint ist, danach Vor- und Nachteile nennen und zum Schluss meine eigene Meinung sagen."
+      }
+    },
+    {
+      "id": "b2-sprechen-pruefung-teil-1-praesentation-fragen__ex2",
+      "lessonId": "b2-sprechen-pruefung-teil-1-praesentation-fragen",
+      "track": "generic",
+      "type": "multiple_choice",
+      "content": {
+        "instruction": {
+          "en": "The examiner asks a question to which you do not know the exact answer. Which reaction fits?",
+          "de": "Die Prüferin stellt eine Frage, auf die Sie keine genaue Antwort wissen. Welche Reaktion passt?"
+        },
+        "question": "",
+        "options": [
+          "Das weiß ich nicht. Nächste Frage, bitte.",
+          "Das ist eine interessante Frage. Genaue Zahlen kenne ich nicht, aber ich vermute, dass es eher wenige Schulen sind.",
+          "Darüber habe ich in meiner Präsentation nicht gesprochen.",
+          "Warum fragen Sie mich das?"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-sprechen-pruefung-teil-1-praesentation-fragen__ex3",
+      "lessonId": "b2-sprechen-pruefung-teil-1-praesentation-fragen",
+      "track": "generic",
+      "type": "free_text",
+      "content": {
+        "instruction": {
+          "en": "Answer the examiner's follow-up question in two or three sentences, with a reason or an example.",
+          "de": "Beantworten Sie die Nachfrage der Prüferin in zwei oder drei Sätzen, mit einem Grund oder einem Beispiel."
+        },
+        "prompt": "Die Prüferin fragt nach Ihrer Präsentation: „Und wie war das in Ihrer eigenen Schulzeit?“",
+        "modelAnswer": "In meiner Schulzeit gab es keinen Informatikunterricht in der Grundschule. Wir hatten nur einen Computerraum, den wir ab der siebten Klasse benutzen durften. Ich glaube, ich hätte damals gern früher etwas darüber gelernt."
+      }
+    },
+    {
+      "id": "b2-sprechen-pruefung-teil-1-praesentation-fragen__ex4",
+      "lessonId": "b2-sprechen-pruefung-teil-1-praesentation-fragen",
+      "track": "generic",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "First half: present the topic on your card for about one and a half minutes (introduction, two aspects with examples, your opinion, conclusion).",
+          "de": "Erste Hälfte: Präsentieren Sie das Thema auf Ihrer Karte etwa eineinhalb Minuten lang (Einleitung, zwei Aspekte mit Beispielen, Ihre Meinung, Schluss)."
+        },
+        "prompt": "Thema auf Ihrer Karte: „Sollten Kinder schon in der Grundschule programmieren lernen?“ Stellen Sie das Thema vor, nennen Sie zwei Aspekte mit Beispielen, sagen Sie Ihre Meinung und kommen Sie zum Schluss.",
+        "modelAnswer": "In meiner Präsentation geht es um die Frage, ob Kinder schon in der Grundschule programmieren lernen sollten. Ich möchte zuerst die Vorteile und dann die Nachteile vorstellen. Ein wichtiger Vorteil ist, dass Kinder logisches Denken üben. Wer zum Beispiel einem kleinen Roboter Befehle gibt, lernt, ein Problem in kleine Schritte zu zerlegen. Außerdem verstehen sie früh, wie die Geräte funktionieren, die sie jeden Tag benutzen. Auf der anderen Seite verbringen Kinder schon heute viel Zeit vor Bildschirmen, und vielen Grundschulen fehlen ausgebildete Lehrkräfte. Meiner Meinung nach ist ein spielerischer Einstieg sinnvoll, aber ohne viel Bildschirmzeit, zum Beispiel mit Karten oder Bausteinen. Damit komme ich zum Schluss: Programmieren in der Grundschule ja, aber in kleinen Schritten und gut vorbereitet.",
+        "minSeconds": 90
+      }
+    },
+    {
+      "id": "b2-sprechen-pruefung-teil-1-praesentation-fragen__ex5",
+      "lessonId": "b2-sprechen-pruefung-teil-1-praesentation-fragen",
+      "track": "generic",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Second half: answer both of the examiner's follow-up questions.",
+          "de": "Zweite Hälfte: Beantworten Sie beide Nachfragen der Prüferin."
+        },
+        "prompt": "Nach Ihrer Präsentation fragt die Prüferin: „Welche Nachteile sehen Sie für die Lehrkräfte?“ und „Wer sollte die Geräte für die Schulen bezahlen?“ Beantworten Sie beide Fragen.",
+        "modelAnswer": "Für die Lehrkräfte sehe ich vor allem einen Nachteil: Viele haben Programmieren selbst nie gelernt und müssten erst Fortbildungen besuchen, und das neben dem normalen Unterricht. Zu Ihrer zweiten Frage: Ich finde, die Geräte sollten der Staat oder die Kommunen bezahlen. Wenn die Eltern zahlen müssten, hätten Kinder aus ärmeren Familien schlechtere Chancen. Genaue Zahlen kenne ich nicht, aber ich vermute, dass ein Klassensatz Lernroboter nicht sehr teuer ist.",
+        "minSeconds": 45
+      }
     }
   ],
   "prerequisites": [
@@ -6333,6 +6797,18 @@
     {
       "lessonId": "b2-vocab-wertewandel-ehrenamt-generationen",
       "prerequisiteLessonId": "b2-gesellschaft-demografie-vocab"
+    },
+    {
+      "lessonId": "b2-lesen-pruefung-teil-1-2",
+      "prerequisiteLessonId": "b2-sachtexte-global-detailverstehen"
+    },
+    {
+      "lessonId": "b2-hoeren-pruefung-teil-1-2",
+      "prerequisiteLessonId": "b2-fachvortraege-podcasts-verstehen"
+    },
+    {
+      "lessonId": "b2-sprechen-pruefung-teil-1-praesentation-fragen",
+      "prerequisiteLessonId": "b2-fachpraesentation-strukturieren"
     }
   ],
   "milestones": [
@@ -6342,10 +6818,10 @@
         "track": "generic",
         "level": "B2",
         "title": "Society and working life",
-        "description": "Vocabulary for work, digital life, society and the environment, two-part connectors, and the past subjunctive.",
+        "description": "Vocabulary for work, digital life, society and the environment, plus customer service and consumer rights, climate protection, social change and volunteering, migration and culture, and health; two-part connectors, contrast and concession in short gap texts (Sprachbausteine practice), means and result connectors, reference words and fixed prepositions, and modal particles; the past subjunctive and als ob; giving and taking criticism in meetings, and negotiating a compromise on housing.",
         "difficultyRank": 1,
         "titleDe": "Gesellschaft und Arbeitswelt",
-        "descriptionDe": "Wortschatz zu Arbeit, digitalem Leben, Gesellschaft und Umwelt, zweiteilige Konnektoren und der Konjunktiv II der Vergangenheit."
+        "descriptionDe": "Wortschatz zu Arbeit, digitalem Leben, Gesellschaft und Umwelt sowie zu Kundenservice und Verbraucherrechten, Klimaschutz, gesellschaftlichem Wandel und Ehrenamt, Migration und Kultur und Gesundheit; zweiteilige Konnektoren, Gegensatz und Einräumung in kurzen Lückentexten (Sprachbausteine), Konnektoren für Mittel und Folge, Textverweise und feste Präpositionen sowie Modalpartikeln; der Konjunktiv II der Vergangenheit und als ob; Kritik in Besprechungen äußern und annehmen und einen Kompromiss zum Wohnen aushandeln."
       },
       "lessonIds": [
         "b2-arbeitswelt-karriere-vocab",
@@ -6374,10 +6850,10 @@
         "track": "generic",
         "level": "B2",
         "title": "Passive and formal phrasing",
-        "description": "Use the passive in all tenses and with modal verbs, noun-verb phrases and advanced relative clauses, read opinion pieces and write a formal complaint.",
+        "description": "Use the passive in all tenses, with modal verbs and as a stative passive, noun-verb phrases and genitive prepositions in formal writing, and relative clauses with dessen, deren and wer together with the n-declension; express assumptions and claims with modal verbs and the future, and recognise Konjunktiv I and past and passive infinitives; read opinion pieces, write a formal complaint and a formal enquiry about schools, speculate about artificial intelligence, and summarise and report on media and advertising.",
         "difficultyRank": 2,
         "titleDe": "Passiv und formelle Ausdrucksweise",
-        "descriptionDe": "Sie verwenden das Passiv in allen Zeitformen und mit Modalverben, Nomen-Verb-Verbindungen und anspruchsvolle Relativsätze, lesen Meinungsbeiträge und schreiben eine formelle Beschwerde."
+        "descriptionDe": "Sie verwenden das Passiv in allen Zeitformen, mit Modalverben und als Zustandspassiv, Nomen-Verb-Verbindungen und Präpositionen mit Genitiv in formellen Texten sowie Relativsätze mit dessen, deren und wer zusammen mit der n-Deklination; Sie drücken Vermutungen und Behauptungen mit Modalverben und Futur aus und erkennen den Konjunktiv I und den Infinitiv Perfekt und Passiv; Sie lesen Meinungsbeiträge, schreiben eine formelle Beschwerde und eine formelle Anfrage zur Schule, spekulieren über künstliche Intelligenz und fassen Texte über Medien und Werbung zusammen."
       },
       "lessonIds": [
         "b2-beschwerdebrief-dienstleistung",
@@ -6402,10 +6878,10 @@
         "track": "generic",
         "level": "B2",
         "title": "Nominal style and argument",
-        "description": "Switch between nominal and verbal style, lead a pro-and-con discussion, give a talk, write a structured statement and follow expert talks.",
+        "description": "Switch between nominal and verbal style, lead a pro-and-con discussion, counter objections in a debate on transport and steer a discussion about civic participation; give a talk, present an exam topic and answer follow-up questions (Speaking Part 1), write a structured statement, follow expert talks, and practise the exam listening parts: short texts heard once and a conversation heard twice.",
         "difficultyRank": 3,
         "titleDe": "Nominalstil und Argumentation",
-        "descriptionDe": "Sie wechseln zwischen Nominal- und Verbalstil, führen eine Pro-und-Kontra-Diskussion, halten ein Referat, verfassen eine gegliederte Stellungnahme und verstehen Fachvorträge."
+        "descriptionDe": "Sie wechseln zwischen Nominal- und Verbalstil, führen eine Pro-und-Kontra-Diskussion, entkräften Einwände in einer Debatte über Verkehr und steuern ein Gespräch über Bürgerbeteiligung; Sie halten ein Referat, präsentieren ein Prüfungsthema und beantworten Nachfragen (Sprechen Teil 1), verfassen eine gegliederte Stellungnahme, verstehen Fachvorträge und üben die Prüfungsteile Hören: kurze Texte einmal und ein Gespräch zweimal."
       },
       "lessonIds": [
         "b2-fachpraesentation-strukturieren",
@@ -6414,7 +6890,9 @@
         "b2-pro-kontra-diskussion-fuehren",
         "b2-stellungnahme-erlaeuterung-verfassen",
         "b2-einwaende-entkraeften-verkehrspolitik",
-        "b2-gespraech-steuern-politik-beteiligung"
+        "b2-gespraech-steuern-politik-beteiligung",
+        "b2-hoeren-pruefung-teil-1-2",
+        "b2-sprechen-pruefung-teil-1-praesentation-fragen"
       ]
     },
     {
@@ -6423,17 +6901,18 @@
         "track": "generic",
         "level": "B2",
         "title": "Dense factual texts",
-        "description": "Unpack extended participle phrases and passive alternatives, then read demanding factual texts for gist and detail.",
+        "description": "Unpack extended participle phrases in both directions, turn adjectives into nouns, and use passive alternatives (man, sich lassen, sein + zu, -bar/-lich); read demanding factual texts for gist and detail, and practise the exam reading parts: matching headings to texts and a long text with a, b or c.",
         "difficultyRank": 4,
         "titleDe": "Dichte Sachtexte",
-        "descriptionDe": "Sie lösen erweiterte Partizipialattribute und Passivalternativen auf und erschließen anspruchsvolle Sachtexte global und im Detail."
+        "descriptionDe": "Sie lösen erweiterte Partizipialattribute auf und bilden sie, machen aus Adjektiven Nomen und verwenden Passiversatzformen (man, sich lassen, sein + zu, -bar/-lich); Sie erschließen anspruchsvolle Sachtexte global und im Detail und üben die Prüfungsteile Lesen: Überschriften zuordnen und ein langer Text mit a, b oder c."
       },
       "lessonIds": [
         "b2-partizipialattribute",
         "b2-passiv-alternativen",
         "b2-sachtexte-global-detailverstehen",
         "b2-passiversatz-man-lassen-zu-bar-lich",
-        "b2-partizipialattribute-nominalisierung-adjektive"
+        "b2-partizipialattribute-nominalisierung-adjektive",
+        "b2-lesen-pruefung-teil-1-2"
       ]
     }
   ]

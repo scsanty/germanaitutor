@@ -1414,3 +1414,139 @@ None for goethe C1. Concept links across tracks are added in the final task of t
 - **New skill lessons:** all 10 went through the merge script. Every writing and speaking lesson keeps 5–7 auto-graded exercises for test-out and review. The new letter sits inside the C1 range.
 - **Listening transcripts:** numbers are written as words, every evidence string sits in exactly one line, and no transcript has more than 3 voices per gender. The Hören Teil 3 transcripts mark their sections with Abschnitt lines; the lesson exercises are shorter than the exam (two sections in the second set).
 - Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about a fifth of them.
+
+## generic B2
+
+The generic B2 seed now has 47 lessons in 4 milestones; 27 of them are new in this expansion. Every one of the 45 inventory items and all 8 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Society and working life / Gesellschaft und Arbeitswelt | 18 | 12 | Vocabulary for work, digital life, society and the environment, plus customer service and consumer rights, climate protection, social change and volunteering, migration and culture, and health; two-part connectors, contrast and concession in short gap texts (Sprachbausteine practice), means and result connectors, reference words and fixed prepositions, and modal particles; the past subjunctive and als ob; giving and taking criticism in meetings, and negotiating a compromise on housing. |
+| 2 | Passive and formal phrasing / Passiv und formelle Ausdrucksweise | 14 | 8 | Use the passive in all tenses, with modal verbs and as a stative passive, noun-verb phrases and genitive prepositions in formal writing, and relative clauses with dessen, deren and wer together with the n-declension; express assumptions and claims with modal verbs and the future, and recognise Konjunktiv I and past and passive infinitives; read opinion pieces, write a formal complaint and a formal enquiry about schools, speculate about artificial intelligence, and summarise and report on media and advertising. |
+| 3 | Nominal style and argument / Nominalstil und Argumentation | 9 | 4 | Switch between nominal and verbal style, lead a pro-and-con discussion, counter objections in a debate on transport and steer a discussion about civic participation; give a talk, present an exam topic and answer follow-up questions (Speaking Part 1), write a structured statement, follow expert talks, and practise the exam listening parts: short texts heard once and a conversation heard twice. |
+| 4 | Dense factual texts / Dichte Sachtexte | 6 | 3 | Unpack extended participle phrases in both directions, turn adjectives into nouns, and use passive alternatives (man, sich lassen, sein + zu, -bar/-lich); read demanding factual texts for gist and detail, and practise the exam reading parts: matching headings to texts and a long text with a, b or c. |
+
+### 1. Coverage matrix
+
+Bold lessons are new.
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Passive in all tenses and in subordinate clauses with modal verbs | grammar | `b2-passiv-formen-zeiten`<br>`b2-passiv-modalverben`<br>**`b2-passiv-zeitformen-zustandspassiv`** |
+| Stative passive (sein + Partizip II) | grammar | **`b2-passiv-zeitformen-zustandspassiv`** |
+| Passive alternatives (man, sich lassen, sein + zu, -bar/-lich) | grammar | `b2-passiv-alternativen`<br>**`b2-passiversatz-man-lassen-zu-bar-lich`** |
+| Konjunktiv I in reported speech (recognition) | grammar | `b2-kommentare-standpunkte-erfassen`<br>**`b2-konjunktiv-1-infinitiv-vergangenheit-passiv`** |
+| Konjunktiv II in the past (hätte/wäre + Partizip II, hätte … machen müssen) | grammar | `b2-konjunktiv-ii-vergangenheit`<br>**`b2-konjunktiv-2-vergangenheit-als-ob`** |
+| Unreal comparisons with als ob and als wenn | grammar | **`b2-konjunktiv-2-vergangenheit-als-ob`** |
+| Participial attributes (Partizip I and II with complements) and resolving them into relative clauses | grammar | `b2-partizipialattribute`<br>**`b2-partizipialattribute-nominalisierung-adjektive`** |
+| Nominalisation: turning verbs and adjectives into nouns | grammar | `b2-nominalisierung-verbalisierung`<br>**`b2-partizipialattribute-nominalisierung-adjektive`** |
+| indem, sodass, so … dass, ohne … zu / ohne dass, statt … zu / statt dass | grammar | **`b2-konnektoren-indem-sodass-ohne-statt`** |
+| Contrast and concession (während, wohingegen, zwar … aber, einerseits … andererseits, dennoch, obgleich) | grammar | `b2-zweiteilige-konnektoren`<br>**`b2-sprachbausteine-gegensatz-einraeumung`** |
+| Modal particles (doch, ja, mal, eben, halt, eigentlich, wohl) | grammar | **`b2-modalpartikeln-doch-ja-mal-eben-halt`** |
+| n-declension review (masculine nouns in -e, -ent, -ist, -ant) | grammar | **`b2-relativsaetze-dessen-deren-wer-n-deklination`** |
+| Subjective modal verbs (muss, dürfte, kann for assumptions; soll, will for claims) | grammar | **`b2-vermutung-behauptung-modalverben-futur`** |
+| Futur I and II for assumptions | grammar | **`b2-vermutung-behauptung-modalverben-futur`** |
+| Relative clauses: dessen/deren and wer … (der) | grammar | `b2-relativsaetze-praepositionen-wer-was`<br>**`b2-relativsaetze-dessen-deren-wer-n-deklination`** |
+| Genitive prepositions (aufgrund, infolge, innerhalb, außerhalb, angesichts, bezüglich) | grammar | **`b2-genitivpraepositionen-nomen-verb-formell`** |
+| Noun-verb combinations in formal writing (zur Verfügung stellen, in Frage kommen, in Kauf nehmen) | grammar | `b2-nomen-verb-verbindungen-basis`<br>**`b2-genitivpraepositionen-nomen-verb-formell`** |
+| Nouns and adjectives with fixed prepositions (Interesse an, abhängig von, stolz auf) | grammar | **`b2-textverweise-feste-praepositionen`** |
+| Infinitive clauses in the past and passive (gesehen zu haben, eingeladen zu werden) | grammar | **`b2-konjunktiv-1-infinitiv-vergangenheit-passiv`** |
+| Text cohesion: reference words (dies, Letzteres, da-compounds pointing back and forward) | grammar | **`b2-textverweise-feste-praepositionen`** |
+| Careers and the changing world of work | theme | `b2-arbeitswelt-karriere-vocab` |
+| Workplace communication, meetings and negotiation | theme | **`b2-kritik-aeussern-besprechungen-beruf`**<br>**`b2-vocab-kundenservice-verbraucherrechte`** |
+| Sustainability and climate protection | theme | `b2-umwelt-nachhaltigkeit-vocab`<br>**`b2-vocab-klimaschutz-energiewende`** |
+| Digitalisation and artificial intelligence | theme | `b2-digitalisierung-medien-vocab`<br>**`b2-vermuten-spekulieren-kuenstliche-intelligenz`** |
+| Media literacy and advertising | theme | **`b2-zusammenfassen-berichten-medien-werbung`** |
+| Consumption, customer service and consumer rights | theme | **`b2-vocab-kundenservice-verbraucherrechte`** |
+| Social change and demographics | theme | `b2-gesellschaft-demografie-vocab`<br>**`b2-vocab-wertewandel-ehrenamt-generationen`** |
+| Volunteering, generations and social cohesion | theme | **`b2-vocab-wertewandel-ehrenamt-generationen`** |
+| Migration and integration | theme | **`b2-vocab-migration-integration-kultur`** |
+| Education systems and equal opportunities | theme | **`b2-formelle-anfrage-bildungswege`** |
+| Healthy lifestyle, nutrition and stress | theme | **`b2-vocab-gesundheit-ernaehrung-stress`** |
+| The housing market and urban development | theme | **`b2-kompromiss-aushandeln-wohnen-stadt`** |
+| Mobility and transport policy | theme | **`b2-einwaende-entkraeften-verkehrspolitik`** |
+| Arts and culture | theme | **`b2-vocab-migration-integration-kultur`** |
+| Politics and civic participation | theme | **`b2-gespraech-steuern-politik-beteiligung`** |
+| Weighing pros and cons and arguing a position | communication | `b2-stellungnahme-erlaeuterung-verfassen` |
+| Responding to objections and countering arguments | communication | **`b2-einwaende-entkraeften-verkehrspolitik`** |
+| Giving a structured presentation | communication | `b2-fachpraesentation-strukturieren` |
+| Taking the floor, interrupting politely and keeping a conversation on track | communication | **`b2-gespraech-steuern-politik-beteiligung`** |
+| Making assumptions and speculating | communication | **`b2-vermuten-spekulieren-kuenstliche-intelligenz`** |
+| Negotiating and reaching a compromise | communication | **`b2-kompromiss-aushandeln-wohnen-stadt`** |
+| Making formal enquiries and requests in writing | communication | **`b2-formelle-anfrage-bildungswege`** |
+| Making a formal complaint and stating demands | communication | `b2-beschwerdebrief-dienstleistung` |
+| Summarising and reporting what others said | communication | **`b2-zusammenfassen-berichten-medien-werbung`** |
+| Giving and responding to criticism tactfully | communication | **`b2-kritik-aeussern-besprechungen-beruf`** |
+| Reading Part 1 | exam | **`b2-lesen-pruefung-teil-1-2`** |
+| Reading Part 2 | exam | `b2-sachtexte-global-detailverstehen`<br>**`b2-lesen-pruefung-teil-1-2`** |
+| Listening Part 1 | exam | **`b2-hoeren-pruefung-teil-1-2`** |
+| Listening Part 2 | exam | `b2-fachvortraege-podcasts-verstehen`<br>**`b2-hoeren-pruefung-teil-1-2`** |
+| Writing Part 1 | exam | `b2-stellungnahme-erlaeuterung-verfassen` |
+| Writing Part 2 | exam | `b2-beschwerdebrief-dienstleistung` |
+| Speaking Part 1 | exam | **`b2-sprechen-pruefung-teil-1-praesentation-fragen`** |
+| Speaking Part 2 | exam | `b2-pro-kontra-diskussion-fuehren` |
+| Sprachbausteine-style gap-fill practice | exam | **`b2-sprachbausteine-gegensatz-einraeumung`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `b2-sprachbausteine-gegensatz-einraeumung` | Sprachbausteine Practice: Contrast and Concession in Short Texts / Sprachbausteine üben: Gegensatz und Einräumung | 1. Society and working life | grammar | 8 | während, wohingegen, zwar … aber, einerseits … andererseits, dennoch and obgleich, in a select cloze (garden newsletter) and a bank cloze (library news item), as Sprachbausteine practice. |
+| `b2-passiv-zeitformen-zustandspassiv` | Passive Tenses, Modal Verbs in Subordinate Clauses, and the Stative Passive / Passiv in allen Zeiten und Zustandspassiv | 2. Passive and formal phrasing | grammar | 8 | The werden-passive in Präsens, Plusquamperfekt and Futur I, the modal passive in subordinate clauses, and the stative passive with sein. |
+| `b2-passiversatz-man-lassen-zu-bar-lich` | Four Ways to Avoid the Passive: man, sich lassen, sein + zu, -bar/-lich / Passiversatzformen: man, sich lassen, sein + zu, -bar/-lich | 4. Dense factual texts | grammar | 8 | man, sich lassen, sein + zu and adjectives in -bar and -lich as alternatives to the passive. |
+| `b2-konjunktiv-2-vergangenheit-als-ob` | Regrets, Missed Chances and Unreal Comparisons (als ob / als wenn) / Bedauern, verpasste Chancen und irreale Vergleiche | 1. Society and working life | grammar | 8 | hätte/wäre + Partizip II, the double infinitive (hätte … machen müssen), and unreal comparisons with als ob and als wenn. |
+| `b2-vermutung-behauptung-modalverben-futur` | Assumptions and Claims: Subjective Modal Verbs and the Future Tenses / Vermutungen und Behauptungen: Modalverben und Futur | 2. Passive and formal phrasing | grammar | 8 | muss, dürfte and kann for assumptions, soll and will for claims, and Futur I and II for assumptions. |
+| `b2-konnektoren-indem-sodass-ohne-statt` | Means, Result and Alternatives: indem, sodass, ohne … zu, statt … zu / Mittel, Folge und Alternative: indem, sodass, ohne, statt | 1. Society and working life | grammar | 8 | indem, sodass, so … dass, ohne … zu / ohne dass and statt … zu / statt dass. |
+| `b2-partizipialattribute-nominalisierung-adjektive` | Participle Attributes in Both Directions and Nouns from Adjectives / Partizipialattribute auflösen und Nomen aus Adjektiven | 4. Dense factual texts | grammar | 8 | Partizip I and II attributes, resolving them into relative clauses, and nouns from adjectives (-heit, -keit, Höhe). |
+| `b2-genitivpraepositionen-nomen-verb-formell` | Formal Writing: Genitive Prepositions and Fixed Noun-Verb Phrases / Formell schreiben: Präpositionen mit Genitiv und feste Verbindungen | 2. Passive and formal phrasing | grammar | 8 | aufgrund, infolge, innerhalb, außerhalb, angesichts and bezüglich, and zur Verfügung stellen, in Frage kommen and in Kauf nehmen, with a select and a bank cloze. |
+| `b2-textverweise-feste-praepositionen` | Linking a Text with Reference Words and Fixed Prepositions / Textverweise und feste Präpositionen | 1. Society and working life | grammar | 8 | dies, Letzteres and da-compounds pointing back and forward, and Interesse an, abhängig von and stolz auf. |
+| `b2-relativsaetze-dessen-deren-wer-n-deklination` | Whose and Whoever: dessen, deren, wer … der, and Weak Masculine Nouns / Relativsätze mit dessen, deren und wer sowie n-Deklination | 2. Passive and formal phrasing | grammar | 8 | dessen, deren and wer … der, and the n-declension of masculine nouns in -e, -ent, -ist and -ant. |
+| `b2-modalpartikeln-doch-ja-mal-eben-halt` | Modal Particles: doch, ja, mal, eben, halt, eigentlich, wohl / Modalpartikeln im Gespräch | 1. Society and working life | grammar | 8 | The modal particles doch, ja, mal, eben, halt, eigentlich and wohl in a chat cloze and by their function. |
+| `b2-konjunktiv-1-infinitiv-vergangenheit-passiv` | Reporting Statements: Konjunktiv I and Past or Passive Infinitives / Aussagen wiedergeben: Konjunktiv I und Infinitiv Perfekt oder Passiv | 2. Passive and formal phrasing | grammar | 8 | Recognising Konjunktiv I and its Konjunktiv II substitute in reports, and past and passive infinitives (gesehen zu haben, eingeladen zu werden). |
+| `b2-kritik-aeussern-besprechungen-beruf` | Speaking: Giving and Taking Criticism in Meetings and Negotiations / Sprechen: Kritik äußern und annehmen in Besprechungen | 1. Society and working life | speaking | 8 | Giving and responding to criticism tactfully, with meeting and negotiation vocabulary; a spoken reaction in a team meeting. |
+| `b2-formelle-anfrage-bildungswege` | Writing: Formal Enquiries and Requests about Schools and Training / Schreiben: Formelle Anfragen und Bitten zu Schule und Ausbildung | 2. Passive and formal phrasing | writing | 8 | Formal enquiries and requests, with vocabulary on the school system and equal opportunities; a formal e-mail to a school (80–120 words). |
+| `b2-vermuten-spekulieren-kuenstliche-intelligenz` | Speaking: Assumptions and Speculation about Artificial Intelligence / Sprechen: Vermutungen und Spekulationen zur künstlichen Intelligenz | 2. Passive and formal phrasing | speaking | 8 | Making assumptions and speculating, with vocabulary on AI and digital public services; speaking about a photo and the future. |
+| `b2-einwaende-entkraeften-verkehrspolitik` | Speaking: Answering Objections in a Debate on Transport / Sprechen: Einwände entkräften in einer Debatte über Verkehr | 3. Nominal style and argument | speaking | 8 | Responding to objections and countering arguments, with vocabulary on mobility and transport policy; a spoken argument for a car-free centre. |
+| `b2-kompromiss-aushandeln-wohnen-stadt` | Speaking: Negotiating a Compromise on Housing and Urban Planning / Sprechen: Einen Kompromiss zu Wohnen und Stadtplanung aushandeln | 1. Society and working life | speaking | 8 | Negotiating and reaching a compromise, with vocabulary on the housing market and urban development; a spoken negotiation about a building site. |
+| `b2-zusammenfassen-berichten-medien-werbung` | Speaking: Summarising and Reporting on Media and Advertising / Sprechen: Zusammenfassen und berichten über Medien und Werbung | 2. Passive and formal phrasing | speaking | 8 | Summarising and reporting what others said, with vocabulary on media literacy and advertising; a spoken summary of an article. |
+| `b2-gespraech-steuern-politik-beteiligung` | Speaking: Steering a Discussion about Politics and Civic Participation / Sprechen: Ein Gespräch über Politik und Beteiligung steuern | 3. Nominal style and argument | speaking | 8 | Taking the floor, interrupting politely and keeping a discussion on track, with vocabulary on politics and civic participation. |
+| `b2-vocab-kundenservice-verbraucherrechte` | Vocabulary: Consumption, Customer Service, Consumer Rights and Office Communication / Wortschatz: Konsum, Kundenservice, Verbraucherrechte und Bürokommunikation | 1. Society and working life | vocabulary | 8 | Consumption, customer service, consumer rights, and office communication on the phone and by e-mail. |
+| `b2-vocab-klimaschutz-energiewende` | Vocabulary: Climate Change and Climate Protection / Wortschatz: Klimawandel und Klimaschutz | 1. Society and working life | vocabulary | 6 | Climate change and climate protection: greenhouse effect, climate neutrality, phasing out coal, insulation and offsetting. |
+| `b2-vocab-wertewandel-ehrenamt-generationen` | Vocabulary: Social Change, Volunteering and Living Together / Wortschatz: Gesellschaftlicher Wandel, Ehrenamt und Zusammenleben | 1. Society and working life | vocabulary | 8 | Social change (Wertewandel, single households), volunteering, generations and social cohesion. |
+| `b2-vocab-migration-integration-kultur` | Vocabulary: Migration, Integration, Arts and Culture / Wortschatz: Migration, Integration, Kunst und Kultur | 1. Society and working life | vocabulary | 8 | Migration and integration, and arts and culture. |
+| `b2-vocab-gesundheit-ernaehrung-stress` | Vocabulary: Healthy Lifestyle, Nutrition and Stress / Wortschatz: Gesunder Lebensstil, Ernährung und Stress | 1. Society and working life | vocabulary | 7 | A healthy lifestyle, nutrition and stress. |
+| `b2-lesen-pruefung-teil-1-2` | Exam Reading Parts 1 and 2: Headings and a Demanding Text / Prüfung Lesen Teil 1 und 2: Überschriften und ein anspruchsvoller Text | 4. Dense factual texts | reading | 5 | The real Lesen Teil 1 (headings to texts, each used once, two extra) and Teil 2 (a long text with a, b or c), with lesson-sized tasks. |
+| `b2-hoeren-pruefung-teil-1-2` | Exam Listening Parts 1 and 2: Short Texts Once, a Conversation Twice / Prüfung Hören Teil 1 und 2: Kurze Texte einmal, ein Gespräch zweimal | 3. Nominal style and argument | listening | 4 | The real Hören Teil 1 (short texts heard once, richtig/falsch) and Teil 2 (a conversation heard twice, a, b or c). |
+| `b2-sprechen-pruefung-teil-1-praesentation-fragen` | Exam Speaking Part 1: Presenting a Topic and Answering Questions / Prüfung Sprechen Teil 1: Ein Thema präsentieren und Fragen beantworten | 3. Nominal style and argument | speaking | 6 | The real Sprechen Teil 1: presenting the topic on a card, then answering the examiners' follow-up questions. |
+
+### 3. Concept links added
+
+None for generic B2. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- Existing lessons were credited only where the explanation teaches the item and at least 2 exercises practise it. Every part a label names, and each half of an "X and Y" label, needs at least 2 keyed practices of its own; a key shared by two paired items counts for one only. The 9 existing generic B2 grammar lessons have 4 exercises each, so none of the 20 grammar items was fully covered.
+- **Supplements:** these existing lessons cover their item only in part, and each has a new lesson mapped beside it.
+  - g-passiv-erweitert (`b2-passiv-formen-zeiten`, `b2-passiv-modalverben`): Präsens, Plusquamperfekt, Futur I and the modal passive in subordinate clauses were not keyed. Completed by `b2-passiv-zeitformen-zustandspassiv`.
+  - g-passiv-ersatzformen (`b2-passiv-alternativen`): man, sein + zu and -lich were not keyed twice. Completed by `b2-passiversatz-man-lassen-zu-bar-lich`.
+  - g-konjunktiv-2-vergangenheit (`b2-konjunktiv-ii-vergangenheit`): wäre and the double infinitive were keyed once each. Completed by `b2-konjunktiv-2-vergangenheit-als-ob`.
+  - g-partizipialattribute (`b2-partizipialattribute`) and g-nominalisierung (`b2-nominalisierung-verbalisierung`): Partizip I and resolving were keyed once, and adjectives were never keyed. Completed by `b2-partizipialattribute-nominalisierung-adjektive`.
+  - g-konnektoren-adversativ-konzessiv (`b2-zweiteilige-konnektoren`): only zwar … aber was keyed, once. Completed by `b2-sprachbausteine-gegensatz-einraeumung`.
+  - g-relativsaetze-erweitert (`b2-relativsaetze-praepositionen-wer-was`): dessen once, deren and wer … der never. Completed by `b2-relativsaetze-dessen-deren-wer-n-deklination`.
+  - g-nomen-verb-verbindungen-formell (`b2-nomen-verb-verbindungen-basis`): none of the three named phrases was keyed. Completed by `b2-genitivpraepositionen-nomen-verb-formell`.
+  - t-nachhaltigkeit-klima (`b2-umwelt-nachhaltigkeit-vocab`): climate protection keyed once. Completed by `b2-vocab-klimaschutz-energiewende`.
+  - t-digitalisierung (`b2-digitalisierung-medien-vocab`): artificial intelligence keyed once. Completed by `b2-vermuten-spekulieren-kuenstliche-intelligenz`.
+  - t-gesellschaft-demografie (`b2-gesellschaft-demografie-vocab`): social change beyond demography was not keyed. Completed by `b2-vocab-wertewandel-ehrenamt-generationen`.
+  - t-kommunikation-beruf: `b2-kritik-aeussern-besprechungen-beruf` keys meetings and negotiation; workplace communication on the phone and by e-mail is keyed in `b2-vocab-kundenservice-verbraucherrechte`.
+- **Partial listings** (existing lessons listed under one key only, beside the new lesson that carries the key):
+  - `b2-kommentare-standpunkte-erfassen` (reading) keys Konjunktiv I three times, but its explanation only names it. It is listed under g-konjunktiv-1-erkennen beside `b2-konjunktiv-1-infinitiv-vergangenheit-passiv`.
+  - `b2-sachtexte-global-detailverstehen` has a passage with a/b/c and a heading matching, but its explanation teaches a reading strategy, not the Teil format. It is listed under Reading Part 2 beside `b2-lesen-pruefung-teil-1-2`.
+  - `b2-fachvortraege-podcasts-verstehen` has a lecture and a podcast with a/b/c, but does not teach the Teil format or the replay count. It is listed under Listening Part 2 beside `b2-hoeren-pruefung-teil-1-2`.
+- **Credited by format:** `b2-stellungnahme-erlaeuterung-verfassen` asks for a reader statement for an online paper rather than a forum post. The letter structure, Leitpunkte and the 120–180 word target match Writing Part 1, so it is credited (telc B2 precedent). `b2-fachpraesentation-strukturieren` keys presenting but not the question round, so it stays under the presentation item only, and Speaking Part 1 is carried by `b2-sprechen-pruefung-teil-1-praesentation-fragen`.
+- **Placement:** each new lesson sits at the lowest rank its prerequisites allow. Lessons without prerequisites sit in rank 1, except the subjective-modal lesson (rank 2), which uses past infinitives. The participle and passive-alternative supplements follow their existing lessons into rank 4. The three exam lessons sit beside the skill lessons they build on (ranks 3 and 4).
+- The Sprachbausteine lesson has a select-mode cloze over a garden newsletter and a bank-mode cloze over a library news item. The bank has 8 words for 5 gaps and is not in gap order. The lesson says that the NaDoch! B2 exam has no part with this name.
+- **New skill lessons:** all 10 went through the merge script. Every writing and speaking lesson keeps 4–7 auto-graded or free_text exercises for test-out and review. The new letter (80–120 words) sits inside the B2 range.
+- **Listening transcripts:** numbers are written as words, every evidence string sits in exactly one line, and no transcript has more than 3 voices per gender. The exam lesson's tasks are shorter than the exam (4 short texts instead of 7, 5 questions instead of 8). R/F answers are 2 true and 2 false; the a/b/c answers use every position.
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about a quarter of them.
