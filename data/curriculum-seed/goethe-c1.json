@@ -2612,8 +2612,7 @@
         "correctAnswer": "angeblich",
         "acceptableVariants": [
           "mutmaßlich",
-          "vorgeblich",
-          "vermeintlich"
+          "vorgeblich"
         ]
       }
     },
@@ -2705,7 +2704,7 @@
         "gaps": [
           {
             "mode": "typed",
-            "answer": "veröffentlichten"
+            "answer": "veröffentlichte"
           },
           {
             "mode": "typed",
@@ -3150,7 +3149,7 @@
             "mode": "select",
             "options": [
               "müssen",
-              "sollen",
+              "dürfen",
               "wollen",
               "mögen"
             ],
@@ -3259,9 +3258,9 @@
             "mode": "select",
             "options": [
               "Es",
-              "Man",
-              "Das",
-              "Dies"
+              "Wir",
+              "Ihr",
+              "Du"
             ],
             "correctIndex": 0
           },
@@ -3838,10 +3837,7 @@
           "de": "Ergänzen Sie das Nomen der festen Verbindung."
         },
         "textWithBlank": "In ___ auf Ihre Anfrage vom 3. März teilen wir Ihnen Folgendes mit. (regarding)",
-        "correctAnswer": "Bezug",
-        "acceptableVariants": [
-          "Hinblick"
-        ]
+        "correctAnswer": "Bezug"
       }
     },
     {
@@ -4925,7 +4921,7 @@
           "en": "Fill in the compound noun.",
           "de": "Ergänzen Sie das zusammengesetzte Nomen."
         },
-        "textWithBlank": "Fragen des Klima- und Naturschutzes gehören zur ___ einer Regierung. (environmental policy)",
+        "textWithBlank": "Fragen des Klima- und Naturschutzes gehören zur ___ einer Regierung. (Maßnahmen und Gesetze zum Schutz von Natur und Klima)",
         "correctAnswer": "Umweltpolitik",
         "acceptableVariants": [
           "Umweltschutzpolitik"
@@ -5669,7 +5665,7 @@
           "en": "Fill in the compound noun.",
           "de": "Ergänzen Sie das zusammengesetzte Nomen."
         },
-        "textWithBlank": "In einem ___ halten sich auch Regierung und Behörden an die Gesetze, und die Gerichte sind unabhängig. (state under the rule of law)",
+        "textWithBlank": "Deutschland ist ein ___: Auch Ministerinnen und Behörden müssen sich an die Gesetze halten, und Bürger können gegen sie vor unabhängigen Gerichten klagen. (Ordnung, in der niemand über den Gesetzen steht)",
         "correctAnswer": "Rechtsstaat"
       }
     },
@@ -6529,7 +6525,7 @@
           "en": "Describe the data: fill in the Partizip II.",
           "de": "Beschreiben Sie die Daten: Ergänzen Sie das Partizip II."
         },
-        "textWithBlank": "Der Anteil der Elektroautos hat sich zwischen 2020 und 2024 mehr als ___: von 6 auf 14 Prozent. (doubled)",
+        "textWithBlank": "Der Anteil der Elektroautos hat sich zwischen 2020 und 2024 mehr als ___: von 6 auf 14 Prozent. (auf das Zweifache gewachsen)",
         "correctAnswer": "verdoppelt"
       }
     },

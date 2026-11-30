@@ -1386,19 +1386,19 @@ None for goethe C1. Concept links across tracks are added in the final task of t
 ### 4. Notes
 
 - The existing lessons were credited only where their explanation teaches the item and at least 2 exercises practise it. Every part a label names needs at least 2 keyed practices. The existing goethe C1 grammar and vocabulary lessons have 4 exercises each, so most label parts had 0 or 1 key.
-- **Supplements:** six existing lessons cover their item only in part. Each has a new lesson mapped beside it:
+- **Supplements:** seven existing lessons cover their item only in part. Each has a new lesson mapped beside it:
   - g-redewiedergabe-distanzierung (`c1-goethe-indirekte-rede-und-distanzierung`): laut, zufolge, angeblich and wie … berichtet were not keyed. Completed by `c1-goethe-konjunktiv-1-und-quellenangaben`.
   - g-konnektoren-fortgeschritten (`c1-goethe-differenzierte-konnektoren`): only zumal was keyed twice. Completed by `c1-goethe-sprachbausteine-konnektoren-fortgeschritten`.
   - g-modalitaet-vermutungsgrade (`c1-goethe-subjektive-modalverben`): the modal adverbs were not keyed. Completed by `c1-goethe-gewissheitsgrade-und-modalpartikeln`.
   - g-komplexe-satzgefuege (`c1-goethe-komplexe-adverbiale-nebensaetze`): only one-level clauses were keyed. Completed by `c1-goethe-mehrstufige-satzgefuege-und-konditional-ohne-wenn`.
   - g-praepositionalphrasen-fest (`c1-goethe-feste-nomen-praepositions-verbindungen`): teaches noun + preposition rection, not the named phrases. Completed by `c1-goethe-genitivpraepositionen-und-feste-praepositionalphrasen`.
   - g-wortbildung (`c1-goethe-komposita-und-wortbildung-c1`): compounds and verb prefixes were keyed once each. Completed by `c1-goethe-wortbildung-und-substantivierung`.
+  - e-sprechen-1 (`c1-goethe-sprechen-teil1-monologischer-vortrag`): fully covers the talk half, but keyed the question round only once. Completed by `c1-goethe-sprechen-teil1-nachfragen-und-feedback`. The lesson is also listed under the presentation and nuanced-position items, where it meets the rule.
 - **Partial listings** (existing lessons listed under one key only; each sits beside the new lesson that carries the key):
   - `c1-goethe-metaphorische-ausdrucksweise` and `c1-goethe-idiomatische-wendungen-und-redewendungen` fit no inventory item. They are listed under k-ueberzeugen-rhetorik, which `c1-goethe-sprechen-moderieren-und-ueberzeugen` carries.
   - `c1-goethe-lesen-teil1-kommentar-und-essay` uses four options (a–d) where Lesen Teil 2 has three. It is listed beside `c1-goethe-lesen-teil3-sachtext-detail` under Reading Part 2.
   - `c1-goethe-lesen-teil4-kurzinformationen-abgleich` matches requirements to offers, each used once. It is listed under Reading Part 4 beside `c1-goethe-lesen-teil4-wer-aeussert-das`, which teaches the real who-says-what task.
   - `c1-goethe-hoeren-teil1-dialog-notizen` (a two-person conversation, played twice) is listed under Listening Part 3 only. `c1-goethe-hoeren-teil2-radiointerview-monolog` (a radio feature, heard once) is listed under Listening Part 4 only. Neither matches its part's replay count or task. The four new Hören lessons carry Listening Parts 1–4.
-  - `c1-goethe-sprechen-teil1-monologischer-vortrag` is listed under Speaking Part 1, where it keyed the question round only once, and under the presentation and nuanced-position items, where it meets the rule. `c1-goethe-sprechen-teil1-nachfragen-und-feedback` completes the question round.
   - `c1-goethe-schreiben-teil1-freie-stellungnahme` keyed interpreting a chart only once. It is listed under Writing Part 1 only, and charts are carried by `c1-goethe-schreiben-quellen-und-grafiken-auswerten`.
   - `c1-goethe-sprechen-teil2-partnerdiskussion-konsens` does not teach moderating. It is listed under Speaking Part 2 only.
 - **Label mismatch notes** (existing lessons, not edited):
@@ -1411,6 +1411,6 @@ None for goethe C1. Concept links across tracks are added in the final task of t
   - The register lesson sits in rank 2 because it combines rank-1 nominal style with idioms.
   - Skill lessons sit beside the exam lessons they build on, in ranks 2–4.
 - The Sprachbausteine lesson has a select-mode cloze over an institute notice and a bank-mode cloze over a news report. The bank has 9 words for 6 gaps and is not in gap order. The lesson says that Goethe C1 has no part with this name.
-- **New skill lessons:** all 10 went through the merge script. Every writing and speaking lesson keeps 5–7 auto-graded exercises for test-out and review. The two letters sit inside the C1 range.
+- **New skill lessons:** all 10 went through the merge script. Every writing and speaking lesson keeps 5–7 auto-graded exercises for test-out and review. The new letter sits inside the C1 range.
 - **Listening transcripts:** numbers are written as words, every evidence string sits in exactly one line, and no transcript has more than 3 voices per gender. The Hören Teil 3 transcripts mark their sections with Abschnitt lines; the lesson exercises are shorter than the exam (two sections in the second set).
 - Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about a fifth of them.
