@@ -76,19 +76,39 @@
   "t-unternehmen-fuehrung": [
     "c1-wortschatz-wirtschaft-und-unternehmensfuehrung"
   ],
-  "t-technikethik-ki": [],
-  "t-sprache-identitaet": [],
-  "t-literatur-kulturdebatte": [],
-  "t-psychologie-verhalten": [],
-  "t-recht-gerechtigkeit": [],
-  "t-demokratie-zivilgesellschaft": [],
-  "t-journalismus-medienwandel": [],
-  "t-gesundheitssystem-medizin": [],
+  "t-technikethik-ki": [
+    "c1-wortschatz-technikethik-und-medienwandel"
+  ],
+  "t-sprache-identitaet": [
+    "c1-wortschatz-sprache-identitaet-und-literatur"
+  ],
+  "t-literatur-kulturdebatte": [
+    "c1-wortschatz-sprache-identitaet-und-literatur"
+  ],
+  "t-psychologie-verhalten": [
+    "c1-wortschatz-psychologie-und-gesundheitssystem"
+  ],
+  "t-recht-gerechtigkeit": [
+    "c1-wortschatz-recht-und-demokratie"
+  ],
+  "t-demokratie-zivilgesellschaft": [
+    "c1-wortschatz-recht-und-demokratie"
+  ],
+  "t-journalismus-medienwandel": [
+    "c1-wortschatz-technikethik-und-medienwandel"
+  ],
+  "t-gesundheitssystem-medizin": [
+    "c1-wortschatz-psychologie-und-gesundheitssystem"
+  ],
   "t-energie-ressourcen": [
     "c1-wortschatz-energie-und-umweltpolitik"
   ],
-  "t-geschichte-erinnerung": [],
-  "t-werte-philosophie": [],
+  "t-geschichte-erinnerung": [
+    "c1-wortschatz-erinnerungskultur-und-werte"
+  ],
+  "t-werte-philosophie": [
+    "c1-wortschatz-erinnerungskultur-und-werte"
+  ],
   "k-standpunkt-differenziert": [
     "c1-verfassen-differenzierter-kommentare"
   ],
@@ -98,10 +118,14 @@
   "k-nachfragen-feedback": [],
   "k-quellen-wiedergeben": [],
   "k-grafiken-beschreiben": [],
-  "k-diskussion-moderieren": [],
+  "k-diskussion-moderieren": [
+    "c1-diskussion-moderieren-und-empfehlungen-geben"
+  ],
   "k-relativieren-einschraenken": [],
   "k-text-umformulieren-register": [],
-  "k-schlussfolgern-empfehlen": [],
+  "k-schlussfolgern-empfehlen": [
+    "c1-diskussion-moderieren-und-empfehlungen-geben"
+  ],
   "k-ueberzeugen-rhetorik": [
     "c1-rhetorische-praesentation-komplexer-themen"
   ],
@@ -138,6 +162,12 @@
     "c1-register-formell-neutral-umgangssprachlich",
     "c1-wortschatz-wissenschaft-und-hochschule",
     "c1-wortschatz-wirtschaft-und-unternehmensfuehrung",
-    "c1-wortschatz-energie-und-umweltpolitik"
+    "c1-wortschatz-energie-und-umweltpolitik",
+    "c1-wortschatz-technikethik-und-medienwandel",
+    "c1-wortschatz-sprache-identitaet-und-literatur",
+    "c1-wortschatz-psychologie-und-gesundheitssystem",
+    "c1-wortschatz-recht-und-demokratie",
+    "c1-wortschatz-erinnerungskultur-und-werte",
+    "c1-diskussion-moderieren-und-empfehlungen-geben"
   ]
 }
