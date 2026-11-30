@@ -1,26 +1,36 @@
 {
   "g-nominalstil-verbalstil": [
-    "c1-nominalstil-und-verbalstil"
+    "c1-nominalstil-und-verbalstil",
+    "c1-verbalstil-und-funktionsverbpaare"
   ],
   "g-partizipialattribute-erweitert": [
-    "c1-partizipialattribute-erweiterte-partizipien"
+    "c1-partizipialattribute-erweiterte-partizipien",
+    "c1-mehrstufige-partizipialattribute-und-gerundiv"
   ],
   "g-konjunktiv-1-indirekte-rede": [
-    "c1-konjunktiv-eins-indirekte-rede"
+    "c1-konjunktiv-eins-indirekte-rede",
+    "c1-konjunktiv-ersatzformen-und-quellenangaben"
   ],
-  "g-redewiedergabe-distanzierung": [],
+  "g-redewiedergabe-distanzierung": [
+    "c1-konjunktiv-ersatzformen-und-quellenangaben"
+  ],
   "g-konnektoren-fortgeschritten": [
-    "c1-konnektoren-und-textkohaesion"
+    "c1-konnektoren-und-textkohaesion",
+    "c1-sprachbausteine-konnektoren-fortgeschritten"
   ],
   "g-funktionsverbgefuege": [
-    "c1-nomen-verb-verbindungen"
+    "c1-nomen-verb-verbindungen",
+    "c1-verbalstil-und-funktionsverbpaare"
   ],
   "g-register": [
     "c1-stilmittel-und-registervariation"
   ],
-  "g-modalitaet-vermutungsgrade": [],
+  "g-modalitaet-vermutungsgrade": [
+    "c1-vermutungsgrade-und-partikelkombinationen"
+  ],
   "g-gerundiv": [
-    "c1-passiv-alternativen-konkurrenzformen"
+    "c1-passiv-alternativen-konkurrenzformen",
+    "c1-mehrstufige-partizipialattribute-und-gerundiv"
   ],
   "g-subjektloses-passiv": [
     "c1-subjektlose-passiv-unpersoenliche-strukturen"
@@ -30,12 +40,16 @@
   ],
   "g-konditional-ohne-wenn": [],
   "g-praepositionalphrasen-fest": [
-    "c1-feste-praeposition-nomen-wendungen"
+    "c1-feste-praeposition-nomen-wendungen",
+    "c1-genitivpraepositionen-und-feste-praepositionalphrasen"
   ],
-  "g-praepositionen-genitiv-gehoben": [],
+  "g-praepositionen-genitiv-gehoben": [
+    "c1-genitivpraepositionen-und-feste-praepositionalphrasen"
+  ],
   "g-wortbildung": [],
   "g-modalpartikeln-nuancen": [
-    "c1-modalpartikeln-und-nuancen"
+    "c1-modalpartikeln-und-nuancen",
+    "c1-vermutungsgrade-und-partikelkombinationen"
   ],
   "g-informationsstruktur": [],
   "g-substantivierte-adjektive-partizipien": [],
@@ -91,6 +105,15 @@
   "e-sprechen-2": [
     "c1-spontane-nuancierte-diskussionsfuehrung"
   ],
-  "e-sprachbausteine-practice": [],
-  "_new": []
+  "e-sprachbausteine-practice": [
+    "c1-sprachbausteine-konnektoren-fortgeschritten"
+  ],
+  "_new": [
+    "c1-sprachbausteine-konnektoren-fortgeschritten",
+    "c1-konjunktiv-ersatzformen-und-quellenangaben",
+    "c1-mehrstufige-partizipialattribute-und-gerundiv",
+    "c1-verbalstil-und-funktionsverbpaare",
+    "c1-vermutungsgrade-und-partikelkombinationen",
+    "c1-genitivpraepositionen-und-feste-praepositionalphrasen"
+  ]
 }
