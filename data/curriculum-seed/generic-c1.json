@@ -852,7 +852,7 @@
       "explanation": "Part 1, Speaking Part 1 of the NaDoch! C1 exam. You get a card with a topic and speak about it coherently; afterwards you answer questions about your talk. The part takes about seven minutes in total and is marked on expression, task completion, accuracy and pronunciation. Open by naming the topic and your plan (Zuerst …, danach …, zum Schluss …), develop two or three aspects with examples, give your own view and close with a short conclusion. When the questions come, listen to the whole question, answer it directly first and then give a reason or an example. If you need a moment, say so politely (Das ist eine interessante Frage, lassen Sie mich kurz überlegen) instead of falling silent.\nPart 2, asking follow-up questions and giving feedback on a talk. Good follow-up questions refer precisely to something the speaker said: Sie haben erwähnt, dass … Könnten Sie das näher erläutern? Mich würde interessieren, wie … . Feedback should be specific and constructive: begin with a concrete strength (Besonders überzeugend fand ich …), then make one suggestion in a softened form (Vielleicht könnten Sie noch …; Es wäre hilfreich gewesen, wenn …).",
       "examples": [
         "Ich möchte zuerst die Vorteile und danach die Risiken der Ganztagsschule darstellen.",
-        "Gute Frage – ehrlich gesagt habe ich darüber noch nicht nachgedacht, aber spontan würde ich sagen …",
+        "Gute Frage – auf den ersten Blick würde ich sagen, dass beides seine Vorteile hat.",
         "Sie haben die Kosten angesprochen. Wer sollte diese Ihrer Meinung nach tragen?",
         "Ihre Gliederung war sehr klar; es wäre hilfreich gewesen, wenn Sie Ihre Quellen genannt hätten."
       ],
@@ -860,7 +860,7 @@
       "explanationDe": "Teil 1, Sprechen Teil 1 der Prüfung NaDoch! C1. Sie bekommen eine Karte mit einem Thema und sprechen zusammenhängend darüber; danach beantworten Sie Fragen zu Ihrem Vortrag. Der Teil dauert insgesamt etwa sieben Minuten und wird nach Ausdruck, Aufgabenbewältigung, Richtigkeit und Aussprache bewertet. Nennen Sie am Anfang das Thema und Ihren Plan (Zuerst …, danach …, zum Schluss …), entwickeln Sie zwei oder drei Aspekte mit Beispielen, sagen Sie Ihre eigene Meinung und schließen Sie mit einem kurzen Fazit. Bei den Fragen hören Sie die ganze Frage, antworten zuerst direkt und geben dann einen Grund oder ein Beispiel. Wenn Sie kurz Zeit brauchen, sagen Sie das höflich (Das ist eine interessante Frage, lassen Sie mich kurz überlegen), statt zu schweigen.\nTeil 2, nachfragen und Feedback zu einem Vortrag geben. Gute Nachfragen beziehen sich genau auf etwas, das der Sprecher gesagt hat: Sie haben erwähnt, dass … Könnten Sie das näher erläutern? Mich würde interessieren, wie … . Feedback soll konkret und konstruktiv sein: Beginnen Sie mit einer konkreten Stärke (Besonders überzeugend fand ich …) und machen Sie dann einen Vorschlag in vorsichtiger Form (Vielleicht könnten Sie noch …; Es wäre hilfreich gewesen, wenn …).",
       "examplesDe": [
         "Ich möchte zuerst die Vorteile und danach die Risiken der Ganztagsschule darstellen.",
-        "Gute Frage – ehrlich gesagt habe ich darüber noch nicht nachgedacht, aber spontan würde ich sagen …",
+        "Gute Frage – auf den ersten Blick würde ich sagen, dass beides seine Vorteile hat.",
         "Sie haben die Kosten angesprochen. Wer sollte diese Ihrer Meinung nach tragen?",
         "Ihre Gliederung war sehr klar; es wäre hilfreich gewesen, wenn Sie Ihre Quellen genannt hätten."
       ]
@@ -2676,8 +2676,8 @@
       "type": "fill_blank",
       "content": {
         "instruction": {
-          "en": "Fill in the word that names the source. It comes after the noun.",
-          "de": "Ergänzen Sie das Wort, das die Quelle nennt. Es steht nach dem Nomen."
+          "en": "Fill in the word that names the source. It follows the noun.",
+          "de": "Ergänzen Sie das Wort, das die Quelle nennt. Es folgt dem Nomen."
         },
         "textWithBlank": "Den neuesten Umfragen ___ wollen viele Familien ihren Urlaub in diesem Jahr im Inland verbringen. (according to)",
         "correctAnswer": "zufolge",
@@ -2757,10 +2757,10 @@
         },
         "question": "",
         "options": [
-          "Die von der im Frühjahr gegründete Kommission vorgelegte Studie wird morgen diskutiert.",
-          "Die von der im Frühjahr gegründeten Kommission vorgelegten Studie wird morgen diskutiert.",
-          "Die von der im Frühjahr gegründeten Kommission vorgelegte Studie wird morgen diskutiert.",
-          "Die im Frühjahr gegründeten von der Kommission vorgelegte Studie wird morgen diskutiert."
+          "Die von dem im Sommer gewählte Rat beschlossene Reform tritt im Januar in Kraft.",
+          "Die von dem im Sommer gewählten Rat beschlossenen Reform tritt im Januar in Kraft.",
+          "Die von dem im Sommer gewählten Rat beschlossene Reform tritt im Januar in Kraft.",
+          "Die im Sommer gewählten von dem Rat beschlossene Reform tritt im Januar in Kraft."
         ],
         "correctIndex": 2
       }
@@ -2893,7 +2893,7 @@
         },
         "question": "",
         "options": [
-          "Nachdem die Unterlagen die Behörde geprüft hat, wird entschieden.",
+          "Nachdem die Unterlagen die Behörde geprüft haben, wird entschieden.",
           "Nachdem die Behörde die Unterlagen geprüft hat, wird entschieden.",
           "Nach die Behörde die Unterlagen prüft, wird entschieden.",
           "Während die Behörde die Unterlagen prüfen, wird entschieden."
@@ -3100,7 +3100,7 @@
           "en": "Read the conversation at a party. Choose the particle that gives each sentence the right tone.",
           "de": "Lesen Sie das Gespräch auf einer Feier. Welche Partikel gibt dem Satz den passenden Ton?"
         },
-        "text": "A: Gib mir {{1}} kurz dein Handy, bitte. Meins ist leer.\nB: Hier. Du willst {{2}} nicht schon gehen? Es ist erst neun!\nA: Ich muss morgen früh eine Präsentation halten. Ich weiß nicht, ob ich das schaffe.\nB: Ach, du schaffst das {{3}}!\nA: Hoffentlich. Wie konnte ich {{4}} so lange mit der Vorbereitung warten!\nB: Wer so spät anfängt, schläft eben weniger – das dürfte {{5}} klar sein.",
+        "text": "A: Gib mir {{1}} kurz dein Handy, bitte. Meins ist leer.\nB: Hier. Du willst doch nicht {{2}} schon gehen? Es ist erst neun!\nA: Ich muss morgen früh eine Präsentation halten. Ich weiß nicht, ob ich das schaffe.\nB: Ach, du schaffst das {{3}}!\nA: Hoffentlich. Wie konnte ich {{4}} so lange mit der Vorbereitung warten!\nB: Wer so spät anfängt, schläft eben weniger – das dürfte {{5}} klar sein.",
         "gaps": [
           {
             "mode": "select",
@@ -3160,7 +3160,7 @@
           "en": "Read the police report. The words in brackets show how sure the police are. Choose the word that fits each gap.",
           "de": "Lesen Sie den Polizeibericht. Die Angaben in Klammern zeigen, wie sicher die Polizei ist. Welches Wort passt in die Lücke?"
         },
-        "text": "Einbruch in Juweliergeschäft\nIn der Nacht zum Sonntag ist in ein Juweliergeschäft in der Altstadt eingebrochen worden. Die Täter {{1}} einen Nachschlüssel benutzt haben, denn das Schloss ist völlig unbeschädigt (ganz sicher). Sie {{2}} schon vor Mitternacht im Laden gewesen sein; ein Nachbar hörte gegen 23 Uhr Geräusche (sehr wahrscheinlich). Der Schaden beträgt {{3}} mehrere zehntausend Euro; genaue Zahlen gibt es noch nicht (wahrscheinlich). Fest steht: Die Alarmanlage war {{4}} ausgeschaltet, das zeigt das Protokoll eindeutig (ganz sicher).",
+        "text": "Einbruch in Juweliergeschäft\nIn der Nacht zum Sonntag ist in ein Juweliergeschäft in der Altstadt eingebrochen worden. Die Täter {{1}} einen Nachschlüssel benutzt haben, denn das Schloss ist völlig unbeschädigt (ganz sicher). Sie {{2}} schon vor Mitternacht im Laden gewesen sein; ein Nachbar hörte gegen 23 Uhr Geräusche (sehr wahrscheinlich). Der Schaden beträgt {{3}} mehrere zehntausend Euro; genaue Zahlen gibt es noch nicht (fast, aber nicht ganz sicher). Fest steht: Die Alarmanlage war {{4}} ausgeschaltet, das zeigt das Protokoll eindeutig (ganz sicher).",
         "gaps": [
           {
             "mode": "select",
@@ -3628,8 +3628,8 @@
         "options": [
           "ergebnisreich",
           "ergebnislos",
-          "ergebnisbar",
-          "ergebnishaft"
+          "ergebnisoffen",
+          "ergebnisorientiert"
         ],
         "correctIndex": 1
       }
@@ -4276,8 +4276,7 @@
         "correctAnswer": "Tagung",
         "acceptableVariants": [
           "Fachtagung",
-          "Konferenz",
-          "Kongress"
+          "Konferenz"
         ]
       }
     },
@@ -5431,7 +5430,11 @@
           "de": "Ergänzen Sie das Nomen für ein Grundrecht."
         },
         "textWithBlank": "Auch scharfe Kritik an der Regierung ist erlaubt; die ___ ist im Grundgesetz garantiert. (Recht, öffentlich zu sagen, was man denkt)",
-        "correctAnswer": "Meinungsfreiheit"
+        "correctAnswer": "Meinungsfreiheit",
+        "acceptableVariants": [
+          "Redefreiheit",
+          "Meinungsäußerungsfreiheit"
+        ]
       }
     },
     {
@@ -5913,10 +5916,10 @@
           "en": "You need a moment before answering the examiner's question. Fill in the verb.",
           "de": "Sie brauchen vor Ihrer Antwort einen Moment. Ergänzen Sie das Verb."
         },
-        "textWithBlank": "Das ist eine interessante Frage; lassen Sie mich kurz ___. (think it over)",
-        "correctAnswer": "überlegen",
+        "textWithBlank": "Einen Moment bitte, darüber muss ich kurz ___. (think it over)",
+        "correctAnswer": "nachdenken",
         "acceptableVariants": [
-          "nachdenken"
+          "überlegen"
         ]
       }
     },
