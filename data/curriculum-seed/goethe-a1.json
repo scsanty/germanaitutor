@@ -1,5 +1,5 @@
 {
-  "seedVersion": "12",
+  "seedVersion": "27",
   "formatVersion": 3,
   "track": "goethe",
   "level": "A1",
@@ -382,6 +382,533 @@
         "Teil 1: 'Ich heiße Carlos, bin 30 Jahre alt, komme aus Brasilien und wohne in München. Ich bin Ingenieur, spreche Portugiesisch und lerne Deutsch. Mein Hobby ist Fußball.' - Prüfer: 'Buchstabieren Sie Ihren Nachnamen, bitte!'",
         "Teil 2: Thema 'Freizeit' + Wort 'Samstag' -> 'Was machen Sie am Samstag?' - 'Ich gehe einkaufen.'",
         "Teil 3: Karte mit 'Bleistift' -> 'Haben Sie einen Bleistift für mich?' - 'Ja, bitte sehr!'"
+      ]
+    },
+    {
+      "id": "a1-goethe-sprachbausteine-grammar-practice",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Sprachbausteine Practice: Short Texts with Gaps",
+      "explanation": "In a Sprachbausteine task a few words are missing from a short connected text, such as an email, a message or a phone call.\nRead the whole text first, so that you know who is writing and what the text is about.\nThen ask what kind of word each gap needs: a verb form, an article or possessive (der, die, mein, meine), a preposition (am, um, im) or a plural noun.\nFor a verb, find the subject first: mein Name ist, wir haben, meine Kinder sehen.\nFor an article or a possessive, check the gender of the noun: der Bruder – mein Bruder, die Küche – meine Küche.\nIn a select gap you choose one of three words; with a word bank each word fits only one gap, and two words are left over.\nAt the end, read the finished text again and check every sentence.",
+      "examples": [
+        "Mein Name ist Silva.",
+        "Meine Kinder sehen gern Filme.",
+        "Am Montag beginnt der Kurs um 9 Uhr."
+      ],
+      "titleDe": "Sprachbausteine: Kurze Texte mit Lücken",
+      "explanationDe": "Bei den Sprachbausteinen fehlen einige Wörter in einem kurzen Text, zum Beispiel in einer E-Mail, einer Nachricht oder einem Telefongespräch.\nLesen Sie zuerst den ganzen Text. Wer schreibt? Worum geht es?\nFragen Sie dann bei jeder Lücke: Was fehlt? Ein Verb, ein Artikel oder ein Possessivartikel (der, die, mein, meine), eine Präposition (am, um, im) oder ein Nomen im Plural?\nBei einem Verb suchen Sie zuerst das Subjekt: mein Name ist, wir haben, meine Kinder sehen.\nBei einem Artikel oder Possessivartikel prüfen Sie das Genus: der Bruder – mein Bruder, die Küche – meine Küche.\nBei einer Auswahl-Lücke wählen Sie eines von drei Wörtern. Im Wortkasten passt jedes Wort nur in eine Lücke, und zwei Wörter bleiben übrig.\nLesen Sie am Ende den ganzen Text noch einmal.",
+      "examplesDe": [
+        "Mein Name ist Silva.",
+        "Meine Kinder sehen gern Filme.",
+        "Am Montag beginnt der Kurs um 9 Uhr."
+      ]
+    },
+    {
+      "id": "a1-goethe-pronouns-du-sie-sein-haben",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Du or Sie? Personal Pronouns with sein and haben",
+      "explanation": "German has these subject pronouns: ich, du, er, sie, es, wir, ihr, sie (they) and Sie (formal you).\nUse du for one friend, a family member or a child, and ihr for two or more of these people.\nUse Sie for adults you do not know well, at work, in offices and in the exam; Sie always has a capital S and takes the same verb form as wir: Wohnen Sie hier?\nEr, sie and es replace people and also things, following the noun's gender: der Mann – er, die Lampe – sie, das Kind – es.\nThe verbs sein and haben are irregular, and you need them in almost every conversation.\nsein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.\nhaben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+      "examples": [
+        "Bist du Studentin? – Nein, ich bin Lehrerin.",
+        "Haben Sie heute Zeit, Herr Novak?",
+        "Ihr seid sehr nett.",
+        "Mein Bruder hat ein Auto."
+      ],
+      "titleDe": "Du oder Sie? Personalpronomen mit sein und haben",
+      "explanationDe": "Die Personalpronomen sind: ich, du, er, sie, es, wir, ihr, sie (Plural) und Sie (höflich).\nDu sagen Sie zu einem Freund, zur Familie und zu Kindern. Ihr ist der Plural von du.\nSie sagen Sie zu Erwachsenen, die Sie nicht gut kennen, bei der Arbeit, im Amt und in der Prüfung. Sie schreibt man immer groß. Das Verb ist wie bei wir: Wohnen Sie hier?\nEr, sie und es stehen für Personen und auch für Sachen. Das Genus entscheidet: der Mann – er, die Lampe – sie, das Kind – es.\nDie Verben sein und haben sind unregelmäßig. Sie brauchen sie fast in jedem Gespräch.\nsein: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind.\nhaben: ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.",
+      "examplesDe": [
+        "Bist du Studentin? – Nein, ich bin Lehrerin.",
+        "Haben Sie heute Zeit, Herr Novak?",
+        "Ihr seid sehr nett.",
+        "Mein Bruder hat ein Auto."
+      ]
+    },
+    {
+      "id": "a1-goethe-stem-changing-verbs",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Present Tense Verbs with a Vowel Change",
+      "explanation": "Most verbs keep their stem in the present tense, but some very common verbs change their stem vowel.\nThe change happens in only two forms: du and er/sie/es.\nThere are three groups: e → i (sprechen – du sprichst, er spricht; also essen, geben, helfen, nehmen), e → ie (lesen – er liest; also sehen) and a → ä (fahren – er fährt; also schlafen).\nAll other forms keep the stem of the infinitive: ich spreche, wir lesen, ihr fahrt, Sie schlafen.\nThe endings are the regular ones, but note du isst and du liest (only -t, because the stem already ends in s), and nehmen – du nimmst, er nimmt.\nWord lists often show these verbs with the er form, for example fahren (er fährt), so learn them that way.",
+      "examples": [
+        "Er spricht sehr gut Englisch.",
+        "Liest du gern Krimis?",
+        "Meine Tochter fährt mit dem Bus zur Schule.",
+        "Ich fahre mit dem Auto."
+      ],
+      "titleDe": "Verben mit Vokalwechsel im Präsens",
+      "explanationDe": "Die meisten Verben behalten im Präsens ihren Stamm. Einige wichtige Verben ändern aber den Vokal.\nDas passiert nur bei zwei Formen: du und er/sie/es.\nEs gibt drei Gruppen: e → i (sprechen – du sprichst, er spricht; auch essen, geben, helfen, nehmen), e → ie (lesen – er liest; auch sehen) und a → ä (fahren – er fährt; auch schlafen).\nAlle anderen Formen haben den Stamm vom Infinitiv: ich spreche, wir lesen, ihr fahrt, Sie schlafen.\nDie Endungen sind normal. Achtung: du isst und du liest (nur -t, denn der Stamm endet schon auf s) und nehmen – du nimmst, er nimmt.\nIn Wortlisten steht oft die er-Form dabei, zum Beispiel fahren (er fährt). Lernen Sie die Verben so.",
+      "examplesDe": [
+        "Er spricht sehr gut Englisch.",
+        "Liest du gern Krimis?",
+        "Meine Tochter fährt mit dem Bus zur Schule.",
+        "Ich fahre mit dem Auto."
+      ]
+    },
+    {
+      "id": "a1-goethe-word-order-and-w-questions",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Verb in Second Place, und/aber/oder and W-Questions",
+      "explanation": "In a German statement the conjugated verb is always in position 2.\nPosition 1 can be the subject or another part, such as a time or a place; then the subject comes straight after the verb: Ich arbeite heute. – Heute arbeite ich.\nThe words und (and), aber (but) and oder (or) link two sentences; they stand before position 1 and do not change the word order: Ich bin müde, aber ich arbeite noch.\nPut a comma before aber; before und and oder the comma is optional.\nIn a W-question the question word is in position 1, the verb in position 2 and then the subject: Wo wohnen Sie?\nImportant question words are wer (who), was (what), wo (where), woher (where from), wohin (where to), wann (when), wie (how) and wie viele (how many).\nIn a yes/no question the verb comes first: Wohnen Sie in Köln?",
+      "examples": [
+        "Am Sonntag schlafe ich lange.",
+        "Ich koche, und mein Mann kauft ein.",
+        "Woher kommt Ihre Lehrerin?",
+        "Wohin fahrt ihr im Sommer?"
+      ],
+      "titleDe": "Verb auf Position 2, und/aber/oder und W-Fragen",
+      "explanationDe": "Im Aussagesatz steht das konjugierte Verb immer auf Position 2.\nAuf Position 1 steht das Subjekt oder etwas anderes, zum Beispiel eine Zeit oder ein Ort. Dann kommt das Subjekt direkt nach dem Verb: Ich arbeite heute. – Heute arbeite ich.\nUnd, aber und oder verbinden zwei Sätze. Sie stehen vor Position 1 und ändern die Wortstellung nicht: Ich bin müde, aber ich arbeite noch.\nVor aber steht ein Komma. Vor und und oder kann ein Komma stehen.\nIn der W-Frage steht das Fragewort auf Position 1, das Verb auf Position 2, dann das Subjekt: Wo wohnen Sie?\nWichtige Fragewörter sind: wer, was, wo, woher, wohin, wann, wie und wie viele.\nIn der Ja/Nein-Frage steht das Verb am Anfang: Wohnen Sie in Köln?",
+      "examplesDe": [
+        "Am Sonntag schlafe ich lange.",
+        "Ich koche, und mein Mann kauft ein.",
+        "Woher kommt Ihre Lehrerin?",
+        "Wohin fahrt ihr im Sommer?"
+      ]
+    },
+    {
+      "id": "a1-goethe-articles-gender-plurals",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Articles, Noun Gender and Plurals",
+      "explanation": "Every German noun has a gender: masculine (der), feminine (die) or neuter (das); the indefinite articles are ein, eine and ein.\nUse the definite article for a known or specific thing (der Bus nach Hamburg) and the indefinite article for something new or one of many (Hier ist ein Café).\nThe gender is often not logical (der Löffel, die Gabel, das Messer), so always learn a noun with its article.\nSome endings help: nouns ending in -ung, -heit and -keit are feminine, and nouns ending in -chen are neuter.\nIn the plural the article is always die, and ein has no plural: ein Buch – Bücher.\nPlural endings vary: -e, sometimes with an umlaut (der Tisch – die Tische, der Arzt – die Ärzte), -(e)n (die Tasche – die Taschen), -er, often with an umlaut (das Kind – die Kinder), -s (das Auto – die Autos) or no ending (der Lehrer – die Lehrer, der Vater – die Väter).\nA dictionary shows the article and the plural together, for example der Tisch, -e; learn every noun this way.",
+      "examples": [
+        "Das ist eine Gabel. Die Gabel ist neu.",
+        "Hier ist ein Café.",
+        "Wir haben zwei Autos.",
+        "Die Kinder spielen im Park."
+      ],
+      "titleDe": "Artikel, Genus und Plural der Nomen",
+      "explanationDe": "Jedes Nomen hat ein Genus: maskulin (der), feminin (die) oder neutral (das). Die unbestimmten Artikel sind ein, eine und ein.\nDer bestimmte Artikel steht bei bekannten Dingen (der Bus nach Hamburg), der unbestimmte Artikel bei neuen Dingen (Hier ist ein Café).\nDas Genus ist oft nicht logisch (der Löffel, die Gabel, das Messer). Lernen Sie jedes Nomen mit Artikel.\nEinige Endungen helfen: Nomen auf -ung, -heit und -keit sind feminin, Nomen auf -chen sind neutral.\nIm Plural ist der Artikel immer die. Ein hat keinen Plural: ein Buch – Bücher.\nEs gibt viele Pluralendungen: -e, manchmal mit Umlaut (der Tisch – die Tische, der Arzt – die Ärzte), -(e)n (die Tasche – die Taschen), -er, oft mit Umlaut (das Kind – die Kinder), -s (das Auto – die Autos) oder keine Endung (der Lehrer – die Lehrer, der Vater – die Väter).\nIm Wörterbuch stehen Artikel und Plural zusammen, zum Beispiel der Tisch, -e. Lernen Sie die Nomen so.",
+      "examplesDe": [
+        "Das ist eine Gabel. Die Gabel ist neu.",
+        "Hier ist ein Café.",
+        "Wir haben zwei Autos.",
+        "Die Kinder spielen im Park."
+      ]
+    },
+    {
+      "id": "a1-goethe-negation-nicht-kein",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Saying No: nicht and kein",
+      "explanation": "Use kein for a noun with ein or with no article: Ich habe ein Auto. – Ich habe kein Auto. Ich trinke Kaffee. – Ich trinke keinen Kaffee.\nkein has the same endings as ein: kein (der and das words), keine (die words and the plural), and keinen for masculine nouns in the accusative.\nUse nicht for everything else: verbs, adjectives, places and times, and nouns with der, die, das or mein: Ich arbeite nicht. Das Essen ist nicht warm. Das ist nicht mein Handy.\nnicht often stands at the end of the sentence, after time words such as heute or morgen: Ich komme heute nicht.\nBefore an adjective, a place or a time it stands directly in front of that word: Der Kurs ist nicht am Montag.\nWith a separable verb, nicht comes before the prefix at the end: Er kommt heute nicht mit.",
+      "examples": [
+        "Ich habe heute keine Zeit.",
+        "Wir haben keinen Fernseher.",
+        "Das Hotel ist nicht teuer.",
+        "Herr Braun ist heute nicht im Büro."
+      ],
+      "titleDe": "Verneinung mit nicht und kein",
+      "explanationDe": "Kein steht bei einem Nomen mit ein oder ohne Artikel: Ich habe ein Auto. – Ich habe kein Auto. Ich trinke Kaffee. – Ich trinke keinen Kaffee.\nKein hat die Endungen von ein: kein (der- und das-Wörter), keine (die-Wörter und Plural) und keinen bei maskulinen Nomen im Akkusativ.\nNicht steht bei allem anderen: bei Verben, Adjektiven, Orten und Zeiten und bei Nomen mit der, die, das oder mein: Ich arbeite nicht. Das Essen ist nicht warm. Das ist nicht mein Handy.\nNicht steht oft am Satzende, nach Zeitwörtern wie heute oder morgen: Ich komme heute nicht.\nVor einem Adjektiv, einem Ort oder einer Zeit steht nicht direkt vor dem Wort: Der Kurs ist nicht am Montag.\nBei trennbaren Verben steht nicht vor dem Präfix am Ende: Er kommt heute nicht mit.",
+      "examplesDe": [
+        "Ich habe heute keine Zeit.",
+        "Wir haben keinen Fernseher.",
+        "Das Hotel ist nicht teuer.",
+        "Herr Braun ist heute nicht im Büro."
+      ]
+    },
+    {
+      "id": "a1-goethe-accusative-es-gibt-possessives",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Accusative, es gibt and Possessives (dein, deinen)",
+      "explanation": "The accusative is the case of the direct object, the person or thing that the action is done to: Ich kaufe einen Tisch.\nOnly masculine words change: der → den, ein → einen, kein → keinen; die, das and the plural stay the same (Ich kaufe die Lampe, ein Sofa, zwei Stühle).\nMany common verbs take the accusative, above all haben: Ich habe einen Bruder.\nes gibt (there is, there are) also takes the accusative: Hier gibt es einen Park. In a question the verb comes first: Gibt es hier ein Café?\nThe personal pronouns in the accusative are mich, dich, ihn, sie, es, uns, euch, sie and Sie: Ich sehe ihn. Besuchst du mich?\nPossessive articles take the endings of ein: mein/dein/Ihr Vater, meine/deine/Ihre Mutter, mein/dein/Ihr Kind, and in the accusative the masculine form adds -en: Ich besuche deinen Bruder.\nUse dein for someone you call du and Ihr for someone you call Sie.",
+      "examples": [
+        "Ich habe einen Termin beim Arzt.",
+        "Gibt es hier einen Parkplatz?",
+        "Wo ist Anna? Ich sehe sie nicht.",
+        "Wie heißt dein Lehrer?"
+      ],
+      "titleDe": "Akkusativ, es gibt und Possessivartikel (dein, deinen)",
+      "explanationDe": "Der Akkusativ ist der Kasus vom direkten Objekt: Ich kaufe einen Tisch.\nNur maskuline Wörter ändern sich: der → den, ein → einen, kein → keinen. Die, das und der Plural bleiben gleich (Ich kaufe die Lampe, ein Sofa, zwei Stühle).\nViele Verben haben den Akkusativ, vor allem haben: Ich habe einen Bruder.\nAuch nach es gibt steht der Akkusativ: Hier gibt es einen Park. In der Frage steht das Verb vorne: Gibt es hier ein Café?\nDie Personalpronomen im Akkusativ sind: mich, dich, ihn, sie, es, uns, euch, sie und Sie: Ich sehe ihn. Besuchst du mich?\nPossessivartikel haben die Endungen von ein: mein/dein/Ihr Vater, meine/deine/Ihre Mutter, mein/dein/Ihr Kind. Im Akkusativ maskulin kommt -en dazu: Ich besuche deinen Bruder.\nDein sagen Sie zu Personen, die Sie duzen, Ihr zu Personen, die Sie siezen.",
+      "examplesDe": [
+        "Ich habe einen Termin beim Arzt.",
+        "Gibt es hier einen Parkplatz?",
+        "Wo ist Anna? Ich sehe sie nicht.",
+        "Wie heißt dein Lehrer?"
+      ]
+    },
+    {
+      "id": "a1-goethe-modal-verbs",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Modal Verbs: können, müssen, wollen, dürfen, möchte",
+      "explanation": "Modal verbs add a meaning to another verb: können (can, be able to), müssen (must, have to), wollen (want to), dürfen (may, be allowed to) and möchte (would like to).\nThe modal verb is conjugated in position 2, and the second verb goes to the end in the infinitive: Ich kann heute nicht kommen.\nThe ich form and the er/sie/es form are the same, and apart from möchte they have no ending: ich kann, er kann; ich muss, sie muss; ich will, er will; ich darf, es darf; ich möchte, er möchte.\nMost modal verbs change their vowel in the singular: können – du kannst, müssen – du musst, wollen – du willst, dürfen – du darfst; the plural keeps the vowel of the infinitive (wir können, ihr müsst).\nmöchte is a polite form (ich möchte, du möchtest, wir möchten); use it to order or to ask for something.\nSigns often use dürfen with man: Hier darf man nicht parken.",
+      "examples": [
+        "Kannst du mir helfen?",
+        "Wir müssen heute lange arbeiten.",
+        "Meine Tochter will Ärztin werden.",
+        "Ich möchte einen Kaffee, bitte."
+      ],
+      "titleDe": "Modalverben: können, müssen, wollen, dürfen, möchte",
+      "explanationDe": "Modalverben geben einem anderen Verb eine Bedeutung: können, müssen, wollen, dürfen und möchte.\nDas Modalverb steht konjugiert auf Position 2. Das zweite Verb steht im Infinitiv am Ende: Ich kann heute nicht kommen.\nDie ich-Form und die er/sie/es-Form sind gleich. Außer möchte haben sie keine Endung: ich kann, er kann; ich muss, sie muss; ich will, er will; ich darf, es darf; ich möchte, er möchte.\nDie meisten Modalverben ändern im Singular den Vokal: können – du kannst, müssen – du musst, wollen – du willst, dürfen – du darfst. Im Plural bleibt der Vokal vom Infinitiv (wir können, ihr müsst).\nMöchte ist höflich (ich möchte, du möchtest, wir möchten). Man bestellt damit oder bittet um etwas.\nAuf Schildern steht oft dürfen mit man: Hier darf man nicht parken.",
+      "examplesDe": [
+        "Kannst du mir helfen?",
+        "Wir müssen heute lange arbeiten.",
+        "Meine Tochter will Ärztin werden.",
+        "Ich möchte einen Kaffee, bitte."
+      ]
+    },
+    {
+      "id": "a1-goethe-imperative-du-ihr-sie",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "The Imperative: du, ihr and Sie",
+      "explanation": "The imperative is used for instructions, requests and advice; bitte makes it polite.\nSie form: the verb comes first, then Sie: Kommen Sie bitte herein! Warten Sie hier!\ndu form: take the du form and drop du and the ending -st: du kommst → Komm! Verbs whose stem ends in -t or -d keep an -e: du wartest → Warte!\nVerbs with e → i or e → ie keep the change (du nimmst → Nimm!, du liest → Lies!), but verbs with a → ä lose the umlaut (du fährst → Fahr!).\nihr form: the ihr form without ihr: ihr kommt → Kommt! ihr lest → Lest!\nWith a separable verb the prefix goes to the end: Ruf mich an! Machen Sie bitte das Fenster zu!\nsein is irregular: Sei leise! Seid pünktlich! Seien Sie bitte pünktlich!",
+      "examples": [
+        "Komm bitte morgen um acht!",
+        "Lies den Text!",
+        "Kinder, seid bitte leise!",
+        "Rufen Sie mich bitte zurück!"
+      ],
+      "titleDe": "Der Imperativ: du, ihr und Sie",
+      "explanationDe": "Mit dem Imperativ gibt man Anweisungen, Bitten und Tipps. Mit bitte ist er höflich.\nSie-Form: Das Verb steht am Anfang, dann Sie: Kommen Sie bitte herein! Warten Sie hier!\ndu-Form: Nehmen Sie die du-Form ohne du und ohne -st: du kommst → Komm! Endet der Stamm auf -t oder -d, bleibt ein -e: du wartest → Warte!\nVerben mit e → i oder e → ie behalten den Wechsel (du nimmst → Nimm!, du liest → Lies!). Verben mit a → ä haben keinen Umlaut (du fährst → Fahr!).\nihr-Form: die ihr-Form ohne ihr: ihr kommt → Kommt! ihr lest → Lest!\nBei trennbaren Verben steht das Präfix am Ende: Ruf mich an! Machen Sie bitte das Fenster zu!\nsein ist unregelmäßig: Sei leise! Seid pünktlich! Seien Sie bitte pünktlich!",
+      "examplesDe": [
+        "Komm bitte morgen um acht!",
+        "Lies den Text!",
+        "Kinder, seid bitte leise!",
+        "Rufen Sie mich bitte zurück!"
+      ]
+    },
+    {
+      "id": "a1-goethe-numbers-prices-times-dates",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Numbers, Prices, Clock Times and Dates",
+      "explanation": "The numbers 13 to 19 add -zehn (dreizehn, but sechzehn, siebzehn), and the tens end in -zig (zwanzig, vierzig), except dreißig.\nFrom 21 on, the ones come first, joined with und: 21 = einundzwanzig, 48 = achtundvierzig; 100 = hundert, 1000 = tausend.\nPrices: 3,50 € is said drei Euro fünfzig; ask Was kostet das? or Wie viel kostet das?\nOfficial times use 24 hours (14:30 = vierzehn Uhr dreißig); in everyday speech people say Viertel nach drei (3:15), Viertel vor vier (3:45), zehn nach drei (3:10) and halb drei (2:30).\nNote that halb points to the next hour: halb acht is 7:30.\nDates use ordinal numbers: der erste (1.), der zweite, der dritte, der siebte, der achte, then -te up to 19 (der vierte, der zwölfte) and -ste from 20 (der zwanzigste, der einunddreißigste).\nAfter am or zum the ordinal ends in -en: Heute ist der 3. Mai, but Ich habe am 3. Mai (am dritten Mai) Geburtstag.",
+      "examples": [
+        "Was kostet der Kaffee? – Zwei Euro zwanzig.",
+        "Der Bus fährt um 13:15 Uhr (dreizehn Uhr fünfzehn).",
+        "Wir treffen uns um Viertel vor neun.",
+        "Mein Geburtstag ist am 12. Oktober (am zwölften Oktober)."
+      ],
+      "titleDe": "Zahlen, Preise, Uhrzeiten und Daten",
+      "explanationDe": "Die Zahlen 13 bis 19 enden auf -zehn (dreizehn, aber sechzehn, siebzehn). Die Zehner enden auf -zig (zwanzig, vierzig), aber: dreißig.\nAb 21 kommt die Einerzahl zuerst, dann und: 21 = einundzwanzig, 48 = achtundvierzig. 100 = hundert, 1000 = tausend.\nPreise: 3,50 € sagt man drei Euro fünfzig. Man fragt: Was kostet das? oder Wie viel kostet das?\nOffiziell hat der Tag 24 Stunden (14:30 = vierzehn Uhr dreißig). Im Alltag sagt man Viertel nach drei (3:15), Viertel vor vier (3:45), zehn nach drei (3:10) und halb drei (2:30).\nAchtung: halb zeigt auf die nächste Stunde. Halb acht ist 7:30.\nFür Daten braucht man Ordinalzahlen: der erste (1.), der zweite, der dritte, der siebte, der achte, dann -te bis 19 (der vierte, der zwölfte) und -ste ab 20 (der zwanzigste, der einunddreißigste).\nNach am oder zum endet die Ordinalzahl auf -en: Heute ist der 3. Mai, aber: Ich habe am 3. Mai (am dritten Mai) Geburtstag.",
+      "examplesDe": [
+        "Was kostet der Kaffee? – Zwei Euro zwanzig.",
+        "Der Bus fährt um 13:15 Uhr (dreizehn Uhr fünfzehn).",
+        "Wir treffen uns um Viertel vor neun.",
+        "Mein Geburtstag ist am 12. Oktober (am zwölften Oktober)."
+      ]
+    },
+    {
+      "id": "a1-goethe-prepositions-time-place",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Time and Place: im, von … bis, aus, nach, bei, zu Hause",
+      "explanation": "Time: um is for clock times, am for days and parts of the day (am Montag, am Abend, but in der Nacht), and im for months and seasons (im Mai, im Winter).\nvon … bis gives a period from a start to an end: Der Kurs ist von 9 bis 12 Uhr. Das Geschäft ist von Montag bis Freitag offen.\nPlace: aus says where someone comes from (Ich komme aus Spanien), and in says where someone lives or is (Ich wohne in Köln).\nnach is for travelling to towns and to countries without an article (Ich fahre nach Wien), and for going home: nach Hause.\nzu Hause means at home: you go nach Hause, but you are zu Hause.\nbei means at someone's home or at a company or a doctor's: bei meiner Tante, bei Siemens, beim Arzt.",
+      "examples": [
+        "Im Sommer fahren wir nach Italien.",
+        "Die Bibliothek ist von 10 bis 18 Uhr geöffnet.",
+        "Am Abend bin ich zu Hause.",
+        "Meine Kollegin kommt aus Polen."
+      ],
+      "titleDe": "Zeit und Ort: im, von … bis, aus, nach, bei, zu Hause",
+      "explanationDe": "Zeit: um steht bei Uhrzeiten, am bei Tagen und Tageszeiten (am Montag, am Abend, aber in der Nacht) und im bei Monaten und Jahreszeiten (im Mai, im Winter).\nVon … bis nennt den Anfang und das Ende: Der Kurs ist von 9 bis 12 Uhr. Das Geschäft ist von Montag bis Freitag offen.\nOrt: aus sagt, woher jemand kommt (Ich komme aus Spanien). In sagt, wo jemand wohnt oder ist (Ich wohne in Köln).\nNach steht bei Städten und Ländern ohne Artikel (Ich fahre nach Wien) und bei nach Hause.\nZu Hause heißt: in der eigenen Wohnung. Man geht nach Hause, aber man ist zu Hause.\nBei steht bei Personen, Firmen und Ärzten: bei meiner Tante, bei Siemens, beim Arzt.",
+      "examplesDe": [
+        "Im Sommer fahren wir nach Italien.",
+        "Die Bibliothek ist von 10 bis 18 Uhr geöffnet.",
+        "Am Abend bin ich zu Hause.",
+        "Meine Kollegin kommt aus Polen."
+      ]
+    },
+    {
+      "id": "a1-goethe-friends-greetings-introductions",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Friends and Neighbours: Greeting and Introducing People",
+      "explanation": "Besides your family, you talk about the people around you: der Freund and die Freundin (friend, also boyfriend or girlfriend), die Freunde (friends), der Kollege and die Kollegin (colleague), and der Nachbar and die Nachbarin (neighbour).\nGreet people according to the time of day: Guten Morgen (until about 10 o'clock), Guten Tag (during the day) and Guten Abend (in the evening); with friends simply say Hallo.\nTo say goodbye, use Auf Wiedersehen (formal), Tschüss (informal) or Bis morgen; on the phone say Auf Wiederhören, and at bedtime Gute Nacht.\nIntroduce yourself with Ich heiße … or Mein Name ist … .\nIntroduce another person with Das ist …, often followed by who the person is: Das ist Frau Klein, meine Kollegin. Das ist mein Freund Paul.\nThe usual reply is Freut mich! or, more formal, Angenehm.",
+      "examples": [
+        "Guten Morgen, Frau Klein!",
+        "Das ist meine Nachbarin, Frau Öztürk.",
+        "Freut mich!",
+        "Tschüss, bis morgen!"
+      ],
+      "titleDe": "Freunde und Nachbarn: Begrüßen und Vorstellen",
+      "explanationDe": "Neben der Familie sprechen Sie über andere Menschen: der Freund und die Freundin (auch Partner oder Partnerin), die Freunde, der Kollege und die Kollegin, der Nachbar und die Nachbarin.\nZur Begrüßung sagt man je nach Tageszeit: Guten Morgen (bis ungefähr 10 Uhr), Guten Tag (am Tag) und Guten Abend (am Abend). Zu Freunden sagt man einfach Hallo.\nZum Abschied sagt man Auf Wiedersehen (höflich), Tschüss (informell) oder Bis morgen. Am Telefon sagt man Auf Wiederhören, vor dem Schlafen Gute Nacht.\nSich selbst stellt man so vor: Ich heiße … oder Mein Name ist … .\nEine andere Person stellt man mit Das ist … vor, oft mit einer Information: Das ist Frau Klein, meine Kollegin. Das ist mein Freund Paul.\nDie Antwort ist meistens Freut mich! oder, sehr höflich, Angenehm.",
+      "examplesDe": [
+        "Guten Morgen, Frau Klein!",
+        "Das ist meine Nachbarin, Frau Öztürk.",
+        "Freut mich!",
+        "Tschüss, bis morgen!"
+      ]
+    },
+    {
+      "id": "a1-goethe-daily-routine-making-plans",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "My Day and Arranging to Meet",
+      "explanation": "Many everyday activities are separable verbs: aufstehen (get up), einkaufen (go shopping), fernsehen (watch TV); others are simple verbs: frühstücken, arbeiten, kochen, schlafen, ins Bett gehen.\nThe parts of the day are der Morgen, der Vormittag, der Mittag, der Nachmittag, der Abend and die Nacht.\nWith the parts of the day use am (am Morgen, am Abend), but say in der Nacht; the days of the week also take am: am Montag, am Wochenende.\nTo arrange a meeting, ask whether the other person has time and suggest something: Hast du am Samstag Zeit? Wollen wir ins Kino gehen?\nThen agree on the time and the place: Wann treffen wir uns? – Um acht. Wo treffen wir uns? – Vor dem Kino.\nTo accept, say Ja, gern! or Das passt; to refuse politely, say Am Samstag kann ich leider nicht and suggest another time: Geht es am Sonntag?",
+      "examples": [
+        "Ich stehe um sechs Uhr auf und frühstücke.",
+        "Am Abend sehe ich fern.",
+        "Hast du morgen Nachmittag Zeit?",
+        "Am Freitag kann ich leider nicht. Geht es am Samstag?"
+      ],
+      "titleDe": "Mein Tag und Verabredungen",
+      "explanationDe": "Viele Tätigkeiten im Alltag sind trennbare Verben: aufstehen, einkaufen, fernsehen. Andere sind einfache Verben: frühstücken, arbeiten, kochen, schlafen, ins Bett gehen.\nDie Tageszeiten sind der Morgen, der Vormittag, der Mittag, der Nachmittag, der Abend und die Nacht.\nBei den Tageszeiten sagt man am (am Morgen, am Abend), aber in der Nacht. Auch bei den Wochentagen steht am: am Montag, am Wochenende.\nFür eine Verabredung fragen Sie, ob die Person Zeit hat, und machen einen Vorschlag: Hast du am Samstag Zeit? Wollen wir ins Kino gehen?\nDann sprechen Sie über Zeit und Ort: Wann treffen wir uns? – Um acht. Wo treffen wir uns? – Vor dem Kino.\nZusagen: Ja, gern! oder Das passt. Absagen: Am Samstag kann ich leider nicht. Dann machen Sie einen neuen Vorschlag: Geht es am Sonntag?",
+      "examplesDe": [
+        "Ich stehe um sechs Uhr auf und frühstücke.",
+        "Am Abend sehe ich fern.",
+        "Hast du morgen Nachmittag Zeit?",
+        "Am Freitag kann ich leider nicht. Geht es am Samstag?"
+      ]
+    },
+    {
+      "id": "a1-goethe-food-drinks-likes",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Food, Drinks and Meals: What I Like and Don't Like",
+      "explanation": "Common food words are das Brot, das Brötchen, der Käse, die Wurst, das Ei, das Fleisch, der Fisch, der Reis and die Nudeln; das Obst (der Apfel, die Banane) and das Gemüse (die Tomate, die Kartoffel) are group words.\nCommon drinks are das Wasser, der Saft, die Milch, der Kaffee, der Tee, das Bier and der Wein.\nThe three meals are das Frühstück, das Mittagessen and das Abendessen; the verbs are frühstücken, zu Mittag essen and zu Abend essen.\nTo say what you like, use gern after the verb (Ich esse gern Fisch) or the verb mögen (ich mag, du magst, er/sie mag): Ich mag Tee.\nFor something you like more, use lieber, and for what you like most, am liebsten: Ich trinke lieber Tee. Am liebsten esse ich Pizza.\nTo say what you do not like, use nicht gern or mögen with kein: Ich esse nicht gern Fleisch. Ich mag keinen Fisch.",
+      "examples": [
+        "Zum Frühstück esse ich ein Brötchen mit Käse.",
+        "Trinkst du gern Milch?",
+        "Ich mag keine Tomaten.",
+        "Am liebsten esse ich Nudeln."
+      ],
+      "titleDe": "Essen, Trinken und Mahlzeiten: Was ich mag und was nicht",
+      "explanationDe": "Wichtige Lebensmittel sind das Brot, das Brötchen, der Käse, die Wurst, das Ei, das Fleisch, der Fisch, der Reis und die Nudeln. Das Obst (der Apfel, die Banane) und das Gemüse (die Tomate, die Kartoffel) sind Gruppenwörter.\nWichtige Getränke sind das Wasser, der Saft, die Milch, der Kaffee, der Tee, das Bier und der Wein.\nDie drei Mahlzeiten sind das Frühstück, das Mittagessen und das Abendessen. Die Verben sind frühstücken, zu Mittag essen und zu Abend essen.\nWas Sie mögen, sagen Sie mit gern nach dem Verb (Ich esse gern Fisch) oder mit mögen (ich mag, du magst, er/sie mag): Ich mag Tee.\nFür mehr sagt man lieber, für am meisten am liebsten: Ich trinke lieber Tee. Am liebsten esse ich Pizza.\nWas Sie nicht mögen, sagen Sie mit nicht gern oder mit mögen und kein: Ich esse nicht gern Fleisch. Ich mag keinen Fisch.",
+      "examplesDe": [
+        "Zum Frühstück esse ich ein Brötchen mit Käse.",
+        "Trinkst du gern Milch?",
+        "Ich mag keine Tomaten.",
+        "Am liebsten esse ich Nudeln."
+      ]
+    },
+    {
+      "id": "a1-goethe-shopping-prices-buying",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Shopping and Prices: Buying Things in a Shop",
+      "explanation": "Typical places to shop are der Supermarkt, die Bäckerei (bread), die Apotheke (medicine), der Markt and das Kaufhaus (department store).\nQuantities come straight before the noun, without von: ein Kilo Äpfel, ein Liter Milch, eine Flasche Wasser, eine Packung Reis, 100 Gramm Käse, ein Stück Kuchen.\nFor prices you need teuer (expensive), billig (cheap), das Angebot (special offer), die Kasse (till) and bezahlen (bar or mit Karte).\nIn a shop the seller asks Was möchten Sie? or Kann ich Ihnen helfen?, and you answer Ich möchte … or, very politely, Ich hätte gern … .\nAsk Haben Sie …? when you look for something, and Was kostet das? for the price; the seller says Das macht 4,50 Euro.\nWhen the seller asks Noch etwas?, say Ja, … or Nein, danke, das ist alles.",
+      "examples": [
+        "Ich hätte gern zwei Brötchen, bitte.",
+        "Haben Sie auch Bananen?",
+        "Die Äpfel sind heute im Angebot.",
+        "Kann ich mit Karte bezahlen?"
+      ],
+      "titleDe": "Einkaufen und Preise: Im Geschäft kaufen",
+      "explanationDe": "Typische Geschäfte sind der Supermarkt, die Bäckerei (Brot), die Apotheke (Medikamente), der Markt und das Kaufhaus.\nMengen stehen direkt vor dem Nomen, ohne von: ein Kilo Äpfel, ein Liter Milch, eine Flasche Wasser, eine Packung Reis, 100 Gramm Käse, ein Stück Kuchen.\nFür Preise brauchen Sie teuer, billig, das Angebot, die Kasse und bezahlen (bar oder mit Karte).\nIm Geschäft fragt der Verkäufer: Was möchten Sie? oder Kann ich Ihnen helfen? Sie antworten: Ich möchte … oder sehr höflich: Ich hätte gern … .\nSie suchen etwas? Dann fragen Sie: Haben Sie …? Für den Preis fragen Sie: Was kostet das? Der Verkäufer sagt: Das macht 4,50 Euro.\nFragt der Verkäufer: Noch etwas?, dann sagen Sie: Ja, … oder: Nein, danke, das ist alles.",
+      "examplesDe": [
+        "Ich hätte gern zwei Brötchen, bitte.",
+        "Haben Sie auch Bananen?",
+        "Die Äpfel sind heute im Angebot.",
+        "Kann ich mit Karte bezahlen?"
+      ]
+    },
+    {
+      "id": "a1-goethe-home-rooms-furniture",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "My Home: Rooms and Furniture",
+      "explanation": "People live in eine Wohnung (a flat) or ein Haus (a house), and the monthly rent is die Miete.\nThe rooms are das Wohnzimmer, das Schlafzimmer, das Kinderzimmer, die Küche, das Bad and der Flur (hall); many flats also have einen Balkon.\nWhen Germans count rooms (eine Drei-Zimmer-Wohnung), the kitchen, the bathroom and the hall are not included.\nBasic furniture is der Tisch, der Stuhl, das Bett, der Schrank, das Sofa, das Regal and die Lampe; the group word is die Möbel (plural).\nTo describe a flat, use groß or klein, hell or dunkel, and ruhig or laut.\nAs with all nouns, learn each room and each piece of furniture with its article.",
+      "examples": [
+        "Unsere Wohnung hat zwei Zimmer und einen Balkon.",
+        "Das Schlafzimmer ist klein, aber ruhig.",
+        "In der Küche stehen ein Tisch und vier Stühle.",
+        "Die Miete ist nicht teuer."
+      ],
+      "titleDe": "Meine Wohnung: Zimmer und Möbel",
+      "explanationDe": "Man wohnt in einer Wohnung oder in einem Haus. Jeden Monat bezahlt man die Miete.\nDie Zimmer sind das Wohnzimmer, das Schlafzimmer, das Kinderzimmer, die Küche, das Bad und der Flur. Viele Wohnungen haben auch einen Balkon.\nBei der Zahl der Zimmer (eine Drei-Zimmer-Wohnung) zählen die Küche, das Bad und der Flur nicht mit.\nWichtige Möbel sind der Tisch, der Stuhl, das Bett, der Schrank, das Sofa, das Regal und die Lampe. Das Gruppenwort ist die Möbel (Plural).\nEine Wohnung beschreibt man mit groß oder klein, hell oder dunkel und ruhig oder laut.\nLernen Sie jedes Zimmer und jedes Möbelstück mit Artikel.",
+      "examplesDe": [
+        "Unsere Wohnung hat zwei Zimmer und einen Balkon.",
+        "Das Schlafzimmer ist klein, aber ruhig.",
+        "In der Küche stehen ein Tisch und vier Stühle.",
+        "Die Miete ist nicht teuer."
+      ]
+    },
+    {
+      "id": "a1-goethe-jobs-workplace",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Jobs and the Workplace",
+      "explanation": "To ask about someone's job, say Was sind Sie von Beruf? or Was machst du beruflich?; the answer has no article: Ich bin Lehrerin.\nMost jobs have a female form with -in, sometimes with an umlaut: der Lehrer – die Lehrerin, der Verkäufer – die Verkäuferin, der Arzt – die Ärztin, der Koch – die Köchin.\nOther common jobs are der Kellner, der Ingenieur, der Krankenpfleger and der Student, all with -in for women.\nFor the workplace say im Büro, im Krankenhaus, in der Schule, im Restaurant, im Geschäft or in der Fabrik; with a company name use bei: Ich arbeite bei Bosch.\nAt work you have einen Chef or eine Chefin, Kollegen and Kolleginnen; you work for eine Firma.\nYou can work Vollzeit (full-time) or Teilzeit (part-time); someone without a job is arbeitslos.",
+      "examples": [
+        "Was sind Sie von Beruf? – Ich bin Ingenieurin.",
+        "Mein Bruder ist Kellner und arbeitet im Hotel.",
+        "Ich arbeite Teilzeit in einer Firma.",
+        "Meine Chefin ist sehr nett."
+      ],
+      "titleDe": "Berufe und Arbeitsplatz",
+      "explanationDe": "Nach dem Beruf fragt man: Was sind Sie von Beruf? oder Was machst du beruflich? Die Antwort hat keinen Artikel: Ich bin Lehrerin.\nDie meisten Berufe haben eine weibliche Form mit -in, manchmal mit Umlaut: der Lehrer – die Lehrerin, der Verkäufer – die Verkäuferin, der Arzt – die Ärztin, der Koch – die Köchin.\nAndere wichtige Berufe sind der Kellner, der Ingenieur, der Krankenpfleger und der Student, für Frauen mit -in.\nFür den Arbeitsplatz sagt man im Büro, im Krankenhaus, in der Schule, im Restaurant, im Geschäft oder in der Fabrik. Bei einer Firma sagt man bei: Ich arbeite bei Bosch.\nBei der Arbeit hat man einen Chef oder eine Chefin, Kollegen und Kolleginnen. Man arbeitet für eine Firma.\nMan arbeitet Vollzeit oder Teilzeit. Ohne Arbeit ist man arbeitslos.",
+      "examplesDe": [
+        "Was sind Sie von Beruf? – Ich bin Ingenieurin.",
+        "Mein Bruder ist Kellner und arbeitet im Hotel.",
+        "Ich arbeite Teilzeit in einer Firma.",
+        "Meine Chefin ist sehr nett."
+      ]
+    },
+    {
+      "id": "a1-goethe-weather-seasons-clothes",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Weather, Seasons, Clothes and Colours",
+      "explanation": "Ask Wie ist das Wetter? and answer with es: Es ist sonnig, warm, heiß, kühl, kalt or windig; Es regnet; Es schneit; Die Sonne scheint; Es sind 20 Grad.\nThe seasons are der Frühling, der Sommer, der Herbst and der Winter, and they take im: im Sommer, im Winter.\nCommon clothes are die Hose, der Rock, das Kleid, das Hemd, die Bluse, der Pullover, die Jacke, der Mantel, die Mütze and die Schuhe (plural).\nUse tragen (er trägt) for what someone is wearing, and anziehen (to put on) for getting dressed: Zieh eine Jacke an!\nThe basic colours are rot, blau, grün, gelb, schwarz, weiß, grau and braun; ask Welche Farbe hat …?\nAs nouns, colours are written with a capital letter: Meine Lieblingsfarbe ist Blau.",
+      "examples": [
+        "Im Herbst ist es oft windig.",
+        "Heute sind es 30 Grad. Es ist heiß!",
+        "Anna trägt einen grauen Mantel.",
+        "Welche Farbe hat dein Auto? – Es ist rot."
+      ],
+      "titleDe": "Wetter, Jahreszeiten, Kleidung und Farben",
+      "explanationDe": "Man fragt: Wie ist das Wetter? Die Antwort hat es: Es ist sonnig, warm, heiß, kühl, kalt oder windig. Es regnet. Es schneit. Die Sonne scheint. Es sind 20 Grad.\nDie Jahreszeiten sind der Frühling, der Sommer, der Herbst und der Winter. Man sagt im: im Sommer, im Winter.\nWichtige Kleidungsstücke sind die Hose, der Rock, das Kleid, das Hemd, die Bluse, der Pullover, die Jacke, der Mantel, die Mütze und die Schuhe (Plural).\nTragen (er trägt) sagt man für Kleidung am Körper, anziehen für das Anziehen: Zieh eine Jacke an!\nDie Grundfarben sind rot, blau, grün, gelb, schwarz, weiß, grau und braun. Man fragt: Welche Farbe hat …?\nAls Nomen schreibt man Farben groß: Meine Lieblingsfarbe ist Blau.",
+      "examplesDe": [
+        "Im Herbst ist es oft windig.",
+        "Heute sind es 30 Grad. Es ist heiß!",
+        "Anna trägt einen grauen Mantel.",
+        "Welche Farbe hat dein Auto? – Es ist rot."
+      ]
+    },
+    {
+      "id": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "The Body and Saying How You Feel",
+      "explanation": "Important body parts are der Kopf, das Auge, das Ohr, die Nase, der Mund, der Zahn, der Hals, der Arm, die Hand, der Bauch, der Rücken, das Bein and der Fuß; some plurals are die Augen, die Zähne, die Hände and die Füße.\nTo say that something hurts, use wehtun: Mein Kopf tut weh; with a plural subject the verb is tun: Meine Füße tun weh.\nYou can also use the compound noun with Schmerzen: Ich habe Kopfschmerzen, Bauchschmerzen, Rückenschmerzen.\nTo ask how someone is, say Wie geht es dir? (du) or Wie geht es Ihnen? (Sie), or simply Wie geht's?\nPossible answers are Sehr gut, danke! – Gut. – Es geht. – Nicht so gut. – Schlecht.\nUseful adjectives are krank (ill), gesund (healthy), müde (tired) and fit.",
+      "examples": [
+        "Mein Rücken tut weh.",
+        "Ich habe Zahnschmerzen.",
+        "Wie geht es Ihnen? – Danke, sehr gut.",
+        "Ich bin müde und gehe ins Bett."
+      ],
+      "titleDe": "Der Körper und wie es mir geht",
+      "explanationDe": "Wichtige Körperteile sind der Kopf, das Auge, das Ohr, die Nase, der Mund, der Zahn, der Hals, der Arm, die Hand, der Bauch, der Rücken, das Bein und der Fuß. Einige Plurale: die Augen, die Zähne, die Hände, die Füße.\nWenn etwas wehtut, sagt man wehtun: Mein Kopf tut weh. Im Plural heißt das Verb tun: Meine Füße tun weh.\nMan kann auch Schmerzen sagen: Ich habe Kopfschmerzen, Bauchschmerzen, Rückenschmerzen.\nMan fragt: Wie geht es dir? (du) oder Wie geht es Ihnen? (Sie), kurz: Wie geht's?\nAntworten sind: Sehr gut, danke! – Gut. – Es geht. – Nicht so gut. – Schlecht.\nWichtige Adjektive sind krank, gesund, müde und fit.",
+      "examplesDe": [
+        "Mein Rücken tut weh.",
+        "Ich habe Zahnschmerzen.",
+        "Wie geht es Ihnen? – Danke, sehr gut.",
+        "Ich bin müde und gehe ins Bett."
+      ]
+    },
+    {
+      "id": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Places in Town and Getting Around",
+      "explanation": "Important places in town are der Bahnhof, die Haltestelle (stop), die Post, die Bank, die Apotheke, das Krankenhaus, das Rathaus (town hall), der Park, das Kino and das Museum.\nMeans of transport are der Bus, die U-Bahn, die S-Bahn, die Straßenbahn (tram), der Zug, das Taxi, das Auto, das Fahrrad and das Flugzeug.\nFor transport use mit: mit dem Bus, mit dem Zug, mit der U-Bahn; on foot is zu Fuß: Ich gehe zu Fuß.\nYou need eine Fahrkarte (ticket) for the bus or the train.\nTo ask the way, say Entschuldigung, wie komme ich zum Bahnhof? or Wo ist die Post?\nThe answer often uses geradeaus (straight on), links (left) and rechts (right): Gehen Sie geradeaus und dann rechts.",
+      "examples": [
+        "Die Haltestelle ist vor dem Rathaus.",
+        "Ich fahre mit der Straßenbahn zur Arbeit.",
+        "Wie komme ich zum Museum?",
+        "Gehen Sie hier links."
+      ],
+      "titleDe": "Orte in der Stadt und Verkehrsmittel",
+      "explanationDe": "Wichtige Orte in der Stadt sind der Bahnhof, die Haltestelle, die Post, die Bank, die Apotheke, das Krankenhaus, das Rathaus, der Park, das Kino und das Museum.\nVerkehrsmittel sind der Bus, die U-Bahn, die S-Bahn, die Straßenbahn, der Zug, das Taxi, das Auto, das Fahrrad und das Flugzeug.\nBei Verkehrsmitteln sagt man mit: mit dem Bus, mit dem Zug, mit der U-Bahn. Ohne Verkehrsmittel geht man zu Fuß.\nFür den Bus oder den Zug braucht man eine Fahrkarte.\nNach dem Weg fragt man: Entschuldigung, wie komme ich zum Bahnhof? oder: Wo ist die Post?\nIn der Antwort hört man oft geradeaus, links und rechts: Gehen Sie geradeaus und dann rechts.",
+      "examplesDe": [
+        "Die Haltestelle ist vor dem Rathaus.",
+        "Ich fahre mit der Straßenbahn zur Arbeit.",
+        "Wie komme ich zum Museum?",
+        "Gehen Sie hier links."
+      ]
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "When You Don't Understand: Asking Again",
+      "explanation": "When you do not understand something, say so politely: Wie bitte? or Entschuldigung, das verstehe ich nicht.\nAsk the other person to repeat: Können Sie das bitte wiederholen? or Noch einmal, bitte; to a friend: Kannst du das noch mal sagen?\nIf someone speaks too fast or too quietly, say Langsamer, bitte! or Können Sie bitte lauter sprechen?\nFor a word you do not know, ask Was bedeutet …?, and for the spelling, ask Wie schreibt man das?\nTo check an important detail, repeat it as a question: Am Dienstag? Um halb neun?\nThese phrases are also useful in the exam: if you do not understand your partner's question, you may ask again.",
+      "examples": [
+        "Wie bitte? Ich verstehe Sie nicht.",
+        "Können Sie das bitte wiederholen?",
+        "Langsamer, bitte!",
+        "Was bedeutet Flohmarkt?"
+      ],
+      "titleDe": "Nachfragen, wenn man nicht versteht",
+      "explanationDe": "Wenn Sie etwas nicht verstehen, sagen Sie es höflich: Wie bitte? oder: Entschuldigung, das verstehe ich nicht.\nBitten Sie um Wiederholung: Können Sie das bitte wiederholen? oder: Noch einmal, bitte. Zu Freunden: Kannst du das noch mal sagen?\nSpricht jemand zu schnell oder zu leise, sagen Sie: Langsamer, bitte! oder: Können Sie bitte lauter sprechen?\nFür ein neues Wort fragen Sie: Was bedeutet …? Für die Schreibweise: Wie schreibt man das?\nEine wichtige Information prüfen Sie mit einer Frage: Am Dienstag? Um halb neun?\nAuch in der Prüfung helfen diese Sätze: Verstehen Sie die Frage von Ihrem Partner nicht, dann fragen Sie nach.",
+      "examplesDe": [
+        "Wie bitte? Ich verstehe Sie nicht.",
+        "Können Sie das bitte wiederholen?",
+        "Langsamer, bitte!",
+        "Was bedeutet Flohmarkt?"
+      ]
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Goethe Sprechen Teil 1: Introducing Yourself, Spelling and Numbers",
+      "explanation": "In Goethe A1 Sprechen Teil 1 you introduce yourself to the group with seven keywords on a sheet: Name, Alter, Land, Wohnort, Sprachen, Beruf and Hobby; say one or two sentences for each.\nThen the examiner asks you to spell a word, usually your name, and to say a number, for example your telephone number or your house number.\nFor your personal details use simple, fixed sentences: Ich heiße …, Ich bin … Jahre alt, Ich komme aus …, Ich wohne in …, Ich spreche …, Ich bin … von Beruf, Mein Hobby ist … .\nTo spell, say each letter by its German name; some differ from English: J is jot, V is fau, W is we, Y is ypsilon, Z is tset and ß is eszett, and for Ä, Ö, Ü say a-Umlaut, o-Umlaut, u-Umlaut.\nTelephone numbers are said digit by digit or in pairs (null eins sieben sechs – zweiunddreißig), and house numbers as one number (siebenundvierzig).\nSpeak slowly and clearly; if you do not understand the examiner, ask: Können Sie das bitte wiederholen?",
+      "examples": [
+        "Ich heiße Lina Haddad. Ich komme aus dem Libanon.",
+        "Mein Familienname ist Haddad: Ha – A – De – De – A – De.",
+        "Meine Telefonnummer ist null eins fünf zwei, dreiundvierzig, achtzehn.",
+        "Mein Hobby ist Schwimmen."
+      ],
+      "titleDe": "Goethe Sprechen Teil 1: Sich vorstellen, buchstabieren und Zahlen",
+      "explanationDe": "In Goethe A1 Sprechen Teil 1 stellen Sie sich der Gruppe vor. Auf einem Blatt stehen sieben Wörter: Name, Alter, Land, Wohnort, Sprachen, Beruf und Hobby. Sagen Sie zu jedem Wort ein oder zwei Sätze.\nDann bittet der Prüfer Sie, ein Wort zu buchstabieren, meistens Ihren Namen, und eine Zahl zu nennen, zum Beispiel Ihre Telefonnummer oder Ihre Hausnummer.\nFür Ihre Angaben gibt es feste Sätze: Ich heiße …, Ich bin … Jahre alt, Ich komme aus …, Ich wohne in …, Ich spreche …, Ich bin … von Beruf, Mein Hobby ist … .\nBeim Buchstabieren sagen Sie jeden Buchstaben mit dem deutschen Namen. Achtung: J ist jot, V ist fau, W ist we, Y ist ypsilon, Z ist tset und ß ist eszett. Ä, Ö, Ü sind a-Umlaut, o-Umlaut, u-Umlaut.\nTelefonnummern sagt man Zahl für Zahl oder in Paaren (null eins sieben sechs – zweiunddreißig), Hausnummern als eine Zahl (siebenundvierzig).\nSprechen Sie langsam und deutlich. Verstehen Sie den Prüfer nicht, fragen Sie: Können Sie das bitte wiederholen?",
+      "examplesDe": [
+        "Ich heiße Lina Haddad. Ich komme aus dem Libanon.",
+        "Mein Familienname ist Haddad: Ha – A – De – De – A – De.",
+        "Meine Telefonnummer ist null eins fünf zwei, dreiundvierzig, achtzehn.",
+        "Mein Hobby ist Schwimmen."
+      ]
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Goethe Sprechen Teil 2 and 3: Word Cards and Picture Cards",
+      "explanation": "In Goethe A1 Sprechen Teil 2 the group gets a topic, for example Einkaufen or Freizeit, and each person draws word cards; there are two rounds.\nIn each round you ask your partner a question with the word on your card, your partner answers, and then you answer your partner's question.\nAsk a real, simple question that uses the word: card Wochenende – Was machst du am Wochenende? Card Fahrrad – Hast du ein Fahrrad?\nWhen you answer, give a full short sentence with the information asked for: Am Wochenende besuche ich meine Eltern.\nMany cards ask for practical information: for prices ask Was kostet …? or Wie viel kostet …?, for times Wann …? or Um wie viel Uhr …?, and for places Wo …? or Wo gibt es …?\nGive the information clearly: Das kostet drei Euro. – Um neun Uhr. – In der Goethestraße, neben der Post.\nIn Sprechen Teil 3 you draw picture cards with objects: make a request with the object on your card (Kannst du mir bitte dein Handy geben?), and your partner reacts.\nThen react to your partner's request: Ja, gern. Hier, bitte. – Ja, natürlich. – Tut mir leid, das habe ich nicht.",
+      "examples": [
+        "Thema Einkaufen, Karte Markt: Wann gehst du auf den Markt?",
+        "Am Samstag gehe ich auf den Markt.",
+        "Wie viel kostet ein Kaffee hier? – Zwei Euro.",
+        "Wo gibt es hier einen Supermarkt? – Gleich da vorne."
+      ],
+      "titleDe": "Goethe Sprechen Teil 2 und 3: Wortkarten und Bildkarten",
+      "explanationDe": "In Goethe A1 Sprechen Teil 2 bekommt die Gruppe ein Thema, zum Beispiel Einkaufen oder Freizeit. Jede Person zieht Wortkarten. Es gibt zwei Runden.\nIn jeder Runde stellen Sie Ihrem Partner eine Frage mit dem Wort auf Ihrer Karte. Ihr Partner antwortet. Dann antworten Sie auf die Frage von Ihrem Partner.\nStellen Sie eine einfache, echte Frage mit dem Wort: Karte Wochenende – Was machst du am Wochenende? Karte Fahrrad – Hast du ein Fahrrad?\nAntworten Sie mit einem kurzen, ganzen Satz mit der Information: Am Wochenende besuche ich meine Eltern.\nViele Karten fragen nach Informationen: nach dem Preis mit Was kostet …? oder Wie viel kostet …?, nach der Zeit mit Wann …? oder Um wie viel Uhr …?, nach dem Ort mit Wo …? oder Wo gibt es …?\nGeben Sie die Information deutlich: Das kostet drei Euro. – Um neun Uhr. – In der Goethestraße, neben der Post.\nIn Sprechen Teil 3 ziehen Sie Bildkarten mit Gegenständen. Sie formulieren eine Bitte mit dem Gegenstand auf Ihrer Karte (Kannst du mir bitte dein Handy geben?), und Ihr Partner reagiert.\nDann reagieren Sie auf die Bitte von Ihrem Partner: Ja, gern. Hier, bitte. – Ja, natürlich. – Tut mir leid, das habe ich nicht.",
+      "examplesDe": [
+        "Thema Einkaufen, Karte Markt: Wann gehst du auf den Markt?",
+        "Am Samstag gehe ich auf den Markt.",
+        "Wie viel kostet ein Kaffee hier? – Zwei Euro.",
+        "Wo gibt es hier einen Supermarkt? – Gleich da vorne."
       ]
     }
   ],
@@ -1639,6 +2166,3439 @@
         "modelAnswer": "Ich heiße Tomás. Ich bin 25 Jahre alt. Ich komme aus Portugal und wohne in München. Ich spreche Portugiesisch, Spanisch und ein bisschen Deutsch. Ich bin Student. Mein Hobby ist Musik. Was isst du zum Frühstück? Kannst du mir bitte ein Glas Wasser geben?",
         "minSeconds": 20
       }
+    },
+    {
+      "id": "a1-goethe-sprachbausteine-grammar-practice__ex0",
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the email. Choose the right word for each gap.",
+          "de": "Lesen Sie die E-Mail. Welches Wort passt in die Lücke?"
+        },
+        "text": "Liebe Anna,\nseit zwei Wochen {{1}} ich in Köln. Meine Wohnung ist klein, aber {{2}} Küche ist sehr schön. {{3}} Montag beginnt mein Deutschkurs. Der Kurs ist {{4}} 9 Uhr. Am Wochenende kommt {{5}} Bruder Kenji. Kommst du auch?\nViele Grüße\nYuki",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "wohnt",
+              "wohnst",
+              "wohne"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "der",
+              "die",
+              "das"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Um",
+              "Im",
+              "Am"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "um",
+              "am",
+              "im"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "meine",
+              "mein",
+              "meinen"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-sprachbausteine-grammar-practice__ex1",
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the message. Fill each gap with a word from the box. Two words are extra.",
+          "de": "Lesen Sie die Nachricht. Welches Wort aus dem Kasten passt? Zwei Wörter bleiben übrig."
+        },
+        "text": "Hallo Jonas,\nich {{1}} heute leider keine Zeit. Mein Auto ist kaputt, und ich muss in die Werkstatt. Morgen {{2}} ich aber zu Hause. Wir können am Nachmittag ins Kino gehen. Der Film fängt um 17 Uhr {{3}}. Ich bringe auch meine {{4}} mit, Lisa und Tom. Sie {{5}} beide gern Filme.\nBis morgen!\nMara",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 5
+          },
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 1
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 6
+          }
+        ],
+        "bank": [
+          "sieht",
+          "an",
+          "Kinder",
+          "bin",
+          "ab",
+          "habe",
+          "sehen"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-sprachbausteine-grammar-practice__ex2",
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the phone call to a language school. Choose the right word for each gap.",
+          "de": "Lesen Sie das Telefongespräch mit einer Sprachschule. Welches Wort passt in die Lücke?"
+        },
+        "text": "Sekretärin: Sprachschule Lingua, guten Tag!\nHerr Silva: Guten Tag, mein Name {{1}} Silva. Ich suche einen Deutschkurs für {{2}} Frau.\nSekretärin: Gern. Wir {{3}} zwei Kurse, am Vormittag und am Abend.\nHerr Silva: Meine Frau arbeitet am Vormittag. {{4}} der Abendkurs noch Platz?\nSekretärin: Ja. Der Kurs hat zwölf {{5}}, und zwei sind noch frei.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "bin",
+              "sind",
+              "ist"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "meine",
+              "meinen",
+              "mein"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "hat",
+              "haben",
+              "habt"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Ist",
+              "Habt",
+              "Hat"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Platz",
+              "Plätze",
+              "Plätzen"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-sprachbausteine-grammar-practice__ex3",
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt in die Lücke? 'Heute ___ meine Eltern zu Besuch.'",
+        "options": [
+          "kommt",
+          "komme",
+          "kommst",
+          "kommen"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-goethe-sprachbausteine-grammar-practice__ex4",
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Sohn ___ acht Jahre alt. (sein, er-Form)",
+        "correctAnswer": "ist"
+      }
+    },
+    {
+      "id": "a1-goethe-pronouns-du-sie-sein-haben__ex0",
+      "lessonId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie sprechen mit Ihrer neuen Vermieterin, Frau Kraus. Welche Frage passt?",
+        "options": [
+          "Wohnst du auch hier, Frau Kraus?",
+          "Wohnt ihr auch hier, Frau Kraus?",
+          "Wohnen Sie auch hier, Frau Kraus?",
+          "Wohne du auch hier, Frau Kraus?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-pronouns-du-sie-sein-haben__ex1",
+      "lessonId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Pronomen passt? 'Das ist Herr Kim. ___ kommt aus Korea.'",
+        "options": [
+          "Er",
+          "Sie",
+          "Es",
+          "Wir"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-pronouns-du-sie-sein-haben__ex2",
+      "lessonId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Lisa und Tom, kommt ___ heute mit ins Kino? (you, plural, informal)",
+        "correctAnswer": "ihr"
+      }
+    },
+    {
+      "id": "a1-goethe-pronouns-du-sie-sein-haben__ex3",
+      "lessonId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie sprechen mit einem Kind (8 Jahre). Was fragen Sie?",
+        "options": [
+          "Wie heißen Sie?",
+          "Wie heißt du?",
+          "Wie heißt ihr?",
+          "Wie heißen du?"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-pronouns-du-sie-sein-haben__ex4",
+      "lessonId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ heute sehr müde. (sein, wir-Form)",
+        "correctAnswer": "sind"
+      }
+    },
+    {
+      "id": "a1-goethe-pronouns-du-sie-sein-haben__ex5",
+      "lessonId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ du Kinder? (haben, du-Form)",
+        "correctAnswer": "Hast"
+      }
+    },
+    {
+      "id": "a1-goethe-pronouns-du-sie-sein-haben__ex6",
+      "lessonId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form ist richtig? 'Ihr ___ aus Italien, oder?'",
+        "options": [
+          "sind",
+          "seid",
+          "bist",
+          "ist"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-pronouns-du-sie-sein-haben__ex7",
+      "lessonId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Sara's introduction. Choose the right word for each gap.",
+          "de": "Lesen Sie, was Sara sagt. Welches Wort passt in die Lücke?"
+        },
+        "text": "Hallo, ich {{1}} Sara und komme aus Brasilien. Ich {{2}} 26 Jahre alt. Mein Mann heißt Pedro. {{3}} ist Koch. Wir {{4}} zwei Kinder. Und Sie, Frau Lang? {{5}} Sie auch Kinder?",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "bin",
+              "habe",
+              "ist"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "habe",
+              "bin",
+              "hat"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Sie",
+              "Es",
+              "Er"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "haben",
+              "sind",
+              "habt"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Hat",
+              "Haben",
+              "Habt"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-stem-changing-verbs__ex0",
+      "lessonId": "a1-goethe-stem-changing-verbs",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? 'Mein Vater ___ jeden Morgen die Zeitung.' (lesen)",
+        "options": [
+          "lest",
+          "lesen",
+          "liest",
+          "lese"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-stem-changing-verbs__ex1",
+      "lessonId": "a1-goethe-stem-changing-verbs",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? '___ du am Wochenende nach Hamburg?' (fahren)",
+        "options": [
+          "Fährt",
+          "Fahrt",
+          "Fährst",
+          "Fahren"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-stem-changing-verbs__ex2",
+      "lessonId": "a1-goethe-stem-changing-verbs",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Anna spricht drei Sprachen.",
+          "Anna sprecht drei Sprachen.",
+          "Anna sprichst drei Sprachen.",
+          "Anna sprechen drei Sprachen."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-stem-changing-verbs__ex3",
+      "lessonId": "a1-goethe-stem-changing-verbs",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form passt? 'Ich ___ heute einen Salat.' (essen)",
+        "options": [
+          "isst",
+          "esse",
+          "esst",
+          "essen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-stem-changing-verbs__ex4",
+      "lessonId": "a1-goethe-stem-changing-verbs",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Baby ___ sehr viel. (schlafen, es-Form)",
+        "correctAnswer": "schläft"
+      }
+    },
+    {
+      "id": "a1-goethe-stem-changing-verbs__ex5",
+      "lessonId": "a1-goethe-stem-changing-verbs",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Was ___ du zum Frühstück? (essen, du-Form)",
+        "correctAnswer": "isst"
+      }
+    },
+    {
+      "id": "a1-goethe-stem-changing-verbs__ex6",
+      "lessonId": "a1-goethe-stem-changing-verbs",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Kollege ___ immer einen Kaffee mit Milch. (nehmen, er-Form)",
+        "correctAnswer": "nimmt"
+      }
+    },
+    {
+      "id": "a1-goethe-stem-changing-verbs__ex7",
+      "lessonId": "a1-goethe-stem-changing-verbs",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read about Paul and Mia. Choose the right verb form for each gap.",
+          "de": "Lesen Sie den Text über Paul und Mia. Welche Verbform passt in die Lücke?"
+        },
+        "text": "Paul und seine Schwester Mia sind sehr verschieden. Paul {{1}} gern Fußball im Fernsehen, Mia {{2}} lieber Bücher. Am Wochenende {{3}} Paul mit dem Fahrrad zum Training. Mia {{4}} Spanisch und Englisch. Und du? {{5}} du auch eine Fremdsprache?",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "sieht",
+              "seht",
+              "sehen"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "lesen",
+              "liest",
+              "lest"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "fahrt",
+              "fahre",
+              "fährt"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "spricht",
+              "sprechen",
+              "sprichst"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Spricht",
+              "Sprichst",
+              "Sprecht"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-word-order-and-w-questions__ex0",
+      "lessonId": "a1-goethe-word-order-and-w-questions",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Am Samstag ich arbeite nicht.",
+          "Am Samstag arbeite ich nicht.",
+          "Am Samstag nicht arbeite ich.",
+          "Ich am Samstag arbeite nicht."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-word-order-and-w-questions__ex1",
+      "lessonId": "a1-goethe-word-order-and-w-questions",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Lisa arbeitet heute, und hat ihr Bruder frei.",
+          "Lisa arbeitet heute, und ihr Bruder frei hat.",
+          "Lisa arbeitet heute, und ihr Bruder hat frei.",
+          "Lisa arbeitet heute, und hat frei ihr Bruder."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-word-order-and-w-questions__ex2",
+      "lessonId": "a1-goethe-word-order-and-w-questions",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? 'Mein Bruder spielt Gitarre, ___ er singt nicht.'",
+        "options": [
+          "oder",
+          "dann",
+          "aber"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-word-order-and-w-questions__ex3",
+      "lessonId": "a1-goethe-word-order-and-w-questions",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Möchtest du Tee ___ Kaffee? (or)",
+        "correctAnswer": "oder"
+      }
+    },
+    {
+      "id": "a1-goethe-word-order-and-w-questions__ex4",
+      "lessonId": "a1-goethe-word-order-and-w-questions",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Antwort ist: 'Ich komme aus Polen.' Was ist die Frage?",
+        "options": [
+          "Wo kommst du?",
+          "Woher kommst du?",
+          "Wohin kommst du?",
+          "Wann kommst du?"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-word-order-and-w-questions__ex5",
+      "lessonId": "a1-goethe-word-order-and-w-questions",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Frage ist richtig?",
+        "options": [
+          "Wann beginnt der Kurs?",
+          "Wann der Kurs beginnt?",
+          "Der Kurs wann beginnt?",
+          "Wann der Kurs beginnt er?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-word-order-and-w-questions__ex6",
+      "lessonId": "a1-goethe-word-order-and-w-questions",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ Kinder haben Sie? – Zwei, einen Sohn und eine Tochter. (how many)",
+        "correctAnswer": "Wie viele"
+      }
+    },
+    {
+      "id": "a1-goethe-word-order-and-w-questions__ex7",
+      "lessonId": "a1-goethe-word-order-and-w-questions",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Ole's message. Choose the right words for each gap.",
+          "de": "Lesen Sie die Nachricht von Ole. Was passt in die Lücke?"
+        },
+        "text": "Hallo Ben,\nmorgen {{1}} nach Leipzig. Meine Tante hat Geburtstag, {{2}} ich bleibe nur einen Tag. Am Wochenende bin ich wieder hier. Wir können ins Kino gehen {{3}} zusammen kochen. {{4}} hast du Zeit, am Samstag oder am Sonntag? {{5}} wohnt Lena jetzt? Ich habe ihre Adresse nicht.\nViele Grüße\nOle",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "ich fahre",
+              "fahre ich",
+              "fahren ich"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "oder",
+              "aber",
+              "dann"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "oder",
+              "aber",
+              "denn"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Wo",
+              "Wie viele",
+              "Wann"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Wohin",
+              "Wo",
+              "Wann"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-articles-gender-plurals__ex0",
+      "lessonId": "a1-goethe-articles-gender-plurals",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Artikel passt? '___ Zeitung liegt auf dem Tisch.'",
+        "options": [
+          "Der",
+          "Die",
+          "Das"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-articles-gender-plurals__ex1",
+      "lessonId": "a1-goethe-articles-gender-plurals",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Artikel passt? 'Das ist ___ Handy. Es ist neu.'",
+        "options": [
+          "eine",
+          "ein",
+          "einen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-articles-gender-plurals__ex2",
+      "lessonId": "a1-goethe-articles-gender-plurals",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ Mädchen heißt Emma. (definite article)",
+        "correctAnswer": "Das"
+      }
+    },
+    {
+      "id": "a1-goethe-articles-gender-plurals__ex3",
+      "lessonId": "a1-goethe-articles-gender-plurals",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Hier ist ___ Apotheke. Sie ist bis 20 Uhr offen. (a, indefinite article)",
+        "correctAnswer": "eine"
+      }
+    },
+    {
+      "id": "a1-goethe-articles-gender-plurals__ex4",
+      "lessonId": "a1-goethe-articles-gender-plurals",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? 'In der Wohnung sind drei ___.'",
+        "options": [
+          "Zimmer",
+          "Zimmern",
+          "Zimmers"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-articles-gender-plurals__ex5",
+      "lessonId": "a1-goethe-articles-gender-plurals",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? 'Meine Tochter hat zwei ___.'",
+        "options": [
+          "Bruder",
+          "Brüder",
+          "Brüdern"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-articles-gender-plurals__ex6",
+      "lessonId": "a1-goethe-articles-gender-plurals",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich kaufe zwei ___ für die Küche. (Plural von: die Lampe)",
+        "correctAnswer": "Lampen"
+      }
+    },
+    {
+      "id": "a1-goethe-articles-gender-plurals__ex7",
+      "lessonId": "a1-goethe-articles-gender-plurals",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text about a new flat. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text über eine neue Wohnung. Welches Wort passt in die Lücke?"
+        },
+        "text": "Wir haben jetzt eine neue Wohnung. {{1}} Wohnung ist nicht groß, aber hell. Sie hat zwei {{2}} und eine Küche. In der Küche stehen {{3}} Tisch und vier {{4}}. {{5}} Bad ist klein, aber neu.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Der",
+              "Das",
+              "Die"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Raum",
+              "Räume",
+              "Räumen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "ein",
+              "eine",
+              "einen"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Stuhl",
+              "Stühle",
+              "Stühlen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Das",
+              "Die",
+              "Der"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-negation-nicht-kein__ex0",
+      "lessonId": "a1-goethe-negation-nicht-kein",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Hast du heute Zeit? – Nein, ich habe ___ Zeit.'",
+        "options": [
+          "nicht",
+          "kein",
+          "keine",
+          "keinen"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-negation-nicht-kein__ex1",
+      "lessonId": "a1-goethe-negation-nicht-kein",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich wohne kein in Berlin.",
+          "Ich nicht wohne in Berlin.",
+          "Ich wohne keine in Berlin.",
+          "Ich wohne nicht in Berlin."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-goethe-negation-nicht-kein__ex2",
+      "lessonId": "a1-goethe-negation-nicht-kein",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Ist das Ihr Auto? – Nein, das ist ___ mein Auto.'",
+        "options": [
+          "nicht",
+          "kein",
+          "keine"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-negation-nicht-kein__ex3",
+      "lessonId": "a1-goethe-negation-nicht-kein",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben ___ Kinder. (nicht or kein?)",
+        "correctAnswer": "keine"
+      }
+    },
+    {
+      "id": "a1-goethe-negation-nicht-kein__ex4",
+      "lessonId": "a1-goethe-negation-nicht-kein",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich esse ___ Fleisch. Ich bin Vegetarier. (nicht or kein?)",
+        "correctAnswer": "kein"
+      }
+    },
+    {
+      "id": "a1-goethe-negation-nicht-kein__ex5",
+      "lessonId": "a1-goethe-negation-nicht-kein",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Wetter ist heute ___ schön. (nicht or kein?)",
+        "correctAnswer": "nicht"
+      }
+    },
+    {
+      "id": "a1-goethe-negation-nicht-kein__ex6",
+      "lessonId": "a1-goethe-negation-nicht-kein",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo steht 'nicht'? Verneinen Sie: 'Ich rufe dich heute an.'",
+        "options": [
+          "Ich rufe nicht dich heute an.",
+          "Ich rufe dich heute nicht an.",
+          "Ich nicht rufe dich heute an.",
+          "Ich rufe dich heute an nicht."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-negation-nicht-kein__ex7",
+      "lessonId": "a1-goethe-negation-nicht-kein",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Nora's email. Choose nicht or the right form of kein for each gap.",
+          "de": "Lesen Sie die E-Mail von Nora. Was passt in die Lücke: nicht oder kein?"
+        },
+        "text": "Liebe Sofia,\ndanke für die Einladung! Leider komme ich am Samstag {{1}}. Ich arbeite bis 22 Uhr. Am Sonntag arbeite ich {{2}}. Hast du am Sonntag Zeit? Ich habe noch {{3}} Geschenk für dich. Du trinkst {{4}} Alkohol, und du isst {{5}} Schokolade. Das ist schwer!\nLiebe Grüße\nNora",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "kein",
+              "nicht",
+              "keine"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nicht",
+              "kein",
+              "keinen"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "keinen",
+              "keine",
+              "kein"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "keinen",
+              "nicht",
+              "kein"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nicht",
+              "keine",
+              "keinen"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-accusative-es-gibt-possessives__ex0",
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Artikel passt? 'Ich suche ___ Bahnhof.'",
+        "options": [
+          "der",
+          "den",
+          "dem",
+          "die"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-accusative-es-gibt-possessives__ex1",
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben ___ Hund. Er heißt Bello. (a, indefinite article)",
+        "correctAnswer": "einen"
+      }
+    },
+    {
+      "id": "a1-goethe-accusative-es-gibt-possessives__ex2",
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'In unserer Straße gibt es ___ Supermarkt.'",
+        "options": [
+          "ein",
+          "einen",
+          "eine",
+          "einem"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-accusative-es-gibt-possessives__ex3",
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Entschuldigung, ___ hier einen Supermarkt? (is there)",
+        "correctAnswer": "gibt es"
+      }
+    },
+    {
+      "id": "a1-goethe-accusative-es-gibt-possessives__ex4",
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Kennst du Herrn Weber? – Ja, ich kenne ___ gut.'",
+        "options": [
+          "ihm",
+          "er",
+          "sie",
+          "ihn"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-goethe-accusative-es-gibt-possessives__ex5",
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich rufe ___ morgen an, okay? (you, du-form)",
+        "correctAnswer": "dich"
+      }
+    },
+    {
+      "id": "a1-goethe-accusative-es-gibt-possessives__ex6",
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Hast du ___ Schlüssel? Ich finde ihn nicht. (your, du-form)",
+        "correctAnswer": "deinen"
+      }
+    },
+    {
+      "id": "a1-goethe-accusative-es-gibt-possessives__ex7",
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Lea's message. Choose the right word for each gap.",
+          "de": "Lesen Sie die Nachricht von Lea. Welches Wort passt in die Lücke?"
+        },
+        "text": "Hallo Max,\nmorgen ist meine Party. Kommt {{1}} Freundin auch? Ich kenne {{2}} noch nicht. Hast du {{3}} Grill? Unser Grill ist kaputt. Im Garten gibt es {{4}} Tisch, aber wir brauchen noch Stühle. Am Nachmittag hole ich {{5}} Bruder vom Bahnhof ab.\nBis morgen!\nLea",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "dein",
+              "deine",
+              "deinen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "sie",
+              "ihr",
+              "er"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "ein",
+              "einen",
+              "eine"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "einen",
+              "ein",
+              "einem"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "mein",
+              "meine",
+              "meinen"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-modal-verbs__ex0",
+      "lessonId": "a1-goethe-modal-verbs",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Schild im Park. Was passt? 'Hier ___ man nicht grillen.'",
+        "options": [
+          "muss",
+          "darf",
+          "will",
+          "möchte"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-modal-verbs__ex1",
+      "lessonId": "a1-goethe-modal-verbs",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ morgen um 6 Uhr aufstehen. Ich habe einen Termin. (have to, ich-Form)",
+        "correctAnswer": "muss"
+      }
+    },
+    {
+      "id": "a1-goethe-modal-verbs__ex2",
+      "lessonId": "a1-goethe-modal-verbs",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich kann gut schwimmen.",
+          "Ich kann schwimmen gut.",
+          "Ich schwimmen kann gut.",
+          "Ich kann gut schwimmt."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-modal-verbs__ex3",
+      "lessonId": "a1-goethe-modal-verbs",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ du Gitarre spielen? (can, du-Form)",
+        "correctAnswer": "Kannst"
+      }
+    },
+    {
+      "id": "a1-goethe-modal-verbs__ex4",
+      "lessonId": "a1-goethe-modal-verbs",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Mein Sohn ___ Pilot werden. Das ist sein Traum.'",
+        "options": [
+          "darf",
+          "soll",
+          "will",
+          "muss"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-modal-verbs__ex5",
+      "lessonId": "a1-goethe-modal-verbs",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Guten Tag, ich ___ bitte ein Glas Wasser. (would like, ich-Form)",
+        "correctAnswer": "möchte"
+      }
+    },
+    {
+      "id": "a1-goethe-modal-verbs__ex6",
+      "lessonId": "a1-goethe-modal-verbs",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ am Wochenende nach Wien fahren. Das ist unser Plan. (want to, wir-Form)",
+        "correctAnswer": "wollen",
+        "acceptableVariants": [
+          "möchten"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-modal-verbs__ex7",
+      "lessonId": "a1-goethe-modal-verbs",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Elena's email to her teacher. Choose the right form for each gap.",
+          "de": "Lesen Sie die E-Mail von Elena an ihre Lehrerin. Welche Form passt in die Lücke?"
+        },
+        "text": "Liebe Frau Roth,\nleider {{1}} ich morgen nicht zum Kurs kommen. Ich {{2}} zum Arzt gehen. {{3}} ich Ihnen die Hausaufgaben per E-Mail schicken? Mein Mann {{4}} auch gern Deutsch lernen. {{5}} er nächste Woche einmal mitkommen?\nViele Grüße\nElena Petrova",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "kann",
+              "kannst",
+              "können"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "müssen",
+              "muss",
+              "musst"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Darf",
+              "Dürfen",
+              "Darfst"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "möchten",
+              "möchtest",
+              "möchte"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Dürft",
+              "Darfst",
+              "Darf"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-imperative-du-ihr-sie__ex0",
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie sprechen mit Ihrem Freund Tim. Was sagen Sie?",
+        "options": [
+          "Machen Sie bitte das Fenster auf!",
+          "Mach bitte das Fenster auf!",
+          "Macht bitte das Fenster auf, Tim!",
+          "Machst bitte das Fenster auf!"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-imperative-du-ihr-sie__ex1",
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ bitte langsam! Ich verstehe dich nicht. (sprechen, du-Form)",
+        "correctAnswer": "Sprich"
+      }
+    },
+    {
+      "id": "a1-goethe-imperative-du-ihr-sie__ex2",
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Kinder, ___ bitte eure Schuhe aus! (ziehen, ihr-Form)",
+        "correctAnswer": "zieht"
+      }
+    },
+    {
+      "id": "a1-goethe-imperative-du-ihr-sie__ex3",
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Lehrerin spricht mit der ganzen Klasse. Was passt?",
+        "options": [
+          "Öffne das Buch auf Seite 10!",
+          "Öffnen das Buch auf Seite 10!",
+          "Öffnet das Buch auf Seite 10!",
+          "Öffnest das Buch auf Seite 10!"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-imperative-du-ihr-sie__ex4",
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Herr Lopez, ___ Sie bitte einen Moment hier! (wait)",
+        "correctAnswer": "warten"
+      }
+    },
+    {
+      "id": "a1-goethe-imperative-du-ihr-sie__ex5",
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Ärztin spricht mit einem Patienten. Was ist richtig?",
+        "options": [
+          "Nehmen Sie die Tabletten dreimal am Tag!",
+          "Nimm Sie die Tabletten dreimal am Tag!",
+          "Nehmt Sie die Tabletten dreimal am Tag!"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-imperative-du-ihr-sie__ex6",
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihre Freundin fährt mit dem Auto nach Hause. Was sagen Sie?",
+        "options": [
+          "Fährst vorsichtig!",
+          "Fahr vorsichtig!",
+          "Fährt vorsichtig!"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-imperative-du-ihr-sie__ex7",
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the note from a mother to her son. Choose the right imperative for each gap.",
+          "de": "Lesen Sie die Notiz von einer Mutter an ihren Sohn. Welcher Imperativ passt in die Lücke?"
+        },
+        "text": "Lieber Jonas,\nich bin bis 18 Uhr bei der Arbeit. {{1}} bitte nach der Schule deine Hausaufgaben! {{2}} deine Schwester um 15 Uhr vom Kindergarten ab. Und {{3}} nicht zu lange am Computer! {{4}} bitte auch den Müll raus. {{5}} Oma an, sie hat heute Geburtstag!\nMama",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Macht",
+              "Mach",
+              "Machst"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Hol",
+              "Holt",
+              "Holst"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "spielt",
+              "spielst",
+              "spiel"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Bringt",
+              "Bring",
+              "Bringst"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Ruf",
+              "Rufst",
+              "Ruft"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-numbers-prices-times-dates__ex0",
+      "lessonId": "a1-goethe-numbers-prices-times-dates",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie sagt man die Zahl 67?",
+        "options": [
+          "sechsundsiebzig",
+          "siebenundsechzig",
+          "siebzig",
+          "sechzehn"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-numbers-prices-times-dates__ex1",
+      "lessonId": "a1-goethe-numbers-prices-times-dates",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Vater ist ___ Jahre alt. (30, als Wort)",
+        "correctAnswer": "dreißig",
+        "acceptableVariants": [
+          "dreissig"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-numbers-prices-times-dates__ex2",
+      "lessonId": "a1-goethe-numbers-prices-times-dates",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Auf dem Preisschild steht 4,20 €. Was sagt die Verkäuferin?",
+        "options": [
+          "Vier Euro zwanzig.",
+          "Vierzig Euro zwei.",
+          "Zwanzig Euro vier.",
+          "Vier Euro zwölf."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-numbers-prices-times-dates__ex3",
+      "lessonId": "a1-goethe-numbers-prices-times-dates",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Brot kostet 2,80 €, also zwei Euro ___. (80, als Wort)",
+        "correctAnswer": "achtzig"
+      }
+    },
+    {
+      "id": "a1-goethe-numbers-prices-times-dates__ex4",
+      "lessonId": "a1-goethe-numbers-prices-times-dates",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es ist 7:30 Uhr. Wie sagt man das im Alltag?",
+        "options": [
+          "halb sieben",
+          "halb acht",
+          "Viertel nach sieben",
+          "Viertel vor acht"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-numbers-prices-times-dates__ex5",
+      "lessonId": "a1-goethe-numbers-prices-times-dates",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Am Bahnhof hören Sie die offizielle Zeit. Der Zug fährt um 16:45 Uhr. Was hören Sie?",
+        "options": [
+          "sechzehn Uhr fünfundvierzig",
+          "sechs Uhr fünfundvierzig",
+          "fünfzehn Uhr fünfundvierzig",
+          "sechzehn Uhr vierzig"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-numbers-prices-times-dates__ex6",
+      "lessonId": "a1-goethe-numbers-prices-times-dates",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Heute ist der ___ Mai. (3., als Wort)",
+        "correctAnswer": "dritte"
+      }
+    },
+    {
+      "id": "a1-goethe-numbers-prices-times-dates__ex7",
+      "lessonId": "a1-goethe-numbers-prices-times-dates",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the invitation. Choose the right words for the numbers in brackets.",
+          "de": "Lesen Sie die Einladung. Welche Wörter passen zu den Zahlen in Klammern?"
+        },
+        "text": "Liebe Nachbarn,\nam {{1}} Juni (7.) feiern wir unser Sommerfest im Hof. Wir beginnen um {{2}} (18:00). Ein Essen kostet {{3}} (5,50 €), die Kinder essen gratis. Das Fest dauert bis {{4}} (22:30). Bitte antworten Sie bis zum {{5}} Juni (1.).\nFamilie Berger",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "siebte",
+              "siebten",
+              "siebzehnten"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "achtzehn Uhr",
+              "acht Uhr",
+              "achtzig Uhr"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "fünfzig Euro fünf",
+              "fünf Euro fünfzehn",
+              "fünf Euro fünfzig"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "halb zehn",
+              "halb elf",
+              "halb zwölf"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "erste",
+              "ersten",
+              "elften"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-prepositions-time-place__ex0",
+      "lessonId": "a1-goethe-prepositions-time-place",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Wir machen ___ August Urlaub.'",
+        "options": [
+          "am",
+          "um",
+          "im",
+          "in"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-prepositions-time-place__ex1",
+      "lessonId": "a1-goethe-prepositions-time-place",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Die Praxis ist ___ 8 ___ 12 Uhr geöffnet.'",
+        "options": [
+          "um … bis",
+          "von … bis",
+          "am … um",
+          "von … nach"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-prepositions-time-place__ex2",
+      "lessonId": "a1-goethe-prepositions-time-place",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Kurs ist von Montag ___ Freitag. (until)",
+        "correctAnswer": "bis"
+      }
+    },
+    {
+      "id": "a1-goethe-prepositions-time-place__ex3",
+      "lessonId": "a1-goethe-prepositions-time-place",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Woher kommt Ana? – Sie kommt ___ Portugal.'",
+        "options": [
+          "aus",
+          "nach",
+          "in",
+          "bei"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-prepositions-time-place__ex4",
+      "lessonId": "a1-goethe-prepositions-time-place",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Am Wochenende fahren wir ___ Hamburg. (to)",
+        "correctAnswer": "nach"
+      }
+    },
+    {
+      "id": "a1-goethe-prepositions-time-place__ex5",
+      "lessonId": "a1-goethe-prepositions-time-place",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Ich bin krank und bleibe heute ___.'",
+        "options": [
+          "nach Hause",
+          "zu Hause",
+          "bei Hause",
+          "in Hause"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-prepositions-time-place__ex6",
+      "lessonId": "a1-goethe-prepositions-time-place",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Ich habe noch keine Wohnung. Ich wohne zurzeit ___ meiner Schwester.'",
+        "options": [
+          "zu",
+          "nach",
+          "bei",
+          "aus"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-prepositions-time-place__ex7",
+      "lessonId": "a1-goethe-prepositions-time-place",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Kofi's introduction. Choose the right preposition for each gap.",
+          "de": "Lesen Sie, was Kofi erzählt. Welche Präposition passt in die Lücke?"
+        },
+        "text": "Hallo, ich heiße Kofi und komme {{1}} Ghana. Jetzt wohne ich {{2}} Frankfurt. Ich arbeite {{3}} Montag bis Freitag in einem Hotel. {{4}} Juli habe ich Urlaub. Dann fliege ich {{5}} Accra und besuche meine Familie.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "nach",
+              "aus",
+              "in"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nach",
+              "in",
+              "aus"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "um",
+              "von",
+              "im"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Am",
+              "Um",
+              "Im"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nach",
+              "zu",
+              "in"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-friends-greetings-introductions__ex0",
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "die Nachbarin",
+        "back": "the (female) neighbour"
+      }
+    },
+    {
+      "id": "a1-goethe-friends-greetings-introductions__ex1",
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Paul und ich waren zusammen in der Schule. Heute wohnt er in Berlin und ich in Köln, aber wir telefonieren jede Woche. Paul ist ein guter ___.",
+        "options": [
+          "Nachbar",
+          "Kollege",
+          "Freund",
+          "Onkel"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-friends-greetings-introductions__ex2",
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Frau Weber arbeitet mit mir im Büro. Sie ist meine ___. (Person bei der Arbeit, feminin)",
+        "correctAnswer": "Kollegin"
+      }
+    },
+    {
+      "id": "a1-goethe-friends-greetings-introductions__ex3",
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es ist 8 Uhr morgens. Sie kommen ins Büro. Was sagen Sie?",
+        "options": [
+          "Gute Nacht!",
+          "Guten Morgen!",
+          "Guten Abend!",
+          "Auf Wiedersehen!"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-friends-greetings-introductions__ex4",
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie beenden ein Telefongespräch mit der Arztpraxis. Was sagen Sie?",
+        "options": [
+          "Auf Wiederhören!",
+          "Guten Tag!",
+          "Hallo!",
+          "Gute Nacht!"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-friends-greetings-introductions__ex5",
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie stellen Ihren Kollegen Herrn Brandt vor. Was sagen Sie?",
+        "options": [
+          "Ich bin Herr Brandt.",
+          "Wie heißt Herr Brandt?",
+          "Herr Brandt, wer ist das?",
+          "Das ist Herr Brandt, mein Kollege."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-goethe-friends-greetings-introductions__ex6",
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das ist meine Freundin Mia. – Hallo Mia, freut ___! (me)",
+        "correctAnswer": "mich"
+      }
+    },
+    {
+      "id": "a1-goethe-friends-greetings-introductions__ex7",
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the conversation at a party. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch auf einer Party. Welches Wort passt in die Lücke?"
+        },
+        "text": "Lukas: {{1}}, Sara! Schön, dass du da bist.\nSara: Hallo, Lukas! {{2}} ist Jonas, mein Freund aus Hamburg.\nLukas: Freut mich, Jonas. Ich bin Lukas, Saras {{3}}. Ich wohne in der Wohnung neben ihr.\nJonas: Freut mich auch!\nSara (um Mitternacht): Es ist schon spät. Wir gehen jetzt. {{4}}, Lukas!\nLukas: Tschüss! {{5}} bald!",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Tschüss",
+              "Hallo",
+              "Gute Nacht"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Das",
+              "Wer",
+              "Wie"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Kollege",
+              "Nachbar",
+              "Chef"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Hallo",
+              "Guten Abend",
+              "Tschüss"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Bis",
+              "Am",
+              "Um"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-daily-routine-making-plans__ex0",
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "der Nachmittag",
+        "back": "the afternoon"
+      }
+    },
+    {
+      "id": "a1-goethe-daily-routine-making-plans__ex1",
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es ist 6 Uhr morgens. Der Wecker klingelt. Was macht Tom?",
+        "options": [
+          "Er steht auf.",
+          "Er geht ins Bett.",
+          "Er sieht fern.",
+          "Er kocht das Abendessen."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-daily-routine-making-plans__ex2",
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wann isst du zu Abend? – ___ Abend um sieben Uhr. (in the)",
+        "correctAnswer": "Am"
+      }
+    },
+    {
+      "id": "a1-goethe-daily-routine-making-plans__ex3",
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Meine Schwester ist Krankenschwester. Sie arbeitet oft ___ Nacht.'",
+        "options": [
+          "am",
+          "in der",
+          "im"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-daily-routine-making-plans__ex4",
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten mit Ihrer Freundin am Freitag ins Kino gehen. Was fragen Sie zuerst?",
+        "options": [
+          "Wie spät ist es?",
+          "Wo wohnst du?",
+          "Hast du am Freitagabend Zeit?",
+          "Was ist dein Beruf?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-daily-routine-making-plans__ex5",
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihre Freundin fragt: 'Treffen wir uns um acht vor dem Kino?' Sie haben Zeit. Was antworten Sie?",
+        "options": [
+          "Am Samstag kann ich leider nicht.",
+          "Ja, gut, das passt!",
+          "Ich gehe nicht gern ins Kino.",
+          "Nein, ich habe keine Zeit."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-daily-routine-making-plans__ex6",
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Am Samstag kann ich leider nicht. ___ es am Sonntag? (does it work)",
+        "correctAnswer": "Geht",
+        "acceptableVariants": [
+          "Passt"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-daily-routine-making-plans__ex7",
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the chat between Mia and Ben. Choose the right word for each gap.",
+          "de": "Lesen Sie den Chat von Mia und Ben. Welches Wort passt in die Lücke?"
+        },
+        "text": "Mia: Hallo Ben, hast du am Samstag Zeit? {{1}} wir zusammen schwimmen gehen?\nBen: Am Samstag {{2}} ich lange, bis 16 Uhr. Aber am Sonntag habe ich frei.\nMia: Gut, dann am Sonntag. {{3}} treffen wir uns? Um zehn Uhr?\nBen: Zehn ist zu früh, ich {{4}} am Sonntag immer lange. Geht es um zwölf?\nMia: Ja, das passt. {{5}} treffen wir uns? Vor dem Schwimmbad?\nBen: Ja, gut. Bis Sonntag!",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Wollen",
+              "Wollt",
+              "Will"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "frühstücke",
+              "stehe",
+              "arbeite"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Wo",
+              "Wann",
+              "Wie"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "arbeite",
+              "schlafe",
+              "fahre"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Wo",
+              "Wann",
+              "Wohin"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-food-drinks-likes__ex0",
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "das Gemüse",
+        "back": "vegetables"
+      }
+    },
+    {
+      "id": "a1-goethe-food-drinks-likes__ex1",
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist kein Obst?",
+        "options": [
+          "der Apfel",
+          "die Banane",
+          "die Kartoffel",
+          "die Orange"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-food-drinks-likes__ex2",
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Um 13 Uhr isst Herr Kurz in der Kantine. Was ist das?",
+        "options": [
+          "das Frühstück",
+          "das Mittagessen",
+          "das Abendessen",
+          "das Getränk"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-food-drinks-likes__ex3",
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Zum Frühstück trinke ich ein Glas ___. Er ist aus Orangen. (juice)",
+        "correctAnswer": "Saft",
+        "acceptableVariants": [
+          "Orangensaft"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-food-drinks-likes__ex4",
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Lena isst jeden Tag Schokolade. Was passt? 'Lena isst sehr ___ Schokolade.'",
+        "options": [
+          "gern",
+          "nicht gern",
+          "lieber",
+          "selten"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-food-drinks-likes__ex5",
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Tom sagt: 'Fisch? Nein, danke!' Was stimmt?",
+        "options": [
+          "Tom isst gern Fisch.",
+          "Tom mag keinen Fisch.",
+          "Tom isst am liebsten Fisch.",
+          "Tom möchte Fisch."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-food-drinks-likes__ex6",
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ du Tee? – Nein, ich trinke lieber Kaffee. (mögen, du-Form)",
+        "correctAnswer": "Magst"
+      }
+    },
+    {
+      "id": "a1-goethe-food-drinks-likes__ex7",
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read what Mrs Novak writes about her family. Choose the right word for each gap.",
+          "de": "Lesen Sie, was Frau Novak über ihre Familie schreibt. Welches Wort passt in die Lücke?"
+        },
+        "text": "Bei uns gibt es morgens um sieben Uhr {{1}}: Brötchen mit Käse und Marmelade. Ich trinke Kaffee, aber meine Kinder trinken {{2}}. Mein Mann isst gern Fleisch, ich {{3}} lieber Gemüse und Fisch. Mein Sohn isst Pizza am {{4}}. Nur meine Tochter mag {{5}} Pizza, sie isst lieber Nudeln.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Abendessen",
+              "Frühstück",
+              "Mittagessen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Milch",
+              "Bier",
+              "Wein"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "esse",
+              "isst",
+              "trinke"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "gern",
+              "lieber",
+              "liebsten"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nicht",
+              "keine",
+              "kein"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-shopping-prices-buying__ex0",
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "die Bäckerei",
+        "back": "the bakery"
+      }
+    },
+    {
+      "id": "a1-goethe-shopping-prices-buying__ex1",
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie brauchen Tabletten gegen Kopfschmerzen. Wohin gehen Sie?",
+        "options": [
+          "in die Bäckerei",
+          "auf den Markt",
+          "in die Apotheke",
+          "ins Kino"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-shopping-prices-buying__ex2",
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Ich kaufe eine ___ Wasser.'",
+        "options": [
+          "Kilo",
+          "Flasche",
+          "Stück",
+          "Gramm"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-shopping-prices-buying__ex3",
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "20 Euro für ein Brötchen? Das ist sehr ___! (expensive)",
+        "correctAnswer": "teuer"
+      }
+    },
+    {
+      "id": "a1-goethe-shopping-prices-buying__ex4",
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Verkäuferin fragt: 'Noch etwas?' Sie möchten nichts mehr. Was sagen Sie?",
+        "options": [
+          "Nein, danke. Das ist alles.",
+          "Ja, gern, noch etwas.",
+          "Ich hätte gern zwei Äpfel.",
+          "Was kostet das?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-shopping-prices-buying__ex5",
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten an der Kasse mit Karte bezahlen. Was fragen Sie?",
+        "options": [
+          "Wo ist die Kasse?",
+          "Kann ich mit Karte bezahlen?",
+          "Was kostet die Karte?",
+          "Haben Sie eine Karte?"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-shopping-prices-buying__ex6",
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Guten Tag, ich ___ gern ein Kilo Tomaten. (would like)",
+        "correctAnswer": "hätte",
+        "acceptableVariants": [
+          "möchte"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-shopping-prices-buying__ex7",
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the conversation at the market. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch auf dem Markt. Welches Wort passt in die Lücke?"
+        },
+        "text": "Verkäufer: Guten Tag! Was {{1}} Sie?\nKundin: Ich hätte gern ein {{2}} Äpfel.\nVerkäufer: Gern. Noch etwas?\nKundin: Ja, 200 {{3}} Käse, bitte. Was {{4}} das zusammen?\nVerkäufer: Das {{5}} 6,30 Euro.\nKundin: Hier, bitte.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "möchtest",
+              "möchten",
+              "möchte"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Flasche",
+              "Liter",
+              "Kilo"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Stück",
+              "Packung",
+              "Gramm"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "kauft",
+              "kostet",
+              "bezahlt"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "zahlt",
+              "kauft",
+              "macht"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-home-rooms-furniture__ex0",
+      "lessonId": "a1-goethe-home-rooms-furniture",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "der Schrank",
+        "back": "the wardrobe, the cupboard"
+      }
+    },
+    {
+      "id": "a1-goethe-home-rooms-furniture__ex1",
+      "lessonId": "a1-goethe-home-rooms-furniture",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "In welchem Zimmer schläft man?",
+        "options": [
+          "in der Küche",
+          "im Bad",
+          "im Schlafzimmer",
+          "im Flur"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-home-rooms-furniture__ex2",
+      "lessonId": "a1-goethe-home-rooms-furniture",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo kocht man?",
+        "options": [
+          "in der Küche",
+          "im Wohnzimmer",
+          "im Bad",
+          "im Kinderzimmer"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-home-rooms-furniture__ex3",
+      "lessonId": "a1-goethe-home-rooms-furniture",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Im Wohnzimmer steht ein großes ___. Dort sitzen wir am Abend und sehen fern. (ein Möbelstück: Hier sitzen zwei oder drei Personen.)",
+        "correctAnswer": "Sofa"
+      }
+    },
+    {
+      "id": "a1-goethe-home-rooms-furniture__ex4",
+      "lessonId": "a1-goethe-home-rooms-furniture",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Wohnung hat große Fenster. Sie ist sehr ___. (Gegenteil von dunkel)",
+        "correctAnswer": "hell"
+      }
+    },
+    {
+      "id": "a1-goethe-home-rooms-furniture__ex5",
+      "lessonId": "a1-goethe-home-rooms-furniture",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Wohnung liegt an einer großen Straße. Es gibt viele Autos, und ich kann nachts nicht schlafen. Die Wohnung ist sehr ___.",
+        "options": [
+          "ruhig",
+          "laut",
+          "hell",
+          "billig"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-home-rooms-furniture__ex6",
+      "lessonId": "a1-goethe-home-rooms-furniture",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist kein Möbelstück?",
+        "options": [
+          "der Tisch",
+          "das Bett",
+          "der Stuhl",
+          "das Fenster"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-goethe-home-rooms-furniture__ex7",
+      "lessonId": "a1-goethe-home-rooms-furniture",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Hanna's email about her new flat. Fill each gap with a word from the box. Two words are extra.",
+          "de": "Lesen Sie die E-Mail von Hanna über ihre neue Wohnung. Welches Wort aus dem Kasten passt? Zwei Wörter bleiben übrig."
+        },
+        "text": "Liebe Eltern,\nmeine neue Wohnung ist toll! Sie hat drei Zimmer: ein Wohnzimmer, ein {{1}} mit einem großen Kleiderschrank und ein Arbeitszimmer. Die {{2}} ist klein, aber ich koche dort jeden Tag. Im {{3}} gibt es eine Dusche, aber keine Badewanne. Auf dem {{4}} trinke ich morgens Kaffee und sehe den Park. Leider habe ich noch kein {{5}}, ich schlafe auf dem Sofa.\nViele Grüße\nHanna",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          },
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          }
+        ],
+        "bank": [
+          "Bett",
+          "Flur",
+          "Küche",
+          "Balkon",
+          "Schlafzimmer",
+          "Bad",
+          "Keller"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-jobs-workplace__ex0",
+      "lessonId": "a1-goethe-jobs-workplace",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "die Firma",
+        "back": "the company"
+      }
+    },
+    {
+      "id": "a1-goethe-jobs-workplace__ex1",
+      "lessonId": "a1-goethe-jobs-workplace",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Herr Yilmaz arbeitet im Restaurant in der Küche. Was ist er von Beruf?",
+        "options": [
+          "Koch",
+          "Kellner",
+          "Arzt",
+          "Lehrer"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-jobs-workplace__ex2",
+      "lessonId": "a1-goethe-jobs-workplace",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Frau Hoffmann arbeitet im Krankenhaus und hilft kranken Menschen. Sie ist ___. (doctor, female)",
+        "correctAnswer": "Ärztin"
+      }
+    },
+    {
+      "id": "a1-goethe-jobs-workplace__ex3",
+      "lessonId": "a1-goethe-jobs-workplace",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was sind Sie von Beruf? Welche Antwort ist richtig?",
+        "options": [
+          "Ich bin ein Lehrer von Beruf.",
+          "Ich bin Lehrer.",
+          "Ich habe Lehrer.",
+          "Ich arbeite Lehrer."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-jobs-workplace__ex4",
+      "lessonId": "a1-goethe-jobs-workplace",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo arbeitet eine Verkäuferin?",
+        "options": [
+          "in der Schule",
+          "im Krankenhaus",
+          "im Geschäft",
+          "in der Fabrik"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-jobs-workplace__ex5",
+      "lessonId": "a1-goethe-jobs-workplace",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich arbeite 40 Stunden pro Woche. Ich arbeite ___. (full-time)",
+        "correctAnswer": "Vollzeit"
+      }
+    },
+    {
+      "id": "a1-goethe-jobs-workplace__ex6",
+      "lessonId": "a1-goethe-jobs-workplace",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Herr Krüger hat eine Firma. Zwanzig Leute arbeiten für ihn. Er ist der ___.",
+        "options": [
+          "Kollege",
+          "Kunde",
+          "Chef",
+          "Nachbar"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-jobs-workplace__ex7",
+      "lessonId": "a1-goethe-jobs-workplace",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text about Amir. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text über Amir. Welches Wort passt in die Lücke?"
+        },
+        "text": "Amir kommt aus Syrien und wohnt in Bremen. Er ist {{1}} von Beruf und arbeitet in einem Restaurant. Seine Frau Dana ist {{2}}, sie arbeitet in einer Grundschule. Amir arbeitet nur 20 Stunden pro Woche, also {{3}}. Seine {{4}} im Restaurant sind sehr nett. Am Montag ist das Restaurant geschlossen. Dann hat er {{5}}.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Koch",
+              "Köchin",
+              "Kochen"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Lehrer",
+              "Lehrerin",
+              "Lehrerinnen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Vollzeit",
+              "Teilzeit",
+              "arbeitslos"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Chef",
+              "Kollegen",
+              "Kollegin"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "frei",
+              "Arbeit",
+              "Beruf"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-weather-seasons-clothes__ex0",
+      "lessonId": "a1-goethe-weather-seasons-clothes",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "die Hose",
+        "back": "the trousers"
+      }
+    },
+    {
+      "id": "a1-goethe-weather-seasons-clothes__ex1",
+      "lessonId": "a1-goethe-weather-seasons-clothes",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es sind minus fünf Grad, und draußen ist alles weiß. Wie ist das Wetter?",
+        "options": [
+          "Es regnet.",
+          "Es schneit.",
+          "Es ist heiß.",
+          "Es ist warm."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-weather-seasons-clothes__ex2",
+      "lessonId": "a1-goethe-weather-seasons-clothes",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nimm einen Regenschirm mit! Es ___. (Wasser kommt vom Himmel.)",
+        "correctAnswer": "regnet"
+      }
+    },
+    {
+      "id": "a1-goethe-weather-seasons-clothes__ex3",
+      "lessonId": "a1-goethe-weather-seasons-clothes",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Dezember, Januar und Februar ist in Deutschland ___.",
+        "options": [
+          "Frühling",
+          "Sommer",
+          "Herbst",
+          "Winter"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-goethe-weather-seasons-clothes__ex4",
+      "lessonId": "a1-goethe-weather-seasons-clothes",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es ist kalt. Was ziehen Sie über den Pullover an?",
+        "options": [
+          "eine Jacke",
+          "ein T-Shirt",
+          "eine Badehose",
+          "eine Sonnenbrille"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-weather-seasons-clothes__ex5",
+      "lessonId": "a1-goethe-weather-seasons-clothes",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Schnee ist ___. (Farbe)",
+        "correctAnswer": "weiß",
+        "acceptableVariants": [
+          "weiss"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-weather-seasons-clothes__ex6",
+      "lessonId": "a1-goethe-weather-seasons-clothes",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Farbe hat der Himmel bei schönem Wetter?",
+        "options": [
+          "grau",
+          "blau",
+          "grün",
+          "schwarz"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-weather-seasons-clothes__ex7",
+      "lessonId": "a1-goethe-weather-seasons-clothes",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Lisa's message from Hamburg. Choose the right word for each gap.",
+          "de": "Lesen Sie die Nachricht von Lisa aus Hamburg. Welches Wort passt in die Lücke?"
+        },
+        "text": "Hallo Jana,\nviele Grüße aus Hamburg! Das Wetter ist leider nicht gut. Es ist {{1}}, nur 8 Grad, und es regnet viel. Zum Glück habe ich meinen warmen {{2}} dabei. Meine Lieblingsfarbe ist Schwarz, und heute kaufe ich eine Mütze, natürlich in {{3}}. Morgen {{4}} vielleicht die Sonne. Im {{5}} (im Juli) komme ich wieder, dann ist es wärmer.\nLiebe Grüße\nLisa",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "heiß",
+              "kalt",
+              "sonnig"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Mantel",
+              "Kleid",
+              "Hose"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Rot",
+              "Schwarz",
+              "Weiß"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "scheint",
+              "regnet",
+              "schneit"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Winter",
+              "Herbst",
+              "Sommer"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex0",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "der Rücken",
+        "back": "the back"
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex1",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Womit sieht man?",
+        "options": [
+          "mit den Ohren",
+          "mit den Augen",
+          "mit der Nase",
+          "mit dem Mund"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex2",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Ich höre nicht gut. Mein ___ tut weh.'",
+        "options": [
+          "Ohr",
+          "Bein",
+          "Auge",
+          "Bauch"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex3",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich habe Fieber und Husten. Ich bin ___. (Gegenteil von gesund)",
+        "correctAnswer": "krank"
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex4",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr Freund fragt: 'Wie geht's?' Sie haben Kopfschmerzen. Was antworten Sie?",
+        "options": [
+          "Danke, sehr gut!",
+          "Nicht so gut. Ich habe Kopfschmerzen.",
+          "Ich heiße Paul.",
+          "Es ist 10 Uhr."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex5",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt? 'Ich gehe heute sehr viel zu Fuß. Meine Füße ___ weh.'",
+        "options": [
+          "tust",
+          "tut",
+          "tun"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex6",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Guten Tag, Frau Berg! Wie geht es ___? – Danke, gut. (you, formal)",
+        "correctAnswer": "Ihnen"
+      }
+    },
+    {
+      "id": "a1-goethe-body-feelings__ex7",
+      "lessonId": "a1-goethe-body-feelings",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read Jan's email to his teacher. Choose the right word for each gap.",
+          "de": "Lesen Sie die E-Mail von Jan an seine Lehrerin. Welches Wort passt in die Lücke?"
+        },
+        "text": "Liebe Frau Klein,\nleider komme ich heute nicht zum Kurs. Es geht mir nicht {{1}}. Ich habe Fieber, und mein {{2}} tut sehr weh. Ich kann kaum sprechen. Auch meine {{3}} tun weh, ich kann nicht schreiben. Ich bin sehr {{4}} und schlafe viel. Morgen gehe ich zum Arzt. Hoffentlich bin ich am Montag wieder {{5}}.\nViele Grüße\nJan",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "gut",
+              "schlecht",
+              "krank"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Fuß",
+              "Hals",
+              "Bein"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Füße",
+              "Hände",
+              "Ohren"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "müde",
+              "gesund",
+              "glücklich"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "krank",
+              "müde",
+              "gesund"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex0",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "flashcard",
+      "content": {
+        "front": "die Haltestelle",
+        "back": "the (bus or tram) stop"
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex1",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo bekommt man Geld vom Konto?",
+        "options": [
+          "im Kino",
+          "im Park",
+          "im Museum",
+          "in der Bank"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex2",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten einen Film sehen. Wohin gehen Sie?",
+        "options": [
+          "ins Rathaus",
+          "ins Kino",
+          "in die Post",
+          "ins Krankenhaus"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex3",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich fahre mit dem ___ zur Arbeit. Es hat zwei Räder, und ich brauche kein Benzin. (Verkehrsmittel)",
+        "correctAnswer": "Fahrrad",
+        "acceptableVariants": [
+          "Rad"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex4",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie reisen in zwei Stunden von Berlin nach Madrid. Womit reisen Sie?",
+        "options": [
+          "mit dem Bus",
+          "mit dem Flugzeug",
+          "mit dem Fahrrad",
+          "mit der U-Bahn"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex5",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Bahnhof ist direkt vor Ihnen. Sie gehen nicht nach links und nicht nach rechts. Sie gehen ___.",
+        "options": [
+          "links",
+          "rechts",
+          "geradeaus",
+          "zurück"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex6",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich habe kein Auto. Ich gehe ___ Fuß zur Arbeit. (on)",
+        "correctAnswer": "zu"
+      }
+    },
+    {
+      "id": "a1-goethe-town-places-transport__ex7",
+      "lessonId": "a1-goethe-town-places-transport",
+      "track": "goethe",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the conversation in the street. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch auf der Straße. Welches Wort passt in die Lücke?"
+        },
+        "text": "Tourist: Entschuldigung, wie komme ich zum {{1}}? Ich möchte den Zug nach Köln nehmen.\nFrau: Das ist nicht weit. Gehen Sie hier {{2}} und dann die zweite Straße links.\nTourist: Kann ich auch mit dem {{3}} fahren?\nFrau: Ja, die {{4}} ist dort drüben. Der Bus Nummer 5 fährt zum Bahnhof.\nTourist: Und wo kaufe ich eine {{5}}?\nFrau: Im Bus, beim Fahrer.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Bahnhof",
+              "Rathaus",
+              "Park"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "weit",
+              "geradeaus",
+              "gern"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Flugzeug",
+              "Schiff",
+              "Bus"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Haltestelle",
+              "Apotheke",
+              "Post"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Briefmarke",
+              "Fahrkarte",
+              "Postkarte"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex0",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie hören Ihre Freundin am Telefon nicht gut. Was sagen Sie?",
+        "options": [
+          "Sprich bitte leiser.",
+          "Kannst du bitte lauter sprechen?",
+          "Ich höre gern Musik.",
+          "Tschüss!"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex1",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Kollege sagt: 'Die Besprechung ist im Raum 3.' Sie kennen das Wort 'Besprechung' nicht. Was fragen Sie?",
+        "options": [
+          "Wie geht es dir?",
+          "Wo ist Raum 3?",
+          "Was bedeutet 'Besprechung'?",
+          "Wie spät ist es?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex2",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Entschuldigung, ich verstehe Sie nicht. Können Sie das bitte noch einmal ___? (say)",
+        "correctAnswer": "sagen",
+        "acceptableVariants": [
+          "wiederholen"
+        ]
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex3",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Verkäuferin spricht sehr schnell. Was sagen Sie?",
+        "options": [
+          "Langsamer, bitte!",
+          "Schneller, bitte!",
+          "Lauter, bitte!",
+          "Danke, gut!"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex4",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie verstehen eine Zahl nicht gut: 'Wie ___? Fünfzehn oder fünfzig?' (pardon)",
+        "correctAnswer": "bitte"
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex5",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "free_text",
+      "content": {
+        "instruction": {
+          "en": "A friend uses a word you do not know. Say that you do not understand and ask what it means.",
+          "de": "Ein Freund sagt ein Wort, das Sie nicht kennen. Sagen Sie, dass Sie es nicht verstehen, und fragen Sie, was es bedeutet."
+        },
+        "prompt": "Ihr Freund sagt: „Ich gehe morgen zum Flohmarkt.“ Sie kennen das Wort „Flohmarkt“ nicht.",
+        "modelAnswer": "Wie bitte? Das verstehe ich nicht. Was bedeutet Flohmarkt?"
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-asking-for-repetition__ex6",
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "track": "goethe",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "A woman from the language school phones you and speaks very fast. Say that you do not understand, ask her to repeat it slowly, and check the day and the room.",
+          "de": "Eine Frau von der Sprachschule ruft Sie an und spricht sehr schnell. Sagen Sie, dass Sie nicht verstehen. Bitten Sie um Wiederholung und um langsames Sprechen. Fragen Sie dann nach dem Tag und dem Raum."
+        },
+        "prompt": "Die Sprachschule ruft an: „Hallo, hier ist die Sprachschule Lingua. Ihr Kurs beginnt nicht am Montag, sondern am Dienstag um halb neun in Raum vierzehn.“ Sie verstehen nicht alles.",
+        "modelAnswer": "Entschuldigung, ich verstehe Sie nicht. Können Sie das bitte wiederholen? Bitte sprechen Sie langsamer. Beginnt der Kurs am Dienstag? Und in welchem Raum ist der Kurs?",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex0",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Mann buchstabiert seinen Namen: 'We – E – Be – E – Er'. Wie heißt er?",
+        "options": [
+          "Weber",
+          "Veber",
+          "Wever",
+          "Webber"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex1",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie buchstabieren den Namen 'Jung'. Was sagen Sie?",
+        "options": [
+          "Je – U – En – Ge",
+          "Jot – U – En – Ge",
+          "Ge – U – En – Jot",
+          "Jot – U – Em – Ge"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex2",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Prüferin fragt nach Ihrer Hausnummer. Sie wohnen in der Bergstraße 47. Sie sagen: 'Meine Hausnummer ist ___.' (47, als Wort)",
+        "correctAnswer": "siebenundvierzig"
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex3",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Prüferin fragt: 'Welche Sprachen sprechen Sie?' Was antworten Sie?",
+        "options": [
+          "Ich spreche Arabisch, Englisch und ein bisschen Deutsch.",
+          "Ich wohne in Ägypten.",
+          "Ich komme aus Englisch.",
+          "Mein Hobby ist Sprache."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex4",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was machen Sie in Sprechen Teil 1 nach der Vorstellung?",
+        "options": [
+          "Sie schreiben eine E-Mail.",
+          "Sie buchstabieren ein Wort und nennen eine Zahl.",
+          "Sie formulieren eine Bitte zu einer Karte.",
+          "Sie lesen einen Text vor."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex5",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "free_text",
+      "content": {
+        "instruction": {
+          "en": "Introduce yourself with the seven keywords from Sprechen Teil 1. Write one sentence for each keyword.",
+          "de": "Stellen Sie sich mit den sieben Wörtern aus Sprechen Teil 1 vor. Schreiben Sie zu jedem Wort einen Satz."
+        },
+        "prompt": "Name? – Alter? – Land? – Wohnort? – Sprachen? – Beruf? – Hobby?",
+        "modelAnswer": "Ich heiße Ana Costa. Ich bin 31 Jahre alt. Ich komme aus Brasilien. Ich wohne in Hannover. Ich spreche Portugiesisch, Englisch und ein bisschen Deutsch. Ich bin Krankenpflegerin. Mein Hobby ist Tanzen."
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil1-introduce-spell__ex6",
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "track": "goethe",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Do Sprechen Teil 1: introduce yourself with the seven keywords, then spell your family name and say your telephone number.",
+          "de": "Machen Sie Sprechen Teil 1: Stellen Sie sich mit den sieben Wörtern vor. Buchstabieren Sie dann Ihren Familiennamen und nennen Sie Ihre Telefonnummer."
+        },
+        "prompt": "Name? – Alter? – Land? – Wohnort? – Sprachen? – Beruf? – Hobby? Danach fragt die Prüferin: „Buchstabieren Sie bitte Ihren Familiennamen.“ und „Wie ist Ihre Telefonnummer?“",
+        "modelAnswer": "Ich heiße Ali Demir. Ich bin 34 Jahre alt. Ich komme aus der Türkei und wohne in Stuttgart. Ich spreche Türkisch, Englisch und ein bisschen Deutsch. Ich bin Taxifahrer von Beruf. Mein Hobby ist Fußball. Mein Familienname ist Demir: De – E – Em – I – Er. Meine Telefonnummer ist null eins sieben sechs, dreiundzwanzig, fünfundvierzig, siebenundsechzig.",
+        "minSeconds": 30
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex0",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Thema 'Einkaufen', Karte 'Brot'. Ihr Partner fragt: 'Wo kaufst du Brot?' Was antworten Sie?",
+        "options": [
+          "In der Bäckerei an der Ecke.",
+          "Ich esse gern Brot.",
+          "Das Brot ist frisch.",
+          "Ja, ich kaufe Brot."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex1",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Thema 'Freizeit', Ihre Karte: 'Wochenende'. Welche Frage stellen Sie Ihrem Partner?",
+        "options": [
+          "Wie heißt du?",
+          "Wochenende, bitte!",
+          "Was machst du am Wochenende?",
+          "Wo ist das Wochenende?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex2",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ kostet eine Fahrkarte nach Hamburg? – 39 Euro. (one word)",
+        "correctAnswer": "Was"
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex3",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten wissen, wann das Museum öffnet. Was fragen Sie?",
+        "options": [
+          "Wo ist das Museum?",
+          "Was kostet das Museum?",
+          "Wann öffnet das Museum?",
+          "Ist das Museum schön?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex4",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Mann fragt Sie: 'Entschuldigung, wo gibt es hier eine Apotheke?' Was antworten Sie?",
+        "options": [
+          "Um 8 Uhr.",
+          "Gleich da vorne, neben der Post.",
+          "Sie kostet 5 Euro.",
+          "Ich bin nicht krank."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex5",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "free_text",
+      "content": {
+        "instruction": {
+          "en": "Topic 'Wohnen', your card: 'Küche'. Ask your partner a question with the word. Then answer your partner's question.",
+          "de": "Thema „Wohnen“, Ihre Karte: „Küche“. Stellen Sie Ihrem Partner eine Frage mit dem Wort. Antworten Sie dann auf die Frage von Ihrem Partner."
+        },
+        "prompt": "Ihre Karte: „Küche“. Ihr Partner fragt dann: „Wie groß ist deine Wohnung?“",
+        "modelAnswer": "Kochst du oft in deiner Küche? Meine Wohnung ist nicht groß, sie hat zwei Zimmer."
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex6",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Teil 3: Ihre Partnerin hat eine Karte mit einem Stift. Sie fragt: 'Kannst du mir bitte einen Stift geben?' Sie haben einen Stift. Was antworten Sie?",
+        "options": [
+          "Ich habe keine Zeit.",
+          "Der Stift ist blau.",
+          "Wo ist der Stift?",
+          "Ja, gern. Hier, bitte."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-goethe-speaking-teil2-ask-answer__ex7",
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "track": "goethe",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Do Sprechen Teil 2 and Teil 3. Teil 2, topic 'Einkaufen': ask a question with each of your two word cards, then answer your partner's two questions. Teil 3: make a request with your picture card, then react to your partner's request.",
+          "de": "Machen Sie Sprechen Teil 2 und Teil 3. Teil 2, Thema „Einkaufen“: Stellen Sie mit jeder Wortkarte eine Frage. Antworten Sie dann auf die zwei Fragen von Ihrem Partner. Teil 3: Formulieren Sie eine Bitte mit Ihrer Bildkarte. Reagieren Sie dann auf die Bitte von Ihrem Partner."
+        },
+        "prompt": "Teil 2 – Thema „Einkaufen“. Ihre Karten: „Supermarkt“ und „Preis“. Ihr Partner fragt Sie: „Wann gehst du einkaufen?“ und „Was kaufst du gern?“ Teil 3 – Ihre Karte zeigt ein Handy. Ihr Partner bittet Sie: „Kannst du mir bitte deine Zeitung geben?“",
+        "modelAnswer": "Wo gibt es hier einen Supermarkt? Was kostet bei dir ein Kilo Äpfel? Ich gehe am Samstagvormittag einkaufen. Ich kaufe gern Obst und Gemüse. Kannst du mir bitte dein Handy geben? Ja, natürlich. Hier ist meine Zeitung.",
+        "minSeconds": 30
+      }
     }
   ],
   "prerequisites": [
@@ -1725,6 +5685,154 @@
     {
       "lessonId": "a1-goethe-speaking-teil1-teil2-teil3",
       "prerequisiteLessonId": "a1-goethe-vocab-family-friends"
+    },
+    {
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a1-goethe-personal-pronouns-verbs"
+    },
+    {
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a1-goethe-possessive-determiners"
+    },
+    {
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a1-goethe-prepositions-local-temporal"
+    },
+    {
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a1-goethe-separable-verbs"
+    },
+    {
+      "lessonId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "prerequisiteLessonId": "a1-goethe-personal-pronouns-verbs"
+    },
+    {
+      "lessonId": "a1-goethe-stem-changing-verbs",
+      "prerequisiteLessonId": "a1-goethe-personal-pronouns-verbs"
+    },
+    {
+      "lessonId": "a1-goethe-word-order-and-w-questions",
+      "prerequisiteLessonId": "a1-goethe-question-formation"
+    },
+    {
+      "lessonId": "a1-goethe-negation-nicht-kein",
+      "prerequisiteLessonId": "a1-goethe-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a1-goethe-pronouns-du-sie-sein-haben"
+    },
+    {
+      "lessonId": "a1-goethe-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a1-goethe-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "prerequisiteLessonId": "a1-goethe-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-goethe-accusative-es-gibt-possessives",
+      "prerequisiteLessonId": "a1-goethe-possessive-determiners"
+    },
+    {
+      "lessonId": "a1-goethe-modal-verbs",
+      "prerequisiteLessonId": "a1-goethe-word-order-and-w-questions"
+    },
+    {
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "prerequisiteLessonId": "a1-goethe-imperative-polite-forms"
+    },
+    {
+      "lessonId": "a1-goethe-imperative-du-ihr-sie",
+      "prerequisiteLessonId": "a1-goethe-stem-changing-verbs"
+    },
+    {
+      "lessonId": "a1-goethe-numbers-prices-times-dates",
+      "prerequisiteLessonId": "a1-goethe-prepositions-local-temporal"
+    },
+    {
+      "lessonId": "a1-goethe-prepositions-time-place",
+      "prerequisiteLessonId": "a1-goethe-prepositions-local-temporal"
+    },
+    {
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "prerequisiteLessonId": "a1-goethe-vocab-family-friends"
+    },
+    {
+      "lessonId": "a1-goethe-friends-greetings-introductions",
+      "prerequisiteLessonId": "a1-goethe-pronouns-du-sie-sein-haben"
+    },
+    {
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "prerequisiteLessonId": "a1-goethe-separable-verbs"
+    },
+    {
+      "lessonId": "a1-goethe-daily-routine-making-plans",
+      "prerequisiteLessonId": "a1-goethe-numbers-prices-times-dates"
+    },
+    {
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "prerequisiteLessonId": "a1-goethe-vocab-food-restaurants"
+    },
+    {
+      "lessonId": "a1-goethe-food-drinks-likes",
+      "prerequisiteLessonId": "a1-goethe-vocab-leisure-hobbies"
+    },
+    {
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "prerequisiteLessonId": "a1-goethe-numbers-prices-times-dates"
+    },
+    {
+      "lessonId": "a1-goethe-shopping-prices-buying",
+      "prerequisiteLessonId": "a1-goethe-accusative-es-gibt-possessives"
+    },
+    {
+      "lessonId": "a1-goethe-home-rooms-furniture",
+      "prerequisiteLessonId": "a1-goethe-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-goethe-jobs-workplace",
+      "prerequisiteLessonId": "a1-goethe-pronouns-du-sie-sein-haben"
+    },
+    {
+      "lessonId": "a1-goethe-jobs-workplace",
+      "prerequisiteLessonId": "a1-goethe-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-goethe-weather-seasons-clothes",
+      "prerequisiteLessonId": "a1-goethe-prepositions-time-place"
+    },
+    {
+      "lessonId": "a1-goethe-body-feelings",
+      "prerequisiteLessonId": "a1-goethe-pronouns-du-sie-sein-haben"
+    },
+    {
+      "lessonId": "a1-goethe-body-feelings",
+      "prerequisiteLessonId": "a1-goethe-possessive-determiners"
+    },
+    {
+      "lessonId": "a1-goethe-town-places-transport",
+      "prerequisiteLessonId": "a1-goethe-prepositions-time-place"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-asking-for-repetition",
+      "prerequisiteLessonId": "a1-goethe-modal-verbs"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "prerequisiteLessonId": "a1-goethe-pronouns-du-sie-sein-haben"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-teil1-introduce-spell",
+      "prerequisiteLessonId": "a1-goethe-numbers-prices-times-dates"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "prerequisiteLessonId": "a1-goethe-word-order-and-w-questions"
+    },
+    {
+      "lessonId": "a1-goethe-speaking-teil2-ask-answer",
+      "prerequisiteLessonId": "a1-goethe-question-formation"
     }
   ],
   "milestones": [
@@ -1734,17 +5842,25 @@
         "track": "goethe",
         "level": "A1",
         "title": "Me, my family and free time",
-        "description": "Pronouns and present-tense verbs, my and your, and words for family, food and hobbies.",
+        "description": "Pronouns with du and Sie, sein and haben, present-tense verbs (also with a vowel change), articles and plurals, my and your, and words for family, friends, food, home, jobs, the body and hobbies; greet and introduce people and say what you like.",
         "difficultyRank": 1,
         "titleDe": "Ich, meine Familie und meine Freizeit",
-        "descriptionDe": "Pronomen und Verben im Präsens, mein und dein und Wörter für Familie, Essen und Hobbys."
+        "descriptionDe": "Pronomen mit du und Sie, sein und haben, Verben im Präsens (auch mit Vokalwechsel), Artikel und Plural, mein und dein und Wörter für Familie, Freunde, Essen, Wohnung, Beruf, Körper und Hobbys; Menschen begrüßen und vorstellen und sagen, was man mag."
       },
       "lessonIds": [
         "a1-goethe-personal-pronouns-verbs",
         "a1-goethe-possessive-determiners",
         "a1-goethe-vocab-family-friends",
         "a1-goethe-vocab-food-restaurants",
-        "a1-goethe-vocab-leisure-hobbies"
+        "a1-goethe-vocab-leisure-hobbies",
+        "a1-goethe-pronouns-du-sie-sein-haben",
+        "a1-goethe-stem-changing-verbs",
+        "a1-goethe-articles-gender-plurals",
+        "a1-goethe-friends-greetings-introductions",
+        "a1-goethe-food-drinks-likes",
+        "a1-goethe-home-rooms-furniture",
+        "a1-goethe-jobs-workplace",
+        "a1-goethe-body-feelings"
       ]
     },
     {
@@ -1753,17 +5869,28 @@
         "track": "goethe",
         "level": "A1",
         "title": "Times, places and questions",
-        "description": "Prepositions of time and place, asking questions and separable verbs, plus the first reading and form-filling tasks.",
+        "description": "Word order and questions, nicht and kein, the accusative and es gibt, modal verbs, separable verbs, numbers, prices, times and dates, and prepositions of time and place; words for your day, shopping, weather, clothes and the town; arrange to meet, buy things and ask again when you do not understand; plus the first reading and form-filling tasks.",
         "difficultyRank": 2,
         "titleDe": "Zeit, Orte und Fragen",
-        "descriptionDe": "Präpositionen für Zeit und Ort, Fragen und trennbare Verben, dazu die ersten Aufgaben zum Lesen und zum Formular."
+        "descriptionDe": "Satzstellung und Fragen, nicht und kein, der Akkusativ und es gibt, Modalverben, trennbare Verben, Zahlen, Preise, Uhrzeiten und Daten und Präpositionen für Zeit und Ort; Wörter für den Tag, das Einkaufen, das Wetter, die Kleidung und die Stadt; sich verabreden, einkaufen und nachfragen; dazu die ersten Aufgaben zum Lesen und zum Formular."
       },
       "lessonIds": [
         "a1-goethe-prepositions-local-temporal",
         "a1-goethe-question-formation",
         "a1-goethe-reading-teil1-personal-messages",
         "a1-goethe-separable-verbs",
-        "a1-goethe-writing-teil1-form-completion"
+        "a1-goethe-writing-teil1-form-completion",
+        "a1-goethe-word-order-and-w-questions",
+        "a1-goethe-negation-nicht-kein",
+        "a1-goethe-accusative-es-gibt-possessives",
+        "a1-goethe-modal-verbs",
+        "a1-goethe-numbers-prices-times-dates",
+        "a1-goethe-prepositions-time-place",
+        "a1-goethe-daily-routine-making-plans",
+        "a1-goethe-shopping-prices-buying",
+        "a1-goethe-weather-seasons-clothes",
+        "a1-goethe-town-places-transport",
+        "a1-goethe-speaking-asking-for-repetition"
       ]
     },
     {
@@ -1772,16 +5899,17 @@
         "track": "goethe",
         "level": "A1",
         "title": "Listening and finding information",
-        "description": "The exam's short dialogues, announcements and phone messages, and searching texts for practical information.",
+        "description": "The exam's short dialogues, announcements and phone messages, searching texts for practical information, and gap-fill texts (Sprachbausteine).",
         "difficultyRank": 3,
         "titleDe": "Hören und Informationen finden",
-        "descriptionDe": "Kurze Gespräche, Durchsagen und Telefonnachrichten aus der Prüfung und die Suche nach Informationen in Texten."
+        "descriptionDe": "Kurze Gespräche, Durchsagen und Telefonnachrichten aus der Prüfung, die Suche nach Informationen in Texten und Lückentexte (Sprachbausteine)."
       },
       "lessonIds": [
         "a1-goethe-listening-teil1-dialogues-with-images",
         "a1-goethe-listening-teil2-announcements",
         "a1-goethe-listening-teil3-phone-messages",
-        "a1-goethe-reading-teil2-information-matching"
+        "a1-goethe-reading-teil2-information-matching",
+        "a1-goethe-sprachbausteine-grammar-practice"
       ]
     },
     {
@@ -1790,17 +5918,86 @@
         "track": "goethe",
         "level": "A1",
         "title": "Requests, notices and exam speaking",
-        "description": "Imperatives and polite requests, public signs, a short email, and all three parts of the speaking exam.",
+        "description": "The imperative with du, ihr and Sie, polite requests, public signs, a short email, and the three parts of the speaking exam: introducing yourself with spelling and a number, asking and answering with word cards, and making requests.",
         "difficultyRank": 4,
         "titleDe": "Bitten, Schilder und Sprechen",
-        "descriptionDe": "Imperativ und höfliche Bitten, Schilder, eine kurze E-Mail und alle drei Teile der Sprechprüfung."
+        "descriptionDe": "Der Imperativ mit du, ihr und Sie, höfliche Bitten, Schilder, eine kurze E-Mail und die drei Teile der Sprechprüfung: sich vorstellen mit Buchstabieren und einer Zahl, Fragen und Antworten mit Wortkarten und Bitten formulieren."
       },
       "lessonIds": [
         "a1-goethe-imperative-polite-forms",
         "a1-goethe-reading-teil3-public-signs-notices",
         "a1-goethe-speaking-teil1-teil2-teil3",
-        "a1-goethe-writing-teil2-short-letter"
+        "a1-goethe-writing-teil2-short-letter",
+        "a1-goethe-imperative-du-ihr-sie",
+        "a1-goethe-speaking-teil1-introduce-spell",
+        "a1-goethe-speaking-teil2-ask-answer"
       ]
+    }
+  ],
+  "conceptLinks": [
+    {
+      "lessonAId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "lessonBId": "a1-telc-personal-pronouns-sein-haben"
+    },
+    {
+      "lessonAId": "a1-goethe-word-order-and-w-questions",
+      "lessonBId": "a1-telc-word-order-and-yes-no-questions"
+    },
+    {
+      "lessonAId": "a1-goethe-articles-gender-plurals",
+      "lessonBId": "a1-telc-articles-gender-plurals"
+    },
+    {
+      "lessonAId": "a1-goethe-negation-nicht-kein",
+      "lessonBId": "a1-telc-negation-nicht-kein"
+    },
+    {
+      "lessonAId": "a1-goethe-separable-verbs",
+      "lessonBId": "a1-telc-separable-verbs-daily-routine"
+    },
+    {
+      "lessonAId": "a1-goethe-numbers-prices-times-dates",
+      "lessonBId": "a1-telc-numbers-prices-clock-dates"
+    },
+    {
+      "lessonAId": "a1-goethe-vocab-leisure-hobbies",
+      "lessonBId": "a1-telc-free-time-hobbies-vocab"
+    },
+    {
+      "lessonAId": "a1-goethe-town-places-transport",
+      "lessonBId": "a1-telc-town-places-transport-vocab"
+    },
+    {
+      "lessonAId": "a1-goethe-speaking-asking-for-repetition",
+      "lessonBId": "a1-telc-speaking-asking-to-repeat"
+    },
+    {
+      "lessonAId": "a1-goethe-stem-changing-verbs",
+      "lessonBId": "a1-stem-changing-verbs-present"
+    },
+    {
+      "lessonAId": "a1-goethe-negation-nicht-kein",
+      "lessonBId": "a1-negation-nicht-kein"
+    },
+    {
+      "lessonAId": "a1-goethe-home-rooms-furniture",
+      "lessonBId": "a1-home-rooms-furniture"
+    },
+    {
+      "lessonAId": "a1-goethe-jobs-workplace",
+      "lessonBId": "a1-jobs-and-workplace"
+    },
+    {
+      "lessonAId": "a1-body-and-feelings",
+      "lessonBId": "a1-goethe-body-feelings"
+    },
+    {
+      "lessonAId": "a1-goethe-town-places-transport",
+      "lessonBId": "a1-town-places-transport"
+    },
+    {
+      "lessonAId": "a1-goethe-weather-seasons-clothes",
+      "lessonBId": "a1-weather-clothes-colours"
     }
   ]
 }

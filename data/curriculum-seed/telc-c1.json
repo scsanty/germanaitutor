@@ -1,5 +1,5 @@
 {
-  "seedVersion": "12",
+  "seedVersion": "27",
   "formatVersion": 3,
   "track": "telc",
   "level": "C1",
@@ -400,6 +400,508 @@
       "examplesDe": [
         "Diskussionsthema: 'Sollte die Veröffentlichung von Forschungsergebnissen staatlich zensiert werden dürfen, wenn Sicherheitsrisiken bestehen (Dual-Use-Problematik)?'",
         "Diskursbeitrag: 'Hier berühren wir den heiklen Punkt der Biosicherheit. Natürlich darf Wissenschaft keinem staatlichen Diktat unterliegen, aber wenn genveränderte Pathogene als Waffe missbraucht werden könnten, gebietet die Verantwortungsethik klare Schranken.'"
+      ]
+    },
+    {
+      "id": "c1-telc-konjunktiv-1-redewiedergabe",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "grammar",
+      "title": "Reported Speech with Konjunktiv I, and Distancing from a Claim",
+      "explanation": "Konjunktiv I lets you report what someone else said without vouching for it. Take the infinitive stem and add -e, -est, -e, -en, -et, -en: er gehe, sie habe, er werde. The verb sein is irregular (ich sei, du seiest, er sei, wir seien, ihr seiet, sie seien). The tense follows the original statement: the present form covers what was said about the present or future (Er sagte, er komme morgen), and habe or sei + Partizip II covers the past (Er sagte, er habe die Daten geprüft).\nWhen the Konjunktiv I form looks exactly like the indicative (sie haben, wir kommen), use Konjunktiv II as a substitute: Sie sagten, sie hätten Zeit.\nQuoting and distancing are separate skills. Laut (+ Dativ or Genitiv) and zufolge (after the noun, + Dativ) only name the source and sound neutral. Angeblich and soll … haben express doubt, because the writer does not stand behind the claim. Wie … berichtet attributes the claim to a source: Wie die Zeitung berichtet, … . In exam texts, the choice between a neutral and a doubting marker often changes the meaning.",
+      "examples": [
+        "Die Rektorin erklärte, die Universität werde die Gebühren nicht erhöhen.",
+        "Die Forscher sagten, sie hätten die Daten mehrfach geprüft.",
+        "Dem Bericht zufolge ist die Zahl der Bewerber gestiegen.",
+        "Wie die Zeitung berichtet, ist der Vertrag bereits unterschrieben; der Direktor soll angeblich nichts davon gewusst haben."
+      ],
+      "titleDe": "Indirekte Rede mit Konjunktiv I und Distanzierung",
+      "explanationDe": "Mit dem Konjunktiv I berichten Sie, was eine andere Person gesagt hat, ohne dafür die Verantwortung zu übernehmen. Sie bilden ihn aus dem Infinitivstamm plus -e, -est, -e, -en, -et, -en: er gehe, sie habe, er werde. Das Verb sein ist unregelmäßig (ich sei, du seiest, er sei, wir seien, ihr seiet, sie seien). Die Zeit richtet sich nach der Aussage: Die Präsensform steht für Gegenwart und Zukunft (Er sagte, er komme morgen), habe oder sei + Partizip II steht für die Vergangenheit (Er sagte, er habe die Daten geprüft).\nSieht die Konjunktiv-I-Form genauso aus wie der Indikativ (sie haben, wir kommen), nehmen Sie als Ersatz den Konjunktiv II: Sie sagten, sie hätten Zeit.\nZitieren und Distanzieren sind zwei verschiedene Dinge. Laut (+ Dativ oder Genitiv) und zufolge (nach dem Nomen, + Dativ) nennen nur die Quelle und klingen neutral. Angeblich und soll … haben zeigen Zweifel, denn der Schreiber glaubt die Aussage nicht unbedingt. Wie … berichtet ordnet die Aussage einer Quelle zu: Wie die Zeitung berichtet, … . In Prüfungstexten ändert die Wahl zwischen neutralem und zweifelndem Ausdruck oft die Bedeutung.",
+      "examplesDe": [
+        "Die Rektorin erklärte, die Universität werde die Gebühren nicht erhöhen.",
+        "Die Forscher sagten, sie hätten die Daten mehrfach geprüft.",
+        "Dem Bericht zufolge ist die Zahl der Bewerber gestiegen.",
+        "Wie die Zeitung berichtet, ist der Vertrag bereits unterschrieben; der Direktor soll angeblich nichts davon gewusst haben."
+      ]
+    },
+    {
+      "id": "c1-telc-partizipialattribute-substantivierung",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "grammar",
+      "title": "Extended Participial Attributes and Nominalised Adjectives",
+      "explanation": "Participles can stand before a noun like adjectives and take adjective endings. The present participle (Partizip I, -end) is active and simultaneous: die steigende Zahl means die Zahl, die steigt. The past participle is usually passive or completed: das gelöste Problem means das Problem, das gelöst wurde.\nIn an extended participial attribute, everything that belongs to the participle stands between the article and the noun: die von der Kommission im Frühjahr verabschiedete Richtlinie. Read it from the outside in. Find the article and the noun, spot the participle directly before the noun, and turn the whole block into a relative clause: die Richtlinie, die von der Kommission im Frühjahr verabschiedet wurde. Several attributes can follow each other, which makes academic sentences very dense.\nNominalised adjectives and participles are capitalised and keep their adjective endings: der Betroffene, ein Betroffener, die Betroffenen, mit den Beteiligten. The neuter singular names something abstract (das Erreichte, what has been achieved), and the plural often names groups of people (die Studierenden, die Angestellten).",
+      "examples": [
+        "Die von der Kommission im Frühjahr verabschiedete Richtlinie tritt zum Jahreswechsel in Kraft.",
+        "Die seit Jahren in der Fachwelt kontrovers diskutierte Theorie gilt inzwischen als überholt.",
+        "Alle an dem Projekt Beteiligten erhielten eine schriftliche Mitteilung.",
+        "Das bisher Erreichte darf nicht gefährdet werden."
+      ],
+      "titleDe": "Erweiterte Partizipialattribute und substantivierte Adjektive",
+      "explanationDe": "Partizipien können wie Adjektive vor einem Nomen stehen und bekommen dann Adjektivendungen. Das Partizip I (-end) ist aktiv und gleichzeitig: die steigende Zahl heißt die Zahl, die steigt. Das Partizip II ist meist passiv oder abgeschlossen: das gelöste Problem heißt das Problem, das gelöst wurde.\nIm erweiterten Partizipialattribut steht alles, was zum Partizip gehört, zwischen Artikel und Nomen: die von der Kommission im Frühjahr verabschiedete Richtlinie. Lesen Sie von außen nach innen. Suchen Sie Artikel und Nomen, finden Sie das Partizip direkt vor dem Nomen und machen Sie aus dem ganzen Block einen Relativsatz: die Richtlinie, die von der Kommission im Frühjahr verabschiedet wurde. Mehrere Attribute können aufeinander folgen, deshalb sind wissenschaftliche Sätze oft sehr dicht.\nSubstantivierte Adjektive und Partizipien schreibt man groß, sie behalten aber die Adjektivendungen: der Betroffene, ein Betroffener, die Betroffenen, mit den Beteiligten. Das Neutrum im Singular nennt etwas Abstraktes (das Erreichte), der Plural bezeichnet oft Gruppen von Personen (die Studierenden, die Angestellten).",
+      "examplesDe": [
+        "Die von der Kommission im Frühjahr verabschiedete Richtlinie tritt zum Jahreswechsel in Kraft.",
+        "Die seit Jahren in der Fachwelt kontrovers diskutierte Theorie gilt inzwischen als überholt.",
+        "Alle an dem Projekt Beteiligten erhielten eine schriftliche Mitteilung.",
+        "Das bisher Erreichte darf nicht gefährdet werden."
+      ]
+    },
+    {
+      "id": "c1-telc-nominalstil-funktionsverbgefuege",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "grammar",
+      "title": "Nominal Style and Function Verb Constructions",
+      "explanation": "Nominal style packs information into nouns, which is typical of academic and official German. Verbal style uses clauses with verbs. To switch from a clause to a noun phrase, turn the conjunction into a preposition (weil → wegen, obwohl → trotz, nachdem → nach, wenn → bei), the verb into a noun (erhöhen → die Erhöhung), and the subject into a genitive attribute or a durch phrase: Weil die Regierung die Steuern erhöhte, … becomes Wegen der Erhöhung der Steuern durch die Regierung, … .\nFunction verb constructions (Funktionsverbgefüge) are a typical bridge to nominal style: the noun carries the meaning and the verb mostly adds grammar. Pairs show passive and active meaning. Kommen and geraten describe something that happens to the subject: zur Anwendung kommen (to be applied), unter Druck geraten (to come under pressure). Bringen and setzen are the active, causing counterparts: etwas zur Anwendung bringen (to apply something), jemanden unter Druck setzen (to put someone under pressure), etwas in Gang setzen (to set something in motion).",
+      "examples": [
+        "Weil die Preise stiegen, ging die Nachfrage zurück. → Wegen des Preisanstiegs ging die Nachfrage zurück.",
+        "Nachdem das Gesetz verabschiedet worden war, begann die Umsetzung. → Nach der Verabschiedung des Gesetzes begann die Umsetzung.",
+        "Das neue Verfahren kommt ab Januar zur Anwendung. (= Es wird angewendet.)",
+        "Die Regierung setzte die Reform in Gang, und der Konzern geriet unter Druck."
+      ],
+      "titleDe": "Nominalstil und Funktionsverbgefüge",
+      "explanationDe": "Im Nominalstil steckt die Information in Nomen. Das ist typisch für Wissenschaftssprache und Amtssprache. Im Verbalstil stehen dagegen Nebensätze mit Verben. Wenn Sie aus einem Nebensatz eine Nominalgruppe machen, wird die Konjunktion zur Präposition (weil → wegen, obwohl → trotz, nachdem → nach, wenn → bei), das Verb zum Nomen (erhöhen → die Erhöhung) und das Subjekt zum Genitivattribut oder zu einer durch-Gruppe: Weil die Regierung die Steuern erhöhte, … wird zu Wegen der Erhöhung der Steuern durch die Regierung, … .\nFunktionsverbgefüge sind eine typische Brücke zum Nominalstil: Das Nomen trägt die Bedeutung, das Verb liefert vor allem die Grammatik. Paare zeigen passive und aktive Bedeutung. Kommen und geraten beschreiben, was dem Subjekt geschieht: zur Anwendung kommen (angewendet werden), unter Druck geraten. Bringen und setzen sind die aktiven Gegenstücke, die etwas bewirken: etwas zur Anwendung bringen (anwenden), jemanden unter Druck setzen, etwas in Gang setzen.",
+      "examplesDe": [
+        "Weil die Preise stiegen, ging die Nachfrage zurück. → Wegen des Preisanstiegs ging die Nachfrage zurück.",
+        "Nachdem das Gesetz verabschiedet worden war, begann die Umsetzung. → Nach der Verabschiedung des Gesetzes begann die Umsetzung.",
+        "Das neue Verfahren kommt ab Januar zur Anwendung. (= Es wird angewendet.)",
+        "Die Regierung setzte die Reform in Gang, und der Konzern geriet unter Druck."
+      ]
+    },
+    {
+      "id": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "grammar",
+      "title": "Advanced Connectors and Multi-Level Complex Sentences",
+      "explanation": "Advanced connectors let you weigh arguments precisely. Zumal adds a further, often decisive reason: Die Methode ist problematisch, zumal sie teuer ist. Insofern … als limits a claim (to the extent that). Wenngleich is a formal \"although\", and sofern means \"provided that\"; both send the verb to the end. Es sei denn (unless) introduces the one exception to a statement. Geschweige denn (let alone) follows a negative statement and adds something even less likely: Er kann sich kein Auto leisten, geschweige denn ein Haus.\nIn a complex sentence (Satzgefüge) subordinate clauses can sit inside other subordinate clauses. Each clause has its own connector or relative pronoun, its verb at the end, and its commas. To read such a sentence, find the main clause first, then work through the levels one by one. To write one, add one level at a time and check each verb position: Die Forscherin zeigte, dass die Methode, die sich im Labor bewährt hat, im Feld versagt.",
+      "examples": [
+        "Die Studie ist überzeugend, zumal sie auf einer breiten Datenbasis beruht.",
+        "Sofern die Stichprobe repräsentativ ist, lassen sich die Ergebnisse verallgemeinern.",
+        "Er kann sich kein Auto leisten, geschweige denn ein Haus.",
+        "Die Forscherin zeigte, dass die Methode, die sich im Labor bewährt hat, im Feld versagt, weil die Bedingungen dort stärker variieren."
+      ],
+      "titleDe": "Fortgeschrittene Konnektoren und komplexe Satzgefüge",
+      "explanationDe": "Mit fortgeschrittenen Konnektoren wägen Sie Argumente genau ab. Zumal fügt einen weiteren, oft entscheidenden Grund hinzu: Die Methode ist problematisch, zumal sie teuer ist. Insofern … als schränkt eine Aussage ein. Wenngleich ist ein formelles „obwohl“, sofern bedeutet „unter der Voraussetzung, dass“; beide schicken das Verb ans Ende. Es sei denn nennt die eine Ausnahme von einer Aussage. Geschweige denn steht nach einer negativen Aussage und fügt etwas noch Unwahrscheinlicheres hinzu: Er kann sich kein Auto leisten, geschweige denn ein Haus.\nIn einem komplexen Satzgefüge können Nebensätze in anderen Nebensätzen stehen. Jeder Satz hat eine eigene Konjunktion oder ein Relativpronomen, sein Verb am Ende und seine Kommas. Beim Lesen suchen Sie zuerst den Hauptsatz und gehen dann Ebene für Ebene vor. Beim Schreiben fügen Sie immer nur eine Ebene hinzu und prüfen jede Verbstellung: Die Forscherin zeigte, dass die Methode, die sich im Labor bewährt hat, im Feld versagt.",
+      "examplesDe": [
+        "Die Studie ist überzeugend, zumal sie auf einer breiten Datenbasis beruht.",
+        "Sofern die Stichprobe repräsentativ ist, lassen sich die Ergebnisse verallgemeinern.",
+        "Er kann sich kein Auto leisten, geschweige denn ein Haus.",
+        "Die Forscherin zeigte, dass die Methode, die sich im Labor bewährt hat, im Feld versagt, weil die Bedingungen dort stärker variieren."
+      ]
+    },
+    {
+      "id": "c1-telc-vermutungsgrade-modalpartikeln",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "grammar",
+      "title": "Degrees of Certainty and Modal Particles",
+      "explanation": "German expresses how sure the speaker is with modal verbs and modal adverbs. Müssen means near certainty (Er muss krank sein), dürfte means high probability, können and könnte mean possibility. For the past, use the modal verb with the perfect infinitive: Er muss krank gewesen sein, Sie dürfte den Brief erhalten haben. Wollen + perfect infinitive reports a claim by the subject (Er will es bemerkt haben), and sollen reports what others say (Er soll geflohen sein). The adverbs form a scale from zweifellos and sicherlich through wahrscheinlich and vermutlich to möglicherweise and vielleicht.\nModal particles (ja, doch, mal, wohl, schon, bloß, etwa, denn, eben, halt) are small unstressed words that colour a sentence. They are typical of speaking and do not belong in academic writing. Doch mal softens a request (Komm doch mal vorbei), etwa shows surprise or suspicion (Hast du etwa das Fenster offen gelassen?), schon reassures or concedes a point (Das wird schon gut gehen), bloß adds urgency or exasperation (Was soll das bloß?), and ja wohl signals that the speaker takes something to be obvious (Das kann ja wohl nicht dein Ernst sein!).",
+      "examples": [
+        "Die Zeugin muss den Täter gesehen haben.",
+        "Der Vertrag dürfte inzwischen unterschrieben worden sein.",
+        "Das Projekt ist vermutlich gescheitert; zweifellos hatte es Schwächen.",
+        "Komm doch mal vorbei! Hast du etwa schon wieder die Schlüssel verloren?"
+      ],
+      "titleDe": "Grade der Gewissheit und Modalpartikeln",
+      "explanationDe": "Im Deutschen zeigen Modalverben und Modaladverbien, wie sicher sich der Sprecher ist. Müssen drückt fast sichere Annahme aus (Er muss krank sein), dürfte drückt hohe Wahrscheinlichkeit aus, können und könnte drücken Möglichkeit aus. Für die Vergangenheit steht das Modalverb mit dem Infinitiv Perfekt: Er muss krank gewesen sein, Sie dürfte den Brief erhalten haben. Wollen + Infinitiv Perfekt gibt eine Behauptung des Subjekts wieder (Er will es bemerkt haben), sollen gibt wieder, was andere sagen (Er soll geflohen sein). Die Adverbien bilden eine Skala von zweifellos und sicherlich über wahrscheinlich und vermutlich bis möglicherweise und vielleicht.\nModalpartikeln (ja, doch, mal, wohl, schon, bloß, etwa, denn, eben, halt) sind kleine, unbetonte Wörter, die einem Satz eine Färbung geben. Sie sind typisch für die gesprochene Sprache und gehören nicht in wissenschaftliche Texte. Doch mal macht eine Bitte freundlicher (Komm doch mal vorbei), etwa zeigt Überraschung oder Verdacht (Hast du etwa das Fenster offen gelassen?), schon beruhigt oder räumt etwas ein (Das wird schon gut gehen), bloß zeigt Dringlichkeit oder Ärger (Was soll das bloß?), und ja wohl zeigt, dass der Sprecher etwas für selbstverständlich hält (Das kann ja wohl nicht dein Ernst sein!).",
+      "examplesDe": [
+        "Die Zeugin muss den Täter gesehen haben.",
+        "Der Vertrag dürfte inzwischen unterschrieben worden sein.",
+        "Das Projekt ist vermutlich gescheitert; zweifellos hatte es Schwächen.",
+        "Komm doch mal vorbei! Hast du etwa schon wieder die Schlüssel verloren?"
+      ]
+    },
+    {
+      "id": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "grammar",
+      "title": "The Subjectless Passive and Information Structure",
+      "explanation": "Verbs without an accusative object can form a passive that has no subject at all: Hier wird nicht geraucht, Es wird gearbeitet. The action is in focus and the doer stays unnamed. The pronoun es appears only as a placeholder in the first position; it disappears as soon as another element takes the front: Heute wird gearbeitet, not Heute wird es gearbeitet. A dative object keeps its case: Dem Kunden wird sofort geholfen. Related impersonal constructions such as es geht um or es handelt sich um are just as common in academic texts.\nInformation structure explains word-order choices. The front field (Vorfeld) holds exactly one element, usually something already known that links back to the previous sentence. New information tends to come late in the sentence. Putting an object in front (Diesen Vorschlag lehne ich ab) emphasises it, and the passive moves the object into the subject position so that it can take the front: Der Bericht wurde von der Kommission geprüft.",
+      "examples": [
+        "Im Labor wird rund um die Uhr gearbeitet.",
+        "Dem Antragsteller wurde umgehend geholfen.",
+        "Diesen Einwand hat die Kommission nicht berücksichtigt.",
+        "Der Bericht wurde im Mai von der Kommission geprüft; es handelt sich um eine Pflichtprüfung."
+      ],
+      "titleDe": "Das subjektlose Passiv und die Informationsstruktur",
+      "explanationDe": "Verben ohne Akkusativobjekt können ein Passiv ganz ohne Subjekt bilden: Hier wird nicht geraucht, Es wird gearbeitet. Die Handlung steht im Mittelpunkt, wer sie ausführt, bleibt offen. Das Pronomen es steht nur als Platzhalter an erster Stelle; es fällt weg, sobald ein anderes Element vorn steht: Heute wird gearbeitet, nicht Heute wird es gearbeitet. Ein Dativobjekt behält seinen Kasus: Dem Kunden wird sofort geholfen. Auch unpersönliche Konstruktionen wie es geht um oder es handelt sich um sind in wissenschaftlichen Texten häufig.\nDie Informationsstruktur erklärt die Wortstellung. Im Vorfeld steht genau ein Element, meist etwas Bekanntes, das an den vorigen Satz anknüpft. Neue Information steht eher spät im Satz. Wenn ein Objekt vorn steht (Diesen Vorschlag lehne ich ab), wird es betont. Das Passiv macht das Objekt zum Subjekt, sodass es vorn stehen kann: Der Bericht wurde von der Kommission geprüft.",
+      "examplesDe": [
+        "Im Labor wird rund um die Uhr gearbeitet.",
+        "Dem Antragsteller wurde umgehend geholfen.",
+        "Diesen Einwand hat die Kommission nicht berücksichtigt.",
+        "Der Bericht wurde im Mai von der Kommission geprüft; es handelt sich um eine Pflichtprüfung."
+      ]
+    },
+    {
+      "id": "c1-telc-feste-praepositionalphrasen",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "grammar",
+      "title": "Fixed Prepositional Phrases in Formal Texts",
+      "explanation": "Formal and academic German likes fixed prepositional phrases that work like single prepositions. Learn each one together with its case: im Hinblick auf, in Bezug auf and mit Blick auf take the accusative; unter Berücksichtigung, in Anbetracht, im Rahmen, im Falle and unter Verwendung take the genitive; im Zusammenhang mit takes the dative.\nThey replace simpler words and make a text more precise. Im Hinblick auf die Kosten means \"with regard to the costs\", in Anbetracht der Lage means \"in view of the situation\", and im Rahmen der Tagung means \"as part of the conference\". The telc Sprachbausteine part often tests the fixed preposition inside the phrase (in Bezug auf, im Zusammenhang mit) and the case after it, so always learn the whole phrase.",
+      "examples": [
+        "Im Hinblick auf die steigenden Kosten wurde das Budget überprüft.",
+        "In Bezug auf die Methodik gibt es keine Einwände.",
+        "Unter Berücksichtigung aller Faktoren fiel die Entscheidung einstimmig.",
+        "Im Zusammenhang mit dem Skandal trat der Direktor zurück."
+      ],
+      "titleDe": "Feste Präpositionalverbindungen in formellen Texten",
+      "explanationDe": "Formelles und wissenschaftliches Deutsch benutzt gern feste Präpositionalverbindungen, die wie eine einzelne Präposition wirken. Lernen Sie jede zusammen mit ihrem Kasus: im Hinblick auf, in Bezug auf und mit Blick auf stehen mit dem Akkusativ; unter Berücksichtigung, in Anbetracht, im Rahmen, im Falle und unter Verwendung stehen mit dem Genitiv; im Zusammenhang mit steht mit dem Dativ.\nSie ersetzen einfachere Wörter und machen einen Text genauer. Im Hinblick auf die Kosten heißt „was die Kosten betrifft“, in Anbetracht der Lage heißt „angesichts der Lage“, im Rahmen der Tagung heißt „als Teil der Tagung“. In den Sprachbausteinen der telc-Prüfung wird oft die feste Präposition innerhalb der Wendung (in Bezug auf, im Zusammenhang mit) und der folgende Kasus geprüft. Lernen Sie deshalb immer die ganze Wendung.",
+      "examplesDe": [
+        "Im Hinblick auf die steigenden Kosten wurde das Budget überprüft.",
+        "In Bezug auf die Methodik gibt es keine Einwände.",
+        "Unter Berücksichtigung aller Faktoren fiel die Entscheidung einstimmig.",
+        "Im Zusammenhang mit dem Skandal trat der Direktor zurück."
+      ]
+    },
+    {
+      "id": "c1-telc-register-formell-neutral-umgangssprachlich",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "grammar",
+      "title": "Register: Formal, Neutral and Colloquial German",
+      "explanation": "The same message can be said in three registers, and at C1 you are expected to choose the right one for the situation. Formal German (gehoben, amtlich) uses nominal style, the passive and precise verbs: Ich ersuche Sie, mir die Unterlagen zukommen zu lassen. Neutral German is the standard for most texts and conversations: Bitte schicken Sie mir die Unterlagen. Colloquial German uses short forms, filler words and informal vocabulary: Schick mir mal die Unterlagen.\nVocabulary often comes in triples: erhalten (formal), bekommen (neutral), kriegen (colloquial); benötigen, brauchen; beginnen, anfangen, loslegen; Mittel, Geld, Kohle. A letter to an authority or a lecture needs the formal or neutral level, while a chat with friends needs the colloquial one. The telc exam checks this in the writing part and in the oral presentation, where a colloquial slip lowers your mark for style.",
+      "examples": [
+        "Ich ersuche Sie, mir die Unterlagen zukommen zu lassen. (formell)",
+        "Bitte schicken Sie mir die Unterlagen. (neutral)",
+        "Schick mir mal die Unterlagen. (umgangssprachlich)",
+        "Wir haben Ihre Bewerbung erhalten; sie wird derzeit geprüft."
+      ],
+      "titleDe": "Register: formelles, neutrales und umgangssprachliches Deutsch",
+      "explanationDe": "Dieselbe Aussage können Sie in drei Registern sagen. Auf C1 müssen Sie das passende Register für die Situation wählen. Formelles Deutsch (gehoben, amtlich) benutzt Nominalstil, Passiv und genaue Verben: Ich ersuche Sie, mir die Unterlagen zukommen zu lassen. Neutrales Deutsch ist der Standard für die meisten Texte und Gespräche: Bitte schicken Sie mir die Unterlagen. Umgangssprachliches Deutsch hat kurze Formen, Füllwörter und lockere Wörter: Schick mir mal die Unterlagen.\nWörter kommen oft in Dreiergruppen: erhalten (formell), bekommen (neutral), kriegen (umgangssprachlich); benötigen, brauchen; beginnen, anfangen, loslegen; Mittel, Geld, Kohle. Ein Brief an eine Behörde oder ein Vortrag braucht die formelle oder neutrale Ebene, ein Gespräch mit Freunden die umgangssprachliche. Die telc-Prüfung prüft das im schriftlichen Ausdruck und in der Präsentation. Ein umgangssprachlicher Ausrutscher kostet Punkte beim Stil.",
+      "examplesDe": [
+        "Ich ersuche Sie, mir die Unterlagen zukommen zu lassen. (formell)",
+        "Bitte schicken Sie mir die Unterlagen. (neutral)",
+        "Schick mir mal die Unterlagen. (umgangssprachlich)",
+        "Wir haben Ihre Bewerbung erhalten; sie wird derzeit geprüft."
+      ]
+    },
+    {
+      "id": "c1-telc-wortbildung-komposita-ableitung-praefixe",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "grammar",
+      "title": "Word Formation: Compounds, Derivation and Verb Prefixes",
+      "explanation": "German builds long words from short parts, and understanding the parts lets you decode unknown words. In a compound the last noun decides the gender and the basic meaning: die Studienfinanzierung is a kind of Finanzierung. Between the parts there is sometimes a linking element: Forschung + s + Ergebnis = das Forschungsergebnis.\nDerivation uses suffixes and prefixes. Nouns are formed with -ung, -heit, -keit, -schaft and -tum (ehrlich → die Ehrlichkeit). Adjectives use -bar (can be done: beweisbar), -los, -haft and -lich, and un- reverses the meaning (unbeweisbar).\nVerb prefixes change the meaning. Separable prefixes (ab-, an-, auf-, aus-, durch- in many verbs) split off: Sie führt das Experiment durch. Inseparable prefixes (be-, ent-, er-, ver-, zer-, miss-) never split: Sie erforscht das Phänomen.",
+      "examples": [
+        "Der Forschungsförderungsantrag wurde abgelehnt.",
+        "Die These ist unbeweisbar.",
+        "Die Gruppe führt das Experiment morgen durch.",
+        "Die Zuverlässigkeit der Daten wurde von mehreren Gutachtern bestätigt."
+      ],
+      "titleDe": "Wortbildung: Komposita, Ableitung und Verbpräfixe",
+      "explanationDe": "Das Deutsche baut lange Wörter aus kurzen Teilen. Wenn Sie die Teile verstehen, können Sie unbekannte Wörter erschließen. Im Kompositum bestimmt das letzte Nomen den Artikel und die Grundbedeutung: Die Studienfinanzierung ist eine Art Finanzierung. Zwischen den Teilen steht manchmal ein Fugenelement: Forschung + s + Ergebnis = das Forschungsergebnis.\nBei der Ableitung benutzt man Suffixe und Präfixe. Nomen entstehen mit -ung, -heit, -keit, -schaft und -tum (ehrlich → die Ehrlichkeit). Adjektive bilden Sie mit -bar (man kann es tun: beweisbar), -los, -haft und -lich, und un- kehrt die Bedeutung um (unbeweisbar).\nVerbpräfixe verändern die Bedeutung. Trennbare Präfixe (ab-, an-, auf-, aus-, bei vielen Verben auch durch-) werden abgetrennt: Sie führt das Experiment durch. Untrennbare Präfixe (be-, ent-, er-, ver-, zer-, miss-) werden nie abgetrennt: Sie erforscht das Phänomen.",
+      "examplesDe": [
+        "Der Forschungsförderungsantrag wurde abgelehnt.",
+        "Die These ist unbeweisbar.",
+        "Die Gruppe führt das Experiment morgen durch.",
+        "Die Zuverlässigkeit der Daten wurde von mehreren Gutachtern bestätigt."
+      ]
+    },
+    {
+      "id": "c1-telc-vocab-wirtschaft-unternehmen",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "vocabulary",
+      "title": "Vocabulary: The Economy, Globalisation and Business Leadership",
+      "explanation": "The economy and globalisation: die Globalisierung, die Lieferkette (supply chain), die Wertschöpfung (value creation), der Protektionismus (protecting domestic business through tariffs), das Handelsabkommen (trade agreement), die Inflation, die Wettbewerbsfähigkeit (competitiveness).\nBusiness and leadership: die Geschäftsführung (management), die Führungskraft (manager), die Belegschaft (workforce), der Aufsichtsrat (supervisory board), die Unternehmenskultur (corporate culture), die Fusion (merger), delegieren (to delegate). Both themes appear in telc reading texts and in the discussion part of the oral exam.",
+      "examples": [
+        "Die Pandemie hat gezeigt, wie verwundbar globale Lieferketten sind.",
+        "Hohe Zölle gelten als typisches Instrument des Protektionismus.",
+        "Der Aufsichtsrat bestellt und überwacht den Vorstand.",
+        "Eine offene Unternehmenskultur setzt voraus, dass Führungskräfte Verantwortung delegieren."
+      ],
+      "titleDe": "Wortschatz: Wirtschaft, Globalisierung und Unternehmensführung",
+      "explanationDe": "Wirtschaft und Globalisierung: die Globalisierung, die Lieferkette (die Schritte der Produktion bis zum fertigen Produkt), die Wertschöpfung (der Wert, der durch Produktion entsteht), der Protektionismus (Schutz der eigenen Wirtschaft durch Zölle), das Handelsabkommen (Vertrag zwischen Staaten über Handel), die Inflation, die Wettbewerbsfähigkeit.\nUnternehmen und Führung: die Geschäftsführung, die Führungskraft, die Belegschaft (alle Mitarbeitenden), der Aufsichtsrat (kontrolliert den Vorstand), die Unternehmenskultur, die Fusion (zwei Firmen werden eine), delegieren (Aufgaben an andere abgeben). Beide Themen kommen in den Lesetexten der telc-Prüfung und in der Diskussion der mündlichen Prüfung vor.",
+      "examplesDe": [
+        "Die Pandemie hat gezeigt, wie verwundbar globale Lieferketten sind.",
+        "Hohe Zölle gelten als typisches Instrument des Protektionismus.",
+        "Der Aufsichtsrat bestellt und überwacht den Vorstand.",
+        "Eine offene Unternehmenskultur setzt voraus, dass Führungskräfte Verantwortung delegieren."
+      ]
+    },
+    {
+      "id": "c1-telc-vocab-recht-demokratie",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Law, Justice and Democratic Society",
+      "explanation": "Law and justice: der Rechtsstaat (state governed by law), die Grundrechte (fundamental rights), die Unschuldsvermutung (presumption of innocence), das Urteil (judgment), die Klage (lawsuit), die Berufung (appeal), der Grundsatz (principle).\nDemocracy and civil society: die Zivilgesellschaft (civil society), die Gewaltenteilung (separation of powers), die Partizipation (participation), der Volksentscheid (referendum), die Bürgerinitiative (citizens' initiative), das Gemeinwohl (common good), die Opposition. These words are typical in telc texts about politics and in the discussion topics.",
+      "examples": [
+        "Im Rechtsstaat sind alle Staatsorgane an das Gesetz gebunden.",
+        "Nach der Unschuldsvermutung muss der Staat die Schuld beweisen.",
+        "Die Gewaltenteilung verhindert, dass sich Macht an einer Stelle sammelt.",
+        "Eine Bürgerinitiative sammelte Unterschriften für einen Volksentscheid."
+      ],
+      "titleDe": "Wortschatz: Recht, Gerechtigkeit und demokratische Gesellschaft",
+      "explanationDe": "Recht und Gerechtigkeit: der Rechtsstaat (ein Staat, in dem das Recht gilt), die Grundrechte, die Unschuldsvermutung (jeder gilt als unschuldig, bis seine Schuld bewiesen ist), das Urteil, die Klage, die Berufung (man ruft die nächste Instanz an), der Grundsatz.\nDemokratie und Zivilgesellschaft: die Zivilgesellschaft (Bürger, die sich freiwillig engagieren), die Gewaltenteilung (Gesetzgebung, Regierung und Gerichte sind getrennt), die Partizipation, der Volksentscheid (Abstimmung der Bürger über eine Sachfrage), die Bürgerinitiative, das Gemeinwohl, die Opposition. Diese Wörter kommen oft in telc-Texten über Politik und in den Diskussionsthemen vor.",
+      "examplesDe": [
+        "Im Rechtsstaat sind alle Staatsorgane an das Gesetz gebunden.",
+        "Nach der Unschuldsvermutung muss der Staat die Schuld beweisen.",
+        "Die Gewaltenteilung verhindert, dass sich Macht an einer Stelle sammelt.",
+        "Eine Bürgerinitiative sammelte Unterschriften für einen Volksentscheid."
+      ]
+    },
+    {
+      "id": "c1-telc-vocab-technikethik-medienwandel",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Technology Ethics, AI and the Changing Media",
+      "explanation": "Technology ethics and AI: der Algorithmus, die Verzerrung (bias), die Transparenz, die Nachvollziehbarkeit (traceability), die Haftung (liability), der Datenschutz (data protection), die Überwachung (surveillance), autonome Systeme.\nJournalism and media change: die Pressefreiheit, die Recherche, recherchieren, die Desinformation (deliberately false information), die Filterblase (filter bubble), die Paywall, die Meinungsbildung (forming of opinion), die Schlagzeile. These words appear in discussions about digital change and in newspaper texts at C1.",
+      "examples": [
+        "Ein Algorithmus kann Vorurteile aus den Trainingsdaten übernehmen.",
+        "Wer haftet, wenn ein autonomes Fahrzeug einen Unfall verursacht?",
+        "Die Pressefreiheit ist eine Voraussetzung unabhängiger Meinungsbildung.",
+        "In der Filterblase sehen Nutzer vor allem Beiträge, die ihre Ansicht bestätigen."
+      ],
+      "titleDe": "Wortschatz: Technikethik, künstliche Intelligenz und Medienwandel",
+      "explanationDe": "Technikethik und künstliche Intelligenz: der Algorithmus, die Verzerrung (englisch: bias), die Transparenz, die Nachvollziehbarkeit (man kann verstehen, wie etwas entschieden wurde), die Haftung (rechtliche Verantwortung für einen Schaden), der Datenschutz, die Überwachung, autonome Systeme.\nJournalismus und Medienwandel: die Pressefreiheit, die Recherche, recherchieren, die Desinformation (absichtlich verbreitete falsche Informationen), die Filterblase, die Paywall, die Meinungsbildung, die Schlagzeile. Diese Wörter kommen in Diskussionen über den digitalen Wandel und in Zeitungstexten auf C1 oft vor.",
+      "examplesDe": [
+        "Ein Algorithmus kann Vorurteile aus den Trainingsdaten übernehmen.",
+        "Wer haftet, wenn ein autonomes Fahrzeug einen Unfall verursacht?",
+        "Die Pressefreiheit ist eine Voraussetzung unabhängiger Meinungsbildung.",
+        "In der Filterblase sehen Nutzer vor allem Beiträge, die ihre Ansicht bestätigen."
+      ]
+    },
+    {
+      "id": "c1-telc-vocab-sprache-literatur",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Language, Identity, Literature and Cultural Debate",
+      "explanation": "Language and identity: die Mehrsprachigkeit (multilingualism), zweisprachig, der Dialekt, der Spracherwerb (language acquisition), der Sprachwandel (language change), der Anglizismus, die Zugehörigkeit (belonging), die Herkunftssprache (heritage language).\nLiterature and cultural debate: die Rezension (review), der Kanon (canon), das Feuilleton (arts pages of a newspaper), der Erzähler (narrator), das Motiv, die Epoche (literary period), die Gattung (genre), die Interpretation. Both themes appear in reading texts about culture and in discussion topics.",
+      "examples": [
+        "Viele Kinder wachsen mehrsprachig auf und wechseln mühelos zwischen den Sprachen.",
+        "Der Sprachwandel zeigt sich unter anderem in der wachsenden Zahl von Anglizismen.",
+        "Die Rezension im Feuilleton lobte den Roman als sprachlich präzise.",
+        "Über die Zusammensetzung des literarischen Kanons wird seit Jahren gestritten."
+      ],
+      "titleDe": "Wortschatz: Sprache, Identität, Literatur und Kulturdebatte",
+      "explanationDe": "Sprache und Identität: die Mehrsprachigkeit, zweisprachig, der Dialekt, der Spracherwerb (wie man eine Sprache lernt), der Sprachwandel (Veränderung einer Sprache), der Anglizismus (englisches Wort im Deutschen), die Zugehörigkeit (das Gefühl, zu einer Gruppe zu gehören), die Herkunftssprache (die Sprache der Familie).\nLiteratur und Kulturdebatte: die Rezension (kritische Besprechung), der Kanon (Werke, die als besonders wichtig gelten), das Feuilleton (Kulturteil einer Zeitung), der Erzähler, das Motiv, die Epoche, die Gattung, die Interpretation. Beide Themen kommen in Lesetexten über Kultur und in Diskussionsthemen vor.",
+      "examplesDe": [
+        "Viele Kinder wachsen mehrsprachig auf und wechseln mühelos zwischen den Sprachen.",
+        "Der Sprachwandel zeigt sich unter anderem in der wachsenden Zahl von Anglizismen.",
+        "Die Rezension im Feuilleton lobte den Roman als sprachlich präzise.",
+        "Über die Zusammensetzung des literarischen Kanons wird seit Jahren gestritten."
+      ]
+    },
+    {
+      "id": "c1-telc-vocab-psychologie-medizin",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Psychology, Behaviour, Medicine and Bioethics",
+      "explanation": "Psychology and behaviour: die Wahrnehmung (perception), die Resilienz (resilience), das Vorurteil (prejudice), der Gruppendruck (peer pressure), die Motivation, das Gedächtnis (memory), die Selbstwirksamkeit (self-efficacy).\nMedicine and bioethics: die Prävention (prevention), die Diagnose, die Therapie, die Nebenwirkung (side effect), die Patientenverfügung (advance directive), die Einwilligung (informed consent), die Krankenversicherung. These words appear in reading texts about health and in the oral discussion.",
+      "examples": [
+        "Resilienz hilft Menschen, Krisen zu bewältigen, ohne langfristig Schaden zu nehmen.",
+        "Vorurteile entstehen oft aus der selektiven Wahrnehmung einzelner Erfahrungen.",
+        "Eine wirksame Prävention kann langfristig die Kosten im Gesundheitswesen senken.",
+        "Vor jeder Operation muss der Patient seine Einwilligung geben."
+      ],
+      "titleDe": "Wortschatz: Psychologie, Verhalten, Medizin und Bioethik",
+      "explanationDe": "Psychologie und Verhalten: die Wahrnehmung, die Resilienz (psychische Widerstandskraft), das Vorurteil, der Gruppendruck, die Motivation, das Gedächtnis, die Selbstwirksamkeit (der Glaube, etwas selbst schaffen zu können).\nMedizin und Bioethik: die Prävention (Vorbeugung), die Diagnose, die Therapie, die Nebenwirkung, die Patientenverfügung (man legt im Voraus fest, welche Behandlung man will), die Einwilligung (Zustimmung nach Aufklärung), die Krankenversicherung. Diese Wörter kommen in Lesetexten über Gesundheit und in der mündlichen Diskussion vor.",
+      "examplesDe": [
+        "Resilienz hilft Menschen, Krisen zu bewältigen, ohne langfristig Schaden zu nehmen.",
+        "Vorurteile entstehen oft aus der selektiven Wahrnehmung einzelner Erfahrungen.",
+        "Eine wirksame Prävention kann langfristig die Kosten im Gesundheitswesen senken.",
+        "Vor jeder Operation muss der Patient seine Einwilligung geben."
+      ]
+    },
+    {
+      "id": "c1-telc-vocab-geschichte-werte",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "vocabulary",
+      "title": "Vocabulary: History, Remembrance Culture, Values and Ethics",
+      "explanation": "History and remembrance: die Erinnerungskultur (the way a society remembers its past), die Aufarbeitung (critical examination of the past), der Zeitzeuge (eyewitness), die Gedenkstätte (memorial site), die Zäsur (turning point), die Verdrängung (repression, denial), die Wiedervereinigung (reunification).\nValues and philosophy: das Dilemma, die Menschenwürde (human dignity), das Gewissen (conscience), die Verantwortungsethik (ethics of responsibility), der Relativismus (relativism), die Tugend (virtue), die Pflicht (duty). These words appear in C1 reading texts, in essays and in the discussion part of the oral exam.",
+      "examples": [
+        "Zeitzeugen berichten in Schulen von ihren Erfahrungen und halten so die Erinnerung lebendig.",
+        "Die Aufarbeitung der Diktatur dauerte Jahrzehnte und ist bis heute nicht abgeschlossen.",
+        "Die Menschenwürde ist nach dem Grundgesetz unantastbar.",
+        "Wer zwischen zwei gleichwertigen Pflichten wählen muss, steht vor einem Dilemma."
+      ],
+      "titleDe": "Wortschatz: Geschichte, Erinnerungskultur, Werte und Ethik",
+      "explanationDe": "Geschichte und Erinnerung: die Erinnerungskultur (wie eine Gesellschaft mit ihrer Vergangenheit umgeht), die Aufarbeitung (kritische Auseinandersetzung mit der Vergangenheit), der Zeitzeuge (ein Mensch, der ein Ereignis selbst erlebt hat), die Gedenkstätte, die Zäsur (ein Einschnitt, der eine Epoche beendet), die Verdrängung, die Wiedervereinigung.\nWerte und Philosophie: das Dilemma, die Menschenwürde, das Gewissen, die Verantwortungsethik, der Relativismus (alle Werte gelten nur im Verhältnis zu etwas anderem), die Tugend, die Pflicht. Diese Wörter kommen in Lesetexten auf C1, in Aufsätzen und in der mündlichen Diskussion vor.",
+      "examplesDe": [
+        "Zeitzeugen berichten in Schulen von ihren Erfahrungen und halten so die Erinnerung lebendig.",
+        "Die Aufarbeitung der Diktatur dauerte Jahrzehnte und ist bis heute nicht abgeschlossen.",
+        "Die Menschenwürde ist nach dem Grundgesetz unantastbar.",
+        "Wer zwischen zwei gleichwertigen Pflichten wählen muss, steht vor einem Dilemma."
+      ]
+    },
+    {
+      "id": "c1-telc-vocab-energie-umweltpolitik",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Energy, Resources and Environmental Policy",
+      "explanation": "Energy policy: die Energiewende (shift from fossil to renewable energy), erneuerbare Energien (renewable energy), der Kohleausstieg (coal phase-out), der Netzausbau (expansion of the grid), die Versorgungssicherheit (security of supply), die Subvention (subsidy), die Emissionen (emissions).\nResources and environment: die Ressourcenschonung (conservation of resources), die Kreislaufwirtschaft (circular economy), die CO2-Bepreisung (carbon pricing), die Nachhaltigkeit. Texts at C1 often weigh costs against benefits, so the vocabulary is used together with connectors such as zumal or sofern.",
+      "examples": [
+        "Der Kohleausstieg gelingt nur, wenn der Netzausbau mit dem Ausbau der erneuerbaren Energien Schritt hält.",
+        "Kritiker bemängeln, dass Subventionen für fossile Energieträger den Klimaschutz unterlaufen.",
+        "Die Versorgungssicherheit muss auch bei Windstille gewährleistet sein.",
+        "In einer Kreislaufwirtschaft werden Rohstoffe wiederverwertet, statt entsorgt zu werden."
+      ],
+      "titleDe": "Wortschatz: Energie, Ressourcen und Umweltpolitik",
+      "explanationDe": "Energiepolitik: die Energiewende (Umstellung von fossilen auf erneuerbare Energien), erneuerbare Energien, der Kohleausstieg (Ende der Energiegewinnung aus Kohle), der Netzausbau (Ausbau der Stromleitungen), die Versorgungssicherheit (Energie ist immer zuverlässig verfügbar), die Subvention (staatliche Finanzhilfe), die Emissionen (Schadstoffe, die in die Luft gelangen).\nRessourcen und Umwelt: die Ressourcenschonung, die Kreislaufwirtschaft (Rohstoffe werden möglichst lange genutzt und wiederverwertet), die CO2-Bepreisung (ein Preis für den Ausstoß von CO2), die Nachhaltigkeit. Texte auf C1 wägen oft Kosten und Nutzen ab, deshalb braucht man diese Wörter zusammen mit Konnektoren wie zumal oder sofern.",
+      "examplesDe": [
+        "Der Kohleausstieg gelingt nur, wenn der Netzausbau mit dem Ausbau der erneuerbaren Energien Schritt hält.",
+        "Kritiker bemängeln, dass Subventionen für fossile Energieträger den Klimaschutz unterlaufen.",
+        "Die Versorgungssicherheit muss auch bei Windstille gewährleistet sein.",
+        "In einer Kreislaufwirtschaft werden Rohstoffe wiederverwertet, statt entsorgt zu werden."
+      ]
+    },
+    {
+      "id": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "speaking",
+      "title": "Moderating a Discussion and Persuading with Rhetorical Devices",
+      "explanation": "A moderator opens, steers and closes a discussion without taking sides. Open with Herzlich willkommen zu unserer Diskussion über … and name the question. Give the floor politely: Frau Said, möchten Sie dazu etwas sagen? Summarise: Fassen wir kurz zusammen: Herr Lang hat betont, dass … Then look for common ground: Gibt es einen Punkt, auf den wir uns alle einigen können?\nPersuasive speakers use rhetorical devices. A rhetorical question needs no answer (Was nützt die beste Regel, wenn sich niemand daran hält?). A triad of three items sounds complete (Mut, Wissen und Ausdauer). An antithesis sets two ideas against each other (Nicht die Technik ist das Problem, sondern ihr Einsatz). Use a device only where it supports an argument. In the telc discussion, both skills show that you can lead and convince at C1 level.",
+      "examples": [
+        "Herzlich willkommen zu unserer Diskussion über Studiengebühren.",
+        "Fassen wir kurz zusammen: Herr Lang ist dafür, Frau Said dagegen.",
+        "Was nützt die beste Regel, wenn sich niemand daran hält?",
+        "Nicht die Technik ist das Problem, sondern ihr Einsatz."
+      ],
+      "titleDe": "Eine Diskussion moderieren und mit rhetorischen Mitteln überzeugen",
+      "explanationDe": "Ein Moderator eröffnet, steuert und beendet eine Diskussion, ohne Partei zu ergreifen. Eröffnen Sie mit Herzlich willkommen zu unserer Diskussion über … und nennen Sie die Frage. Erteilen Sie höflich das Wort: Frau Said, möchten Sie dazu etwas sagen? Fassen Sie zusammen: Fassen wir kurz zusammen: Herr Lang hat betont, dass … Suchen Sie dann Gemeinsamkeiten: Gibt es einen Punkt, auf den wir uns alle einigen können?\nÜberzeugende Redner benutzen rhetorische Mittel. Eine rhetorische Frage braucht keine Antwort (Was nützt die beste Regel, wenn sich niemand daran hält?). Eine Dreierfigur aus drei Gliedern klingt vollständig (Mut, Wissen und Ausdauer). Eine Gegenüberstellung stellt zwei Gedanken gegeneinander (Nicht die Technik ist das Problem, sondern ihr Einsatz). Setzen Sie ein Mittel nur dort ein, wo es ein Argument stützt. In der telc-Diskussion zeigen beide Fähigkeiten, dass Sie auf C1-Niveau führen und überzeugen können.",
+      "examplesDe": [
+        "Herzlich willkommen zu unserer Diskussion über Studiengebühren.",
+        "Fassen wir kurz zusammen: Herr Lang ist dafür, Frau Said dagegen.",
+        "Was nützt die beste Regel, wenn sich niemand daran hält?",
+        "Nicht die Technik ist das Problem, sondern ihr Einsatz."
+      ]
+    },
+    {
+      "id": "c1-telc-schreiben-quellen-umformulieren",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "writing",
+      "title": "Reporting Sources and Reformulating a Text for Another Audience",
+      "explanation": "When you report a source, you paraphrase: you keep the meaning but change the wording and the structure. Name the source first (Laut der Studie …, Die Autorin betont, dass …), use Konjunktiv I or a reporting verb for what the source says, and put in quotation marks only the passages you quote word for word (Die Autorin formuliert es so: „…“). Never change the meaning, and never copy whole sentences without marking them. Numbers and recommendations must be reported exactly.\nReformulating a text for another audience means changing the register. A formal report says Die Beschäftigten waren erheblichen Belastungen ausgesetzt, a text for students may say Viele Beschäftigte standen unter großem Druck. For a younger or less expert audience, explain technical words, use shorter sentences and add an example. The telc writing and speaking parts reward a precise choice of register.",
+      "examples": [
+        "Laut der Studie fühlt sich die Mehrheit der Befragten im Homeoffice konzentrierter.",
+        "Die Autorin formuliert es so: „Produktivität ist keine Frage des Ortes.“",
+        "Die Beschäftigten waren erheblichen Belastungen ausgesetzt. (formell) – Viele standen unter großem Druck. (für Studierende)",
+        "Für Schülerinnen und Schüler erklären Sie den Begriff „Lieferkette“ mit einem Beispiel."
+      ],
+      "titleDe": "Quellen wiedergeben und einen Text für ein anderes Publikum umformulieren",
+      "explanationDe": "Wenn Sie eine Quelle wiedergeben, formulieren Sie um: Die Bedeutung bleibt, aber Wortwahl und Aufbau ändern sich. Nennen Sie zuerst die Quelle (Laut der Studie …, Die Autorin betont, dass …). Benutzen Sie für die Aussagen der Quelle den Konjunktiv I oder ein Verb des Berichtens. Nur was Sie wörtlich übernehmen, setzen Sie in Anführungszeichen (Die Autorin formuliert es so: „…“). Verändern Sie nie die Bedeutung, und schreiben Sie keine ganzen Sätze ab, ohne sie zu kennzeichnen. Zahlen und Empfehlungen müssen genau wiedergegeben werden.\nEinen Text für ein anderes Publikum umzuformulieren heißt, das Register zu ändern. Ein formeller Bericht sagt Die Beschäftigten waren erheblichen Belastungen ausgesetzt, ein Text für Studierende sagt vielleicht Viele Beschäftigte standen unter großem Druck. Für ein jüngeres oder weniger fachkundiges Publikum erklären Sie Fachwörter, schreiben kürzere Sätze und geben ein Beispiel. Die telc-Prüfung belohnt die genaue Wahl des Registers.",
+      "examplesDe": [
+        "Laut der Studie fühlt sich die Mehrheit der Befragten im Homeoffice konzentrierter.",
+        "Die Autorin formuliert es so: „Produktivität ist keine Frage des Ortes.“",
+        "Die Beschäftigten waren erheblichen Belastungen ausgesetzt. (formell) – Viele standen unter großem Druck. (für Studierende)",
+        "Für Schülerinnen und Schüler erklären Sie den Begriff „Lieferkette“ mit einem Beispiel."
+      ]
+    },
+    {
+      "id": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "speaking",
+      "title": "Hedging Statements and Drawing Conclusions with Recommendations",
+      "explanation": "At C1 you rarely state something as absolute truth. You qualify it (relativieren): tendenziell, in gewisser Hinsicht, bis zu einem gewissen Grad, nicht zwingend, in vielen Fällen. You limit a claim with allerdings, freilich or sofern, and you soften it with modal verbs and adverbs such as dürfte or möglicherweise (see the lesson on degrees of certainty). Compare Online-Lernen ist besser with Online-Lernen ist in vielen Fällen vorteilhaft, aber nicht zwingend besser.\nA presentation or discussion ends with a conclusion and, often, a recommendation. Draw the conclusion from evidence: Aus diesen Zahlen lässt sich schließen, dass …; Daraus folgt, dass … . Recommend politely rather than command: Es empfiehlt sich, …; Ich schlage vor, …; Man sollte prüfen, ob … .",
+      "examples": [
+        "Online-Lernen ist in vielen Fällen vorteilhaft, aber nicht zwingend besser.",
+        "Das trifft nur bis zu einem gewissen Grad zu.",
+        "Aus diesen Zahlen lässt sich schließen, dass das Angebot gut genutzt wird.",
+        "Es empfiehlt sich, das Angebot zunächst in einer Pilotphase zu testen."
+      ],
+      "titleDe": "Aussagen relativieren und Schlussfolgerungen mit Empfehlungen ziehen",
+      "explanationDe": "Auf C1 stellen Sie selten etwas als absolute Wahrheit dar. Sie relativieren: tendenziell, in gewisser Hinsicht, bis zu einem gewissen Grad, nicht zwingend, in vielen Fällen. Sie schränken eine Aussage mit allerdings, freilich oder sofern ein und schwächen sie mit Modalverben und Adverbien wie dürfte oder möglicherweise ab (siehe die Lektion zu den Graden der Gewissheit). Vergleichen Sie Online-Lernen ist besser mit Online-Lernen ist in vielen Fällen vorteilhaft, aber nicht zwingend besser.\nEine Präsentation oder Diskussion endet mit einem Fazit und oft mit einer Empfehlung. Ziehen Sie die Schlussfolgerung aus Belegen: Aus diesen Zahlen lässt sich schließen, dass …; Daraus folgt, dass … . Empfehlen Sie höflich, statt zu befehlen: Es empfiehlt sich, …; Ich schlage vor, …; Man sollte prüfen, ob … .",
+      "examplesDe": [
+        "Online-Lernen ist in vielen Fällen vorteilhaft, aber nicht zwingend besser.",
+        "Das trifft nur bis zu einem gewissen Grad zu.",
+        "Aus diesen Zahlen lässt sich schließen, dass das Angebot gut genutzt wird.",
+        "Es empfiehlt sich, das Angebot zunächst in einer Pilotphase zu testen."
+      ]
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "reading",
+      "title": "telc Reading Part 2: Matching Questions to Paragraphs (Selective Reading)",
+      "explanation": "In telc C1 Reading Part 2 (Selektives Verstehen, 25 minutes, 12 points) you read one text divided into the paragraphs a to e, plus six questions. For each question you decide in which paragraph the answer is found. There is only one right solution per question, but each paragraph can answer several questions, and a paragraph may answer none.\nThe questions paraphrase the text, so identical words are often a trap. Read a question first and underline the kind of information it wants (a reason, a number, a criticism, a solution, a condition). Then scan the paragraphs for that kind of information and compare the meaning, not the words. Do not read every paragraph word by word: this part tests selective reading, not global understanding. If two paragraphs seem to fit, check which one answers the question completely.",
+      "examples": [
+        "Frage: Wo wird ein Vorschlag zur Finanzierung gemacht? Gesucht ist ein Vorschlag, kein bestimmtes Wort.",
+        "Ein Absatz kann zwei Fragen beantworten, zum Beispiel eine zu Kosten und eine zu Kritik an der Finanzierung.",
+        "Frage: In welchem Absatz geht es um Nachteile für Anwohner? Gesucht ist eine Auswirkung auf eine Gruppe."
+      ],
+      "titleDe": "telc Leseverstehen Teil 2: Fragen den Absätzen zuordnen (Selektives Verstehen)",
+      "explanationDe": "Im telc-C1-Leseverstehen Teil 2 (Selektives Verstehen, 25 Minuten, 12 Punkte) lesen Sie einen Text mit den Absätzen a bis e und sechs Fragen. Zu jeder Frage entscheiden Sie, in welchem Absatz die Antwort steht. Pro Frage gibt es nur eine richtige Lösung, aber ein Absatz kann mehrere Fragen beantworten, und ein Absatz kann auch keine Frage beantworten.\nDie Fragen umschreiben den Text, deshalb sind gleiche Wörter oft eine Falle. Lesen Sie zuerst die Frage und unterstreichen Sie, welche Art von Information gesucht wird (ein Grund, eine Zahl, eine Kritik, eine Lösung, eine Bedingung). Suchen Sie dann in den Absätzen nach dieser Information und vergleichen Sie die Bedeutung, nicht die Wörter. Lesen Sie nicht jeden Absatz Wort für Wort: Dieser Teil prüft das selektive Lesen, nicht das globale Verstehen. Wenn zwei Absätze passen, prüfen Sie, welcher die Frage vollständig beantwortet.",
+      "examplesDe": [
+        "Frage: Wo wird ein Vorschlag zur Finanzierung gemacht? Gesucht ist ein Vorschlag, kein bestimmtes Wort.",
+        "Ein Absatz kann zwei Fragen beantworten, zum Beispiel eine zu Kosten und eine zu Kritik an der Finanzierung.",
+        "Frage: In welchem Absatz geht es um Nachteile für Anwohner? Gesucht ist eine Auswirkung auf eine Gruppe."
+      ]
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "reading",
+      "title": "telc Reading Part 3: Right, Wrong or Not in the Text, and Choosing a Heading",
+      "explanation": "In telc C1 Reading Part 3 (Detail- und Globalverstehen, 25 minutes, 24 points) you read one long text and eleven statements. For each statement you decide: richtig (+), falsch (–) or nicht im Text (x). In task 12 you choose the heading (a, b or c) that best matches the message of the whole text.\nChoose + when the text says the same in other words. Choose – when the text says the opposite or gives a different detail (a number, a reason, a person). Choose x when the topic sounds plausible but the text says nothing about it: never use your own knowledge. A common trap is a statement that adds a word like immer, ausschließlich or bereits that the text does not support. For the heading, ask which one covers the whole text; wrong headings are too narrow (one detail), too extreme, or about another topic.",
+      "examples": [
+        "Text: „Das Museum ist montags geschlossen.“ Aussage: „Das Museum ist am Montag geöffnet.“ Lösung: falsch (–).",
+        "Text: „Das Museum ist montags geschlossen.“ Aussage: „Das Museum besitzt einen Skulpturengarten.“ Lösung: nicht im Text (x).",
+        "Die Aussage „Alle Besucher kommen aus dem Ausland“ ist verdächtig, weil „alle“ selten im Text steht."
+      ],
+      "titleDe": "telc Leseverstehen Teil 3: richtig, falsch oder nicht im Text, und die passende Überschrift",
+      "explanationDe": "Im telc-C1-Leseverstehen Teil 3 (Detail- und Globalverstehen, 25 Minuten, 24 Punkte) lesen Sie einen langen Text und elf Aussagen. Zu jeder Aussage entscheiden Sie: richtig (+), falsch (–) oder nicht im Text (x). In Aufgabe 12 wählen Sie die Überschrift (a, b oder c), die zur Aussage des ganzen Textes am besten passt.\nWählen Sie +, wenn der Text dasselbe mit anderen Worten sagt. Wählen Sie –, wenn der Text das Gegenteil sagt oder ein anderes Detail nennt (eine Zahl, einen Grund, eine Person). Wählen Sie x, wenn das Thema möglich klingt, der Text aber nichts dazu sagt: Benutzen Sie nie Ihr eigenes Wissen. Eine häufige Falle ist eine Aussage mit einem Wort wie immer, ausschließlich oder bereits, das der Text nicht stützt. Bei der Überschrift fragen Sie, welche den ganzen Text abdeckt. Falsche Überschriften sind zu eng (nur ein Detail), zu extrem oder passen zu einem anderen Thema.",
+      "examplesDe": [
+        "Text: „Das Museum ist montags geschlossen.“ Aussage: „Das Museum ist am Montag geöffnet.“ Lösung: falsch (–).",
+        "Text: „Das Museum ist montags geschlossen.“ Aussage: „Das Museum besitzt einen Skulpturengarten.“ Lösung: nicht im Text (x).",
+        "Die Aussage „Alle Besucher kommen aus dem Ausland“ ist verdächtig, weil „alle“ selten im Text steht."
+      ]
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "C1",
+      "skill": "speaking",
+      "title": "telc Speaking Part 1B: Summarising Your Partner's Talk and Asking a Follow-up Question",
+      "explanation": "In telc C1 Speaking Part 1B (about 4 minutes, 12 points) you listen to your partner's presentation from Part 1A. Afterwards you summarise what he or she said (about 2 minutes) and ask at least one follow-up question (Anschlussfrage). The summary is assessed for completeness and accuracy, so make notes while you listen: the topic, three main points and the conclusion.\nStructure the summary clearly and report, do not comment: Du hast in deinem Vortrag dargestellt, dass … Als erstes Argument hast du genannt, … Dein Fazit war, dass … Keep your own opinion out of the summary. Then ask a real question that goes beyond the talk, for example about consequences, a counter-position or a missing aspect: Mich würde interessieren, wie du … einschätzt. Trivial questions such as asking for a repetition lose points.",
+      "examples": [
+        "Du hast in deinem Vortrag dargestellt, dass sich Kinder Sprachen früh besonders leicht aneignen.",
+        "Als zweites Argument hast du genannt, dass frühe Mehrsprachigkeit die Konzentration fördert.",
+        "Dein Fazit war, dass der Staat die Ausbildung der Fachkräfte fördern sollte.",
+        "Mich würde interessieren, wie du die Kosten für kleinere Gemeinden einschätzt."
+      ],
+      "titleDe": "telc Mündlicher Ausdruck Teil 1B: Den Vortrag des Partners zusammenfassen und eine Anschlussfrage stellen",
+      "explanationDe": "Im telc-C1-Mündlichen-Ausdruck Teil 1B (etwa 4 Minuten, 12 Punkte) hören Sie die Präsentation Ihres Partners aus Teil 1A. Danach fassen Sie zusammen, was er oder sie gesagt hat (etwa 2 Minuten), und stellen mindestens eine Anschlussfrage. Die Zusammenfassung wird nach Vollständigkeit und Genauigkeit bewertet. Machen Sie sich deshalb beim Zuhören Notizen: das Thema, drei Hauptpunkte und das Fazit.\nGliedern Sie die Zusammenfassung klar und berichten Sie, ohne zu kommentieren: Du hast in deinem Vortrag dargestellt, dass … Als erstes Argument hast du genannt, … Dein Fazit war, dass … Ihre eigene Meinung gehört nicht in die Zusammenfassung. Stellen Sie danach eine echte Frage, die über den Vortrag hinausgeht, zum Beispiel nach Folgen, nach einer Gegenposition oder nach einem fehlenden Aspekt: Mich würde interessieren, wie du … einschätzt. Banale Fragen, etwa die Bitte um eine Wiederholung, bringen keine Punkte.",
+      "examplesDe": [
+        "Du hast in deinem Vortrag dargestellt, dass sich Kinder Sprachen früh besonders leicht aneignen.",
+        "Als zweites Argument hast du genannt, dass frühe Mehrsprachigkeit die Konzentration fördert.",
+        "Dein Fazit war, dass der Staat die Ausbildung der Fachkräfte fördern sollte.",
+        "Mich würde interessieren, wie du die Kosten für kleinere Gemeinden einschätzt."
       ]
     }
   ],
@@ -1844,6 +2346,2464 @@
         "modelAnswer": "Ich halte eine Absenkung des Wahlalters auf sechzehn Jahre für überfällig. Gerade Entscheidungen zur Klima- oder Rentenpolitik betreffen junge Menschen über Jahrzehnte, und dennoch haben sie bislang keine Stimme. Ihren Einwand, Sechzehnjährige seien politisch nicht reif genug, nehme ich durchaus ernst. Allerdings zeigen die Erfahrungen aus Österreich und aus mehreren Bundesländern, in denen auf kommunaler Ebene bereits ab sechzehn gewählt wird, dass die Wahlbeteiligung dieser Gruppe keineswegs geringer ausfällt. Zudem stellt sich die Frage, nach welchem Maßstab man politische Reife überhaupt bemessen wollte – bei Erwachsenen prüfen wir sie schließlich auch nicht. Entscheidend wäre vielmehr, die politische Bildung an Schulen deutlich zu stärken.",
         "minSeconds": 90
       }
+    },
+    {
+      "id": "c1-telc-konjunktiv-1-redewiedergabe__ex0",
+      "lessonId": "c1-telc-konjunktiv-1-redewiedergabe",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Sprecher betonte, der Bericht ___ vollständig. (indirekte Rede: Konjunktiv I)",
+        "options": [
+          "ist",
+          "sei",
+          "war",
+          "seid"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-konjunktiv-1-redewiedergabe__ex1",
+      "lessonId": "c1-telc-konjunktiv-1-redewiedergabe",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er sagte, seine Kollegin ___ gestern nach Berlin gefahren. (sein, Konjunktiv I)",
+        "correctAnswer": "sei"
+      }
+    },
+    {
+      "id": "c1-telc-konjunktiv-1-redewiedergabe__ex2",
+      "lessonId": "c1-telc-konjunktiv-1-redewiedergabe",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Forscher erklärten, sie ___ die Daten noch einmal geprüft. (indirekte Rede: Konjunktiv II als Ersatzform)",
+        "options": [
+          "haben",
+          "hätten",
+          "habe",
+          "hat"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-konjunktiv-1-redewiedergabe__ex3",
+      "lessonId": "c1-telc-konjunktiv-1-redewiedergabe",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Complete the report: choose the word that names the source or expresses doubt.",
+          "de": "Ergänzen Sie den Bericht: Wählen Sie das Wort, das die Quelle nennt oder Zweifel ausdrückt."
+        },
+        "text": "Der Studie {{1}} hat sich die Zahl der Studierenden verdoppelt. {{2}} der Pressestelle sei das Verfahren abgeschlossen. Der Politiker habe {{3}} nichts von den Plänen gewusst, doch die Unterlagen zeigen das Gegenteil.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "trotz",
+              "zufolge",
+              "wegen",
+              "statt"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Trotz",
+              "Wegen",
+              "Statt",
+              "Laut"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "tatsächlich",
+              "zweifellos",
+              "angeblich",
+              "glücklicherweise"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-konjunktiv-1-redewiedergabe__ex4",
+      "lessonId": "c1-telc-konjunktiv-1-redewiedergabe",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz zeigt, dass der Sprecher der Aussage nicht traut?",
+        "options": [
+          "Der Minister ist angeblich zurückgetreten.",
+          "Der Minister ist leider zurückgetreten.",
+          "Der Minister ist zurückgetreten.",
+          "Der Minister ist inzwischen zurückgetreten."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-konjunktiv-1-redewiedergabe__ex5",
+      "lessonId": "c1-telc-konjunktiv-1-redewiedergabe",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Ministerin sagte, sie ___ die Entscheidung morgen bekannt geben. (werden, Konjunktiv I)",
+        "correctAnswer": "werde"
+      }
+    },
+    {
+      "id": "c1-telc-konjunktiv-1-redewiedergabe__ex6",
+      "lessonId": "c1-telc-konjunktiv-1-redewiedergabe",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wie die Zeitung ___ (berichten), soll der Vertrag schon unterschrieben sein.",
+        "correctAnswer": "berichtet",
+        "acceptableVariants": [
+          "berichtete"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-partizipialattribute-substantivierung__ex0",
+      "lessonId": "c1-telc-partizipialattribute-substantivierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Relativsatz entspricht „die von der Kommission verabschiedete Richtlinie“?",
+        "options": [
+          "die Richtlinie, die die Kommission verabschiedet",
+          "die Richtlinie, die von der Kommission verabschiedet wurde",
+          "die Richtlinie, die verabschiedet die Kommission",
+          "die Richtlinie, die von der Kommission verabschieden wurde"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-partizipialattribute-substantivierung__ex1",
+      "lessonId": "c1-telc-partizipialattribute-substantivierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "die Zahl der Studierenden, die steigt = die ___ Zahl der Studierenden (steigen, Partizip I)",
+        "correctAnswer": "steigende"
+      }
+    },
+    {
+      "id": "c1-telc-partizipialattribute-substantivierung__ex2",
+      "lessonId": "c1-telc-partizipialattribute-substantivierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "die Aufgaben, die gelöst worden sind = die ___ Aufgaben (lösen, Partizip II)",
+        "correctAnswer": "gelösten"
+      }
+    },
+    {
+      "id": "c1-telc-partizipialattribute-substantivierung__ex3",
+      "lessonId": "c1-telc-partizipialattribute-substantivierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie lautet „Der Bericht, der von der Regierung im Frühjahr vorgelegt wurde“ als Partizipialattribut?",
+        "options": [
+          "der vorgelegte von der Regierung im Frühjahr Bericht",
+          "von der Regierung im Frühjahr vorgelegte der Bericht",
+          "der von der Regierung im Frühjahr vorgelegte Bericht",
+          "der von der Regierung im Frühjahr vorgelegten Bericht"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-partizipialattribute-substantivierung__ex4",
+      "lessonId": "c1-telc-partizipialattribute-substantivierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die ___ wurden schriftlich informiert. (betroffen, als Nomen, Plural)",
+        "correctAnswer": "Betroffenen"
+      }
+    },
+    {
+      "id": "c1-telc-partizipialattribute-substantivierung__ex5",
+      "lessonId": "c1-telc-partizipialattribute-substantivierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein ___ hat Beschwerde eingelegt.",
+        "options": [
+          "Beteiligte",
+          "Beteiligten",
+          "Beteiligtes",
+          "Beteiligter"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-partizipialattribute-substantivierung__ex6",
+      "lessonId": "c1-telc-partizipialattribute-substantivierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das bisher ___ darf nicht gefährdet werden. (erreichen, als Nomen)",
+        "correctAnswer": "Erreichte"
+      }
+    },
+    {
+      "id": "c1-telc-nominalstil-funktionsverbgefuege__ex0",
+      "lessonId": "c1-telc-nominalstil-funktionsverbgefuege",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz im Nominalstil entspricht „Weil die Regierung die Steuern erhöhte, protestierten viele Bürger“?",
+        "options": [
+          "Wegen der Erhöhung der Steuern durch die Regierung protestierten viele Bürger.",
+          "Wegen die Regierung die Steuern erhöhte, protestierten viele Bürger.",
+          "Durch das Erhöhen der Regierung der Steuern protestierten viele Bürger.",
+          "Trotz der Erhöhung der Steuern durch die Regierung protestierten viele Bürger."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-nominalstil-funktionsverbgefuege__ex1",
+      "lessonId": "c1-telc-nominalstil-funktionsverbgefuege",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Obwohl es stark regnete, fand das Fest statt. = ___ des starken Regens fand das Fest statt. (despite)",
+        "correctAnswer": "Trotz",
+        "acceptableVariants": [
+          "Ungeachtet"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-nominalstil-funktionsverbgefuege__ex2",
+      "lessonId": "c1-telc-nominalstil-funktionsverbgefuege",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nachdem der Vertrag unterzeichnet worden war, begann die Arbeit. = ___ der Unterzeichnung des Vertrags begann die Arbeit. (zeitlich: danach)",
+        "correctAnswer": "Nach"
+      }
+    },
+    {
+      "id": "c1-telc-nominalstil-funktionsverbgefuege__ex3",
+      "lessonId": "c1-telc-nominalstil-funktionsverbgefuege",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das neue Gesetz ___ im Januar zur Anwendung.",
+        "options": [
+          "setzt",
+          "kommt",
+          "bringt",
+          "gerät"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-nominalstil-funktionsverbgefuege__ex4",
+      "lessonId": "c1-telc-nominalstil-funktionsverbgefuege",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nach dem Skandal ___ der Hersteller stark unter Druck. (geraten, Präteritum)",
+        "correctAnswer": "geriet"
+      }
+    },
+    {
+      "id": "c1-telc-nominalstil-funktionsverbgefuege__ex5",
+      "lessonId": "c1-telc-nominalstil-funktionsverbgefuege",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die neue Regel kommt ab sofort ___ Anwendung. (= Sie wird ab sofort angewendet.)",
+        "correctAnswer": "zur"
+      }
+    },
+    {
+      "id": "c1-telc-nominalstil-funktionsverbgefuege__ex6",
+      "lessonId": "c1-telc-nominalstil-funktionsverbgefuege",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Opposition ___ die Regierung mit dieser Forderung unter Druck.",
+        "options": [
+          "geriet",
+          "kam",
+          "stand",
+          "setzte"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-konnektoren-komplexe-satzgefuege__ex0",
+      "lessonId": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Studie ist überzeugend, ___ sie auf einer breiten Datenbasis beruht.",
+        "options": [
+          "geschweige denn",
+          "zumal",
+          "es sei denn",
+          "wenngleich"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-konnektoren-komplexe-satzgefuege__ex1",
+      "lessonId": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er kann sich kein Auto leisten, ___ denn ein Haus.",
+        "correctAnswer": "geschweige"
+      }
+    },
+    {
+      "id": "c1-telc-konnektoren-komplexe-satzgefuege__ex2",
+      "lessonId": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "___ die Probanden vollständig informiert wurden, ist die Studie ethisch vertretbar.",
+        "options": [
+          "Geschweige denn",
+          "Zumal",
+          "Sofern",
+          "Es sei denn"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-konnektoren-komplexe-satzgefuege__ex3",
+      "lessonId": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Methode ist insofern problematisch, ___ sie sich kaum standardisieren lässt.",
+        "correctAnswer": "als"
+      }
+    },
+    {
+      "id": "c1-telc-konnektoren-komplexe-satzgefuege__ex4",
+      "lessonId": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Vertrag wird verlängert, ___ eine Partei kündigt.",
+        "options": [
+          "es sei denn",
+          "sofern",
+          "geschweige denn",
+          "zumal"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-konnektoren-komplexe-satzgefuege__ex5",
+      "lessonId": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ die Ergebnisse vorläufig sind, verdienen sie Beachtung. (although, formal)",
+        "correctAnswer": "Wenngleich",
+        "acceptableVariants": [
+          "Obgleich",
+          "Obwohl",
+          "Obschon"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-konnektoren-komplexe-satzgefuege__ex6",
+      "lessonId": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz hat die richtige Wortstellung?",
+        "options": [
+          "Die Forscherin zeigte, dass die Methode, die hat sich bewährt, im Feld versagt.",
+          "Die Forscherin zeigte, dass die Methode, die sich bewährt hat, versagt im Feld.",
+          "Die Forscherin zeigte, dass die Methode, die sich bewährt hat, im Feld versagt.",
+          "Die Forscherin zeigte, dass die Methode, die bewährt sich hat, im Feld versagt."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-konnektoren-komplexe-satzgefuege__ex7",
+      "lessonId": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Complete the multi-level sentence with the correct connectors.",
+          "de": "Ergänzen Sie das mehrstufige Satzgefüge mit den passenden Konnektoren."
+        },
+        "text": "Die Gutachter stellten fest, {{1}} die Daten, {{2}} im Labor erhoben worden waren, nicht auf den Alltag übertragbar sind, {{3}} die Bedingungen dort ganz anders waren.",
+        "gaps": [
+          {
+            "mode": "typed",
+            "answer": "dass"
+          },
+          {
+            "mode": "typed",
+            "answer": "die",
+            "variants": [
+              "welche"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "weil",
+            "variants": [
+              "da"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-vermutungsgrade-modalpartikeln__ex0",
+      "lessonId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das Licht brennt noch. Er ___ also noch im Büro sein.",
+        "options": [
+          "muss",
+          "darf",
+          "soll",
+          "will"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vermutungsgrade-modalpartikeln__ex1",
+      "lessonId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Zug ist nicht gekommen. Er muss Verspätung ___ haben. (haben, Partizip II)",
+        "correctAnswer": "gehabt"
+      }
+    },
+    {
+      "id": "c1-telc-vermutungsgrade-modalpartikeln__ex2",
+      "lessonId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Adverb drückt die größte Sicherheit aus?",
+        "options": [
+          "vielleicht",
+          "möglicherweise",
+          "vermutlich",
+          "zweifellos"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-vermutungsgrade-modalpartikeln__ex3",
+      "lessonId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er ___ den Fehler bemerkt haben, behauptet er zumindest. (wollen)",
+        "correctAnswer": "will"
+      }
+    },
+    {
+      "id": "c1-telc-vermutungsgrade-modalpartikeln__ex4",
+      "lessonId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich bin überrascht und etwas misstrauisch: „Hast du ___ das Fenster offen gelassen?“",
+        "options": [
+          "mal",
+          "eben",
+          "etwa",
+          "halt"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-vermutungsgrade-modalpartikeln__ex5",
+      "lessonId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Kombination macht die Aufforderung freundlicher: „Komm ___ vorbei!“?",
+        "options": [
+          "ja wohl",
+          "etwa halt",
+          "doch mal",
+          "eben bloß"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-vermutungsgrade-modalpartikeln__ex6",
+      "lessonId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das kann ja ___ nicht dein Ernst sein! (ich halte das für ausgeschlossen)",
+        "correctAnswer": "wohl"
+      }
+    },
+    {
+      "id": "c1-telc-vermutungsgrade-modalpartikeln__ex7",
+      "lessonId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Choose the modal particle that fits each gap: reassurance (schon) and regret or exasperation (bloß).",
+          "de": "Wählen Sie die Modalpartikel, die in die Lücke passt: Beruhigung (schon) und Bedauern oder Ärger (bloß)."
+        },
+        "text": "Mach dir keine Sorgen, das wird {{1}} gut gehen. Wie konnte ich das {{2}} vergessen!",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "etwa",
+              "bloß",
+              "denn",
+              "schon"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "bloß",
+              "mal",
+              "halt",
+              "eben"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-subjektloses-passiv-informationsstruktur__ex0",
+      "lessonId": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist ein subjektloses Passiv?",
+        "options": [
+          "Hier wird nicht geraucht.",
+          "Die Zigarette wird nicht geraucht.",
+          "Hier raucht man nicht.",
+          "Hier ist Rauchen nicht erlaubt."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-subjektloses-passiv-informationsstruktur__ex1",
+      "lessonId": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Gestern ___ bis spät in die Nacht gearbeitet. (werden, Präteritum)",
+        "correctAnswer": "wurde"
+      }
+    },
+    {
+      "id": "c1-telc-subjektloses-passiv-informationsstruktur__ex2",
+      "lessonId": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist korrekt?",
+        "options": [
+          "Heute wird es getanzt.",
+          "Heute es wird getanzt.",
+          "Es heute wird getanzt.",
+          "Heute wird getanzt."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-subjektloses-passiv-informationsstruktur__ex3",
+      "lessonId": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Dem Kunden ___ sofort geholfen. (werden, Präsens)",
+        "correctAnswer": "wird"
+      }
+    },
+    {
+      "id": "c1-telc-subjektloses-passiv-informationsstruktur__ex4",
+      "lessonId": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz hebt „diesen Vorschlag“ durch die Stellung im Vorfeld hervor?",
+        "options": [
+          "Ich lehne diesen Vorschlag ab.",
+          "Diesen Vorschlag lehne ich ab.",
+          "Ich lehne ab diesen Vorschlag.",
+          "Lehne ich diesen Vorschlag ab."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-subjektloses-passiv-informationsstruktur__ex5",
+      "lessonId": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Aussage über das Vorfeld in einem Aussagesatz stimmt?",
+        "options": [
+          "Es enthält immer das Subjekt.",
+          "Es enthält immer die neue Information.",
+          "Es enthält genau ein Satzglied, oft schon Bekanntes.",
+          "Es enthält mindestens zwei Satzglieder."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-subjektloses-passiv-informationsstruktur__ex6",
+      "lessonId": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Bericht ___ von der Kommission geprüft. (Passiv, Präteritum, Fokus auf dem Bericht)",
+        "correctAnswer": "wurde"
+      }
+    },
+    {
+      "id": "c1-telc-subjektloses-passiv-informationsstruktur__ex7",
+      "lessonId": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "In diesem Beitrag geht es ___ die Finanzierung der Studie. (Präposition)",
+        "correctAnswer": "um"
+      }
+    },
+    {
+      "id": "c1-telc-feste-praepositionalphrasen__ex0",
+      "lessonId": "c1-telc-feste-praepositionalphrasen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "___ die Ergebnisse der letzten Studie sollte das Konzept überarbeitet werden.",
+        "options": [
+          "Im Zusammenhang",
+          "In Anbetracht auf",
+          "Im Hinblick auf",
+          "Mit Blick von"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-feste-praepositionalphrasen__ex1",
+      "lessonId": "c1-telc-feste-praepositionalphrasen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Entscheidung fiel unter Berücksichtigung ___ finanziellen Risiken. (Genitiv, Artikel)",
+        "correctAnswer": "der"
+      }
+    },
+    {
+      "id": "c1-telc-feste-praepositionalphrasen__ex2",
+      "lessonId": "c1-telc-feste-praepositionalphrasen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "In Bezug ___ die Finanzierung gibt es noch offene Fragen.",
+        "correctAnswer": "auf"
+      }
+    },
+    {
+      "id": "c1-telc-feste-praepositionalphrasen__ex3",
+      "lessonId": "c1-telc-feste-praepositionalphrasen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Zusammenhang ___ dem Skandal wurde der Direktor entlassen.",
+        "options": [
+          "auf",
+          "von",
+          "für",
+          "mit"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-feste-praepositionalphrasen__ex4",
+      "lessonId": "c1-telc-feste-praepositionalphrasen",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Choose the fixed prepositional phrase that fits each gap.",
+          "de": "Wählen Sie die feste Präpositionalverbindung, die in die Lücke passt."
+        },
+        "text": "{{1}} der steigenden Kosten hat der Vorstand das Projekt gestoppt. Der Workshop findet {{2}} der Jahrestagung statt. {{3}} Ihre Anfrage vom 3. Mai teilen wir Ihnen mit, dass die Unterlagen bereitliegen.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Im Falle",
+              "Unter Verwendung",
+              "Im Rahmen",
+              "In Anbetracht"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "in Anbetracht",
+              "im Rahmen",
+              "in Bezug auf",
+              "im Zusammenhang"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Unter Verwendung",
+              "Im Falle",
+              "In Bezug auf",
+              "Im Rahmen"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-feste-praepositionalphrasen__ex5",
+      "lessonId": "c1-telc-feste-praepositionalphrasen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Studie wurde unter Verwendung ___ Methoden durchgeführt. (modern, ohne Artikel, Genitiv)",
+        "correctAnswer": "moderner"
+      }
+    },
+    {
+      "id": "c1-telc-feste-praepositionalphrasen__ex6",
+      "lessonId": "c1-telc-feste-praepositionalphrasen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Wendung verlangt den Genitiv?",
+        "options": [
+          "in Bezug auf",
+          "im Hinblick auf",
+          "in Anbetracht",
+          "mit Blick auf"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-register-formell-neutral-umgangssprachlich__ex0",
+      "lessonId": "c1-telc-register-formell-neutral-umgangssprachlich",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist umgangssprachlich?",
+        "options": [
+          "Ich ersuche Sie um eine Verlängerung der Frist.",
+          "Bitte verlängern Sie die Frist.",
+          "Könnten Sie die Frist verlängern?",
+          "Kannst du mal die Frist verlängern? Wär echt nett."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-register-formell-neutral-umgangssprachlich__ex1",
+      "lessonId": "c1-telc-register-formell-neutral-umgangssprachlich",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "In einer E-Mail an eine Professorin passt am besten:",
+        "options": [
+          "Ich erlaube mir, Sie um einen Gesprächstermin zu bitten.",
+          "Hast du Zeit?",
+          "Ich wollte mal fragen, ob Sie Zeit haben.",
+          "Gib mir mal einen Termin."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-register-formell-neutral-umgangssprachlich__ex2",
+      "lessonId": "c1-telc-register-formell-neutral-umgangssprachlich",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben Ihre Bewerbung am Montag ___ . (formal for bekommen)",
+        "correctAnswer": "erhalten"
+      }
+    },
+    {
+      "id": "c1-telc-register-formell-neutral-umgangssprachlich__ex3",
+      "lessonId": "c1-telc-register-formell-neutral-umgangssprachlich",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Für die Anmeldung ___ Sie einen gültigen Ausweis. (formal for brauchen, Sie-Form)",
+        "correctAnswer": "benötigen"
+      }
+    },
+    {
+      "id": "c1-telc-register-formell-neutral-umgangssprachlich__ex4",
+      "lessonId": "c1-telc-register-formell-neutral-umgangssprachlich",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort ist umgangssprachlich?",
+        "options": [
+          "Mittel",
+          "Kohle",
+          "Finanzierung",
+          "Kapital"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-register-formell-neutral-umgangssprachlich__ex5",
+      "lessonId": "c1-telc-register-formell-neutral-umgangssprachlich",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "In einem Vortrag vor der Fakultät passt am besten:",
+        "options": [
+          "Die Methode erweist sich als nicht tragfähig.",
+          "Das Ding haut echt nicht hin.",
+          "Die Methode ist halt Quatsch.",
+          "Die Methode geht gar nicht klar."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-register-formell-neutral-umgangssprachlich__ex6",
+      "lessonId": "c1-telc-register-formell-neutral-umgangssprachlich",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist neutral, also weder gehoben noch umgangssprachlich?",
+        "options": [
+          "Es wird um Übersendung der Unterlagen gebeten.",
+          "Schick mir mal die Unterlagen.",
+          "Ich ersuche um Übersendung der Unterlagen.",
+          "Bitte schicken Sie mir die Unterlagen."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-wortbildung-komposita-ableitung-praefixe__ex0",
+      "lessonId": "c1-telc-wortbildung-komposita-ableitung-praefixe",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Artikel gehört zu „Studienfinanzierung“?",
+        "options": [
+          "der",
+          "die",
+          "das",
+          "dem"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-wortbildung-komposita-ableitung-praefixe__ex1",
+      "lessonId": "c1-telc-wortbildung-komposita-ableitung-praefixe",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "die Forschung + das Ergebnis = das Forschung___ergebnis (Fugenelement, ein Buchstabe)",
+        "correctAnswer": "s"
+      }
+    },
+    {
+      "id": "c1-telc-wortbildung-komposita-ableitung-praefixe__ex2",
+      "lessonId": "c1-telc-wortbildung-komposita-ableitung-praefixe",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet „unbeweisbar“?",
+        "options": [
+          "Man hat es bewiesen.",
+          "Man muss es beweisen.",
+          "Man kann es nicht beweisen.",
+          "Man will es beweisen."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-wortbildung-komposita-ableitung-praefixe__ex3",
+      "lessonId": "c1-telc-wortbildung-komposita-ableitung-praefixe",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "ehrlich → die Ehrlich___ (Nomen, Suffix)",
+        "correctAnswer": "keit"
+      }
+    },
+    {
+      "id": "c1-telc-wortbildung-komposita-ableitung-praefixe__ex4",
+      "lessonId": "c1-telc-wortbildung-komposita-ableitung-praefixe",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Verb ist untrennbar?",
+        "options": [
+          "durchführen",
+          "erforschen",
+          "aufbauen",
+          "ausarbeiten"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-wortbildung-komposita-ableitung-praefixe__ex5",
+      "lessonId": "c1-telc-wortbildung-komposita-ableitung-praefixe",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Gruppe führt das Experiment morgen ___ . (Verbzusatz von durchführen)",
+        "correctAnswer": "durch"
+      }
+    },
+    {
+      "id": "c1-telc-wortbildung-komposita-ableitung-praefixe__ex6",
+      "lessonId": "c1-telc-wortbildung-komposita-ableitung-praefixe",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Choose the correctly formed word for each gap.",
+          "de": "Wählen Sie für jede Lücke das richtig gebildete Wort."
+        },
+        "text": "Die These ist {{1}}, denn sie lässt sich nicht überprüfen. Die {{2}} der Daten ist hoch, weil sie unabhängig bestätigt wurden. Das Ergebnis war {{3}}: Niemand hatte damit gerechnet.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "überprüfend",
+              "Überprüfung",
+              "unüberprüfbar",
+              "überprüft"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Zuverlässigkeit",
+              "zuverlässig",
+              "Zuverlässige",
+              "verlässlich"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "erwartbar",
+              "Erwartung",
+              "erwartend",
+              "unerwartet"
+            ],
+            "correctIndex": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-vocab-wirtschaft-unternehmen__ex0",
+      "lessonId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie nennt man die Abfolge der Produktionsschritte bis zum fertigen Produkt, oft über viele Länder hinweg?",
+        "options": [
+          "Lieferkette",
+          "Zollunion",
+          "Handelsbilanz",
+          "Preisspirale"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vocab-wirtschaft-unternehmen__ex1",
+      "lessonId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Protektionismus bedeutet:",
+        "options": [
+          "freier Handel ohne Zölle",
+          "Schutz der heimischen Wirtschaft durch Zölle und Handelshemmnisse",
+          "Förderung von Auslandsinvestitionen",
+          "Abbau von Staatsschulden"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-vocab-wirtschaft-unternehmen__ex2",
+      "lessonId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Preise steigen dauerhaft und die Kaufkraft sinkt: Man spricht von ___ . (Geldentwertung durch steigende Preise)",
+        "correctAnswer": "Inflation"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-wirtschaft-unternehmen__ex3",
+      "lessonId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Wertschöpfung",
+        "back": "value creation (Zuwachs an Wert durch Produktion und Dienstleistung)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-wirtschaft-unternehmen__ex4",
+      "lessonId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Gremium überwacht den Vorstand einer Aktiengesellschaft?",
+        "options": [
+          "Belegschaft",
+          "Aufsichtsrat",
+          "Betriebsrat",
+          "Praktikantengruppe"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-vocab-wirtschaft-unternehmen__ex5",
+      "lessonId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet „Aufgaben delegieren“?",
+        "options": [
+          "Aufgaben selbst erledigen",
+          "Aufgaben ablehnen",
+          "Aufgaben kontrollieren",
+          "Aufgaben an andere übertragen"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-vocab-wirtschaft-unternehmen__ex6",
+      "lessonId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Zwei Firmen schließen sich zu einem Unternehmen zusammen: Das ist eine ___ . (merger)",
+        "correctAnswer": "Fusion"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-wirtschaft-unternehmen__ex7",
+      "lessonId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Unternehmenskultur",
+        "back": "corporate culture (gemeinsame Werte und Verhaltensregeln in einer Firma)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-recht-demokratie__ex0",
+      "lessonId": "c1-telc-vocab-recht-demokratie",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Grundsatz, dass jeder bis zum Beweis seiner Schuld als unschuldig gilt, heißt:",
+        "options": [
+          "Beweislast",
+          "Verjährung",
+          "Berufung",
+          "Unschuldsvermutung"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-vocab-recht-demokratie__ex1",
+      "lessonId": "c1-telc-vocab-recht-demokratie",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wer ein Urteil nicht akzeptiert und die nächste Instanz anruft, legt ___ ein.",
+        "options": [
+          "Berufung",
+          "Klage",
+          "Anklage",
+          "Zeugenaussage"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vocab-recht-demokratie__ex2",
+      "lessonId": "c1-telc-vocab-recht-demokratie",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Dass alle vor dem Gesetz gleich sind, ist ein ___ des Rechtsstaats. (principle)",
+        "correctAnswer": "Grundsatz",
+        "acceptableVariants": [
+          "Grundprinzip",
+          "Prinzip"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-vocab-recht-demokratie__ex3",
+      "lessonId": "c1-telc-vocab-recht-demokratie",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Rechtsstaat",
+        "back": "state governed by law (Staat, in dem Gesetze für alle gelten, auch für die Regierung)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-recht-demokratie__ex4",
+      "lessonId": "c1-telc-vocab-recht-demokratie",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was versteht man unter Zivilgesellschaft?",
+        "options": [
+          "Freiwillige Zusammenschlüsse von Bürgern außerhalb von Staat und Markt",
+          "Die Regierung und die Behörden",
+          "Das Militär und die Polizei",
+          "Alle großen Unternehmen"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vocab-recht-demokratie__ex5",
+      "lessonId": "c1-telc-vocab-recht-demokratie",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Volksentscheid ist:",
+        "options": [
+          "eine Entscheidung des Parlaments",
+          "die Wahl des Bundeskanzlers",
+          "ein Gerichtsurteil",
+          "eine Abstimmung der Bürger über eine Sachfrage"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-vocab-recht-demokratie__ex6",
+      "lessonId": "c1-telc-vocab-recht-demokratie",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wenn Bürger am politischen Prozess mitwirken, spricht man von politischer ___ . (Mitwirkung der Bürger)",
+        "correctAnswer": "Partizipation",
+        "acceptableVariants": [
+          "Teilhabe",
+          "Beteiligung"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-vocab-recht-demokratie__ex7",
+      "lessonId": "c1-telc-vocab-recht-demokratie",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Gewaltenteilung",
+        "back": "separation of powers (Legislative, Exekutive und Judikative sind getrennt)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-technikethik-medienwandel__ex0",
+      "lessonId": "c1-telc-vocab-technikethik-medienwandel",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wenn ein KI-System systematisch bestimmte Gruppen benachteiligt, liegt eine ___ vor.",
+        "options": [
+          "Verzerrung",
+          "Rechenleistung",
+          "Transparenz",
+          "Datensicherung"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vocab-technikethik-medienwandel__ex1",
+      "lessonId": "c1-telc-vocab-technikethik-medienwandel",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Haftung bedeutet:",
+        "options": [
+          "die rechtliche Verantwortung für einen Schaden",
+          "das Speichern von Daten",
+          "die Erfindung einer Technik",
+          "die Verbreitung von Nachrichten"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vocab-technikethik-medienwandel__ex2",
+      "lessonId": "c1-telc-vocab-technikethik-medienwandel",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nutzer sollten verstehen, wie ein System zu seiner Entscheidung kommt. Dafür braucht es ___ . (Durchschaubarkeit des Verfahrens)",
+        "correctAnswer": "Transparenz",
+        "acceptableVariants": [
+          "Nachvollziehbarkeit"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-vocab-technikethik-medienwandel__ex3",
+      "lessonId": "c1-telc-vocab-technikethik-medienwandel",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Algorithmus",
+        "back": "algorithm (Schritt-für-Schritt-Regel, mit der ein Computer eine Aufgabe löst)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-technikethik-medienwandel__ex4",
+      "lessonId": "c1-telc-vocab-technikethik-medienwandel",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Eine Umgebung, in der man vor allem Meinungen sieht, die der eigenen entsprechen, nennt man:",
+        "options": [
+          "Paywall",
+          "Schlagzeile",
+          "Quelle",
+          "Filterblase"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-vocab-technikethik-medienwandel__ex5",
+      "lessonId": "c1-telc-vocab-technikethik-medienwandel",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Desinformation ist:",
+        "options": [
+          "bewusst verbreitete falsche Information",
+          "ein Interview",
+          "eine neutrale Nachricht",
+          "eine Meinung in der Zeitung"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vocab-technikethik-medienwandel__ex6",
+      "lessonId": "c1-telc-vocab-technikethik-medienwandel",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Seriöse Journalisten prüfen jede Nachricht gründlich: Sie ___ sorgfältig. (research, 3rd person plural)",
+        "correctAnswer": "recherchieren"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-technikethik-medienwandel__ex7",
+      "lessonId": "c1-telc-vocab-technikethik-medienwandel",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Pressefreiheit",
+        "back": "freedom of the press (Recht der Medien, unabhängig vom Staat zu berichten)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-sprache-literatur__ex0",
+      "lessonId": "c1-telc-vocab-sprache-literatur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein englisches Wort, das im deutschen Satz verwendet wird, heißt:",
+        "options": [
+          "Dialekt",
+          "Anglizismus",
+          "Fachterminus",
+          "Archaismus"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-vocab-sprache-literatur__ex1",
+      "lessonId": "c1-telc-vocab-sprache-literatur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sprachwandel bedeutet:",
+        "options": [
+          "das Erlernen einer Fremdsprache",
+          "der Wechsel des Wohnortes",
+          "die Veränderung einer Sprache im Lauf der Zeit",
+          "ein Übersetzungsfehler"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-vocab-sprache-literatur__ex2",
+      "lessonId": "c1-telc-vocab-sprache-literatur",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wer mit zwei Sprachen aufwächst, ist ___ . (Adjektiv)",
+        "correctAnswer": "zweisprachig",
+        "acceptableVariants": [
+          "bilingual"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-vocab-sprache-literatur__ex3",
+      "lessonId": "c1-telc-vocab-sprache-literatur",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Zugehörigkeit",
+        "back": "belonging (Gefühl, zu einer Gruppe oder Kultur zu gehören)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-sprache-literatur__ex4",
+      "lessonId": "c1-telc-vocab-sprache-literatur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Eine kritische Besprechung eines Buches heißt:",
+        "options": [
+          "Kanon",
+          "Motiv",
+          "Epoche",
+          "Rezension"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-vocab-sprache-literatur__ex5",
+      "lessonId": "c1-telc-vocab-sprache-literatur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Kanon ist:",
+        "options": [
+          "die Gesamtheit der als besonders wertvoll geltenden Werke",
+          "ein Buch ohne Autor",
+          "eine Zeitung",
+          "ein Gedicht mit Reim"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vocab-sprache-literatur__ex6",
+      "lessonId": "c1-telc-vocab-sprache-literatur",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Kulturseiten einer Zeitung nennt man das ___ .",
+        "correctAnswer": "Feuilleton"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-sprache-literatur__ex7",
+      "lessonId": "c1-telc-vocab-sprache-literatur",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Erzähler",
+        "back": "narrator (Stimme, die in einem Text die Geschichte erzählt)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-psychologie-medizin__ex0",
+      "lessonId": "c1-telc-vocab-psychologie-medizin",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Resilienz bedeutet:",
+        "options": [
+          "große Angst vor der Zukunft",
+          "die psychische Widerstandsfähigkeit gegenüber Belastungen",
+          "ein Gedächtnistraining",
+          "mangelnde Motivation"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-vocab-psychologie-medizin__ex1",
+      "lessonId": "c1-telc-vocab-psychologie-medizin",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Vorurteil ist:",
+        "options": [
+          "ein Gerichtsurteil",
+          "eine wissenschaftliche Theorie",
+          "ein Zeugnis",
+          "eine Meinung, die nicht auf eigener Erfahrung oder Prüfung beruht"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-vocab-psychologie-medizin__ex2",
+      "lessonId": "c1-telc-vocab-psychologie-medizin",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Druck der Gruppe, sich anzupassen, heißt ___ . (peer pressure)",
+        "correctAnswer": "Gruppendruck",
+        "acceptableVariants": [
+          "Gruppenzwang"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-vocab-psychologie-medizin__ex3",
+      "lessonId": "c1-telc-vocab-psychologie-medizin",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Wahrnehmung",
+        "back": "perception (Aufnahme und Verarbeitung von Sinneseindrücken)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-psychologie-medizin__ex4",
+      "lessonId": "c1-telc-vocab-psychologie-medizin",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Prävention bedeutet:",
+        "options": [
+          "Behandlung von Krankheiten",
+          "Diagnose von Krankheiten",
+          "Vorbeugung von Krankheiten",
+          "Operation"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-vocab-psychologie-medizin__ex5",
+      "lessonId": "c1-telc-vocab-psychologie-medizin",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "In einer Patientenverfügung legt man fest, ...",
+        "options": [
+          "wie viel die Versicherung bezahlt",
+          "welche Behandlung man in einer bestimmten Situation wünscht oder ablehnt",
+          "welche Ärztin man hat",
+          "wie lange man im Krankenhaus bleibt"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-vocab-psychologie-medizin__ex6",
+      "lessonId": "c1-telc-vocab-psychologie-medizin",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ein Medikament kann unerwünschte ___ haben. (side effects, plural)",
+        "correctAnswer": "Nebenwirkungen"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-psychologie-medizin__ex7",
+      "lessonId": "c1-telc-vocab-psychologie-medizin",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Einwilligung",
+        "back": "informed consent (Zustimmung des Patienten nach Aufklärung)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-geschichte-werte__ex0",
+      "lessonId": "c1-telc-vocab-geschichte-werte",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Mensch, der ein historisches Ereignis selbst erlebt hat und davon berichtet, heißt:",
+        "options": [
+          "Archivar",
+          "Chronist",
+          "Zeitzeuge",
+          "Gutachter"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-vocab-geschichte-werte__ex1",
+      "lessonId": "c1-telc-vocab-geschichte-werte",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Aufarbeitung der Vergangenheit bedeutet:",
+        "options": [
+          "sich kritisch und systematisch mit der eigenen Geschichte auseinandersetzen",
+          "die Vergangenheit vergessen",
+          "Denkmäler abreißen",
+          "Geschichte nur im Unterricht behandeln"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vocab-geschichte-werte__ex2",
+      "lessonId": "c1-telc-vocab-geschichte-werte",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ein Ereignis, das eine Epoche beendet und eine neue beginnen lässt, nennt man eine ___ . (turning point)",
+        "correctAnswer": "Zäsur",
+        "acceptableVariants": [
+          "Wende",
+          "Zeitenwende"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-vocab-geschichte-werte__ex3",
+      "lessonId": "c1-telc-vocab-geschichte-werte",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Erinnerungskultur",
+        "back": "culture of remembrance (Art, wie eine Gesellschaft öffentlich an ihre Geschichte erinnert)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-geschichte-werte__ex4",
+      "lessonId": "c1-telc-vocab-geschichte-werte",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wer zwischen zwei gleichwertigen moralischen Forderungen wählen muss, steht vor einem ...",
+        "options": [
+          "Kompromiss",
+          "Privileg",
+          "Vorurteil",
+          "Dilemma"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-vocab-geschichte-werte__ex5",
+      "lessonId": "c1-telc-vocab-geschichte-werte",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Menschenwürde ist:",
+        "options": [
+          "das Gehalt eines Beamten",
+          "der unantastbare Wert, den jeder Mensch besitzt",
+          "eine Tugend nur für Erwachsene",
+          "ein Gerichtsurteil"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-vocab-geschichte-werte__ex6",
+      "lessonId": "c1-telc-vocab-geschichte-werte",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die innere Stimme, die uns sagt, was moralisch richtig ist, heißt ___ . (conscience)",
+        "correctAnswer": "Gewissen"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-geschichte-werte__ex7",
+      "lessonId": "c1-telc-vocab-geschichte-werte",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Relativismus",
+        "back": "relativism (Haltung, nach der Werte und Wahrheiten nur im jeweiligen Zusammenhang gelten)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-energie-umweltpolitik__ex0",
+      "lessonId": "c1-telc-vocab-energie-umweltpolitik",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Energiewende bedeutet:",
+        "options": [
+          "die Stilllegung aller Kraftwerke",
+          "die Umstellung der Energieversorgung von fossilen auf erneuerbare Quellen",
+          "der Import von Erdöl",
+          "die Senkung der Strompreise per Gesetz"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-vocab-energie-umweltpolitik__ex1",
+      "lessonId": "c1-telc-vocab-energie-umweltpolitik",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Versorgungssicherheit heißt:",
+        "options": [
+          "dass Energie nur im Inland erzeugt wird",
+          "dass Energie besonders billig ist",
+          "dass Kraftwerke nachts abgeschaltet werden",
+          "dass Energie jederzeit zuverlässig verfügbar ist"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-vocab-energie-umweltpolitik__ex2",
+      "lessonId": "c1-telc-vocab-energie-umweltpolitik",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Kreislaufwirtschaft bedeutet:",
+        "options": [
+          "Rohstoffe möglichst lange nutzen und wiederverwerten",
+          "Produkte nur im Kreis verkaufen",
+          "Müll ins Ausland exportieren",
+          "Fahrradfahren fördern"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-vocab-energie-umweltpolitik__ex3",
+      "lessonId": "c1-telc-vocab-energie-umweltpolitik",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Ende der Energiegewinnung aus Kohle nennt man den Kohle___ . (phase-out)",
+        "correctAnswer": "ausstieg"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-energie-umweltpolitik__ex4",
+      "lessonId": "c1-telc-vocab-energie-umweltpolitik",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Schädliche Gase wie CO2, die in die Atmosphäre gelangen, heißen ___ . (emissions, plural)",
+        "correctAnswer": "Emissionen"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-energie-umweltpolitik__ex5",
+      "lessonId": "c1-telc-vocab-energie-umweltpolitik",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Ressourcenschonung",
+        "back": "conservation of resources (sparsamer Umgang mit Rohstoffen und Energie)"
+      }
+    },
+    {
+      "id": "c1-telc-vocab-energie-umweltpolitik__ex6",
+      "lessonId": "c1-telc-vocab-energie-umweltpolitik",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Netzausbau",
+        "back": "grid expansion (Bau neuer Stromleitungen, um erneuerbare Energie zu verteilen)"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-moderieren-ueberzeugen__ex0",
+      "lessonId": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie moderieren eine Diskussion. Welche Formulierung erteilt höflich das Wort?",
+        "options": [
+          "Sagen Sie schon!",
+          "Frau Said, möchten Sie dazu etwas sagen?",
+          "Ihre Zeit ist abgelaufen.",
+          "Jetzt bin ich dran."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-moderieren-ueberzeugen__ex1",
+      "lessonId": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Bevor wir zum nächsten Punkt kommen, fassen wir kurz ___ . (das Wichtigste noch einmal nennen)",
+        "correctAnswer": "zusammen"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-moderieren-ueberzeugen__ex2",
+      "lessonId": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Frage zielt auf einen Konsens?",
+        "options": [
+          "Wer von Ihnen hat recht?",
+          "Warum sind Sie so stur?",
+          "Können wir das Thema wechseln?",
+          "Gibt es einen Punkt, auf den wir uns alle einigen können?"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-moderieren-ueberzeugen__ex3",
+      "lessonId": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz enthält eine rhetorische Frage?",
+        "options": [
+          "Was nützt die beste Regel, wenn sich niemand daran hält?",
+          "Die Regel gilt seit 2020.",
+          "Niemand hält sich an die Regel.",
+          "Bitte halten Sie sich an die Regel."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-moderieren-ueberzeugen__ex4",
+      "lessonId": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nicht die Technik ist das Problem, ___ ihr Einsatz.",
+        "correctAnswer": "sondern"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-moderieren-ueberzeugen__ex5",
+      "lessonId": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz enthält eine Dreierfigur?",
+        "options": [
+          "Wir brauchen Mut.",
+          "Brauchen wir Mut?",
+          "Wir brauchen Mut, Wissen und Ausdauer.",
+          "Nicht Mut, sondern Wissen."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-moderieren-ueberzeugen__ex6",
+      "lessonId": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Act as moderator: open the discussion, give a speaker the floor, summarise both positions and ask for common ground.",
+          "de": "Übernehmen Sie die Moderation: Eröffnen Sie die Diskussion, erteilen Sie einer Teilnehmerin das Wort, fassen Sie beide Positionen zusammen und fragen Sie nach Gemeinsamkeiten."
+        },
+        "prompt": "Sie moderieren eine Diskussion zum Thema „Sollten Universitäten Studiengebühren erheben?“ Herr Lang ist dafür, weil zusätzliche Einnahmen die Lehre verbessern könnten. Frau Said ist dagegen, weil Gebühren Kinder aus ärmeren Familien abschrecken. Eröffnen Sie die Runde, erteilen Sie Frau Said das Wort, fassen Sie beide Positionen zusammen und fragen Sie nach einem gemeinsamen Punkt.",
+        "modelAnswer": "Herzlich willkommen zu unserer Diskussion über Studiengebühren. Herr Lang hat betont, dass zusätzliche Einnahmen die Qualität der Lehre verbessern könnten. Frau Said, möchten Sie darauf antworten? Fassen wir kurz zusammen: Herr Lang sieht in den Gebühren eine Chance für bessere Lehre, Frau Said befürchtet, dass sie junge Menschen aus ärmeren Familien vom Studium abhalten. Gibt es einen Punkt, auf den Sie sich beide einigen können, zum Beispiel ein Stipendiensystem für Studierende mit geringem Einkommen?",
+        "minSeconds": 45
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-moderieren-ueberzeugen__ex7",
+      "lessonId": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Give a short persuasive speech and use at least two rhetorical devices (a rhetorical question, a triad or an antithesis).",
+          "de": "Halten Sie ein kurzes Plädoyer und setzen Sie mindestens zwei rhetorische Mittel ein (rhetorische Frage, Dreierfigur oder Gegenüberstellung)."
+        },
+        "prompt": "Halten Sie ein kurzes Plädoyer (etwa eine Minute) dafür, dass Hochschulen die Anwesenheitspflicht in Seminaren abschaffen sollten. Setzen Sie mindestens zwei rhetorische Mittel ein, zum Beispiel eine rhetorische Frage, eine Dreierfigur oder eine Gegenüberstellung mit „nicht … sondern“.",
+        "modelAnswer": "Was ist eigentlich das Ziel eines Studiums? Nicht das Absitzen von Stunden, sondern das Verstehen von Zusammenhängen. Studierende brauchen Vertrauen, Freiheit und Verantwortung, um selbstständig zu lernen. Wer Anwesenheit erzwingt, misstraut ihnen. Wer dagegen gute Lehre anbietet, braucht keinen Zwang, denn gute Seminare füllen sich von allein. Deshalb sollten wir die Anwesenheitspflicht abschaffen.",
+        "minSeconds": 45
+      }
+    },
+    {
+      "id": "c1-telc-schreiben-quellen-umformulieren__ex0",
+      "lessonId": "c1-telc-schreiben-quellen-umformulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Wiedergabe ist eine korrekte Paraphrase des Satzes „Die Mehrheit der Befragten arbeitet zu Hause konzentrierter.“?",
+        "options": [
+          "Die Studie belegt, dass alle zu Hause besser arbeiten.",
+          "Die Mehrheit der Befragten arbeitet zu Hause konzentrierter.",
+          "Nach den Angaben der Befragten fällt es der Mehrheit zu Hause leichter, sich zu konzentrieren.",
+          "Die Befragten arbeiten gern."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-schreiben-quellen-umformulieren__ex1",
+      "lessonId": "c1-telc-schreiben-quellen-umformulieren",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wie die Autorin ___ (betonen), hängt die Produktivität von der Führung ab.",
+        "correctAnswer": "betont",
+        "acceptableVariants": [
+          "betonte"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-schreiben-quellen-umformulieren__ex2",
+      "lessonId": "c1-telc-schreiben-quellen-umformulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz kennzeichnet ein wörtliches Zitat?",
+        "options": [
+          "Sinngemäß schreibt die Autorin, dass es auf die Führung ankommt.",
+          "Die Autorin schreibt, es komme auf die Führung an.",
+          "Laut der Autorin kommt es auf die Führung an.",
+          "Die Autorin formuliert es so: „Produktivität ist keine Frage des Ortes.“"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-schreiben-quellen-umformulieren__ex3",
+      "lessonId": "c1-telc-schreiben-quellen-umformulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Version passt in einen formellen Bericht?",
+        "options": [
+          "Die Leute hatten echt Stress.",
+          "Die Beschäftigten waren erheblichen Belastungen ausgesetzt.",
+          "Die Mitarbeiter sind total gestresst.",
+          "Es gab viel Stress bei den Leuten."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-schreiben-quellen-umformulieren__ex4",
+      "lessonId": "c1-telc-schreiben-quellen-umformulieren",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Umgangssprachlich: „Das Geld reicht nicht.“ Formell: Die finanziellen ___ reichen nicht aus. (means)",
+        "correctAnswer": "Mittel",
+        "acceptableVariants": [
+          "Ressourcen"
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-schreiben-quellen-umformulieren__ex5",
+      "lessonId": "c1-telc-schreiben-quellen-umformulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Zeitungstext soll für Schülerinnen und Schüler umformuliert werden. Was tun Sie?",
+        "options": [
+          "Mehr Nominalstil verwenden",
+          "Alle Zahlen weglassen",
+          "Fachwörter erklären, kürzere Sätze bilden und ein Beispiel ergänzen",
+          "Den Text unverändert lassen"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-schreiben-quellen-umformulieren__ex6",
+      "lessonId": "c1-telc-schreiben-quellen-umformulieren",
+      "track": "telc",
+      "type": "letter",
+      "content": {
+        "instruction": {
+          "en": "Summarise the excerpt for the student blog in your own words (about 150 words). Report the source accurately and write in a relaxed but factual register.",
+          "de": "Fassen Sie den Auszug für den Studierendenblog in eigenen Worten zusammen (ca. 150 Wörter). Geben Sie die Quelle genau wieder und schreiben Sie in einem lockeren, aber sachlichen Register."
+        },
+        "tasks": [
+          {
+            "situation": "Sie schreiben für den Blog Ihrer Hochschule einen kurzen Beitrag über einen Fachartikel. Auszug aus dem Artikel „Arbeiten von zu Hause“ von Prof. Dr. Maria Keller (Zeitschrift für Arbeitsforschung, 2023): „Die Produktivität beim Arbeiten von zu Hause hängt weniger vom Ort als von der Qualität der Führung ab. In unserer Befragung von 1.200 Beschäftigten gaben 61 Prozent an, zu Hause konzentrierter zu arbeiten; 38 Prozent vermissten jedoch den informellen Austausch mit Kollegen. Wir empfehlen daher Modelle mit festen Präsenztagen.“",
+            "leitpunkte": [
+              "Nennen Sie die Quelle und die Autorin.",
+              "Geben Sie die Kernaussage in eigenen Worten und mit indirekter Rede wieder.",
+              "Geben Sie die Zahlen und die Empfehlung genau wieder.",
+              "Formulieren Sie für Studierende, also weniger fachsprachlich als der Originaltext."
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 120,
+              "max": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-relativieren-schlussfolgern__ex0",
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz schwächt die Aussage „Online-Lernen ist besser“ ab?",
+        "options": [
+          "Online-Lernen ist immer besser.",
+          "Online-Lernen ist niemals besser.",
+          "Online-Lernen ist in vielen Fällen vorteilhaft, aber nicht zwingend besser.",
+          "Online-Lernen ist besser, weil ich das sage."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-relativieren-schlussfolgern__ex1",
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das trifft nur bis zu einem ___ Grad zu.",
+        "correctAnswer": "gewissen"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-relativieren-schlussfolgern__ex2",
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Wendung schränkt eine Aussage ein?",
+        "options": [
+          "ohne Ausnahme",
+          "selbstverständlich immer",
+          "absolut",
+          "tendenziell"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-relativieren-schlussfolgern__ex3",
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Aus diesen Zahlen ___ sich schließen, dass das Angebot gut genutzt wird.",
+        "correctAnswer": "lässt"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-relativieren-schlussfolgern__ex4",
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Formulierung spricht eine Empfehlung höflich aus?",
+        "options": [
+          "Das müssen Sie sofort tun.",
+          "Es empfiehlt sich, das Angebot zunächst zu testen.",
+          "Machen Sie es einfach.",
+          "Das ist Ihr Problem."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-relativieren-schlussfolgern__ex5",
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ vor, das Projekt um ein Jahr zu verlängern. (schlagen, 1. Person Singular)",
+        "correctAnswer": "schlage"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-relativieren-schlussfolgern__ex6",
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Qualify the colleague's claim: agree in part, limit it and give a more careful version.",
+          "de": "Relativieren Sie die Behauptung des Kollegen: Stimmen Sie teilweise zu, schränken Sie sie ein und formulieren Sie eine vorsichtigere Version."
+        },
+        "prompt": "In einem Seminar behauptet ein Kollege: „Mehrsprachige Kinder sind immer erfolgreicher in der Schule.“ Reagieren Sie in etwa 30 Sekunden: Stimmen Sie teilweise zu, schränken Sie die Aussage ein und formulieren Sie eine vorsichtigere Version.",
+        "modelAnswer": "Das trifft in gewisser Hinsicht zu, denn mehrsprachige Kinder verfügen oft über eine hohe Sprachsensibilität. Allerdings lässt sich die Aussage nicht verallgemeinern, weil der Schulerfolg auch von der Förderung und von den Lernbedingungen abhängt. Vorsichtiger formuliert würde ich sagen, dass Mehrsprachigkeit tendenziell ein Vorteil sein kann, sofern die Kinder in allen Sprachen unterstützt werden.",
+        "minSeconds": 30
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-relativieren-schlussfolgern__ex7",
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Draw a conclusion from the data you presented and make two polite recommendations.",
+          "de": "Ziehen Sie aus den Daten, die Sie präsentiert haben, eine Schlussfolgerung und sprechen Sie zwei höfliche Empfehlungen aus."
+        },
+        "prompt": "Sie haben in Ihrer Präsentation gezeigt, dass an einer Hochschule 70 Prozent der Studierenden die neue Online-Bibliothek nutzen, aber nur 20 Prozent der Lehrenden sie in ihren Kursen empfehlen. Ziehen Sie eine Schlussfolgerung und sprechen Sie zwei höfliche Empfehlungen aus.",
+        "modelAnswer": "Aus diesen Zahlen lässt sich schließen, dass die Studierenden das Angebot gut annehmen, die Lehrenden es aber noch zu wenig in die Lehre einbinden. Daraus folgt, dass vor allem die Lehrenden besser informiert werden müssen. Ich schlage deshalb vor, kurze Schulungen für Lehrende anzubieten. Außerdem empfiehlt es sich, die Bibliothek in die Kursbeschreibungen aufzunehmen, damit die Nutzung selbstverständlich wird.",
+        "minSeconds": 40
+      }
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze__ex0",
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie gehen Sie in Leseverstehen Teil 2 am besten vor?",
+        "options": [
+          "Alle Absätze zuerst Wort für Wort übersetzen",
+          "Zuerst die Frage lesen, die gesuchte Information bestimmen und die Absätze danach gezielt durchsuchen",
+          "Nur nach Wörtern suchen, die in Frage und Absatz identisch sind",
+          "Die Absätze der Reihe nach den Fragen zuweisen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze__ex1",
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Laut Aufgabenstellung kann jeder Absatz ...",
+        "options": [
+          "höchstens eine Frage beantworten.",
+          "genau zwei Fragen beantworten.",
+          "Antworten auf mehrere Fragen enthalten.",
+          "nie mehrfach gewählt werden."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze__ex2",
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "type": "matching",
+      "content": {
+        "instruction": {
+          "en": "In which paragraph (a–e) do you find the answer to each question? Each paragraph can answer several questions.",
+          "de": "In welchem Absatz (a–e) finden Sie die Antwort auf die Fragen? Jeder Absatz kann Antworten auf mehrere Fragen enthalten."
+        },
+        "items": [
+          "Welcher Absatz benennt Bedingungen, unter denen neu gepflanzte Bäume in der Stadt häufig eingehen?",
+          "In welchem Absatz wird erklärt, wie Bäume ihre Umgebung abkühlen?",
+          "Wo wird eine bauliche Lösung beschrieben, die Regenwasser für die Wurzeln aufbewahrt?",
+          "In welchem Absatz geht es um die Frage, wer die laufenden Pflegearbeiten übernimmt?",
+          "Wo wird erwähnt, dass sich die Eignung neuer Baumarten erst spät abschätzen lässt?",
+          "Wo wird Kritik an der Verlagerung einer öffentlichen Aufgabe geübt?"
+        ],
+        "targets": [
+          "Absatz a: Ein ausgewachsener Straßenbaum verdunstet an heißen Tagen mehrere hundert Liter Wasser und entzieht seiner Umgebung dabei Wärme. Messungen in dicht bebauten Vierteln zeigen, dass die Lufttemperatur unter Baumkronen um bis zu vier Grad niedriger liegt als auf einer unbeschatteten Fläche. Dieser Effekt setzt allerdings voraus, dass die Wurzeln genug Feuchtigkeit finden; trocknet der Boden aus, schließt der Baum seine Poren und kühlt kaum noch.",
+          "Absatz b: Der Straßenraum ist für junge Bäume ein feindlicher Standort. Asphalt und Pflaster lassen kaum Regen in den Boden sickern, die Wurzeln finden in schmalen Baumscheiben wenig Platz, und im Winter belastet Streusalz das Erdreich. In manchen Städten überlebt deshalb nicht einmal die Hälfte der neu gepflanzten Bäume die ersten zehn Jahre.",
+          "Absatz c: Pflanzen ist vergleichsweise günstig, die jahrelange Pflege dagegen nicht. Da viele Kommunen bei den Grünflächenämtern sparen müssen, fehlt häufig das Personal zum Wässern. Einige Städte setzen daher auf Gießpatenschaften, bei denen Anwohner freiwillig Wasser zu den Bäumen vor ihrer Haustür tragen. Kritiker bemängeln, dass damit eine öffentliche Aufgabe auf Ehrenamtliche abgewälzt werde.",
+          "Absatz d: Weil klassische Arten wie Linde oder Ahorn unter zunehmender Trockenheit leiden, testen Forschende robustere Sorten, etwa Zerr-Eiche, Ginkgo oder Zürgelbaum. Dazu wurden in mehreren Städten Versuchsflächen angelegt. Wie gut die Arten tatsächlich zurechtkommen, wird sich jedoch erst nach Jahrzehnten beurteilen lassen, denn Bäume reagieren langsam auf Veränderungen.",
+          "Absatz e: Vielversprechend ist das Konzept der Schwammstadt. Unter dem Straßenbelag werden Speicher aus grobem Schotter angelegt, die bei Starkregen Wasser aufnehmen und es später an die Wurzeln abgeben. Voraussetzung ist, dass Verkehrs-, Wasser- und Grünplaner das Vorhaben von Beginn an gemeinsam entwerfen; ein nachträglicher Einbau gilt als kaum bezahlbar."
+        ],
+        "answers": [
+          1,
+          0,
+          4,
+          2,
+          3,
+          2
+        ],
+        "allowNone": false
+      }
+    },
+    {
+      "id": "c1-telc-lesen-selektiv-fragen-absaetze__ex3",
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "track": "telc",
+      "type": "matching",
+      "content": {
+        "instruction": {
+          "en": "In which paragraph (a–d) do you find the answer to each question? Each paragraph can answer several questions.",
+          "de": "In welchem Absatz (a–d) finden Sie die Antwort auf die Fragen? Jeder Absatz kann Antworten auf mehrere Fragen enthalten."
+        },
+        "items": [
+          "In welchem Absatz geht es darum, woran man seriöse Zeitschriften erkennen kann?",
+          "Welcher Absatz erläutert, warum das bisherige Bezahlmodell für Bibliotheken teuer ist?",
+          "Wo wird beschrieben, dass sich der Zugang für Wissenschaftler in ärmeren Ländern verbessert?",
+          "In welchem Absatz wird die Befürchtung genannt, dass Texte ohne fachliche Prüfung erscheinen?",
+          "Wo ist von einem Nachteil die Rede, der vor allem Forschende ohne eigene Projektgelder trifft?"
+        ],
+        "targets": [
+          "Absatz a: Wissenschaftliche Zeitschriften finanzierten sich lange über Abonnements. Hochschulbibliotheken müssen dafür Jahr für Jahr Millionenbeträge aufbringen, obwohl die Forschung, die dort erscheint, meist mit öffentlichen Mitteln entstanden ist. Open Access kehrt die Logik um: Die Artikel sind für alle kostenlos lesbar.",
+          "Absatz b: Das Modell hat jedoch einen Haken. Häufig zahlen nun die Autoren eine Veröffentlichungsgebühr, die mehrere tausend Euro betragen kann. Wer über keine Drittmittel verfügt, etwa Promovierende an kleinen Instituten, steht dadurch vor einer finanziellen Hürde.",
+          "Absatz c: Kritiker warnen zudem vor unseriösen Anbietern, die gegen Bezahlung nahezu jeden Beitrag drucken, ohne ihn fachlich zu begutachten. Als Orientierung dienen Verzeichnisse, in denen Zeitschriften aufgeführt sind, die bestimmte Qualitätsstandards einhalten.",
+          "Absatz d: Für Forschende in ärmeren Ländern bedeutet freier Zugang einen enormen Gewinn, denn sie konnten sich die teuren Abonnements bisher oft nicht leisten. Damit sie umgekehrt nicht an den Gebühren scheitern, haben viele Verlage Erlassregelungen eingeführt."
+        ],
+        "answers": [
+          2,
+          0,
+          3,
+          2,
+          1
+        ],
+        "allowNone": false
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex0",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Text steht: „Das Museum ist montags geschlossen.“ Wie bewerten Sie die Aussage „Das Museum besitzt einen Skulpturengarten“?",
+        "options": [
+          "richtig (+)",
+          "falsch (–)",
+          "nicht im Text (x)"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex1",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wann wählen Sie „nicht im Text (x)“?",
+        "options": [
+          "Wenn der Text der Aussage widerspricht.",
+          "Wenn der Text die Aussage mit anderen Worten bestätigt.",
+          "Wenn Sie die Aussage für unwahrscheinlich halten.",
+          "Wenn der Text zu der Aussage weder Zustimmung noch Widerspruch enthält."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex2",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Kriterium ist für Aufgabe 12 (Überschrift) am wichtigsten?",
+        "options": [
+          "Die Überschrift enthält viele Wörter aus dem ersten Absatz.",
+          "Die Überschrift fasst den ganzen Text zusammen, nicht nur ein Detail.",
+          "Die Überschrift ist die kürzeste.",
+          "Die Überschrift enthält eine Zahl."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex3",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the text and the statements. Is each statement right (+), wrong (–) or not in the text at all (x)? Then choose the best heading.",
+          "de": "Lesen Sie den Text und die Aussagen. Ist die Aussage richtig (+), falsch (–) oder gar nicht im Text enthalten (x)? Wählen Sie dann die passende Überschrift."
+        },
+        "passage": "Das Recht auf Reparatur\n\nLange galt es als unvermeidlich: Ein defektes Smartphone oder eine kaputte Waschmaschine wird ersetzt, nicht repariert. Hersteller verbauen Akkus fest im Gehäuse, verwenden Spezialschrauben und halten Ersatzteile zurück. Verbraucherschützer sprechen von „geplanter Obsoleszenz“, auch wenn sich eine Absicht der Industrie nur selten nachweisen lässt.\n\nDie Europäische Union will diese Praxis eindämmen. Nach einer neuen Regelung müssen Hersteller bestimmte Geräte auch nach Ablauf der Garantie reparieren oder zumindest Ersatzteile zu angemessenen Preisen liefern. Ob dies im Alltag genügt, bezweifeln Fachleute: Wenn eine Reparatur annähernd so viel kostet wie ein Neugerät, entscheiden sich die meisten Kunden trotzdem für den Neukauf.\n\nUnabhängige Werkstätten beobachten dennoch ein wachsendes Interesse. In Repair-Cafés, die von Freiwilligen betrieben werden, kommen jede Woche Hunderte Menschen zusammen, um gemeinsam Toaster, Lampen und Fahrräder instand zu setzen. Der Trend, so eine Soziologin, sei weniger ökonomisch als kulturell begründet: Wer selbst repariert, erlebt sich wieder als Handelnder und nicht nur als Konsument.",
+        "questions": [
+          {
+            "question": "Die neue EU-Regelung verpflichtet Hersteller auch nach der Garantiezeit zu einer Reparatur oder zur Lieferung von Ersatzteilen.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Verbraucherschützer können beweisen, dass Hersteller ihre Geräte absichtlich kurzlebig bauen.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Die meisten Besucher der Repair-Cafés sind älter als sechzig Jahre.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "In den Repair-Cafés arbeiten ausschließlich bezahlte Fachkräfte.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Fachleute halten es für möglich, dass eine Reparatur im Alltag unattraktiv bleibt, weil sie fast so viel kostet wie ein neues Gerät.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Die Regelung hat die Zahl der Neukäufe bereits spürbar gesenkt.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Aufgabe 12: Welche Überschrift trifft die Aussage des Textes am besten?",
+            "options": [
+              "Warum Smartphones immer billiger werden",
+              "Reparieren statt wegwerfen: Zwischen Gesetz, Geldbeutel und neuem Selbstverständnis",
+              "Hersteller verlieren Prozess um Ersatzteile"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-lesen-richtig-falsch-nicht-im-text__ex4",
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the text and the statements. Is each statement right (+), wrong (–) or not in the text at all (x)? Then choose the best heading.",
+          "de": "Lesen Sie den Text und die Aussagen. Ist die Aussage richtig (+), falsch (–) oder gar nicht im Text enthalten (x)? Wählen Sie dann die passende Überschrift."
+        },
+        "passage": "Ehrenamt im Wandel\n\nRund 40 Prozent der Menschen in Deutschland engagieren sich ehrenamtlich, doch die Formen verändern sich. Traditionelle Vereine klagen über Nachwuchsmangel: Wer den Vorsitz übernimmt, muss sich oft langfristig binden, Gremienarbeit leisten und für Fehler haften. Viele jüngere Menschen scheuen diese Verpflichtungen.\n\nDagegen wächst die Zahl projektbezogener Engagements. Man hilft für ein Wochenende in einer Flüchtlingsunterkunft oder organisiert über digitale Plattformen eine einmalige Aufräumaktion am Flussufer. Das Engagement wird kurzfristiger, dafür oft gezielter. Wohlfahrtsverbände sehen darin eine Chance, fürchten aber, dass Aufgaben, die Kontinuität erfordern, etwa die Pflege Kranker, auf der Strecke bleiben.\n\nDie Politik reagiert mit Förderprogrammen, die vor allem bürokratische Hürden senken sollen. Ob dadurch tatsächlich mehr Menschen gewonnen werden, ist umstritten.",
+        "questions": [
+          {
+            "question": "Wohlfahrtsverbände lehnen projektbezogenes Engagement grundsätzlich ab.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Vereine haben Schwierigkeiten, jüngere Menschen für leitende Ämter zu gewinnen.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Die meisten Ehrenamtlichen engagieren sich in Sportvereinen.",
+            "options": [
+              "richtig (+)",
+              "falsch (–)",
+              "nicht im Text (x)"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Aufgabe 12: Welche Überschrift trifft die Aussage des Textes am besten?",
+            "options": [
+              "Politik schafft das Ehrenamt ab",
+              "Ehrenamt in der Krise: Warum sich niemand mehr engagiert",
+              "Weniger Bindung, mehr Projekte: Das Ehrenamt verändert sein Gesicht"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex0",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz leitet eine Zusammenfassung des Vortrags passend ein?",
+        "options": [
+          "Zu deiner Präsentation fällt mir nichts ein.",
+          "Ich habe etwas ganz anderes vorbereitet.",
+          "Du hast in deinem Vortrag dargestellt, dass …",
+          "Das war leider ziemlich langweilig."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex1",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Anschlussfrage ist für Teil 1B geeignet?",
+        "options": [
+          "Wie spät ist es?",
+          "Hast du Hunger?",
+          "Wiederholst du bitte deinen Namen?",
+          "Du hast die Kosten betont. Wie siehst du die Auswirkungen auf kleinere Betriebe?"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex2",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Als zentrales Argument hast du ___ , dass die Kosten sinken würden. (nennen, Partizip II)",
+        "correctAnswer": "genannt"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex3",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mich ___ interessieren, ob das auch für kleinere Städte gilt. (werden, Konjunktiv II)",
+        "correctAnswer": "würde"
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex4",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Summarise your partner's talk in about two minutes without adding your own opinion, then ask a well-founded follow-up question.",
+          "de": "Fassen Sie den Vortrag Ihres Partners in etwa zwei Minuten zusammen, ohne Ihre eigene Meinung einzubringen, und stellen Sie dann eine fundierte Anschlussfrage."
+        },
+        "prompt": "Ihr Partner hat Folgendes vorgetragen. Thema: Fremdsprachen im Kindergarten. Argument 1: Kinder lernen spielerisch und ohne Akzent. Argument 2: Frühe Mehrsprachigkeit verbessert die Konzentration. Problem: Es fehlen qualifizierte Erzieherinnen und Erzieher. Fazit: Der Staat sollte deren Ausbildung fördern. Fassen Sie den Vortrag zusammen und stellen Sie eine Anschlussfrage.",
+        "modelAnswer": "Du hast in deiner Präsentation dafür plädiert, Fremdsprachen schon im Kindergarten einzuführen. Als erstes Argument hast du genannt, dass Kinder spielerisch und ohne Akzent lernen. Zweitens hast du erklärt, dass frühe Mehrsprachigkeit die Konzentration verbessert. Als Problem hast du den Mangel an qualifizierten Erzieherinnen und Erziehern angesprochen. Dein Fazit war, dass der Staat deren Ausbildung fördern sollte. Mich würde interessieren, wie du verhindern willst, dass Kinder aus sprachlich benachteiligten Familien durch das frühe Angebot zusätzlich unter Druck geraten.",
+        "minSeconds": 60
+      }
+    },
+    {
+      "id": "c1-telc-sprechen-zusammenfassung-anschlussfrage__ex5",
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Summarise your partner's talk completely and accurately, then ask a follow-up question about the consequences.",
+          "de": "Fassen Sie den Vortrag Ihres Partners vollständig und genau zusammen und stellen Sie dann eine Anschlussfrage zu den Folgen."
+        },
+        "prompt": "Ihr Partner hat Folgendes vorgetragen. Thema: Weniger Autos in den Innenstädten. Argument 1: Die Luft wird sauberer und der Lärm sinkt. Argument 2: Plätze und Straßen werden zu Orten, an denen man sich gern aufhält. Einwand: Handwerker und Menschen mit Behinderung sind auf das Auto angewiesen. Fazit: Die Einschränkungen sollten schrittweise und mit Ausnahmen eingeführt werden. Fassen Sie den Vortrag zusammen und stellen Sie eine Anschlussfrage zu den Folgen.",
+        "modelAnswer": "Du hast in deinem Vortrag dargelegt, warum es in den Innenstädten weniger Autos geben sollte. Als erstes Argument hast du genannt, dass die Luft sauberer wird und der Lärm sinkt. Zweitens hast du betont, dass Plätze und Straßen zu Orten werden, an denen man sich gern aufhält. Als Einwand hast du erwähnt, dass Handwerker und Menschen mit Behinderung auf das Auto angewiesen sind. Dein Fazit war, dass die Einschränkungen schrittweise und mit Ausnahmen eingeführt werden sollten. Mich würde interessieren, was du für die Geschäfte in der Innenstadt erwartest, wenn weniger Kunden mit dem Auto kommen.",
+        "minSeconds": 60
+      }
+    },
+    {
+      "id": "c1-telc-nominalstil-funktionsverbgefuege__ex7",
+      "lessonId": "c1-telc-nominalstil-funktionsverbgefuege",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Behörde will das neue Verfahren ab Januar zur Anwendung ___ . (aktives Gegenstück zu „kommen“: etwas anwenden)",
+        "correctAnswer": "bringen"
+      }
     }
   ],
   "prerequisites": [
@@ -1938,6 +4898,102 @@
     {
       "lessonId": "c1-telc-muendlicher-ausdruck-teil2-diskussion",
       "prerequisiteLessonId": "c1-telc-konditionale-satzgefuege-irreales"
+    },
+    {
+      "lessonId": "c1-telc-konjunktiv-1-redewiedergabe",
+      "prerequisiteLessonId": "c1-telc-konditionale-satzgefuege-irreales"
+    },
+    {
+      "lessonId": "c1-telc-partizipialattribute-substantivierung",
+      "prerequisiteLessonId": "c1-telc-modale-infinitive-und-gerundiv"
+    },
+    {
+      "lessonId": "c1-telc-nominalstil-funktionsverbgefuege",
+      "prerequisiteLessonId": "c1-telc-wissenschaftssprache-merkmale"
+    },
+    {
+      "lessonId": "c1-telc-konnektoren-komplexe-satzgefuege",
+      "prerequisiteLessonId": "c1-telc-diskursmarker-ergaenzungen"
+    },
+    {
+      "lessonId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "prerequisiteLessonId": "c1-telc-wissenschaftssprache-merkmale"
+    },
+    {
+      "lessonId": "c1-telc-subjektloses-passiv-informationsstruktur",
+      "prerequisiteLessonId": "c1-telc-wissenschaftssprache-merkmale"
+    },
+    {
+      "lessonId": "c1-telc-feste-praepositionalphrasen",
+      "prerequisiteLessonId": "c1-telc-angaben-praepositionen-genitiv"
+    },
+    {
+      "lessonId": "c1-telc-register-formell-neutral-umgangssprachlich",
+      "prerequisiteLessonId": "c1-telc-wissenschaftssprache-merkmale"
+    },
+    {
+      "lessonId": "c1-telc-wortbildung-komposita-ableitung-praefixe",
+      "prerequisiteLessonId": "c1-telc-abstrahierende-adjektive-und-nomen"
+    },
+    {
+      "lessonId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "prerequisiteLessonId": "c1-telc-abstrahierende-adjektive-und-nomen"
+    },
+    {
+      "lessonId": "c1-telc-vocab-recht-demokratie",
+      "prerequisiteLessonId": "c1-telc-wissenschaftssprache-merkmale"
+    },
+    {
+      "lessonId": "c1-telc-vocab-technikethik-medienwandel",
+      "prerequisiteLessonId": "c1-telc-wissenschaftssprache-merkmale"
+    },
+    {
+      "lessonId": "c1-telc-vocab-sprache-literatur",
+      "prerequisiteLessonId": "c1-telc-abstrahierende-adjektive-und-nomen"
+    },
+    {
+      "lessonId": "c1-telc-vocab-psychologie-medizin",
+      "prerequisiteLessonId": "c1-telc-abstrahierende-adjektive-und-nomen"
+    },
+    {
+      "lessonId": "c1-telc-vocab-geschichte-werte",
+      "prerequisiteLessonId": "c1-telc-wissenschaftssprache-merkmale"
+    },
+    {
+      "lessonId": "c1-telc-vocab-energie-umweltpolitik",
+      "prerequisiteLessonId": "c1-telc-abstrahierende-adjektive-und-nomen"
+    },
+    {
+      "lessonId": "c1-telc-sprechen-moderieren-ueberzeugen",
+      "prerequisiteLessonId": "c1-telc-muendlicher-ausdruck-teil1b-nachfragen"
+    },
+    {
+      "lessonId": "c1-telc-schreiben-quellen-umformulieren",
+      "prerequisiteLessonId": "c1-telc-konjunktiv-1-redewiedergabe"
+    },
+    {
+      "lessonId": "c1-telc-schreiben-quellen-umformulieren",
+      "prerequisiteLessonId": "c1-telc-register-formell-neutral-umgangssprachlich"
+    },
+    {
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "prerequisiteLessonId": "c1-telc-vermutungsgrade-modalpartikeln"
+    },
+    {
+      "lessonId": "c1-telc-sprechen-relativieren-schlussfolgern",
+      "prerequisiteLessonId": "c1-telc-muendlicher-ausdruck-teil1a-praesentation"
+    },
+    {
+      "lessonId": "c1-telc-lesen-selektiv-fragen-absaetze",
+      "prerequisiteLessonId": "c1-telc-leseverstehen-teil1-sachtext-global"
+    },
+    {
+      "lessonId": "c1-telc-lesen-richtig-falsch-nicht-im-text",
+      "prerequisiteLessonId": "c1-telc-leseverstehen-teil3-selektiv-detail"
+    },
+    {
+      "lessonId": "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+      "prerequisiteLessonId": "c1-telc-muendlicher-ausdruck-teil1b-nachfragen"
     }
   ],
   "milestones": [
@@ -1947,10 +5003,10 @@
         "track": "telc",
         "level": "C1",
         "title": "University vocabulary and presenting",
-        "description": "Vocabulary for university life and academic terms, discourse markers, and giving an academic presentation and answering questions on it.",
+        "description": "Vocabulary for university life and academic terms, word formation, themes from business, language and literature to psychology, medicine and energy, discourse markers, and giving an academic presentation, summarising a partner's talk and answering questions on it.",
         "difficultyRank": 1,
         "titleDe": "Hochschulwortschatz und Präsentieren",
-        "descriptionDe": "Wortschatz für das Studium und wissenschaftliche Fachbegriffe, Diskursmarker sowie eine wissenschaftliche Präsentation mit anschließenden Fragen."
+        "descriptionDe": "Wortschatz für das Studium und wissenschaftliche Fachbegriffe, Wortbildung, Themen von Wirtschaft, Sprache und Literatur bis zu Psychologie, Medizin und Energie, Diskursmarker sowie eine wissenschaftliche Präsentation, die Zusammenfassung des Vortrags eines Partners und das Beantworten von Fragen."
       },
       "lessonIds": [
         "c1-telc-abstrahierende-adjektive-und-nomen",
@@ -1958,7 +5014,13 @@
         "c1-telc-fachwortschatz-hochschulkontext",
         "c1-telc-funktionsverbgefuege-wissenschaft",
         "c1-telc-muendlicher-ausdruck-teil1a-praesentation",
-        "c1-telc-muendlicher-ausdruck-teil1b-nachfragen"
+        "c1-telc-muendlicher-ausdruck-teil1b-nachfragen",
+        "c1-telc-sprechen-zusammenfassung-anschlussfrage",
+        "c1-telc-vocab-energie-umweltpolitik",
+        "c1-telc-vocab-psychologie-medizin",
+        "c1-telc-vocab-sprache-literatur",
+        "c1-telc-vocab-wirtschaft-unternehmen",
+        "c1-telc-wortbildung-komposita-ableitung-praefixe"
       ]
     },
     {
@@ -1967,17 +5029,27 @@
         "track": "telc",
         "level": "C1",
         "title": "Features of academic language",
-        "description": "How academic German works, genitive prepositions and collocations, with lecture notes, global reading, the language elements and a written statement.",
+        "description": "How academic German works: nominal style, register, advanced connectors and complex sentences, fixed phrases, genitive prepositions and degrees of certainty, with vocabulary on law, technology, media, history and values, hedging and recommending, lecture notes, selective reading, the language elements and a written statement.",
         "difficultyRank": 2,
         "titleDe": "Merkmale der Wissenschaftssprache",
-        "descriptionDe": "Wie wissenschaftliches Deutsch funktioniert, Präpositionen mit Genitiv und Kollokationen, dazu Mitschriften von Vorlesungen, globales Lesen, die Sprachbausteine und eine schriftliche Stellungnahme."
+        "descriptionDe": "Wie wissenschaftliches Deutsch funktioniert: Nominalstil, Register, fortgeschrittene Konnektoren und komplexe Satzgefüge, feste Wendungen, Präpositionen mit Genitiv und Grade der Gewissheit, dazu Wortschatz zu Recht, Technik, Medien, Geschichte und Werten, Relativieren und Empfehlen, Mitschriften von Vorlesungen, selektives Lesen, die Sprachbausteine und eine schriftliche Stellungnahme."
       },
       "lessonIds": [
         "c1-telc-angaben-praepositionen-genitiv",
+        "c1-telc-feste-praepositionalphrasen",
         "c1-telc-hoerverstehen-teil1-vorlesungsmitschrift",
+        "c1-telc-konnektoren-komplexe-satzgefuege",
+        "c1-telc-lesen-selektiv-fragen-absaetze",
         "c1-telc-leseverstehen-teil1-sachtext-global",
+        "c1-telc-nominalstil-funktionsverbgefuege",
+        "c1-telc-register-formell-neutral-umgangssprachlich",
         "c1-telc-schriftlicher-ausdruck-stellungnahme",
         "c1-telc-sprachbausteine-grammatik-kollokationen",
+        "c1-telc-sprechen-relativieren-schlussfolgern",
+        "c1-telc-vermutungsgrade-modalpartikeln",
+        "c1-telc-vocab-geschichte-werte",
+        "c1-telc-vocab-recht-demokratie",
+        "c1-telc-vocab-technikethik-medienwandel",
         "c1-telc-wissenschaftssprache-merkmale"
       ]
     },
@@ -1987,17 +5059,23 @@
         "track": "telc",
         "level": "C1",
         "title": "Complex structures and detailed texts",
-        "description": "The gerundive, modal infinitives and complex conditionals, with text reconstruction, detailed reading and expert interviews.",
+        "description": "The gerundive, participial attributes, complex conditionals, reported speech, the subjectless passive and information structure, with reporting sources, moderating and persuading, text reconstruction, detailed reading with right, wrong and not in the text, and expert interviews.",
         "difficultyRank": 3,
         "titleDe": "Komplexe Strukturen und anspruchsvolle Texte",
-        "descriptionDe": "Gerundivum, modale Infinitive und komplexe Bedingungssätze, dazu Textrekonstruktion, genaues Lesen und Interviews mit Fachleuten."
+        "descriptionDe": "Gerundivum, Partizipialattribute, komplexe Bedingungssätze, indirekte Rede, subjektloses Passiv und Informationsstruktur, dazu Quellen wiedergeben, Moderieren und Überzeugen, Textrekonstruktion, genaues Lesen mit richtig, falsch und nicht im Text sowie Interviews mit Fachleuten."
       },
       "lessonIds": [
         "c1-telc-hoerverstehen-teil2-fachgespraech-interview",
         "c1-telc-konditionale-satzgefuege-irreales",
+        "c1-telc-konjunktiv-1-redewiedergabe",
+        "c1-telc-lesen-richtig-falsch-nicht-im-text",
         "c1-telc-leseverstehen-teil2-textrekonstruktion",
         "c1-telc-leseverstehen-teil3-selektiv-detail",
-        "c1-telc-modale-infinitive-und-gerundiv"
+        "c1-telc-modale-infinitive-und-gerundiv",
+        "c1-telc-partizipialattribute-substantivierung",
+        "c1-telc-schreiben-quellen-umformulieren",
+        "c1-telc-sprechen-moderieren-ueberzeugen",
+        "c1-telc-subjektloses-passiv-informationsstruktur"
       ]
     },
     {
@@ -2016,6 +5094,108 @@
         "c1-telc-hoerverstehen-teil3-kurzvortraege",
         "c1-telc-muendlicher-ausdruck-teil2-diskussion"
       ]
+    }
+  ],
+  "conceptLinks": [
+    {
+      "lessonAId": "c1-goethe-nominalstil-und-funktionsverbgefuege",
+      "lessonBId": "c1-telc-nominalstil-funktionsverbgefuege"
+    },
+    {
+      "lessonAId": "c1-goethe-konjunktiv-1-und-quellenangaben",
+      "lessonBId": "c1-telc-konjunktiv-1-redewiedergabe"
+    },
+    {
+      "lessonAId": "c1-konjunktiv-ersatzformen-und-quellenangaben",
+      "lessonBId": "c1-telc-konjunktiv-1-redewiedergabe"
+    },
+    {
+      "lessonAId": "c1-goethe-register-formell-neutral-umgangssprachlich",
+      "lessonBId": "c1-telc-register-formell-neutral-umgangssprachlich"
+    },
+    {
+      "lessonAId": "c1-register-formell-neutral-umgangssprachlich",
+      "lessonBId": "c1-telc-register-formell-neutral-umgangssprachlich"
+    },
+    {
+      "lessonAId": "c1-goethe-gewissheitsgrade-und-modalpartikeln",
+      "lessonBId": "c1-telc-vermutungsgrade-modalpartikeln"
+    },
+    {
+      "lessonAId": "c1-telc-vermutungsgrade-modalpartikeln",
+      "lessonBId": "c1-vermutungsgrade-und-partikelkombinationen"
+    },
+    {
+      "lessonAId": "c1-goethe-subjektloses-passiv-und-informationsstruktur",
+      "lessonBId": "c1-telc-subjektloses-passiv-informationsstruktur"
+    },
+    {
+      "lessonAId": "c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung",
+      "lessonBId": "c1-telc-vocab-wirtschaft-unternehmen"
+    },
+    {
+      "lessonAId": "c1-telc-vocab-wirtschaft-unternehmen",
+      "lessonBId": "c1-wortschatz-wirtschaft-und-unternehmensfuehrung"
+    },
+    {
+      "lessonAId": "c1-goethe-vocab-technikethik-und-medienwandel",
+      "lessonBId": "c1-telc-vocab-technikethik-medienwandel"
+    },
+    {
+      "lessonAId": "c1-telc-vocab-technikethik-medienwandel",
+      "lessonBId": "c1-wortschatz-technikethik-und-medienwandel"
+    },
+    {
+      "lessonAId": "c1-goethe-vocab-sprache-identitaet-und-literatur",
+      "lessonBId": "c1-telc-vocab-sprache-literatur"
+    },
+    {
+      "lessonAId": "c1-telc-vocab-sprache-literatur",
+      "lessonBId": "c1-wortschatz-sprache-identitaet-und-literatur"
+    },
+    {
+      "lessonAId": "c1-goethe-vocab-psychologie-und-gesundheitswesen",
+      "lessonBId": "c1-telc-vocab-psychologie-medizin"
+    },
+    {
+      "lessonAId": "c1-telc-vocab-psychologie-medizin",
+      "lessonBId": "c1-wortschatz-psychologie-und-gesundheitssystem"
+    },
+    {
+      "lessonAId": "c1-goethe-vocab-recht-und-demokratie",
+      "lessonBId": "c1-telc-vocab-recht-demokratie"
+    },
+    {
+      "lessonAId": "c1-telc-vocab-recht-demokratie",
+      "lessonBId": "c1-wortschatz-recht-und-demokratie"
+    },
+    {
+      "lessonAId": "c1-goethe-vocab-energie-und-umweltpolitik",
+      "lessonBId": "c1-telc-vocab-energie-umweltpolitik"
+    },
+    {
+      "lessonAId": "c1-telc-vocab-energie-umweltpolitik",
+      "lessonBId": "c1-wortschatz-energie-und-umweltpolitik"
+    },
+    {
+      "lessonAId": "c1-goethe-vocab-erinnerungskultur-und-philosophie",
+      "lessonBId": "c1-telc-vocab-geschichte-werte"
+    },
+    {
+      "lessonAId": "c1-telc-vocab-geschichte-werte",
+      "lessonBId": "c1-wortschatz-erinnerungskultur-und-werte"
+    },
+    {
+      "lessonAId": "c1-grafiken-beschreiben-und-deuten",
+      "lessonBId": "c1-telc-grafikbeschreibung-und-synthese"
+    },
+    {
+      "lessonAId": "c1-goethe-sprechen-moderieren-und-ueberzeugen",
+      "lessonBId": "c1-telc-sprechen-moderieren-ueberzeugen"
+    },
+    {
+      "lessonAId": "c1-goethe-sprechen-relativieren-und-schlussfolgern",
+      "lessonBId": "c1-telc-sprechen-relativieren-schlussfolgern"
     }
   ]
 }

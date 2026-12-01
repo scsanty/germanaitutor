@@ -1,5 +1,5 @@
 {
-  "seedVersion": "12",
+  "seedVersion": "27",
   "formatVersion": 3,
   "track": "telc",
   "level": "A2",
@@ -464,6 +464,533 @@
         "Kandidat B: 'Am Samstagvormittag muss ich leider arbeiten. Passt es dir vielleicht am Samstagnachmittag um 16 Uhr?'",
         "Kandidat A: 'Ja, 16 Uhr passt mir ausgezeichnet. Wo wollen wir uns treffen?'",
         "Kandidat B: 'Treffen wir uns direkt vor dem Haupteingang vom Einkaufszentrum.'"
+      ]
+    },
+    {
+      "id": "a2-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Gap-Fill Texts at A2: Tenses, Prepositions and Connectors (Sprachbausteine Practice)",
+      "explanation": "In a gap-fill text (Sprachbausteine) words are missing from a short connected text such as an email, a note or a dialogue. Read the whole text first, so that you know who writes to whom and what has happened.\nThen look at each gap: which kind of word is missing, and what stands next to it? At A2 the missing word is often a form of the Perfekt (haben or sein plus a participle), a Präteritum form such as war or musste, a preposition with its case, or a connector such as weil, denn, dass or wenn. After weil the verb goes to the end of the clause; after denn the word order stays normal.\nIn a select gap you choose one of three words. With a word bank every word fits only one gap, and some words are extra. At the end, read the finished text again to check that it makes sense.",
+      "examples": [
+        "Gestern bin ich zu Hause geblieben, weil ich krank war.",
+        "Ich war beim Arzt und habe mit der Ärztin gesprochen.",
+        "Wir treffen uns um acht Uhr vor dem Kino."
+      ],
+      "titleDe": "Lückentexte auf A2: Zeiten, Präpositionen und Konnektoren (Sprachbausteine-Übung)",
+      "explanationDe": "In einem Lückentext (Sprachbausteine) fehlen in einem kurzen Text Wörter, zum Beispiel in einer E-Mail, einer Notiz oder einem Dialog. Lesen Sie zuerst den ganzen Text. Wer schreibt an wen? Was ist passiert?\nSchauen Sie dann jede Lücke an: Welche Art von Wort fehlt, und was steht daneben? Auf A2 fehlt oft eine Perfektform (haben oder sein mit Partizip), eine Präteritumform wie war oder musste, eine Präposition mit Kasus oder ein Konnektor wie weil, denn, dass oder wenn. Nach weil steht das Verb am Ende. Nach denn bleibt die Wortstellung normal.\nBei einer Auswahl-Lücke wählen Sie eines von drei Wörtern. Bei einem Wortkasten passt jedes Wort nur in eine Lücke, und einige Wörter bleiben übrig. Lesen Sie am Ende den fertigen Text noch einmal.",
+      "examplesDe": [
+        "Gestern bin ich zu Hause geblieben, weil ich krank war.",
+        "Ich war beim Arzt und habe mit der Ärztin gesprochen.",
+        "Wir treffen uns um acht Uhr vor dem Kino."
+      ]
+    },
+    {
+      "id": "a2-telc-perfekt-participles",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Perfekt: Forming the Participle (Regular, Irregular, Separable and Inseparable Verbs)",
+      "explanation": "The Perfekt is made with haben or sein and the past participle, which stands at the end of the sentence. Regular verbs form the participle with ge- plus the stem plus -t: machen becomes gemacht, arbeiten becomes gearbeitet.\nIrregular verbs take ge- and -en, and the stem often changes: gehen becomes gegangen, schreiben becomes geschrieben, nehmen becomes genommen. You have to learn these forms.\nWith a separable verb, ge- goes between the prefix and the stem: anrufen becomes angerufen, einkaufen becomes eingekauft. Inseparable verbs (with the prefixes be-, ge-, ver-, er-, ent-, zer-) and verbs ending in -ieren take no ge-: bezahlen becomes bezahlt, verstehen becomes verstanden, telefonieren becomes telefoniert.\nMost verbs use haben. Verbs of movement or change of state (gehen, fahren, kommen, aufstehen) and the verbs sein and bleiben use sein.",
+      "examples": [
+        "Ich habe gestern meinen Chef angerufen.",
+        "Wir sind mit dem Zug nach Berlin gefahren.",
+        "Hast du die Rechnung schon bezahlt?",
+        "Sie hat lange mit dem Amt telefoniert."
+      ],
+      "titleDe": "Perfekt: Das Partizip bilden (regelmäßige, unregelmäßige, trennbare und untrennbare Verben)",
+      "explanationDe": "Das Perfekt bilden Sie mit haben oder sein und dem Partizip. Das Partizip steht am Satzende. Regelmäßige Verben bilden das Partizip mit ge- + Stamm + -t: machen – gemacht, arbeiten – gearbeitet.\nUnregelmäßige Verben haben ge- und -en, und der Stamm ändert sich oft: gehen – gegangen, schreiben – geschrieben, nehmen – genommen. Diese Formen müssen Sie lernen.\nBei trennbaren Verben steht ge- zwischen Vorsilbe und Stamm: anrufen – angerufen, einkaufen – eingekauft. Untrennbare Verben (mit be-, ge-, ver-, er-, ent-, zer-) und Verben auf -ieren haben kein ge-: bezahlen – bezahlt, verstehen – verstanden, telefonieren – telefoniert.\nDie meisten Verben haben haben. Verben der Bewegung oder Veränderung (gehen, fahren, kommen, aufstehen) und die Verben sein und bleiben haben sein.",
+      "examplesDe": [
+        "Ich habe gestern meinen Chef angerufen.",
+        "Wir sind mit dem Zug nach Berlin gefahren.",
+        "Hast du die Rechnung schon bezahlt?",
+        "Sie hat lange mit dem Amt telefoniert."
+      ]
+    },
+    {
+      "id": "a2-telc-praeteritum-sein-haben",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Präteritum of sein and haben (war, hatte)",
+      "explanation": "When people talk about the past with sein and haben, they usually use the Präteritum instead of the Perfekt. This is true in speech as well as in writing: Gestern war ich krank sounds natural, while Gestern bin ich krank gewesen is much less common.\nSein becomes ich war, du warst, er/sie/es war, wir waren, ihr wart, sie/Sie waren. Haben becomes ich hatte, du hattest, er/sie/es hatte, wir hatten, ihr hattet, sie/Sie hatten.\nUse these forms to say where you were (Ich war im Urlaub), how you felt (Ich war müde) and what you had (Ich hatte Fieber, Wir hatten keine Zeit). Notice that ich and er/sie/es have the same form, without an ending.",
+      "examples": [
+        "Gestern war ich leider krank.",
+        "Wir waren letzten Sommer in Italien.",
+        "Hattest du am Montag Zeit?",
+        "Die Kinder hatten großen Hunger."
+      ],
+      "titleDe": "Präteritum von sein und haben (war, hatte)",
+      "explanationDe": "Wenn man über die Vergangenheit mit sein und haben spricht, benutzt man meistens das Präteritum und nicht das Perfekt. Das gilt beim Sprechen und beim Schreiben: Gestern war ich krank klingt natürlich. Gestern bin ich krank gewesen hört man selten.\nsein heißt: ich war, du warst, er/sie/es war, wir waren, ihr wart, sie/Sie waren. haben heißt: ich hatte, du hattest, er/sie/es hatte, wir hatten, ihr hattet, sie/Sie hatten.\nMit diesen Formen sagen Sie, wo Sie waren (Ich war im Urlaub), wie Sie sich gefühlt haben (Ich war müde) und was Sie hatten (Ich hatte Fieber, Wir hatten keine Zeit). Ich und er/sie/es haben dieselbe Form, ohne Endung.",
+      "examplesDe": [
+        "Gestern war ich leider krank.",
+        "Wir waren letzten Sommer in Italien.",
+        "Hattest du am Montag Zeit?",
+        "Die Kinder hatten großen Hunger."
+      ]
+    },
+    {
+      "id": "a2-telc-dative-pronouns-verbs",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "The Dative: Articles, Pronouns and Verbs (helfen, gefallen, gehören)",
+      "explanation": "The dative answers the question wem? (to whom?). The dative articles are dem (masculine), der (feminine), dem (neuter) and den plus -n on the noun (plural): Ich helfe dem Mann, der Frau, dem Kind und den Kindern.\nThe personal pronouns in the dative are mir, dir, ihm, ihr, ihm, uns, euch, ihnen, and Ihnen for the polite form.\nSome verbs always take a dative object. Learn the most important ones: helfen (Kannst du mir helfen?), gefallen (Die Wohnung gefällt mir), gehören (Das Buch gehört ihm), and also schmecken and passen. With gefallen and gehören the thing is the subject, so the verb agrees with it: Die Schuhe gefallen mir.",
+      "examples": [
+        "Kannst du mir bitte helfen?",
+        "Die Wohnung gefällt meiner Frau sehr gut.",
+        "Das Fahrrad gehört ihm.",
+        "Wir helfen den Nachbarn beim Umzug."
+      ],
+      "titleDe": "Der Dativ: Artikel, Pronomen und Verben (helfen, gefallen, gehören)",
+      "explanationDe": "Der Dativ antwortet auf die Frage wem? Die Artikel im Dativ sind dem (maskulin), der (feminin), dem (neutral) und den + -n am Nomen (Plural): Ich helfe dem Mann, der Frau, dem Kind und den Kindern.\nDie Personalpronomen im Dativ sind mir, dir, ihm, ihr, ihm, uns, euch, ihnen und Ihnen (höflich).\nEinige Verben haben immer ein Objekt im Dativ. Lernen Sie die wichtigsten: helfen (Kannst du mir helfen?), gefallen (Die Wohnung gefällt mir), gehören (Das Buch gehört ihm), auch schmecken und passen. Bei gefallen und gehören ist die Sache das Subjekt, das Verb richtet sich danach: Die Schuhe gefallen mir.",
+      "examplesDe": [
+        "Kannst du mir bitte helfen?",
+        "Die Wohnung gefällt meiner Frau sehr gut.",
+        "Das Fahrrad gehört ihm.",
+        "Wir helfen den Nachbarn beim Umzug."
+      ]
+    },
+    {
+      "id": "a2-telc-dative-accusative-objects",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Verbs with Dative and Accusative Objects (geben, schenken) and Their Order",
+      "explanation": "Verbs such as geben, schenken, zeigen, schicken, bringen and erklären have two objects: a person in the dative (to whom?) and a thing in the accusative (what?). For example: Ich gebe dem Kollegen den Schlüssel.\nThe order depends on what the objects are. With two nouns, the dative comes first: Ich schenke meiner Mutter einen Schal. With a pronoun and a noun, the pronoun comes first: Ich schenke ihr einen Schal, but Ich schenke ihn meiner Mutter. With two pronouns, the accusative comes first: Ich schenke ihn ihr.\nIn the Perfekt the participle stays at the end: Ich habe meiner Mutter einen Schal geschenkt.",
+      "examples": [
+        "Ich schenke meiner Schwester ein Buch.",
+        "Er zeigt dem Gast das Zimmer.",
+        "Ich gebe es dir morgen.",
+        "Der Chef hat mir den Vertrag geschickt."
+      ],
+      "titleDe": "Verben mit Dativ- und Akkusativobjekt (geben, schenken) und ihre Reihenfolge",
+      "explanationDe": "Verben wie geben, schenken, zeigen, schicken, bringen und erklären haben zwei Objekte: eine Person im Dativ (wem?) und eine Sache im Akkusativ (was?). Zum Beispiel: Ich gebe dem Kollegen den Schlüssel.\nDie Reihenfolge hängt davon ab, was die Objekte sind. Bei zwei Nomen steht der Dativ zuerst: Ich schenke meiner Mutter einen Schal. Bei Pronomen und Nomen steht das Pronomen zuerst: Ich schenke ihr einen Schal, aber Ich schenke ihn meiner Mutter. Bei zwei Pronomen steht der Akkusativ zuerst: Ich schenke ihn ihr.\nIm Perfekt bleibt das Partizip am Ende: Ich habe meiner Mutter einen Schal geschenkt.",
+      "examplesDe": [
+        "Ich schenke meiner Schwester ein Buch.",
+        "Er zeigt dem Gast das Zimmer.",
+        "Ich gebe es dir morgen.",
+        "Der Chef hat mir den Vertrag geschickt."
+      ]
+    },
+    {
+      "id": "a2-telc-accusative-prepositions",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Prepositions with the Accusative (für, ohne, durch, um, gegen)",
+      "explanation": "The prepositions für, ohne, durch, um and gegen are always followed by the accusative. Only the masculine changes: der Kollege becomes den Kollegen, while die, das and the plural stay the same.\nFür means for (Das Geschenk ist für meinen Bruder), ohne means without (ohne Frühstück), durch means through (durch den Park), um means around or at a time (um die Ecke, um acht Uhr), and gegen means against or about (gegen den Lärm, gegen drei Uhr).\nThe pronouns change too: für mich, für dich, für ihn, ohne uns, gegen sie. Do not mix these prepositions up with mit, nach, bei, von, zu and aus, which take the dative.",
+      "examples": [
+        "Das Paket ist für meinen Nachbarn.",
+        "Wir gehen durch den Park zum Bahnhof.",
+        "Ohne dich fahre ich nicht in den Urlaub.",
+        "Das Postamt ist gleich um die Ecke."
+      ],
+      "titleDe": "Präpositionen mit Akkusativ (für, ohne, durch, um, gegen)",
+      "explanationDe": "Nach den Präpositionen für, ohne, durch, um und gegen steht immer der Akkusativ. Nur das Maskulinum ändert sich: der Kollege wird zu den Kollegen. Die, das und der Plural bleiben gleich.\nFür heißt for (Das Geschenk ist für meinen Bruder), ohne heißt without (ohne Frühstück), durch heißt through (durch den Park), um heißt around oder bei einer Uhrzeit (um die Ecke, um acht Uhr), und gegen heißt against oder ungefähr (gegen den Lärm, gegen drei Uhr).\nAuch die Pronomen ändern sich: für mich, für dich, für ihn, ohne uns, gegen sie. Verwechseln Sie diese Präpositionen nicht mit mit, nach, bei, von, zu und aus. Nach diesen steht der Dativ.",
+      "examplesDe": [
+        "Das Paket ist für meinen Nachbarn.",
+        "Wir gehen durch den Park zum Bahnhof.",
+        "Ohne dich fahre ich nicht in den Urlaub.",
+        "Das Postamt ist gleich um die Ecke."
+      ]
+    },
+    {
+      "id": "a2-telc-two-way-prepositions",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Two-Way Prepositions: wo? or wohin? (stellen/stehen, legen/liegen, hängen)",
+      "explanation": "Nine prepositions can take the dative or the accusative: an, auf, hinter, in, neben, über, unter, vor and zwischen. Ask wo? (where, no movement) and use the dative: Das Buch liegt auf dem Tisch. Ask wohin? (where to, with movement) and use the accusative: Ich lege das Buch auf den Tisch.\nCommon contractions are in dem = im, an dem = am, in das = ins and an das = ans.\nMany verbs come in pairs. Stehen, liegen, sitzen and hängen answer wo?: Der Schrank steht neben dem Fenster. Stellen, legen, setzen and hängen answer wohin?: Ich stelle den Schrank neben das Fenster. The verb hängen is used for both: Das Bild hängt an der Wand, and Ich hänge das Bild an die Wand.",
+      "examples": [
+        "Der Schrank steht neben dem Fenster.",
+        "Ich stelle den Schrank neben das Fenster.",
+        "Die Jacke liegt auf dem Bett.",
+        "Wir hängen das Bild an die Wand."
+      ],
+      "titleDe": "Wechselpräpositionen: wo? oder wohin? (stellen/stehen, legen/liegen, hängen)",
+      "explanationDe": "Neun Präpositionen können mit Dativ oder Akkusativ stehen: an, auf, hinter, in, neben, über, unter, vor und zwischen. Bei der Frage wo? (ohne Bewegung) steht der Dativ: Das Buch liegt auf dem Tisch. Bei der Frage wohin? (mit Bewegung) steht der Akkusativ: Ich lege das Buch auf den Tisch.\nHäufige Kurzformen sind in dem = im, an dem = am, in das = ins und an das = ans.\nViele Verben gehören zusammen. Stehen, liegen, sitzen und hängen antworten auf wo?: Der Schrank steht neben dem Fenster. Stellen, legen, setzen und hängen antworten auf wohin?: Ich stelle den Schrank neben das Fenster. Das Verb hängen gibt es für beides: Das Bild hängt an der Wand, und Ich hänge das Bild an die Wand.",
+      "examplesDe": [
+        "Der Schrank steht neben dem Fenster.",
+        "Ich stelle den Schrank neben das Fenster.",
+        "Die Jacke liegt auf dem Bett.",
+        "Wir hängen das Bild an die Wand."
+      ]
+    },
+    {
+      "id": "a2-telc-comparison-choosing",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Comparing: -er als, so … wie, am …sten, and Choosing Between Options",
+      "explanation": "Use the comparative to compare two things: add -er and use als. Der Zug ist schneller als der Bus. Many short adjectives add an umlaut (alt – älter, groß – größer, jung – jünger). Say that two things are equal with so … wie: Das Hotel ist so teuer wie die Pension.\nThe superlative is am …-sten: Der Flug ist am schnellsten. Three forms are irregular: gut – besser – am besten, viel – mehr – am meisten, gern – lieber – am liebsten.\nTo choose between options, compare them first and then decide: Der Bus ist billiger, aber der Zug ist bequemer. Ich nehme lieber den Zug. You can also give the reason: Ich entscheide mich für den Zug, weil er bequemer ist.",
+      "examples": [
+        "Der Zug ist schneller als der Bus.",
+        "Das Hotel ist so teuer wie die Pension.",
+        "Ich fahre am liebsten mit dem Fahrrad.",
+        "Der Bus ist billiger, aber ich nehme lieber den Zug."
+      ],
+      "titleDe": "Vergleichen: -er als, so … wie, am …sten und sich entscheiden",
+      "explanationDe": "Mit dem Komparativ vergleichen Sie zwei Dinge: Sie hängen -er an und sagen als. Der Zug ist schneller als der Bus. Viele kurze Adjektive bekommen einen Umlaut (alt – älter, groß – größer, jung – jünger). Mit so … wie sagen Sie, dass zwei Dinge gleich sind: Das Hotel ist so teuer wie die Pension.\nDer Superlativ heißt am …-sten: Der Flug ist am schnellsten. Drei Formen sind unregelmäßig: gut – besser – am besten, viel – mehr – am meisten, gern – lieber – am liebsten.\nWenn Sie sich zwischen Möglichkeiten entscheiden, vergleichen Sie zuerst und entscheiden dann: Der Bus ist billiger, aber der Zug ist bequemer. Ich nehme lieber den Zug. Sie können auch einen Grund nennen: Ich entscheide mich für den Zug, weil er bequemer ist.",
+      "examplesDe": [
+        "Der Zug ist schneller als der Bus.",
+        "Das Hotel ist so teuer wie die Pension.",
+        "Ich fahre am liebsten mit dem Fahrrad.",
+        "Der Bus ist billiger, aber ich nehme lieber den Zug."
+      ]
+    },
+    {
+      "id": "a2-telc-adjective-endings-definite-describing",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Adjective Endings After der, die, das, and Describing People, Things and Places",
+      "explanation": "After the definite article (der, die, das) the adjective ends in -e in the nominative singular, and also in the accusative for feminine and neuter: der neue Lehrer, die neue Wohnung, das große Zimmer. In the masculine accusative it is -en (Ich kenne den neuen Lehrer). In the dative and in the plural it is always -en: mit dem alten Auto, die neuen Kollegen.\nAfter the indefinite article in the nominative, the masculine takes -er and the neuter takes -es, and the feminine stays -e: ein neuer Lehrer, ein großes Zimmer, eine neue Wohnung.\nTo describe people, things and places, use sein with an adjective without an ending (Die Stadt ist ruhig), or put the adjective before the noun with an ending (eine ruhige Stadt). Useful words are freundlich, hell, laut, ruhig, modern, alt and neu.",
+      "examples": [
+        "Der neue Kollege ist sehr freundlich.",
+        "Ich mag die kleine Wohnung mit dem großen Balkon.",
+        "Das ist ein ruhiger Stadtteil.",
+        "Die Straße ist laut, aber das Viertel ist schön."
+      ],
+      "titleDe": "Adjektivendungen nach der, die, das und Personen, Dinge und Orte beschreiben",
+      "explanationDe": "Nach dem bestimmten Artikel (der, die, das) endet das Adjektiv im Nominativ Singular auf -e, im Akkusativ bei feminin und neutral auch: der neue Lehrer, die neue Wohnung, das große Zimmer. Im Akkusativ maskulin endet es auf -en (Ich kenne den neuen Lehrer). Im Dativ und im Plural endet es immer auf -en: mit dem alten Auto, die neuen Kollegen.\nNach dem unbestimmten Artikel im Nominativ endet maskulin auf -er und neutral auf -es, feminin bleibt -e: ein neuer Lehrer, ein großes Zimmer, eine neue Wohnung.\nWenn Sie Personen, Dinge und Orte beschreiben, benutzen Sie sein mit einem Adjektiv ohne Endung (Die Stadt ist ruhig) oder das Adjektiv steht vor dem Nomen mit Endung (eine ruhige Stadt). Nützliche Wörter sind freundlich, hell, laut, ruhig, modern, alt und neu.",
+      "examplesDe": [
+        "Der neue Kollege ist sehr freundlich.",
+        "Ich mag die kleine Wohnung mit dem großen Balkon.",
+        "Das ist ein ruhiger Stadtteil.",
+        "Die Straße ist laut, aber das Viertel ist schön."
+      ]
+    },
+    {
+      "id": "a2-telc-dass-wenn-clauses",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "dass Clauses and wenn for Repeated Events",
+      "explanation": "A dass clause gives the content of what someone says, thinks or hopes: Ich glaube, dass er krank ist. It follows verbs such as sagen, denken, glauben, wissen and hoffen. There is always a comma before dass, and the finite verb goes to the end of the clause.\nWenn also describes events that happen again and again, like whenever in English: Wenn ich müde bin, trinke ich Kaffee. Add immer to stress it: Immer wenn es regnet, fahre ich mit dem Bus. When the wenn clause comes first, the verb of the main clause follows directly after the comma.\nDo not use wenn for a single event in the past.",
+      "examples": [
+        "Ich glaube, dass der Kurs um acht Uhr beginnt.",
+        "Er hat gesagt, dass er morgen nicht kommen kann.",
+        "Wenn ich müde bin, trinke ich einen Kaffee.",
+        "Immer wenn es regnet, fahre ich mit dem Bus."
+      ],
+      "titleDe": "dass-Sätze und wenn bei wiederholten Ereignissen",
+      "explanationDe": "Ein dass-Satz sagt, was jemand sagt, denkt oder hofft: Ich glaube, dass er krank ist. Er steht nach Verben wie sagen, denken, glauben, wissen und hoffen. Vor dass steht immer ein Komma, und das konjugierte Verb steht am Ende vom Satz.\nMit wenn sagen Sie auch, was immer wieder passiert: Wenn ich müde bin, trinke ich Kaffee. Mit immer betonen Sie das: Immer wenn es regnet, fahre ich mit dem Bus. Wenn der wenn-Satz zuerst steht, kommt das Verb vom Hauptsatz direkt nach dem Komma.\nBenutzen Sie wenn nicht für ein einzelnes Ereignis in der Vergangenheit.",
+      "examplesDe": [
+        "Ich glaube, dass der Kurs um acht Uhr beginnt.",
+        "Er hat gesagt, dass er morgen nicht kommen kann.",
+        "Wenn ich müde bin, trinke ich einen Kaffee.",
+        "Immer wenn es regnet, fahre ich mit dem Bus."
+      ]
+    },
+    {
+      "id": "a2-telc-time-prepositions-dative",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Prepositions of Time with the Dative (vor, nach, seit, ab, in)",
+      "explanation": "The prepositions vor, nach, seit, ab and in take the dative when they talk about time. Nach means after (nach dem Unterricht) and vor means before or ago (vor dem Essen, vor einer Woche). Seit tells how long something has lasted until now, and you use the present tense: Ich wohne seit zwei Jahren in Köln.\nAb means from … on (ab dem 1. Mai), and in means a time from now (in einer Woche) or a month (im Mai, where im = in dem). Look at the dative endings: dem for masculine and neuter, der for feminine, and -n on plural nouns (seit zwei Jahren).",
+      "examples": [
+        "Nach dem Deutschkurs gehe ich einkaufen.",
+        "Ich lerne seit einem Jahr Deutsch.",
+        "Vor einer Woche war ich beim Arzt.",
+        "Ab dem 1. Mai ist das Büro geschlossen."
+      ],
+      "titleDe": "Temporale Präpositionen mit Dativ (vor, nach, seit, ab, in)",
+      "explanationDe": "Die Präpositionen vor, nach, seit, ab und in stehen bei Zeitangaben mit dem Dativ. Nach heißt after (nach dem Unterricht), vor heißt before oder ago (vor dem Essen, vor einer Woche). Seit sagt, wie lange etwas bis jetzt dauert, und Sie benutzen das Präsens: Ich wohne seit zwei Jahren in Köln.\nAb heißt from … on (ab dem 1. Mai), und in heißt eine Zeit ab jetzt (in einer Woche) oder ein Monat (im Mai, im = in dem). Achten Sie auf die Dativendungen: dem bei maskulin und neutral, der bei feminin und -n bei Nomen im Plural (seit zwei Jahren).",
+      "examplesDe": [
+        "Nach dem Deutschkurs gehe ich einkaufen.",
+        "Ich lerne seit einem Jahr Deutsch.",
+        "Vor einer Woche war ich beim Arzt.",
+        "Ab dem 1. Mai ist das Büro geschlossen."
+      ]
+    },
+    {
+      "id": "a2-telc-indirect-questions-directions",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Polite Indirect Questions and Asking for and Giving Directions",
+      "explanation": "A polite indirect question begins with Können Sie mir sagen, … or Wissen Sie, … . The question word (wo, wann, wie, wie viel) opens a subordinate clause, so the verb goes to the end: Können Sie mir sagen, wo der Bahnhof ist? For yes/no questions use ob: Wissen Sie, ob das Museum heute offen ist? There is always a comma.\nTo give directions, use the Sie-imperative and a few fixed phrases: Gehen Sie geradeaus. Biegen Sie an der Ampel links ab. Nehmen Sie die zweite Straße rechts. To say where a place is, use gegenüber vom Bahnhof or neben der Post, and use über die Brücke for the way across.",
+      "examples": [
+        "Können Sie mir sagen, wo die Post ist?",
+        "Wissen Sie, ob die Apotheke heute geöffnet ist?",
+        "Gehen Sie geradeaus und dann an der Ampel links.",
+        "Die Bank ist gegenüber vom Bahnhof."
+      ],
+      "titleDe": "Höfliche indirekte Fragen und nach dem Weg fragen und den Weg beschreiben",
+      "explanationDe": "Eine höfliche indirekte Frage beginnt mit Können Sie mir sagen, … oder Wissen Sie, … . Das Fragewort (wo, wann, wie, wie viel) eröffnet einen Nebensatz, darum steht das Verb am Ende: Können Sie mir sagen, wo der Bahnhof ist? Bei Ja/Nein-Fragen sagen Sie ob: Wissen Sie, ob das Museum heute offen ist? Es steht immer ein Komma.\nFür den Weg benutzen Sie den Imperativ mit Sie und feste Wendungen: Gehen Sie geradeaus. Biegen Sie an der Ampel links ab. Nehmen Sie die zweite Straße rechts. Wo etwas ist, sagen Sie mit gegenüber vom Bahnhof oder neben der Post, und für den Weg über die Brücke sagen Sie über die Brücke.",
+      "examplesDe": [
+        "Können Sie mir sagen, wo die Post ist?",
+        "Wissen Sie, ob die Apotheke heute geöffnet ist?",
+        "Gehen Sie geradeaus und dann an der Ampel links.",
+        "Die Bank ist gegenüber vom Bahnhof."
+      ]
+    },
+    {
+      "id": "a2-telc-konjunktiv-2-polite-requests",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Polite Requests with Konjunktiv II (ich hätte gern, könnten Sie, würden Sie)",
+      "explanation": "The Konjunktiv II makes requests and wishes more polite. Learn three fixed patterns: Ich hätte gern … (I would like …), Könnten Sie …? (Could you …?) and Würden Sie …? (Would you …?). For example: Ich hätte gern einen Kaffee. Könnten Sie mir bitte helfen? Würden Sie bitte das Fenster schließen?\nAfter könnten and würden the second verb goes to the end in the infinitive. The forms are ich hätte, du hättest, Sie hätten, and ich könnte, du könntest, Sie könnten. For your own wishes you can also say Ich würde gern …: Ich würde gern ein Zimmer buchen.",
+      "examples": [
+        "Ich hätte gern zwei Fahrkarten nach Bonn.",
+        "Könnten Sie mir bitte den Weg zeigen?",
+        "Würden Sie bitte etwas leiser sprechen?",
+        "Ich würde gern ein Zimmer buchen."
+      ],
+      "titleDe": "Höfliche Bitten mit Konjunktiv II (ich hätte gern, könnten Sie, würden Sie)",
+      "explanationDe": "Mit dem Konjunktiv II sind Bitten und Wünsche höflicher. Lernen Sie drei feste Muster: Ich hätte gern … , Könnten Sie …? und Würden Sie …? Zum Beispiel: Ich hätte gern einen Kaffee. Könnten Sie mir bitte helfen? Würden Sie bitte das Fenster schließen?\nNach könnten und würden steht das zweite Verb am Ende im Infinitiv. Die Formen sind ich hätte, du hättest, Sie hätten und ich könnte, du könntest, Sie könnten. Für Ihre eigenen Wünsche sagen Sie auch Ich würde gern …: Ich würde gern ein Zimmer buchen.",
+      "examplesDe": [
+        "Ich hätte gern zwei Fahrkarten nach Bonn.",
+        "Könnten Sie mir bitte den Weg zeigen?",
+        "Würden Sie bitte etwas leiser sprechen?",
+        "Ich würde gern ein Zimmer buchen."
+      ]
+    },
+    {
+      "id": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "grammar",
+      "title": "Indefinite Pronouns (man, jemand, niemand …) and welcher, dieser, jeder",
+      "explanation": "Man means people in general: In der Bibliothek darf man nicht laut sprechen. Man takes the er/sie/es form of the verb. Jemand (someone) and niemand (nobody) also take the singular: Ist jemand da? – Nein, niemand. Etwas (something) and nichts (nothing) stand for things: Ich brauche etwas zu essen. Ich habe nichts gesehen. Alle (everyone) takes the plural: Alle sind gekommen.\nThe articles welcher, dieser and jeder have the same endings as der: welcher Mann, welche Frau, welches Kind. In the accusative masculine they are welchen, diesen and jeden. Ask with welcher and answer with dieser: Welchen Mantel nimmst du? – Diesen hier. Jeder means every: jeden Tag, jede Woche, jedes Jahr.",
+      "examples": [
+        "Hier darf man nicht parken.",
+        "Ist jemand zu Hause? – Nein, niemand.",
+        "Welchen Mantel nimmst du? – Diesen hier.",
+        "Ich gehe jeden Tag zu Fuß zur Arbeit."
+      ],
+      "titleDe": "Indefinitpronomen (man, jemand, niemand …) und welcher, dieser, jeder",
+      "explanationDe": "Man heißt: die Leute allgemein. In der Bibliothek darf man nicht laut sprechen. Bei man steht das Verb in der er/sie/es-Form. Auch jemand und niemand stehen mit dem Singular: Ist jemand da? – Nein, niemand. Etwas und nichts stehen für Dinge: Ich brauche etwas zu essen. Ich habe nichts gesehen. Bei alle steht der Plural: Alle sind gekommen.\nDie Artikel welcher, dieser und jeder haben die gleichen Endungen wie der: welcher Mann, welche Frau, welches Kind. Im Akkusativ maskulin heißen sie welchen, diesen und jeden. Sie fragen mit welcher und antworten mit dieser: Welchen Mantel nimmst du? – Diesen hier. Jeder heißt every: jeden Tag, jede Woche, jedes Jahr.",
+      "examplesDe": [
+        "Hier darf man nicht parken.",
+        "Ist jemand zu Hause? – Nein, niemand.",
+        "Welchen Mantel nimmst du? – Diesen hier.",
+        "Ich gehe jeden Tag zu Fuß zur Arbeit."
+      ]
+    },
+    {
+      "id": "a2-telc-vocab-holidays-nature-city-country",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "vocabulary",
+      "title": "Holidays, Excursions and Nature; City Life and Country Life",
+      "explanation": "For holidays and excursions you need these words: der Urlaub (holiday), die Reise (trip), die Unterkunft (accommodation), das Gepäck (luggage), der Ausflug (excursion), die Wanderung (hike) and der Strand (beach). Nature words are der Wald (forest), der See (lake), das Meer (sea), der Berg (mountain) and die Natur. Typical phrases are Urlaub machen, einen Ausflug machen and ein Zimmer buchen.\nTo talk about city and country life you need die Stadt (city), das Dorf (village), das Land (countryside), der Verkehr (traffic), der Lärm (noise), die Ruhe (quiet) and die Nachbarschaft (neighbourhood). In the city there is a lot of traffic and noise; in the country it is quiet, but the way to the shops is long.",
+      "examples": [
+        "Wir machen im Sommer Urlaub am Meer.",
+        "Am Sonntag machen wir einen Ausflug in den Wald.",
+        "In der Stadt gibt es viel Verkehr und Lärm.",
+        "Auf dem Land ist es ruhig, aber der Weg zum Supermarkt ist weit."
+      ],
+      "titleDe": "Urlaub, Ausflüge und Natur; Leben in der Stadt und auf dem Land",
+      "explanationDe": "Für Urlaub und Ausflüge brauchen Sie diese Wörter: der Urlaub, die Reise, die Unterkunft (dort schlafen Sie), das Gepäck (Koffer und Taschen), der Ausflug, die Wanderung (lange zu Fuß gehen) und der Strand. Wörter für die Natur sind der Wald, der See, das Meer, der Berg und die Natur. Typisch sind die Wendungen Urlaub machen, einen Ausflug machen und ein Zimmer buchen.\nFür das Leben in der Stadt und auf dem Land brauchen Sie diese Wörter: die Stadt, das Dorf, das Land, der Verkehr, der Lärm, die Ruhe und die Nachbarschaft. In der Stadt gibt es viel Verkehr und Lärm. Auf dem Land ist es ruhig, aber der Weg zu den Geschäften ist weit.",
+      "examplesDe": [
+        "Wir machen im Sommer Urlaub am Meer.",
+        "Am Sonntag machen wir einen Ausflug in den Wald.",
+        "In der Stadt gibt es viel Verkehr und Lärm.",
+        "Auf dem Land ist es ruhig, aber der Weg zum Supermarkt ist weit."
+      ]
+    },
+    {
+      "id": "a2-telc-vocab-flat-furniture-moving",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "vocabulary",
+      "title": "Furnishing a Flat, Flat-Hunting and Moving House",
+      "explanation": "When you look for a flat you meet these words: die Miete (rent), die Nebenkosten (extra costs such as heating and water), die Kaution (deposit), der Vermieter and der Mieter (landlord and tenant), and die Besichtigung (viewing). Typical phrases are eine Wohnung suchen and einen Mietvertrag unterschreiben.\nFor furniture and rooms you need der Schrank (wardrobe), das Regal (shelf), das Sofa, das Bett, der Tisch, der Stuhl, die Küche and das Wohnzimmer. When you move, you say umziehen, einziehen (move in), ausziehen (move out) and der Umzug; you pack Kartons (boxes).",
+      "examples": [
+        "Die Wohnung kostet 650 Euro Miete plus Nebenkosten.",
+        "Ich habe nächste Woche einen Termin für die Besichtigung.",
+        "Am Samstag ziehen wir um, und Freunde helfen uns beim Packen.",
+        "Das Sofa steht im Wohnzimmer und das Regal im Flur."
+      ],
+      "titleDe": "Einrichtung, Wohnungssuche und Umzug",
+      "explanationDe": "Wenn Sie eine Wohnung suchen, brauchen Sie diese Wörter: die Miete (das Geld für die Wohnung), die Nebenkosten (zum Beispiel Heizung und Wasser), die Kaution (Geld für den Vermieter als Sicherheit), der Vermieter und der Mieter und die Besichtigung (Sie sehen sich die Wohnung an). Typisch sind eine Wohnung suchen und einen Mietvertrag unterschreiben.\nFür Möbel und Zimmer brauchen Sie diese Wörter: der Schrank, das Regal, das Sofa, das Bett, der Tisch, der Stuhl, die Küche und das Wohnzimmer. Beim Umzug sagen Sie umziehen, einziehen (in die neue Wohnung gehen), ausziehen (die alte Wohnung verlassen) und der Umzug. Sie packen Kartons.",
+      "examplesDe": [
+        "Die Wohnung kostet 650 Euro Miete plus Nebenkosten.",
+        "Ich habe nächste Woche einen Termin für die Besichtigung.",
+        "Am Samstag ziehen wir um, und Freunde helfen uns beim Packen.",
+        "Das Sofa steht im Wohnzimmer und das Regal im Flur."
+      ]
+    },
+    {
+      "id": "a2-telc-vocab-illness-doctor-sport",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "vocabulary",
+      "title": "Common Illnesses, Booking a Doctor's Appointment, Sport and Fitness",
+      "explanation": "At the doctor you need words for illnesses and symptoms: die Erkältung (cold), das Fieber (fever), der Husten (cough), die Kopfschmerzen, die Halsschmerzen and die Rückenschmerzen (headache, sore throat, backache; always plural). To book an appointment say Ich möchte einen Termin vereinbaren. The doctor gives you a Rezept (prescription) or a Krankmeldung (sick note).\nFor sport and fitness the key words are der Verein (club), das Mitglied (member), das Training, das Fitnessstudio (gym), der Sportplatz and the verbs trainieren, joggen, schwimmen and Fußball spielen. People say sich fit halten for keeping fit.",
+      "examples": [
+        "Ich habe Fieber und Kopfschmerzen, ich brauche einen Termin.",
+        "Die Ärztin hat mir ein Rezept gegeben.",
+        "Ich bin Mitglied im Sportverein und trainiere zweimal pro Woche.",
+        "Dienstags und freitags gehe ich ins Fitnessstudio."
+      ],
+      "titleDe": "Häufige Krankheiten, Arzttermin vereinbaren, Sport und Fitness",
+      "explanationDe": "Beim Arzt brauchen Sie Wörter für Krankheiten und Beschwerden: die Erkältung, das Fieber, der Husten, die Kopfschmerzen, die Halsschmerzen und die Rückenschmerzen (immer im Plural). Für einen Termin sagen Sie Ich möchte einen Termin vereinbaren. Der Arzt gibt Ihnen ein Rezept (für die Apotheke) oder eine Krankmeldung (für den Arbeitgeber).\nFür Sport und Fitness brauchen Sie diese Wörter: der Verein, das Mitglied, das Training, das Fitnessstudio, der Sportplatz und die Verben trainieren, joggen, schwimmen und Fußball spielen. Sich fit halten heißt: Sie machen Sport und bleiben gesund.",
+      "examplesDe": [
+        "Ich habe Fieber und Kopfschmerzen, ich brauche einen Termin.",
+        "Die Ärztin hat mir ein Rezept gegeben.",
+        "Ich bin Mitglied im Sportverein und trainiere zweimal pro Woche.",
+        "Dienstags und freitags gehe ich ins Fitnessstudio."
+      ]
+    },
+    {
+      "id": "a2-telc-vocab-clothes-shopping-exchange",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "vocabulary",
+      "title": "Clothes Shopping: Sizes, Trying On and Exchanging",
+      "explanation": "In a clothes shop the important words are die Größe (size), anprobieren (to try on), die Umkleidekabine (changing room), der Kassenbon (receipt), umtauschen (to exchange) and reduziert (reduced in price). Clothes you ask for are die Jacke, die Hose, das Kleid, der Pullover and die Schuhe.\nYou say that something does not fit with zu klein, zu groß, zu eng or zu weit. Useful questions are Welche Größe haben Sie?, Kann ich die Hose anprobieren? and Kann ich das umtauschen? For an exchange you usually need the Kassenbon.",
+      "examples": [
+        "Welche Größe haben Sie? – Ich habe Größe 40.",
+        "Kann ich die Hose anprobieren?",
+        "Die Jacke ist zu klein. Kann ich sie umtauschen?",
+        "Ich habe den Kassenbon leider nicht mehr."
+      ],
+      "titleDe": "Kleidung kaufen: Größen, Anprobieren und Umtauschen",
+      "explanationDe": "Im Bekleidungsgeschäft sind diese Wörter wichtig: die Größe, anprobieren, die Umkleidekabine, der Kassenbon, umtauschen und reduziert (billiger als vorher). Kleidung ist zum Beispiel die Jacke, die Hose, das Kleid, der Pullover und die Schuhe.\nWenn etwas nicht passt, sagen Sie zu klein, zu groß, zu eng oder zu weit. Nützliche Fragen sind Welche Größe haben Sie?, Kann ich die Hose anprobieren? und Kann ich das umtauschen? Für einen Umtausch brauchen Sie meistens den Kassenbon.",
+      "examplesDe": [
+        "Welche Größe haben Sie? – Ich habe Größe 40.",
+        "Kann ich die Hose anprobieren?",
+        "Die Jacke ist zu klein. Kann ich sie umtauschen?",
+        "Ich habe den Kassenbon leider nicht mehr."
+      ]
+    },
+    {
+      "id": "a2-telc-vocab-celebrations-invitations",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "vocabulary",
+      "title": "Celebrations, Parties and Invitations",
+      "explanation": "For parties and invitations you need die Einladung (invitation), einladen (to invite), der Gast (guest), das Fest and die Feier (celebration), der Geburtstag (birthday), die Hochzeit (wedding) and das Geschenk (present). The host is der Gastgeber.\nTypical phrases are Ich lade dich zu meiner Party ein, Wir feiern am Samstag in meiner Wohnung and Ich bringe einen Salat mit. If you cannot come, you say absagen; if you can come, you say zusagen.",
+      "examples": [
+        "Ich lade dich zu meinem Geburtstag ein.",
+        "Wir feiern am Samstag in meiner Wohnung.",
+        "Alle Gäste bringen etwas zu essen mit.",
+        "Ich kann leider nicht kommen und muss absagen."
+      ],
+      "titleDe": "Feiern, Partys und Einladungen",
+      "explanationDe": "Für Partys und Einladungen brauchen Sie diese Wörter: die Einladung, einladen, der Gast, das Fest und die Feier, der Geburtstag, die Hochzeit und das Geschenk. Der Gastgeber macht die Party.\nTypische Sätze sind Ich lade dich zu meiner Party ein, Wir feiern am Samstag in meiner Wohnung und Ich bringe einen Salat mit. Wenn Sie nicht kommen können, sagen Sie ab (absagen). Wenn Sie kommen können, sagen Sie zu (zusagen).",
+      "examplesDe": [
+        "Ich lade dich zu meinem Geburtstag ein.",
+        "Wir feiern am Samstag in meiner Wohnung.",
+        "Alle Gäste bringen etwas zu essen mit.",
+        "Ich kann leider nicht kommen und muss absagen."
+      ]
+    },
+    {
+      "id": "a2-telc-vocab-school-training-life-story",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "vocabulary",
+      "title": "School, Training and Career Paths; Life Stories and Biographies",
+      "explanation": "For school and training you need die Schule (school), die Klasse (class), das Zeugnis (school report), der Abschluss (qualification), die Ausbildung (vocational training), das Praktikum (internship), die Prüfung (exam) and die Universität (university); the verb is studieren.\nTo tell a life story you need der Lebenslauf (CV), geboren (born), aufwachsen (to grow up), die Berufserfahrung (work experience), die Stelle (job), die Bewerbung (application) and heiraten (to marry). Typical sentences are Ich bin in Ankara geboren and Ich habe eine Ausbildung als Elektriker gemacht.",
+      "examples": [
+        "Nach der Schule habe ich eine Ausbildung als Bäcker gemacht.",
+        "Ich bin 1990 in Brasilien geboren und dort aufgewachsen.",
+        "Im Lebenslauf stehen Schule, Ausbildung und Berufserfahrung.",
+        "Meine Schwester studiert an der Universität Medizin."
+      ],
+      "titleDe": "Schule, Ausbildung und Berufswege; Lebenslauf und Biografie",
+      "explanationDe": "Für Schule und Ausbildung brauchen Sie diese Wörter: die Schule, die Klasse, das Zeugnis, der Abschluss, die Ausbildung, das Praktikum, die Prüfung und die Universität. Das Verb heißt studieren.\nFür eine Lebensgeschichte brauchen Sie diese Wörter: der Lebenslauf, geboren, aufwachsen (als Kind groß werden), die Berufserfahrung, die Stelle, die Bewerbung und heiraten. Typische Sätze sind Ich bin in Ankara geboren und Ich habe eine Ausbildung als Elektriker gemacht.",
+      "examplesDe": [
+        "Nach der Schule habe ich eine Ausbildung als Bäcker gemacht.",
+        "Ich bin 1990 in Brasilien geboren und dort aufgewachsen.",
+        "Im Lebenslauf stehen Schule, Ausbildung und Berufserfahrung.",
+        "Meine Schwester studiert an der Universität Medizin."
+      ]
+    },
+    {
+      "id": "a2-telc-vocab-internet-mobile-phone",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "vocabulary",
+      "title": "Internet, Mobile Phones and Messages",
+      "explanation": "For the mobile phone and the internet you need das Handy (mobile phone), die Nachricht (message), die E-Mail, der Anhang (attachment), das Passwort (password), das WLAN (wireless network), der Akku (battery) and die App. Useful verbs are anrufen, schreiben, aufladen (to charge), herunterladen (to download) and sich anmelden (to log in or register).\nTypical sentences are Ich schicke dir eine Nachricht, Mein Akku ist leer and Das Passwort steht auf dem Zettel.",
+      "examples": [
+        "Ich schicke dir eine Nachricht auf dem Handy.",
+        "Mein Akku ist leer, ich muss das Handy aufladen.",
+        "Das Passwort für das WLAN steht auf dem Zettel.",
+        "Die Anmeldung ist nur im Internet möglich."
+      ],
+      "titleDe": "Internet, Handy und Nachrichten",
+      "explanationDe": "Für Handy und Internet brauchen Sie diese Wörter: das Handy, die Nachricht, die E-Mail, der Anhang (eine Datei in der E-Mail), das Passwort, das WLAN, der Akku und die App. Nützliche Verben sind anrufen, schreiben, aufladen, herunterladen und sich anmelden.\nTypische Sätze sind Ich schicke dir eine Nachricht, Mein Akku ist leer und Das Passwort steht auf dem Zettel.",
+      "examplesDe": [
+        "Ich schicke dir eine Nachricht auf dem Handy.",
+        "Mein Akku ist leer, ich muss das Handy aufladen.",
+        "Das Passwort für das WLAN steht auf dem Zettel.",
+        "Die Anmeldung ist nur im Internet möglich."
+      ]
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "speaking",
+      "title": "Telling What You Did and Apologising",
+      "explanation": "To tell what you did, use the Perfekt for events (Am Samstag bin ich nach Köln gefahren) and the Präteritum of sein and haben for states (Es war schön. Wir hatten viel Spaß). Put the story in order with zuerst, dann, danach and am Ende, and say when it happened with gestern, letztes Wochenende or im Urlaub. After zuerst or dann the verb stays in second place: Dann habe ich Freunde getroffen.\nTo apologise, say Entschuldigung or Es tut mir leid, and then give a reason: Es tut mir leid, ich habe den Bus verpasst. Ich konnte nicht kommen, weil ich krank war. The usual answer is Kein Problem or Das macht nichts.",
+      "examples": [
+        "Zuerst bin ich zum Markt gegangen, dann habe ich Freunde getroffen.",
+        "Am Samstag war das Wetter schön, und wir hatten viel Spaß.",
+        "Es tut mir leid, ich habe den Bus verpasst.",
+        "Entschuldigung, dass ich zu spät bin. Ich konnte nicht früher kommen, weil ich arbeiten musste."
+      ],
+      "titleDe": "Erzählen, was man gemacht hat, und sich entschuldigen",
+      "explanationDe": "Wenn Sie erzählen, was Sie gemacht haben, benutzen Sie das Perfekt für Ereignisse (Am Samstag bin ich nach Köln gefahren) und das Präteritum von sein und haben für Zustände (Es war schön. Wir hatten viel Spaß). Mit zuerst, dann, danach und am Ende bringen Sie die Geschichte in eine Reihenfolge. Mit gestern, letztes Wochenende oder im Urlaub sagen Sie, wann es war. Nach zuerst oder dann bleibt das Verb an zweiter Stelle: Dann habe ich Freunde getroffen.\nWenn Sie sich entschuldigen, sagen Sie Entschuldigung oder Es tut mir leid und nennen dann einen Grund: Es tut mir leid, ich habe den Bus verpasst. Ich konnte nicht kommen, weil ich krank war. Die normale Antwort ist Kein Problem oder Das macht nichts.",
+      "examplesDe": [
+        "Zuerst bin ich zum Markt gegangen, dann habe ich Freunde getroffen.",
+        "Am Samstag war das Wetter schön, und wir hatten viel Spaß.",
+        "Es tut mir leid, ich habe den Bus verpasst.",
+        "Entschuldigung, dass ich zu spät bin. Ich konnte nicht früher kommen, weil ich arbeiten musste."
+      ]
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A2",
+      "skill": "writing",
+      "title": "Inviting, Accepting or Declining, Congratulating and Thanking",
+      "explanation": "To invite someone, write Ich lade dich zu meiner Party ein or Hast du Lust, am Samstag zu kommen? Give the day, the time and the place: Die Party ist am Samstag um 19 Uhr bei mir. To accept, write Ich komme gern. To decline politely, thank the person first and then give a reason: Danke für die Einladung. Leider kann ich nicht kommen, weil ich arbeiten muss.\nTo congratulate, write Herzlichen Glückwunsch zum Geburtstag! or Alles Gute! and add a wish: Ich wünsche dir viel Glück. To thank someone, use Vielen Dank für das Geschenk or Danke für deine Hilfe; für is followed by the accusative. Begin an informal message with Liebe or Lieber and the name, and end with Viele Grüße.",
+      "examples": [
+        "Ich lade dich zu meiner Party am Samstag ein.",
+        "Leider kann ich nicht kommen, weil ich arbeiten muss.",
+        "Herzlichen Glückwunsch zum Geburtstag!",
+        "Vielen Dank für die Einladung."
+      ],
+      "titleDe": "Einladen, zusagen oder absagen, gratulieren und sich bedanken",
+      "explanationDe": "Wenn Sie jemanden einladen, schreiben Sie Ich lade dich zu meiner Party ein oder Hast du Lust, am Samstag zu kommen? Nennen Sie Tag, Uhrzeit und Ort: Die Party ist am Samstag um 19 Uhr bei mir. Für eine Zusage schreiben Sie Ich komme gern. Für eine höfliche Absage bedanken Sie sich zuerst und nennen dann einen Grund: Danke für die Einladung. Leider kann ich nicht kommen, weil ich arbeiten muss.\nZum Gratulieren schreiben Sie Herzlichen Glückwunsch zum Geburtstag! oder Alles Gute! und einen Wunsch: Ich wünsche dir viel Glück. Zum Danken benutzen Sie Vielen Dank für das Geschenk oder Danke für deine Hilfe. Nach für steht der Akkusativ. Eine persönliche Nachricht beginnt mit Liebe oder Lieber und dem Namen und endet mit Viele Grüße.",
+      "examplesDe": [
+        "Ich lade dich zu meiner Party am Samstag ein.",
+        "Leider kann ich nicht kommen, weil ich arbeiten muss.",
+        "Herzlichen Glückwunsch zum Geburtstag!",
+        "Vielen Dank für die Einladung."
       ]
     }
   ],
@@ -1786,6 +2313,2288 @@
         "modelAnswer": "Am Samstagvormittag hast du keine Zeit, das ist kein Problem. Wie wäre es am Samstagnachmittag um drei Uhr? Die Besuchszeit ist bis sechs Uhr. Wir können uns vor dem Krankenhaus treffen. Was bringen wir mit? Ich finde, Blumen sind schön, oder wir kaufen ihm Obst und eine Zeitschrift. Ich kaufe die Blumen und du bringst das Obst mit, ja? Gut, dann bis Samstag!",
         "minSeconds": 30
       }
+    },
+    {
+      "id": "a2-telc-sprachbausteine-grammar-practice__ex0",
+      "lessonId": "a2-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the email. Choose the right word for each gap.",
+          "de": "Lesen Sie die E-Mail. Welches Wort passt in die Lücke?"
+        },
+        "text": "Liebe Sandra,\nentschuldige, dass ich am Samstag nicht auf deiner Party {{1}}. Ich {{2}} leider arbeiten, denn meine Kollegin war krank. Am Montag habe ich lange {{3}} meinem Chef gesprochen. Er {{4}} mir gesagt: Du bekommst am Freitag frei, {{5}} du am Wochenende gearbeitet hast. Kommst du morgen Abend zu mir?\nLiebe Grüße\nNadia",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "war",
+              "bin",
+              "hatte"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "musstest",
+              "müssen",
+              "musste"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "zu",
+              "mit",
+              "bei"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "ist",
+              "hat",
+              "wird"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "weil",
+              "denn",
+              "dass"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-sprachbausteine-grammar-practice__ex1",
+      "lessonId": "a2-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the message. Fill each gap with a word from the box. Two words are extra.",
+          "de": "Lesen Sie die Nachricht. Welches Wort aus dem Kasten passt? Zwei Wörter bleiben übrig."
+        },
+        "text": "Hallo Jonas,\nich ziehe {{1}} Samstag um. Kannst du mir helfen? Wir fangen {{2}} neun Uhr an. Anna kommt auch, {{3}} sie hat ein Auto und kann die Möbel fahren. Gestern {{4}} ich den Mietvertrag unterschrieben. Wenn du Zeit {{5}}, ruf mich bitte an.\nLisa",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 6
+          },
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          },
+          {
+            "mode": "bank",
+            "answer": 1
+          }
+        ],
+        "bank": [
+          "hat",
+          "hast",
+          "weil",
+          "am",
+          "denn",
+          "habe",
+          "um"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-sprachbausteine-grammar-practice__ex2",
+      "lessonId": "a2-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the message to a mother. Choose the right word for each gap.",
+          "de": "Lesen Sie die Nachricht an die Mutter. Welches Wort passt in die Lücke?"
+        },
+        "text": "Hallo Mama,\ngestern {{1}} ich mit dem Zug nach Hamburg gefahren. Die Reise hat fünf Stunden gedauert, {{2}} der Zug hatte Verspätung. Jetzt wohne ich {{3}} meiner Tante. Sie hat mir ihr Gästezimmer gezeigt, es ist {{4}} mich allein. Am Samstag {{5}} wir zusammen in die Stadt.\nBis bald\nTim",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "habe",
+              "war",
+              "bin"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "denn",
+              "weil",
+              "dass"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nach",
+              "von",
+              "bei"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "für",
+              "mit",
+              "aus"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "gegangen",
+              "gehen",
+              "gehst"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-sprachbausteine-grammar-practice__ex3",
+      "lessonId": "a2-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie lesen: „Ich bleibe zu Hause, ___ ich krank bin.“ Welches Wort passt, und warum?",
+        "options": [
+          "weil – das Verb steht am Ende",
+          "denn – das Verb steht am Ende",
+          "dass – es gibt einen Grund",
+          "weil – das Verb steht an Position 2"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-sprachbausteine-grammar-practice__ex4",
+      "lessonId": "a2-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Gestern ___ wir um acht Uhr nach Hause gegangen. (sein)",
+        "correctAnswer": "sind"
+      }
+    },
+    {
+      "id": "a2-telc-sprachbausteine-grammar-practice__ex5",
+      "lessonId": "a2-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Wortkasten stehen sieben Wörter, aber es gibt nur fünf Lücken. Was bedeutet das?",
+        "options": [
+          "Jedes Wort passt nur in eine Lücke, und zwei Wörter sind zu viel.",
+          "Alle Wörter passen in eine Lücke.",
+          "Ein Wort passt in zwei Lücken.",
+          "Sie müssen alle sieben Wörter benutzen."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-perfekt-participles__ex0",
+      "lessonId": "a2-telc-perfekt-participles",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich habe gestern lange ___ . (arbeiten)",
+        "correctAnswer": "gearbeitet"
+      }
+    },
+    {
+      "id": "a2-telc-perfekt-participles__ex1",
+      "lessonId": "a2-telc-perfekt-participles",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er hat mir einen Brief ___ . (schreiben)",
+        "correctAnswer": "geschrieben"
+      }
+    },
+    {
+      "id": "a2-telc-perfekt-participles__ex2",
+      "lessonId": "a2-telc-perfekt-participles",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie heißt das Partizip? „Wir haben im Supermarkt ___ .“ (einkaufen)",
+        "options": [
+          "eingekauft",
+          "gekauft ein",
+          "geeinkauft",
+          "einkaufen"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-perfekt-participles__ex3",
+      "lessonId": "a2-telc-perfekt-participles",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie hat mich gestern Abend ___ . (anrufen)",
+        "correctAnswer": "angerufen"
+      }
+    },
+    {
+      "id": "a2-telc-perfekt-participles__ex4",
+      "lessonId": "a2-telc-perfekt-participles",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form ist richtig? „Ich habe die Rechnung ___ .“ (bezahlen)",
+        "options": [
+          "gebezahlt",
+          "bezahlen",
+          "bezahle",
+          "bezahlt"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-perfekt-participles__ex5",
+      "lessonId": "a2-telc-perfekt-participles",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben lange miteinander ___ . (telefonieren)",
+        "correctAnswer": "telefoniert"
+      }
+    },
+    {
+      "id": "a2-telc-perfekt-participles__ex6",
+      "lessonId": "a2-telc-perfekt-participles",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir sind mit dem Zug nach Hamburg ___ . (fahren)",
+        "correctAnswer": "gefahren"
+      }
+    },
+    {
+      "id": "a2-telc-perfekt-participles__ex7",
+      "lessonId": "a2-telc-perfekt-participles",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Hilfsverb passt? „Am Samstag ___ ich um sieben Uhr aufgestanden.“",
+        "options": [
+          "hatte",
+          "habe",
+          "wurde",
+          "bin"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-praeteritum-sein-haben__ex0",
+      "lessonId": "a2-telc-praeteritum-sein-haben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Gestern ___ ich den ganzen Tag zu Hause. (sein)",
+        "correctAnswer": "war"
+      }
+    },
+    {
+      "id": "a2-telc-praeteritum-sein-haben__ex1",
+      "lessonId": "a2-telc-praeteritum-sein-haben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Sohn ___ am Wochenende Fieber. (haben)",
+        "correctAnswer": "hatte"
+      }
+    },
+    {
+      "id": "a2-telc-praeteritum-sein-haben__ex2",
+      "lessonId": "a2-telc-praeteritum-sein-haben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wir ___ letztes Jahr im Urlaub in Spanien.",
+        "options": [
+          "sind",
+          "waren",
+          "hatten",
+          "wart"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-praeteritum-sein-haben__ex3",
+      "lessonId": "a2-telc-praeteritum-sein-haben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wo ___ ihr am Samstag? Wir haben euch gesucht. (sein)",
+        "correctAnswer": "wart"
+      }
+    },
+    {
+      "id": "a2-telc-praeteritum-sein-haben__ex4",
+      "lessonId": "a2-telc-praeteritum-sein-haben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr ___ gestern keinen Unterricht.",
+        "options": [
+          "hatten",
+          "hattet",
+          "hatte",
+          "habt"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-praeteritum-sein-haben__ex5",
+      "lessonId": "a2-telc-praeteritum-sein-haben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie wollen sagen: Ich war gestern krank. Welcher Satz ist richtig?",
+        "options": [
+          "Gestern bin ich krank.",
+          "Gestern war ich krank.",
+          "Gestern habe ich krank gewesen.",
+          "Gestern hatte ich krank."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-praeteritum-sein-haben__ex6",
+      "lessonId": "a2-telc-praeteritum-sein-haben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ gestern großen Hunger. (haben)",
+        "correctAnswer": "hatten"
+      }
+    },
+    {
+      "id": "a2-telc-dative-pronouns-verbs__ex0",
+      "lessonId": "a2-telc-dative-pronouns-verbs",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Kannst du ___ helfen? Ich verstehe das Formular nicht.",
+        "options": [
+          "mich",
+          "mir",
+          "ich",
+          "mein"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-dative-pronouns-verbs__ex1",
+      "lessonId": "a2-telc-dative-pronouns-verbs",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Auto gehört ___ . (er, Dativ)",
+        "correctAnswer": "ihm"
+      }
+    },
+    {
+      "id": "a2-telc-dative-pronouns-verbs__ex2",
+      "lessonId": "a2-telc-dative-pronouns-verbs",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Mantel gefällt ___ sehr gut. (ich, Dativ)",
+        "correctAnswer": "mir"
+      }
+    },
+    {
+      "id": "a2-telc-dative-pronouns-verbs__ex3",
+      "lessonId": "a2-telc-dative-pronouns-verbs",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir helfen ___ Nachbarin beim Umzug. (die Nachbarin, Dativ)",
+        "correctAnswer": "der"
+      }
+    },
+    {
+      "id": "a2-telc-dative-pronouns-verbs__ex4",
+      "lessonId": "a2-telc-dative-pronouns-verbs",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Frau Weber, wie gefällt ___ die neue Wohnung?",
+        "options": [
+          "Sie",
+          "Ihr",
+          "Ihre",
+          "Ihnen"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-dative-pronouns-verbs__ex5",
+      "lessonId": "a2-telc-dative-pronouns-verbs",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das Buch gehört ___ Kind.",
+        "options": [
+          "dem",
+          "das",
+          "den",
+          "der"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-dative-pronouns-verbs__ex6",
+      "lessonId": "a2-telc-dative-pronouns-verbs",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wie schmeckt ___ der Kuchen? (du, Dativ)",
+        "correctAnswer": "dir"
+      }
+    },
+    {
+      "id": "a2-telc-dative-accusative-objects__ex0",
+      "lessonId": "a2-telc-dative-accusative-objects",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich gebe dem Lehrer das Buch.",
+          "Ich gebe den Lehrer das Buch.",
+          "Ich gebe dem Lehrer dem Buch.",
+          "Ich gebe das Buch den Lehrer."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-dative-accusative-objects__ex1",
+      "lessonId": "a2-telc-dative-accusative-objects",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich schenke meiner Mutter ___ Schal. (ein Schal, Akkusativ)",
+        "correctAnswer": "einen"
+      }
+    },
+    {
+      "id": "a2-telc-dative-accusative-objects__ex2",
+      "lessonId": "a2-telc-dative-accusative-objects",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er zeigt ___ Gast das Zimmer. (der Gast, Dativ)",
+        "correctAnswer": "dem"
+      }
+    },
+    {
+      "id": "a2-telc-dative-accusative-objects__ex3",
+      "lessonId": "a2-telc-dative-accusative-objects",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Du brauchst den Schlüssel? – Ich gebe ___ gleich.",
+        "options": [
+          "dir ihn",
+          "ihn dir",
+          "dich ihn",
+          "ihn du"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-dative-accusative-objects__ex4",
+      "lessonId": "a2-telc-dative-accusative-objects",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich schenke ___ einen Kuchen. (meine Schwester)",
+        "options": [
+          "sie",
+          "ihnen",
+          "ihn",
+          "ihr"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-dative-accusative-objects__ex5",
+      "lessonId": "a2-telc-dative-accusative-objects",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Chef hat ___ den Vertrag geschickt. (ich, Dativ)",
+        "correctAnswer": "mir"
+      }
+    },
+    {
+      "id": "a2-telc-accusative-prepositions__ex0",
+      "lessonId": "a2-telc-accusative-prepositions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das Geschenk ist ___ meinen Bruder.",
+        "options": [
+          "von",
+          "für",
+          "mit",
+          "nach"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-accusative-prepositions__ex1",
+      "lessonId": "a2-telc-accusative-prepositions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir fahren ohne ___ Kollegen in die Stadt. (der Kollege)",
+        "correctAnswer": "den"
+      }
+    },
+    {
+      "id": "a2-telc-accusative-prepositions__ex2",
+      "lessonId": "a2-telc-accusative-prepositions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Bank ist gleich ___ die Ecke. (around)",
+        "correctAnswer": "um"
+      }
+    },
+    {
+      "id": "a2-telc-accusative-prepositions__ex3",
+      "lessonId": "a2-telc-accusative-prepositions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich gehe jeden Morgen ___ den Park. (through the park)",
+        "options": [
+          "um",
+          "für",
+          "ohne",
+          "durch"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-accusative-prepositions__ex4",
+      "lessonId": "a2-telc-accusative-prepositions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Buch ist für ___ . (ich)",
+        "correctAnswer": "mich"
+      }
+    },
+    {
+      "id": "a2-telc-accusative-prepositions__ex5",
+      "lessonId": "a2-telc-accusative-prepositions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich kaufe Blumen für meiner Mutter.",
+          "Ich kaufe Blumen für meine Mutter.",
+          "Ich kaufe Blumen für meinem Mutter.",
+          "Ich kaufe Blumen für mein Mutter."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-accusative-prepositions__ex6",
+      "lessonId": "a2-telc-accusative-prepositions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich bin gegen ___ Plan. (der Plan)",
+        "correctAnswer": "den"
+      }
+    },
+    {
+      "id": "a2-telc-two-way-prepositions__ex0",
+      "lessonId": "a2-telc-two-way-prepositions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo liegt die Zeitung? – Sie liegt ___ Tisch.",
+        "options": [
+          "auf den",
+          "auf dem",
+          "auf das",
+          "auf der"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-two-way-prepositions__ex1",
+      "lessonId": "a2-telc-two-way-prepositions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wohin stellst du die Lampe? – Ich stelle sie ___ Sofa.",
+        "options": [
+          "neben dem",
+          "neben das",
+          "neben der",
+          "neben die"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-two-way-prepositions__ex2",
+      "lessonId": "a2-telc-two-way-prepositions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Bild hängt an ___ Wand. (die Wand, wo?)",
+        "correctAnswer": "der"
+      }
+    },
+    {
+      "id": "a2-telc-two-way-prepositions__ex3",
+      "lessonId": "a2-telc-two-way-prepositions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich lege die Schlüssel auf ___ Tisch. (der Tisch, wohin?)",
+        "correctAnswer": "den"
+      }
+    },
+    {
+      "id": "a2-telc-two-way-prepositions__ex4",
+      "lessonId": "a2-telc-two-way-prepositions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Flasche ___ im Kühlschrank.",
+        "options": [
+          "steht",
+          "stellt",
+          "legt",
+          "stellen"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-two-way-prepositions__ex5",
+      "lessonId": "a2-telc-two-way-prepositions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wohin legst du das Handy? – Ich ___ es auf den Tisch. (legen)",
+        "correctAnswer": "lege"
+      }
+    },
+    {
+      "id": "a2-telc-two-way-prepositions__ex6",
+      "lessonId": "a2-telc-two-way-prepositions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wir gehen heute Abend ___ Kino.",
+        "options": [
+          "im",
+          "in der",
+          "ins",
+          "in dem"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-comparison-choosing__ex0",
+      "lessonId": "a2-telc-comparison-choosing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Zug ist ___ als der Bus. (schnell)",
+        "correctAnswer": "schneller"
+      }
+    },
+    {
+      "id": "a2-telc-comparison-choosing__ex1",
+      "lessonId": "a2-telc-comparison-choosing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Bruder ist zwei Jahre ___ als ich. (alt)",
+        "correctAnswer": "älter"
+      }
+    },
+    {
+      "id": "a2-telc-comparison-choosing__ex2",
+      "lessonId": "a2-telc-comparison-choosing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Wohnung ist so teuer ___ das Haus.",
+        "options": [
+          "als",
+          "wenn",
+          "wie",
+          "denn"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-comparison-choosing__ex3",
+      "lessonId": "a2-telc-comparison-choosing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Von allen Handys ist dieses am ___ . (billig)",
+        "correctAnswer": "billigsten",
+        "acceptableVariants": [
+          "günstigsten"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-comparison-choosing__ex4",
+      "lessonId": "a2-telc-comparison-choosing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Tee trinke ich gern, aber Kaffee trinke ich noch ___ .",
+        "options": [
+          "lieber",
+          "gerner",
+          "guter",
+          "liebster"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-comparison-choosing__ex5",
+      "lessonId": "a2-telc-comparison-choosing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie vergleichen zwei Handys und entscheiden sich. Welcher Satz passt?",
+        "options": [
+          "Das rote Handy ist billiger, aber das blaue ist besser. Ich nehme das blaue.",
+          "Das rote Handy ist so Handy wie das blaue.",
+          "Das rote Handy billig als das blaue.",
+          "Ich nehme das blaue, weil das rote billiger."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-comparison-choosing__ex6",
+      "lessonId": "a2-telc-comparison-choosing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten wissen, welche Möglichkeit schneller ist. Welche Frage passt?",
+        "options": [
+          "Welcher Zug ist schneller, der um 8 oder der um 9 Uhr?",
+          "Welche Zug ist schneller, der um 8 oder der um 9?",
+          "Wie schneller ist der Zug um 8?",
+          "Welcher Zug schnell ist, 8 oder 9?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-comparison-choosing__ex7",
+      "lessonId": "a2-telc-comparison-choosing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ mich für den Zug, weil er bequemer ist. (sich entscheiden)",
+        "correctAnswer": "entscheide"
+      }
+    },
+    {
+      "id": "a2-telc-adjective-endings-definite-describing__ex0",
+      "lessonId": "a2-telc-adjective-endings-definite-describing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der neu___ Kollege kommt aus Polen. (der Kollege, Nominativ)",
+        "correctAnswer": "e"
+      }
+    },
+    {
+      "id": "a2-telc-adjective-endings-definite-describing__ex1",
+      "lessonId": "a2-telc-adjective-endings-definite-describing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Kennst du den nett___ Mann dort? (der Mann, Akkusativ)",
+        "correctAnswer": "en"
+      }
+    },
+    {
+      "id": "a2-telc-adjective-endings-definite-describing__ex2",
+      "lessonId": "a2-telc-adjective-endings-definite-describing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich wohne in dem alt___ Haus.",
+        "options": [
+          "-en",
+          "-e",
+          "-es",
+          "-er"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-adjective-endings-definite-describing__ex3",
+      "lessonId": "a2-telc-adjective-endings-definite-describing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das ist ein modern___ Büro.",
+        "options": [
+          "-er",
+          "-e",
+          "-en",
+          "-es"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-adjective-endings-definite-describing__ex4",
+      "lessonId": "a2-telc-adjective-endings-definite-describing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die neu___ Kollegen sind sehr nett. (Plural)",
+        "correctAnswer": "en"
+      }
+    },
+    {
+      "id": "a2-telc-adjective-endings-definite-describing__ex5",
+      "lessonId": "a2-telc-adjective-endings-definite-describing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie beschreiben Ihre Stadt. Welcher Satz ist richtig?",
+        "options": [
+          "Meine Stadt ist ruhig.",
+          "Meine Stadt ist ruhige.",
+          "Meine Stadt ist eine ruhig.",
+          "Meine Stadt ist ruhigen."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-adjective-endings-definite-describing__ex6",
+      "lessonId": "a2-telc-adjective-endings-definite-describing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Stadtteil ist ___ und modern. (quiet)",
+        "correctAnswer": "ruhig",
+        "acceptableVariants": [
+          "still"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-adjective-endings-definite-describing__ex7",
+      "lessonId": "a2-telc-adjective-endings-definite-describing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Restaurant ist es sehr ___ , man versteht kaum etwas.",
+        "options": [
+          "leise",
+          "ruhig",
+          "laut",
+          "still"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-dass-wenn-clauses__ex0",
+      "lessonId": "a2-telc-dass-wenn-clauses",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich weiß, dass er hat keine Zeit.",
+          "Ich weiß, dass hat er keine Zeit.",
+          "Ich weiß, dass er keine Zeit hat.",
+          "Ich weiß, er dass keine Zeit hat."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-dass-wenn-clauses__ex1",
+      "lessonId": "a2-telc-dass-wenn-clauses",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie sagt, ___ sie morgen kommt.",
+        "correctAnswer": "dass"
+      }
+    },
+    {
+      "id": "a2-telc-dass-wenn-clauses__ex2",
+      "lessonId": "a2-telc-dass-wenn-clauses",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich hoffe, dass das Wetter morgen gut ___ . (sein)",
+        "correctAnswer": "ist"
+      }
+    },
+    {
+      "id": "a2-telc-dass-wenn-clauses__ex3",
+      "lessonId": "a2-telc-dass-wenn-clauses",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Mein Chef meint, ___ ich mehr Deutsch lernen soll.",
+        "options": [
+          "wenn",
+          "weil",
+          "denn",
+          "dass"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-dass-wenn-clauses__ex4",
+      "lessonId": "a2-telc-dass-wenn-clauses",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Immer ___ ich Hunger habe, esse ich einen Apfel.",
+        "correctAnswer": "wenn"
+      }
+    },
+    {
+      "id": "a2-telc-dass-wenn-clauses__ex5",
+      "lessonId": "a2-telc-dass-wenn-clauses",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wenn es am Sonntag regnet, ___ .",
+        "options": [
+          "bleiben wir zu Hause",
+          "wir bleiben zu Hause",
+          "wir zu Hause bleiben",
+          "zu Hause wir bleiben"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-dass-wenn-clauses__ex6",
+      "lessonId": "a2-telc-dass-wenn-clauses",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wenn ich zur Arbeit fahre, ___ ich immer Radio. (hören)",
+        "correctAnswer": "höre"
+      }
+    },
+    {
+      "id": "a2-telc-dass-wenn-clauses__ex7",
+      "lessonId": "a2-telc-dass-wenn-clauses",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet: „Wenn ich Zeit habe, gehe ich schwimmen“?",
+        "options": [
+          "Ich habe keine Zeit zum Schwimmen.",
+          "Ich gehe jedes Mal schwimmen, wenn ich Zeit habe.",
+          "Ich bin gestern schwimmen gegangen.",
+          "Ich will nie schwimmen gehen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-time-prepositions-dative__ex0",
+      "lessonId": "a2-telc-time-prepositions-dative",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich wohne ___ drei Jahren in München. (since)",
+        "correctAnswer": "seit"
+      }
+    },
+    {
+      "id": "a2-telc-time-prepositions-dative__ex1",
+      "lessonId": "a2-telc-time-prepositions-dative",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir gehen ___ dem Essen spazieren. (after)",
+        "correctAnswer": "nach"
+      }
+    },
+    {
+      "id": "a2-telc-time-prepositions-dative__ex2",
+      "lessonId": "a2-telc-time-prepositions-dative",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Kurs beginnt ___ einer Woche. (a week from now)",
+        "options": [
+          "in",
+          "seit",
+          "vor",
+          "ab"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-time-prepositions-dative__ex3",
+      "lessonId": "a2-telc-time-prepositions-dative",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich war ___ zwei Tagen beim Arzt. (two days ago)",
+        "options": [
+          "in",
+          "seit",
+          "nach",
+          "vor"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-time-prepositions-dative__ex4",
+      "lessonId": "a2-telc-time-prepositions-dative",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Büro ist ___ dem 1. Mai geschlossen. (from … on)",
+        "correctAnswer": "ab"
+      }
+    },
+    {
+      "id": "a2-telc-time-prepositions-dative__ex5",
+      "lessonId": "a2-telc-time-prepositions-dative",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich lerne seit ein Jahr Deutsch.",
+          "Ich lerne seit einen Jahr Deutsch.",
+          "Ich lerne seit einer Jahr Deutsch.",
+          "Ich lerne seit einem Jahr Deutsch."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-time-prepositions-dative__ex6",
+      "lessonId": "a2-telc-time-prepositions-dative",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir fahren ___ Juli in Urlaub. (in, Monat)",
+        "correctAnswer": "im"
+      }
+    },
+    {
+      "id": "a2-telc-indirect-questions-directions__ex0",
+      "lessonId": "a2-telc-indirect-questions-directions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Können Sie mir sagen, wo ist der Bahnhof?",
+          "Können Sie mir sagen, wo der Bahnhof?",
+          "Können Sie mir sagen, wo der Bahnhof ist?",
+          "Können Sie sagen mir, wo ist der Bahnhof?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-indirect-questions-directions__ex1",
+      "lessonId": "a2-telc-indirect-questions-directions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wissen Sie, ___ der Zug pünktlich ist? (yes/no question)",
+        "correctAnswer": "ob"
+      }
+    },
+    {
+      "id": "a2-telc-indirect-questions-directions__ex2",
+      "lessonId": "a2-telc-indirect-questions-directions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Können Sie mir sagen, wann das Geschäft ___ ? (öffnen)",
+        "correctAnswer": "öffnet"
+      }
+    },
+    {
+      "id": "a2-telc-indirect-questions-directions__ex3",
+      "lessonId": "a2-telc-indirect-questions-directions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Entschuldigung, können Sie mir sagen, ___ ?",
+        "options": [
+          "wo ist die Toilette",
+          "ob die Toilette ist",
+          "wo die Toilette ist",
+          "wo die Toilette"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-indirect-questions-directions__ex4",
+      "lessonId": "a2-telc-indirect-questions-directions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie sagen Sie höflich: Go straight on and then turn left?",
+        "options": [
+          "Gehe geradeaus und biege links ab.",
+          "Gehen Sie geradeaus und dann links abbiegen.",
+          "Gehen Sie geradeaus und biegen Sie dann links ab.",
+          "Sie gehen geradeaus, dann links biegen."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-indirect-questions-directions__ex5",
+      "lessonId": "a2-telc-indirect-questions-directions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Gehen Sie ___ die Brücke und dann geradeaus. (over)",
+        "correctAnswer": "über"
+      }
+    },
+    {
+      "id": "a2-telc-indirect-questions-directions__ex6",
+      "lessonId": "a2-telc-indirect-questions-directions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Post ist ___ vom Bahnhof. (opposite)",
+        "correctAnswer": "gegenüber"
+      }
+    },
+    {
+      "id": "a2-telc-konjunktiv-2-polite-requests__ex0",
+      "lessonId": "a2-telc-konjunktiv-2-polite-requests",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Guten Tag, ich ___ gern eine Fahrkarte nach Ulm. (haben, Konjunktiv II)",
+        "correctAnswer": "hätte"
+      }
+    },
+    {
+      "id": "a2-telc-konjunktiv-2-polite-requests__ex1",
+      "lessonId": "a2-telc-konjunktiv-2-polite-requests",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Bitte ist besonders höflich?",
+        "options": [
+          "Gib mir das Salz!",
+          "Ich will das Salz.",
+          "Könnten Sie mir bitte das Salz geben?",
+          "Das Salz her!"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-konjunktiv-2-polite-requests__ex2",
+      "lessonId": "a2-telc-konjunktiv-2-polite-requests",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Entschuldigung, ___ Sie mir bitte helfen? (können, Konjunktiv II)",
+        "correctAnswer": "könnten"
+      }
+    },
+    {
+      "id": "a2-telc-konjunktiv-2-polite-requests__ex3",
+      "lessonId": "a2-telc-konjunktiv-2-polite-requests",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Würden Sie bitte das Fenster ___ ?",
+        "options": [
+          "schließt",
+          "geschlossen",
+          "schließen",
+          "schloss"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-konjunktiv-2-polite-requests__ex4",
+      "lessonId": "a2-telc-konjunktiv-2-polite-requests",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ gern ein Zimmer für zwei Nächte buchen. (would)",
+        "correctAnswer": "würde"
+      }
+    },
+    {
+      "id": "a2-telc-konjunktiv-2-polite-requests__ex5",
+      "lessonId": "a2-telc-konjunktiv-2-polite-requests",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie sind im Restaurant. Was sagen Sie höflich?",
+        "options": [
+          "Ich habe die Speisekarte.",
+          "Geben Sie mir Speisekarte.",
+          "Ich will Speisekarte.",
+          "Ich hätte gern die Speisekarte, bitte."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-konjunktiv-2-polite-requests__ex6",
+      "lessonId": "a2-telc-konjunktiv-2-polite-requests",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Entschuldige, ___ du mir kurz helfen? (können, Konjunktiv II)",
+        "correctAnswer": "könntest"
+      }
+    },
+    {
+      "id": "a2-telc-indefinite-pronouns-welcher-dieser__ex0",
+      "lessonId": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "In der Bibliothek darf ___ nicht laut telefonieren. (people in general)",
+        "correctAnswer": "man"
+      }
+    },
+    {
+      "id": "a2-telc-indefinite-pronouns-welcher-dieser__ex1",
+      "lessonId": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich habe Hunger. Ich möchte ___ essen.",
+        "options": [
+          "nichts",
+          "niemand",
+          "alle",
+          "etwas"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-indefinite-pronouns-welcher-dieser__ex2",
+      "lessonId": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich habe geklingelt, aber ___ hat die Tür geöffnet. (nobody)",
+        "correctAnswer": "niemand",
+        "acceptableVariants": [
+          "keiner"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-indefinite-pronouns-welcher-dieser__ex3",
+      "lessonId": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Party war toll. ___ haben getanzt.",
+        "options": [
+          "Man",
+          "Alle",
+          "Jemand",
+          "Nichts"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-indefinite-pronouns-welcher-dieser__ex4",
+      "lessonId": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "___ Jacke gefällt dir besser?",
+        "options": [
+          "Welcher",
+          "Welches",
+          "Welche",
+          "Welchen"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-indefinite-pronouns-welcher-dieser__ex5",
+      "lessonId": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich nehme dies___ Mantel. (der Mantel, Akkusativ)",
+        "correctAnswer": "en"
+      }
+    },
+    {
+      "id": "a2-telc-indefinite-pronouns-welcher-dieser__ex6",
+      "lessonId": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich gehe jed___ Morgen joggen. (der Morgen, Akkusativ)",
+        "correctAnswer": "en"
+      }
+    },
+    {
+      "id": "a2-telc-indefinite-pronouns-welcher-dieser__ex7",
+      "lessonId": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich fahre ___ Tag mit dem Bus.",
+        "options": [
+          "jede",
+          "jedes",
+          "jeden",
+          "jeder"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-vocab-holidays-nature-city-country__ex0",
+      "lessonId": "a2-telc-vocab-holidays-nature-city-country",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Ausflug",
+        "back": "excursion, day trip"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-holidays-nature-city-country__ex1",
+      "lessonId": "a2-telc-vocab-holidays-nature-city-country",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "das Dorf",
+        "back": "village"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-holidays-nature-city-country__ex2",
+      "lessonId": "a2-telc-vocab-holidays-nature-city-country",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo schlafen Sie im Urlaub? In der ___ .",
+        "options": [
+          "Wanderung",
+          "Natur",
+          "Unterkunft",
+          "Reise"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-vocab-holidays-nature-city-country__ex3",
+      "lessonId": "a2-telc-vocab-holidays-nature-city-country",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Im Sommer fahren wir ans ___ und schwimmen. (the sea)",
+        "correctAnswer": "Meer"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-holidays-nature-city-country__ex4",
+      "lessonId": "a2-telc-vocab-holidays-nature-city-country",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was passt zu „Wanderung“?",
+        "options": [
+          "Wir fahren mit dem Flugzeug.",
+          "Wir kaufen Brot.",
+          "Wir schlafen im Hotel.",
+          "Wir gehen drei Stunden zu Fuß durch die Berge."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-vocab-holidays-nature-city-country__ex5",
+      "lessonId": "a2-telc-vocab-holidays-nature-city-country",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "In der Stadt gibt es viel Verkehr und ___ . (noise)",
+        "correctAnswer": "Lärm",
+        "acceptableVariants": [
+          "Krach"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-vocab-holidays-nature-city-country__ex6",
+      "lessonId": "a2-telc-vocab-holidays-nature-city-country",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist ein Vorteil vom Leben auf dem Land?",
+        "options": [
+          "Es gibt viel Verkehr.",
+          "Der Lärm ist groß.",
+          "Es gibt viel Ruhe und Natur.",
+          "Es gibt viele Kinos."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-vocab-holidays-nature-city-country__ex7",
+      "lessonId": "a2-telc-vocab-holidays-nature-city-country",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich wohne nicht in der Stadt, sondern in einem kleinen ___ . (village)",
+        "correctAnswer": "Dorf"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-flat-furniture-moving__ex0",
+      "lessonId": "a2-telc-vocab-flat-furniture-moving",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Kaution",
+        "back": "deposit (money paid to the landlord)"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-flat-furniture-moving__ex1",
+      "lessonId": "a2-telc-vocab-flat-furniture-moving",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "das Regal",
+        "back": "shelf"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-flat-furniture-moving__ex2",
+      "lessonId": "a2-telc-vocab-flat-furniture-moving",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie nennt man das Geld, das man jeden Monat für die Wohnung bezahlt?",
+        "options": [
+          "die Miete",
+          "die Kaution",
+          "der Umzug",
+          "der Mieter"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-vocab-flat-furniture-moving__ex3",
+      "lessonId": "a2-telc-vocab-flat-furniture-moving",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Vermieter möchte drei Monatsmieten als ___ . (deposit)",
+        "correctAnswer": "Kaution"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-flat-furniture-moving__ex4",
+      "lessonId": "a2-telc-vocab-flat-furniture-moving",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was sind Nebenkosten?",
+        "options": [
+          "Die Miete für die Garage",
+          "Kosten für Heizung, Wasser und Müll",
+          "Das Geld für neue Möbel",
+          "Der Preis für den Umzugswagen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-vocab-flat-furniture-moving__ex5",
+      "lessonId": "a2-telc-vocab-flat-furniture-moving",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ am 1. Mai in die neue Wohnung ein. (einziehen)",
+        "correctAnswer": "ziehen"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-flat-furniture-moving__ex6",
+      "lessonId": "a2-telc-vocab-flat-furniture-moving",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Für den Umzug packen wir alle Sachen in ___ . (cardboard boxes)",
+        "correctAnswer": "Kartons",
+        "acceptableVariants": [
+          "Kisten",
+          "Umzugskartons"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-vocab-illness-doctor-sport__ex0",
+      "lessonId": "a2-telc-vocab-illness-doctor-sport",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Erkältung",
+        "back": "cold (illness)"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-illness-doctor-sport__ex1",
+      "lessonId": "a2-telc-vocab-illness-doctor-sport",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "das Rezept",
+        "back": "prescription"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-illness-doctor-sport__ex2",
+      "lessonId": "a2-telc-vocab-illness-doctor-sport",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was sagen Sie am Telefon in der Arztpraxis?",
+        "options": [
+          "Ich möchte ein Rezept kaufen.",
+          "Ich möchte einen Termin vereinbaren. Ich habe seit gestern Fieber.",
+          "Ich bin ein Termin.",
+          "Ich habe Hunger und Durst."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-vocab-illness-doctor-sport__ex3",
+      "lessonId": "a2-telc-vocab-illness-doctor-sport",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Kopf tut weh. Ich habe ___ . (headache)",
+        "correctAnswer": "Kopfschmerzen",
+        "acceptableVariants": [
+          "Kopfweh"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-vocab-illness-doctor-sport__ex4",
+      "lessonId": "a2-telc-vocab-illness-doctor-sport",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Verein",
+        "back": "club, association"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-illness-doctor-sport__ex5",
+      "lessonId": "a2-telc-vocab-illness-doctor-sport",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo trainiert man oft mit anderen Sportlern und zahlt einen Beitrag?",
+        "options": [
+          "im Supermarkt",
+          "im Büro",
+          "in der Apotheke",
+          "im Sportverein"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-vocab-illness-doctor-sport__ex6",
+      "lessonId": "a2-telc-vocab-illness-doctor-sport",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ jeden Morgen eine halbe Stunde im Park. (joggen)",
+        "correctAnswer": "jogge"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-illness-doctor-sport__ex7",
+      "lessonId": "a2-telc-vocab-illness-doctor-sport",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich bin seit einem Jahr ___ im Fußballverein. (member)",
+        "correctAnswer": "Mitglied"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-clothes-shopping-exchange__ex0",
+      "lessonId": "a2-telc-vocab-clothes-shopping-exchange",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "anprobieren",
+        "back": "to try on"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-clothes-shopping-exchange__ex1",
+      "lessonId": "a2-telc-vocab-clothes-shopping-exchange",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "umtauschen",
+        "back": "to exchange (a purchase)"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-clothes-shopping-exchange__ex2",
+      "lessonId": "a2-telc-vocab-clothes-shopping-exchange",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Pullover ist zu klein. Was fragen Sie?",
+        "options": [
+          "Haben Sie den Pullover eine Größe kleiner?",
+          "Wo ist die Kasse?",
+          "Ist der Pullover reduziert?",
+          "Haben Sie den Pullover eine Größe größer?"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-vocab-clothes-shopping-exchange__ex3",
+      "lessonId": "a2-telc-vocab-clothes-shopping-exchange",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich möchte die Schuhe ___ , sie passen mir nicht. (exchange)",
+        "correctAnswer": "umtauschen"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-clothes-shopping-exchange__ex4",
+      "lessonId": "a2-telc-vocab-clothes-shopping-exchange",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo probiert man Kleidung an? In der ___ .",
+        "options": [
+          "Kasse",
+          "Speisekarte",
+          "Umkleidekabine",
+          "Verkaufsstelle"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-vocab-clothes-shopping-exchange__ex5",
+      "lessonId": "a2-telc-vocab-clothes-shopping-exchange",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Hose kostet nur 20 Euro, sie ist ___ . (reduced in price)",
+        "correctAnswer": "reduziert",
+        "acceptableVariants": [
+          "im Angebot"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-vocab-clothes-shopping-exchange__ex6",
+      "lessonId": "a2-telc-vocab-clothes-shopping-exchange",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich möchte die Hose ___ . Wo ist die Umkleidekabine? (try on)",
+        "correctAnswer": "anprobieren"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-celebrations-invitations__ex0",
+      "lessonId": "a2-telc-vocab-celebrations-invitations",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Einladung",
+        "back": "invitation"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-celebrations-invitations__ex1",
+      "lessonId": "a2-telc-vocab-celebrations-invitations",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Gast",
+        "back": "guest"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-celebrations-invitations__ex2",
+      "lessonId": "a2-telc-vocab-celebrations-invitations",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bringt man oft zu einer Geburtstagsparty mit?",
+        "options": [
+          "eine Miete",
+          "ein Geschenk",
+          "ein Rezept",
+          "einen Fahrplan"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-vocab-celebrations-invitations__ex3",
+      "lessonId": "a2-telc-vocab-celebrations-invitations",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ dich zu meiner Party ein. (einladen)",
+        "correctAnswer": "lade"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-celebrations-invitations__ex4",
+      "lessonId": "a2-telc-vocab-celebrations-invitations",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ am Samstag Annas Geburtstag. (celebrate)",
+        "correctAnswer": "feiern"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-celebrations-invitations__ex5",
+      "lessonId": "a2-telc-vocab-celebrations-invitations",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich kann leider nicht kommen und muss ___ . (cancel / decline)",
+        "correctAnswer": "absagen"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-celebrations-invitations__ex6",
+      "lessonId": "a2-telc-vocab-celebrations-invitations",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Eine ___ ist ein Fest, wenn zwei Menschen heiraten.",
+        "options": [
+          "Hochzeit",
+          "Besichtigung",
+          "Kündigung",
+          "Überweisung"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-vocab-school-training-life-story__ex0",
+      "lessonId": "a2-telc-vocab-school-training-life-story",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "das Zeugnis",
+        "back": "school report, certificate"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-school-training-life-story__ex1",
+      "lessonId": "a2-telc-vocab-school-training-life-story",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Lebenslauf",
+        "back": "CV, résumé"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-school-training-life-story__ex2",
+      "lessonId": "a2-telc-vocab-school-training-life-story",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bekommt man am Ende vom Schuljahr?",
+        "options": [
+          "eine Fahrkarte",
+          "ein Rezept",
+          "ein Zeugnis",
+          "eine Miete"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-vocab-school-training-life-story__ex3",
+      "lessonId": "a2-telc-vocab-school-training-life-story",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nach der Schule habe ich eine ___ als Bäcker gemacht. (vocational training)",
+        "correctAnswer": "Ausbildung",
+        "acceptableVariants": [
+          "Lehre"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-vocab-school-training-life-story__ex4",
+      "lessonId": "a2-telc-vocab-school-training-life-story",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Im ___ stehen Schule, Ausbildung und Berufserfahrung. (CV)",
+        "correctAnswer": "Lebenslauf"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-school-training-life-story__ex5",
+      "lessonId": "a2-telc-vocab-school-training-life-story",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet „aufwachsen“?",
+        "options": [
+          "Man steht früh auf.",
+          "Man macht eine Prüfung.",
+          "Man sucht eine Stelle.",
+          "Man wird als Kind groß."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-vocab-school-training-life-story__ex6",
+      "lessonId": "a2-telc-vocab-school-training-life-story",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich habe fünf Jahre ___ als Verkäufer. (work experience)",
+        "correctAnswer": "Berufserfahrung",
+        "acceptableVariants": [
+          "Erfahrung"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-vocab-school-training-life-story__ex7",
+      "lessonId": "a2-telc-vocab-school-training-life-story",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich möchte an der ___ Medizin studieren. (university)",
+        "correctAnswer": "Universität",
+        "acceptableVariants": [
+          "Uni",
+          "Hochschule"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-vocab-internet-mobile-phone__ex0",
+      "lessonId": "a2-telc-vocab-internet-mobile-phone",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "das Passwort",
+        "back": "password"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-internet-mobile-phone__ex1",
+      "lessonId": "a2-telc-vocab-internet-mobile-phone",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "herunterladen",
+        "back": "to download"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-internet-mobile-phone__ex2",
+      "lessonId": "a2-telc-vocab-internet-mobile-phone",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Akku vom Handy ist leer. Was müssen Sie tun?",
+        "options": [
+          "Sie müssen das Handy umtauschen.",
+          "Sie müssen das Handy aufladen.",
+          "Sie müssen das Handy absagen.",
+          "Sie müssen das Handy einladen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-vocab-internet-mobile-phone__ex3",
+      "lessonId": "a2-telc-vocab-internet-mobile-phone",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein ___ ist leer. Ich muss das Handy aufladen. (battery)",
+        "correctAnswer": "Akku"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-internet-mobile-phone__ex4",
+      "lessonId": "a2-telc-vocab-internet-mobile-phone",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich möchte eine E-Mail mit einem ___ schicken. (attachment)",
+        "correctAnswer": "Anhang"
+      }
+    },
+    {
+      "id": "a2-telc-vocab-internet-mobile-phone__ex5",
+      "lessonId": "a2-telc-vocab-internet-mobile-phone",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie nennt man eine kurze Mitteilung auf dem Handy? Man schickt eine ___ .",
+        "options": [
+          "Miete",
+          "Rechnung",
+          "Kaution",
+          "Nachricht"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex0",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie erzählen von gestern. Welcher Satz ist richtig?",
+        "options": [
+          "Gestern gehe ich ins Kino.",
+          "Gestern bin ich ins Kino gegangen.",
+          "Gestern habe ich ins Kino gegangen.",
+          "Gestern ich bin ins Kino gegangen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex1",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Am Wochenende ___ ich meine Eltern besucht. (haben)",
+        "correctAnswer": "habe"
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex2",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Zuerst habe ich eingekauft, ___ habe ich gekocht. (then)",
+        "correctAnswer": "dann",
+        "acceptableVariants": [
+          "danach"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex3",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie kommen zu spät. Was sagen Sie?",
+        "options": [
+          "Das ist mir egal.",
+          "Es tut mir leid, ich habe den Bus verpasst.",
+          "Ich habe keine Zeit.",
+          "Tschüss, bis morgen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex4",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Es tut mir ___ , dass ich nicht angerufen habe. (sorry)",
+        "correctAnswer": "leid"
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex5",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Jemand sagt „Entschuldigung!“ Was antworten Sie?",
+        "options": [
+          "Gute Besserung.",
+          "Viel Glück.",
+          "Ich bin auch müde.",
+          "Das macht nichts."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex6",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "A colleague asks about your weekend. Tell at least three things you did, in order, and say how it was.",
+          "de": "Eine Kollegin fragt nach Ihrem Wochenende. Erzählen Sie mindestens drei Dinge in der richtigen Reihenfolge und sagen Sie, wie es war."
+        },
+        "prompt": "Ihre Kollegin fragt Sie am Montag: „Wie war dein Wochenende?“ Erzählen Sie, was Sie gemacht haben. Nennen Sie mindestens drei Dinge und sagen Sie, wie das Wochenende war.",
+        "modelAnswer": "Am Samstag bin ich zuerst auf den Markt gegangen und habe Gemüse gekauft. Danach habe ich Freunde getroffen, und wir haben zusammen Kaffee getrunken. Am Sonntag war ich zu Hause und habe lange geschlafen. Das Wochenende war ruhig und schön.",
+        "minSeconds": 20
+      }
+    },
+    {
+      "id": "a2-telc-speaking-past-events-apologising__ex7",
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "You are 20 minutes late for a meeting with a friend. Apologise, give a reason and say what you suggest now.",
+          "de": "Sie kommen 20 Minuten zu spät zu einem Treffen mit einer Freundin. Entschuldigen Sie sich, nennen Sie einen Grund und machen Sie einen Vorschlag."
+        },
+        "prompt": "Sie kommen 20 Minuten zu spät zu einem Treffen mit Ihrer Freundin Anna. Entschuldigen Sie sich und erklären Sie den Grund. Machen Sie dann einen Vorschlag, was Sie jetzt machen können.",
+        "modelAnswer": "Hallo Anna, es tut mir wirklich leid, dass ich zu spät bin. Mein Bus hatte Verspätung, und ich konnte dich nicht anrufen, weil mein Handy leer war. Wollen wir jetzt zusammen einen Kaffee trinken? Ich lade dich ein.",
+        "minSeconds": 20
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex0",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie laden eine Freundin ein. Welcher Satz passt?",
+        "options": [
+          "Ich lade dich zu meiner Party ein.",
+          "Ich lade du zu meine Party.",
+          "Ich einlade dich Party.",
+          "Du lädst mich zu Party ein."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex1",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Party ist ___ Samstag um 19 Uhr. (on)",
+        "correctAnswer": "am"
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex2",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Absage ist höflich und hat einen Grund?",
+        "options": [
+          "Ich komme nicht.",
+          "Leider kann ich nicht kommen, weil ich muss arbeiten.",
+          "Leider kann ich nicht kommen, weil ich arbeiten muss.",
+          "Ich habe keine Lust, denn ich komme nicht."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex3",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich komme sehr ___ zu deiner Party. (gladly)",
+        "correctAnswer": "gern",
+        "acceptableVariants": [
+          "gerne"
+        ]
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex4",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr Freund hat Geburtstag. Was schreiben Sie?",
+        "options": [
+          "Gute Reise!",
+          "Gute Besserung!",
+          "Vielen Dank für alles!",
+          "Herzlichen Glückwunsch zum Geburtstag!"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex5",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Vielen Dank ___ das schöne Geschenk! (for)",
+        "correctAnswer": "für"
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex6",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich wünsche dir ___ Glück und alles Gute! (a lot of)",
+        "correctAnswer": "viel"
+      }
+    },
+    {
+      "id": "a2-telc-writing-invitations-thanks__ex7",
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "track": "telc",
+      "type": "letter",
+      "content": {
+        "instruction": {
+          "en": "Write a short message to your friend (about 45 words) and cover all four points.",
+          "de": "Schreiben Sie Ihrer Freundin eine kurze Nachricht (ca. 45 Wörter). Schreiben Sie zu allen vier Punkten."
+        },
+        "tasks": [
+          {
+            "situation": "Ihre Freundin Lena hat Sie zu ihrer Geburtstagsparty am Samstag eingeladen. Sie können leider nicht kommen. Schreiben Sie Lena eine Nachricht.",
+            "leitpunkte": [
+              "Bedanken Sie sich für die Einladung.",
+              "Sagen Sie ab und nennen Sie einen Grund.",
+              "Gratulieren Sie zum Geburtstag und wünschen Sie etwas.",
+              "Laden Sie Lena zu einem anderen Treffen ein."
+            ],
+            "register": "informal",
+            "wordTarget": {
+              "min": 35,
+              "max": 60
+            }
+          }
+        ]
+      }
     }
   ],
   "prerequisites": [
@@ -1856,6 +4665,98 @@
     {
       "lessonId": "a2-telc-speaking-teil3-joint-planning",
       "prerequisiteLessonId": "a2-telc-conditional-wenn-clauses"
+    },
+    {
+      "lessonId": "a2-telc-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a2-telc-subordinating-conjunctions-weil-denn"
+    },
+    {
+      "lessonId": "a2-telc-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a2-telc-dative-prepositions-errands"
+    },
+    {
+      "lessonId": "a2-telc-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a2-telc-perfekt-daily-work"
+    },
+    {
+      "lessonId": "a2-telc-perfekt-participles",
+      "prerequisiteLessonId": "a2-telc-perfekt-daily-work"
+    },
+    {
+      "lessonId": "a2-telc-praeteritum-sein-haben",
+      "prerequisiteLessonId": "a2-telc-perfekt-daily-work"
+    },
+    {
+      "lessonId": "a2-telc-dative-pronouns-verbs",
+      "prerequisiteLessonId": "a2-telc-dative-prepositions-errands"
+    },
+    {
+      "lessonId": "a2-telc-dative-accusative-objects",
+      "prerequisiteLessonId": "a2-telc-dative-pronouns-verbs"
+    },
+    {
+      "lessonId": "a2-telc-accusative-prepositions",
+      "prerequisiteLessonId": "a2-telc-dative-prepositions-errands"
+    },
+    {
+      "lessonId": "a2-telc-two-way-prepositions",
+      "prerequisiteLessonId": "a2-telc-dative-prepositions-errands"
+    },
+    {
+      "lessonId": "a2-telc-two-way-prepositions",
+      "prerequisiteLessonId": "a2-telc-accusative-prepositions"
+    },
+    {
+      "lessonId": "a2-telc-adjective-endings-definite-describing",
+      "prerequisiteLessonId": "a2-telc-adjective-endings-accusative-dative"
+    },
+    {
+      "lessonId": "a2-telc-dass-wenn-clauses",
+      "prerequisiteLessonId": "a2-telc-subordinating-conjunctions-weil-denn"
+    },
+    {
+      "lessonId": "a2-telc-time-prepositions-dative",
+      "prerequisiteLessonId": "a2-telc-dative-prepositions-errands"
+    },
+    {
+      "lessonId": "a2-telc-indirect-questions-directions",
+      "prerequisiteLessonId": "a2-telc-two-way-prepositions"
+    },
+    {
+      "lessonId": "a2-telc-indirect-questions-directions",
+      "prerequisiteLessonId": "a2-telc-subordinating-conjunctions-weil-denn"
+    },
+    {
+      "lessonId": "a2-telc-konjunktiv-2-polite-requests",
+      "prerequisiteLessonId": "a2-telc-modal-verbs-praeteritum"
+    },
+    {
+      "lessonId": "a2-telc-indefinite-pronouns-welcher-dieser",
+      "prerequisiteLessonId": "a2-telc-dative-pronouns-verbs"
+    },
+    {
+      "lessonId": "a2-telc-vocab-school-training-life-story",
+      "prerequisiteLessonId": "a2-telc-praeteritum-sein-haben"
+    },
+    {
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "prerequisiteLessonId": "a2-telc-perfekt-participles"
+    },
+    {
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "prerequisiteLessonId": "a2-telc-praeteritum-sein-haben"
+    },
+    {
+      "lessonId": "a2-telc-speaking-past-events-apologising",
+      "prerequisiteLessonId": "a2-telc-modal-verbs-praeteritum"
+    },
+    {
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "prerequisiteLessonId": "a2-telc-subordinating-conjunctions-weil-denn"
+    },
+    {
+      "lessonId": "a2-telc-writing-invitations-thanks",
+      "prerequisiteLessonId": "a2-telc-modal-verbs-praeteritum"
     }
   ],
   "milestones": [
@@ -1876,7 +4777,9 @@
         "a2-telc-speaking-teil1-detailed-introduction",
         "a2-telc-vocab-banking-official-errands",
         "a2-telc-vocab-workplace-professions",
-        "a2-telc-writing-teil1-form-completion"
+        "a2-telc-writing-teil1-form-completion",
+        "a2-telc-perfekt-participles",
+        "a2-telc-vocab-flat-furniture-moving"
       ]
     },
     {
@@ -1896,7 +4799,16 @@
         "a2-telc-listening-teil2-radio-announcements",
         "a2-telc-reading-teil3-classifieds-matching",
         "a2-telc-vocab-mobility-trains-buses",
-        "a2-telc-vocab-scheduling-calendar-appointments"
+        "a2-telc-vocab-scheduling-calendar-appointments",
+        "a2-telc-praeteritum-sein-haben",
+        "a2-telc-dative-pronouns-verbs",
+        "a2-telc-accusative-prepositions",
+        "a2-telc-comparison-choosing",
+        "a2-telc-time-prepositions-dative",
+        "a2-telc-vocab-holidays-nature-city-country",
+        "a2-telc-vocab-illness-doctor-sport",
+        "a2-telc-vocab-clothes-shopping-exchange",
+        "a2-telc-vocab-internet-mobile-phone"
       ]
     },
     {
@@ -1917,7 +4829,18 @@
         "a2-telc-reflexive-verbs-work-social",
         "a2-telc-speaking-teil2-information-exchange",
         "a2-telc-subordinating-conjunctions-weil-denn",
-        "a2-telc-writing-teil2-practical-letter"
+        "a2-telc-writing-teil2-practical-letter",
+        "a2-telc-sprachbausteine-grammar-practice",
+        "a2-telc-dative-accusative-objects",
+        "a2-telc-two-way-prepositions",
+        "a2-telc-dass-wenn-clauses",
+        "a2-telc-indirect-questions-directions",
+        "a2-telc-konjunktiv-2-polite-requests",
+        "a2-telc-indefinite-pronouns-welcher-dieser",
+        "a2-telc-vocab-celebrations-invitations",
+        "a2-telc-vocab-school-training-life-story",
+        "a2-telc-speaking-past-events-apologising",
+        "a2-telc-writing-invitations-thanks"
       ]
     },
     {
@@ -1934,8 +4857,47 @@
       "lessonIds": [
         "a2-telc-adjective-endings-accusative-dative",
         "a2-telc-conditional-wenn-clauses",
-        "a2-telc-speaking-teil3-joint-planning"
+        "a2-telc-speaking-teil3-joint-planning",
+        "a2-telc-adjective-endings-definite-describing"
       ]
+    }
+  ],
+  "conceptLinks": [
+    {
+      "lessonAId": "a2-praeteritum-sein-haben",
+      "lessonBId": "a2-telc-praeteritum-sein-haben"
+    },
+    {
+      "lessonAId": "a2-goethe-dative-articles-pronouns-verbs",
+      "lessonBId": "a2-telc-dative-pronouns-verbs"
+    },
+    {
+      "lessonAId": "a2-accusative-prepositions",
+      "lessonBId": "a2-telc-accusative-prepositions"
+    },
+    {
+      "lessonAId": "a2-goethe-adjective-endings-definite-describing",
+      "lessonBId": "a2-telc-adjective-endings-definite-describing"
+    },
+    {
+      "lessonAId": "a2-konjunktiv-2-polite-requests",
+      "lessonBId": "a2-telc-konjunktiv-2-polite-requests"
+    },
+    {
+      "lessonAId": "a2-goethe-vocab-celebrations-social-events",
+      "lessonBId": "a2-telc-vocab-celebrations-invitations"
+    },
+    {
+      "lessonAId": "a2-telc-vocab-internet-mobile-phone",
+      "lessonBId": "a2-vocab-internet-phone-messages"
+    },
+    {
+      "lessonAId": "a2-goethe-bank-post-office-errands",
+      "lessonBId": "a2-telc-vocab-banking-official-errands"
+    },
+    {
+      "lessonAId": "a2-telc-vocab-banking-official-errands",
+      "lessonBId": "a2-vocab-bank-post-offices"
     }
   ]
 }

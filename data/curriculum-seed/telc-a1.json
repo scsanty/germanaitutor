@@ -1,5 +1,5 @@
 {
-  "seedVersion": "12",
+  "seedVersion": "27",
   "formatVersion": 3,
   "track": "telc",
   "level": "A1",
@@ -402,6 +402,642 @@
         "Können Sie mir bitte das Salz geben? - Ja, natürlich, hier bitte sehr.",
         "Haben Sie heute Nachmittag Zeit für mich? - Leider nicht, ich muss arbeiten.",
         "Entschuldigung, wo ist der Ausgang? - Gehen Sie geradeaus und dann nach links."
+      ]
+    },
+    {
+      "id": "a1-telc-personal-pronouns-sein-haben",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Personal Pronouns with sein and haben",
+      "explanation": "The personal pronouns in the nominative are ich, du, er, sie, es, wir, ihr, sie and Sie. Use du for friends, children and family, and Sie for adults you do not know well; the formal Sie is always written with a capital letter.\nThe verbs sein and haben are irregular, so learn their forms: ich bin, du bist, er/sie/es ist, wir sind, ihr seid, sie/Sie sind, and ich habe, du hast, er/sie/es hat, wir haben, ihr habt, sie/Sie haben.\nUse sein for your name, origin, job and age (Ich bin Lena. Ich bin 25.). Use haben for things and people you have (Ich habe zwei Kinder.) and for feelings like Hunger and Durst.",
+      "examples": [
+        "Ich bin Maria, ich komme aus Spanien.",
+        "Bist du müde? – Nein, ich habe nur Hunger.",
+        "Herr Weber, sind Sie Lehrer?",
+        "Wir haben zwei Kinder. Sie sind drei und fünf Jahre alt."
+      ],
+      "titleDe": "Personalpronomen mit sein und haben",
+      "explanationDe": "Die Personalpronomen im Nominativ sind: ich, du, er, sie, es, wir, ihr, sie und Sie. Zu Freunden, Kindern und Familie sagen Sie du. Zu fremden Erwachsenen sagen Sie Sie. Das höfliche Sie schreiben Sie immer groß.\nsein und haben sind unregelmäßig. Sie müssen die Formen lernen: ich bin, du bist, er ist, wir sind, ihr seid, sie sind – und: ich habe, du hast, er hat, wir haben, ihr habt, sie haben.\nMit sein sagen Sie Name, Herkunft, Beruf und Alter. Mit haben sagen Sie, was oder wen Sie haben, zum Beispiel Kinder, und auch Hunger oder Durst.",
+      "examplesDe": [
+        "Ich bin Maria, ich komme aus Spanien.",
+        "Bist du müde? – Nein, ich habe nur Hunger.",
+        "Herr Weber, sind Sie Lehrer?",
+        "Wir haben zwei Kinder. Sie sind drei und fünf Jahre alt."
+      ]
+    },
+    {
+      "id": "a1-telc-word-order-and-yes-no-questions",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Statement Word Order and Yes/No Questions",
+      "explanation": "In a German statement the conjugated verb is always in second position. The first position can be the subject or another element, for example a time word: Ich arbeite heute. / Heute arbeite ich.\nIf something other than the subject comes first, the subject moves behind the verb.\nYou can link two statements with und, aber or oder. These words do not change the word order: Ich bin müde, aber ich arbeite noch.\nA yes/no question has no question word and starts with the verb: Kommst du aus Syrien? Answer with Ja, … or Nein, …. A W-question starts with the question word and has the verb in second position: Wo wohnst du?",
+      "examples": [
+        "Ich lerne heute Deutsch.",
+        "Heute lerne ich Deutsch.",
+        "Ich bin müde, aber ich arbeite noch.",
+        "Sprichst du Englisch? – Ja, ein bisschen."
+      ],
+      "titleDe": "Satzstellung im Aussagesatz und Ja/Nein-Fragen",
+      "explanationDe": "Im deutschen Aussagesatz steht das konjugierte Verb immer auf Position 2. Auf Position 1 steht das Subjekt oder etwas anderes, zum Beispiel eine Zeitangabe: Ich arbeite heute. / Heute arbeite ich.\nWenn auf Position 1 nicht das Subjekt steht, steht das Subjekt nach dem Verb.\nSie können zwei Sätze mit und, aber oder oder verbinden. Danach bleibt die Wortstellung normal: Ich bin müde, aber ich arbeite noch.\nEine Ja/Nein-Frage hat kein Fragewort. Das Verb steht am Anfang: Kommst du aus Syrien? Sie antworten mit Ja oder Nein. Eine W-Frage beginnt mit dem Fragewort, danach kommt das Verb: Wo wohnst du?",
+      "examplesDe": [
+        "Ich lerne heute Deutsch.",
+        "Heute lerne ich Deutsch.",
+        "Ich bin müde, aber ich arbeite noch.",
+        "Sprichst du Englisch? – Ja, ein bisschen."
+      ]
+    },
+    {
+      "id": "a1-telc-articles-gender-plurals",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Articles, Noun Gender and Plurals",
+      "explanation": "Every German noun has a gender: masculine (der), feminine (die) or neuter (das). The gender belongs to the word, so learn each noun with its article: der Tisch, die Lampe, das Bett.\nThe indefinite article is ein for masculine and neuter nouns and eine for feminine nouns: ein Tisch, eine Lampe, ein Bett. Use ein for something new and der, die or das for something already known: Da ist ein Hund. Der Hund heißt Max.\nNouns ending in -ung, -heit or -keit are feminine: die Wohnung.\nIn the plural the article is always die. The noun changes in different ways: -e (der Tag – die Tage), -n or -en (die Lampe – die Lampen, die Frau – die Frauen), -er (das Kind – die Kinder), an umlaut (der Apfel – die Äpfel), -s (das Auto – die Autos), or no change (das Zimmer – die Zimmer). Learn the plural together with the noun.",
+      "examples": [
+        "Der Tisch ist neu, die Lampe ist alt und das Bett ist groß.",
+        "Da ist ein Hund. Der Hund heißt Max.",
+        "Ein Apfel kostet 50 Cent. Die Äpfel sind frisch.",
+        "Das Zimmer hat zwei Fenster und drei Lampen."
+      ],
+      "titleDe": "Artikel, Genus und Plural der Nomen",
+      "explanationDe": "Jedes Nomen im Deutschen hat ein Genus: maskulin (der), feminin (die) oder neutral (das). Das Genus gehört zum Wort. Lernen Sie jedes Nomen mit dem Artikel: der Tisch, die Lampe, das Bett.\nDer unbestimmte Artikel ist ein bei maskulin und neutral und eine bei feminin: ein Tisch, eine Lampe, ein Bett. Sagen Sie ein bei etwas Neuem und der, die oder das bei etwas Bekanntem: Da ist ein Hund. Der Hund heißt Max.\nNomen mit -ung, -heit oder -keit sind feminin: die Wohnung.\nIm Plural ist der Artikel immer die. Das Nomen ändert sich auf verschiedene Arten: -e (der Tag – die Tage), -n oder -en (die Lampe – die Lampen, die Frau – die Frauen), -er (das Kind – die Kinder), Umlaut (der Apfel – die Äpfel), -s (das Auto – die Autos) oder keine Änderung (das Zimmer – die Zimmer). Lernen Sie den Plural zusammen mit dem Nomen.",
+      "examplesDe": [
+        "Der Tisch ist neu, die Lampe ist alt und das Bett ist groß.",
+        "Da ist ein Hund. Der Hund heißt Max.",
+        "Ein Apfel kostet 50 Cent. Die Äpfel sind frisch.",
+        "Das Zimmer hat zwei Fenster und drei Lampen."
+      ]
+    },
+    {
+      "id": "a1-telc-negation-nicht-kein",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Saying No with nicht and kein",
+      "explanation": "Use kein to say no to a noun that has ein or no article: Ich habe ein Auto. – Ich habe kein Auto. Ich habe Zeit. – Ich habe keine Zeit.\nKein has the endings of ein: kein (masculine and neuter), keine (feminine and plural) and keinen (masculine in the accusative): Ich habe keinen Bruder.\nUse nicht to negate a verb, an adjective or a whole statement, and also a noun with der, die, das or mein: Ich arbeite heute nicht. Das Essen ist nicht teuer. Ich kenne den Mann nicht.\nWhen nicht negates the whole sentence, it usually comes at the end. Before a place or an adjective it stands in front: Ich komme nicht aus Spanien.",
+      "examples": [
+        "Ich habe kein Auto.",
+        "Wir haben keine Zeit.",
+        "Das Essen ist nicht teuer.",
+        "Ich kenne Herrn Braun nicht."
+      ],
+      "titleDe": "Verneinung mit nicht und kein",
+      "explanationDe": "Sie verneinen ein Nomen mit ein oder ohne Artikel mit kein: Ich habe ein Auto. – Ich habe kein Auto. Ich habe Zeit. – Ich habe keine Zeit.\nkein hat die Endungen von ein: kein (maskulin und neutral), keine (feminin und Plural) und keinen (maskulin im Akkusativ): Ich habe keinen Bruder.\nMit nicht verneinen Sie ein Verb, ein Adjektiv oder einen ganzen Satz. Auch Nomen mit der, die, das oder mein verneinen Sie mit nicht: Ich arbeite heute nicht. Das Essen ist nicht teuer. Ich kenne den Mann nicht.\nWenn nicht den ganzen Satz verneint, steht es meistens am Ende. Vor einem Ort oder einem Adjektiv steht nicht davor: Ich komme nicht aus Spanien.",
+      "examplesDe": [
+        "Ich habe kein Auto.",
+        "Wir haben keine Zeit.",
+        "Das Essen ist nicht teuer.",
+        "Ich kenne Herrn Braun nicht."
+      ]
+    },
+    {
+      "id": "a1-telc-separable-verbs-daily-routine",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Separable Verbs in Your Daily Routine",
+      "explanation": "Many German verbs have a prefix that separates in the present tense, for example aufstehen, einkaufen, anrufen, mitkommen, abfahren and fernsehen. In the dictionary the infinitive is written as one word.\nIn a statement the conjugated verb stays in second position and the prefix goes to the end of the sentence: Ich stehe um sieben Uhr auf.\nIn a yes/no question the prefix is also at the end: Kommst du heute mit?\nWith a modal verb the infinitive stays together at the end: Ich muss früh aufstehen.\nCommon prefixes are an-, auf-, aus-, ein-, mit-, ab-, zu- and fern-.",
+      "examples": [
+        "Ich stehe um sechs Uhr auf.",
+        "Wir kaufen am Samstag im Supermarkt ein.",
+        "Kommst du heute Abend mit?",
+        "Der Zug fährt um acht Uhr ab."
+      ],
+      "titleDe": "Trennbare Verben im Tagesablauf",
+      "explanationDe": "Viele Verben im Deutschen haben eine Vorsilbe, die im Präsens abgetrennt wird, zum Beispiel aufstehen, einkaufen, anrufen, mitkommen, abfahren und fernsehen. Im Wörterbuch steht der Infinitiv zusammen.\nIm Aussagesatz bleibt das konjugierte Verb auf Position 2. Die Vorsilbe steht am Ende des Satzes: Ich stehe um sieben Uhr auf.\nAuch in der Ja/Nein-Frage steht die Vorsilbe am Ende: Kommst du heute mit?\nMit einem Modalverb bleibt der Infinitiv zusammen am Ende: Ich muss früh aufstehen.\nHäufige Vorsilben sind an-, auf-, aus-, ein-, mit-, ab-, zu- und fern-.",
+      "examplesDe": [
+        "Ich stehe um sechs Uhr auf.",
+        "Wir kaufen am Samstag im Supermarkt ein.",
+        "Kommst du heute Abend mit?",
+        "Der Zug fährt um acht Uhr ab."
+      ]
+    },
+    {
+      "id": "a1-telc-possessive-articles",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Possessive Articles: mein, dein, Ihr",
+      "explanation": "Possessive articles say who something belongs to: mein (my), dein (your, informal), sein (his), ihr (her), unser (our), euer (your, plural informal), ihr (their) and Ihr (your, formal, always with a capital letter).\nThey take the same endings as ein and kein. In the nominative there is no ending for masculine and neuter nouns (mein Vater, mein Kind) and -e for feminine and plural nouns (meine Mutter, meine Eltern).\nFor masculine nouns in the accusative add -en: Ich besuche meinen Bruder.\nThe ending depends on the noun, not on the owner: Anna und ihr Mann, Peter und seine Frau.",
+      "examples": [
+        "Das ist meine Mutter und das ist mein Vater.",
+        "Wie ist Ihr Name, bitte?",
+        "Ich besuche meinen Bruder in Wien.",
+        "Peter hat zwei Schwestern. Seine Schwestern wohnen in Köln."
+      ],
+      "titleDe": "Possessivartikel: mein, dein, Ihr",
+      "explanationDe": "Possessivartikel zeigen, wem etwas gehört: mein, dein (du), sein (er), ihr (sie), unser (wir), euer (ihr), ihr (sie, Plural) und Ihr (Sie, höflich, immer groß).\nSie haben die gleichen Endungen wie ein und kein. Im Nominativ haben maskuline und neutrale Nomen keine Endung (mein Vater, mein Kind). Feminine Nomen und der Plural haben -e (meine Mutter, meine Eltern).\nBei maskulinen Nomen im Akkusativ kommt -en dazu: Ich besuche meinen Bruder.\nDie Endung richtet sich nach dem Nomen, nicht nach der Person: Anna und ihr Mann, Peter und seine Frau.",
+      "examplesDe": [
+        "Das ist meine Mutter und das ist mein Vater.",
+        "Wie ist Ihr Name, bitte?",
+        "Ich besuche meinen Bruder in Wien.",
+        "Peter hat zwei Schwestern. Seine Schwestern wohnen in Köln."
+      ]
+    },
+    {
+      "id": "a1-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Gap-Fill Texts: Grammar in Context (Sprachbausteine Practice)",
+      "explanation": "In a gap-fill text (Sprachbausteine) some words are missing from a short connected text, for example an email or a note. First read the whole text so that you know who writes to whom and what it is about.\nThen look at each gap: which kind of word is missing (a verb, an article, a pronoun, a preposition or a connector) and what stands next to it? For a verb check the subject, for an article check the gender of the noun, for a preposition think of am, um, im, aus and in.\nIn a select gap you choose one of three words. With a word bank you choose from a list, and each word fits only one gap; two words are extra. Read the finished text again to check that it makes sense.",
+      "examples": [
+        "Ich bin gerade in Wien. (Subjekt ich – Verb bin)",
+        "Am Montag um acht Uhr habe ich einen Termin.",
+        "Er hat keinen Hund, aber eine Katze."
+      ],
+      "titleDe": "Lückentexte: Grammatik im Zusammenhang (Sprachbausteine-Übung)",
+      "explanationDe": "In einem Lückentext (Sprachbausteine) fehlen in einem kurzen Text einige Wörter, zum Beispiel in einer E-Mail oder in einer Nachricht. Lesen Sie zuerst den ganzen Text. Wer schreibt an wen? Worum geht es?\nSchauen Sie dann jede Lücke an: Welche Art von Wort fehlt (Verb, Artikel, Pronomen, Präposition oder Konnektor)? Was steht neben der Lücke? Bei einem Verb prüfen Sie das Subjekt. Bei einem Artikel prüfen Sie das Genus vom Nomen. Bei einer Präposition denken Sie an am, um, im, aus und in.\nBei einer Auswahl-Lücke wählen Sie eines von drei Wörtern. Bei einem Wortkasten wählen Sie aus einer Liste. Jedes Wort passt nur in eine Lücke, und zwei Wörter bleiben übrig. Lesen Sie am Ende den fertigen Text noch einmal.",
+      "examplesDe": [
+        "Ich bin gerade in Wien. (Subjekt ich – Verb bin)",
+        "Am Montag um acht Uhr habe ich einen Termin.",
+        "Er hat keinen Hund, aber eine Katze."
+      ]
+    },
+    {
+      "id": "a1-telc-numbers-prices-clock-dates",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Numbers, Prices, Clock Times and Dates",
+      "explanation": "The numbers from 0 to 12 are null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. From 13 to 19 add -zehn (dreizehn, siebzehn); the tens are zwanzig, dreißig, vierzig, fünfzig. For 21 to 99 say the unit first: einundzwanzig, fünfundvierzig.\nSay prices with Euro and Cent: 2,50 € is zwei Euro fünfzig. Say phone numbers digit by digit.\nThe official clock time uses 24 hours: 16:45 is sechzehn Uhr fünfundvierzig. In everyday speech you say Viertel nach drei (3:15), halb vier (3:30) and Viertel vor vier (3:45). Note that halb vier means half past three.\nDates use ordinal numbers: am ersten Mai, am dritten Mai, am zwanzigsten Mai. In writing you see 3.5. or 03.05.2025.",
+      "examples": [
+        "Das Brot kostet zwei Euro fünfzig.",
+        "Der Zug fährt um sechzehn Uhr fünfundvierzig ab.",
+        "Wir treffen uns um halb vier.",
+        "Heute ist der dritte Mai."
+      ],
+      "titleDe": "Zahlen, Preise, Uhrzeit und Datum",
+      "explanationDe": "Die Zahlen von 0 bis 12 sind: null, eins, zwei, drei, vier, fünf, sechs, sieben, acht, neun, zehn, elf, zwölf. Ab 13 kommt -zehn dazu (dreizehn, siebzehn). Die Zehner sind zwanzig, dreißig, vierzig, fünfzig. Bei 21 bis 99 sagen Sie zuerst die Einer: einundzwanzig, fünfundvierzig.\nPreise sagen Sie mit Euro und Cent: 2,50 € ist zwei Euro fünfzig. Telefonnummern sagen Sie Ziffer für Ziffer.\nDie offizielle Uhrzeit hat 24 Stunden: 16:45 ist sechzehn Uhr fünfundvierzig. Im Alltag sagen Sie Viertel nach drei (3:15), halb vier (3:30) und Viertel vor vier (3:45). Achtung: halb vier ist 3:30.\nBeim Datum benutzen Sie Ordnungszahlen: am ersten Mai, am dritten Mai, am zwanzigsten Mai. Geschrieben sehen Sie 3.5. oder 03.05.2025.",
+      "examplesDe": [
+        "Das Brot kostet zwei Euro fünfzig.",
+        "Der Zug fährt um sechzehn Uhr fünfundvierzig ab.",
+        "Wir treffen uns um halb vier.",
+        "Heute ist der dritte Mai."
+      ]
+    },
+    {
+      "id": "a1-telc-prepositions-place-basics",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Prepositions of Place: in, aus, nach, bei, zu Hause",
+      "explanation": "Use aus to say where you come from (Woher?): Ich komme aus Syrien. Use in to say where you are or live (Wo?): Ich wohne in Hamburg. Use nach to say where you travel to (Wohin?) when the place is a city or a country without an article: Ich fahre nach Berlin.\nUse bei with a person or a workplace to say you are at someone's home or at a company: Ich wohne bei meiner Tante. Er arbeitet bei Siemens.\nThere are two fixed phrases for home: zu Hause answers Wo? (Ich bin zu Hause) and nach Hause answers Wohin? (Ich gehe nach Hause).",
+      "examples": [
+        "Ich komme aus Syrien und wohne jetzt in Köln.",
+        "Nächste Woche fahre ich nach Wien.",
+        "Ich wohne bei meiner Tante.",
+        "Am Abend bin ich zu Hause."
+      ],
+      "titleDe": "Ortspräpositionen: in, aus, nach, bei, zu Hause",
+      "explanationDe": "Mit aus sagen Sie, woher Sie kommen (Woher?): Ich komme aus Syrien. Mit in sagen Sie, wo Sie sind oder wohnen (Wo?): Ich wohne in Hamburg. Mit nach sagen Sie, wohin Sie fahren (Wohin?), wenn der Ort eine Stadt oder ein Land ohne Artikel ist: Ich fahre nach Berlin.\nMit bei sagen Sie, dass Sie bei einer Person oder in einer Firma sind: Ich wohne bei meiner Tante. Er arbeitet bei Siemens.\nFür das Zuhause gibt es zwei feste Wendungen: zu Hause antwortet auf Wo? (Ich bin zu Hause) und nach Hause antwortet auf Wohin? (Ich gehe nach Hause).",
+      "examplesDe": [
+        "Ich komme aus Syrien und wohne jetzt in Köln.",
+        "Nächste Woche fahre ich nach Wien.",
+        "Ich wohne bei meiner Tante.",
+        "Am Abend bin ich zu Hause."
+      ]
+    },
+    {
+      "id": "a1-telc-accusative-pronouns-haben-es-gibt",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Accusative Pronouns, haben and es gibt",
+      "explanation": "The personal pronouns in the accusative are mich, dich, ihn, sie, es, uns, euch, sie and Sie. Only ihn is new for the masculine form: Ich kenne Herrn Braun. – Ich kenne ihn.\nUse a pronoun when the noun is already known: Wo ist meine Tasche? Ich suche sie.\nThe verb haben takes the accusative: Ich habe einen Bruder. With es gibt (there is, there are) the noun is also in the accusative: Es gibt einen Supermarkt in der Nähe. Es gibt keine Bank hier. Es gibt always stays singular, even before a plural noun: Es gibt zwei Schulen.",
+      "examples": [
+        "Das ist Herr Braun. Ich kenne ihn gut.",
+        "Wo ist meine Tasche? Ich suche sie.",
+        "Wir haben einen Sohn und eine Tochter.",
+        "In der Nähe gibt es einen Supermarkt, aber es gibt keine Bank."
+      ],
+      "titleDe": "Pronomen im Akkusativ, haben und es gibt",
+      "explanationDe": "Die Personalpronomen im Akkusativ sind: mich, dich, ihn, sie, es, uns, euch, sie und Sie. Nur bei maskulin gibt es eine neue Form, nämlich ihn: Ich kenne Herrn Braun. – Ich kenne ihn.\nSie benutzen ein Pronomen, wenn das Nomen schon bekannt ist: Wo ist meine Tasche? Ich suche sie.\nNach haben steht der Akkusativ: Ich habe einen Bruder. Auch nach es gibt steht das Nomen im Akkusativ: Es gibt einen Supermarkt in der Nähe. Es gibt keine Bank hier. Es gibt bleibt immer im Singular, auch vor einem Plural: Es gibt zwei Schulen.",
+      "examplesDe": [
+        "Das ist Herr Braun. Ich kenne ihn gut.",
+        "Wo ist meine Tasche? Ich suche sie.",
+        "Wir haben einen Sohn und eine Tochter.",
+        "In der Nähe gibt es einen Supermarkt, aber es gibt keine Bank."
+      ]
+    },
+    {
+      "id": "a1-telc-modal-verbs-wollen-moechten",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Modal Verbs: wollen and möchten",
+      "explanation": "Wollen expresses a clear wish or plan: ich will, du willst, er will, wir wollen, ihr wollt, sie/Sie wollen. Möchten is the polite form for wishes and orders: ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie/Sie möchten.\nIn a shop or restaurant use möchte, because ich will sounds very direct: Ich möchte einen Kaffee, bitte.\nLike all modal verbs, wollen and möchten stand in second position, and the second verb is an infinitive at the end: Wir wollen heute Abend ins Kino gehen. Möchten Sie etwas trinken? Without a second verb the meaning is clear: Ich möchte einen Tee.",
+      "examples": [
+        "Ich möchte einen Kaffee, bitte.",
+        "Wir wollen heute Abend ins Kino gehen.",
+        "Möchten Sie etwas trinken?",
+        "Mein Bruder will Arzt werden."
+      ],
+      "titleDe": "Modalverben: wollen und möchten",
+      "explanationDe": "Mit wollen sagen Sie einen klaren Wunsch oder Plan: ich will, du willst, er will, wir wollen, ihr wollt, sie/Sie wollen. möchten ist die höfliche Form für Wünsche und Bestellungen: ich möchte, du möchtest, er möchte, wir möchten, ihr möchtet, sie/Sie möchten.\nIm Geschäft oder im Restaurant sagen Sie möchte, denn ich will klingt sehr direkt: Ich möchte einen Kaffee, bitte.\nWie alle Modalverben stehen wollen und möchten auf Position 2. Das zweite Verb steht im Infinitiv am Ende: Wir wollen heute Abend ins Kino gehen. Möchten Sie etwas trinken? Ohne zweites Verb ist die Bedeutung auch klar: Ich möchte einen Tee.",
+      "examplesDe": [
+        "Ich möchte einen Kaffee, bitte.",
+        "Wir wollen heute Abend ins Kino gehen.",
+        "Möchten Sie etwas trinken?",
+        "Mein Bruder will Arzt werden."
+      ]
+    },
+    {
+      "id": "a1-telc-imperative-du-ihr",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "grammar",
+      "title": "Giving Instructions to Friends and Children: du and ihr",
+      "explanation": "With friends, family and children you use the imperative of du and ihr. For du take the verb stem and drop the ending: Komm! Mach das bitte! Verbs with a vowel change e to i keep it: Sprich langsamer! Nimm den Bus! Lies den Text! Verbs with a to ä do not: Fahr vorsichtig!\nFor ihr the imperative is the same as the ihr form: Kommt! Macht das bitte! Wartet hier!\nThe verb sein is irregular: Sei ruhig! Seid leise! With separable verbs the prefix goes to the end: Steh auf! Steht auf!\nIn the formal imperative with Sie the verb stays first and Sie follows: Kommen Sie bitte.",
+      "examples": [
+        "Komm bitte ins Haus, Anna!",
+        "Kinder, seid bitte leise!",
+        "Sprich bitte langsamer.",
+        "Steh auf, es ist schon sieben Uhr!"
+      ],
+      "titleDe": "Aufforderungen an Freunde und Kinder: du und ihr",
+      "explanationDe": "Zu Freunden, Familie und Kindern benutzen Sie den Imperativ mit du und ihr. Bei du nehmen Sie den Verbstamm ohne Endung: Komm! Mach das bitte! Verben mit Vokalwechsel e zu i behalten ihn: Sprich langsamer! Nimm den Bus! Lies den Text! Bei a zu ä gibt es keinen Wechsel: Fahr vorsichtig!\nBei ihr ist der Imperativ wie die ihr-Form: Kommt! Macht das bitte! Wartet hier!\nsein ist unregelmäßig: Sei ruhig! Seid leise! Bei trennbaren Verben steht die Vorsilbe am Ende: Steh auf! Steht auf!\nMit Sie steht das Verb am Anfang und danach Sie: Kommen Sie bitte.",
+      "examplesDe": [
+        "Komm bitte ins Haus, Anna!",
+        "Kinder, seid bitte leise!",
+        "Sprich bitte langsamer.",
+        "Steh auf, es ist schon sieben Uhr!"
+      ]
+    },
+    {
+      "id": "a1-telc-family-and-friends-vocab",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Family and Friends",
+      "explanation": "Close family members are der Vater, die Mutter, der Bruder, die Schwester, der Sohn and die Tochter. Together: die Eltern (parents), die Geschwister (siblings) and die Kinder (children). Grandparents are die Großeltern: die Oma and der Opa in everyday speech.\nFurther relatives are der Onkel, die Tante and der Cousin / die Cousine.\nSay your family status with ledig, verheiratet or geschieden. Friends are der Freund / die Freundin; people you work or live near are der Kollege / die Kollegin and der Nachbar / die Nachbarin. Note that Freund can also mean boyfriend.",
+      "examples": [
+        "Meine Eltern wohnen in Polen, meine Geschwister wohnen in Berlin.",
+        "Meine Oma ist achtzig Jahre alt.",
+        "Ich bin verheiratet und habe zwei Kinder.",
+        "Paul ist mein bester Freund."
+      ],
+      "titleDe": "Familie und Freunde",
+      "explanationDe": "Zur engen Familie gehören der Vater, die Mutter, der Bruder, die Schwester, der Sohn und die Tochter. Zusammen sagt man: die Eltern, die Geschwister und die Kinder. Die Eltern von Ihren Eltern sind die Großeltern: im Alltag die Oma und der Opa.\nWeitere Verwandte sind der Onkel, die Tante und der Cousin / die Cousine.\nIhren Familienstand sagen Sie mit ledig, verheiratet oder geschieden. Freunde sind der Freund / die Freundin. Menschen bei der Arbeit oder im Haus sind der Kollege / die Kollegin und der Nachbar / die Nachbarin. Achtung: Freund kann auch „Partner“ bedeuten.",
+      "examplesDe": [
+        "Meine Eltern wohnen in Polen, meine Geschwister wohnen in Berlin.",
+        "Meine Oma ist achtzig Jahre alt.",
+        "Ich bin verheiratet und habe zwei Kinder.",
+        "Paul ist mein bester Freund."
+      ]
+    },
+    {
+      "id": "a1-telc-daily-routine-vocab",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Daily Routine and Times of Day",
+      "explanation": "The parts of the day are der Morgen, der Vormittag, der Mittag, der Nachmittag, der Abend and die Nacht. With -s you get the adverbs: morgens, mittags, abends, nachts (every morning, every noon …).\nTypical daily activities are aufstehen, frühstücken, duschen, zur Arbeit gehen, zu Mittag essen, nach Hause kommen and schlafen gehen. The end of the working day is der Feierabend, and the lunch break is die Mittagspause.\nFor everyday clock times use halb, Viertel nach and Viertel vor: 7:15 is Viertel nach sieben, 7:30 is halb acht and 8:45 is Viertel vor neun.",
+      "examples": [
+        "Morgens stehe ich um sechs Uhr auf.",
+        "Um halb acht frühstücke ich.",
+        "Nach dem Feierabend gehe ich nach Hause.",
+        "Der Kurs beginnt um Viertel nach neun."
+      ],
+      "titleDe": "Tagesablauf und Tageszeiten",
+      "explanationDe": "Die Tageszeiten sind: der Morgen, der Vormittag, der Mittag, der Nachmittag, der Abend und die Nacht. Mit -s bekommen Sie Adverbien: morgens, mittags, abends, nachts (jeden Morgen, jeden Mittag …).\nTypische Tätigkeiten im Alltag sind aufstehen, frühstücken, duschen, zur Arbeit gehen, zu Mittag essen, nach Hause kommen und schlafen gehen. Das Ende vom Arbeitstag ist der Feierabend, und die Pause am Mittag ist die Mittagspause.\nFür die Uhrzeit im Alltag sagen Sie halb, Viertel nach und Viertel vor: 7:15 ist Viertel nach sieben, 7:30 ist halb acht und 8:45 ist Viertel vor neun.",
+      "examplesDe": [
+        "Morgens stehe ich um sechs Uhr auf.",
+        "Um halb acht frühstücke ich.",
+        "Nach dem Feierabend gehe ich nach Hause.",
+        "Der Kurs beginnt um Viertel nach neun."
+      ]
+    },
+    {
+      "id": "a1-telc-food-drinks-meals-vocab",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Food, Drinks and Meals",
+      "explanation": "The three main meals are das Frühstück, das Mittagessen and das Abendessen. Typical food is das Brot, die Butter, der Käse, das Ei, das Fleisch, das Obst (der Apfel, die Banane), das Gemüse, der Reis and die Kartoffel.\nCommon drinks are das Wasser, der Tee, der Kaffee, die Milch and der Saft.\nUse essen for food and trinken for drinks. To say you need food or drink, use haben: Ich habe Hunger. Ich habe Durst. Before a meal people say Guten Appetit!",
+      "examples": [
+        "Zum Frühstück esse ich Brot mit Käse und trinke Tee.",
+        "Ich habe Hunger und Durst.",
+        "Mittags essen wir Reis mit Gemüse.",
+        "Guten Appetit!"
+      ],
+      "titleDe": "Lebensmittel, Getränke und Mahlzeiten",
+      "explanationDe": "Die drei Hauptmahlzeiten sind das Frühstück, das Mittagessen und das Abendessen. Typische Lebensmittel sind das Brot, die Butter, der Käse, das Ei, das Fleisch, das Obst (der Apfel, die Banane), das Gemüse, der Reis und die Kartoffel.\nGetränke sind zum Beispiel das Wasser, der Tee, der Kaffee, die Milch und der Saft.\nSie essen Essen und trinken Getränke. Mit haben sagen Sie, was Sie brauchen: Ich habe Hunger. Ich habe Durst. Vor dem Essen sagt man Guten Appetit!",
+      "examplesDe": [
+        "Zum Frühstück esse ich Brot mit Käse und trinke Tee.",
+        "Ich habe Hunger und Durst.",
+        "Mittags essen wir Reis mit Gemüse.",
+        "Guten Appetit!"
+      ]
+    },
+    {
+      "id": "a1-telc-shopping-prices-furniture-vocab",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Shopping, Prices and Furniture",
+      "explanation": "Places to shop are der Supermarkt, der Markt and die Bäckerei. In a shop you pay an der Kasse, either bar (cash) or mit Karte. Useful words are der Preis, kosten, das Angebot (special offer), billig and teuer, plus quantities such as das Kilo, die Flasche, die Packung and das Stück.\nAsk the price with Was kostet das? or Wie viel kostet das?\nBasic furniture words are der Tisch, der Stuhl, das Sofa, der Schrank, das Bett and die Lampe. You often need them when you buy things for a flat.",
+      "examples": [
+        "Was kostet das Brot? – Zwei Euro fünfzig.",
+        "Dieses Angebot ist billig, aber die Jacke ist zu teuer.",
+        "Ich bezahle bar, nicht mit Karte.",
+        "Im Wohnzimmer stehen ein Sofa, ein Tisch und eine Lampe."
+      ],
+      "titleDe": "Einkaufen, Preise und Möbel",
+      "explanationDe": "Orte zum Einkaufen sind der Supermarkt, der Markt und die Bäckerei. Im Geschäft bezahlen Sie an der Kasse, bar oder mit Karte. Wichtige Wörter sind der Preis, kosten, das Angebot, billig und teuer und Mengen wie das Kilo, die Flasche, die Packung und das Stück.\nSie fragen nach dem Preis mit Was kostet das? oder Wie viel kostet das?\nEinfache Möbel sind der Tisch, der Stuhl, das Sofa, der Schrank, das Bett und die Lampe. Diese Wörter brauchen Sie oft, wenn Sie etwas für die Wohnung kaufen.",
+      "examplesDe": [
+        "Was kostet das Brot? – Zwei Euro fünfzig.",
+        "Dieses Angebot ist billig, aber die Jacke ist zu teuer.",
+        "Ich bezahle bar, nicht mit Karte.",
+        "Im Wohnzimmer stehen ein Sofa, ein Tisch und eine Lampe."
+      ]
+    },
+    {
+      "id": "a1-telc-free-time-hobbies-vocab",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Free Time and Hobbies",
+      "explanation": "Your Freizeit is the time after work or school, and a Hobby is what you like to do then. Common activities are Fußball spielen, schwimmen, tanzen, kochen, lesen, Musik hören, Rad fahren, wandern, spazieren gehen, Freunde treffen and ins Kino gehen.\nWith sports and games use spielen (Fußball spielen); with transport use fahren (Rad fahren); with places use gehen (ins Kino gehen).\nSay how often you do something with oft, manchmal and nie, and what you like with gern: Ich spiele gern Fußball.",
+      "examples": [
+        "Mein Hobby ist Fußball. Ich spiele jeden Samstag.",
+        "Am Wochenende gehen wir oft ins Kino.",
+        "Meine Schwester liest gern Bücher.",
+        "Im Sommer fahre ich manchmal Rad und gehe schwimmen."
+      ],
+      "titleDe": "Freizeit und Hobbys",
+      "explanationDe": "Ihre Freizeit ist die Zeit nach der Arbeit oder nach der Schule. Ein Hobby machen Sie dann gern. Typische Aktivitäten sind Fußball spielen, schwimmen, tanzen, kochen, lesen, Musik hören, Rad fahren, wandern, spazieren gehen, Freunde treffen und ins Kino gehen.\nBei Sport und Spielen sagen Sie spielen (Fußball spielen), bei Fahrzeugen fahren (Rad fahren) und bei Orten gehen (ins Kino gehen).\nWie oft Sie etwas machen, sagen Sie mit oft, manchmal und nie. Mit gern sagen Sie, was Sie mögen: Ich spiele gern Fußball.",
+      "examplesDe": [
+        "Mein Hobby ist Fußball. Ich spiele jeden Samstag.",
+        "Am Wochenende gehen wir oft ins Kino.",
+        "Meine Schwester liest gern Bücher.",
+        "Im Sommer fahre ich manchmal Rad und gehe schwimmen."
+      ]
+    },
+    {
+      "id": "a1-telc-town-places-transport-vocab",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Places in Town and Getting Around",
+      "explanation": "Important places in town are der Bahnhof, die Haltestelle, die Post, die Bank, die Apotheke, die Schule, das Krankenhaus, der Supermarkt, der Park and das Rathaus. On the street you see die Straße, die Ampel and die Kreuzung.\nMeans of transport are der Bus, die U-Bahn, die Straßenbahn, der Zug, das Auto and das Fahrrad. Say mit dem Bus, mit der U-Bahn or zu Fuß.\nTo ask for directions say Wie komme ich zum Bahnhof? or Wie komme ich zur Post? The answers use geradeaus, links and rechts.",
+      "examples": [
+        "Wie komme ich zum Bahnhof? – Gehen Sie geradeaus und dann links.",
+        "Die Haltestelle ist neben der Apotheke.",
+        "Ich fahre mit dem Bus zur Arbeit.",
+        "Das Krankenhaus ist nicht weit, ich gehe zu Fuß."
+      ],
+      "titleDe": "Orte in der Stadt und Verkehrsmittel",
+      "explanationDe": "Wichtige Orte in der Stadt sind der Bahnhof, die Haltestelle, die Post, die Bank, die Apotheke, die Schule, das Krankenhaus, der Supermarkt, der Park und das Rathaus. Auf der Straße sehen Sie die Ampel und die Kreuzung.\nVerkehrsmittel sind der Bus, die U-Bahn, die Straßenbahn, der Zug, das Auto und das Fahrrad. Sie sagen mit dem Bus, mit der U-Bahn oder zu Fuß.\nSo fragen Sie nach dem Weg: Wie komme ich zum Bahnhof? oder Wie komme ich zur Post? Die Antworten sind geradeaus, links und rechts.",
+      "examplesDe": [
+        "Wie komme ich zum Bahnhof? – Gehen Sie geradeaus und dann links.",
+        "Die Haltestelle ist neben der Apotheke.",
+        "Ich fahre mit dem Bus zur Arbeit.",
+        "Das Krankenhaus ist nicht weit, ich gehe zu Fuß."
+      ]
+    },
+    {
+      "id": "a1-telc-weather-seasons-vocab",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Weather and Seasons",
+      "explanation": "The four seasons are der Frühling, der Sommer, der Herbst and der Winter. Say im Sommer or im Winter.\nTalk about the weather with these words: die Sonne, der Regen, der Wind, der Schnee, die Wolke, and adjectives such as heiß, warm, kühl and kalt. Many weather expressions use es: Es regnet. Es schneit. Es ist windig. Die Sonne scheint.\nSay the temperature with Grad: Es sind zehn Grad. Ask Wie ist das Wetter?",
+      "examples": [
+        "Im Sommer ist es warm und die Sonne scheint.",
+        "Im Winter schneit es oft.",
+        "Heute sind es zehn Grad und es regnet.",
+        "Wie ist das Wetter in Berlin?"
+      ],
+      "titleDe": "Wetter und Jahreszeiten",
+      "explanationDe": "Die vier Jahreszeiten sind der Frühling, der Sommer, der Herbst und der Winter. Sie sagen im Sommer oder im Winter.\nÜber das Wetter sprechen Sie mit diesen Wörtern: die Sonne, der Regen, der Wind, der Schnee, die Wolke und Adjektiven wie heiß, warm, kühl und kalt. Viele Ausdrücke haben es: Es regnet. Es schneit. Es ist windig. Die Sonne scheint.\nDie Temperatur sagen Sie mit Grad: Es sind zehn Grad. Fragen können Sie so: Wie ist das Wetter?",
+      "examplesDe": [
+        "Im Sommer ist es warm und die Sonne scheint.",
+        "Im Winter schneit es oft.",
+        "Heute sind es zehn Grad und es regnet.",
+        "Wie ist das Wetter in Berlin?"
+      ]
+    },
+    {
+      "id": "a1-telc-clothes-colours-body-vocab",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "vocabulary",
+      "title": "Clothes, Colours and Body Parts",
+      "explanation": "Clothes are die Hose, das Hemd, das T-Shirt, der Pullover, die Jacke, der Mantel, das Kleid, der Rock, die Schuhe, die Socken and die Mütze. The verb is tragen: Ich trage eine Jacke.\nThe basic colours are rot, blau, grün, gelb, schwarz, weiß, braun and grau. In a shop say the size with die Größe: Haben Sie die Hose in einer anderen Größe?\nBody parts help you to remember where clothes go: a Mütze goes on der Kopf, Handschuhe on die Hände (singular die Hand) and Schuhe on die Füße (singular der Fuß).",
+      "examples": [
+        "Ich trage heute eine blaue Jacke und eine schwarze Hose.",
+        "Im Winter brauche ich eine Mütze für den Kopf.",
+        "Haben Sie die Hose in einer anderen Größe?",
+        "Meine Füße sind kalt, ich brauche warme Socken."
+      ],
+      "titleDe": "Kleidung, Farben und Körperteile",
+      "explanationDe": "Kleidung sind die Hose, das Hemd, das T-Shirt, der Pullover, die Jacke, der Mantel, das Kleid, der Rock, die Schuhe, die Socken und die Mütze. Das Verb ist tragen: Ich trage eine Jacke.\nDie Grundfarben sind rot, blau, grün, gelb, schwarz, weiß, braun und grau. Im Geschäft sagen Sie die Größe: Haben Sie die Hose in einer anderen Größe?\nKörperteile helfen beim Lernen: Eine Mütze trägt man auf dem Kopf, Handschuhe an den Händen (Singular die Hand) und Schuhe an den Füßen (Singular der Fuß).",
+      "examplesDe": [
+        "Ich trage heute eine blaue Jacke und eine schwarze Hose.",
+        "Im Winter brauche ich eine Mütze für den Kopf.",
+        "Haben Sie die Hose in einer anderen Größe?",
+        "Meine Füße sind kalt, ich brauche warme Socken."
+      ]
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Greeting, Saying Goodbye and Introducing People",
+      "explanation": "Greet people according to the time of day: Guten Morgen (until about ten), Guten Tag (during the day) and Guten Abend (in the evening). Friends say Hallo. Ask Wie geht es Ihnen? (formal) or Wie geht's? (informal) and answer Danke, gut. Und Ihnen? or Und dir?\nIntroduce yourself with Ich heiße … or Mein Name ist …, and another person with Das ist … (Das ist mein Freund Paul. Das ist Frau Meyer.). When you meet someone say Freut mich!\nSay goodbye with Auf Wiedersehen (formal), Tschüss (informal) or Bis morgen. At night people say Gute Nacht.",
+      "examples": [
+        "Guten Tag, ich heiße Lara Weiß. Freut mich!",
+        "Das ist mein Freund Paul. Er kommt aus Polen.",
+        "Wie geht es Ihnen? – Danke, gut. Und Ihnen?",
+        "Tschüss, bis morgen!"
+      ],
+      "titleDe": "Begrüßen, sich verabschieden und vorstellen",
+      "explanationDe": "Sie begrüßen Menschen passend zur Tageszeit: Guten Morgen (bis ungefähr zehn Uhr), Guten Tag (tagsüber) und Guten Abend (am Abend). Freunde sagen Hallo. Sie fragen Wie geht es Ihnen? (höflich) oder Wie geht's? (privat) und antworten Danke, gut. Und Ihnen? oder Und dir?\nSie stellen sich vor mit Ich heiße … oder Mein Name ist … und eine andere Person mit Das ist … (Das ist mein Freund Paul. Das ist Frau Meyer.). Wenn Sie jemanden kennenlernen, sagen Sie Freut mich!\nSie verabschieden sich mit Auf Wiedersehen (höflich), Tschüss (privat) oder Bis morgen. In der Nacht sagt man Gute Nacht.",
+      "examplesDe": [
+        "Guten Tag, ich heiße Lara Weiß. Freut mich!",
+        "Das ist mein Freund Paul. Er kommt aus Polen.",
+        "Wie geht es Ihnen? – Danke, gut. Und Ihnen?",
+        "Tschüss, bis morgen!"
+      ]
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Saying What You Like and Dislike",
+      "explanation": "Say what you like to do with gern after the verb: Ich spiele gern Fußball. Say what you do not like with nicht gern: Ich koche nicht gern.\nWith nouns use the verb mögen: ich mag, du magst, er/sie mag, wir mögen, ihr mögt, sie/Sie mögen. Ich mag Käse. Ich mag keinen Fisch. Use lieber to say what you prefer: Ich trinke lieber Tee als Kaffee.\nAsk the same questions back: Was machst du gern? Magst du Musik? Und du?",
+      "examples": [
+        "Ich spiele gern Fußball, aber ich koche nicht gern.",
+        "Ich mag Käse, aber ich mag keinen Fisch.",
+        "Ich trinke lieber Tee als Kaffee.",
+        "Was machst du gern? – Ich höre gern Musik."
+      ],
+      "titleDe": "Sagen, was man mag und nicht mag",
+      "explanationDe": "Mit gern nach dem Verb sagen Sie, was Sie gern machen: Ich spiele gern Fußball. Mit nicht gern sagen Sie, was Sie nicht gern machen: Ich koche nicht gern.\nBei Nomen benutzen Sie das Verb mögen: ich mag, du magst, er/sie mag, wir mögen, ihr mögt, sie/Sie mögen. Ich mag Käse. Ich mag keinen Fisch. Mit lieber sagen Sie, was Sie besser finden: Ich trinke lieber Tee als Kaffee.\nSie können dieselben Fragen zurückgeben: Was machst du gern? Magst du Musik? Und du?",
+      "examplesDe": [
+        "Ich spiele gern Fußball, aber ich koche nicht gern.",
+        "Ich mag Käse, aber ich mag keinen Fisch.",
+        "Ich trinke lieber Tee als Kaffee.",
+        "Was machst du gern? – Ich höre gern Musik."
+      ]
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Ordering Food and Buying Things",
+      "explanation": "In a café or shop say what you want with Ich möchte … or Ich nehme …, and add bitte: Ich möchte einen Kaffee, bitte. Ich nehme das Brot.\nAsk if something is available with Haben Sie …? and ask the price with Was kostet das? or Wie viel kostet das?\nThe waiter or seller asks Was möchten Sie? and Möchten Sie noch etwas? In a restaurant you may hear Zusammen oder getrennt? (one bill or separate bills). At the end you hear Das macht zwölf Euro fünfzig. Say Hier, bitte. and Stimmt so (keep the change). Finish with Danke and Auf Wiedersehen.",
+      "examples": [
+        "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.",
+        "Haben Sie auch Brötchen? – Ja, hier bitte.",
+        "Was kostet das? – Das macht drei Euro fünfzig.",
+        "Zusammen oder getrennt? – Zusammen, bitte."
+      ],
+      "titleDe": "Essen bestellen und einkaufen",
+      "explanationDe": "Im Café oder im Geschäft sagen Sie mit Ich möchte … oder Ich nehme …, was Sie wollen, und Sie sagen bitte: Ich möchte einen Kaffee, bitte. Ich nehme das Brot.\nMit Haben Sie …? fragen Sie, ob es etwas gibt, und mit Was kostet das? oder Wie viel kostet das? fragen Sie nach dem Preis.\nDer Kellner oder die Verkäuferin fragt Was möchten Sie? und Möchten Sie noch etwas? Im Restaurant hören Sie Zusammen oder getrennt? (eine Rechnung oder getrennte Rechnungen). Am Ende hören Sie Das macht zwölf Euro fünfzig. Sie sagen Hier, bitte. und Stimmt so (das Restgeld ist für Sie). Zum Schluss sagen Sie Danke und Auf Wiedersehen.",
+      "examplesDe": [
+        "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.",
+        "Haben Sie auch Brötchen? – Ja, hier bitte.",
+        "Was kostet das? – Das macht drei Euro fünfzig.",
+        "Zusammen oder getrennt? – Zusammen, bitte."
+      ]
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "speaking",
+      "title": "Saying You Don't Understand and Asking for Repetition",
+      "explanation": "Say at once when you do not understand: Ich verstehe das nicht. or Entschuldigung, ich verstehe Sie nicht.\nAsk the other person to repeat with Wie bitte? or Können Sie das bitte wiederholen? Ask for a slower speed with Können Sie bitte langsamer sprechen?\nAsk about words with Was bedeutet das Wort Termin? and about spelling with Wie schreibt man das? or Können Sie das bitte buchstabieren? These phrases are polite and very useful in the telc speaking exam.",
+      "examples": [
+        "Entschuldigung, ich verstehe das nicht. Können Sie das bitte wiederholen?",
+        "Können Sie bitte langsamer sprechen?",
+        "Was bedeutet das Wort Termin?",
+        "Wie schreibt man Ihren Namen? – Müller: M-Ü-L-L-E-R."
+      ],
+      "titleDe": "Sagen, dass man nicht versteht, und um Wiederholung bitten",
+      "explanationDe": "Sagen Sie sofort, wenn Sie nicht verstehen: Ich verstehe das nicht. oder Entschuldigung, ich verstehe Sie nicht.\nBitten Sie um Wiederholung mit Wie bitte? oder Können Sie das bitte wiederholen? Bitten Sie um langsameres Sprechen mit Können Sie bitte langsamer sprechen?\nFragen Sie nach Wörtern mit Was bedeutet das Wort Termin? und nach der Schreibweise mit Wie schreibt man das? oder Können Sie das bitte buchstabieren? Diese Sätze sind höflich und in der mündlichen telc-Prüfung sehr nützlich.",
+      "examplesDe": [
+        "Entschuldigung, ich verstehe das nicht. Können Sie das bitte wiederholen?",
+        "Können Sie bitte langsamer sprechen?",
+        "Was bedeutet das Wort Termin?",
+        "Wie schreibt man Ihren Namen? – Müller: M-Ü-L-L-E-R."
+      ]
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "writing",
+      "title": "Arranging to Meet: Day, Time and Place",
+      "explanation": "To arrange a meeting you need three things: the day, the time and the place. Use am for days, um for clock times and in or vor for places: Wollen wir uns am Samstag um 15 Uhr im Café treffen?\nSuggest with Wollen wir …? or Hast du am … Zeit? Accept with Ja, gern! or Das passt gut. Say no with Leider kann ich nicht. and suggest another time: Geht es auch am Sonntag?\nIn a short message to a friend start with Hallo … or Liebe … and end with Bis bald! or Viele Grüße.",
+      "examples": [
+        "Hast du am Samstag Zeit? Wollen wir uns um 15 Uhr im Café treffen?",
+        "Ja, gern! Das passt gut.",
+        "Leider kann ich am Samstag nicht. Geht es auch am Sonntag?",
+        "Bis Samstag! Viele Grüße, Anna"
+      ],
+      "titleDe": "Sich verabreden: Tag, Uhrzeit und Ort",
+      "explanationDe": "Für eine Verabredung brauchen Sie drei Dinge: den Tag, die Uhrzeit und den Ort. Sie sagen am für Tage, um für Uhrzeiten und in oder vor für Orte: Wollen wir uns am Samstag um 15 Uhr im Café treffen?\nSie schlagen etwas vor mit Wollen wir …? oder Hast du am … Zeit? Sie sagen zu mit Ja, gern! oder Das passt gut. Sie sagen ab mit Leider kann ich nicht. und schlagen eine andere Zeit vor: Geht es auch am Sonntag?\nIn einer kurzen Nachricht an einen Freund beginnen Sie mit Hallo … oder Liebe … und schreiben am Ende Bis bald! oder Viele Grüße.",
+      "examplesDe": [
+        "Hast du am Samstag Zeit? Wollen wir uns um 15 Uhr im Café treffen?",
+        "Ja, gern! Das passt gut.",
+        "Leider kann ich am Samstag nicht. Geht es auch am Sonntag?",
+        "Bis Samstag! Viele Grüße, Anna"
+      ]
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "listening",
+      "title": "Listening Part 1: Short Everyday Conversations (telc)",
+      "explanation": "In telc Hören Teil 1 you hear six short conversations, each one twice. After each conversation you answer one question and choose a, b or c.\nBefore you listen, read the question and the three answers and think of the key word: a time, a price, a place or a person. In the conversation the speakers often mention a second number or place that is wrong, or they correct themselves, so the last information usually counts.\nListen the first time for the topic and the second time to check your answer. Always tick an answer, even if you are not sure.",
+      "examples": [
+        "Frage: Wann beginnt der Film? – Schlüsselwort: Uhrzeit.",
+        "Frage: Wie viel kostet das Brot? – Schlüsselwort: Preis.",
+        "Frage: Wo ist die Post? – Schlüsselwort: Ort."
+      ],
+      "titleDe": "Hören Teil 1: Kurze Alltagsgespräche (telc)",
+      "explanationDe": "In telc Hören Teil 1 hören Sie sechs kurze Gespräche, jedes zweimal. Nach jedem Gespräch beantworten Sie eine Frage und kreuzen a, b oder c an.\nLesen Sie vor dem Hören die Frage und die drei Antworten und überlegen Sie: Was ist das Schlüsselwort, zum Beispiel eine Uhrzeit, ein Preis, ein Ort oder eine Person? Im Gespräch kommt oft noch eine zweite Zahl oder ein zweiter Ort vor, der nicht stimmt, oder die Sprecher verbessern sich. Meistens zählt die letzte Information.\nBeim ersten Hören achten Sie auf das Thema, beim zweiten Hören prüfen Sie Ihre Antwort. Kreuzen Sie immer etwas an, auch wenn Sie nicht sicher sind.",
+      "examplesDe": [
+        "Frage: Wann beginnt der Film? – Schlüsselwort: Uhrzeit.",
+        "Frage: Wie viel kostet das Brot? – Schlüsselwort: Preis.",
+        "Frage: Wo ist die Post? – Schlüsselwort: Ort."
+      ]
+    },
+    {
+      "id": "a1-telc-reading-teil3-signs-notices",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "reading",
+      "title": "Reading Part 3: Signs and Notices (telc)",
+      "explanation": "In telc Lesen Teil 3 you read short signs and notices, for example a sign at a shop, a notice in a stairwell or a note at a school. Then you decide for five statements: richtig or falsch. (Teil 1 uses emails and letters.)\nRead the statements first, so you know what to look for. Then find the matching place in the text. The statement often uses other words than the text, and numbers, days and times are often changed.\nWatch for small words such as nicht and kein and for phrases such as geschlossen, fällt aus and ab Montag. If the text says the opposite or gives a different number, time or day, the statement is falsch.",
+      "examples": [
+        "Text: Ab Montag sind wir wieder von 6 bis 18 Uhr da. – Aussage: Am Montag öffnet die Bäckerei um 6 Uhr. → richtig.",
+        "Text: Wegen Krankheit bleibt das Büro heute geschlossen. – Aussage: Das Büro ist heute offen. → falsch.",
+        "Text: Bitte parken Sie am Samstag nicht im Hof. – Aussage: Man darf am Samstag im Hof parken. → falsch."
+      ],
+      "titleDe": "Lesen Teil 3: Schilder und Aushänge (telc)",
+      "explanationDe": "In telc Lesen Teil 3 lesen Sie kurze Schilder und Aushänge, zum Beispiel ein Schild an einem Geschäft, einen Aushang im Treppenhaus oder einen Zettel in der Schule. Dann entscheiden Sie bei fünf Aussagen: richtig oder falsch. (In Teil 1 lesen Sie E-Mails und Briefe.)\nLesen Sie zuerst die Aussagen, dann wissen Sie, was Sie suchen. Suchen Sie dann die passende Stelle im Text. Die Aussage benutzt oft andere Wörter als der Text, und Zahlen, Tage und Uhrzeiten sind oft verändert.\nAchten Sie auf kleine Wörter wie nicht und kein und auf Wendungen wie geschlossen, fällt aus und ab Montag. Wenn im Text das Gegenteil steht oder eine andere Zahl, Uhrzeit oder ein anderer Tag, ist die Aussage falsch.",
+      "examplesDe": [
+        "Text: Ab Montag sind wir wieder von 6 bis 18 Uhr da. – Aussage: Am Montag öffnet die Bäckerei um 6 Uhr. → richtig.",
+        "Text: Wegen Krankheit bleibt das Büro heute geschlossen. – Aussage: Das Büro ist heute offen. → falsch.",
+        "Text: Bitte parken Sie am Samstag nicht im Hof. – Aussage: Man darf am Samstag im Hof parken. → falsch."
+      ]
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "A1",
+      "skill": "reading",
+      "title": "Reading Part 2: Where Do You Find the Information? (telc)",
+      "explanation": "In telc Lesen Teil 2 each task has two short texts, for example two ads, web pages or notices from a shop, an office or a school. The task says what a person is looking for (Sie möchten …). You decide in which text you find the information: text a or text b. There is no richtig or falsch here, only a or b.\nRead the task first and mark the key word: a thing, a service or a time. Then read both texts and check which one offers exactly that. Only one text fits.\nBe careful with texts that share a similar word but offer something different, for example a Fahrradladen (you buy a bike) and a Fahrradverleih (you rent one).",
+      "examples": [
+        "Sie möchten ein gebrauchtes Fahrrad kaufen. – Schlüsselwort: kaufen → Fahrradladen, nicht Fahrradverleih.",
+        "Sie suchen Tabletten gegen Kopfschmerzen. – Schlüsselwort: Tabletten → Apotheke.",
+        "Sie möchten am Abend Deutsch lernen. – Schlüsselwörter: Abend, Deutsch → Abendkurs."
+      ],
+      "titleDe": "Lesen Teil 2: Wo finden Sie die Informationen? (telc)",
+      "explanationDe": "In telc Lesen Teil 2 gibt es bei jeder Aufgabe zwei kurze Texte, zum Beispiel zwei Anzeigen, Internetseiten oder Aushänge von einem Geschäft, einem Amt oder einer Schule. Die Aufgabe sagt, was jemand sucht (Sie möchten …). Sie entscheiden, in welchem Text Sie die Informationen finden: im Text a oder im Text b. Hier gibt es kein richtig oder falsch, nur a oder b.\nLesen Sie zuerst die Aufgabe und markieren Sie das Schlüsselwort: eine Sache, eine Dienstleistung oder eine Zeit. Lesen Sie dann beide Texte und prüfen Sie, welcher Text genau das anbietet. Nur ein Text passt.\nAchten Sie auf Texte mit einem ähnlichen Wort, die etwas anderes anbieten, zum Beispiel ein Fahrradladen (man kauft ein Fahrrad) und ein Fahrradverleih (man mietet eines).",
+      "examplesDe": [
+        "Sie möchten ein gebrauchtes Fahrrad kaufen. – Schlüsselwort: kaufen → Fahrradladen, nicht Fahrradverleih.",
+        "Sie suchen Tabletten gegen Kopfschmerzen. – Schlüsselwort: Tabletten → Apotheke.",
+        "Sie möchten am Abend Deutsch lernen. – Schlüsselwörter: Abend, Deutsch → Abendkurs."
       ]
     }
   ],
@@ -1577,6 +2213,3507 @@
         "modelAnswer": "Guten Tag! Entschuldigung, wo ist bitte Zimmer zwölf? Und wann ist das Büro morgen offen? Ich möchte mich anmelden. Kann ich bitte ein Formular haben? Und können Sie mir bitte einen Kugelschreiber geben? Vielen Dank!",
         "minSeconds": 20
       }
+    },
+    {
+      "id": "a1-telc-personal-pronouns-sein-haben__ex0",
+      "lessonId": "a1-telc-personal-pronouns-sein-haben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ Anna und komme aus Polen. (sein)",
+        "correctAnswer": "bin"
+      }
+    },
+    {
+      "id": "a1-telc-personal-pronouns-sein-haben__ex1",
+      "lessonId": "a1-telc-personal-pronouns-sein-haben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Entschuldigung, ___ Sie Frau Berger? (sein)",
+        "correctAnswer": "sind"
+      }
+    },
+    {
+      "id": "a1-telc-personal-pronouns-sein-haben__ex2",
+      "lessonId": "a1-telc-personal-pronouns-sein-haben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr ___ heute sehr früh.",
+        "options": [
+          "sind",
+          "seid",
+          "bist",
+          "ist"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-personal-pronouns-sein-haben__ex3",
+      "lessonId": "a1-telc-personal-pronouns-sein-haben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Pronomen passt? '___ ist Lehrerin.' (Maria)",
+        "options": [
+          "Ich",
+          "Wir",
+          "Sie",
+          "Es"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-personal-pronouns-sein-haben__ex4",
+      "lessonId": "a1-telc-personal-pronouns-sein-haben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie sprechen mit Ihrer Chefin, Frau Keller. Wie fragen Sie höflich?",
+        "options": [
+          "Hast du Zeit?",
+          "Hat sie Zeit?",
+          "Habt ihr Zeit?",
+          "Haben Sie Zeit?"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-personal-pronouns-sein-haben__ex5",
+      "lessonId": "a1-telc-personal-pronouns-sein-haben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ einen Hund und eine Katze. (to have)",
+        "correctAnswer": "haben"
+      }
+    },
+    {
+      "id": "a1-telc-personal-pronouns-sein-haben__ex6",
+      "lessonId": "a1-telc-personal-pronouns-sein-haben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Bruder ___ heute Geburtstag. (haben)",
+        "correctAnswer": "hat"
+      }
+    },
+    {
+      "id": "a1-telc-personal-pronouns-sein-haben__ex7",
+      "lessonId": "a1-telc-personal-pronouns-sein-haben",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the dialogue. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch. Welches Wort passt in die Lücke?"
+        },
+        "text": "Mia: Guten Tag, {{1}} bin Mia. Und wer {{2}} du?\nTom: Ich {{3}} Tom. Das ist meine Freundin Eva. {{4}} hat heute Geburtstag.\nMia: Oh, schön! {{5}} habt sicher viele Gäste.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "ich",
+              "du",
+              "er"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "bin",
+              "ist",
+              "bist"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "bist",
+              "bin",
+              "ist"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Wir",
+              "Er",
+              "Sie"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Sie",
+              "Du",
+              "Ihr"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-word-order-and-yes-no-questions__ex0",
+      "lessonId": "a1-telc-word-order-and-yes-no-questions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Heute ich gehe zum Arzt.",
+          "Heute gehe ich zum Arzt.",
+          "Ich heute gehe zum Arzt.",
+          "Gehe heute ich zum Arzt."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-word-order-and-yes-no-questions__ex1",
+      "lessonId": "a1-telc-word-order-and-yes-no-questions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Am Montag ___ ich im Büro. (arbeiten)",
+        "correctAnswer": "arbeite"
+      }
+    },
+    {
+      "id": "a1-telc-word-order-and-yes-no-questions__ex2",
+      "lessonId": "a1-telc-word-order-and-yes-no-questions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Frage ist eine Ja/Nein-Frage?",
+        "options": [
+          "Wohnen Sie in Köln?",
+          "Wo wohnen Sie?",
+          "Sie wohnen in Köln.",
+          "Wann wohnen Sie dort?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-word-order-and-yes-no-questions__ex3",
+      "lessonId": "a1-telc-word-order-and-yes-no-questions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ du Kaffee oder Tee? (trinken)",
+        "correctAnswer": "Trinkst",
+        "acceptableVariants": [
+          "trinkst"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-word-order-and-yes-no-questions__ex4",
+      "lessonId": "a1-telc-word-order-and-yes-no-questions",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Antwort passt? 'Kommen Sie aus Italien?'",
+        "options": [
+          "In Italien.",
+          "Ja, ich komme aus Italien.",
+          "Ich bin Mario.",
+          "Um drei Uhr."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-word-order-and-yes-no-questions__ex5",
+      "lessonId": "a1-telc-word-order-and-yes-no-questions",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich bin müde, ___ ich arbeite noch. (aber / oder)",
+        "correctAnswer": "aber"
+      }
+    },
+    {
+      "id": "a1-telc-word-order-and-yes-no-questions__ex6",
+      "lessonId": "a1-telc-word-order-and-yes-no-questions",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the dialogue. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch. Welches Wort passt in die Lücke?"
+        },
+        "text": "Ben: {{1}} du aus Spanien?\nAna: Nein, ich komme aus Mexiko. Und {{2}} wohnst du?\nBen: Ich wohne in Hamburg, {{3}} ich komme aus Bremen.\nAna: Heute {{4}} ich Zeit. Gehen wir einen Kaffee trinken?",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Komme",
+              "Woher",
+              "Kommst"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "wie",
+              "wer",
+              "wo"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "aber",
+              "oder",
+              "wenn"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "haben",
+              "ich",
+              "habe"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-articles-gender-plurals__ex0",
+      "lessonId": "a1-telc-articles-gender-plurals",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Artikel passt? '___ Wohnung ist schön.'",
+        "options": [
+          "der",
+          "die",
+          "das",
+          "den"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-articles-gender-plurals__ex1",
+      "lessonId": "a1-telc-articles-gender-plurals",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "'Kind' ist neutral. Wie heißt der Plural?",
+        "options": [
+          "die Kinde",
+          "die Kindern",
+          "die Kinds",
+          "die Kinder"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-articles-gender-plurals__ex2",
+      "lessonId": "a1-telc-articles-gender-plurals",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Da ist ___ Lampe. Die Lampe ist neu. (ein / eine)",
+        "correctAnswer": "eine"
+      }
+    },
+    {
+      "id": "a1-telc-articles-gender-plurals__ex3",
+      "lessonId": "a1-telc-articles-gender-plurals",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Da ist ___ Auto. Das Auto ist rot. (ein / eine)",
+        "correctAnswer": "ein"
+      }
+    },
+    {
+      "id": "a1-telc-articles-gender-plurals__ex4",
+      "lessonId": "a1-telc-articles-gender-plurals",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ein Apfel, zwei ___. (Plural von: der Apfel)",
+        "correctAnswer": "Äpfel"
+      }
+    },
+    {
+      "id": "a1-telc-articles-gender-plurals__ex5",
+      "lessonId": "a1-telc-articles-gender-plurals",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Eine Frau, drei ___. (Plural von: die Frau)",
+        "correctAnswer": "Frauen"
+      }
+    },
+    {
+      "id": "a1-telc-articles-gender-plurals__ex6",
+      "lessonId": "a1-telc-articles-gender-plurals",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie heißt der Plural von 'das Auto'?",
+        "options": [
+          "die Auto",
+          "die Autoe",
+          "die Autos",
+          "die Auten"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-articles-gender-plurals__ex7",
+      "lessonId": "a1-telc-articles-gender-plurals",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
+        },
+        "text": "Das ist mein Zimmer. Da ist {{1}} Bett und {{2}} Lampe. {{3}} Lampe ist neu. Ich habe auch drei {{4}} und zwei {{5}}.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "eine",
+              "ein",
+              "einen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "eine",
+              "ein",
+              "einer"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Der",
+              "Die",
+              "Das"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Buch",
+              "Büchers",
+              "Bücher"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Tischer",
+              "Tisch",
+              "Tische"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-negation-nicht-kein__ex0",
+      "lessonId": "a1-telc-negation-nicht-kein",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie antworten Sie auf die Frage 'Haben Sie Kinder?' mit Nein?",
+        "options": [
+          "Nein, ich habe keine Kinder.",
+          "Nein, ich habe nicht Kinder.",
+          "Nein, ich habe kein Kinder.",
+          "Nein, ich nicht habe Kinder."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-negation-nicht-kein__ex1",
+      "lessonId": "a1-telc-negation-nicht-kein",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich habe leider ___ Zeit. (kein)",
+        "correctAnswer": "keine"
+      }
+    },
+    {
+      "id": "a1-telc-negation-nicht-kein__ex2",
+      "lessonId": "a1-telc-negation-nicht-kein",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er hat ___ Bruder. (kein)",
+        "correctAnswer": "keinen"
+      }
+    },
+    {
+      "id": "a1-telc-negation-nicht-kein__ex3",
+      "lessonId": "a1-telc-negation-nicht-kein",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Hotel ist ___ teuer. (nicht / kein)",
+        "correctAnswer": "nicht"
+      }
+    },
+    {
+      "id": "a1-telc-negation-nicht-kein__ex4",
+      "lessonId": "a1-telc-negation-nicht-kein",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich komme heute kein.",
+          "Ich nicht komme heute.",
+          "Ich komme heute nicht.",
+          "Ich kein komme heute."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-negation-nicht-kein__ex5",
+      "lessonId": "a1-telc-negation-nicht-kein",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? 'Ich bin ___ müde.'",
+        "options": [
+          "kein",
+          "nicht",
+          "keine",
+          "keinen"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-negation-nicht-kein__ex6",
+      "lessonId": "a1-telc-negation-nicht-kein",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the dialogue. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch. Welches Wort passt in die Lücke?"
+        },
+        "text": "Anna: Kommst du heute ins Kino?\nTom: Nein, leider {{1}}. Ich habe {{2}} Zeit. Ich muss arbeiten und ich bin {{3}} fertig.\nAnna: Schade! Und am Samstag?\nTom: Am Samstag habe ich {{4}} Termin, und ich arbeite {{5}}.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "keine",
+              "kein",
+              "nicht"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "kein",
+              "nicht",
+              "keine"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "kein",
+              "nicht",
+              "keine"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "keinen",
+              "kein",
+              "nicht"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "kein",
+              "nicht",
+              "keinen"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-separable-verbs-daily-routine__ex0",
+      "lessonId": "a1-telc-separable-verbs-daily-routine",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich stehe um sieben Uhr ___. (aufstehen)",
+        "correctAnswer": "auf"
+      }
+    },
+    {
+      "id": "a1-telc-separable-verbs-daily-routine__ex1",
+      "lessonId": "a1-telc-separable-verbs-daily-routine",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ am Samstag im Supermarkt ein. (einkaufen)",
+        "correctAnswer": "kaufen"
+      }
+    },
+    {
+      "id": "a1-telc-separable-verbs-daily-routine__ex2",
+      "lessonId": "a1-telc-separable-verbs-daily-routine",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich rufe an dich morgen.",
+          "Ich anrufe dich morgen.",
+          "Ich rufe dich morgen an.",
+          "Ich an rufe dich morgen."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-separable-verbs-daily-routine__ex3",
+      "lessonId": "a1-telc-separable-verbs-daily-routine",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Kommst du heute Abend ___? (mitkommen)",
+        "correctAnswer": "mit"
+      }
+    },
+    {
+      "id": "a1-telc-separable-verbs-daily-routine__ex4",
+      "lessonId": "a1-telc-separable-verbs-daily-routine",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig? (abfahren)",
+        "options": [
+          "Ab der Zug fährt um 8 Uhr.",
+          "Der Zug abfährt um 8 Uhr.",
+          "Der Zug fährt ab um 8 Uhr.",
+          "Der Zug fährt um 8 Uhr ab."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-separable-verbs-daily-routine__ex5",
+      "lessonId": "a1-telc-separable-verbs-daily-routine",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Meine Tochter ___ jeden Abend zwei Stunden fern. (fernsehen)",
+        "correctAnswer": "sieht"
+      }
+    },
+    {
+      "id": "a1-telc-separable-verbs-daily-routine__ex6",
+      "lessonId": "a1-telc-separable-verbs-daily-routine",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
+        },
+        "text": "Mein Tag beginnt früh. Ich stehe um sechs Uhr {{1}}. Dann kaufe ich im Supermarkt {{2}}. Um acht Uhr rufe ich meine Mutter {{3}}. Abends sehen wir zusammen {{4}}.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "auf",
+              "an",
+              "aus"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "mit",
+              "aus",
+              "ein"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "auf",
+              "an",
+              "ein"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "zu",
+              "ab",
+              "fern"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-possessive-articles__ex0",
+      "lessonId": "a1-telc-possessive-articles",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das ist Herr Braun und das ist ___ Frau. (er)",
+        "correctAnswer": "seine"
+      }
+    },
+    {
+      "id": "a1-telc-possessive-articles__ex1",
+      "lessonId": "a1-telc-possessive-articles",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wie ist ___ Name, bitte? (Sie, höflich)",
+        "correctAnswer": "Ihr"
+      }
+    },
+    {
+      "id": "a1-telc-possessive-articles__ex2",
+      "lessonId": "a1-telc-possessive-articles",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? 'Ich besuche ___ Bruder am Wochenende.'",
+        "options": [
+          "mein",
+          "meine",
+          "meinen",
+          "meiner"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-possessive-articles__ex3",
+      "lessonId": "a1-telc-possessive-articles",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben ein Kind. ___ Sohn heißt Leo. (wir)",
+        "correctAnswer": "Unser",
+        "acceptableVariants": [
+          "unser"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-possessive-articles__ex4",
+      "lessonId": "a1-telc-possessive-articles",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort passt? 'Lena und ___ Freund kommen heute.'",
+        "options": [
+          "ihre",
+          "ihr",
+          "sein",
+          "dein"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-possessive-articles__ex5",
+      "lessonId": "a1-telc-possessive-articles",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Hast du ___ Handy dabei? (du)",
+        "correctAnswer": "dein"
+      }
+    },
+    {
+      "id": "a1-telc-possessive-articles__ex6",
+      "lessonId": "a1-telc-possessive-articles",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
+        },
+        "text": "Das ist {{1}} Familie. {{2}} Vater heißt Karl und {{3}} Mutter heißt Eva. Ich habe auch einen Bruder. {{4}} Name ist Tim. Tim und ich besuchen heute {{5}} Großeltern.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "meine",
+              "mein",
+              "meinen"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Meine",
+              "Mein",
+              "Meinen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "meinen",
+              "mein",
+              "meine"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Mein",
+              "Ihr",
+              "Sein"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "unsere",
+              "unser",
+              "unseren"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-sprachbausteine-grammar-practice__ex0",
+      "lessonId": "a1-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the email. Choose the right word for each gap.",
+          "de": "Lesen Sie die E-Mail. Welches Wort passt in die Lücke?"
+        },
+        "text": "Liebe Julia,\nvielen Dank für deine Nachricht. {{1}} bin gerade in Wien und {{2}} hier Urlaub mit meiner Schwester. Wir {{3}} ein kleines Zimmer im Hotel. Am Samstag {{4}} wir zusammen ins Museum. Kommst du {{5}}?\nViele Grüße\nPaula",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Er",
+              "Du",
+              "Ich"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "machst",
+              "mache",
+              "macht"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "habt",
+              "hat",
+              "haben"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "gehe",
+              "geht",
+              "gehen"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "ab",
+              "mit",
+              "ein"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-sprachbausteine-grammar-practice__ex1",
+      "lessonId": "a1-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the message. Fill each gap with a word from the box. Two words are extra.",
+          "de": "Lesen Sie die Nachricht. Welches Wort aus dem Kasten passt? Zwei Wörter bleiben übrig."
+        },
+        "text": "Hallo Tom,\nich {{1}} heute nicht zum Deutschkurs kommen, denn ich bin krank. Ich habe {{2}} Zeit, ich liege im Bett. Der Kurs beginnt {{3}} neun Uhr. Kannst du bitte {{4}} Hausaufgaben für mich aufschreiben? Ich rufe dich morgen {{5}}.\nLiebe Grüße\nMaria",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 6
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          }
+        ],
+        "bank": [
+          "um",
+          "bin",
+          "die",
+          "kann",
+          "am",
+          "an",
+          "keine"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-sprachbausteine-grammar-practice__ex2",
+      "lessonId": "a1-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the conversation in the shop. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch im Geschäft. Welches Wort passt in die Lücke?"
+        },
+        "text": "Emma: Entschuldigung, {{1}} kostet der Käse?\nVerkäufer: Drei Euro.\nEmma: Gut. Ich {{2}} auch Milch. Haben Sie Milch?\nVerkäufer: Ja, hier ist {{3}} Milch. {{4}} Sie noch etwas?\nEmma: Nein, danke. {{5}} ist die Kasse?",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "wie viel",
+              "wo",
+              "wer"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "brauchst",
+              "brauche",
+              "braucht"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "das",
+              "der",
+              "die"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Möchtest",
+              "Möchte",
+              "Möchten"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Wo",
+              "Wer",
+              "Wann"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-sprachbausteine-grammar-practice__ex3",
+      "lessonId": "a1-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was machen Sie zuerst bei einem Lückentext?",
+        "options": [
+          "Ich lese nur die Wörter im Kasten.",
+          "Ich schreibe sofort in jede Lücke ein Wort.",
+          "Ich lese den ganzen Text.",
+          "Ich lese nur die letzte Zeile."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-sprachbausteine-grammar-practice__ex4",
+      "lessonId": "a1-telc-sprachbausteine-grammar-practice",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Mein Bruder ___ in Köln. (wohnen)",
+        "correctAnswer": "wohnt"
+      }
+    },
+    {
+      "id": "a1-telc-numbers-prices-clock-dates__ex0",
+      "lessonId": "a1-telc-numbers-prices-clock-dates",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie schreibt man die Zahl 21?",
+        "options": [
+          "zwanzigeins",
+          "einundzwanzig",
+          "zweiundzehn",
+          "einzwanzig"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-numbers-prices-clock-dates__ex1",
+      "lessonId": "a1-telc-numbers-prices-clock-dates",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Brot kostet 2,50 €: zwei Euro ___.",
+        "correctAnswer": "fünfzig",
+        "acceptableVariants": [
+          "funfzig"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-numbers-prices-clock-dates__ex2",
+      "lessonId": "a1-telc-numbers-prices-clock-dates",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es ist halb drei. Wie spät ist es?",
+        "options": [
+          "2:00",
+          "3:30",
+          "3:00",
+          "2:30"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-numbers-prices-clock-dates__ex3",
+      "lessonId": "a1-telc-numbers-prices-clock-dates",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Zug fährt um 16:45 Uhr: sechzehn Uhr ___.",
+        "correctAnswer": "fünfundvierzig"
+      }
+    },
+    {
+      "id": "a1-telc-numbers-prices-clock-dates__ex4",
+      "lessonId": "a1-telc-numbers-prices-clock-dates",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Heute ist der 3. Mai: Heute ist der ___ Mai.",
+        "correctAnswer": "dritte"
+      }
+    },
+    {
+      "id": "a1-telc-numbers-prices-clock-dates__ex5",
+      "lessonId": "a1-telc-numbers-prices-clock-dates",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie heißt die Zahl 17?",
+        "options": [
+          "siebenzehn",
+          "sibzehn",
+          "siebzehn",
+          "siebentzehn"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-numbers-prices-clock-dates__ex6",
+      "lessonId": "a1-telc-numbers-prices-clock-dates",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
+        },
+        "text": "Hier ist die Bäckerei. Brötchen kosten {{1}} Cent (0,30 €). Das Brot kostet {{2}} Euro fünfzig (3,50 €). Wir öffnen um {{3}} Uhr (7:00) und schließen um {{4}} Uhr (18:00). Heute ist der {{5}} Mai (1. Mai).",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "dreizehn",
+              "dreißig",
+              "dreihundert"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "drei",
+              "dreißig",
+              "dritte"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "siebzehn",
+              "sieben",
+              "siebzig"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "acht",
+              "achtzig",
+              "achtzehn"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "ein",
+              "eins",
+              "erste"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-prepositions-place-basics__ex0",
+      "lessonId": "a1-telc-prepositions-place-basics",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich komme ___ Syrien.",
+        "correctAnswer": "aus"
+      }
+    },
+    {
+      "id": "a1-telc-prepositions-place-basics__ex1",
+      "lessonId": "a1-telc-prepositions-place-basics",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir wohnen ___ Hamburg.",
+        "correctAnswer": "in"
+      }
+    },
+    {
+      "id": "a1-telc-prepositions-place-basics__ex2",
+      "lessonId": "a1-telc-prepositions-place-basics",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nächste Woche fahre ich ___ Wien.",
+        "correctAnswer": "nach"
+      }
+    },
+    {
+      "id": "a1-telc-prepositions-place-basics__ex3",
+      "lessonId": "a1-telc-prepositions-place-basics",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo ist Anna? Sie ist ___.",
+        "options": [
+          "zu Hause",
+          "nach Hause",
+          "aus Hause",
+          "bei Haus"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-prepositions-place-basics__ex4",
+      "lessonId": "a1-telc-prepositions-place-basics",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es ist 18 Uhr. Ich gehe ___.",
+        "options": [
+          "zu Hause",
+          "in Hause",
+          "nach Hause",
+          "bei Hause"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-prepositions-place-basics__ex5",
+      "lessonId": "a1-telc-prepositions-place-basics",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich wohne ___ meiner Tante.",
+        "correctAnswer": "bei"
+      }
+    },
+    {
+      "id": "a1-telc-prepositions-place-basics__ex6",
+      "lessonId": "a1-telc-prepositions-place-basics",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
+        },
+        "text": "Das ist Karim. Er kommt {{1}} Ägypten. Jetzt wohnt er {{2}} Köln, {{3}} seinem Onkel. Am Wochenende fährt er {{4}} Berlin. Am Abend ist er wieder {{5}}.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "nach",
+              "aus",
+              "bei"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nach",
+              "aus",
+              "in"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "aus",
+              "nach",
+              "bei"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "aus",
+              "nach",
+              "bei"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "zu Hause",
+              "nach Hause",
+              "in Hause"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-accusative-pronouns-haben-es-gibt__ex0",
+      "lessonId": "a1-telc-accusative-pronouns-haben-es-gibt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das ist Herr Braun. Ich kenne ___ gut. (er)",
+        "correctAnswer": "ihn"
+      }
+    },
+    {
+      "id": "a1-telc-accusative-pronouns-haben-es-gibt__ex1",
+      "lessonId": "a1-telc-accusative-pronouns-haben-es-gibt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wo ist meine Tasche? Ich suche ___. (sie)",
+        "correctAnswer": "sie"
+      }
+    },
+    {
+      "id": "a1-telc-accusative-pronouns-haben-es-gibt__ex2",
+      "lessonId": "a1-telc-accusative-pronouns-haben-es-gibt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich besuche meine Eltern. Ich besuche ___ am Sonntag.",
+        "options": [
+          "ihn",
+          "sie",
+          "es",
+          "ihr"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-accusative-pronouns-haben-es-gibt__ex3",
+      "lessonId": "a1-telc-accusative-pronouns-haben-es-gibt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben ___ Sohn und eine Tochter. (ein)",
+        "correctAnswer": "einen"
+      }
+    },
+    {
+      "id": "a1-telc-accusative-pronouns-haben-es-gibt__ex4",
+      "lessonId": "a1-telc-accusative-pronouns-haben-es-gibt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Es gibt ein Supermarkt hier.",
+          "Es gibt eine Supermarkt hier.",
+          "Es gibt einen Supermarkt hier.",
+          "Es gibt einem Supermarkt hier."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-accusative-pronouns-haben-es-gibt__ex5",
+      "lessonId": "a1-telc-accusative-pronouns-haben-es-gibt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Hier gibt es leider ___ Bank. (kein, feminin)",
+        "correctAnswer": "keine"
+      }
+    },
+    {
+      "id": "a1-telc-accusative-pronouns-haben-es-gibt__ex6",
+      "lessonId": "a1-telc-accusative-pronouns-haben-es-gibt",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the dialogue. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch. Welches Wort passt in die Lücke?"
+        },
+        "text": "Ben: Wo ist Lena? Ich sehe {{1}} nicht.\nTom: Sie ist im Büro. Hast du {{2}} Telefonnummer von Lena?\nBen: Nein, ich habe {{3}} nicht. Ich rufe {{4}} später an.\nTom: Gibt es hier {{5}} Supermarkt? Ich brauche Wasser.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "es",
+              "ihn",
+              "sie"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "die",
+              "der",
+              "den"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "es",
+              "ihn",
+              "sie"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "ihn",
+              "sie",
+              "es"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "eine",
+              "ein",
+              "einen"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-modal-verbs-wollen-moechten__ex0",
+      "lessonId": "a1-telc-modal-verbs-wollen-moechten",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ ein Glas Wasser, bitte. (möchten)",
+        "correctAnswer": "möchte"
+      }
+    },
+    {
+      "id": "a1-telc-modal-verbs-wollen-moechten__ex1",
+      "lessonId": "a1-telc-modal-verbs-wollen-moechten",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ heute Abend ins Kino gehen. (to want to)",
+        "correctAnswer": "wollen"
+      }
+    },
+    {
+      "id": "a1-telc-modal-verbs-wollen-moechten__ex2",
+      "lessonId": "a1-telc-modal-verbs-wollen-moechten",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er ___ Arzt werden. (wollen)",
+        "correctAnswer": "will"
+      }
+    },
+    {
+      "id": "a1-telc-modal-verbs-wollen-moechten__ex3",
+      "lessonId": "a1-telc-modal-verbs-wollen-moechten",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist im Restaurant höflicher?",
+        "options": [
+          "Ich will ein Bier.",
+          "Gib mir ein Bier!",
+          "Ich möchte ein Bier.",
+          "Bier!"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-modal-verbs-wollen-moechten__ex4",
+      "lessonId": "a1-telc-modal-verbs-wollen-moechten",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Was ___ Sie trinken? (would like to)",
+        "correctAnswer": "möchten"
+      }
+    },
+    {
+      "id": "a1-telc-modal-verbs-wollen-moechten__ex5",
+      "lessonId": "a1-telc-modal-verbs-wollen-moechten",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich möchte morgen lernen Deutsch.",
+          "Ich möchte morgen Deutsch lernen.",
+          "Ich morgen möchte Deutsch lernen.",
+          "Ich möchten morgen Deutsch lernen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-modal-verbs-wollen-moechten__ex6",
+      "lessonId": "a1-telc-modal-verbs-wollen-moechten",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the dialogue. Choose the right word for each gap.",
+          "de": "Lesen Sie das Gespräch. Welches Wort passt in die Lücke?"
+        },
+        "text": "Kellner: Guten Tag. Was {{1}} Sie?\nGast: Ich {{2}} eine Suppe. Und meine Frau {{3}} einen Salat.\nKellner: Und was {{4}} die Kinder trinken?\nGast: Sie {{5}} Apfelsaft.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "möchten",
+              "möchte",
+              "möchtest"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "möchten",
+              "möchte",
+              "möchtest"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "möchtet",
+              "möchten",
+              "möchte"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "möchtest",
+              "möchte",
+              "möchten"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "möchten",
+              "möchte",
+              "möchtet"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-imperative-du-ihr__ex0",
+      "lessonId": "a1-telc-imperative-du-ihr",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ bitte ins Haus, Anna! (kommen, du)",
+        "correctAnswer": "Komm",
+        "acceptableVariants": [
+          "Komme"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-imperative-du-ihr__ex1",
+      "lessonId": "a1-telc-imperative-du-ihr",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Kinder, ___ bitte leise! (sein, ihr)",
+        "correctAnswer": "seid"
+      }
+    },
+    {
+      "id": "a1-telc-imperative-du-ihr__ex2",
+      "lessonId": "a1-telc-imperative-du-ihr",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Peter, ___ bitte langsamer! (sprechen, du)",
+        "correctAnswer": "sprich"
+      }
+    },
+    {
+      "id": "a1-telc-imperative-du-ihr__ex3",
+      "lessonId": "a1-telc-imperative-du-ihr",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie sagen zu Ihrem Freund: ___ den Text, bitte! (lesen)",
+        "options": [
+          "Liest",
+          "Lese",
+          "Lies",
+          "Les"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-imperative-du-ihr__ex4",
+      "lessonId": "a1-telc-imperative-du-ihr",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie sprechen mit drei Freunden: ___ die Tür zu, bitte!",
+        "options": [
+          "Mach",
+          "Macht",
+          "Machen Sie",
+          "Machst"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-imperative-du-ihr__ex5",
+      "lessonId": "a1-telc-imperative-du-ihr",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ um sieben Uhr auf, Tom! (aufstehen, du)",
+        "correctAnswer": "Steh",
+        "acceptableVariants": [
+          "Stehe"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-imperative-du-ihr__ex6",
+      "lessonId": "a1-telc-imperative-du-ihr",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
+        },
+        "text": "Mama: Kinder, {{1}} jetzt! Das Essen ist fertig. Tim, {{2}} dir bitte die Hände! Lena, {{3}} bitte die Teller! Tim, {{4}} mir bitte! Und {{5}} nicht so laut, ihr zwei!",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "kommen Sie",
+              "komm",
+              "kommt"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "wascht",
+              "wäschst",
+              "wasch"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nehm",
+              "nimm",
+              "nimmt"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "hilf",
+              "helf",
+              "hilft"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "sei",
+              "seid",
+              "seit"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-family-and-friends-vocab__ex0",
+      "lessonId": "a1-telc-family-and-friends-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Geschwister",
+        "back": "siblings (brothers and sisters)"
+      }
+    },
+    {
+      "id": "a1-telc-family-and-friends-vocab__ex1",
+      "lessonId": "a1-telc-family-and-friends-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Großeltern",
+        "back": "grandparents (die Oma, der Opa)"
+      }
+    },
+    {
+      "id": "a1-telc-family-and-friends-vocab__ex2",
+      "lessonId": "a1-telc-family-and-friends-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Sohn / die Tochter",
+        "back": "son / daughter"
+      }
+    },
+    {
+      "id": "a1-telc-family-and-friends-vocab__ex3",
+      "lessonId": "a1-telc-family-and-friends-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie heißt die Mutter von deiner Mutter?",
+        "options": [
+          "die Tante",
+          "die Schwester",
+          "die Oma",
+          "die Tochter"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-family-and-friends-vocab__ex4",
+      "lessonId": "a1-telc-family-and-friends-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Mein Bruder und meine Schwester sind meine ___.",
+        "options": [
+          "Großeltern",
+          "Eltern",
+          "Kinder",
+          "Geschwister"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-family-and-friends-vocab__ex5",
+      "lessonId": "a1-telc-family-and-friends-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Sohn von meinem Onkel ist mein ___.",
+        "correctAnswer": "Cousin"
+      }
+    },
+    {
+      "id": "a1-telc-family-and-friends-vocab__ex6",
+      "lessonId": "a1-telc-family-and-friends-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Meine Eltern haben zwei ___: einen Sohn und eine Tochter.",
+        "correctAnswer": "Kinder"
+      }
+    },
+    {
+      "id": "a1-telc-family-and-friends-vocab__ex7",
+      "lessonId": "a1-telc-family-and-friends-vocab",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
+        },
+        "text": "Ich heiße Mara. Meine {{1}} heißen Jan und Eva. Ich habe einen Bruder und eine Schwester, das sind meine {{2}}. Die Mutter von meiner Mutter ist meine {{3}}. Mein Bruder ist {{4}} und hat eine Frau. Paul ist mein bester {{5}}; wir kennen uns seit der Schule.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Eltern",
+              "Geschwister",
+              "Kinder"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Großeltern",
+              "Eltern",
+              "Geschwister"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Tante",
+              "Oma",
+              "Tochter"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "geboren",
+              "ledig",
+              "verheiratet"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Opa",
+              "Sohn",
+              "Freund"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-daily-routine-vocab__ex0",
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "morgens / abends",
+        "back": "in the morning / in the evening (every day)"
+      }
+    },
+    {
+      "id": "a1-telc-daily-routine-vocab__ex1",
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Feierabend",
+        "back": "end of the working day, free time after work"
+      }
+    },
+    {
+      "id": "a1-telc-daily-routine-vocab__ex2",
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "Viertel nach sieben",
+        "back": "quarter past seven (7:15)"
+      }
+    },
+    {
+      "id": "a1-telc-daily-routine-vocab__ex3",
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es ist 7:30 Uhr. Wie sagt man das im Alltag?",
+        "options": [
+          "halb sieben",
+          "halb acht",
+          "Viertel vor acht",
+          "Viertel nach sieben"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-daily-routine-vocab__ex4",
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wann frühstückt man normalerweise?",
+        "options": [
+          "morgens",
+          "abends",
+          "nachts",
+          "mittags"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-daily-routine-vocab__ex5",
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Um 12 Uhr essen viele Menschen zu ___. (der Mittag)",
+        "correctAnswer": "Mittag"
+      }
+    },
+    {
+      "id": "a1-telc-daily-routine-vocab__ex6",
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Es ist 8:45 Uhr. Es ist Viertel ___ neun.",
+        "correctAnswer": "vor"
+      }
+    },
+    {
+      "id": "a1-telc-daily-routine-vocab__ex7",
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Choose the right word for each gap.",
+          "de": "Lesen Sie den Text. Welches Wort passt in die Lücke?"
+        },
+        "text": "{{1}} stehe ich um sechs Uhr auf. Um sieben Uhr {{2}} ich. Um acht Uhr gehe ich zur {{3}}. Um zwölf Uhr ist {{4}}. Nach der Arbeit habe ich {{5}} und gehe nach Hause.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Abends",
+              "Morgens",
+              "Nachts"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "frühstücken",
+              "frühstückst",
+              "frühstücke"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Mittag",
+              "Abend",
+              "Arbeit"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Mittagspause",
+              "Feierabend",
+              "Nacht"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Morgen",
+              "Frühstück",
+              "Feierabend"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-food-drinks-meals-vocab__ex0",
+      "lessonId": "a1-telc-food-drinks-meals-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "das Frühstück",
+        "back": "breakfast"
+      }
+    },
+    {
+      "id": "a1-telc-food-drinks-meals-vocab__ex1",
+      "lessonId": "a1-telc-food-drinks-meals-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "Hunger / Durst haben",
+        "back": "to be hungry / thirsty"
+      }
+    },
+    {
+      "id": "a1-telc-food-drinks-meals-vocab__ex2",
+      "lessonId": "a1-telc-food-drinks-meals-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was kann man trinken?",
+        "options": [
+          "das Brot",
+          "der Saft",
+          "der Käse",
+          "das Ei"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-food-drinks-meals-vocab__ex3",
+      "lessonId": "a1-telc-food-drinks-meals-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort ist Obst?",
+        "options": [
+          "die Kartoffel",
+          "die Butter",
+          "der Reis",
+          "der Apfel"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-food-drinks-meals-vocab__ex4",
+      "lessonId": "a1-telc-food-drinks-meals-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Vor dem Essen sagt man: Guten ___!",
+        "correctAnswer": "Appetit"
+      }
+    },
+    {
+      "id": "a1-telc-food-drinks-meals-vocab__ex5",
+      "lessonId": "a1-telc-food-drinks-meals-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die erste Mahlzeit am Tag ist das ___.",
+        "correctAnswer": "Frühstück",
+        "acceptableVariants": [
+          "Fruehstueck"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-food-drinks-meals-vocab__ex6",
+      "lessonId": "a1-telc-food-drinks-meals-vocab",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Fill each gap with a word from the box. Two words are extra.",
+          "de": "Lesen Sie den Text. Welches Wort aus dem Kasten passt? Zwei Wörter bleiben übrig."
+        },
+        "text": "Zum Frühstück esse ich {{1}} mit Butter und trinke eine Tasse {{2}}. Mittags koche ich {{3}} mit Gemüse. Zum Nachtisch gibt es {{4}}, zum Beispiel einen Apfel.",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          }
+        ],
+        "bank": [
+          "Reis",
+          "Salat",
+          "Brot",
+          "Eis",
+          "Tee",
+          "Obst"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-shopping-prices-furniture-vocab__ex0",
+      "lessonId": "a1-telc-shopping-prices-furniture-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "das Angebot",
+        "back": "special offer, item on sale"
+      }
+    },
+    {
+      "id": "a1-telc-shopping-prices-furniture-vocab__ex1",
+      "lessonId": "a1-telc-shopping-prices-furniture-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "bar / mit Karte bezahlen",
+        "back": "to pay cash / by card"
+      }
+    },
+    {
+      "id": "a1-telc-shopping-prices-furniture-vocab__ex2",
+      "lessonId": "a1-telc-shopping-prices-furniture-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Schrank",
+        "back": "wardrobe, cupboard"
+      }
+    },
+    {
+      "id": "a1-telc-shopping-prices-furniture-vocab__ex3",
+      "lessonId": "a1-telc-shopping-prices-furniture-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo bezahlt man im Supermarkt?",
+        "options": [
+          "an der Tür",
+          "im Regal",
+          "an der Kasse",
+          "in der Tüte"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-shopping-prices-furniture-vocab__ex4",
+      "lessonId": "a1-telc-shopping-prices-furniture-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Kilo Äpfel kostet zwei Euro. Zwei Kilo kosten ___ Euro.",
+        "options": [
+          "zwei",
+          "vier",
+          "sechs",
+          "zwanzig"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-shopping-prices-furniture-vocab__ex5",
+      "lessonId": "a1-telc-shopping-prices-furniture-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das kostet zu viel Geld. Das ist zu ___.",
+        "correctAnswer": "teuer"
+      }
+    },
+    {
+      "id": "a1-telc-shopping-prices-furniture-vocab__ex6",
+      "lessonId": "a1-telc-shopping-prices-furniture-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Zum Schlafen brauche ich ein ___.",
+        "correctAnswer": "Bett"
+      }
+    },
+    {
+      "id": "a1-telc-shopping-prices-furniture-vocab__ex7",
+      "lessonId": "a1-telc-shopping-prices-furniture-vocab",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the dialogue. Type the missing word.",
+          "de": "Lesen Sie das Gespräch. Schreiben Sie das fehlende Wort."
+        },
+        "text": "Verkäufer: Guten Tag. Kann ich Ihnen {{1}}?\nKundin: Ja, ich suche einen Stuhl. Was {{2}} der Stuhl?\nVerkäufer: Er kostet vierzig Euro.\nKundin: Das ist nicht {{3}}. Ich nehme ihn. Ich zahle mit der {{4}}.",
+        "gaps": [
+          {
+            "mode": "typed",
+            "answer": "helfen"
+          },
+          {
+            "mode": "typed",
+            "answer": "kostet"
+          },
+          {
+            "mode": "typed",
+            "answer": "teuer",
+            "variants": [
+              "viel"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "Karte",
+            "variants": [
+              "Kreditkarte",
+              "EC-Karte"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-free-time-hobbies-vocab__ex0",
+      "lessonId": "a1-telc-free-time-hobbies-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "das Hobby",
+        "back": "hobby, favourite free-time activity"
+      }
+    },
+    {
+      "id": "a1-telc-free-time-hobbies-vocab__ex1",
+      "lessonId": "a1-telc-free-time-hobbies-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "oft / manchmal / nie",
+        "back": "often / sometimes / never"
+      }
+    },
+    {
+      "id": "a1-telc-free-time-hobbies-vocab__ex2",
+      "lessonId": "a1-telc-free-time-hobbies-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was macht man im Kino?",
+        "options": [
+          "einen Film sehen",
+          "Fußball spielen",
+          "schwimmen",
+          "wandern"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-free-time-hobbies-vocab__ex3",
+      "lessonId": "a1-telc-free-time-hobbies-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Verb passt? 'Ich ___ gern Rad.'",
+        "options": [
+          "spiele",
+          "fahre",
+          "gehe",
+          "mache"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-free-time-hobbies-vocab__ex4",
+      "lessonId": "a1-telc-free-time-hobbies-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "In meiner Freizeit ___ ich gern Musik. (hören)",
+        "correctAnswer": "höre",
+        "acceptableVariants": [
+          "hoere"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-free-time-hobbies-vocab__ex5",
+      "lessonId": "a1-telc-free-time-hobbies-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Am Wochenende ___ wir im Park spazieren. (to go)",
+        "correctAnswer": "gehen"
+      }
+    },
+    {
+      "id": "a1-telc-free-time-hobbies-vocab__ex6",
+      "lessonId": "a1-telc-free-time-hobbies-vocab",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Fill each gap with a word from the box. One word is extra.",
+          "de": "Lesen Sie den Text. Welches Wort aus dem Kasten passt? Ein Wort bleibt übrig."
+        },
+        "text": "Ich spiele am Wochenende {{1}}. Meine Schwester {{2}} gern Bücher. Im Sommer gehen wir im See {{3}}. Am Abend gehen wir oft ins {{4}}.",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          }
+        ],
+        "bank": [
+          "Kino",
+          "kochen",
+          "Fußball",
+          "schwimmen",
+          "liest"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-town-places-transport-vocab__ex0",
+      "lessonId": "a1-telc-town-places-transport-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Haltestelle",
+        "back": "stop (bus or tram)"
+      }
+    },
+    {
+      "id": "a1-telc-town-places-transport-vocab__ex1",
+      "lessonId": "a1-telc-town-places-transport-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "geradeaus / links / rechts",
+        "back": "straight ahead / left / right"
+      }
+    },
+    {
+      "id": "a1-telc-town-places-transport-vocab__ex2",
+      "lessonId": "a1-telc-town-places-transport-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "zu Fuß",
+        "back": "on foot"
+      }
+    },
+    {
+      "id": "a1-telc-town-places-transport-vocab__ex3",
+      "lessonId": "a1-telc-town-places-transport-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo kauft man Briefmarken?",
+        "options": [
+          "im Park",
+          "in der Apotheke",
+          "auf der Post",
+          "an der Ampel"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-town-places-transport-vocab__ex4",
+      "lessonId": "a1-telc-town-places-transport-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie fragen nach dem Weg zur Post. Was sagen Sie?",
+        "options": [
+          "Wie alt ist die Post?",
+          "Wann kommt die Post?",
+          "Wer ist die Post?",
+          "Wie komme ich zur Post?"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-town-places-transport-vocab__ex5",
+      "lessonId": "a1-telc-town-places-transport-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Gehen Sie hier ___ und dann links. (nicht links, nicht rechts)",
+        "correctAnswer": "geradeaus"
+      }
+    },
+    {
+      "id": "a1-telc-town-places-transport-vocab__ex6",
+      "lessonId": "a1-telc-town-places-transport-vocab",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the directions. Type the missing word.",
+          "de": "Lesen Sie die Wegbeschreibung. Schreiben Sie das fehlende Wort."
+        },
+        "text": "Entschuldigung, wie komme ich {{1}} Bahnhof? – Gehen Sie hier {{2}} und dann an der Ampel {{3}} (nicht rechts). – Danke! Ich gehe lieber zu {{4}}.",
+        "gaps": [
+          {
+            "mode": "typed",
+            "answer": "zum"
+          },
+          {
+            "mode": "typed",
+            "answer": "geradeaus"
+          },
+          {
+            "mode": "typed",
+            "answer": "links"
+          },
+          {
+            "mode": "typed",
+            "answer": "Fuß",
+            "variants": [
+              "Fuss"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-weather-seasons-vocab__ex0",
+      "lessonId": "a1-telc-weather-seasons-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Herbst",
+        "back": "autumn, fall"
+      }
+    },
+    {
+      "id": "a1-telc-weather-seasons-vocab__ex1",
+      "lessonId": "a1-telc-weather-seasons-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "Es regnet.",
+        "back": "It is raining."
+      }
+    },
+    {
+      "id": "a1-telc-weather-seasons-vocab__ex2",
+      "lessonId": "a1-telc-weather-seasons-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im ___ schneit es oft.",
+        "options": [
+          "Winter",
+          "Sommer",
+          "Frühling",
+          "Herbst"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-weather-seasons-vocab__ex3",
+      "lessonId": "a1-telc-weather-seasons-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie ist das Wetter? 'Die Sonne scheint und es sind 30 Grad.'",
+        "options": [
+          "Es schneit.",
+          "Es ist kalt.",
+          "Es ist heiß.",
+          "Es regnet."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-weather-seasons-vocab__ex4",
+      "lessonId": "a1-telc-weather-seasons-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nimm einen Regenschirm mit! Es ___ heute. (regnen)",
+        "correctAnswer": "regnet"
+      }
+    },
+    {
+      "id": "a1-telc-weather-seasons-vocab__ex5",
+      "lessonId": "a1-telc-weather-seasons-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Im Winter ist es sehr ___. (nicht heiß)",
+        "correctAnswer": "kalt"
+      }
+    },
+    {
+      "id": "a1-telc-weather-seasons-vocab__ex6",
+      "lessonId": "a1-telc-weather-seasons-vocab",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the weather report. Choose the right word for each gap.",
+          "de": "Lesen Sie den Wetterbericht. Welches Wort passt in die Lücke?"
+        },
+        "text": "Heute scheint die {{1}} und es ist {{2}}: Es sind 28 Grad. Morgen kommt der {{3}} und es {{4}} den ganzen Tag. Im {{5}} ist es oft kalt und es schneit.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "Regen",
+              "Sonne",
+              "Schnee"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "kühl",
+              "kalt",
+              "heiß"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Schnee",
+              "Sonne",
+              "Regen"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "scheint",
+              "regnet",
+              "schneit"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Winter",
+              "Sommer",
+              "Frühling"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-clothes-colours-body-vocab__ex0",
+      "lessonId": "a1-telc-clothes-colours-body-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Mütze",
+        "back": "hat, cap (worn on der Kopf)"
+      }
+    },
+    {
+      "id": "a1-telc-clothes-colours-body-vocab__ex1",
+      "lessonId": "a1-telc-clothes-colours-body-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Hand / die Hände",
+        "back": "hand / hands"
+      }
+    },
+    {
+      "id": "a1-telc-clothes-colours-body-vocab__ex2",
+      "lessonId": "a1-telc-clothes-colours-body-vocab",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Fuß / die Füße",
+        "back": "foot / feet"
+      }
+    },
+    {
+      "id": "a1-telc-clothes-colours-body-vocab__ex3",
+      "lessonId": "a1-telc-clothes-colours-body-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was trägt man an den Füßen?",
+        "options": [
+          "Mützen",
+          "Schuhe",
+          "Schals",
+          "Hemden"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-clothes-colours-body-vocab__ex4",
+      "lessonId": "a1-telc-clothes-colours-body-vocab",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Farbe von Schnee ist ___.",
+        "options": [
+          "grün",
+          "schwarz",
+          "weiß",
+          "rot"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-clothes-colours-body-vocab__ex5",
+      "lessonId": "a1-telc-clothes-colours-body-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Im Winter trage ich einen warmen ___. (Kleidung)",
+        "correctAnswer": "Mantel",
+        "acceptableVariants": [
+          "Pullover",
+          "Schal"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-clothes-colours-body-vocab__ex6",
+      "lessonId": "a1-telc-clothes-colours-body-vocab",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Hose ist zu klein. Haben Sie sie in einer anderen ___?",
+        "correctAnswer": "Größe",
+        "acceptableVariants": [
+          "Groesse"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-clothes-colours-body-vocab__ex7",
+      "lessonId": "a1-telc-clothes-colours-body-vocab",
+      "track": "telc",
+      "type": "cloze",
+      "content": {
+        "instruction": {
+          "en": "Read the text. Fill each gap with a word from the box. Two words are extra.",
+          "de": "Lesen Sie den Text. Welches Wort aus dem Kasten passt? Zwei Wörter bleiben übrig."
+        },
+        "text": "Im Winter trage ich eine {{1}} auf dem Kopf und einen {{2}} um den Hals. An den Füßen habe ich warme {{3}}. Meine Jacke ist {{4}} wie der Himmel.",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          }
+        ],
+        "bank": [
+          "Socken",
+          "Hand",
+          "blau",
+          "Mütze",
+          "Kleid",
+          "Schal"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex0",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es ist zwanzig Uhr. Was sagen Sie zu Ihrer Nachbarin?",
+        "options": [
+          "Guten Morgen!",
+          "Guten Tag!",
+          "Gute Nacht!",
+          "Guten Abend!"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex1",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Guten Tag, ich ___ Lara Weiß. (heißen)",
+        "correctAnswer": "heiße",
+        "acceptableVariants": [
+          "heisse"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex2",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie treffen Ihren Chef, Herrn Berger. Wie fragen Sie höflich nach dem Befinden?",
+        "options": [
+          "Wie geht es Ihnen?",
+          "Wie geht's dir?",
+          "Wie heißt du?",
+          "Wer bist du?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex3",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Das ist mein Freund Paul. Er kommt aus Polen und wohnt in Köln.",
+        "instruction": {
+          "en": "Introduce your friend Paul in two sentences: say where he comes from and where he lives.",
+          "de": "Stellen Sie Ihren Freund Paul in zwei Sätzen vor: Woher kommt er? Wo wohnt er?"
+        }
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex4",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "You meet your new neighbour in the afternoon. Greet her, introduce yourself, ask politely how she is and say goodbye.",
+          "de": "Sie treffen Ihre neue Nachbarin am Nachmittag. Begrüßen Sie sie, stellen Sie sich vor, fragen Sie höflich nach ihrem Befinden und verabschieden Sie sich."
+        },
+        "prompt": "Sie treffen Ihre neue Nachbarin, Frau Keller. Begrüßen Sie sie, stellen Sie sich vor und fragen Sie: Wie geht es Ihnen? Verabschieden Sie sich dann.",
+        "modelAnswer": "Guten Tag, Frau Keller! Ich heiße Ali Demir und wohne im zweiten Stock. Freut mich! Wie geht es Ihnen? Ich muss jetzt zur Arbeit. Auf Wiedersehen, Frau Keller!",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-greeting-introducing__ex5",
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Introduce your friend to your colleague: say his name, where he comes from and his job.",
+          "de": "Stellen Sie Ihrem Kollegen Ihren Freund vor: Name, Land und Beruf."
+        },
+        "prompt": "Ihr Freund Paul besucht Sie bei der Arbeit. Stellen Sie Paul Ihrem Kollegen Herrn Braun vor. Sagen Sie: Name, Land, Beruf.",
+        "modelAnswer": "Herr Braun, das ist mein Freund Paul. Er kommt aus Polen und ist Koch von Beruf. Paul, das ist mein Kollege, Herr Braun. Freut mich!",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex0",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ Schokolade. (mögen)",
+        "correctAnswer": "mag"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex1",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir spielen ___ Fußball. Das macht uns Spaß.",
+        "correctAnswer": "gern",
+        "acceptableVariants": [
+          "gerne"
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex2",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihnen macht Kochen keinen Spaß. Was sagen Sie?",
+        "options": [
+          "Ich koche gern.",
+          "Ich nicht koche gern.",
+          "Ich koche nicht gern.",
+          "Ich gern nicht koche."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex3",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Frage passt? '___ – Ja, ich mag Musik.'",
+        "options": [
+          "Wo ist die Musik?",
+          "Magst du Musik?",
+          "Wann kommt Musik?",
+          "Wer ist Musik?"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex4",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Ich mag Käse und Obst. Ich mag keinen Fisch.",
+        "instruction": {
+          "en": "Write what you like to eat and what you do not like to eat.",
+          "de": "Schreiben Sie, was Sie gern essen und was Sie nicht gern essen."
+        }
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex5",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Say three things you like to do and one thing you do not like to do. Then ask your partner a question.",
+          "de": "Sagen Sie drei Dinge, die Sie gern machen, und eine Sache, die Sie nicht gern machen. Fragen Sie dann Ihren Partner."
+        },
+        "prompt": "Sagen Sie, was Sie gern machen (drei Dinge) und was Sie nicht gern machen (eine Sache). Fragen Sie dann: Und du?",
+        "modelAnswer": "Ich spiele gern Fußball, ich höre gern Musik und ich gehe gern spazieren. Ich koche nicht gern. Und du? Was machst du gern?",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-likes-dislikes__ex6",
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "At a party a guest asks you about food and sport. Answer, say what you prefer and ask back.",
+          "de": "Auf einer Party fragt ein Gast Sie nach Essen und Sport. Antworten Sie, sagen Sie, was Sie lieber mögen, und fragen Sie zurück."
+        },
+        "prompt": "Ein Gast fragt: Was isst du gern? Magst du Sport? Antworten Sie. Sagen Sie auch: Was trinken Sie lieber, Tee oder Kaffee? Fragen Sie dann zurück.",
+        "modelAnswer": "Ich esse gern Pizza und Obst. Ich mag Sport, besonders Schwimmen. Ich trinke lieber Tee als Kaffee. Und du? Was magst du?",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex0",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Café: Welche Bestellung ist höflich?",
+        "options": [
+          "Ich will einen Tee.",
+          "Einen Tee, ich brauche!",
+          "Gib mir Tee!",
+          "Ich möchte einen Tee, bitte."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex1",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Was ___ das? – Zwei Euro. (kosten)",
+        "correctAnswer": "kostet"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex2",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Verkäuferin: Möchten Sie noch ___? Kunde: Nein, danke. Das ist alles.",
+        "correctAnswer": "etwas"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex3",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Kellner fragt: Zusammen oder getrennt? Was bedeutet das?",
+        "options": [
+          "Essen Sie hier oder zum Mitnehmen?",
+          "Sitzen Sie zusammen oder allein?",
+          "Zahlen Sie alles zusammen oder jeder für sich?",
+          "Möchten Sie Wasser oder Saft?"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex4",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Ich möchte einen Kaffee und ein Stück Kuchen, bitte.",
+        "instruction": {
+          "en": "Order a coffee and a piece of cake politely.",
+          "de": "Bestellen Sie höflich einen Kaffee und ein Stück Kuchen."
+        }
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex5",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "You are in a café. Order a drink and something to eat, ask for the price and pay.",
+          "de": "Sie sind in einem Café. Bestellen Sie ein Getränk und etwas zu essen, fragen Sie nach dem Preis und bezahlen Sie."
+        },
+        "prompt": "Sie sind im Café. Bestellen Sie einen Tee und ein Stück Kuchen. Fragen Sie: Was kostet das? Bezahlen Sie und verabschieden Sie sich.",
+        "modelAnswer": "Guten Tag! Ich möchte einen Tee und ein Stück Apfelkuchen, bitte. Was kostet das? – Vier Euro fünfzig. Hier, bitte. Stimmt so. Danke! Auf Wiedersehen!",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-ordering-buying__ex6",
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "You are at the bakery. Ask if they have rolls, buy six and a loaf of bread, and ask how much it is.",
+          "de": "Sie sind in der Bäckerei. Fragen Sie nach Brötchen, kaufen Sie sechs Brötchen und ein Brot und fragen Sie nach dem Preis."
+        },
+        "prompt": "Sie sind in der Bäckerei. Fragen Sie: Haben Sie Brötchen? Kaufen Sie sechs Brötchen und ein Brot. Fragen Sie nach dem Preis.",
+        "modelAnswer": "Guten Morgen! Haben Sie Brötchen? Ich möchte sechs Brötchen und ein Brot, bitte. Wie viel kostet das zusammen? – Vier Euro achtzig. Hier sind fünf Euro. Danke, auf Wiedersehen!",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex0",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie verstehen die Frage nicht. Was sagen Sie?",
+        "options": [
+          "Ich habe Hunger.",
+          "Wie bitte? Können Sie das wiederholen?",
+          "Auf Wiedersehen!",
+          "Das ist teuer."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex1",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich verstehe das Wort nicht. Was ___ das? (bedeuten)",
+        "correctAnswer": "bedeutet"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex2",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Können Sie bitte langsamer ___? (to speak)",
+        "correctAnswer": "sprechen"
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex3",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie fragen Sie nach der Schreibweise?",
+        "options": [
+          "Wie schreibt man das?",
+          "Wie spät ist das?",
+          "Wo ist das?",
+          "Wer schreibt das?"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex4",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Entschuldigung, können Sie das bitte noch einmal sagen? Langsamer, bitte.",
+        "instruction": {
+          "en": "Ask the clerk politely to repeat the information more slowly.",
+          "de": "Bitten Sie die Mitarbeiterin höflich, die Information langsamer zu wiederholen."
+        }
+      }
+    },
+    {
+      "id": "a1-telc-speaking-asking-to-repeat__ex5",
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "A clerk speaks too fast. Say that you do not understand, ask her to repeat it more slowly and ask how to spell her name.",
+          "de": "Eine Mitarbeiterin spricht zu schnell. Sagen Sie, dass Sie nicht verstehen, bitten Sie um Wiederholung und fragen Sie, wie man ihren Namen schreibt."
+        },
+        "prompt": "Im Amt spricht die Mitarbeiterin sehr schnell. Sagen Sie, dass Sie nicht verstehen. Bitten Sie um Wiederholung und um langsameres Sprechen. Fragen Sie: Wie schreibt man Ihren Namen?",
+        "modelAnswer": "Entschuldigung, ich verstehe Sie nicht. Können Sie das bitte wiederholen? Und können Sie bitte langsamer sprechen? Danke. Wie schreibt man Ihren Namen, bitte?",
+        "minSeconds": 15
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex0",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist eine Absage?",
+        "options": [
+          "Ja, gern! Das passt gut.",
+          "Leider kann ich am Samstag nicht.",
+          "Um 15 Uhr im Café.",
+          "Bis morgen!"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex1",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wollen wir uns ___ Samstag treffen?",
+        "correctAnswer": "am"
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex2",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir treffen uns ___ 15 Uhr vor dem Kino.",
+        "correctAnswer": "um"
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex3",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "",
+        "modelAnswer": "Leider kann ich am Samstag nicht. Geht es auch am Sonntag um 16 Uhr?",
+        "instruction": {
+          "en": "Answer the invitation: you cannot come on Saturday, so suggest Sunday at four.",
+          "de": "Antworten Sie auf die Einladung: Sie können am Samstag nicht. Schlagen Sie Sonntag um 16 Uhr vor."
+        }
+      }
+    },
+    {
+      "id": "a1-telc-writing-arranging-to-meet__ex4",
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "track": "telc",
+      "type": "letter",
+      "content": {
+        "instruction": {
+          "en": "Write a short message to a friend (about 30 words) and cover all three points.",
+          "de": "Schreiben Sie Ihrer Freundin eine kurze Nachricht (ca. 30 Wörter). Schreiben Sie zu allen drei Punkten."
+        },
+        "tasks": [
+          {
+            "situation": "Sie möchten am Wochenende mit Ihrer Freundin Maria ins Kino gehen. Schreiben Sie Maria eine kurze Nachricht.",
+            "leitpunkte": [
+              "Laden Sie Maria ins Kino ein.",
+              "Schlagen Sie einen Tag und eine Uhrzeit vor.",
+              "Wo treffen Sie sich?"
+            ],
+            "register": "informal",
+            "wordTarget": {
+              "min": 24,
+              "max": 40
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex0",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was machen Sie vor dem Hören?",
+        "options": [
+          "Ich schreibe eine E-Mail.",
+          "Ich schließe die Augen.",
+          "Ich lese die Frage und die drei Antworten.",
+          "Ich warte und lese nichts."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex1",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Sprecher nennt zuerst eine falsche Uhrzeit und verbessert sich dann. Welche Information gilt?",
+        "options": [
+          "Die erste Information",
+          "Beide",
+          "Keine von beiden",
+          "Die verbesserte, zweite Information"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex2",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear two short conversations. Choose a, b or c for each. In the exam you hear each text twice.",
+          "de": "Sie hören zwei kurze Gespräche. Kreuzen Sie bei jeder Aufgabe a, b oder c an."
+        },
+        "transcript": "[Ansage f] Text 1.\n[Verkäuferin f] Guten Morgen! Was möchten Sie?\n[Kunde m] Ich möchte sechs Brötchen und ein Brot, bitte.\n[Verkäuferin f] Das macht vier Euro achtzig.\n[Kunde m] Hier sind fünf Euro. Stimmt so.\n[Ansage f] Text 2.\n[Lena f] Jonas, wann beginnt der Film?\n[Jonas m] Um acht Uhr. Aber wir treffen uns schon um halb acht vor dem Kino.\n[Lena f] Gut. Dann bis später!",
+        "questions": [
+          {
+            "question": "Was kostet alles zusammen?",
+            "options": [
+              "Vier Euro fünfzig",
+              "Vier Euro achtzig",
+              "Fünf Euro"
+            ],
+            "correctIndex": 1,
+            "evidence": "Das macht vier Euro achtzig."
+          },
+          {
+            "question": "Wann treffen sich Lena und Jonas?",
+            "options": [
+              "Um acht Uhr",
+              "Um halb acht",
+              "Um halb neun"
+            ],
+            "correctIndex": 1,
+            "evidence": "Aber wir treffen uns schon um halb acht vor dem Kino."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex3",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear two short conversations. Choose a, b or c for each. In the exam you hear each text twice.",
+          "de": "Sie hören zwei kurze Gespräche. Kreuzen Sie bei jeder Aufgabe a, b oder c an."
+        },
+        "transcript": "[Ansage f] Text 3.\n[Tourist m] Entschuldigung, wo ist die Post?\n[Frau Roth f] Gehen Sie hier geradeaus. Dann links. Die Post ist neben der Bank.\n[Tourist m] Vielen Dank!\n[Ansage f] Text 4.\n[Sekretärin f] Praxis Doktor Weber, guten Tag.\n[Herr Klein m] Guten Tag, ich brauche einen Termin. Ich habe seit gestern Kopfschmerzen.\n[Sekretärin f] Geht es am Mittwoch um zehn Uhr?\n[Herr Klein m] Ja, das passt. Vielen Dank.",
+        "questions": [
+          {
+            "question": "Wo ist die Post?",
+            "options": [
+              "Neben der Bank",
+              "Neben der Apotheke",
+              "Neben dem Bahnhof"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Post ist neben der Bank."
+          },
+          {
+            "question": "Wann hat Herr Klein den Termin?",
+            "options": [
+              "Am Mittwoch um zehn Uhr",
+              "Am Dienstag um zehn Uhr",
+              "Am Mittwoch um elf Uhr"
+            ],
+            "correctIndex": 0,
+            "evidence": "Geht es am Mittwoch um zehn Uhr?"
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-listening-teil1-short-conversations__ex4",
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear two short conversations. Choose a, b or c for each. In the exam you hear each text twice.",
+          "de": "Sie hören zwei kurze Gespräche. Kreuzen Sie bei jeder Aufgabe a, b oder c an."
+        },
+        "transcript": "[Ansage f] Text 5.\n[Paul m] Anna, wie ist deine Handynummer?\n[Anna f] Meine Nummer ist null eins fünf eins, zwei drei vier, fünf sechs.\n[Paul m] Null eins fünf eins, zwei drei vier, fünf sechs. Danke!\n[Ansage f] Text 6.\n[Herr Klein m] Wie ist das Wetter morgen?\n[Frau Roth f] Morgen regnet es den ganzen Tag. Es sind nur acht Grad.\n[Herr Klein m] Dann nehme ich einen Schirm mit.",
+        "questions": [
+          {
+            "question": "Welche Handynummer hat Anna?",
+            "options": [
+              "Null eins fünf eins, zwei drei vier, fünf sechs",
+              "Null eins fünf zwei, zwei drei vier, fünf sechs",
+              "Null eins fünf eins, zwei vier drei, fünf sechs"
+            ],
+            "correctIndex": 0,
+            "evidence": "Meine Nummer ist null eins fünf eins, zwei drei vier, fünf sechs."
+          },
+          {
+            "question": "Wie ist das Wetter morgen?",
+            "options": [
+              "Die Sonne scheint.",
+              "Es regnet.",
+              "Es schneit."
+            ],
+            "correctIndex": 1,
+            "evidence": "Morgen regnet es den ganzen Tag."
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-signs-notices__ex0",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was machen Sie zuerst bei Lesen Teil 3?",
+        "options": [
+          "Ich lese zuerst die fünf Aussagen.",
+          "Ich schreibe zuerst eine E-Mail.",
+          "Ich lese nur den letzten Satz.",
+          "Ich rate alle Antworten."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-signs-notices__ex1",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Text steht: Ab Montag sind wir wieder von 6 bis 18 Uhr da. Welche Aussage ist richtig?",
+        "options": [
+          "Am Montag ist das Geschäft geschlossen.",
+          "Am Montag schließt das Geschäft um 6 Uhr.",
+          "Am Montag öffnet das Geschäft um 6 Uhr.",
+          "Am Sonntag öffnet das Geschäft um 18 Uhr."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-signs-notices__ex2",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Im Text steht: Der Kurs fällt aus. Was bedeutet das?",
+        "options": [
+          "Der Kurs findet draußen statt.",
+          "Der Kurs findet nicht statt.",
+          "Der Kurs beginnt früher.",
+          "Der Kurs ist sehr voll."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-signs-notices__ex3",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the two notices. Are the statements right or wrong?",
+          "de": "Lesen Sie die zwei Aushänge. Sind die Aussagen richtig oder falsch?"
+        },
+        "passage": "Text A – Schild an der Bäckerei\nAchtung! Vom 2. bis 9. August bleibt unsere Bäckerei geschlossen. Wir machen Urlaub. Ab Montag, den 10. August, sind wir wieder für Sie da: von 6 bis 18 Uhr. Brot und Brötchen bekommen Sie in dieser Zeit im Supermarkt gegenüber.\n\nText B – Aushang im Treppenhaus\nLiebe Nachbarn, am Samstag um 20 Uhr gibt es bei Familie Weber im Hof ein Fest. Bitte parken Sie am Samstag nicht im Hof. Die Musik ist nur bis 22 Uhr. Alle sind herzlich eingeladen! Bringen Sie bitte etwas zu essen mit.",
+        "questions": [
+          {
+            "question": "Die Bäckerei ist im August für ein paar Tage geschlossen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Brot gibt es in dieser Zeit nirgendwo.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Das Fest bei Familie Weber ist am Samstagabend.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil3-signs-notices__ex4",
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the two notices. Are the statements right or wrong?",
+          "de": "Lesen Sie die zwei Aushänge. Sind die Aussagen richtig oder falsch?"
+        },
+        "passage": "Text C – Aushang im Supermarkt\nAchtung! Am Samstag, den 14. Juni, ist unser Supermarkt nur bis 14 Uhr geöffnet. Am Montag sind wir wieder von 8 bis 20 Uhr für Sie da. Obst und Gemüse sind diese Woche im Angebot.\n\nText D – Zettel an der Tür der Sprachschule\nAchtung! Der Deutschkurs A1 fällt am Dienstag aus, denn die Lehrerin ist krank. Der Kurs beginnt wieder am Donnerstag um 18 Uhr. Die Hausaufgaben finden Sie auf unserer Internetseite.",
+        "questions": [
+          {
+            "question": "Der Supermarkt ist am Samstag den ganzen Tag geöffnet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Obst und Gemüse sind diese Woche billiger.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Der Deutschkurs findet am Dienstag statt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information__ex0",
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was machen Sie zuerst bei Lesen Teil 2?",
+        "options": [
+          "Ich schreibe einen Brief.",
+          "Ich lese nur Text b.",
+          "Ich lese die Aufgabe und markiere das Schlüsselwort.",
+          "Ich rate a oder b."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information__ex1",
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie lesen: Fahrräder für Touristen, pro Tag 10 Euro. Wer findet hier Informationen?",
+        "options": [
+          "Jemand, der ein Fahrrad kaufen möchte.",
+          "Jemand, der ein Fahrrad für einen Tag mieten möchte.",
+          "Jemand, der sein Fahrrad reparieren lassen möchte.",
+          "Jemand, der Fahrradschuhe sucht."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information__ex2",
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the texts. In which text do you find the information, a or b?",
+          "de": "Lesen Sie die Texte. Wo finden Sie die Informationen, im Text a oder im Text b?"
+        },
+        "passage": "Aufgabe 1\nText a: Fahrradladen Meier – Neue und gebrauchte Fahrräder. Montag bis Samstag von 9 bis 18 Uhr. Reparatur in einem Tag!\nText b: Fahrradverleih am See – Fahrräder für Touristen. Pro Tag 10 Euro. Täglich von 10 bis 20 Uhr.\n\nAufgabe 2\nText a: Hotel Sonne – Zimmer ab 60 Euro. Frühstück von 7 bis 10 Uhr. Reservierung unter 0711 23 45 67.\nText b: Pizzeria Roma – Täglich frische Pizza. Auch zum Mitnehmen. Geöffnet von 11 bis 23 Uhr.\n\nAufgabe 3\nText a: Schwimmbad Nord – Eintritt für Kinder bis 6 Jahre frei. Sauna ab 16 Jahren.\nText b: Stadtbibliothek – Bücher, Zeitungen und Internet. Mit Ausweis ist die Ausleihe kostenlos.",
+        "questions": [
+          {
+            "question": "Aufgabe 1: Sie möchten ein gebrauchtes Fahrrad kaufen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Aufgabe 2: Sie möchten eine Pizza zum Mitnehmen bestellen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Aufgabe 3: Sie möchten ein Buch leihen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "a1-telc-reading-teil2-finding-information__ex3",
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "track": "telc",
+      "type": "passage_questions",
+      "content": {
+        "instruction": {
+          "en": "Read the texts. In which text do you find the information, a or b?",
+          "de": "Lesen Sie die Texte. Wo finden Sie die Informationen, im Text a oder im Text b?"
+        },
+        "passage": "Aufgabe 4\nText a: Deutschkurs A1 – Abendkurs, Montag und Mittwoch von 18 bis 19.30 Uhr. Anmeldung im Büro.\nText b: Tanzschule Rhythmus – Salsa für Anfänger, Freitag um 20 Uhr.\n\nAufgabe 5\nText a: Zahnarzt Dr. Braun – Sprechzeit Montag bis Freitag von 8 bis 12 Uhr. Notdienst am Wochenende: Telefon 0221 77 88 99.\nText b: Apotheke am Markt – Medikamente und Beratung. Montag bis Samstag von 8.30 bis 18.30 Uhr.\n\nAufgabe 6\nText a: Wohnung zu vermieten: 2 Zimmer, 48 qm, 520 Euro warm, ab sofort frei. Telefon 0151 23 45 67.\nText b: Zu verschenken: Sofa und Tisch, bitte abholen! Telefon 0151 98 76 54.",
+        "questions": [
+          {
+            "question": "Aufgabe 4: Sie möchten am Abend Deutsch lernen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Aufgabe 5: Sie brauchen Tabletten gegen Kopfschmerzen. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Aufgabe 6: Sie suchen eine Wohnung. Wo finden Sie Informationen?",
+            "options": [
+              "Text a",
+              "Text b"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      }
     }
   ],
   "prerequisites": [
@@ -1659,6 +5796,146 @@
     {
       "lessonId": "a1-telc-speaking-asking-requesting",
       "prerequisiteLessonId": "a1-telc-housing-neighborhood-vocab"
+    },
+    {
+      "lessonId": "a1-telc-word-order-and-yes-no-questions",
+      "prerequisiteLessonId": "a1-telc-present-tense-essentials"
+    },
+    {
+      "lessonId": "a1-telc-negation-nicht-kein",
+      "prerequisiteLessonId": "a1-telc-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-telc-separable-verbs-daily-routine",
+      "prerequisiteLessonId": "a1-telc-present-tense-essentials"
+    },
+    {
+      "lessonId": "a1-telc-possessive-articles",
+      "prerequisiteLessonId": "a1-telc-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-telc-possessive-articles",
+      "prerequisiteLessonId": "a1-telc-accusative-shopping-supplies"
+    },
+    {
+      "lessonId": "a1-telc-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a1-telc-personal-pronouns-sein-haben"
+    },
+    {
+      "lessonId": "a1-telc-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a1-telc-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-telc-sprachbausteine-grammar-practice",
+      "prerequisiteLessonId": "a1-telc-prepositions-time-appointments"
+    },
+    {
+      "lessonId": "a1-telc-prepositions-place-basics",
+      "prerequisiteLessonId": "a1-telc-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-telc-accusative-pronouns-haben-es-gibt",
+      "prerequisiteLessonId": "a1-telc-accusative-shopping-supplies"
+    },
+    {
+      "lessonId": "a1-telc-modal-verbs-wollen-moechten",
+      "prerequisiteLessonId": "a1-telc-present-tense-essentials"
+    },
+    {
+      "lessonId": "a1-telc-imperative-du-ihr",
+      "prerequisiteLessonId": "a1-telc-imperative-polite-requests"
+    },
+    {
+      "lessonId": "a1-telc-family-and-friends-vocab",
+      "prerequisiteLessonId": "a1-telc-personal-pronouns-sein-haben"
+    },
+    {
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "prerequisiteLessonId": "a1-telc-numbers-prices-clock-dates"
+    },
+    {
+      "lessonId": "a1-telc-daily-routine-vocab",
+      "prerequisiteLessonId": "a1-telc-separable-verbs-daily-routine"
+    },
+    {
+      "lessonId": "a1-telc-food-drinks-meals-vocab",
+      "prerequisiteLessonId": "a1-telc-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-telc-shopping-prices-furniture-vocab",
+      "prerequisiteLessonId": "a1-telc-numbers-prices-clock-dates"
+    },
+    {
+      "lessonId": "a1-telc-free-time-hobbies-vocab",
+      "prerequisiteLessonId": "a1-telc-modal-verbs-wollen-moechten"
+    },
+    {
+      "lessonId": "a1-telc-town-places-transport-vocab",
+      "prerequisiteLessonId": "a1-telc-prepositions-place-basics"
+    },
+    {
+      "lessonId": "a1-telc-weather-seasons-vocab",
+      "prerequisiteLessonId": "a1-telc-numbers-prices-clock-dates"
+    },
+    {
+      "lessonId": "a1-telc-clothes-colours-body-vocab",
+      "prerequisiteLessonId": "a1-telc-articles-gender-plurals"
+    },
+    {
+      "lessonId": "a1-telc-speaking-greeting-introducing",
+      "prerequisiteLessonId": "a1-telc-personal-pronouns-sein-haben"
+    },
+    {
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "prerequisiteLessonId": "a1-telc-free-time-hobbies-vocab"
+    },
+    {
+      "lessonId": "a1-telc-speaking-likes-dislikes",
+      "prerequisiteLessonId": "a1-telc-food-drinks-meals-vocab"
+    },
+    {
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "prerequisiteLessonId": "a1-telc-modal-verbs-wollen-moechten"
+    },
+    {
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "prerequisiteLessonId": "a1-telc-food-drinks-meals-vocab"
+    },
+    {
+      "lessonId": "a1-telc-speaking-ordering-buying",
+      "prerequisiteLessonId": "a1-telc-shopping-prices-furniture-vocab"
+    },
+    {
+      "lessonId": "a1-telc-speaking-asking-to-repeat",
+      "prerequisiteLessonId": "a1-telc-imperative-polite-requests"
+    },
+    {
+      "lessonId": "a1-telc-writing-arranging-to-meet",
+      "prerequisiteLessonId": "a1-telc-prepositions-time-appointments"
+    },
+    {
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "prerequisiteLessonId": "a1-telc-numbers-prices-clock-dates"
+    },
+    {
+      "lessonId": "a1-telc-listening-teil1-short-conversations",
+      "prerequisiteLessonId": "a1-telc-prepositions-time-appointments"
+    },
+    {
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
+      "prerequisiteLessonId": "a1-telc-reading-public-notices-signs"
+    },
+    {
+      "lessonId": "a1-telc-reading-teil3-signs-notices",
+      "prerequisiteLessonId": "a1-telc-prepositions-time-appointments"
+    },
+    {
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "prerequisiteLessonId": "a1-telc-reading-public-notices-signs"
+    },
+    {
+      "lessonId": "a1-telc-reading-teil2-finding-information",
+      "prerequisiteLessonId": "a1-telc-town-places-transport-vocab"
     }
   ],
   "milestones": [
@@ -1668,17 +5945,25 @@
         "track": "telc",
         "level": "A1",
         "title": "Personal details and daily needs",
-        "description": "Give your personal details, spell your name, fill in a registration form and use present-tense verbs and housing words.",
+        "description": "Give personal details, greet and introduce people, and use pronouns, sein and haben, articles, plurals, numbers and the present tense, with vocabulary for housing, family, food and shopping. Fill in a registration form.",
         "difficultyRank": 1,
         "titleDe": "Persönliche Daten und Alltag",
-        "descriptionDe": "Sie sagen Ihre Daten, buchstabieren Ihren Namen, füllen ein Anmeldeformular aus und lernen Verben im Präsens und Wörter zum Wohnen."
+        "descriptionDe": "Persönliche Angaben machen, begrüßen und vorstellen, dazu Pronomen, sein und haben, Artikel, Plural, Zahlen und Präsens, mit Wortschatz zu Wohnung, Familie, Essen und Einkaufen. Ein Anmeldeformular ausfüllen."
       },
       "lessonIds": [
         "a1-telc-housing-neighborhood-vocab",
         "a1-telc-identity-personal-data",
         "a1-telc-present-tense-essentials",
         "a1-telc-speaking-personal-disclosure",
-        "a1-telc-writing-registration-form"
+        "a1-telc-writing-registration-form",
+        "a1-telc-personal-pronouns-sein-haben",
+        "a1-telc-word-order-and-yes-no-questions",
+        "a1-telc-articles-gender-plurals",
+        "a1-telc-numbers-prices-clock-dates",
+        "a1-telc-family-and-friends-vocab",
+        "a1-telc-food-drinks-meals-vocab",
+        "a1-telc-shopping-prices-furniture-vocab",
+        "a1-telc-speaking-greeting-introducing"
       ]
     },
     {
@@ -1687,17 +5972,32 @@
         "track": "telc",
         "level": "A1",
         "title": "Shopping, work and asking",
-        "description": "Use the accusative when shopping, ask questions at offices, make polite requests and talk about work.",
+        "description": "Use the accusative, negation, separable verbs, possessive articles, wollen and möchten, prepositions of place and the imperative, with vocabulary for work, daily routine, hobbies, town, weather and clothes. Ask questions and make requests, order and buy things, say what you like and ask people to repeat.",
         "difficultyRank": 2,
         "titleDe": "Einkaufen, Arbeit und Fragen",
-        "descriptionDe": "Sie benutzen den Akkusativ beim Einkaufen, fragen im Amt, bitten höflich und sprechen über die Arbeit."
+        "descriptionDe": "Akkusativ, Verneinung, trennbare Verben, Possessivartikel, wollen und möchten, Ortspräpositionen und Imperativ, mit Wortschatz zu Arbeit, Tagesablauf, Hobbys, Stadt, Wetter und Kleidung. Fragen stellen und Bitten äußern, bestellen und einkaufen, sagen, was man mag, und um Wiederholung bitten."
       },
       "lessonIds": [
         "a1-telc-accusative-shopping-supplies",
         "a1-telc-imperative-polite-requests",
         "a1-telc-speaking-asking-requesting",
         "a1-telc-w-questions-official-inquiries",
-        "a1-telc-work-professions-vocab"
+        "a1-telc-work-professions-vocab",
+        "a1-telc-negation-nicht-kein",
+        "a1-telc-separable-verbs-daily-routine",
+        "a1-telc-possessive-articles",
+        "a1-telc-prepositions-place-basics",
+        "a1-telc-accusative-pronouns-haben-es-gibt",
+        "a1-telc-modal-verbs-wollen-moechten",
+        "a1-telc-imperative-du-ihr",
+        "a1-telc-daily-routine-vocab",
+        "a1-telc-free-time-hobbies-vocab",
+        "a1-telc-town-places-transport-vocab",
+        "a1-telc-weather-seasons-vocab",
+        "a1-telc-clothes-colours-body-vocab",
+        "a1-telc-speaking-likes-dislikes",
+        "a1-telc-speaking-ordering-buying",
+        "a1-telc-speaking-asking-to-repeat"
       ]
     },
     {
@@ -1706,17 +6006,22 @@
         "track": "telc",
         "level": "A1",
         "title": "Appointments and house rules",
-        "description": "Say when things happen, understand rules with modal verbs, read notices and housing ads, and write a short note.",
+        "description": "Say when things happen, understand rules with modal verbs, practise gap-fill texts, read notices, ads and short messages, listen to short conversations, arrange to meet and write a short note.",
         "difficultyRank": 3,
         "titleDe": "Termine und Hausordnung",
-        "descriptionDe": "Sie sagen, wann etwas passiert, verstehen Regeln mit Modalverben, lesen Aushänge und Wohnungsanzeigen und schreiben eine kurze Nachricht."
+        "descriptionDe": "Sagen, wann etwas passiert, Regeln mit Modalverben verstehen, Lückentexte üben, Aushänge, Anzeigen und kurze Nachrichten lesen, kurze Gespräche hören, sich verabreden und eine kurze Notiz schreiben."
       },
       "lessonIds": [
         "a1-telc-modal-verbs-regulations",
         "a1-telc-prepositions-time-appointments",
         "a1-telc-reading-classifieds-housing",
         "a1-telc-reading-public-notices-signs",
-        "a1-telc-writing-short-appointment-note"
+        "a1-telc-writing-short-appointment-note",
+        "a1-telc-sprachbausteine-grammar-practice",
+        "a1-telc-writing-arranging-to-meet",
+        "a1-telc-listening-teil1-short-conversations",
+        "a1-telc-reading-teil3-signs-notices",
+        "a1-telc-reading-teil2-finding-information"
       ]
     },
     {
@@ -1735,6 +6040,68 @@
         "a1-telc-listening-station-store-announcements",
         "a1-telc-listening-voicemail-appointments"
       ]
+    }
+  ],
+  "conceptLinks": [
+    {
+      "lessonAId": "a1-goethe-pronouns-du-sie-sein-haben",
+      "lessonBId": "a1-telc-personal-pronouns-sein-haben"
+    },
+    {
+      "lessonAId": "a1-goethe-word-order-and-w-questions",
+      "lessonBId": "a1-telc-word-order-and-yes-no-questions"
+    },
+    {
+      "lessonAId": "a1-goethe-articles-gender-plurals",
+      "lessonBId": "a1-telc-articles-gender-plurals"
+    },
+    {
+      "lessonAId": "a1-es-gibt-accusative-pronouns",
+      "lessonBId": "a1-telc-accusative-pronouns-haben-es-gibt"
+    },
+    {
+      "lessonAId": "a1-goethe-negation-nicht-kein",
+      "lessonBId": "a1-telc-negation-nicht-kein"
+    },
+    {
+      "lessonAId": "a1-negation-nicht-kein",
+      "lessonBId": "a1-telc-negation-nicht-kein"
+    },
+    {
+      "lessonAId": "a1-goethe-separable-verbs",
+      "lessonBId": "a1-telc-separable-verbs-daily-routine"
+    },
+    {
+      "lessonAId": "a1-separable-verbs",
+      "lessonBId": "a1-telc-separable-verbs-daily-routine"
+    },
+    {
+      "lessonAId": "a1-possessive-articles",
+      "lessonBId": "a1-telc-possessive-articles"
+    },
+    {
+      "lessonAId": "a1-goethe-numbers-prices-times-dates",
+      "lessonBId": "a1-telc-numbers-prices-clock-dates"
+    },
+    {
+      "lessonAId": "a1-place-prepositions",
+      "lessonBId": "a1-telc-prepositions-place-basics"
+    },
+    {
+      "lessonAId": "a1-goethe-vocab-leisure-hobbies",
+      "lessonBId": "a1-telc-free-time-hobbies-vocab"
+    },
+    {
+      "lessonAId": "a1-goethe-town-places-transport",
+      "lessonBId": "a1-telc-town-places-transport-vocab"
+    },
+    {
+      "lessonAId": "a1-telc-town-places-transport-vocab",
+      "lessonBId": "a1-town-places-transport"
+    },
+    {
+      "lessonAId": "a1-goethe-speaking-asking-for-repetition",
+      "lessonBId": "a1-telc-speaking-asking-to-repeat"
     }
   ]
 }

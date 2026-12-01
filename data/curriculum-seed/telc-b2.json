@@ -1,5 +1,5 @@
 {
-  "seedVersion": "12",
+  "seedVersion": "27",
   "formatVersion": 3,
   "track": "telc",
   "level": "B2",
@@ -391,6 +391,581 @@
         "Lass uns zunächst überlegen, welches Datum für das Betriebsfest am besten geeignet wäre.",
         "Wenn du dich um das Buffet kümmerst, könnte ich mich um die Einladungen und die Musik kümmern.",
         "Ein Grillfest im Freien birgt das Risiko schlechten Wetters. Sollten wir nicht lieber einen Raum anmieten?"
+      ]
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Passive in All Tenses, with Modal Verbs, and the Stative Passive",
+      "explanation": "The process passive (Vorgangspassiv) is formed with werden + Partizip II and puts the action in focus. The tenses follow werden (see the examples), and in the Perfekt the participle is worden, not geworden.\nWith a modal verb the passive infinitive (Partizip II + werden) stands at the end: Der Vertrag muss unterschrieben werden. In a subordinate clause the conjugated verb goes last: …, ob der Antrag schon geprüft worden ist.\nThe stative passive (Zustandspassiv) is sein + Partizip II and describes the result, not the action. Die Tür wird geschlossen means someone is closing it; Die Tür ist geschlossen means it is shut now. In the past it is war geschlossen. It works only with verbs whose action leaves a visible result, such as schließen, öffnen, reparieren or bezahlen.",
+      "examples": [
+        "Der Vertrag wird unterschrieben. Der Vertrag wurde unterschrieben. Der Vertrag ist unterschrieben worden. Der Vertrag war unterschrieben worden. Der Vertrag wird unterschrieben werden.",
+        "Wir wissen nicht, ob der Fehler noch behoben werden kann.",
+        "Die Tür wird geschlossen. – Die Tür ist geschlossen.",
+        "Die Rechnung war schon lange bezahlt."
+      ],
+      "titleDe": "Passiv in allen Zeitformen, mit Modalverben, und das Zustandspassiv",
+      "explanationDe": "Das Vorgangspassiv bilden Sie mit werden + Partizip II. Es betont die Handlung. Die Zeitformen richten sich nach werden (siehe Beispiele), und im Perfekt heißt das Partizip worden, nicht geworden.\nMit einem Modalverb steht der Passiv-Infinitiv (Partizip II + werden) am Ende: Der Vertrag muss unterschrieben werden. Im Nebensatz steht das konjugierte Verb ganz am Ende: …, ob der Antrag schon geprüft worden ist.\nDas Zustandspassiv besteht aus sein + Partizip II und beschreibt das Ergebnis, nicht die Handlung. Die Tür wird geschlossen heißt: Jemand schließt sie gerade. Die Tür ist geschlossen heißt: Sie ist jetzt zu. In der Vergangenheit heißt es war geschlossen. Das geht nur bei Verben mit sichtbarem Ergebnis, zum Beispiel schließen, öffnen, reparieren oder bezahlen.",
+      "examplesDe": [
+        "Der Vertrag wird unterschrieben. Der Vertrag wurde unterschrieben. Der Vertrag ist unterschrieben worden. Der Vertrag war unterschrieben worden. Der Vertrag wird unterschrieben werden.",
+        "Wir wissen nicht, ob der Fehler noch behoben werden kann.",
+        "Die Tür wird geschlossen. – Die Tür ist geschlossen.",
+        "Die Rechnung war schon lange bezahlt."
+      ]
+    },
+    {
+      "id": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Passive Alternatives: man, sich lassen, sein + zu and -bar/-lich",
+      "explanation": "German often avoids the passive and uses a more natural form with the same meaning. The simplest is man with an active verb: Man kann den Antrag online stellen. The passive version is Der Antrag kann online gestellt werden.\nSich lassen + infinitive expresses a possibility: Der Antrag lässt sich online stellen (= kann gestellt werden). Sein + zu + infinitive expresses a possibility or a duty, depending on the context: Der Antrag ist bis Freitag einzureichen (= muss eingereicht werden). Adjectives in -bar or -lich also mean \"can be done\": Das Gerät ist reparierbar (= kann repariert werden), Das Problem ist lösbar.\nYou meet these forms often in formal texts, instructions and the telc reading and Sprachbausteine parts.",
+      "examples": [
+        "Man kann den Antrag online stellen.",
+        "Der Fehler lässt sich leicht beheben.",
+        "Die Unterlagen sind bis Freitag einzureichen.",
+        "Das Gerät ist problemlos reparierbar."
+      ],
+      "titleDe": "Passiversatzformen: man, sich lassen, sein + zu und -bar/-lich",
+      "explanationDe": "Im Deutschen vermeidet man das Passiv oft und nimmt eine natürlichere Form mit gleicher Bedeutung. Am einfachsten ist man mit einem aktiven Verb: Man kann den Antrag online stellen. Im Passiv heißt es: Der Antrag kann online gestellt werden.\nSich lassen + Infinitiv drückt eine Möglichkeit aus: Der Antrag lässt sich online stellen (= kann gestellt werden). Sein + zu + Infinitiv drückt eine Möglichkeit oder eine Pflicht aus, je nach Zusammenhang: Der Antrag ist bis Freitag einzureichen (= muss eingereicht werden). Adjektive auf -bar oder -lich bedeuten ebenfalls „kann gemacht werden“: Das Gerät ist reparierbar (= kann repariert werden), Das Problem ist lösbar.\nDiese Formen finden Sie oft in formellen Texten, in Anleitungen und in den Aufgaben zu Lesen und Sprachbausteinen in der telc-Prüfung.",
+      "examplesDe": [
+        "Man kann den Antrag online stellen.",
+        "Der Fehler lässt sich leicht beheben.",
+        "Die Unterlagen sind bis Freitag einzureichen.",
+        "Das Gerät ist problemlos reparierbar."
+      ]
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Connectors of Means and Result: indem, sodass, ohne … zu, statt … zu",
+      "explanation": "Indem answers the question \"How?\" and names the means: Sie spart Energie, indem sie das Licht ausschaltet. It opens a subordinate clause, so the verb goes to the end.\nSodass and so … dass express a result: Der Zug hatte Verspätung, sodass wir den Anschluss verpassten. Der Lärm war so laut, dass niemand schlafen konnte. With so … dass the word so stands before an adjective or adverb.\nOhne … zu means \"without doing something\", and statt … zu means \"instead of doing something\". Both take an infinitive clause when the subject stays the same: Er ging, ohne sich zu verabschieden. Statt zu antworten, schwieg er. If the subject changes, use ohne dass or statt dass with a full clause: Er ging, ohne dass jemand ihn bemerkte.",
+      "examples": [
+        "Sie löste das Problem, indem sie alle an einen Tisch holte.",
+        "Der Lärm war so laut, dass niemand schlafen konnte.",
+        "Er verließ den Raum, ohne sich zu verabschieden.",
+        "Statt zu arbeiten, sah er fern."
+      ],
+      "titleDe": "Konnektoren für Mittel und Folge: indem, sodass, ohne … zu, statt … zu",
+      "explanationDe": "Indem beantwortet die Frage „Wie?“ und nennt das Mittel: Sie spart Energie, indem sie das Licht ausschaltet. Es leitet einen Nebensatz ein, das Verb steht also am Ende.\nSodass und so … dass drücken eine Folge aus: Der Zug hatte Verspätung, sodass wir den Anschluss verpassten. Der Lärm war so laut, dass niemand schlafen konnte. Bei so … dass steht so vor einem Adjektiv oder Adverb.\nOhne … zu bedeutet „nicht etwas tun“, statt … zu bedeutet „anstelle von etwas“. Beide stehen mit einem Infinitivsatz, wenn das Subjekt gleich bleibt: Er ging, ohne sich zu verabschieden. Statt zu antworten, schwieg er. Wechselt das Subjekt, nimmt man ohne dass oder statt dass mit einem ganzen Satz: Er ging, ohne dass jemand ihn bemerkte.",
+      "examplesDe": [
+        "Sie löste das Problem, indem sie alle an einen Tisch holte.",
+        "Der Lärm war so laut, dass niemand schlafen konnte.",
+        "Er verließ den Raum, ohne sich zu verabschieden.",
+        "Statt zu arbeiten, sah er fern."
+      ]
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Zwar … aber and Einerseits … andererseits: Weighing Pros and Cons",
+      "explanation": "Zwar … aber admits one point and then gives the more important one: Das Hotel ist zwar teuer, aber es liegt direkt am Strand. Aber (or doch) stands in position 0 and does not change the word order. Zwar can also open the sentence: Zwar ist das Hotel teuer, aber es liegt direkt am Strand.\nEinerseits … andererseits sets two sides of a topic against each other: Einerseits möchte ich mehr verdienen, andererseits will ich mehr Freizeit haben. Both parts are adverbs, so the verb comes right after them.\nIn a discussion or in the telc oral exam you weigh pros and cons in a clear order. First name the topic. Then give the advantages (Dafür spricht, dass … / Ein Vorteil ist …) and the disadvantages (Dagegen spricht, dass … / Ein Nachteil ist …). Finish with your own position: Insgesamt überwiegen für mich die Vorteile. / Meiner Meinung nach …",
+      "examples": [
+        "Die Arbeit ist zwar anstrengend, aber sie macht mir Spaß.",
+        "Einerseits ist Homeoffice bequem, andererseits fehlt der Kontakt zu den Kollegen.",
+        "Dafür spricht, dass man Zeit beim Pendeln spart.",
+        "Insgesamt überwiegen für mich die Vorteile."
+      ],
+      "titleDe": "Zwar … aber und einerseits … andererseits: Pro und Contra abwägen",
+      "explanationDe": "Zwar … aber nennt zuerst einen Punkt und dann den wichtigeren: Das Hotel ist zwar teuer, aber es liegt direkt am Strand. Aber (oder doch) steht auf Position 0 und ändert die Wortstellung nicht. Zwar kann auch am Satzanfang stehen: Zwar ist das Hotel teuer, aber es liegt direkt am Strand.\nEinerseits … andererseits stellt zwei Seiten eines Themas gegenüber: Einerseits möchte ich mehr verdienen, andererseits will ich mehr Freizeit haben. Beide Teile sind Adverbien, das Verb steht also direkt danach.\nIn einer Diskussion und in der mündlichen telc-Prüfung wägen Sie Pro und Contra in einer klaren Reihenfolge ab. Nennen Sie zuerst das Thema. Dann geben Sie die Vorteile an (Dafür spricht, dass … / Ein Vorteil ist …) und die Nachteile (Dagegen spricht, dass … / Ein Nachteil ist …). Am Ende sagen Sie Ihre Meinung: Insgesamt überwiegen für mich die Vorteile. / Meiner Meinung nach …",
+      "examplesDe": [
+        "Die Arbeit ist zwar anstrengend, aber sie macht mir Spaß.",
+        "Einerseits ist Homeoffice bequem, andererseits fehlt der Kontakt zu den Kollegen.",
+        "Dafür spricht, dass man Zeit beim Pendeln spart.",
+        "Insgesamt überwiegen für mich die Vorteile."
+      ]
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Reported Speech with Konjunktiv I and Summarising What Others Said",
+      "explanation": "Konjunktiv I marks reported speech (indirekte Rede). You see it mostly in news, reports and formal summaries, and at B2 you must recognise it. The er/sie/es form ends in -e: er sei, er habe, sie komme, es gebe, er könne, sie werde. Direct: Der Chef sagt: „Ich habe keine Zeit.“ Reported: Der Chef sagt, er habe keine Zeit.\nIf the Konjunktiv I form is the same as the normal present (for example sie haben), Konjunktiv II is used instead: Die Mitarbeiter sagten, sie hätten keine Zeit.\nTo summarise or report what others said, name the source first (Laut dem Artikel …, Der Autor betont, …). Then give the main point and the key arguments with reporting verbs such as sagen, erklären, betonen, behaupten, kritisieren or fordern. Keep your own opinion separate and end with a short conclusion: Zusammenfassend lässt sich sagen, dass …",
+      "examples": [
+        "Der Minister erklärte, er sei gegen die Steuer.",
+        "Sie sagte, sie könne morgen nicht kommen.",
+        "Die Mitarbeiter sagten, sie hätten keine Zeit.",
+        "Laut dem Artikel betont die Autorin, dass das Projekt wichtig sei."
+      ],
+      "titleDe": "Indirekte Rede mit Konjunktiv I und Wiedergabe fremder Aussagen",
+      "explanationDe": "Der Konjunktiv I zeigt die indirekte Rede. Sie lesen ihn vor allem in Nachrichten, Berichten und formellen Zusammenfassungen. Auf B2 müssen Sie ihn erkennen. Die Form für er/sie/es endet auf -e: er sei, er habe, sie komme, es gebe, er könne, sie werde. Direkt: Der Chef sagt: „Ich habe keine Zeit.“ Indirekt: Der Chef sagt, er habe keine Zeit.\nWenn die Form des Konjunktivs I gleich ist wie das normale Präsens (zum Beispiel sie haben), nimmt man den Konjunktiv II: Die Mitarbeiter sagten, sie hätten keine Zeit.\nWenn Sie etwas zusammenfassen oder berichten, was andere gesagt haben, nennen Sie zuerst die Quelle (Laut dem Artikel …, Der Autor betont, …). Dann geben Sie die Hauptaussage und die wichtigsten Argumente mit Verben wie sagen, erklären, betonen, behaupten, kritisieren oder fordern wieder. Halten Sie Ihre eigene Meinung getrennt und schließen Sie kurz ab: Zusammenfassend lässt sich sagen, dass …",
+      "examplesDe": [
+        "Der Minister erklärte, er sei gegen die Steuer.",
+        "Sie sagte, sie könne morgen nicht kommen.",
+        "Die Mitarbeiter sagten, sie hätten keine Zeit.",
+        "Laut dem Artikel betont die Autorin, dass das Projekt wichtig sei."
+      ]
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Konjunktiv II in the Past and Unreal Comparisons with als ob",
+      "explanation": "Konjunktiv II in the past talks about something that did not happen. It is formed with hätte or wäre + Partizip II: Wenn ich früher angerufen hätte, wäre der Termin nicht ausgefallen. Use wäre with verbs of movement and change of state (fahren, kommen, bleiben) and with sein; use hätte with all others. With a modal verb you use hätte + infinitive + modal infinitive: Du hättest früher anfangen müssen.\nAls ob and als wenn introduce an unreal comparison, something that only seems to be so. The verb is in Konjunktiv II and goes to the end: Er tut so, als ob er alles wüsste. About the past: Er tat so, als ob er nichts gehört hätte.\nYou can also leave out ob or wenn. Then the verb moves directly after als: Er redet, als wäre er der Chef.",
+      "examples": [
+        "Wenn wir früher gefahren wären, hätten wir den Zug erreicht.",
+        "Du hättest früher anfangen müssen.",
+        "Er tut so, als ob er alles wüsste.",
+        "Er redet, als wäre er der Chef."
+      ],
+      "titleDe": "Konjunktiv II der Vergangenheit und irreale Vergleiche mit als ob",
+      "explanationDe": "Der Konjunktiv II der Vergangenheit spricht über etwas, das nicht passiert ist. Er wird mit hätte oder wäre + Partizip II gebildet: Wenn ich früher angerufen hätte, wäre der Termin nicht ausgefallen. Wäre steht bei Verben der Bewegung und der Veränderung (fahren, kommen, bleiben) und bei sein; hätte steht bei allen anderen Verben. Mit einem Modalverb heißt es hätte + Infinitiv + Modalverb im Infinitiv: Du hättest früher anfangen müssen.\nAls ob und als wenn leiten einen irrealen Vergleich ein, etwas, das nur so scheint. Das Verb steht im Konjunktiv II am Ende: Er tut so, als ob er alles wüsste. Über die Vergangenheit: Er tat so, als ob er nichts gehört hätte.\nSie können ob oder wenn auch weglassen. Dann steht das Verb direkt nach als: Er redet, als wäre er der Chef.",
+      "examplesDe": [
+        "Wenn wir früher gefahren wären, hätten wir den Zug erreicht.",
+        "Du hättest früher anfangen müssen.",
+        "Er tut so, als ob er alles wüsste.",
+        "Er redet, als wäre er der Chef."
+      ]
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Assumptions and Claims: Subjective Modal Verbs and Futur I/II",
+      "explanation": "Modal verbs have a subjective meaning when you give your opinion about how certain something is. Muss means \"I am sure\": Sie muss noch im Büro sein. Dürfte means \"probably\", and kann or könnte means \"possibly\". Soll reports what others say (Er soll sehr reich sein), and will reports what someone claims about himself (Sie will nichts davon gewusst haben).\nFor the past you use the modal verb with the infinitive of the Perfekt: Er muss den Bus verpasst haben.\nFutur I with wohl also expresses an assumption about the present: Er wird jetzt wohl zu Hause sein. Futur II expresses an assumption about the past: Er wird den Termin vergessen haben. Futur I with a clear time reference is a prediction, not an assumption.",
+      "examples": [
+        "Das Licht brennt noch. Sie muss noch im Büro sein.",
+        "Er soll sehr reich sein.",
+        "Er muss den Bus verpasst haben.",
+        "Sie wird die E-Mail wohl nicht gesehen haben."
+      ],
+      "titleDe": "Vermutungen und Behauptungen: Subjektive Modalverben und Futur I/II",
+      "explanationDe": "Modalverben haben eine subjektive Bedeutung, wenn Sie sagen, wie sicher etwas ist. Muss bedeutet „Ich bin sicher“: Sie muss noch im Büro sein. Dürfte bedeutet „wahrscheinlich“, kann oder könnte bedeutet „vielleicht“. Soll gibt wieder, was andere sagen (Er soll sehr reich sein), und will gibt wieder, was jemand über sich selbst behauptet (Sie will nichts davon gewusst haben).\nFür die Vergangenheit nehmen Sie das Modalverb mit dem Infinitiv Perfekt: Er muss den Bus verpasst haben.\nAuch das Futur I mit wohl drückt eine Vermutung über die Gegenwart aus: Er wird jetzt wohl zu Hause sein. Das Futur II drückt eine Vermutung über die Vergangenheit aus: Er wird den Termin vergessen haben. Das Futur I mit einer klaren Zeitangabe ist eine Voraussage, keine Vermutung.",
+      "examplesDe": [
+        "Das Licht brennt noch. Sie muss noch im Büro sein.",
+        "Er soll sehr reich sein.",
+        "Er muss den Bus verpasst haben.",
+        "Sie wird die E-Mail wohl nicht gesehen haben."
+      ]
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Participial Attributes and Nominalisation: Compact Written Style",
+      "explanation": "A participle can stand before a noun like an adjective and carry the same endings. Partizip I (infinitive + d) is active and happens at the same time: der lesende Student = der Student, der liest. Partizip II is usually passive or finished: das gelöste Problem = das Problem, das gelöst wurde. The participle can take complements, which then stand between the article and the participle: das vom Chef unterschriebene Dokument = das Dokument, das vom Chef unterschrieben wurde. To check the meaning, turn the attribute back into a relative clause.\nNominalisation turns verbs and adjectives into nouns, which makes texts more compact and formal. Verbs often take -ung (entscheiden – die Entscheidung, erhöhen – die Erhöhung), some use the stem (der Besuch, der Beginn), and the infinitive can become a neuter noun (das Lesen). Adjectives take -keit or -heit (schwierig – die Schwierigkeit, frei – die Freiheit). Nouns in -ung, -keit and -heit are feminine. The doer or the object then often moves into the genitive: die Entscheidung des Gremiums.",
+      "examples": [
+        "Die wartenden Fahrgäste ärgerten sich.",
+        "Das vom Chef unterschriebene Dokument liegt auf dem Tisch.",
+        "Wir haben die Entscheidung des Gremiums akzeptiert.",
+        "Die Schwierigkeit des Problems wurde unterschätzt."
+      ],
+      "titleDe": "Partizipialattribute und Nominalisierung: Der kompakte Schriftstil",
+      "explanationDe": "Ein Partizip kann wie ein Adjektiv vor einem Nomen stehen und hat dieselben Endungen. Das Partizip I (Infinitiv + d) ist aktiv und gleichzeitig: der lesende Student = der Student, der liest. Das Partizip II ist meistens passiv oder abgeschlossen: das gelöste Problem = das Problem, das gelöst wurde. Das Partizip kann Ergänzungen haben, die dann zwischen dem Artikel und dem Partizip stehen: das vom Chef unterschriebene Dokument = das Dokument, das vom Chef unterschrieben wurde. Zur Kontrolle machen Sie aus dem Attribut wieder einen Relativsatz.\nBei der Nominalisierung werden Verben und Adjektive zu Nomen. Dadurch werden Texte kürzer und formeller. Verben bekommen oft -ung (entscheiden – die Entscheidung, erhöhen – die Erhöhung), manche nehmen den Stamm (der Besuch, der Beginn), und der Infinitiv kann ein neutrales Nomen werden (das Lesen). Adjektive bekommen -keit oder -heit (schwierig – die Schwierigkeit, frei – die Freiheit). Nomen auf -ung, -keit und -heit sind feminin. Wer etwas tut oder was betroffen ist, steht dann oft im Genitiv: die Entscheidung des Gremiums.",
+      "examplesDe": [
+        "Die wartenden Fahrgäste ärgerten sich.",
+        "Das vom Chef unterschriebene Dokument liegt auf dem Tisch.",
+        "Wir haben die Entscheidung des Gremiums akzeptiert.",
+        "Die Schwierigkeit des Problems wurde unterschätzt."
+      ]
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Relative Clauses with dessen/deren and wer … der",
+      "explanation": "Dessen and deren show possession in a relative clause (\"whose\"). They refer back to the noun before the comma: dessen for masculine and neuter nouns, deren for feminine and plural nouns. The noun that follows has no article, and dessen/deren never change for case: Der Kollege, dessen Auto kaputt ist, kommt später. Die Firma, deren Mitarbeiter streiken, schließt heute. Die Nachbarn, mit deren Kindern wir spielen, sind nett.\nWer begins a general relative clause for \"anyone who\". The main clause often repeats the person with der, den or dem, according to its own case: Wer nicht pünktlich zahlt, der muss Gebühren bezahlen. Wer das Formular nicht ausfüllt, dem kann nicht geholfen werden. If the case is the same in both clauses, the pronoun can be left out.",
+      "examples": [
+        "Der Mann, dessen Tasche gestohlen wurde, rief die Polizei.",
+        "Die Firma, deren Mitarbeiter streiken, schließt heute.",
+        "Wer nicht pünktlich zahlt, muss Gebühren bezahlen.",
+        "Wer das Formular nicht ausfüllt, dem kann nicht geholfen werden."
+      ],
+      "titleDe": "Relativsätze mit dessen/deren und wer … der",
+      "explanationDe": "Dessen und deren zeigen in einem Relativsatz, wem etwas gehört („dessen Auto“). Sie beziehen sich auf das Nomen vor dem Komma: dessen bei maskulinen und neutralen Nomen, deren bei femininen Nomen und im Plural. Das Nomen danach hat keinen Artikel, und dessen/deren ändern sich nie nach dem Kasus: Der Kollege, dessen Auto kaputt ist, kommt später. Die Firma, deren Mitarbeiter streiken, schließt heute. Die Nachbarn, mit deren Kindern wir spielen, sind nett.\nWer leitet einen allgemeinen Relativsatz ein („jeder, der …“). Im Hauptsatz steht oft noch einmal der, den oder dem, je nach Kasus: Wer nicht pünktlich zahlt, der muss Gebühren bezahlen. Wer das Formular nicht ausfüllt, dem kann nicht geholfen werden. Wenn der Kasus in beiden Sätzen gleich ist, kann das Pronomen fehlen.",
+      "examplesDe": [
+        "Der Mann, dessen Tasche gestohlen wurde, rief die Polizei.",
+        "Die Firma, deren Mitarbeiter streiken, schließt heute.",
+        "Wer nicht pünktlich zahlt, muss Gebühren bezahlen.",
+        "Wer das Formular nicht ausfüllt, dem kann nicht geholfen werden."
+      ]
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Text Cohesion: dies, Letzteres and da-Words as Reference Words",
+      "explanation": "Reference words connect sentences and avoid repetition. Dies (or das) refers back to a whole idea in the previous sentence: Der Chef hat die Kündigung zurückgenommen. Dies hat alle überrascht. Ersteres and Letzteres point to the first or the last of two things just named and agree in gender: Frau Klein und Herr Braun wurden eingeladen. Letzterer hat abgesagt.\nDa-compounds (darüber, damit, dafür, darauf, daran) combine da- with the preposition that the verb or noun needs. They refer back to a thing or an idea: Das Unternehmen führt die Vier-Tage-Woche ein. Darüber freuen sich viele. They can also point forward to a following clause or infinitive: Darauf kommt es an: dass wir pünktlich liefern. Ich bitte darum, dass Sie pünktlich sind.\nIn the telc reading and Sprachbausteine parts, ask yourself what a reference word points to before you choose.",
+      "examples": [
+        "Der Chef hat die Kündigung zurückgenommen. Dies hat alle überrascht.",
+        "Frau Klein und Herr Braun wurden eingeladen. Letzterer hat abgesagt.",
+        "Das Unternehmen führt die Vier-Tage-Woche ein. Darüber freuen sich viele.",
+        "Darauf kommt es an: dass wir pünktlich liefern."
+      ],
+      "titleDe": "Textkohärenz: dies, Letzteres und da-Wörter als Verweiswörter",
+      "explanationDe": "Verweiswörter verbinden Sätze und vermeiden Wiederholungen. Dies (oder das) bezieht sich auf einen ganzen Gedanken im vorigen Satz: Der Chef hat die Kündigung zurückgenommen. Dies hat alle überrascht. Ersteres und Letzteres zeigen auf das Erste oder das Letzte von zwei genannten Dingen und passen im Genus: Frau Klein und Herr Braun wurden eingeladen. Letzterer hat abgesagt.\nDa-Wörter (darüber, damit, dafür, darauf, daran) bestehen aus da- und der Präposition, die das Verb oder das Nomen braucht. Sie verweisen zurück auf eine Sache oder einen Gedanken: Das Unternehmen führt die Vier-Tage-Woche ein. Darüber freuen sich viele. Sie können auch nach vorn auf einen folgenden Satz oder Infinitiv zeigen: Darauf kommt es an: dass wir pünktlich liefern. Ich bitte darum, dass Sie pünktlich sind.\nIn den Teilen Lesen und Sprachbausteine der telc-Prüfung fragen Sie sich zuerst, worauf sich ein Verweiswort bezieht.",
+      "examplesDe": [
+        "Der Chef hat die Kündigung zurückgenommen. Dies hat alle überrascht.",
+        "Frau Klein und Herr Braun wurden eingeladen. Letzterer hat abgesagt.",
+        "Das Unternehmen führt die Vier-Tage-Woche ein. Darüber freuen sich viele.",
+        "Darauf kommt es an: dass wir pünktlich liefern."
+      ]
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Modal Particles: doch, ja, mal, eben, halt, eigentlich, wohl",
+      "explanation": "Modal particles are small words that show the speaker's attitude. They have no direct translation and belong mainly to spoken German. They do not change the facts, but they change the tone.\nDoch and mal make requests and suggestions friendlier: Komm doch mal vorbei! Ja shows surprise or something known: Das ist ja interessant! Eben and halt express that something cannot be changed: Das ist eben so. (halt is more colloquial.) Eigentlich asks in a relaxed way or changes the topic: Was machst du eigentlich beruflich? Wohl expresses an assumption: Er ist wohl krank.\nIn the telc oral exam particles make your German sound natural, but use them in moderation. Avoid them in formal letters and e-mails.",
+      "examples": [
+        "Komm doch mal vorbei!",
+        "Das ist ja interessant!",
+        "Was machst du eigentlich beruflich?",
+        "Er ist wohl krank."
+      ],
+      "titleDe": "Modalpartikeln: doch, ja, mal, eben, halt, eigentlich, wohl",
+      "explanationDe": "Modalpartikeln sind kleine Wörter, die die Haltung des Sprechers zeigen. Man kann sie nicht direkt übersetzen, und sie gehören vor allem zur gesprochenen Sprache. Sie ändern nicht die Fakten, aber den Ton.\nDoch und mal machen Bitten und Vorschläge freundlicher: Komm doch mal vorbei! Ja zeigt Überraschung oder etwas Bekanntes: Das ist ja interessant! Eben und halt drücken aus, dass man etwas nicht ändern kann: Das ist eben so. (halt ist umgangssprachlicher.) Eigentlich fragt entspannt nach oder wechselt das Thema: Was machst du eigentlich beruflich? Wohl drückt eine Vermutung aus: Er ist wohl krank.\nIn der mündlichen telc-Prüfung klingt Ihr Deutsch mit Partikeln natürlich, aber verwenden Sie sie nur mäßig. In formellen Briefen und E-Mails vermeiden Sie sie.",
+      "examplesDe": [
+        "Komm doch mal vorbei!",
+        "Das ist ja interessant!",
+        "Was machst du eigentlich beruflich?",
+        "Er ist wohl krank."
+      ]
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "n-Declension Review: Kunde, Student, Journalist, Praktikant",
+      "explanation": "A group of masculine nouns takes the ending -(e)n in every case except the nominative singular. These nouns are people or animals, and most belong to four groups: nouns in -e (der Kunde, der Kollege, der Junge), in -ent (der Student, der Patient, der Präsident), in -ist (der Journalist, der Tourist) and in -ant (der Praktikant, der Lieferant). Der Mensch and der Herr also belong here.\nCompare: Der Kunde ruft an. (nominative) Ich rufe den Kunden an. (accusative) Ich helfe dem Kunden. (dative) Die Wünsche des Kunden sind wichtig. (genitive). Der Name adds -ns in the genitive: der Name – des Namens. Most other masculine nouns, such as der Tisch, do not follow this pattern.",
+      "examples": [
+        "Ich habe den Kunden angerufen.",
+        "Sie hilft dem Studenten bei der Arbeit.",
+        "Wir arbeiten mit einem Praktikanten zusammen.",
+        "Die Fragen des Journalisten waren sehr kritisch."
+      ],
+      "titleDe": "n-Deklination: Wiederholung mit Kunde, Student, Journalist und Praktikant",
+      "explanationDe": "Eine Gruppe maskuliner Nomen hat in allen Fällen außer im Nominativ Singular die Endung -(e)n. Das sind Personen oder Tiere, und die meisten gehören zu vier Gruppen: Nomen auf -e (der Kunde, der Kollege, der Junge), auf -ent (der Student, der Patient, der Präsident), auf -ist (der Journalist, der Tourist) und auf -ant (der Praktikant, der Lieferant). Auch der Mensch und der Herr gehören dazu.\nVergleichen Sie: Der Kunde ruft an. (Nominativ) Ich rufe den Kunden an. (Akkusativ) Ich helfe dem Kunden. (Dativ) Die Wünsche des Kunden sind wichtig. (Genitiv). Der Name hat im Genitiv -ns: der Name – des Namens. Die meisten anderen maskulinen Nomen, zum Beispiel der Tisch, folgen diesem Muster nicht.",
+      "examplesDe": [
+        "Ich habe den Kunden angerufen.",
+        "Sie hilft dem Studenten bei der Arbeit.",
+        "Wir arbeiten mit einem Praktikanten zusammen.",
+        "Die Fragen des Journalisten waren sehr kritisch."
+      ]
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Nouns and Adjectives with Fixed Prepositions",
+      "explanation": "Many nouns and adjectives are always used with one fixed preposition, and the preposition decides the case. You have to learn each combination together with its case. Examples with the dative: Interesse an, Angst vor, abhängig von, zufrieden mit, interessiert an. Examples with the accusative: Hoffnung auf, stolz auf, neugierig auf, verantwortlich für, typisch für.\nMany of them match the verb: sich interessieren für, but Interesse an. Do not transfer the preposition from your own language. With a thing you can use a da-word (Dafür bin ich nicht verantwortlich.), and you ask with wo-: Worauf bist du stolz? With a person you ask with the preposition and the question word: Auf wen bist du stolz?",
+      "examples": [
+        "Ich habe Interesse an dieser Stelle.",
+        "Sie ist stolz auf ihren Erfolg.",
+        "Die Kosten sind abhängig vom Preis der Rohstoffe.",
+        "Er hat Angst vor der Prüfung."
+      ],
+      "titleDe": "Nomen und Adjektive mit festen Präpositionen",
+      "explanationDe": "Viele Nomen und Adjektive stehen immer mit einer festen Präposition, und die Präposition bestimmt den Kasus. Sie müssen jede Verbindung mit ihrem Kasus lernen. Beispiele mit Dativ: Interesse an, Angst vor, abhängig von, zufrieden mit, interessiert an. Beispiele mit Akkusativ: Hoffnung auf, stolz auf, neugierig auf, verantwortlich für, typisch für.\nViele passen zum Verb: sich interessieren für, aber Interesse an. Übertragen Sie die Präposition nicht aus Ihrer Muttersprache. Bei einer Sache können Sie ein da-Wort verwenden (Dafür bin ich nicht verantwortlich.), und Sie fragen mit wo-: Worauf bist du stolz? Bei einer Person fragen Sie mit der Präposition und dem Fragewort: Auf wen bist du stolz?",
+      "examplesDe": [
+        "Ich habe Interesse an dieser Stelle.",
+        "Sie ist stolz auf ihren Erfolg.",
+        "Die Kosten sind abhängig vom Preis der Rohstoffe.",
+        "Er hat Angst vor der Prüfung."
+      ]
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "grammar",
+      "title": "Infinitive Clauses in the Past and in the Passive",
+      "explanation": "An infinitive clause with zu can express an earlier action. Use the Partizip II + haben or sein + zu: Er freut sich, den Wettbewerb gewonnen zu haben. Sie ist froh, rechtzeitig angekommen zu sein. The auxiliary is the same as in the Perfekt. This form needs the same subject in both clauses and shows that the action in the infinitive clause happened before the action in the main clause.\nThe passive infinitive is Partizip II + zu werden: Er hofft, bald befördert zu werden. For an earlier passive action use Partizip II + worden zu sein: Sie behauptet, nicht informiert worden zu sein. Note that worden stays before zu sein.",
+      "examples": [
+        "Er freut sich, den Wettbewerb gewonnen zu haben.",
+        "Sie ist froh, rechtzeitig angekommen zu sein.",
+        "Er hofft, bald befördert zu werden.",
+        "Sie behauptet, nicht informiert worden zu sein."
+      ],
+      "titleDe": "Infinitivsätze in der Vergangenheit und im Passiv",
+      "explanationDe": "Ein Infinitivsatz mit zu kann eine frühere Handlung ausdrücken. Dafür nehmen Sie Partizip II + haben oder sein + zu: Er freut sich, den Wettbewerb gewonnen zu haben. Sie ist froh, rechtzeitig angekommen zu sein. Das Hilfsverb ist dasselbe wie im Perfekt. Diese Form braucht in beiden Sätzen dasselbe Subjekt und zeigt, dass die Handlung im Infinitivsatz vor der Handlung im Hauptsatz passiert ist.\nDer Passiv-Infinitiv heißt Partizip II + zu werden: Er hofft, bald befördert zu werden. Für eine frühere Handlung im Passiv nehmen Sie Partizip II + worden zu sein: Sie behauptet, nicht informiert worden zu sein. Worden bleibt vor zu sein.",
+      "examplesDe": [
+        "Er freut sich, den Wettbewerb gewonnen zu haben.",
+        "Sie ist froh, rechtzeitig angekommen zu sein.",
+        "Er hofft, bald befördert zu werden.",
+        "Sie behauptet, nicht informiert worden zu sein."
+      ]
+    },
+    {
+      "id": "b2-telc-vocab-karriere-bildung",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Careers, Further Training and Educational Opportunities",
+      "explanation": "Careers and the changing world of work: die Berufserfahrung (work experience), die Weiterbildung (further training), die Beförderung (promotion), der Quereinsteiger (career changer), der Fachkräftemangel (shortage of skilled workers), befristet (fixed-term), kündigen (to resign or to dismiss). Useful phrases are sich beruflich weiterentwickeln and eine Stelle antreten.\nEducation and equal opportunities: die Chancengleichheit (equal opportunities), das Bildungssystem (education system), die Ganztagsschule (all-day school), das Stipendium (scholarship), der Abschluss (qualification, degree), die Studiengebühren (tuition fees), benachteiligt (disadvantaged). Both themes appear often in telc reading texts and in the oral discussion.",
+      "examples": [
+        "Der Fachkräftemangel zwingt viele Firmen, Quereinsteiger einzustellen.",
+        "Nach einer Weiterbildung wurde sie zur Abteilungsleiterin befördert.",
+        "Chancengleichheit bedeutet, dass die Herkunft den Bildungsweg nicht bestimmen darf.",
+        "Mit einem Stipendium konnte er sein Studium finanzieren."
+      ],
+      "titleDe": "Wortschatz: Karriere, Weiterbildung und Bildungschancen",
+      "explanationDe": "Karriere und Wandel der Arbeitswelt: die Berufserfahrung (Wissen aus der Arbeit), die Weiterbildung (weiter lernen im Beruf), die Beförderung (ein höherer Posten), der Quereinsteiger (jemand wechselt in einen neuen Beruf), der Fachkräftemangel (zu wenige ausgebildete Arbeitskräfte), befristet (nur für eine bestimmte Zeit), kündigen (den Vertrag beenden). Nützliche Wendungen sind sich beruflich weiterentwickeln und eine Stelle antreten.\nBildung und Chancengleichheit: die Chancengleichheit (alle haben gleiche Möglichkeiten), das Bildungssystem (alle Schulen und Hochschulen eines Landes), die Ganztagsschule (Unterricht auch am Nachmittag), das Stipendium (Geld für das Studium), der Abschluss (Zeugnis oder Titel am Ende einer Ausbildung), die Studiengebühren (Kosten für das Studium), benachteiligt (schlechtere Chancen haben). Beide Themen kommen oft in telc-Lesetexten und im mündlichen Gespräch vor.",
+      "examplesDe": [
+        "Der Fachkräftemangel zwingt viele Firmen, Quereinsteiger einzustellen.",
+        "Nach einer Weiterbildung wurde sie zur Abteilungsleiterin befördert.",
+        "Chancengleichheit bedeutet, dass die Herkunft den Bildungsweg nicht bestimmen darf.",
+        "Mit einem Stipendium konnte er sein Studium finanzieren."
+      ]
+    },
+    {
+      "id": "b2-telc-vocab-digitalisierung-ki",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Digitalisation and Artificial Intelligence",
+      "explanation": "Key terms: die künstliche Intelligenz or KI (artificial intelligence), der Algorithmus (algorithm), der Datenschutz (data protection), der Hackerangriff (hacker attack), die Überwachung (surveillance), die Plattform (platform), vernetzt (connected), automatisieren (to automate).\nTypical arguments: Digitalisation saves time and makes work more flexible, but it raises questions about privacy, jobs and dependence on technology. Use constructions such as Einerseits erleichtert … Andererseits besteht die Gefahr, dass …",
+      "examples": [
+        "Die künstliche Intelligenz kann viele Routineaufgaben automatisieren.",
+        "Der Datenschutz muss bei jeder Plattform gewährleistet sein.",
+        "Nach dem Hackerangriff waren Kundendaten im Netz.",
+        "Eine vernetzte Fabrik steuert ihre Maschinen selbstständig."
+      ],
+      "titleDe": "Wortschatz: Digitalisierung und künstliche Intelligenz",
+      "explanationDe": "Wichtige Wörter: die künstliche Intelligenz oder KI (Computer, die lernen und Entscheidungen vorbereiten), der Algorithmus (Regeln, nach denen ein Computer ein Problem löst), der Datenschutz (Schutz persönlicher Daten), der Hackerangriff (ein Angriff auf Computersysteme), die Überwachung (jemanden oder etwas ständig beobachten), die Plattform (Internetseite für Angebote), vernetzt (verbunden), automatisieren (Maschinen erledigen die Arbeit).\nTypische Argumente: Die Digitalisierung spart Zeit und macht die Arbeit flexibler, aber sie wirft Fragen zu Privatsphäre, Arbeitsplätzen und Abhängigkeit von Technik auf. Verwenden Sie Wendungen wie Einerseits erleichtert … Andererseits besteht die Gefahr, dass …",
+      "examplesDe": [
+        "Die künstliche Intelligenz kann viele Routineaufgaben automatisieren.",
+        "Der Datenschutz muss bei jeder Plattform gewährleistet sein.",
+        "Nach dem Hackerangriff waren Kundendaten im Netz.",
+        "Eine vernetzte Fabrik steuert ihre Maschinen selbstständig."
+      ]
+    },
+    {
+      "id": "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Climate Protection and Mobility",
+      "explanation": "Sustainability and climate: der Klimawandel (climate change), die Treibhausgase (greenhouse gases), der CO₂-Ausstoß (CO₂ emissions), erneuerbare Energien (renewable energy), die Nachhaltigkeit (sustainability), der Ressourcenverbrauch (use of resources).\nMobility and transport policy: der Pendler (commuter), der Berufsverkehr (rush-hour traffic), der Stau (traffic jam), der öffentliche Nahverkehr (local public transport), die Verkehrswende (shift in transport policy), die Ladesäule (charging point), das Fahrverbot (driving ban). Both themes are frequent topics for the telc discussion in Sprechen Teil 2.",
+      "examples": [
+        "Erneuerbare Energien senken den CO₂-Ausstoß.",
+        "Nachhaltigkeit bedeutet, nicht mehr Ressourcen zu verbrauchen, als nachwachsen.",
+        "Viele Pendler verbringen täglich eine Stunde im Stau.",
+        "Die Verkehrswende braucht mehr Radwege und einen besseren Nahverkehr."
+      ],
+      "titleDe": "Wortschatz: Klimaschutz und Mobilität",
+      "explanationDe": "Nachhaltigkeit und Klima: der Klimawandel (die Erde wird wärmer), die Treibhausgase (Gase, die die Erde erwärmen), der CO₂-Ausstoß (wie viel CO₂ in die Luft kommt), erneuerbare Energien (zum Beispiel Sonne und Wind), die Nachhaltigkeit (nur so viel nutzen, wie nachwächst), der Ressourcenverbrauch (wie viele Rohstoffe man nutzt).\nMobilität und Verkehrspolitik: der Pendler (fährt täglich weit zur Arbeit), der Berufsverkehr (viel Verkehr zur Arbeitszeit), der Stau (die Autos stehen), der öffentliche Nahverkehr (Busse und Bahnen in der Stadt), die Verkehrswende (weniger Autos, mehr Rad und Bahn), die Ladesäule (hier lädt man Elektroautos), das Fahrverbot (man darf nicht fahren). Beide Themen sind häufig Thema der Diskussion in Sprechen Teil 2.",
+      "examplesDe": [
+        "Erneuerbare Energien senken den CO₂-Ausstoß.",
+        "Nachhaltigkeit bedeutet, nicht mehr Ressourcen zu verbrauchen, als nachwachsen.",
+        "Viele Pendler verbringen täglich eine Stunde im Stau.",
+        "Die Verkehrswende braucht mehr Radwege und einen besseren Nahverkehr."
+      ]
+    },
+    {
+      "id": "b2-telc-vocab-demografie-ehrenamt",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Demographic Change, Volunteering and Social Cohesion",
+      "explanation": "Social change and demographics: der demografische Wandel (demographic change), die Geburtenrate (birth rate), die Lebenserwartung (life expectancy), die Überalterung (ageing of society), die Rente (pension), der Pflegenotstand (shortage of care workers).\nVolunteering and living together: das Ehrenamt (voluntary work), ehrenamtlich (as a volunteer), der Verein (club, association), die Nachbarschaftshilfe (help among neighbours), der Zusammenhalt (cohesion), sich engagieren (to get involved), die Generationen (generations). Typical topics are an ageing society, who pays for pensions, and how volunteers support communities.",
+      "examples": [
+        "Wegen der niedrigen Geburtenrate altert die Gesellschaft.",
+        "Die steigende Lebenserwartung belastet das Rentensystem.",
+        "Sie arbeitet ehrenamtlich in einem Sportverein.",
+        "Nachbarschaftshilfe stärkt den Zusammenhalt der Generationen."
+      ],
+      "titleDe": "Wortschatz: Demografischer Wandel, Ehrenamt und Zusammenhalt",
+      "explanationDe": "Gesellschaftlicher Wandel und Demografie: der demografische Wandel (die Bevölkerung verändert sich), die Geburtenrate (wie viele Kinder geboren werden), die Lebenserwartung (wie alt Menschen im Durchschnitt werden), die Überalterung (es gibt immer mehr ältere Menschen), die Rente (Geld im Alter), der Pflegenotstand (zu wenige Pflegekräfte).\nEhrenamt und Zusammenleben: das Ehrenamt (freiwillige Arbeit ohne Bezahlung), ehrenamtlich (freiwillig und unbezahlt), der Verein (Gruppe mit gemeinsamem Interesse), die Nachbarschaftshilfe (Nachbarn helfen sich), der Zusammenhalt (die Menschen halten zusammen), sich engagieren (freiwillig mitarbeiten), die Generationen (Jung und Alt). Typische Themen sind die alternde Gesellschaft, die Finanzierung der Renten und die Arbeit von Freiwilligen.",
+      "examplesDe": [
+        "Wegen der niedrigen Geburtenrate altert die Gesellschaft.",
+        "Die steigende Lebenserwartung belastet das Rentensystem.",
+        "Sie arbeitet ehrenamtlich in einem Sportverein.",
+        "Nachbarschaftshilfe stärkt den Zusammenhalt der Generationen."
+      ]
+    },
+    {
+      "id": "b2-telc-vocab-migration-politik",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Migration, Integration and Civic Participation",
+      "explanation": "Migration and integration: die Einwanderung (immigration), der Migrationshintergrund (migration background), die Integration (integration), der Integrationskurs (integration course), die Aufenthaltserlaubnis (residence permit), die Staatsbürgerschaft (citizenship), das Vorurteil (prejudice).\nPolitics and participation: die Wahl (election), wahlberechtigt (entitled to vote), die Wahlbeteiligung (voter turnout), die Bürgerinitiative (citizens' initiative), der Bürgerentscheid (local referendum), die Demonstration (demonstration), der Abgeordnete (member of parliament; n-declension). Phrases such as sich politisch engagieren and seine Meinung vertreten help in the telc discussion.",
+      "examples": [
+        "Im Integrationskurs lernen Zugewanderte die Sprache und die Rechtsordnung.",
+        "Nach acht Jahren kann man die Staatsbürgerschaft beantragen.",
+        "Die Wahlbeteiligung lag bei nur sechzig Prozent.",
+        "Eine Bürgerinitiative sammelt Unterschriften gegen den Bau der Straße."
+      ],
+      "titleDe": "Wortschatz: Migration, Integration und Bürgerbeteiligung",
+      "explanationDe": "Migration und Integration: die Einwanderung (Menschen ziehen in ein anderes Land), der Migrationshintergrund (man selbst oder die Eltern sind eingewandert), die Integration (man wird Teil der Gesellschaft), der Integrationskurs (Kurs für Sprache und Gesellschaft), die Aufenthaltserlaubnis (Erlaubnis, in einem Land zu leben), die Staatsbürgerschaft (man ist Bürger eines Staates), das Vorurteil (eine Meinung ohne Kenntnis).\nPolitik und Beteiligung: die Wahl (Bürger wählen Politiker), wahlberechtigt (man darf wählen), die Wahlbeteiligung (wie viele Menschen wählen gehen), die Bürgerinitiative (Bürger setzen sich für ein Ziel ein), der Bürgerentscheid (Bürger stimmen über ein Thema ab), die Demonstration (Menschen protestieren öffentlich), der Abgeordnete (Mitglied des Parlaments; n-Deklination). Wendungen wie sich politisch engagieren und seine Meinung vertreten helfen in der telc-Diskussion.",
+      "examplesDe": [
+        "Im Integrationskurs lernen Zugewanderte die Sprache und die Rechtsordnung.",
+        "Nach acht Jahren kann man die Staatsbürgerschaft beantragen.",
+        "Die Wahlbeteiligung lag bei nur sechzig Prozent.",
+        "Eine Bürgerinitiative sammelt Unterschriften gegen den Bau der Straße."
+      ]
+    },
+    {
+      "id": "b2-telc-vocab-gesundheit-lebensstil",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Healthy Lifestyle, Nutrition and Stress",
+      "explanation": "Key terms: die ausgewogene Ernährung (balanced diet), der Bewegungsmangel (lack of exercise), der Stress (stress), die Entspannung (relaxation), die Vorsorge (preventive care), übergewichtig (overweight), die Krankenkasse (health insurer), der Ausgleich (balance, compensation).\nTypical phrases: sich ausgewogen ernähren, auf seine Gesundheit achten, unter Stress stehen, einen Ausgleich zur Arbeit finden. At B2 you should argue about causes (Bewegungsmangel, Zeitdruck) and about who is responsible: the individual or the state.",
+      "examples": [
+        "Eine ausgewogene Ernährung beugt vielen Krankheiten vor.",
+        "Bewegungsmangel ist bei Büroangestellten ein häufiges Problem.",
+        "Sport ist für viele ein guter Ausgleich zum Stress im Beruf.",
+        "Die Krankenkasse bezahlt bestimmte Vorsorgeuntersuchungen."
+      ],
+      "titleDe": "Wortschatz: Gesunde Lebensweise, Ernährung und Stress",
+      "explanationDe": "Wichtige Wörter: die ausgewogene Ernährung (man isst vielseitig und gesund), der Bewegungsmangel (man bewegt sich zu wenig), der Stress (Druck und Anspannung), die Entspannung (sich ausruhen), die Vorsorge (Krankheiten früh erkennen und vermeiden), übergewichtig (zu viel Gewicht), die Krankenkasse (Versicherung für Arztkosten), der Ausgleich (etwas, das eine Belastung ausgleicht).\nTypische Wendungen: sich ausgewogen ernähren, auf die Gesundheit achten, unter Stress stehen, einen Ausgleich zur Arbeit finden. Auf B2 sollen Sie über Ursachen (Bewegungsmangel, Zeitdruck) und über die Verantwortung sprechen: Wer ist zuständig, der Einzelne oder der Staat?",
+      "examplesDe": [
+        "Eine ausgewogene Ernährung beugt vielen Krankheiten vor.",
+        "Bewegungsmangel ist bei Büroangestellten ein häufiges Problem.",
+        "Sport ist für viele ein guter Ausgleich zum Stress im Beruf.",
+        "Die Krankenkasse bezahlt bestimmte Vorsorgeuntersuchungen."
+      ]
+    },
+    {
+      "id": "b2-telc-vocab-wohnen-kultur",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "vocabulary",
+      "title": "Vocabulary: Housing, Urban Development and the Arts",
+      "explanation": "Housing and urban development: der Wohnungsmarkt (housing market), die Miete (rent), die Nebenkosten (additional costs), bezahlbar (affordable), die Sanierung (renovation), die Stadtplanung (urban planning), die Gentrifizierung (gentrification, when poorer residents are pushed out), das Ballungsgebiet (urban area).\nArts and culture: die Ausstellung (exhibition), die Uraufführung (premiere of a new work), das Publikum (audience), das Kulturangebot (cultural offerings), die Kulturförderung (public funding of the arts), die Kunstszene (art scene). Typical questions are whether the city should fund culture and how to keep housing affordable.",
+      "examples": [
+        "In den Ballungsgebieten ist bezahlbarer Wohnraum knapp.",
+        "Die Sanierung des Altbaus verteuert die Miete.",
+        "Die Uraufführung des Stücks begeisterte das Publikum.",
+        "Die Stadt erhöht die Kulturförderung für kleine Theater."
+      ],
+      "titleDe": "Wortschatz: Wohnen, Stadtentwicklung und Kultur",
+      "explanationDe": "Wohnen und Stadtentwicklung: der Wohnungsmarkt (Angebot und Nachfrage bei Wohnungen), die Miete (Geld für die Wohnung pro Monat), die Nebenkosten (zum Beispiel Wasser und Heizung), bezahlbar (nicht zu teuer), die Sanierung (ein altes Haus wird modernisiert), die Stadtplanung (wie eine Stadt gebaut wird), die Gentrifizierung (ärmere Bewohner müssen wegen steigender Preise gehen), das Ballungsgebiet (Gebiet mit vielen Einwohnern).\nKunst und Kultur: die Ausstellung (Kunstwerke werden gezeigt), die Uraufführung (ein neues Stück wird zum ersten Mal gespielt), das Publikum (die Zuschauer), das Kulturangebot (Theater, Konzerte und Museen), die Kulturförderung (der Staat gibt Geld für Kultur), die Kunstszene (alle, die in der Kunst arbeiten). Typische Fragen sind: Soll die Stadt Kultur bezahlen? Wie bleibt Wohnen bezahlbar?",
+      "examplesDe": [
+        "In den Ballungsgebieten ist bezahlbarer Wohnraum knapp.",
+        "Die Sanierung des Altbaus verteuert die Miete.",
+        "Die Uraufführung des Stücks begeisterte das Publikum.",
+        "Die Stadt erhöht die Kulturförderung für kleine Theater."
+      ]
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "speaking",
+      "title": "Answering Objections and Steering a Discussion (Sprechen Teil 2)",
+      "explanation": "In the telc discussion (Sprechen Teil 2) your partner will object to your position. Do not simply say that he or she is wrong. First acknowledge the objection, then counter it with a fact, an example or a second view: Das ist ein berechtigter Einwand, aber … / Das mag stimmen, trotzdem … / Dagegen lässt sich einwenden, dass … / Studien zeigen jedoch, dass …\nYou also show that you can steer the conversation. Take the floor politely: Darf ich kurz etwas dazu sagen? Interrupt with respect: Entschuldigung, wenn ich kurz unterbrechen darf, … Bring the talk back to the topic: Wir sind etwas vom Thema abgekommen. Kommen wir noch einmal auf … zurück. Then hand the floor over: Wie siehst du das?",
+      "examples": [
+        "Das ist ein berechtigter Einwand, aber Studien zeigen etwas anderes.",
+        "Das mag stimmen, trotzdem überzeugt mich das Argument nicht.",
+        "Darf ich kurz etwas dazu sagen?",
+        "Kommen wir noch einmal auf die Kosten zurück."
+      ],
+      "titleDe": "Auf Einwände reagieren und ein Gespräch steuern (Sprechen Teil 2)",
+      "explanationDe": "In der telc-Diskussion (Sprechen Teil 2) widerspricht Ihr Partner Ihrer Position. Sagen Sie nicht einfach, dass er oder sie falsch liegt. Erkennen Sie zuerst den Einwand an, und entkräften Sie ihn dann mit einer Tatsache, einem Beispiel oder einer zweiten Sicht: Das ist ein berechtigter Einwand, aber … / Das mag stimmen, trotzdem … / Dagegen lässt sich einwenden, dass … / Studien zeigen jedoch, dass …\nSie zeigen auch, dass Sie das Gespräch steuern können. Ergreifen Sie höflich das Wort: Darf ich kurz etwas dazu sagen? Unterbrechen Sie respektvoll: Entschuldigung, wenn ich kurz unterbrechen darf, … Führen Sie das Gespräch zum Thema zurück: Wir sind etwas vom Thema abgekommen. Kommen wir noch einmal auf … zurück. Geben Sie dann das Wort weiter: Wie siehst du das?",
+      "examplesDe": [
+        "Das ist ein berechtigter Einwand, aber Studien zeigen etwas anderes.",
+        "Das mag stimmen, trotzdem überzeugt mich das Argument nicht.",
+        "Darf ich kurz etwas dazu sagen?",
+        "Kommen wir noch einmal auf die Kosten zurück."
+      ]
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "speaking",
+      "title": "Making Assumptions and Speculating in a Discussion",
+      "explanation": "In discussions you often have to talk about reasons and consequences that nobody knows for sure. Show how certain you are. Weak certainty: Vielleicht liegt es am Preis. Möglicherweise … Es könnte sein, dass … Medium: Ich vermute, dass … Ich nehme an, dass … Das dürfte … sein. Strong: Es liegt sicher / bestimmt daran, dass …\nUse Konjunktiv II to speculate about unreal or future situations: Wenn die Stadt mehr Geld hätte, könnte sie mehr Radwege bauen. Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren. Es sieht so aus, als ob … introduces an assumption based on what you can see.",
+      "examples": [
+        "Ich vermute, dass die Firma bald neue Mitarbeiter sucht.",
+        "Es könnte sein, dass der Zug Verspätung hat.",
+        "Wenn die Stadt mehr Geld hätte, könnte sie mehr Radwege bauen.",
+        "Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren."
+      ],
+      "titleDe": "Vermutungen äußern und spekulieren im Gespräch",
+      "explanationDe": "In Diskussionen müssen Sie oft über Gründe und Folgen sprechen, die niemand sicher kennt. Zeigen Sie, wie sicher Sie sind. Wenig sicher: Vielleicht liegt es am Preis. Möglicherweise … Es könnte sein, dass … Mittel: Ich vermute, dass … Ich nehme an, dass … Das dürfte … sein. Sehr sicher: Es liegt sicher / bestimmt daran, dass …\nMit dem Konjunktiv II spekulieren Sie über irreale oder zukünftige Situationen: Wenn die Stadt mehr Geld hätte, könnte sie mehr Radwege bauen. Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren. Es sieht so aus, als ob … leitet eine Vermutung ein, die auf etwas Sichtbarem beruht.",
+      "examplesDe": [
+        "Ich vermute, dass die Firma bald neue Mitarbeiter sucht.",
+        "Es könnte sein, dass der Zug Verspätung hat.",
+        "Wenn die Stadt mehr Geld hätte, könnte sie mehr Radwege bauen.",
+        "Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren."
+      ]
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "writing",
+      "title": "Giving Criticism Tactfully: A Semi-Formal Feedback E-Mail",
+      "explanation": "In the telc B2 writing part you write an e-mail of 150 to 200 words and deal with four guiding points. A common task is a semi-formal e-mail with feedback, where you must criticise something without offending the reader. Open with something positive: Vielen Dank für das interessante Seminar. Describe the problem as your own observation: Mir ist aufgefallen, dass die Pausen etwas kurz waren. Soften it with leider, etwas, vielleicht or Konjunktiv II: Es wäre schön, wenn die Unterlagen früher verschickt würden. Then suggest an improvement and close in a friendly way.\nWhen you receive criticism, thank the person, stay factual and promise action: Danke für Ihr Feedback. Das tut mir leid. Ich werde mich darum kümmern.",
+      "examples": [
+        "Mir ist aufgefallen, dass die Pausen etwas kurz waren.",
+        "Leider kamen die Unterlagen erst am zweiten Tag.",
+        "Es wäre schön, wenn das Programm früher beginnen würde.",
+        "Danke für Ihr Feedback. Ich werde mich darum kümmern."
+      ],
+      "titleDe": "Taktvoll Kritik üben: Eine halbformelle Feedback-E-Mail",
+      "explanationDe": "Im Schreibteil der telc-B2-Prüfung schreiben Sie eine E-Mail mit 150 bis 200 Wörtern und behandeln vier Leitpunkte. Eine häufige Aufgabe ist eine halbformelle E-Mail mit einer Rückmeldung, in der Sie etwas kritisieren, ohne den Leser zu verletzen. Beginnen Sie mit etwas Positivem: Vielen Dank für das interessante Seminar. Beschreiben Sie das Problem als Ihre eigene Beobachtung: Mir ist aufgefallen, dass die Pausen etwas kurz waren. Machen Sie es mit leider, etwas, vielleicht oder dem Konjunktiv II weicher: Es wäre schön, wenn die Unterlagen früher verschickt würden. Machen Sie dann einen Verbesserungsvorschlag und schließen Sie freundlich.\nWenn Sie selbst Kritik bekommen, bedanken Sie sich, bleiben Sie sachlich und versprechen Sie etwas: Danke für Ihr Feedback. Das tut mir leid. Ich werde mich darum kümmern.",
+      "examplesDe": [
+        "Mir ist aufgefallen, dass die Pausen etwas kurz waren.",
+        "Leider kamen die Unterlagen erst am zweiten Tag.",
+        "Es wäre schön, wenn das Programm früher beginnen würde.",
+        "Danke für Ihr Feedback. Ich werde mich darum kümmern."
+      ]
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "conceptId": null,
+      "sourceLevel": "B2",
+      "skill": "listening",
+      "title": "telc Hörverstehen Teil 3: Five Short Texts Heard Twice (True/False)",
+      "explanation": "In Hörverstehen Teil 3 you hear five short texts, for example announcements, news items, voicemail messages and tips. You hear each text twice. For every text there is one statement, and you decide whether it is richtig or falsch.\nRead the statements in the preparation time and mark the key words. Use the first listening to understand the main message and the second listening to check the detail in the statement. Watch out for traps: numbers and times, words such as nur, alle, erst and statt, and statements that use different words from the text. If the text says something different, or does not say it, the statement is falsch.\nThe short-text format in which each text is played only once is Teil 1, so do not mix the two parts up.",
+      "examples": [
+        "Das Konzert beginnt erst um zwanzig Uhr, nicht wie angekündigt um neunzehn Uhr.",
+        "Das Büro ist nur dienstags geöffnet.",
+        "Alle Besucher zahlen Eintritt, außer Kindern unter sechs Jahren.",
+        "Die Fähre fällt wegen des Sturms aus."
+      ],
+      "titleDe": "telc Hörverstehen Teil 3: Fünf kurze Texte, zweimal gehört (richtig/falsch)",
+      "explanationDe": "In Hörverstehen Teil 3 hören Sie fünf kurze Texte, zum Beispiel Ansagen, Nachrichten, Nachrichten auf dem Anrufbeantworter und Tipps. Sie hören jeden Text zweimal. Zu jedem Text gibt es eine Aussage, und Sie entscheiden, ob sie richtig oder falsch ist.\nLesen Sie die Aussagen in der Vorbereitungszeit und markieren Sie die Schlüsselwörter. Beim ersten Hören verstehen Sie die Hauptaussage, beim zweiten Hören prüfen Sie das Detail in der Aussage. Achten Sie auf Fallen: Zahlen und Uhrzeiten, Wörter wie nur, alle, erst und statt, und Aussagen mit anderen Wörtern als im Text. Wenn im Text etwas anderes steht oder nichts davon steht, ist die Aussage falsch.\nDas Format, in dem jeder kurze Text nur einmal gespielt wird, ist Teil 1. Verwechseln Sie die beiden Teile nicht.",
+      "examplesDe": [
+        "Das Konzert beginnt erst um zwanzig Uhr, nicht wie angekündigt um neunzehn Uhr.",
+        "Das Büro ist nur dienstags geöffnet.",
+        "Alle Besucher zahlen Eintritt, außer Kindern unter sechs Jahren.",
+        "Die Fähre fällt wegen des Sturms aus."
       ]
     }
   ],
@@ -1380,6 +1955,2699 @@
         "modelAnswer": "Da das Budget begrenzt ist, schlage ich vor, dass wir kein weit entferntes Ziel wählen, sondern eine Stadtführung mit anschließendem Picknick im Park machen. Das kostet kaum etwas. Was den Termin angeht, wäre ein Freitagnachmittag sinnvoll, weil viele am Wochenende arbeiten. Wir sollten vorher eine Umfrage machen, damit möglichst alle teilnehmen können. Ich kümmere mich um die Stadtführung und frage nach einem Gruppenrabatt; könntest du die Umfrage übernehmen und das Picknick organisieren?",
         "minSeconds": 60
       }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex0",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Vertrag ___ gestern von beiden Partnern unterschrieben.",
+        "options": [
+          "wird",
+          "worden",
+          "wurde",
+          "geworden"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex1",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Waren sind gestern pünktlich geliefert ___ . (werden, Passiv im Perfekt)",
+        "correctAnswer": "worden"
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex2",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Ich weiß nicht, ob der Antrag schon geprüft worden ist.",
+          "Ich weiß nicht, ob der Antrag schon geprüft ist worden.",
+          "Ich weiß nicht, ob der Antrag schon geprüft geworden ist.",
+          "Ich weiß nicht, ob der Antrag schon worden geprüft ist."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex3",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Raum muss vor dem Meeting noch gereinigt ___ . (has to be cleaned)",
+        "correctAnswer": "werden"
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex4",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz beschreibt einen Zustand, also das Ergebnis?",
+        "options": [
+          "Die Tür wird geöffnet.",
+          "Die Tür wurde geöffnet.",
+          "Die Tür ist geöffnet worden.",
+          "Die Tür ist geöffnet."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex5",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Tisch ist für vier Personen ___ . (decken, Zustand)",
+        "correctAnswer": "gedeckt"
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex6",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie lautet das Zustandspassiv im Präteritum? Subjekt: das Geschäft, Verb: schließen.",
+        "options": [
+          "Das Geschäft wurde geschlossen.",
+          "Das Geschäft war geschlossen.",
+          "Das Geschäft ist geschlossen worden.",
+          "Das Geschäft wird geschlossen."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-passiv-zeitformen-zustandspassiv__ex7",
+      "lessonId": "b2-telc-passiv-zeitformen-zustandspassiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Rechnung war schon lange ___ . (bezahlen, Zustand)",
+        "correctAnswer": "bezahlt"
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex0",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz hat dieselbe Bedeutung wie „Der Fehler kann nicht behoben werden“?",
+        "options": [
+          "Der Fehler lässt nicht beheben.",
+          "Der Fehler wird nicht zu beheben.",
+          "Der Fehler lässt sich nicht beheben.",
+          "Der Fehler hat sich nicht beheben."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex1",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Unterlagen sind bis Freitag einzureichen. = Die Unterlagen ___ bis Freitag eingereicht werden. (obligation)",
+        "correctAnswer": "müssen",
+        "acceptableVariants": [
+          "sollen"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex2",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Man kann das Gerät leicht reparieren. Welcher Satz sagt dasselbe?",
+        "options": [
+          "Das Gerät ist leicht reparierbar.",
+          "Das Gerät ist leicht reparierend.",
+          "Das Gerät ist leicht repariert.",
+          "Das Gerät ist leicht reparieren."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex3",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Tür ___ sich nur mit einem Spezialschlüssel öffnen. (lassen, 3rd person singular)",
+        "correctAnswer": "lässt"
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex4",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz drückt eine Möglichkeit aus?",
+        "options": [
+          "Der Text muss verstanden werden.",
+          "Der Text wurde leicht verstanden.",
+          "Der Text ist verstanden worden.",
+          "Der Text ist leicht zu verstehen."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex5",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Man kann dieses Problem nicht lösen. = Dieses Problem ist nicht ___ . (-bar)",
+        "correctAnswer": "lösbar"
+      }
+    },
+    {
+      "id": "b2-telc-passiversatzformen__ex6",
+      "lessonId": "b2-telc-passiversatzformen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Man kann dieses Verhalten nicht verstehen. = Dieses Verhalten ist nicht ___ . (-lich)",
+        "correctAnswer": "verständlich"
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex0",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Konnektor nennt das Mittel (Frage: Wie?)? „Man spart Strom, ___ man das Gerät ausschaltet.“",
+        "options": [
+          "sodass",
+          "indem",
+          "obwohl",
+          "bevor"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex1",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Lärm war ___ laut, dass niemand schlafen konnte.",
+        "correctAnswer": "so"
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex2",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig? (Das Subjekt wechselt.)",
+        "options": [
+          "Er ging, ohne jemand ihn zu bemerken.",
+          "Er ging, ohne zu bemerken jemand.",
+          "Er ging, ohne dass jemand ihn zu bemerken.",
+          "Er ging, ohne dass jemand ihn bemerkte."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex3",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ lange zu überlegen, unterschrieb er den Vertrag. (instead of)",
+        "correctAnswer": "Statt",
+        "acceptableVariants": [
+          "Anstatt"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex4",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Konnektor drückt die Folge aus? „Die Straße war gesperrt, ___ wir einen Umweg fahren mussten.“",
+        "options": [
+          "sodass",
+          "indem",
+          "obwohl",
+          "bevor"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex5",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie hat das Problem gelöst, ___ sie alle Beteiligten an einen Tisch geholt hat. (by doing)",
+        "correctAnswer": "indem"
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex6",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Er sah fern, statt lernen zu.",
+          "Er sah fern, statt dass zu lernen.",
+          "Er sah fern, statt zu lernen.",
+          "Er sah fern, statt er zu lernen."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-konnektoren-indem-sodass-ohne-statt__ex7",
+      "lessonId": "b2-telc-konnektoren-indem-sodass-ohne-statt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Chef kommt nicht selbst, sondern schickt seinen Assistenten. Welcher Satz sagt das mit statt dass?",
+        "options": [
+          "Statt der Chef selbst zu kommen, schickt er seinen Assistenten.",
+          "Statt dass der Chef selbst kommt, schickt er seinen Assistenten.",
+          "Statt dass der Chef selbst zu kommen, schickt er seinen Assistenten.",
+          "Statt dass der Chef selbst kommen, schickt er seinen Assistenten."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex0",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das Hotel ist ___ teuer, aber es liegt direkt am Strand.",
+        "options": [
+          "obwohl",
+          "sondern",
+          "zwar",
+          "weil"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex1",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "___ möchte ich mehr Geld verdienen, andererseits will ich mehr Freizeit haben.",
+        "correctAnswer": "Einerseits"
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex2",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Zwar ist die Wohnung klein, aber sie ist sehr günstig.",
+          "Zwar die Wohnung ist klein, aber sie ist sehr günstig.",
+          "Zwar ist die Wohnung klein, aber ist sie sehr günstig.",
+          "Zwar ist die Wohnung klein, aber sie sehr günstig ist."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex3",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Arbeit ist zwar anstrengend, ___ sie macht mir Spaß.",
+        "correctAnswer": "aber",
+        "acceptableVariants": [
+          "doch"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex4",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz leitet einen NACHTEIL ein?",
+        "options": [
+          "Dafür spricht, dass die Stadt gut angebunden ist.",
+          "Ein Vorteil ist die Nähe zur Arbeit.",
+          "Besonders positiv finde ich das Kulturangebot.",
+          "Dagegen spricht, dass die Stadt sehr laut ist."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex5",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten am Ende Ihre Position nennen. Was passt?",
+        "options": [
+          "Außerdem gibt es noch einen Nachteil.",
+          "Insgesamt überwiegen für mich die Vorteile, deshalb bin ich dafür.",
+          "Zunächst möchte ich das Thema vorstellen.",
+          "Das war alles, danke."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex6",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Für Homeoffice ___ , dass man Zeit beim Pendeln spart. (sprechen, 3rd person singular)",
+        "correctAnswer": "spricht"
+      }
+    },
+    {
+      "id": "b2-telc-zwar-aber-einerseits-pro-contra__ex7",
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Meiner Meinung ___ überwiegen die Vorteile.",
+        "correctAnswer": "nach"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex0",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Form ist Konjunktiv I?",
+        "options": [
+          "er hat",
+          "er hatte",
+          "er hätte",
+          "er habe"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex1",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "In welchem Satz wird eine fremde Aussage wiedergegeben?",
+        "options": [
+          "Die Ministerin erklärte, sie sei gegen die Steuer.",
+          "Die Ministerin ist gegen die Steuer.",
+          "Die Ministerin war gestern gegen die Steuer.",
+          "Die Ministerin lehnt die Steuer ab."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex2",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Sprecher sagte, die Firma ___ im Aufbau. (sein, Konjunktiv I)",
+        "correctAnswer": "sei"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex3",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Mitarbeiter sagten, sie ___ keine Zeit.",
+        "options": [
+          "habe",
+          "hat",
+          "hätten",
+          "hast"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex4",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie nennen Sie am Anfang einer Zusammenfassung die Quelle?",
+        "options": [
+          "Ich finde, dass …",
+          "Laut dem Artikel in der Zeitung …",
+          "Ganz ehrlich, …",
+          "Keine Ahnung, aber …"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex5",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz gibt eine Aussage richtig wieder?",
+        "options": [
+          "Die Autorin betont, dass ich das Projekt wichtig finde.",
+          "Die Autorin betont, dass das Projekt war wichtig.",
+          "Die Autorin betont, das Projekt ist wichtig sei.",
+          "Die Autorin betont, dass das Projekt wichtig sei."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex6",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Minister ___ , er wolle die Steuer senken. (betonen, Präteritum)",
+        "correctAnswer": "betonte"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen__ex7",
+      "lessonId": "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie sagte, sie ___ morgen kommen. (können, Konjunktiv I)",
+        "correctAnswer": "könne"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex0",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wenn ich früher angerufen ___ , wäre der Termin nicht ausgefallen. (haben, Konjunktiv II)",
+        "correctAnswer": "hätte"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex1",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wenn wir den Zug nicht verpasst ___ , wären wir pünktlich angekommen.",
+        "options": [
+          "wären",
+          "hätten",
+          "haben",
+          "waren"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex2",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Schade! Du ___ früher anfangen müssen, dann wäre alles fertig.",
+        "options": [
+          "wärest",
+          "wirst",
+          "bist",
+          "hättest"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex3",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir ___ gern länger geblieben, aber der Zug fuhr schon. (sein, Konjunktiv II)",
+        "correctAnswer": "wären"
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex4",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Er tut so, als ob er alles ___ .",
+        "options": [
+          "wüsste",
+          "weiß",
+          "wusste",
+          "gewusst"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex5",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie sieht aus, als ___ sie seit Tagen nicht geschlafen hätte.",
+        "correctAnswer": "ob",
+        "acceptableVariants": [
+          "wenn"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex6",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Er tat so, als ob er hätte nichts gehört.",
+          "Er tat so, als er nichts gehört hätte ob.",
+          "Er tat so, als ob er nichts gehört hätte.",
+          "Er tat so, als ob hätte er nichts gehört."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-konjunktiv-2-vergangenheit-als-ob__ex7",
+      "lessonId": "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er redet, als ___ er der Chef. (sein, Konjunktiv II)",
+        "correctAnswer": "wäre"
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex0",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das Licht brennt noch. Ich bin ziemlich sicher: Sie ___ noch im Büro sein.",
+        "options": [
+          "soll",
+          "muss",
+          "will",
+          "darf"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex1",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Man sagt, der Politiker ist sehr reich. = Der Politiker ___ sehr reich sein.",
+        "options": [
+          "muss",
+          "will",
+          "soll",
+          "dürfte"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex2",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er behauptet, er hat nichts gewusst. = Er ___ nichts gewusst haben. (wollen, 3rd person singular)",
+        "correctAnswer": "will"
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex3",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz drückt eine Vermutung über die Vergangenheit aus?",
+        "options": [
+          "Er musste den Bus nehmen.",
+          "Er muss den Bus nehmen.",
+          "Er hat den Bus nehmen müssen.",
+          "Er muss den Bus verpasst haben."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex4",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo ist Tom? Vielleicht steht er im Stau, aber ich bin nicht sicher. = Er ___ im Stau stehen.",
+        "options": [
+          "muss",
+          "soll",
+          "kann",
+          "will"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex5",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er kommt nicht. Er ___ wohl krank sein. (werden, Futur I)",
+        "correctAnswer": "wird"
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex6",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie hat nicht geantwortet. Sie wird die E-Mail wohl nicht gesehen ___ . (Futur II)",
+        "correctAnswer": "haben"
+      }
+    },
+    {
+      "id": "b2-telc-subjektive-modalverben-futur-vermutung__ex7",
+      "lessonId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Lichter sind aus. Ich nehme an, sie schlafen schon. = Sie ___ schon schlafen.",
+        "options": [
+          "dürfen",
+          "sollen",
+          "wollen",
+          "dürften"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex0",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie löst man „die wartenden Fahrgäste“ auf?",
+        "options": [
+          "die Fahrgäste, die gewartet wurden",
+          "die Fahrgäste, die wartet",
+          "die Fahrgäste, die Warten sind",
+          "die Fahrgäste, die warten"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex1",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "das gelöste Problem = das Problem, das ___ wurde. (lösen)",
+        "correctAnswer": "gelöst"
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex2",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das vom Chef ___ Dokument liegt auf dem Tisch.",
+        "options": [
+          "unterschreibende",
+          "unterschriebene",
+          "unterschreiben",
+          "unterschriebenes"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex3",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der ___ Student sitzt in der Bibliothek. (lesen, Partizip I)",
+        "correctAnswer": "lesende"
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex4",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Nomen passt? „Die ___ des Gremiums wurde akzeptiert.“",
+        "options": [
+          "Entscheider",
+          "entscheidend",
+          "Entscheidung",
+          "Entschiedenheit"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex5",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die ___ des Problems wurde unterschätzt. (schwierig)",
+        "correctAnswer": "Schwierigkeit"
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex6",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Artikel passt zu Freiheit?",
+        "options": [
+          "die",
+          "der",
+          "das",
+          "dem"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-partizipialattribute-nominalisierung__ex7",
+      "lessonId": "b2-telc-partizipialattribute-nominalisierung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben die ___ der Preise beobachtet. (erhöhen, Nomen)",
+        "correctAnswer": "Erhöhung"
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex0",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Kollegin, ___ Projekt erfolgreich war, wurde befördert.",
+        "options": [
+          "dessen",
+          "deren",
+          "die",
+          "der"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex1",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Mann, ___ Tasche gestohlen wurde, rief die Polizei.",
+        "correctAnswer": "dessen"
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex2",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Kunden, ___ Beschwerden wir bearbeiten, warten auf eine Antwort.",
+        "options": [
+          "dessen",
+          "denen",
+          "die",
+          "deren"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex3",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Unternehmen, ___ Produkte weltweit verkauft werden, sucht neue Mitarbeiter.",
+        "correctAnswer": "dessen"
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex4",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "___ nicht pünktlich zahlt, muss Gebühren bezahlen.",
+        "options": [
+          "Wer",
+          "Wen",
+          "Wem",
+          "Der"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex5",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wer das Formular nicht ausfüllt, ___ kann nicht geholfen werden.",
+        "correctAnswer": "dem"
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex6",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wer fragt, ___ bekommt eine Antwort.",
+        "options": [
+          "den",
+          "dem",
+          "der",
+          "dessen"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-relativsaetze-dessen-deren-wer__ex7",
+      "lessonId": "b2-telc-relativsaetze-dessen-deren-wer",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Nachbarn, mit ___ Kindern wir oft spielen, ziehen nächstes Jahr um.",
+        "correctAnswer": "deren"
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex0",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Zug hatte zwei Stunden Verspätung. ___ ärgerte viele Fahrgäste.",
+        "options": [
+          "Dazu",
+          "Darauf",
+          "Dies",
+          "Dessen"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex1",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Unternehmen führt die Vier-Tage-Woche ein. ___ freuen sich die Mitarbeiter. (da-word with über)",
+        "correctAnswer": "Darüber"
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex2",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Frau Klein und Herr Braun wurden eingeladen. ___ hat abgesagt.",
+        "options": [
+          "Letzterer",
+          "Letztere",
+          "Letzteres",
+          "Ersterer"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex3",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Preise steigen. ___ müssen wir rechnen. (da-word with mit)",
+        "correctAnswer": "Damit"
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex4",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Worauf kommt es an? ___ kommt es an: dass wir pünktlich liefern.",
+        "options": [
+          "Dazu",
+          "Daran",
+          "Darin",
+          "Darauf"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex5",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich bitte ___ , dass Sie pünktlich sind. (da-word with um)",
+        "correctAnswer": "darum"
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex6",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie hat ein Buch und eine Zeitung gekauft. ___ hat sie sofort gelesen.",
+        "options": [
+          "Letzterer",
+          "Letztere",
+          "Letzteres",
+          "Letzteren"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-textverweise-dies-letzteres-da-woerter__ex7",
+      "lessonId": "b2-telc-textverweise-dies-letzteres-da-woerter",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben ein neues Büro. ___ haben wir lange gespart. (da-word with für)",
+        "correctAnswer": "Dafür"
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex0",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz klingt wie eine freundliche Einladung?",
+        "options": [
+          "Komm wohl mal vorbei!",
+          "Komm eigentlich mal vorbei!",
+          "Komm nicht mal vorbei!",
+          "Komm doch mal vorbei!"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex1",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er ist nicht da. Er ist ___ krank. (Modalpartikel: probably)",
+        "correctAnswer": "wohl"
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex2",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Das ist ___ interessant! (Sie sind überrascht.)",
+        "options": [
+          "eben",
+          "mal",
+          "ja",
+          "halt"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex3",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Was machst du ___ beruflich? (Modalpartikel: by the way)",
+        "correctAnswer": "eigentlich"
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex4",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Man kann nichts ändern: Das ist ___ so.",
+        "options": [
+          "mal",
+          "eben",
+          "bitte",
+          "denn"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex5",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Bus ist weg. Wir müssen ___ zu Fuß gehen. (Modalpartikel, colloquial: nothing else to do)",
+        "correctAnswer": "halt",
+        "acceptableVariants": [
+          "eben"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex6",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wo sind Modalpartikeln NICHT passend?",
+        "options": [
+          "in einem formellen Beschwerdebrief",
+          "im Gespräch mit Freunden",
+          "im Prüfungsgespräch zu zweit",
+          "in einer Nachricht an Kollegen"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-modalpartikeln-doch-ja-mal-eben__ex7",
+      "lessonId": "b2-telc-modalpartikeln-doch-ja-mal-eben",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sag ___ , wie spät ist es? (Modalpartikel: casual question)",
+        "correctAnswer": "mal"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex0",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir haben den ___ gestern angerufen. (der Kunde)",
+        "correctAnswer": "Kunden"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex1",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Sie hilft dem Student bei der Arbeit.",
+          "Sie hilft den Student bei der Arbeit.",
+          "Sie hilft dem Studenten bei der Arbeit.",
+          "Sie hilft dem Studente bei der Arbeit."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex2",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das ist die Bewerbung des ___ . (der Praktikant)",
+        "correctAnswer": "Praktikanten"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex3",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Nomen gehört NICHT zur n-Deklination?",
+        "options": [
+          "der Kollege",
+          "der Tisch",
+          "der Tourist",
+          "der Patient"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex4",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Fragen des ___ waren sehr kritisch. (der Journalist)",
+        "correctAnswer": "Journalisten"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex5",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ich sehe den ___ dort drüben.",
+        "options": [
+          "Präsident",
+          "Präsidente",
+          "Präsidentes",
+          "Präsidenten"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex6",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Der Chef spricht mit dem neuen ___ . (der Kollege)",
+        "correctAnswer": "Kollegen"
+      }
+    },
+    {
+      "id": "b2-telc-n-deklination-wiederholung__ex7",
+      "lessonId": "b2-telc-n-deklination-wiederholung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Der Name des ___ ist unbekannt. (der Mensch)",
+        "options": [
+          "Menschen",
+          "Mensch",
+          "Menschs",
+          "Menschens"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex0",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er hat großes Interesse ___ dieser Stelle.",
+        "correctAnswer": "an"
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex1",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie ist stolz ___ ihre Tochter.",
+        "options": [
+          "von",
+          "auf",
+          "für",
+          "an"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex2",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Entscheidung ist abhängig ___ den Kosten.",
+        "correctAnswer": "von"
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex3",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Er hat Angst vor ___ Prüfung.",
+        "options": [
+          "die",
+          "den",
+          "der",
+          "das"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex4",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Hoffnung ___ eine baldige Lösung ist groß.",
+        "correctAnswer": "auf"
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex5",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wer ist ___ das Projekt verantwortlich?",
+        "options": [
+          "für",
+          "an",
+          "auf",
+          "von"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex6",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie ist mit ihrer Arbeit sehr zufrieden. = Sie ist sehr zufrieden ___ ihrer Arbeit.",
+        "correctAnswer": "mit"
+      }
+    },
+    {
+      "id": "b2-telc-nomen-adjektive-feste-praepositionen__ex7",
+      "lessonId": "b2-telc-nomen-adjektive-feste-praepositionen",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Frage passt zu „Ich bin stolz auf meinen Sohn“?",
+        "options": [
+          "Worauf bist du stolz?",
+          "Wofür bist du stolz?",
+          "Wovon bist du stolz?",
+          "Auf wen bist du stolz?"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex0",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er freut sich, den Wettbewerb gewonnen zu ___ .",
+        "correctAnswer": "haben"
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex1",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie ist froh, rechtzeitig ___ .",
+        "options": [
+          "angekommen zu sein",
+          "angekommen zu haben",
+          "ankommen zu sein",
+          "angekommen sein zu"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex2",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er hofft, bald befördert zu ___ . (Passiv)",
+        "correctAnswer": "werden"
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex3",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist richtig?",
+        "options": [
+          "Sie behauptet, nicht informiert zu worden sein.",
+          "Sie behauptet, nicht worden informiert zu sein.",
+          "Sie behauptet, nicht informiert geworden zu sein.",
+          "Sie behauptet, nicht informiert worden zu sein."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex4",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er bedauert, den Termin vergessen zu ___ .",
+        "correctAnswer": "haben"
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex5",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was drückt „gesehen zu haben“ im Vergleich zum Hauptsatz aus?",
+        "options": [
+          "Die Handlung passiert gleichzeitig.",
+          "Die Handlung kommt danach.",
+          "Die Handlung liegt davor.",
+          "Die Handlung ist ein Befehl."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex6",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Sie ist stolz, als Erste ins Ziel gekommen zu ___ . (kommen: haben oder sein?)",
+        "correctAnswer": "sein"
+      }
+    },
+    {
+      "id": "b2-telc-infinitiv-vergangenheit-passiv__ex7",
+      "lessonId": "b2-telc-infinitiv-vergangenheit-passiv",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz sagt, dass er in der Zukunft auf eine Einladung hofft?",
+        "options": [
+          "Er hofft, eingeladen worden zu sein.",
+          "Er hofft, eingeladen zu werden.",
+          "Er hofft, eingeladen zu haben.",
+          "Er hofft, einladen zu werden."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-vocab-karriere-bildung__ex0",
+      "lessonId": "b2-telc-vocab-karriere-bildung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie nennt man den Mangel an qualifizierten Arbeitskräften?",
+        "options": [
+          "Arbeitslosigkeit",
+          "Überstunden",
+          "Fachkräftemangel",
+          "Betriebsrat"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-vocab-karriere-bildung__ex1",
+      "lessonId": "b2-telc-vocab-karriere-bildung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nach drei Jahren wurde sie zur Abteilungsleiterin ___ . (to promote)",
+        "correctAnswer": "befördert"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-karriere-bildung__ex2",
+      "lessonId": "b2-telc-vocab-karriere-bildung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist ein Quereinsteiger?",
+        "options": [
+          "Jemand, der in einen Beruf wechselt, den er nicht gelernt hat.",
+          "Jemand, der von der Firma gekündigt wurde.",
+          "Ein neuer Chef von außen.",
+          "Jemand im Ruhestand."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-vocab-karriere-bildung__ex3",
+      "lessonId": "b2-telc-vocab-karriere-bildung",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Weiterbildung",
+        "back": "further training (Lernen neben oder nach dem Beruf)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-karriere-bildung__ex4",
+      "lessonId": "b2-telc-vocab-karriere-bildung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet Chancengleichheit?",
+        "options": [
+          "Alle verdienen gleich viel.",
+          "Alle machen dieselbe Ausbildung.",
+          "Alle Schulen sind kostenlos.",
+          "Alle haben unabhängig von der Herkunft die gleichen Möglichkeiten."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-vocab-karriere-bildung__ex5",
+      "lessonId": "b2-telc-vocab-karriere-bildung",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wer wenig Geld hat, kann ein ___ beantragen, das das Studium unterstützt. (scholarship)",
+        "correctAnswer": "Stipendium"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-karriere-bildung__ex6",
+      "lessonId": "b2-telc-vocab-karriere-bildung",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "In einer ___ lernen die Kinder auch am Nachmittag.",
+        "options": [
+          "Hochschule",
+          "Ganztagsschule",
+          "Fahrschule",
+          "Grundschule"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-vocab-karriere-bildung__ex7",
+      "lessonId": "b2-telc-vocab-karriere-bildung",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Abschluss",
+        "back": "qualification, degree (Zeugnis am Ende einer Ausbildung)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-digitalisierung-ki__ex0",
+      "lessonId": "b2-telc-vocab-digitalisierung-ki",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welches Wort bezeichnet den Schutz persönlicher Daten?",
+        "options": [
+          "Datenschutz",
+          "Datenmenge",
+          "Datenbank",
+          "Datenträger"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-vocab-digitalisierung-ki__ex1",
+      "lessonId": "b2-telc-vocab-digitalisierung-ki",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ein ___ ist eine Folge von Regeln, nach der ein Computer ein Problem löst. (algorithm)",
+        "correctAnswer": "Algorithmus"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-digitalisierung-ki__ex2",
+      "lessonId": "b2-telc-vocab-digitalisierung-ki",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ein Programm lernt aus vielen Daten selbst und bereitet Entscheidungen vor. Es nutzt ___ .",
+        "options": [
+          "Bildschirmzeit",
+          "Videotelefonie",
+          "künstliche Intelligenz",
+          "Papierarbeit"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-vocab-digitalisierung-ki__ex3",
+      "lessonId": "b2-telc-vocab-digitalisierung-ki",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nach dem ___ auf die Firmenserver waren viele Kundendaten gestohlen. (hacker attack)",
+        "correctAnswer": "Hackerangriff",
+        "acceptableVariants": [
+          "Cyberangriff"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-vocab-digitalisierung-ki__ex4",
+      "lessonId": "b2-telc-vocab-digitalisierung-ki",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet automatisieren?",
+        "options": [
+          "Arbeitsschritte besonders genau kontrollieren",
+          "Arbeitsschritte von Maschinen oder Software erledigen lassen",
+          "Arbeitsschritte streichen",
+          "Arbeitsschritte an Kunden abgeben"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-vocab-digitalisierung-ki__ex5",
+      "lessonId": "b2-telc-vocab-digitalisierung-ki",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Viele Menschen kritisieren die ständige ___ im Internet, weil jeder Klick gespeichert wird. (surveillance)",
+        "correctAnswer": "Überwachung",
+        "acceptableVariants": [
+          "Kontrolle"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-vocab-digitalisierung-ki__ex6",
+      "lessonId": "b2-telc-vocab-digitalisierung-ki",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "vernetzt",
+        "back": "connected, networked"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-digitalisierung-ki__ex7",
+      "lessonId": "b2-telc-vocab-digitalisierung-ki",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Plattform",
+        "back": "platform (Internetseite für Angebote und Austausch)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-nachhaltigkeit-mobilitaet__ex0",
+      "lessonId": "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Strom aus Sonne und Wind ist ___ Energie.",
+        "options": [
+          "fossile",
+          "erneuerbare",
+          "nukleare",
+          "knappe"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-vocab-nachhaltigkeit-mobilitaet__ex1",
+      "lessonId": "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Verbrennung von Kohle erhöht den CO₂-___ . (emissions)",
+        "correctAnswer": "Ausstoß"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-nachhaltigkeit-mobilitaet__ex2",
+      "lessonId": "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was sind Treibhausgase?",
+        "options": [
+          "Gase zum Heizen von Häusern",
+          "Gase aus Gewächshäusern",
+          "Gase, die Pflanzen brauchen",
+          "Gase, die die Erde erwärmen"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-vocab-nachhaltigkeit-mobilitaet__ex3",
+      "lessonId": "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Nachhaltigkeit",
+        "back": "sustainability (nur so viel nutzen, wie nachwächst)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-nachhaltigkeit-mobilitaet__ex4",
+      "lessonId": "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wer täglich weit zur Arbeit fährt, ist ein ___ .",
+        "options": [
+          "Pendler",
+          "Tourist",
+          "Anwohner",
+          "Fußgänger"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-vocab-nachhaltigkeit-mobilitaet__ex5",
+      "lessonId": "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Viele Städte wollen weniger Autos und mehr Radwege. Man spricht von der ___ . (shift in transport policy)",
+        "correctAnswer": "Verkehrswende",
+        "acceptableVariants": [
+          "Mobilitätswende"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-vocab-nachhaltigkeit-mobilitaet__ex6",
+      "lessonId": "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist ein Stau?",
+        "options": [
+          "Eine gesperrte Straße ohne Fahrzeuge.",
+          "Ein Parkplatz am Stadtrand.",
+          "Viele Fahrzeuge stehen oder fahren sehr langsam.",
+          "Eine Fahrt ohne Pause."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-vocab-nachhaltigkeit-mobilitaet__ex7",
+      "lessonId": "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Ladesäule",
+        "back": "charging point (für Elektroautos)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-demografie-ehrenamt__ex0",
+      "lessonId": "b2-telc-vocab-demografie-ehrenamt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet die Lebenserwartung?",
+        "options": [
+          "Wie lange man arbeiten muss",
+          "Wie alt Menschen im Durchschnitt werden",
+          "Wie viele Kinder eine Familie hat",
+          "Wie viel Rente man bekommt"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-vocab-demografie-ehrenamt__ex1",
+      "lessonId": "b2-telc-vocab-demografie-ehrenamt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wenn weniger Kinder geboren werden, sinkt die ___ . (birth rate)",
+        "correctAnswer": "Geburtenrate",
+        "acceptableVariants": [
+          "Geburtenzahl"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-vocab-demografie-ehrenamt__ex2",
+      "lessonId": "b2-telc-vocab-demografie-ehrenamt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Es gibt immer mehr ältere und immer weniger jüngere Menschen. Man spricht von der ___ der Gesellschaft.",
+        "options": [
+          "Überfüllung",
+          "Überwachung",
+          "Übergabe",
+          "Überalterung"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-vocab-demografie-ehrenamt__ex3",
+      "lessonId": "b2-telc-vocab-demografie-ehrenamt",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Pflegenotstand",
+        "back": "shortage of care workers (zu wenige Pflegekräfte)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-demografie-ehrenamt__ex4",
+      "lessonId": "b2-telc-vocab-demografie-ehrenamt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist ein Ehrenamt?",
+        "options": [
+          "Freiwillige Arbeit ohne Bezahlung für andere",
+          "Ein Amt in der Stadtverwaltung",
+          "Ein Beruf mit hohem Gehalt",
+          "Ein Ehrentitel für Sportler"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-vocab-demografie-ehrenamt__ex5",
+      "lessonId": "b2-telc-vocab-demografie-ehrenamt",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Er hilft ___ in der Flüchtlingshilfe, ohne dafür Geld zu bekommen. (as a volunteer)",
+        "correctAnswer": "ehrenamtlich",
+        "acceptableVariants": [
+          "freiwillig"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-vocab-demografie-ehrenamt__ex6",
+      "lessonId": "b2-telc-vocab-demografie-ehrenamt",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wenn Nachbarn einander im Alltag helfen, nennt man das ___ .",
+        "options": [
+          "Gruppenarbeit",
+          "Hausverwaltung",
+          "Nachbarschaftshilfe",
+          "Teamarbeit"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-vocab-demografie-ehrenamt__ex7",
+      "lessonId": "b2-telc-vocab-demografie-ehrenamt",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Zusammenhalt",
+        "back": "cohesion (die Menschen halten zusammen)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-migration-politik__ex0",
+      "lessonId": "b2-telc-vocab-migration-politik",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist ein Integrationskurs?",
+        "options": [
+          "Ein Kurs über Mathematik",
+          "Ein Kurs für Urlaubsplanung",
+          "Ein Kurs im Fitnessstudio",
+          "Ein Kurs für Sprache und Gesellschaft für Zugewanderte"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-vocab-migration-politik__ex1",
+      "lessonId": "b2-telc-vocab-migration-politik",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wer in Deutschland leben möchte, braucht oft eine ___ . (residence permit)",
+        "correctAnswer": "Aufenthaltserlaubnis",
+        "acceptableVariants": [
+          "Aufenthaltsgenehmigung"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-vocab-migration-politik__ex2",
+      "lessonId": "b2-telc-vocab-migration-politik",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Eine Meinung über Menschen, ohne sie zu kennen, ist ein ___ .",
+        "options": [
+          "Vorteil",
+          "Vorurteil",
+          "Vorschlag",
+          "Vorgang"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-vocab-migration-politik__ex3",
+      "lessonId": "b2-telc-vocab-migration-politik",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "der Migrationshintergrund",
+        "back": "migration background (selbst oder die Eltern sind eingewandert)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-migration-politik__ex4",
+      "lessonId": "b2-telc-vocab-migration-politik",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was bedeutet Wahlbeteiligung?",
+        "options": [
+          "Wie viele Berechtigte bei einer Wahl abstimmen",
+          "Wie viele Parteien es gibt",
+          "Wie viele Kandidaten gewählt werden",
+          "Wie viel eine Wahl kostet"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-vocab-migration-politik__ex5",
+      "lessonId": "b2-telc-vocab-migration-politik",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nur wer mindestens 18 Jahre alt ist, ist bei der Bundestagswahl ___ . (entitled to vote)",
+        "correctAnswer": "wahlberechtigt"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-migration-politik__ex6",
+      "lessonId": "b2-telc-vocab-migration-politik",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Einwohner stimmen in einem ___ direkt über ein Bauprojekt ab.",
+        "options": [
+          "Betriebsrat",
+          "Vertragsabschluss",
+          "Bürgerentscheid",
+          "Gemeindefest"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-vocab-migration-politik__ex7",
+      "lessonId": "b2-telc-vocab-migration-politik",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Bürgerinitiative",
+        "back": "citizens' initiative (Bürger setzen sich für ein Ziel ein)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-gesundheit-lebensstil__ex0",
+      "lessonId": "b2-telc-vocab-gesundheit-lebensstil",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist eine ausgewogene Ernährung?",
+        "options": [
+          "Man isst nur Obst.",
+          "Man isst vielseitig und nicht zu viel von einer Sache.",
+          "Man isst nur einmal am Tag.",
+          "Man isst nur zu Hause."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-vocab-gesundheit-lebensstil__ex1",
+      "lessonId": "b2-telc-vocab-gesundheit-lebensstil",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Viele Büroangestellte leiden unter ___ , weil sie den ganzen Tag sitzen. (lack of exercise)",
+        "correctAnswer": "Bewegungsmangel"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-gesundheit-lebensstil__ex2",
+      "lessonId": "b2-telc-vocab-gesundheit-lebensstil",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Eine Untersuchung, die Krankheiten früh erkennen soll, gehört zur ___ .",
+        "options": [
+          "Nachsorge",
+          "Fürsorge",
+          "Entsorgung",
+          "Vorsorge"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-vocab-gesundheit-lebensstil__ex3",
+      "lessonId": "b2-telc-vocab-gesundheit-lebensstil",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Nach der Arbeit gehe ich schwimmen. Das ist ein guter ___ zum Beruf. (balance)",
+        "correctAnswer": "Ausgleich"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-gesundheit-lebensstil__ex4",
+      "lessonId": "b2-telc-vocab-gesundheit-lebensstil",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wer zu viel Gewicht hat, ist ___ .",
+        "options": [
+          "übergewichtig",
+          "unterernährt",
+          "überfordert",
+          "überzeugt"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-vocab-gesundheit-lebensstil__ex5",
+      "lessonId": "b2-telc-vocab-gesundheit-lebensstil",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Dauernder Zeitdruck führt oft zu ___ . (stress)",
+        "correctAnswer": "Stress"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-gesundheit-lebensstil__ex6",
+      "lessonId": "b2-telc-vocab-gesundheit-lebensstil",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Entspannung",
+        "back": "relaxation (sich ausruhen und abschalten)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-gesundheit-lebensstil__ex7",
+      "lessonId": "b2-telc-vocab-gesundheit-lebensstil",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Krankenkasse",
+        "back": "health insurer (Versicherung für Arztkosten)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-wohnen-kultur__ex0",
+      "lessonId": "b2-telc-vocab-wohnen-kultur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was sind Nebenkosten?",
+        "options": [
+          "Kosten für ein Nebenzimmer",
+          "Der Preis für eine Küche",
+          "Kosten für Wasser, Heizung und Hausreinigung neben der Miete",
+          "Die Gebühr für den Umzug"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-vocab-wohnen-kultur__ex1",
+      "lessonId": "b2-telc-vocab-wohnen-kultur",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Viele Familien finden in der Großstadt keinen ___ Wohnraum. (affordable)",
+        "correctAnswer": "bezahlbaren",
+        "acceptableVariants": [
+          "erschwinglichen",
+          "günstigen"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-vocab-wohnen-kultur__ex2",
+      "lessonId": "b2-telc-vocab-wohnen-kultur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wenn ärmere Bewohner wegen steigender Preise ein Viertel verlassen müssen, spricht man von ___ .",
+        "options": [
+          "Sanierung",
+          "Gentrifizierung",
+          "Stadtplanung",
+          "Zuwanderung"
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-vocab-wohnen-kultur__ex3",
+      "lessonId": "b2-telc-vocab-wohnen-kultur",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Sanierung",
+        "back": "renovation (ein altes Haus wird modernisiert)"
+      }
+    },
+    {
+      "id": "b2-telc-vocab-wohnen-kultur__ex4",
+      "lessonId": "b2-telc-vocab-wohnen-kultur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Was ist eine Uraufführung?",
+        "options": [
+          "Die erste Aufführung eines neuen Stücks",
+          "Eine sehr alte Aufführung",
+          "Eine Aufführung im Freien",
+          "Die letzte Aufführung der Saison"
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-vocab-wohnen-kultur__ex5",
+      "lessonId": "b2-telc-vocab-wohnen-kultur",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das Theater bekommt jedes Jahr Geld von der Stadt. Das nennt man ___ . (public funding of the arts)",
+        "correctAnswer": "Kulturförderung",
+        "acceptableVariants": [
+          "Förderung"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-vocab-wohnen-kultur__ex6",
+      "lessonId": "b2-telc-vocab-wohnen-kultur",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Zuschauer im Theater nennt man das ___ .",
+        "options": [
+          "Ensemble",
+          "Programm",
+          "Ticket",
+          "Publikum"
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-vocab-wohnen-kultur__ex7",
+      "lessonId": "b2-telc-vocab-wohnen-kultur",
+      "track": "telc",
+      "type": "flashcard",
+      "content": {
+        "front": "die Ausstellung",
+        "back": "exhibition (Kunstwerke werden gezeigt)"
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex0",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr Partner sagt: „Ein Tempolimit schadet der Wirtschaft.“ Welche Antwort entkräftet den Einwand höflich?",
+        "options": [
+          "Das ist völliger Unsinn.",
+          "Darüber möchte ich nicht sprechen.",
+          "Das mag sein, aber Studien zeigen, dass ein Tempolimit kaum Zeit kostet und Unfälle verringert.",
+          "Ja, genau, und ich sage nichts mehr."
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex1",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das ist ein ___ Einwand, aber man muss auch die Kosten bedenken. (justified)",
+        "correctAnswer": "berechtigter",
+        "acceptableVariants": [
+          "begründeter",
+          "gerechtfertigter"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex2",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Wendung eignet sich, um das Wort zu ergreifen?",
+        "options": [
+          "Darf ich kurz etwas dazu sagen?",
+          "Halt den Mund, jetzt rede ich.",
+          "Ich sage jetzt einfach, was ich will.",
+          "Hören Sie bitte auf zu reden."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex3",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Wir sind etwas vom Thema abgekommen. ___ wir noch einmal auf die Kosten zurück. (Let's get back to)",
+        "correctAnswer": "Kommen"
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex4",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Sie möchten Ihren Partner höflich unterbrechen. Was sagen Sie?",
+        "options": [
+          "Sei still, du redest zu lang.",
+          "Das interessiert doch niemanden.",
+          "Du hast keine Ahnung.",
+          "Entschuldigung, wenn ich kurz unterbrechen darf: Das stimmt so nicht ganz."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex5",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Das mag ___ , trotzdem überzeugt mich das Argument nicht. (to be correct)",
+        "correctAnswer": "stimmen",
+        "acceptableVariants": [
+          "sein"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex6",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Your partner raises an objection. Acknowledge it and counter it with facts or an example.",
+          "de": "Ihr Partner nennt einen Einwand. Erkennen Sie ihn an und entkräften Sie ihn mit Tatsachen oder einem Beispiel."
+        },
+        "prompt": "Thema: „Sollten Smartphones im Unterricht verboten werden?“ Sie sind dafür. Ihr Partner sagt: „Ohne Smartphone können Schüler nicht modern lernen.“ Reagieren Sie auf diesen Einwand.",
+        "modelAnswer": "Das ist ein berechtigter Einwand, denn digitale Medien gehören heute zum Lernen. Allerdings muss nicht jeder Schüler dafür sein eigenes Smartphone im Unterricht benutzen. Die Schule könnte Tablets bereitstellen, die nur für den Unterricht freigeschaltet sind. Studien zeigen außerdem, dass Schüler weniger abgelenkt sind, wenn private Handys ausgeschaltet bleiben. Deshalb halte ich ein Verbot im Unterricht trotzdem für sinnvoll. Wie siehst du das?",
+        "minSeconds": 45
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-einwaende-gespraech-steuern__ex7",
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Take the floor politely, bring the discussion back to the topic and hand the floor over.",
+          "de": "Ergreifen Sie höflich das Wort, führen Sie die Diskussion zum Thema zurück und geben Sie das Wort weiter."
+        },
+        "prompt": "Sie diskutieren mit Ihrem Partner über Homeoffice. Ihr Partner spricht schon lange über die Kosten für Büromöbel. Unterbrechen Sie höflich, führen Sie das Gespräch zurück zur Frage, ob man zu Hause produktiver arbeitet, und geben Sie das Wort zurück.",
+        "modelAnswer": "Entschuldige, wenn ich dich kurz unterbrechen darf. Die Kosten für die Möbel sind sicher wichtig, aber wir sind etwas vom eigentlichen Thema abgekommen. Kommen wir noch einmal auf die Frage zurück, ob man zu Hause produktiver arbeitet. Ich finde, dass viele Menschen dort konzentrierter sind, weil sie weniger gestört werden. Wie siehst du das?",
+        "minSeconds": 40
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex0",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Wendung drückt die größte Unsicherheit aus?",
+        "options": [
+          "Es liegt sicher am Preis.",
+          "Vielleicht liegt es am Preis.",
+          "Es liegt bestimmt am Preis.",
+          "Es liegt ganz klar am Preis."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex1",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Ich ___ an, dass die Firma bald neue Mitarbeiter sucht. (to assume)",
+        "correctAnswer": "nehme"
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex2",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welcher Satz ist eine Spekulation über die Zukunft?",
+        "options": [
+          "Heute fahren viele Autos elektrisch.",
+          "Gestern habe ich ein Elektroauto gesehen.",
+          "Elektroautos sind oft teurer.",
+          "Ich könnte mir vorstellen, dass in zehn Jahren die meisten Autos elektrisch fahren."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex3",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Es könnte ___ , dass der Zug Verspätung hat. (to be)",
+        "correctAnswer": "sein"
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex4",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wenn die Stadt mehr Geld hätte, ___ sie mehr Radwege bauen.",
+        "options": [
+          "kann",
+          "konnte",
+          "könnte",
+          "können"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex5",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Give at least three assumptions and show how sure you are of each.",
+          "de": "Nennen Sie mindestens drei Vermutungen und zeigen Sie, wie sicher Sie jeweils sind."
+        },
+        "prompt": "Ein bekanntes Café in Ihrer Stadt hat plötzlich geschlossen. Ihr Partner fragt: „Warum, glauben Sie, ist das passiert?“ Äußern Sie mindestens drei Vermutungen.",
+        "modelAnswer": "Ich vermute, dass die Miete zu hoch war, denn in der Innenstadt sind die Preise in den letzten Jahren stark gestiegen. Es könnte auch sein, dass es zu wenige Gäste gab, weil in der Nähe zwei neue Cafés eröffnet haben. Möglicherweise hat der Besitzer aber auch einfach keine Lust mehr gehabt oder ist in den Ruhestand gegangen. Am wahrscheinlichsten finde ich die erste Erklärung. Was meinen Sie?",
+        "minSeconds": 40
+      }
+    },
+    {
+      "id": "b2-telc-sprechen-vermuten-spekulieren__ex6",
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "track": "telc",
+      "type": "spoken_response",
+      "content": {
+        "instruction": {
+          "en": "Speculate about the future and use Konjunktiv II for unreal situations.",
+          "de": "Spekulieren Sie über die Zukunft und verwenden Sie den Konjunktiv II für irreale Situationen."
+        },
+        "prompt": "Spekulieren Sie: Wie könnte sich die Arbeitswelt in zwanzig Jahren verändern? Sprechen Sie über mögliche Entwicklungen und sagen Sie, was passieren würde, wenn die Technik noch weiter fortschreitet.",
+        "modelAnswer": "Ich könnte mir vorstellen, dass viele Menschen in zwanzig Jahren hauptsächlich von zu Hause arbeiten. Künstliche Intelligenz wird wahrscheinlich viele Routineaufgaben übernehmen. Wenn die Technik noch weiter fortschreiten würde, könnten sogar ganze Berufe verschwinden. Andererseits würden vermutlich auch neue Berufe entstehen, die wir heute noch nicht kennen. Es sieht so aus, als ob lebenslanges Lernen dann noch wichtiger wäre.",
+        "minSeconds": 40
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex0",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Welche Formulierung übt Kritik taktvoll?",
+        "options": [
+          "Ihre Organisation war schlecht.",
+          "Das ist ja wohl ein Witz.",
+          "Sie haben alles falsch gemacht.",
+          "Mir ist aufgefallen, dass die Pausen etwas kurz waren. Es wäre schön, wenn man sie verlängern könnte."
+        ],
+        "correctIndex": 3
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex1",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Die Veranstaltung war insgesamt gelungen. ___ waren die Pausen etwas kurz. (unfortunately)",
+        "correctAnswer": "Leider",
+        "acceptableVariants": [
+          "Allerdings",
+          "Bedauerlicherweise"
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex2",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Ihr Kollege kritisiert Ihren Bericht. Welche Antwort reagiert sachlich?",
+        "options": [
+          "Das ist nicht mein Fehler.",
+          "Danke für Ihr Feedback. Ich werde die Zahlen noch einmal prüfen.",
+          "Sie verstehen den Bericht nicht.",
+          "Dazu sage ich nichts."
+        ],
+        "correctIndex": 1
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex3",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Es ___ schön, wenn das Programm früher beginnen würde. (sein, Konjunktiv II)",
+        "correctAnswer": "wäre"
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex4",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "Formulieren Sie einen Satz, der die lange Wartezeit am Eingang höflich kritisiert.",
+        "modelAnswer": "Mir ist aufgefallen, dass die Wartezeit am Eingang recht lang war; vielleicht ließe sich das mit einem zweiten Schalter verbessern."
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex5",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "fill_blank",
+      "content": {
+        "textWithBlank": "Vielen Dank für Ihre Rückmeldung. Das ___ mir leid. (to be sorry for someone)",
+        "correctAnswer": "tut"
+      }
+    },
+    {
+      "id": "b2-telc-schreiben-kritik-feedback-mail__ex6",
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "track": "telc",
+      "type": "letter",
+      "content": {
+        "instruction": {
+          "en": "Write a semi-formal feedback e-mail of about 170 words. Deal with all four points and criticise tactfully.",
+          "de": "Schreiben Sie eine halbformelle Feedback-E-Mail (ca. 170 Wörter). Behandeln Sie alle vier Punkte und üben Sie taktvoll Kritik."
+        },
+        "tasks": [
+          {
+            "situation": "Sie haben letzte Woche an einem zweitägigen Seminar zum Thema „Zeitmanagement“ der Weiterbildungsakademie Nordlicht teilgenommen. Der Inhalt war gut. Die Räume waren aber zu klein, die Pausen zu kurz, und die Unterlagen kamen erst am zweiten Tag. Schreiben Sie eine E-Mail an die Seminarleiterin, Frau Weber.",
+            "leitpunkte": [
+              "Dank und positiver Gesamteindruck",
+              "Kritik an den Räumen und den Pausen",
+              "Kritik an den Unterlagen",
+              "Ihr Verbesserungsvorschlag"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 150,
+              "max": 200
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex0",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Wie oft hören Sie in telc B2 Hörverstehen Teil 3 jeden Text?",
+        "options": [
+          "einmal",
+          "dreimal",
+          "zweimal",
+          "nur den ersten Text zweimal"
+        ],
+        "correctIndex": 2
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex1",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "multiple_choice",
+      "content": {
+        "question": "Die Aussage lautet: „Alle Kunden bekommen einen Gutschein.“ Im Text heißt es: „Kunden mit einem Einkauf ab fünfzig Euro bekommen einen Gutschein.“ Was ist richtig?",
+        "options": [
+          "Falsch, denn nur ein Teil der Kunden bekommt einen Gutschein.",
+          "Richtig, denn Kunden bekommen einen Gutschein.",
+          "Richtig, weil fünfzig Euro viel Geld ist.",
+          "Nicht entscheidbar, weil kein Preis genannt wird."
+        ],
+        "correctIndex": 0
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex2",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "free_text",
+      "content": {
+        "prompt": "Wie gehen Sie beim ersten und beim zweiten Hören vor?",
+        "modelAnswer": "Beim ersten Hören konzentriere ich mich auf die Hauptaussage, beim zweiten Hören prüfe ich Zahlen, Zeiten und Einschränkungen wie nur oder erst in der Aussage."
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex3",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear five short texts, each twice. Decide whether the statements are true or false.",
+          "de": "Sie hören fünf kurze Texte, jeden zweimal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind."
+        },
+        "transcript": "[Ansage f] Text 1.\n[Moderator m] Das Stadtmuseum bleibt wegen Umbauarbeiten bis Ende März geschlossen. Die Dauerausstellung kann in dieser Zeit im Rathaus besichtigt werden. Der Eintritt dort ist frei.\n[Ansage f] Text 2.\n[Moderatorin f] Autofahrer müssen am Samstag mit Behinderungen rechnen. Wegen des Stadtlaufs sind die Straßen im Zentrum von acht bis vierzehn Uhr gesperrt. Busse und Bahnen fahren normal.\n[Ansage f] Text 3.\n[Frau Brandt f] Hallo Herr Keller, hier ist Brandt von der Bürogemeinschaft. Der Handwerker kommt leider erst am Donnerstag statt am Dienstag, um die Heizung zu reparieren. Bitte rufen Sie mich zurück, falls Ihnen der Termin nicht passt.\n[Ansage f] Text 4.\n[Moderator m] Ein Tipp für Pendler: Die Bahn bietet ab nächstem Monat ein günstigeres Monatsticket an. Wer es online kauft, spart rund zehn Prozent.\n[Ansage f] Text 5.\n[Moderatorin f] Die Stadtbibliothek verlängert ihre Öffnungszeiten. Ab Montag ist sie auch abends bis zwanzig Uhr geöffnet, am Wochenende aber weiterhin nur bis sechzehn Uhr.",
+        "questions": [
+          {
+            "question": "Die Ausstellung des Stadtmuseums ist in dieser Zeit im Rathaus zu sehen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Dauerausstellung kann in dieser Zeit im Rathaus besichtigt werden"
+          },
+          {
+            "question": "Während des Stadtlaufs fahren keine Busse und Bahnen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Busse und Bahnen fahren normal"
+          },
+          {
+            "question": "Der Handwerker kommt früher als geplant.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "erst am Donnerstag statt am Dienstag"
+          },
+          {
+            "question": "Das neue Monatsticket ist beim Online-Kauf billiger.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Wer es online kauft, spart rund zehn Prozent"
+          },
+          {
+            "question": "Am Wochenende ist die Bibliothek bis zwanzig Uhr geöffnet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "am Wochenende aber weiterhin nur bis sechzehn Uhr"
+          }
+        ]
+      }
+    },
+    {
+      "id": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal__ex4",
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "track": "telc",
+      "type": "audio_questions",
+      "content": {
+        "instruction": {
+          "en": "You will hear five more short texts, each twice. Decide whether the statements are true or false.",
+          "de": "Sie hören fünf weitere kurze Texte, jeden zweimal. Entscheiden Sie, ob die Aussagen richtig oder falsch sind."
+        },
+        "transcript": "[Ansage f] Text 1.\n[Moderator m] Der Wetterdienst warnt vor starkem Wind in Norddeutschland. Am Nachmittag sind Böen bis zu hundert Kilometer pro Stunde möglich. Der Fährverkehr zu den Inseln wird deshalb eingestellt.\n[Ansage f] Text 2.\n[Herr Albrecht m] Guten Tag, hier spricht Albrecht vom Reisebüro Sonnenschein. Ihre gebuchte Reise nach Lissabon findet statt, aber der Abflug verschiebt sich um zwei Stunden.\n[Ansage f] Text 3.\n[Moderatorin f] Das Stadttheater zeigt am Freitag erstmals ein Stück in leichter Sprache. Karten gibt es nur an der Abendkasse; eine Reservierung ist nicht möglich.\n[Ansage f] Text 4.\n[Moderator m] Im Landkreis Mühlbach bekommen alle Haushalte bis Ende des Jahres einen Anschluss ans schnelle Internet. Die Kosten übernimmt zum größten Teil das Land.\n[Ansage f] Text 5.\n[Frau Seidel f] Liebe Kolleginnen und Kollegen, die Betriebsversammlung beginnt nicht wie geplant um neun, sondern erst um zehn Uhr. Der Raum bleibt derselbe.",
+        "questions": [
+          {
+            "question": "Wegen des Windes fahren die Fähren zu den Inseln nicht.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Der Fährverkehr zu den Inseln wird deshalb eingestellt"
+          },
+          {
+            "question": "Die gebuchte Reise nach Lissabon wurde abgesagt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Ihre gebuchte Reise nach Lissabon findet statt"
+          },
+          {
+            "question": "Man kann die Karten für das Theaterstück im Voraus reservieren.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "eine Reservierung ist nicht möglich"
+          },
+          {
+            "question": "Das Land bezahlt den größten Teil der Kosten für den Internetanschluss.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Kosten übernimmt zum größten Teil das Land"
+          },
+          {
+            "question": "Die Betriebsversammlung beginnt eine Stunde später als geplant.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "sondern erst um zehn Uhr"
+          }
+        ]
+      }
     }
   ],
   "prerequisites": [
@@ -1410,6 +4678,30 @@
     {
       "lessonId": "b2-telc-sprechen-teil3-problemlosung-planung",
       "prerequisiteLessonId": "b2-telc-nomen-verb-verbindungen-beruf"
+    },
+    {
+      "lessonId": "b2-telc-passiversatzformen",
+      "prerequisiteLessonId": "b2-telc-passiv-zeitformen-zustandspassiv"
+    },
+    {
+      "lessonId": "b2-telc-zwar-aber-einerseits-pro-contra",
+      "prerequisiteLessonId": "b2-telc-konzessive-adversative-verbindungen"
+    },
+    {
+      "lessonId": "b2-telc-sprechen-einwaende-gespraech-steuern",
+      "prerequisiteLessonId": "b2-telc-sprechen-teil2-diskussion"
+    },
+    {
+      "lessonId": "b2-telc-sprechen-vermuten-spekulieren",
+      "prerequisiteLessonId": "b2-telc-subjektive-modalverben-futur-vermutung"
+    },
+    {
+      "lessonId": "b2-telc-schreiben-kritik-feedback-mail",
+      "prerequisiteLessonId": "b2-telc-schreiben-informationsbitte-anfrage"
+    },
+    {
+      "lessonId": "b2-telc-hoerverstehen-teil3-kurztexte-zweimal",
+      "prerequisiteLessonId": "b2-telc-hoerverstehen-teil3-ansagen-nachrichten"
     }
   ],
   "milestones": [
@@ -1419,10 +4711,10 @@
         "track": "telc",
         "level": "B2",
         "title": "Complaints and consumer life",
-        "description": "Consumer and media vocabulary, genitive prepositions for formal writing, a complaint letter, and selective reading and listening.",
+        "description": "Consumer and media vocabulary, genitive prepositions for formal writing, the n-declension and nouns and adjectives with fixed prepositions, a complaint letter, and selective reading and listening.",
         "difficultyRank": 1,
         "titleDe": "Reklamationen und Konsumalltag",
-        "descriptionDe": "Wortschatz zu Konsum und Medien, Präpositionen mit Genitiv für formelle Texte, ein Beschwerdebrief sowie selektives Lesen und Hören."
+        "descriptionDe": "Wortschatz zu Konsum und Medien, Genitivpräpositionen für formelle Texte, die n-Deklination und Nomen und Adjektive mit festen Präpositionen, ein Beschwerdebrief sowie selektives Lesen und Hören."
       },
       "lessonIds": [
         "b2-telc-hoerverstehen-teil3-ansagen-nachrichten",
@@ -1430,7 +4722,10 @@
         "b2-telc-praepositionen-genitiv",
         "b2-telc-schreiben-beschwerdebrief",
         "b2-telc-vocab-medien-konsumgesellschaft",
-        "b2-telc-vocab-reklamation-dienstleistung"
+        "b2-telc-vocab-reklamation-dienstleistung",
+        "b2-telc-passiv-zeitformen-zustandspassiv",
+        "b2-telc-n-deklination-wiederholung",
+        "b2-telc-nomen-adjektive-feste-praepositionen"
       ]
     },
     {
@@ -1439,17 +4734,24 @@
         "track": "telc",
         "level": "B2",
         "title": "Workplace communication",
-        "description": "Negotiation vocabulary and formal noun-verb phrases, a presentation, joint problem-solving and matching opinions you hear.",
+        "description": "Negotiation, career and education vocabulary, passive alternatives, means and result connectors, subjective modal verbs, relative clauses, modal particles, a presentation, joint problem-solving, and listening to short texts and opinions.",
         "difficultyRank": 2,
         "titleDe": "Kommunikation im Beruf",
-        "descriptionDe": "Wortschatz für Verhandlungen und formelle Nomen-Verb-Verbindungen, eine Präsentation, gemeinsames Problemlösen und das Zuordnen gehörter Meinungen."
+        "descriptionDe": "Wortschatz zu Verhandlung, Karriere und Bildung, Passiversatzformen, Konnektoren für Mittel und Folge, subjektive Modalverben, Relativsätze, Modalpartikeln, eine Präsentation, gemeinsames Lösen von Problemen sowie Hören von Kurztexten und Meinungen."
       },
       "lessonIds": [
         "b2-telc-hoerverstehen-teil1-meinungen",
         "b2-telc-nomen-verb-verbindungen-beruf",
         "b2-telc-sprechen-teil1-praesentation",
         "b2-telc-sprechen-teil3-problemlosung-planung",
-        "b2-telc-vocab-berufsalltag-verhandlung"
+        "b2-telc-vocab-berufsalltag-verhandlung",
+        "b2-telc-passiversatzformen",
+        "b2-telc-konnektoren-indem-sodass-ohne-statt",
+        "b2-telc-subjektive-modalverben-futur-vermutung",
+        "b2-telc-relativsaetze-dessen-deren-wer",
+        "b2-telc-modalpartikeln-doch-ja-mal-eben",
+        "b2-telc-vocab-karriere-bildung",
+        "b2-telc-hoerverstehen-teil3-kurztexte-zweimal"
       ]
     },
     {
@@ -1458,17 +4760,30 @@
         "track": "telc",
         "level": "B2",
         "title": "Arguing and contrasting",
-        "description": "Concessive and contrasting links, a controversial discussion, a detailed inquiry, headline matching and a detailed interview.",
+        "description": "Concessive links, zwar … aber and pros and cons, reported speech, Konjunktiv II in the past and infinitive clauses, topic vocabulary from technology to housing, discussion skills, assumptions, a feedback e-mail, a detailed inquiry, and an interview.",
         "difficultyRank": 3,
         "titleDe": "Argumentieren und Gegenüberstellen",
-        "descriptionDe": "Konzessive und adversative Verknüpfungen, eine Diskussion über ein Streitthema, eine ausführliche Anfrage, das Zuordnen von Überschriften und ein ausführliches Interview."
+        "descriptionDe": "Konzessive Verbindungen, zwar … aber und Pro und Contra, indirekte Rede, Konjunktiv II der Vergangenheit und Infinitivsätze, Themenwortschatz von Technik bis Wohnen, Gesprächsstrategien, Vermutungen, eine Feedback-E-Mail, eine ausführliche Anfrage und ein Interview."
       },
       "lessonIds": [
         "b2-telc-hoerverstehen-teil2-interview",
         "b2-telc-konzessive-adversative-verbindungen",
         "b2-telc-leseverstehen-teil1-global",
         "b2-telc-schreiben-informationsbitte-anfrage",
-        "b2-telc-sprechen-teil2-diskussion"
+        "b2-telc-sprechen-teil2-diskussion",
+        "b2-telc-zwar-aber-einerseits-pro-contra",
+        "b2-telc-konjunktiv-1-indirekte-rede-zusammenfassen",
+        "b2-telc-konjunktiv-2-vergangenheit-als-ob",
+        "b2-telc-infinitiv-vergangenheit-passiv",
+        "b2-telc-vocab-digitalisierung-ki",
+        "b2-telc-vocab-nachhaltigkeit-mobilitaet",
+        "b2-telc-vocab-demografie-ehrenamt",
+        "b2-telc-vocab-migration-politik",
+        "b2-telc-vocab-gesundheit-lebensstil",
+        "b2-telc-vocab-wohnen-kultur",
+        "b2-telc-sprechen-einwaende-gespraech-steuern",
+        "b2-telc-sprechen-vermuten-spekulieren",
+        "b2-telc-schreiben-kritik-feedback-mail"
       ]
     },
     {
@@ -1477,16 +4792,84 @@
         "track": "telc",
         "level": "B2",
         "title": "Language elements and detailed reading",
-        "description": "The Sprachbausteine grammar and collocation gaps, and detailed reading with three-way choices.",
+        "description": "Sprachbausteine grammar and collocation gaps, participial attributes, nominalisation and reference words, and detailed reading with three-way choices.",
         "difficultyRank": 4,
         "titleDe": "Sprachbausteine und Detailverstehen",
-        "descriptionDe": "Grammatik- und Kollokationslücken in den Sprachbausteinen sowie genaues Lesen mit drei Antwortmöglichkeiten."
+        "descriptionDe": "Sprachbausteine zu Grammatik und Kollokationen, Partizipialattribute, Nominalisierung und Verweiswörter sowie Detailverstehen mit Dreifachauswahl."
       },
       "lessonIds": [
         "b2-telc-leseverstehen-teil2-detail",
         "b2-telc-sprachbausteine-1-grammatik",
-        "b2-telc-sprachbausteine-2-wortschatz"
+        "b2-telc-sprachbausteine-2-wortschatz",
+        "b2-telc-partizipialattribute-nominalisierung",
+        "b2-telc-textverweise-dies-letzteres-da-woerter"
       ]
+    }
+  ],
+  "conceptLinks": [
+    {
+      "lessonAId": "b2-goethe-passiv-zeitformen-zustandspassiv",
+      "lessonBId": "b2-telc-passiv-zeitformen-zustandspassiv"
+    },
+    {
+      "lessonAId": "b2-passiv-zeitformen-zustandspassiv",
+      "lessonBId": "b2-telc-passiv-zeitformen-zustandspassiv"
+    },
+    {
+      "lessonAId": "b2-goethe-passiversatzformen-man-lassen-zu-bar",
+      "lessonBId": "b2-telc-passiversatzformen"
+    },
+    {
+      "lessonAId": "b2-passiversatz-man-lassen-zu-bar-lich",
+      "lessonBId": "b2-telc-passiversatzformen"
+    },
+    {
+      "lessonAId": "b2-goethe-konjunktiv-2-vergangenheit-als-ob",
+      "lessonBId": "b2-telc-konjunktiv-2-vergangenheit-als-ob"
+    },
+    {
+      "lessonAId": "b2-konjunktiv-2-vergangenheit-als-ob",
+      "lessonBId": "b2-telc-konjunktiv-2-vergangenheit-als-ob"
+    },
+    {
+      "lessonAId": "b2-goethe-partizipialattribute-nominalisierung",
+      "lessonBId": "b2-telc-partizipialattribute-nominalisierung"
+    },
+    {
+      "lessonAId": "b2-goethe-konnektoren-indem-sodass-ohne-statt",
+      "lessonBId": "b2-telc-konnektoren-indem-sodass-ohne-statt"
+    },
+    {
+      "lessonAId": "b2-konnektoren-indem-sodass-ohne-statt",
+      "lessonBId": "b2-telc-konnektoren-indem-sodass-ohne-statt"
+    },
+    {
+      "lessonAId": "b2-goethe-modalpartikeln-doch-ja-mal-eben-halt",
+      "lessonBId": "b2-telc-modalpartikeln-doch-ja-mal-eben"
+    },
+    {
+      "lessonAId": "b2-modalpartikeln-doch-ja-mal-eben-halt",
+      "lessonBId": "b2-telc-modalpartikeln-doch-ja-mal-eben"
+    },
+    {
+      "lessonAId": "b2-goethe-vermutungen-modalverben-futur",
+      "lessonBId": "b2-telc-subjektive-modalverben-futur-vermutung"
+    },
+    {
+      "lessonAId": "b2-telc-subjektive-modalverben-futur-vermutung",
+      "lessonBId": "b2-vermutung-behauptung-modalverben-futur"
+    },
+    {
+      "lessonAId": "b2-goethe-infinitiv-vergangenheit-passiv",
+      "lessonBId": "b2-telc-infinitiv-vergangenheit-passiv"
+    },
+    {
+      "lessonAId": "b2-goethe-vocab-gesundheit-ernaehrung-stress",
+      "lessonBId": "b2-telc-vocab-gesundheit-lebensstil"
+    },
+    {
+      "lessonAId": "b2-telc-vocab-gesundheit-lebensstil",
+      "lessonBId": "b2-vocab-gesundheit-ernaehrung-stress"
     }
   ]
 }
