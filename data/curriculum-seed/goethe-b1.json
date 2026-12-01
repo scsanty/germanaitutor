@@ -4271,15 +4271,15 @@
           "en": "Read the café's advert. Fill each gap with a word from the box. Two words are extra.",
           "de": "Lesen Sie die Werbung vom Café. Welches Wort aus dem Kasten passt? Zwei Wörter bleiben übrig."
         },
-        "text": "Café Sonnenschein\nBei uns gibt es jeden Morgen {{1}} Brötchen und {{2}} Kaffee aus Italien. Probieren Sie auch unseren {{3}} Apfelkuchen – er ist der {{4}} in der ganzen Stadt! Am Wochenende bieten wir ein {{5}} Frühstück für zwei Personen an.",
+        "text": "Café Sonnenschein\nBei uns gibt es jeden Morgen {{1}} Kaffee aus Italien und Brötchen mit {{2}} Butter. Probieren Sie auch unseren {{3}} Apfelkuchen – er ist der {{4}} in der ganzen Stadt! Am Wochenende bieten wir ein {{5}} Frühstück für zwei Personen an.",
         "gaps": [
           {
             "mode": "bank",
-            "answer": 2
+            "answer": 5
           },
           {
             "mode": "bank",
-            "answer": 5
+            "answer": 2
           },
           {
             "mode": "bank",
@@ -4297,7 +4297,7 @@
         "bank": [
           "großes",
           "starker",
-          "frische",
+          "frischer",
           "beste",
           "hausgemachten",
           "starken",

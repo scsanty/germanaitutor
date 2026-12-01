@@ -207,6 +207,9 @@ All of these were left unchanged, because existing lessons must not change in th
   - goethe B2 `b2-goethe-genitivpraepositionen-nomen-verb-verbindungen__ex1` gap 1 (`Bezüglich` also fit at the start of the sentence): the gap moved to the middle field ("ab Montag arbeiten wir ___ der Umbauarbeiten …") and the bank word is now `aufgrund`.
   - goethe C1 `c1-goethe-sprachbausteine-konnektoren-fortgeschritten__ex1` gap 4 (`zumal` also fit): now "nur beibehalten, ___".
   - goethe C1 `c1-goethe-vocab-sprache-identitaet-und-literatur__ex0` gap 3 (`Herkunftssprache` also fit): now "Früher galt es oft als Problem, mit zwei Sprachen aufzuwachsen; heute sieht man diese ___ eher als Chance."
+  - goethe C1 `c1-goethe-sprachbausteine-konnektoren-fortgeschritten__ex1` gap 4 again (`insofern`, the gap-3 key, also fit: Duden lists insofern = sofern): gap 3 now reads "Die Ausleihzahlen sind um ein Drittel gestiegen, ___ der Versuch als Erfolg gilt." (key `sodass`), and `insofern` left the bank, so two words are extra. insofern … als is still keyed in `__ex0` gap 3 and `__ex2`.
+  - goethe B1 `b1-goethe-adjective-endings-comparison__ex1` gap 1 (`beste`, the gap-4 key, also fit: "jeden Morgen beste Brötchen"): the sentence is now "Bei uns gibt es jeden Morgen ___ Kaffee aus Italien und Brötchen mit ___ Butter." (keys `starken`, `frischer`).
+  - goethe B2 `b2-goethe-genitivpraepositionen-nomen-verb-verbindungen__ex1` gap 6: "Bezüglich" was the only capitalised preposition and sat at the start of a sentence, so the capital gave it away. The gap moved into the sentence ("Herr Yilmaz beantwortet gern Ihre Fragen ___ der technischen Ausstattung."), and all the prepositions in the bank are now lower case.
 
 ## telc A1
 

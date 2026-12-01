@@ -2287,10 +2287,10 @@
       "type": "cloze",
       "content": {
         "instruction": {
-          "en": "Read the newspaper report. Fill each gap with a word or phrase from the box. Three are extra.",
-          "de": "Lesen Sie den Zeitungsbericht. Was aus dem Kasten passt in die Lücke? Drei Wörter bleiben übrig."
+          "en": "Read the newspaper report. Fill each gap with a word or phrase from the box. Two are extra.",
+          "de": "Lesen Sie den Zeitungsbericht. Was aus dem Kasten passt in die Lücke? Zwei Wörter bleiben übrig."
         },
-        "text": "Sonntags in die Bibliothek\nSeit März hat die Stadtbibliothek auch sonntags geöffnet. Der Andrang ist groß, {{1}} viele Berufstätige unter der Woche kaum Zeit für einen Besuch finden. Die Personalvertretung sieht den Versuch kritisch, {{2}} sie das Ziel grundsätzlich teilt. Der Versuch gilt {{3}} als Erfolg, als die Ausleihzahlen um ein Drittel gestiegen sind. Die Stadt will die Sonntagsöffnung nur beibehalten, {{4}} sich genügend Freiwillige für die Aufsicht finden. Ohne zusätzliche Mittel lässt sich das Angebot allerdings kaum halten, {{5}} ausbauen. Eine Rückkehr zu den alten Öffnungszeiten ist nicht geplant, {{6}}, der Stadtrat streicht die Mittel im Herbst.",
+        "text": "Sonntags in die Bibliothek\nSeit März hat die Stadtbibliothek auch sonntags geöffnet. Der Andrang ist groß, {{1}} viele Berufstätige unter der Woche kaum Zeit für einen Besuch finden. Die Personalvertretung sieht den Versuch kritisch, {{2}} sie das Ziel grundsätzlich teilt. Die Ausleihzahlen sind um ein Drittel gestiegen, {{3}} der Versuch als Erfolg gilt. Die Stadt will die Sonntagsöffnung nur beibehalten, {{4}} sich genügend Freiwillige für die Aufsicht finden. Ohne zusätzliche Mittel lässt sich das Angebot allerdings kaum halten, {{5}} ausbauen. Eine Rückkehr zu den alten Öffnungszeiten ist nicht geplant, {{6}}, der Stadtrat streicht die Mittel im Herbst.",
         "gaps": [
           {
             "mode": "bank",
@@ -2298,11 +2298,11 @@
           },
           {
             "mode": "bank",
-            "answer": 8
+            "answer": 7
           },
           {
             "mode": "bank",
-            "answer": 7
+            "answer": 0
           },
           {
             "mode": "bank",
@@ -2325,7 +2325,6 @@
           "es sei denn",
           "zumal",
           "ehe",
-          "insofern",
           "wenngleich"
         ]
       }
