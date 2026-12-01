@@ -15,67 +15,59 @@ The expansion added 354 bilingual lessons across 14 track+levels. telc B1 is not
 
 ### Concept links
 
-The final task added concept links across tracks. A link joins two lessons of different tracks at the same level whose coverage maps give them the identical inventory item set and whose skill is the same, and at least one of them is new. Each candidate was checked by reading both explanations; a candidate was dropped when the two lessons teach different parts of the item or at a different depth. Existing lessons marked below as partial listings or supplements, and lessons mapped to exam parts, never form links; the new lessons that complete a supplemented item can. The 17 existing B1 links are unchanged. The per-track sections below still say "None"; the links are listed here.
+The final task added concept links across tracks. A link joins two lessons of different tracks at the same level whose coverage maps give them the identical inventory item set and whose skill is the same, and at least one of them is new. Each candidate was checked by reading both explanations; a candidate was dropped when the two lessons teach different parts of the item or at a different depth. Existing lessons marked below as partial listings or supplements, and lessons mapped to exam parts, never form links; the new lessons that complete a supplemented item can. An existing lesson also counts as a partial listing whenever its item key, in its own track's coverage map, lists a new lesson as well, whatever the wording of its section. The 17 existing B1 links are unchanged. The per-track sections below still say "None"; the links are listed here.
 
 Candidates are counted after those exclusions. "Already linked" are candidates that are one of the 17 existing B1 links.
 
 | Level | Candidates | Kept | Already linked | Dropped |
 |---|---|---|---|---|
-| A1 | 49 | 27 | 0 | 22 |
-| A2 | 38 | 19 | 0 | 19 |
-| B1 | 38 | 25 | 7 | 6 |
+| A1 | 49 | 22 | 0 | 27 |
+| A2 | 38 | 16 | 0 | 22 |
+| B1 | 38 | 24 | 7 | 7 |
 | B2 | 37 | 32 | 0 | 5 |
 | C1 | 41 | 39 | 0 | 2 |
-| **All** | 203 | **142** | | |
+| **All** | 203 | **133** | | |
 
-#### A1 links (27)
+#### A1 links (22)
 
 | Lesson A | Lesson B | Items | Skill |
 |---|---|---|---|
 | `a1-goethe-pronouns-du-sie-sein-haben` | `a1-telc-personal-pronouns-sein-haben` | `g-personalpronomen-nominativ` + `g-sein-haben` | grammar |
 | `a1-goethe-word-order-and-w-questions` | `a1-telc-word-order-and-yes-no-questions` | `g-verbzweitstellung` + `g-w-fragen-ja-nein-fragen` | grammar |
-| `a1-sentence-structure-w-questions` | `a1-telc-word-order-and-yes-no-questions` | `g-verbzweitstellung` + `g-w-fragen-ja-nein-fragen` | grammar |
 | `a1-goethe-articles-gender-plurals` | `a1-telc-articles-gender-plurals` | `g-artikel-genus` + `g-plural-nomen` | grammar |
 | `a1-es-gibt-accusative-pronouns` | `a1-telc-accusative-pronouns-haben-es-gibt` | `g-akkusativ` | grammar |
 | `a1-goethe-negation-nicht-kein` | `a1-telc-negation-nicht-kein` | `g-negation-nicht-kein` | grammar |
 | `a1-negation-nicht-kein` | `a1-telc-negation-nicht-kein` | `g-negation-nicht-kein` | grammar |
 | `a1-goethe-separable-verbs` | `a1-telc-separable-verbs-daily-routine` | `g-trennbare-verben` | grammar |
 | `a1-separable-verbs` | `a1-telc-separable-verbs-daily-routine` | `g-trennbare-verben` | grammar |
-| `a1-goethe-possessive-determiners` | `a1-telc-possessive-articles` | `g-possessivartikel` | grammar |
 | `a1-possessive-articles` | `a1-telc-possessive-articles` | `g-possessivartikel` | grammar |
 | `a1-goethe-numbers-prices-times-dates` | `a1-telc-numbers-prices-clock-dates` | `g-zahlen-uhrzeit-datum` | grammar |
 | `a1-place-prepositions` | `a1-telc-prepositions-place-basics` | `g-praepositionen-ort-grundlagen` | grammar |
-| `a1-goethe-vocab-family-friends` | `a1-telc-family-and-friends-vocab` | `t-familie-freunde` | vocabulary |
 | `a1-goethe-vocab-leisure-hobbies` | `a1-telc-free-time-hobbies-vocab` | `t-freizeit-hobbys` | vocabulary |
 | `a1-goethe-town-places-transport` | `a1-telc-town-places-transport-vocab` | `t-stadt-orte-wege` | vocabulary |
 | `a1-telc-town-places-transport-vocab` | `a1-town-places-transport` | `t-stadt-orte-wege` | vocabulary |
 | `a1-goethe-speaking-asking-for-repetition` | `a1-telc-speaking-asking-to-repeat` | `k-nachfragen` | speaking |
 | `a1-goethe-stem-changing-verbs` | `a1-stem-changing-verbs-present` | `g-praesens` | grammar |
-| `a1-goethe-word-order-and-w-questions` | `a1-sentence-structure-w-questions` | `g-verbzweitstellung` + `g-w-fragen-ja-nein-fragen` | grammar |
 | `a1-goethe-negation-nicht-kein` | `a1-negation-nicht-kein` | `g-negation-nicht-kein` | grammar |
-| `a1-goethe-possessive-determiners` | `a1-possessive-articles` | `g-possessivartikel` | grammar |
 | `a1-goethe-home-rooms-furniture` | `a1-home-rooms-furniture` | `t-wohnung-zimmer` | vocabulary |
 | `a1-goethe-jobs-workplace` | `a1-jobs-and-workplace` | `t-beruf-arbeitsplatz` | vocabulary |
 | `a1-body-and-feelings` | `a1-goethe-body-feelings` | `t-koerper-befinden` | vocabulary |
 | `a1-goethe-town-places-transport` | `a1-town-places-transport` | `t-stadt-orte-wege` | vocabulary |
 | `a1-goethe-weather-seasons-clothes` | `a1-weather-clothes-colours` | `t-kleidung-farben` + `t-wetter-jahreszeiten` | vocabulary |
 
-#### A2 links (19)
+#### A2 links (16)
 
 | Lesson A | Lesson B | Items | Skill |
 |---|---|---|---|
 | `a2-praeteritum-sein-haben` | `a2-telc-praeteritum-sein-haben` | `g-praeteritum-sein-haben-modalverben` | grammar |
 | `a2-goethe-dative-articles-pronouns-verbs` | `a2-telc-dative-pronouns-verbs` | `g-dativ` | grammar |
 | `a2-accusative-prepositions` | `a2-telc-accusative-prepositions` | `g-praepositionen-akkusativ` | grammar |
-| `a2-telc-two-way-prepositions` | `a2-two-way-prepositions-location-direction` | `g-wechselpraepositionen` | grammar |
-| `a2-telc-time-prepositions-dative` | `a2-temporal-prepositions-vor-nach-seit` | `g-praepositionen-zeit-dativ` | grammar |
 | `a2-goethe-adjective-endings-definite-describing` | `a2-telc-adjective-endings-definite-describing` | `g-adjektivendungen-grundlagen` + `k-beschreiben` | grammar |
 | `a2-konjunktiv-2-polite-requests` | `a2-telc-konjunktiv-2-polite-requests` | `g-konjunktiv-2-hoeflichkeit` | grammar |
 | `a2-goethe-vocab-celebrations-social-events` | `a2-telc-vocab-celebrations-invitations` | `t-feiern-einladungen` | vocabulary |
 | `a2-telc-vocab-internet-mobile-phone` | `a2-vocab-internet-phone-messages` | `t-internet-handy` | vocabulary |
 | `a2-goethe-bank-post-office-errands` | `a2-telc-vocab-banking-official-errands` | `t-bank-post-amt` | vocabulary |
 | `a2-telc-vocab-banking-official-errands` | `a2-vocab-bank-post-offices` | `t-bank-post-amt` | vocabulary |
-| `a2-goethe-flat-moving-stellen-stehen` | `a2-vocab-flat-hunting-moving` | `g-wechselpraepositionen` + `t-wohnung-moebel-umzug` | vocabulary |
 | `a2-comparison-so-wie-and-choosing` | `a2-goethe-so-wie-comparing-choosing` | `g-komparation-grundlagen` + `k-vergleichen-auswaehlen` | grammar |
 | `a2-denn-and-dass-clauses` | `a2-goethe-denn-and-dass-clauses` | `g-dass-saetze` + `g-weil-denn` | grammar |
 | `a2-goethe-indefinite-pronouns` | `a2-indefinite-pronouns` | `g-indefinitpronomen` | grammar |
@@ -84,11 +76,10 @@ Candidates are counted after those exclusions. "Already linked" are candidates t
 | `a2-goethe-illness-doctors-appointment` | `a2-vocab-doctors-appointment` | `t-krankheit-arzttermin` | vocabulary |
 | `a2-goethe-bank-post-office-errands` | `a2-vocab-bank-post-offices` | `t-bank-post-amt` | vocabulary |
 
-#### B1 links (25)
+#### B1 links (24)
 
 | Lesson A | Lesson B | Items | Skill |
 |---|---|---|---|
-| `b1-goethe-relative-clauses-cases-prepositions` | `b1-telc-relative-clauses-housing-and-services` | `g-relativsaetze` | grammar |
 | `b1-goethe-temporal-clauses-when-before-after` | `b1-telc-temporal-clauses-work-and-daily-life` | `g-temporal` | grammar |
 | `b1-telc-temporal-clauses-work-and-daily-life` | `b1-temporal-clauses-eight-connectors` | `g-temporal` | grammar |
 | `b1-goethe-two-part-connectors` | `b1-telc-two-part-connectors` | `g-zweiteilige-konnektoren` | grammar |
