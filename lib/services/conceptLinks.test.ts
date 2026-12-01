@@ -29,4 +29,15 @@ describe('concept links', () => {
       expect(listed, `${name} missing (or reversed) in the other file`).toBe(true);
     }
   });
+
+  it.each(seeds)('%s: lists each pair once, in one orientation', (_file, seed) => {
+    const seen = new Set<string>();
+    const problems: string[] = [];
+    for (const { lessonAId: a, lessonBId: b } of seed.conceptLinks ?? []) {
+      if (seen.has(`${a}|${b}`)) problems.push(`duplicate ${a} ↔ ${b}`);
+      if (seen.has(`${b}|${a}`)) problems.push(`both orientations ${a} ↔ ${b}`);
+      seen.add(`${a}|${b}`);
+    }
+    expect(problems).toEqual([]);
+  });
 });

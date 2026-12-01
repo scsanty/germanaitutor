@@ -61,6 +61,12 @@ describe('level inventories', () => {
     }
   });
 
+  // Pinned sizes, so that an emptied or truncated inventory fails.
+  const SIZES: Record<string, number> = { A1: 36, A2: 41, B1: 48, B2: 45, C1: 43 };
+  it.each([...inventories])('%s: has its pinned number of items', (level, inventory) => {
+    expect(inventory).toHaveLength(SIZES[level]);
+  });
+
   it('keeps every item at one level', () => {
     const ids = [...inventories.values()].flatMap((inv) => inv.map((i) => i.id));
     expect(ids.filter((id, i) => ids.indexOf(id) !== i)).toEqual([]);
