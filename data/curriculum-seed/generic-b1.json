@@ -1093,7 +1093,7 @@
       "explanation": "Part 1, Listening Part 1 of the NaDoch! B1 exam (about 10 minutes). You hear six short texts, such as announcements, phone messages and radio news, and you hear each text twice. For each text you decide whether a statement is richtig or falsch. Read the statement before you listen and decide which detail matters: a time, a place, a price or a change. Use the first listening to find the answer and the second to check it. A statement is often false because the text corrects something (nicht …, sondern …) or says that something stays the same.\nPart 2, Listening Part 2 (about 12 minutes). You hear one conversation, and you hear it only once. You answer eight tasks with a, b or c, in the order of the conversation. Read all tasks before the conversation starts. Wrong options often contain a word you really hear, but with another day, person or reason, so listen to the end of each answer.",
       "examples": [
         "Der Zug fährt nicht von Gleis zwei, sondern von Gleis fünf.",
-        "Die Uhrzeit bleibt gleich, nur der Ort ändert sich.",
+        "Der Preis bleibt gleich, aber das Angebot gilt nur noch bis Freitag.",
         "In Teil 2 hören Sie das Gespräch nur einmal.",
         "Lesen Sie die Aufgaben, bevor das Gespräch beginnt."
       ],
@@ -1101,7 +1101,7 @@
       "explanationDe": "Teil 1, Hören Teil 1 der Prüfung NaDoch! B1 (etwa 10 Minuten). Sie hören sechs kurze Texte, zum Beispiel Durchsagen, Nachrichten auf dem Anrufbeantworter und Radionachrichten, und Sie hören jeden Text zweimal. Zu jedem Text entscheiden Sie, ob eine Aussage richtig oder falsch ist. Lesen Sie die Aussage vor dem Hören und überlegen Sie, welches Detail wichtig ist: eine Uhrzeit, ein Ort, ein Preis oder eine Änderung. Beim ersten Hören suchen Sie die Antwort, beim zweiten prüfen Sie sie. Eine Aussage ist oft falsch, weil der Text etwas korrigiert (nicht …, sondern …) oder sagt, dass etwas gleich bleibt.\nTeil 2, Hören Teil 2 (etwa 12 Minuten). Sie hören ein Gespräch, und Sie hören es nur einmal. Sie lösen acht Aufgaben mit a, b oder c in der Reihenfolge des Gesprächs. Lesen Sie alle Aufgaben, bevor das Gespräch beginnt. Falsche Lösungen enthalten oft ein Wort, das Sie wirklich hören, aber mit einem anderen Tag, einer anderen Person oder einem anderen Grund. Hören Sie deshalb jede Antwort bis zum Ende.",
       "examplesDe": [
         "Der Zug fährt nicht von Gleis zwei, sondern von Gleis fünf.",
-        "Die Uhrzeit bleibt gleich, nur der Ort ändert sich.",
+        "Der Preis bleibt gleich, aber das Angebot gilt nur noch bis Freitag.",
         "In Teil 2 hören Sie das Gespräch nur einmal.",
         "Lesen Sie die Aufgaben, bevor das Gespräch beginnt."
       ]
@@ -2557,7 +2557,8 @@
         "acceptableVariants": [
           "Deswegen",
           "Daher",
-          "Darum"
+          "Darum",
+          "Folglich"
         ]
       }
     },
@@ -2574,7 +2575,9 @@
         "textWithBlank": "Es hat den ganzen Tag geregnet. ___ sind wir wandern gegangen. (nevertheless)",
         "correctAnswer": "Trotzdem",
         "acceptableVariants": [
-          "Dennoch"
+          "Dennoch",
+          "Nichtsdestotrotz",
+          "Gleichwohl"
         ]
       }
     },
@@ -3738,7 +3741,7 @@
         "bank": [
           "noch",
           "sowohl",
-          "aber",
+          "wegen",
           "desto",
           "weder",
           "sondern",
@@ -5831,8 +5834,7 @@
         "textWithBlank": "Für die Fahrt mit dem Bus brauchen Sie eine gültige ___. (the paper that lets you ride legally)",
         "correctAnswer": "Fahrkarte",
         "acceptableVariants": [
-          "Busfahrkarte",
-          "Ticket"
+          "Busfahrkarte"
         ]
       }
     },
@@ -5866,7 +5868,7 @@
           "en": "Fill in the noun.",
           "de": "Ergänzen Sie das Nomen."
         },
-        "textWithBlank": "Im Sommer machen wir eine ___ durch Norwegen, jeden Tag sind wir an einem anderen Ort. (trip round several places)",
+        "textWithBlank": "Im Sommer machen wir eine ___ durch Norwegen, jeden Tag sind wir an einem anderen Ort. (man fährt jeden Tag weiter und sieht viele Orte)",
         "correctAnswer": "Rundreise",
         "acceptableVariants": [
           "Rundfahrt",
@@ -6160,9 +6162,9 @@
           {
             "mode": "select",
             "options": [
-              "Vegetarier",
-              "Verkäufer",
-              "Vertreter"
+              "Vegetarierin",
+              "Verkäuferin",
+              "Vertreterin"
             ],
             "correctIndex": 0
           },
@@ -6961,8 +6963,8 @@
       "type": "cloze",
       "content": {
         "instruction": {
-          "en": "Read the forum post about free time. Choose the word that fits each gap.",
-          "de": "Lesen Sie den Forumsbeitrag über die Freizeit. Welches Wort passt in die Lücke?"
+          "en": "Read the forum post about hobbies and culture. Choose the word that fits each gap.",
+          "de": "Lesen Sie den Forumsbeitrag über Hobbys und Kultur. Welches Wort passt in die Lücke?"
         },
         "text": "In meiner {{1}} spiele ich Volleyball. Ich bin seit zwei Jahren Mitglied in einem {{2}}, und wir trainieren zweimal pro Woche. Am Wochenende machen wir oft einen {{3}} in die Berge. Ich mag aber auch Kultur: Letzten Monat war ich im Museum, dort gab es eine tolle {{4}} über alte Fotos aus unserer Stadt. Für das Theater am Samstag habe ich schon zwei {{5}} gekauft. Die {{6}} beginnt um acht Uhr.",
         "gaps": [
@@ -7500,7 +7502,7 @@
           "en": "Close your presentation: fill in the two missing words.",
           "de": "Beenden Sie Ihre Präsentation: Ergänzen Sie die zwei fehlenden Wörter."
         },
-        "textWithBlank": "___ möchte ich sagen: Ein bisschen Bewegung jeden Tag ist besser als gar keine. (at the very end of the talk)",
+        "textWithBlank": "___ möchte ich sagen: Ein bisschen Bewegung jeden Tag ist besser als gar keine. (wenn der Vortrag gleich fertig ist)",
         "correctAnswer": "Zum Schluss",
         "acceptableVariants": [
           "Am Ende",
@@ -7703,11 +7705,12 @@
           "de": "Ergänzen Sie das Verb."
         },
         "textWithBlank": "Wann können wir uns treffen? Lass uns einen Termin ___. (fix a date together)",
-        "correctAnswer": "ausmachen",
+        "correctAnswer": "vereinbaren",
         "acceptableVariants": [
-          "vereinbaren",
+          "ausmachen",
           "abmachen",
-          "festlegen"
+          "festlegen",
+          "machen"
         ]
       }
     },
@@ -7822,8 +7825,8 @@
       "type": "matching",
       "content": {
         "instruction": {
-          "en": "Reading Part 1 (practice, five texts): which heading fits which text? Each heading fits only once; two headings are extra.",
-          "de": "Lesen Teil 1 (Übung, fünf Texte): Welche Überschrift passt zu welchem Text? Jede Überschrift passt nur einmal; zwei Überschriften bleiben übrig."
+          "en": "Reading Part 1 (practice: five texts, shorter than in the exam, where you read seven texts of 80–120 words): which heading fits which text? Each heading fits only once; two headings are extra.",
+          "de": "Lesen Teil 1 (Übung: fünf Texte, kürzer als in der Prüfung, wo Sie sieben Texte mit 80–120 Wörtern lesen): Welche Überschrift passt zu welchem Text? Jede Überschrift passt nur einmal; zwei Überschriften bleiben übrig."
         },
         "items": [
           "Ab Oktober hat die Stadtbibliothek Neustadt auch sonntags von elf bis siebzehn Uhr geöffnet. Viele Leserinnen und Leser hatten sich das gewünscht, weil sie unter der Woche arbeiten. Am Sonntag gibt es zusätzlich eine Vorlesestunde für Kinder. Ausleihen kann man an den Automaten im Eingang, denn die Theke ist am Wochenende nicht besetzt. Die Bibliothek testet das Angebot zunächst bis zum Sommer.",
