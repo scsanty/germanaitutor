@@ -1679,3 +1679,141 @@ None for generic C1. Concept links across tracks are added in the final task of 
 - **New skill lessons:** all 7 (2 speaking, 3 writing, 1 reading and 1 listening, counting the exam lessons) went through the merge script. Every writing and speaking lesson keeps 5–7 auto-graded or free_text exercises for test-out and review. The new letters (120–230 words) sit inside the C1 range.
 - **Listening transcripts:** numbers are written as words, every evidence string sits in exactly one line, and no transcript has more than 3 voices per gender. The exam lesson's tasks are shorter than the exam (4 short texts instead of 8, 5 questions instead of 10). R/F answers are 2 true and 2 false; the a/b/c answers use every position.
 - Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about a quarter of them.
+
+## generic B1
+
+The generic B1 seed now has 48 lessons in 4 milestones; 29 of them are new in this expansion. Every one of the 48 inventory items and all 7 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
+
+### Milestones
+
+| Rank | Milestone (en / de) | Lessons | New | Description |
+|---|---|---|---|---|
+| 1 | Reasons, time and wishes / Gründe, Zeit und Wünsche | 12 | 6 | Link ideas with causal, concessive, time, purpose and condition clauses, tell stories in the Präteritum and Plusquamperfekt, talk about plans with Futur I, use zu-infinitives, lassen and brauchen … zu and Konjunktiv II for wishes, and practise Sprachbausteine gap texts, with vocabulary for work and media. |
+| 2 | Relative clauses and fixed prepositions / Relativsätze und feste Präpositionen | 13 | 7 | Build relative clauses in every case and with wo and was, use the genitive, reflexive verbs and verbs with fixed prepositions, weak masculine nouns, indirect questions and German word order, make phone calls, and talk about housing, health and advice, and follow interviews on the environment. |
+| 3 | Passive voice and hypotheticals / Passiv und irreale Bedingungen | 12 | 8 | Use the passive in all tenses and with modal verbs, noun-verb combinations, adjective endings and participles, comparison and two-part connectors, and past unreal conditions, with vocabulary for travel, shopping and complaints, food and suggestions, money and offices, and education. |
+| 4 | Arguing and presenting / Argumentieren und präsentieren | 11 | 8 | Read argumentative articles and train every part of the NaDoch! B1 exam: match headings and read an article, understand short texts and a conversation, write a message with greeting and closing, present a topic and answer questions, and discuss politely; with vocabulary for media, leisure and festivals, and family and feelings. |
+
+### 1. Coverage matrix
+
+Bold lessons are new.
+
+| Item | Kind | Lessons |
+|---|---|---|
+| Präteritum (regular, irregular, modal verbs) | grammar | **`b1-praeteritum-and-plusquamperfekt-stories`** |
+| Plusquamperfekt | grammar | **`b1-praeteritum-and-plusquamperfekt-stories`** |
+| Futur I | grammar | **`b1-futur-i-plans-and-intentions`** |
+| Passive (present, preterite, perfect, with modal verbs) | grammar | `b1-passive-voice-present-past`<br>`b1-passive-voice-modal-verbs`<br>**`b1-passive-perfect-and-noun-verb-phrases`** |
+| Konjunktiv II (würde, hätte, wäre, modal verbs: wishes, advice, unreal conditions) | grammar | `b1-subjunctive-ii-wishes-hypotheticals`<br>`b1-subjunctive-ii-past-conditions`<br>**`b1-conditions-wenn-falls-and-wishes`** |
+| Relative clauses (nom., acc., dat., with prepositions; wo, was) | grammar | `b1-relative-clauses-cases`<br>`b1-relative-clauses-prepositions`<br>**`b1-relative-pronouns-cases-wo-was`** |
+| weil, da, obwohl, trotzdem, deshalb | grammar | `b1-subordinate-clauses-causal-concessive`<br>**`b1-sprachbausteine-reasons-and-contrasts`** |
+| damit, um … zu | grammar | **`b1-purpose-clauses-lassen-brauchen-zu`** |
+| als, wenn, während, bevor, nachdem, seit, bis, sobald | grammar | `b1-subordinate-clauses-temporal`<br>**`b1-temporal-clauses-eight-connectors`** |
+| wenn, falls | grammar | **`b1-conditions-wenn-falls-and-wishes`** |
+| Indirect questions (ob, W-words) | grammar | **`b1-indirect-questions-on-the-phone`** |
+| Infinitive with zu | grammar | `b1-infinitive-clauses-zu-um-zu` |
+| sowohl … als auch, weder … noch, entweder … oder, nicht nur … sondern auch, je … desto | grammar | `b1-two-part-connectors`<br>**`b1-comparison-and-paired-connectors`** |
+| Adjective endings (all three types) | grammar | **`b1-adjective-endings-and-participles`** |
+| Comparative and superlative | grammar | **`b1-comparison-and-paired-connectors`** |
+| Genitive, and wegen, trotz, während, statt | grammar | **`b1-genitive-and-wegen-trotz-waehrend-statt`** |
+| n-declension | grammar | `b1-n-declension-weak-masculine-nouns` |
+| Reflexive verbs (acc./dat.) | grammar | **`b1-reflexive-and-prepositional-verbs`** |
+| Verbs with prepositions, and da-/wo-compounds | grammar | `b1-verbs-with-prepositions-da-wo-compounds`<br>**`b1-reflexive-and-prepositional-verbs`** |
+| lassen, and brauchen … zu | grammar | **`b1-purpose-clauses-lassen-brauchen-zu`** |
+| Noun-verb combinations (Antrag stellen, Entscheidung treffen …) | grammar | **`b1-passive-perfect-and-noun-verb-phrases`** |
+| Participles as adjectives (recognition) | grammar | **`b1-adjective-endings-and-participles`** |
+| Word order in the middle field and the sentence bracket | grammar | **`b1-word-order-middle-field-and-bracket`** |
+| Work and jobs | theme | `b1-vocab-work-career-applications` |
+| Housing | theme | **`b1-vocab-housing-renting-moving`** |
+| Health and the doctor | theme | **`b1-vocab-health-doctor-and-advice`** |
+| Travel and transport | theme | **`b1-vocab-travel-and-transport`** |
+| Shopping and complaints | theme | **`b1-vocab-shopping-and-complaints`** |
+| Food and restaurants | theme | **`b1-vocab-food-restaurants-and-suggestions`** |
+| Money and banking | theme | **`b1-vocab-money-banking-offices-forms`** |
+| Offices and forms | theme | **`b1-vocab-money-banking-offices-forms`** |
+| Media and communication | theme | **`b1-vocab-media-and-communication`** |
+| Education and learning | theme | **`b1-vocab-education-and-learning`** |
+| Environment and nature | theme | `b1-vocab-environment-sustainability` |
+| Technology and the internet | theme | `b1-vocab-digital-media-technology` |
+| Leisure and culture | theme | **`b1-vocab-leisure-culture-festivals`** |
+| Family and relationships | theme | **`b1-vocab-family-relationships-feelings`** |
+| Festivals and traditions | theme | **`b1-vocab-leisure-culture-festivals`** |
+| Giving and justifying an opinion | communication | `b1-writing-argumentative-forum-post` |
+| Agreeing and disagreeing politely | communication | **`b1-sprechen-teil-2-discussion-agree-disagree`** |
+| Making, accepting and rejecting suggestions | communication | **`b1-vocab-food-restaurants-and-suggestions`** |
+| Complaining | communication | **`b1-vocab-shopping-and-complaints`** |
+| Asking for and giving advice | communication | **`b1-vocab-health-doctor-and-advice`** |
+| Reporting experiences | communication | **`b1-sprechen-teil-1-presenting-and-answering`** |
+| Describing plans and intentions | communication | **`b1-futur-i-plans-and-intentions`** |
+| Expressing feelings | communication | **`b1-vocab-family-relationships-feelings`** |
+| Phone calls and voicemails | communication | **`b1-indirect-questions-on-the-phone`** |
+| Making and moving appointments | communication | **`b1-schreiben-message-making-moving-appointments`** |
+| Reading Part 1 | exam | **`b1-lesen-teil-1-2-headings-and-article`** |
+| Reading Part 2 | exam | `b1-reading-argumentative-articles`<br>**`b1-lesen-teil-1-2-headings-and-article`** |
+| Listening Part 1 | exam | **`b1-hoeren-teil-1-2-short-texts-and-conversation`** |
+| Listening Part 2 | exam | `b1-listening-interviews-podcasts`<br>**`b1-hoeren-teil-1-2-short-texts-and-conversation`** |
+| Writing | exam | **`b1-schreiben-message-making-moving-appointments`** |
+| Speaking Part 1 | exam | `b1-speaking-presenting-topic`<br>**`b1-sprechen-teil-1-presenting-and-answering`** |
+| Speaking Part 2 | exam | **`b1-sprechen-teil-2-discussion-agree-disagree`** |
+| Sprachbausteine-style gap-fill practice | exam | **`b1-sprachbausteine-reasons-and-contrasts`** |
+
+### 2. New lessons
+
+| Lesson | Title (en / de) | Milestone | Skill | Exercises | What it teaches |
+|---|---|---|---|---|---|
+| `b1-sprachbausteine-reasons-and-contrasts` | Sprachbausteine Practice: Reasons and Contrasts in Short Texts / Sprachbausteine üben: Gründe und Gegensätze in kurzen Texten | 1. Reasons, time and wishes | grammar | 8 | weil, da, obwohl, trotzdem, deshalb (and denn) in a select cloze (e-mail) and a bank cloze (forum post), as Sprachbausteine practice. |
+| `b1-praeteritum-and-plusquamperfekt-stories` | Telling Stories: Präteritum and Plusquamperfekt / Geschichten erzählen: Präteritum und Plusquamperfekt | 1. Reasons, time and wishes | grammar | 8 | Präteritum of regular, irregular and modal verbs, and the Plusquamperfekt for an earlier past, in a story cloze. |
+| `b1-temporal-clauses-eight-connectors` | Time Clauses: als, wenn, während, bevor, nachdem, seit, bis, sobald / Temporalsätze: als, wenn, während, bevor, nachdem, seit, bis, sobald | 1. Reasons, time and wishes | grammar | 8 | All eight time connectors (als, wenn, während, bevor, nachdem, seit, bis, sobald) with their tense sequence. |
+| `b1-conditions-wenn-falls-and-wishes` | Conditions with wenn and falls, Wishes and Modal Verbs in Konjunktiv II / Bedingungen mit wenn und falls, Wünsche und Modalverben im Konjunktiv II | 1. Reasons, time and wishes | grammar | 8 | Conditions with wenn and falls, wishes with doch/nur and the Konjunktiv II of the modal verbs (könnte, sollte, müsste, dürfte). |
+| `b1-relative-pronouns-cases-wo-was` | Relative Pronouns in Every Case, and Relative wo and was / Relativpronomen in allen Fällen und die Relativwörter wo und was | 2. Relative clauses and fixed prepositions | grammar | 8 | Relative pronouns in the nominative, accusative and dative (incl. denen), and relative wo and was. |
+| `b1-purpose-clauses-lassen-brauchen-zu` | Purpose with damit and um … zu, plus lassen and brauchen … zu / Zweck mit damit und um … zu, dazu lassen und brauchen … zu | 1. Reasons, time and wishes | grammar | 8 | damit and um … zu, lassen + infinitive (incl. the Perfekt with two infinitives) and brauchen … zu. |
+| `b1-comparison-and-paired-connectors` | Comparing Things: Comparative, Superlative, je … desto and Paired Connectors / Vergleichen: Komparativ, Superlativ, je … desto und zweiteilige Konnektoren | 3. Passive voice and hypotheticals | grammar | 8 | Comparative and superlative, je … desto, sowohl … als auch, weder … noch, entweder … oder, nicht nur … sondern auch. |
+| `b1-adjective-endings-and-participles` | Adjective Endings in All Three Types, and Participles Used as Adjectives / Adjektivendungen in allen drei Typen und Partizipien als Adjektive | 3. Passive voice and hypotheticals | grammar | 8 | Adjective endings after definite and indefinite articles and with no article, and Partizip I and II used as adjectives. |
+| `b1-genitive-and-wegen-trotz-waehrend-statt` | The Genitive, and the Prepositions wegen, trotz, während and statt / Der Genitiv und die Präpositionen wegen, trotz, während und statt | 2. Relative clauses and fixed prepositions | grammar | 8 | Genitive articles and noun endings, and the prepositions wegen, trotz, während and statt. |
+| `b1-reflexive-and-prepositional-verbs` | Reflexive Verbs with Accusative and Dative, and Verbs with Prepositions / Reflexive Verben mit Akkusativ und Dativ und Verben mit Präpositionen | 2. Relative clauses and fixed prepositions | grammar | 8 | Reflexive pronouns in the accusative and dative, verbs with fixed prepositions, and da- and wo-compounds. |
+| `b1-passive-perfect-and-noun-verb-phrases` | Official Language: the Perfect Passive and Noun-Verb Combinations / Behördensprache: das Passiv im Perfekt und Nomen-Verb-Verbindungen | 3. Passive voice and hypotheticals | grammar | 8 | The passive in all tenses (especially the Perfekt with worden) and noun-verb combinations such as einen Antrag stellen and eine Entscheidung treffen. |
+| `b1-indirect-questions-on-the-phone` | Indirect Questions, and Phrases for Phone Calls and Voicemails / Indirekte Fragen und Redemittel für Telefongespräche und die Mailbox | 2. Relative clauses and fixed prepositions | grammar | 8 | Indirect questions with ob and W-words, and phrases for phone calls and voicemail messages. |
+| `b1-word-order-middle-field-and-bracket` | Word Order: the Sentence Bracket and the Middle Field / Wortstellung: die Satzklammer und das Mittelfeld | 2. Relative clauses and fixed prepositions | grammar | 8 | The sentence bracket in main and subordinate clauses, and pronoun order in the middle field. |
+| `b1-futur-i-plans-and-intentions` | Futur I, and Talking about Plans and Intentions / Futur I und über Pläne und Absichten sprechen | 1. Reasons, time and wishes | grammar | 8 | Futur I for promises, predictions and assumptions, and describing plans and intentions (vorhaben, Absicht, Plan). |
+| `b1-vocab-housing-renting-moving` | Housing: Renting, Moving and Living Together / Wohnen: mieten, umziehen und zusammenleben | 2. Relative clauses and fixed prepositions | vocabulary | 8 | Renting a flat: viewing, tenancy agreement, deposit, Kaltmiete/Warmmiete, house rules, notice and moving. |
+| `b1-vocab-health-doctor-and-advice` | Health and the Doctor, and Asking for and Giving Advice / Gesundheit und Arztbesuch, um Rat fragen und Ratschläge geben | 2. Relative clauses and fixed prepositions | vocabulary | 8 | Symptoms and the doctor's visit (insurance card, prescription, sick note), and asking for and giving advice. |
+| `b1-vocab-travel-and-transport` | Travel and Transport: Announcements, Tickets and Holidays / Reisen und Verkehr: Durchsagen, Fahrkarten und Urlaub | 3. Passive voice and hypotheticals | vocabulary | 8 | Station announcements, tickets, changing and connections, package tours, hotels and visas. |
+| `b1-vocab-shopping-and-complaints` | Shopping, Returns and Making a Complaint / Einkaufen, umtauschen und sich beschweren | 3. Passive voice and hypotheticals | vocabulary | 8 | Shopping, returns and guarantees, and polite complaints in writing and in a restaurant. |
+| `b1-vocab-food-restaurants-and-suggestions` | Food and Restaurants, and Making, Accepting and Rejecting Suggestions / Essen und Restaurant, Vorschläge machen, annehmen und ablehnen | 3. Passive voice and hypotheticals | vocabulary | 8 | Food and restaurant vocabulary, and making, accepting and rejecting suggestions. |
+| `b1-vocab-money-banking-offices-forms` | Money and Banking, Offices and Forms / Geld und Bank, Ämter und Formulare | 3. Passive voice and hypotheticals | vocabulary | 8 | Accounts, transfers and cash, registering at the Bürgeramt, and filling in forms. |
+| `b1-vocab-media-and-communication` | Media and Communication: News, Apps and Staying in Touch / Medien und Kommunikation: Nachrichten, Apps und in Kontakt bleiben | 4. Arguing and presenting | vocabulary | 8 | News media, subscriptions, false reports and advertising, and staying in touch through apps and social networks. |
+| `b1-vocab-education-and-learning` | Education and Learning: School, Training, Studies and Study Habits / Bildung und Lernen: Schule, Ausbildung, Studium und Lerntipps | 3. Passive voice and hypotheticals | vocabulary | 8 | School, Abitur, vocational training, exams and certificates, and study habits. |
+| `b1-vocab-leisure-culture-festivals` | Leisure and Culture, Festivals and Traditions / Freizeit und Kultur, Feste und Traditionen | 4. Arguing and presenting | vocabulary | 8 | Clubs, trips, exhibitions and theatre, and German festivals and customs. |
+| `b1-vocab-family-relationships-feelings` | Family and Relationships, and Expressing Feelings / Familie und Beziehungen, Gefühle ausdrücken | 4. Arguing and presenting | vocabulary | 8 | Family members and relationships, and expressing feelings with reflexive verbs and adjectives. |
+| `b1-sprechen-teil-2-discussion-agree-disagree` | Speaking Part 2: Discussing, Agreeing and Disagreeing Politely / Sprechen Teil 2: diskutieren, höflich zustimmen und widersprechen | 4. Arguing and presenting | speaking | 7 | Speaking Part 2: giving reasons for an opinion and reacting to arguments in a discussion; agreeing and disagreeing politely. |
+| `b1-sprechen-teil-1-presenting-and-answering` | Speaking Part 1: Presenting a Topic, Answering Questions and Reporting Experiences / Sprechen Teil 1: ein Thema präsentieren, Fragen beantworten und von Erfahrungen berichten | 4. Arguing and presenting | speaking | 8 | Speaking Part 1: presenting the topic on a card, then answering the examiner's questions; reporting experiences. |
+| `b1-schreiben-message-making-moving-appointments` | Writing: a Message of about 100 Words, and Making and Moving Appointments / Schreiben: eine Nachricht mit etwa 100 Wörtern, Termine vereinbaren und verschieben | 4. Arguing and presenting | writing | 8 | Writing: choosing one of three tasks and writing a ~100-word message with Anrede and Gruß; making and moving appointments. |
+| `b1-lesen-teil-1-2-headings-and-article` | Reading Parts 1 and 2: Matching Headings and Reading an Article / Lesen Teil 1 und 2: Überschriften zuordnen und einen Artikel lesen | 4. Arguing and presenting | reading | 4 | Reading Parts 1 and 2: matching headings to short texts (two extra) and an article with a, b or c. |
+| `b1-hoeren-teil-1-2-short-texts-and-conversation` | Listening Parts 1 and 2: Short Texts and a Conversation / Hören Teil 1 und 2: kurze Texte und ein Gespräch | 4. Arguing and presenting | listening | 4 | Listening Parts 1 and 2: short texts heard twice with true/false, and a conversation heard once with a, b or c. |
+
+### 3. Concept links added
+
+None for generic B1. Concept links across tracks are added in the final task of the expansion.
+
+### 4. Notes
+
+- Existing lessons were credited only where the explanation teaches the item and at least 2 exercises practise it. Every part a label names, and each half of an "X and Y" label, needs at least 2 keyed practices of its own, and a key shared by two paired items counts for only one of them. The 12 existing grammar lessons have 5 exercises each, so most multi-part labels had 0 or 1 key per part. Only 2 of the 23 grammar items (infinitive with zu, n-declension) were fully covered, along with 3 themes (work, environment, technology) and 1 communication item (giving and justifying an opinion).
+- **Supplements:** these existing lessons cover their item only in part, and each has a new lesson mapped beside it.
+  - g-passiv (`b1-passive-voice-present-past`, `b1-passive-voice-modal-verbs`): the Perfekt passive was keyed once. Completed by `b1-passive-perfect-and-noun-verb-phrases`.
+  - g-konjunktiv-2 (`b1-subjunctive-ii-wishes-hypotheticals`, `b1-subjunctive-ii-past-conditions`): modal verbs were never keyed and wishes only once. Completed by `b1-conditions-wenn-falls-and-wishes`.
+  - g-relativsaetze (`b1-relative-clauses-cases`, `b1-relative-clauses-prepositions`): the nominative, accusative and dative were keyed once each, and wo and was never. Completed by `b1-relative-pronouns-cases-wo-was`.
+  - g-kausal-konzessiv (`b1-subordinate-clauses-causal-concessive`): da was keyed once, and trotzdem and deshalb never. Completed by `b1-sprachbausteine-reasons-and-contrasts`.
+  - g-temporal (`b1-subordinate-clauses-temporal`): only nachdem had 2 keys, and seit, bis and sobald were not taught. Completed by `b1-temporal-clauses-eight-connectors`.
+  - g-zweiteilige-konnektoren (`b1-two-part-connectors`): sowohl … als auch and je … desto were not keyed, and weder … noch and entweder … oder once each. Completed by `b1-comparison-and-paired-connectors`.
+  - g-verben-praepositionen (`b1-verbs-with-prepositions-da-wo-compounds`): da- and wo-compounds were keyed once each. Completed by `b1-reflexive-and-prepositional-verbs`.
+- **Partial listings** (existing exam-area lessons listed under one key only, beside the new lesson that carries the key):
+  - `b1-reading-argumentative-articles` has a passage with a/b/c, but its explanation teaches argument reading, not the Teil format, and it has no matching (preflight S18). It is listed under Reading Part 2 beside `b1-lesen-teil-1-2-headings-and-article`.
+  - `b1-listening-interviews-podcasts` is a radio magazine with 4 a/b/c questions. It teaches neither the Teil format nor the replay rule (one conversation, heard once). It is listed under Listening Part 2 beside `b1-hoeren-teil-1-2-short-texts-and-conversation`.
+  - `b1-speaking-presenting-topic` keys presenting but not the question round. It is listed under Speaking Part 1 beside `b1-sprechen-teil-1-presenting-and-answering`.
+- **Writing (e-schreiben ruling):** `b1-writing-argumentative-forum-post` has the right length (80–120 words), but its explanation teaches the four-step forum post, never Anrede and Gruß, and one exercise marks "Sehr geehrte Damen und Herren" as the wrong opening for a forum. The NaDoch! B1 writing part is a message with Anrede and Gruß, and the rubric scores both. The forum post is therefore not credited for the exam part; it stays under k-meinung, which it covers. The writing part is carried by `b1-schreiben-message-making-moving-appointments`: choose one of three tasks, a semi-formal message of 80–120 words, 3 Leitpunkte, and Anrede and Gruß taught and keyed.
+- **Known defect in an existing lesson (left unchanged, logged as a follow-up):** `b1-relative-clauses-cases__ex2` ("zu ___ Fachkompetenz", key "dem") needs the genitive "dessen". The exercise is not counted for any label part.
+- **Placement by difficulty:** rank 1 already held 6 lessons, so only grammar whose prerequisite sits there and that is basic B1 went into it: Sprachbausteine/connectors, Präteritum/Plusquamperfekt, time clauses, conditions and wishes, purpose/lassen/brauchen and Futur I. The relative-clause supplement, genitive, reflexive/prepositional verbs, indirect questions, word order, and the housing and health themes sit in rank 2 with the fixed-preposition lessons. Comparison, adjective endings/participles and passive/noun-verb sit in rank 3 with the passive and two-part-connector lessons, as do the travel, shopping, food, money/offices and education themes. Media, leisure/festivals and family/feelings, and all 5 exam and communication skill lessons, sit in rank 4. Final sizes are 12 / 13 / 12 / 11.
+- The Sprachbausteine lesson has a select-mode cloze over an e-mail and a bank-mode cloze over a forum post. The bank has 7 words for 5 gaps and is not in gap order. The lesson says that the NaDoch! B1 exam has no part with this name.
+- **New skill lessons:** all 5 (2 speaking, 1 writing, 1 reading, 1 listening) went through the merge script. Every speaking and writing lesson keeps 5–7 auto-graded or free_text exercises for test-out and review. The new letter (80–120 words) sits inside the B1 range. In Speaking Part 1 each half has its own spoken response plus classic practice: presenting has 3 practices and answering questions has 3+.
+- **Listening transcripts:** numbers are written as words, every evidence string sits in exactly one line, and no transcript has more than 3 voices per gender. Text 1 and Text 3 share one male announcer voice, to stay inside the voice limit beside the marker voice. The exam lesson's tasks are shorter than the exam: 5 short texts instead of 6, and 6 questions instead of 8. R/F answers are 2 true and 3 false, and the a/b/c answers use each position twice.
+- **Communication pairings:** k-telefonieren rides on the indirect-questions lesson, k-plaene on Futur I, k-rat on health, k-beschwerde on shopping, k-vorschlaege on food, k-gefuehle on family, k-zustimmen-widersprechen on Speaking Part 2, k-erfahrungen on Speaking Part 1, and k-termine on Writing. In each pair the two items have separate keys.
+- Answer positions of the multiple-choice questions and select gaps in the new lessons are spread across all positions, and position 0 holds about 28 % of them.
