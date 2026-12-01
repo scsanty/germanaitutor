@@ -8,7 +8,8 @@
   "g-futur-1": [],
   "g-passiv": [
     "b1-passive-voice-present-past",
-    "b1-passive-voice-modal-verbs"
+    "b1-passive-voice-modal-verbs",
+    "b1-passive-perfect-and-noun-verb-phrases"
   ],
   "g-konjunktiv-2": [
     "b1-subjunctive-ii-wishes-hypotheticals",
@@ -34,28 +35,44 @@
   "g-konditional": [
     "b1-conditions-wenn-falls-and-wishes"
   ],
-  "g-indirekte-fragen": [],
+  "g-indirekte-fragen": [
+    "b1-indirect-questions-on-the-phone"
+  ],
   "g-infinitiv-zu": [
     "b1-infinitive-clauses-zu-um-zu"
   ],
   "g-zweiteilige-konnektoren": [
-    "b1-two-part-connectors"
+    "b1-two-part-connectors",
+    "b1-comparison-and-paired-connectors"
   ],
-  "g-adjektivdeklination": [],
-  "g-komparation": [],
-  "g-genitiv": [],
+  "g-adjektivdeklination": [
+    "b1-adjective-endings-and-participles"
+  ],
+  "g-komparation": [
+    "b1-comparison-and-paired-connectors"
+  ],
+  "g-genitiv": [
+    "b1-genitive-and-wegen-trotz-waehrend-statt"
+  ],
   "g-n-deklination": [
     "b1-n-declension-weak-masculine-nouns"
   ],
-  "g-reflexive-verben": [],
+  "g-reflexive-verben": [
+    "b1-reflexive-and-prepositional-verbs"
+  ],
   "g-verben-praepositionen": [
-    "b1-verbs-with-prepositions-da-wo-compounds"
+    "b1-verbs-with-prepositions-da-wo-compounds",
+    "b1-reflexive-and-prepositional-verbs"
   ],
   "g-lassen-brauchen": [
     "b1-purpose-clauses-lassen-brauchen-zu"
   ],
-  "g-nomen-verb": [],
-  "g-partizip-adjektiv": [],
+  "g-nomen-verb": [
+    "b1-passive-perfect-and-noun-verb-phrases"
+  ],
+  "g-partizip-adjektiv": [
+    "b1-adjective-endings-and-participles"
+  ],
   "g-wortstellung": [],
   "t-arbeit": [
     "b1-vocab-work-career-applications"
@@ -88,7 +105,9 @@
   "k-erfahrungen": [],
   "k-plaene": [],
   "k-gefuehle": [],
-  "k-telefonieren": [],
+  "k-telefonieren": [
+    "b1-indirect-questions-on-the-phone"
+  ],
   "k-termine": [],
   "e-lesen-1": [],
   "e-lesen-2": [
@@ -112,6 +131,12 @@
     "b1-temporal-clauses-eight-connectors",
     "b1-conditions-wenn-falls-and-wishes",
     "b1-relative-pronouns-cases-wo-was",
-    "b1-purpose-clauses-lassen-brauchen-zu"
+    "b1-purpose-clauses-lassen-brauchen-zu",
+    "b1-comparison-and-paired-connectors",
+    "b1-adjective-endings-and-participles",
+    "b1-genitive-and-wegen-trotz-waehrend-statt",
+    "b1-reflexive-and-prepositional-verbs",
+    "b1-passive-perfect-and-noun-verb-phrases",
+    "b1-indirect-questions-on-the-phone"
   ]
 }
