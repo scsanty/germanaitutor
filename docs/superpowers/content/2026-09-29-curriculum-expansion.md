@@ -2,6 +2,208 @@
 
 One section per track and level (S12). Each section is compiled from `data/curriculum-seed/<key>.json`, `data/inventory/<level>.json` and `data/inventory/<key>-coverage.json`. New lessons are shown in **bold**.
 
+## Overview
+
+The expansion added 354 bilingual lessons across 14 track+levels. telc B1 is not part of it: it was completed earlier by the telc B1 expansion, so it has no section here.
+
+| Track | A1 | A2 | B1 | B2 | C1 | Total |
+|---|---|---|---|---|---|---|
+| telc | 28 | 23 | — | 25 | 22 | 98 |
+| goethe | 23 | 22 | 28 | 25 | 28 | 126 |
+| generic | 24 | 26 | 29 | 27 | 24 | 130 |
+| **All** | 75 | 71 | 57 | 77 | 74 | **354** |
+
+### Concept links
+
+The final task added concept links across tracks. A link joins two lessons of different tracks at the same level whose coverage maps give them the identical inventory item set and whose skill is the same, and at least one of them is new. Each candidate was checked by reading both explanations; a candidate was dropped when the two lessons teach different parts of the item or at a different depth. Existing lessons marked below as partial listings or supplements, and lessons mapped to exam parts, never form links; the new lessons that complete a supplemented item can. The 17 existing B1 links are unchanged. The per-track sections below still say "None"; the links are listed here.
+
+Candidates are counted after those exclusions. "Already linked" are candidates that are one of the 17 existing B1 links.
+
+| Level | Candidates | Kept | Already linked | Dropped |
+|---|---|---|---|---|
+| A1 | 49 | 27 | 0 | 22 |
+| A2 | 38 | 19 | 0 | 19 |
+| B1 | 38 | 25 | 7 | 6 |
+| B2 | 37 | 32 | 0 | 5 |
+| C1 | 41 | 39 | 0 | 2 |
+| **All** | 203 | **142** | | |
+
+#### A1 links (27)
+
+| Lesson A | Lesson B | Items | Skill |
+|---|---|---|---|
+| `a1-goethe-pronouns-du-sie-sein-haben` | `a1-telc-personal-pronouns-sein-haben` | `g-personalpronomen-nominativ` + `g-sein-haben` | grammar |
+| `a1-goethe-word-order-and-w-questions` | `a1-telc-word-order-and-yes-no-questions` | `g-verbzweitstellung` + `g-w-fragen-ja-nein-fragen` | grammar |
+| `a1-sentence-structure-w-questions` | `a1-telc-word-order-and-yes-no-questions` | `g-verbzweitstellung` + `g-w-fragen-ja-nein-fragen` | grammar |
+| `a1-goethe-articles-gender-plurals` | `a1-telc-articles-gender-plurals` | `g-artikel-genus` + `g-plural-nomen` | grammar |
+| `a1-es-gibt-accusative-pronouns` | `a1-telc-accusative-pronouns-haben-es-gibt` | `g-akkusativ` | grammar |
+| `a1-goethe-negation-nicht-kein` | `a1-telc-negation-nicht-kein` | `g-negation-nicht-kein` | grammar |
+| `a1-negation-nicht-kein` | `a1-telc-negation-nicht-kein` | `g-negation-nicht-kein` | grammar |
+| `a1-goethe-separable-verbs` | `a1-telc-separable-verbs-daily-routine` | `g-trennbare-verben` | grammar |
+| `a1-separable-verbs` | `a1-telc-separable-verbs-daily-routine` | `g-trennbare-verben` | grammar |
+| `a1-goethe-possessive-determiners` | `a1-telc-possessive-articles` | `g-possessivartikel` | grammar |
+| `a1-possessive-articles` | `a1-telc-possessive-articles` | `g-possessivartikel` | grammar |
+| `a1-goethe-numbers-prices-times-dates` | `a1-telc-numbers-prices-clock-dates` | `g-zahlen-uhrzeit-datum` | grammar |
+| `a1-place-prepositions` | `a1-telc-prepositions-place-basics` | `g-praepositionen-ort-grundlagen` | grammar |
+| `a1-goethe-vocab-family-friends` | `a1-telc-family-and-friends-vocab` | `t-familie-freunde` | vocabulary |
+| `a1-goethe-vocab-leisure-hobbies` | `a1-telc-free-time-hobbies-vocab` | `t-freizeit-hobbys` | vocabulary |
+| `a1-goethe-town-places-transport` | `a1-telc-town-places-transport-vocab` | `t-stadt-orte-wege` | vocabulary |
+| `a1-telc-town-places-transport-vocab` | `a1-town-places-transport` | `t-stadt-orte-wege` | vocabulary |
+| `a1-goethe-speaking-asking-for-repetition` | `a1-telc-speaking-asking-to-repeat` | `k-nachfragen` | speaking |
+| `a1-goethe-stem-changing-verbs` | `a1-stem-changing-verbs-present` | `g-praesens` | grammar |
+| `a1-goethe-word-order-and-w-questions` | `a1-sentence-structure-w-questions` | `g-verbzweitstellung` + `g-w-fragen-ja-nein-fragen` | grammar |
+| `a1-goethe-negation-nicht-kein` | `a1-negation-nicht-kein` | `g-negation-nicht-kein` | grammar |
+| `a1-goethe-possessive-determiners` | `a1-possessive-articles` | `g-possessivartikel` | grammar |
+| `a1-goethe-home-rooms-furniture` | `a1-home-rooms-furniture` | `t-wohnung-zimmer` | vocabulary |
+| `a1-goethe-jobs-workplace` | `a1-jobs-and-workplace` | `t-beruf-arbeitsplatz` | vocabulary |
+| `a1-body-and-feelings` | `a1-goethe-body-feelings` | `t-koerper-befinden` | vocabulary |
+| `a1-goethe-town-places-transport` | `a1-town-places-transport` | `t-stadt-orte-wege` | vocabulary |
+| `a1-goethe-weather-seasons-clothes` | `a1-weather-clothes-colours` | `t-kleidung-farben` + `t-wetter-jahreszeiten` | vocabulary |
+
+#### A2 links (19)
+
+| Lesson A | Lesson B | Items | Skill |
+|---|---|---|---|
+| `a2-praeteritum-sein-haben` | `a2-telc-praeteritum-sein-haben` | `g-praeteritum-sein-haben-modalverben` | grammar |
+| `a2-goethe-dative-articles-pronouns-verbs` | `a2-telc-dative-pronouns-verbs` | `g-dativ` | grammar |
+| `a2-accusative-prepositions` | `a2-telc-accusative-prepositions` | `g-praepositionen-akkusativ` | grammar |
+| `a2-telc-two-way-prepositions` | `a2-two-way-prepositions-location-direction` | `g-wechselpraepositionen` | grammar |
+| `a2-telc-time-prepositions-dative` | `a2-temporal-prepositions-vor-nach-seit` | `g-praepositionen-zeit-dativ` | grammar |
+| `a2-goethe-adjective-endings-definite-describing` | `a2-telc-adjective-endings-definite-describing` | `g-adjektivendungen-grundlagen` + `k-beschreiben` | grammar |
+| `a2-konjunktiv-2-polite-requests` | `a2-telc-konjunktiv-2-polite-requests` | `g-konjunktiv-2-hoeflichkeit` | grammar |
+| `a2-goethe-vocab-celebrations-social-events` | `a2-telc-vocab-celebrations-invitations` | `t-feiern-einladungen` | vocabulary |
+| `a2-telc-vocab-internet-mobile-phone` | `a2-vocab-internet-phone-messages` | `t-internet-handy` | vocabulary |
+| `a2-goethe-bank-post-office-errands` | `a2-telc-vocab-banking-official-errands` | `t-bank-post-amt` | vocabulary |
+| `a2-telc-vocab-banking-official-errands` | `a2-vocab-bank-post-offices` | `t-bank-post-amt` | vocabulary |
+| `a2-goethe-flat-moving-stellen-stehen` | `a2-vocab-flat-hunting-moving` | `g-wechselpraepositionen` + `t-wohnung-moebel-umzug` | vocabulary |
+| `a2-comparison-so-wie-and-choosing` | `a2-goethe-so-wie-comparing-choosing` | `g-komparation-grundlagen` + `k-vergleichen-auswaehlen` | grammar |
+| `a2-denn-and-dass-clauses` | `a2-goethe-denn-and-dass-clauses` | `g-dass-saetze` + `g-weil-denn` | grammar |
+| `a2-goethe-indefinite-pronouns` | `a2-indefinite-pronouns` | `g-indefinitpronomen` | grammar |
+| `a2-goethe-clothes-shopping-welcher-dieser-jeder` | `a2-vocab-exchanging-clothes-welcher-dieser` | `g-welcher-dieser` + `t-kleidung-einkaufen` | vocabulary |
+| `a2-goethe-vocab-travel-vacation-nature` | `a2-vocab-holidays-excursions-nature` | `t-urlaub-ausfluege` | vocabulary |
+| `a2-goethe-illness-doctors-appointment` | `a2-vocab-doctors-appointment` | `t-krankheit-arzttermin` | vocabulary |
+| `a2-goethe-bank-post-office-errands` | `a2-vocab-bank-post-offices` | `t-bank-post-amt` | vocabulary |
+
+#### B1 links (25)
+
+| Lesson A | Lesson B | Items | Skill |
+|---|---|---|---|
+| `b1-goethe-relative-clauses-cases-prepositions` | `b1-telc-relative-clauses-housing-and-services` | `g-relativsaetze` | grammar |
+| `b1-goethe-temporal-clauses-when-before-after` | `b1-telc-temporal-clauses-work-and-daily-life` | `g-temporal` | grammar |
+| `b1-telc-temporal-clauses-work-and-daily-life` | `b1-temporal-clauses-eight-connectors` | `g-temporal` | grammar |
+| `b1-goethe-two-part-connectors` | `b1-telc-two-part-connectors` | `g-zweiteilige-konnektoren` | grammar |
+| `b1-genitive-and-wegen-trotz-waehrend-statt` | `b1-telc-genitive-and-wegen-trotz-waehrend-statt` | `g-genitiv` | grammar |
+| `b1-goethe-lassen-and-brauchen-zu` | `b1-telc-lassen-and-brauchen-zu` | `g-lassen-brauchen` | grammar |
+| `b1-goethe-word-order-middle-field-bracket` | `b1-telc-word-order-sentence-bracket` | `g-wortstellung` | grammar |
+| `b1-telc-word-order-sentence-bracket` | `b1-word-order-middle-field-and-bracket` | `g-wortstellung` | grammar |
+| `b1-goethe-vocab-travel-transport` | `b1-telc-vocab-travel-and-transport` | `t-reisen` | vocabulary |
+| `b1-telc-vocab-travel-and-transport` | `b1-vocab-travel-and-transport` | `t-reisen` | vocabulary |
+| `b1-goethe-vocab-offices-and-forms` | `b1-telc-vocab-offices-forms-applications` | `t-behoerden` | vocabulary |
+| `b1-telc-vocab-media-and-communication` | `b1-vocab-media-and-communication` | `t-medien` | vocabulary |
+| `b1-telc-vocab-education-and-learning` | `b1-vocab-education-and-learning` | `t-bildung` | vocabulary |
+| `b1-goethe-praeteritum-plusquamperfekt-stories` | `b1-praeteritum-and-plusquamperfekt-stories` | `g-plusquamperfekt` + `g-praeteritum` | grammar |
+| `b1-futur-i-plans-and-intentions` | `b1-goethe-futur-i-plans-intentions` | `g-futur-1` + `k-plaene` | grammar |
+| `b1-conditions-wenn-falls-and-wishes` | `b1-goethe-conditions-wenn-falls-konjunktiv-ii` | `g-konditional` + `g-konjunktiv-2` | grammar |
+| `b1-goethe-temporal-clauses-when-before-after` | `b1-temporal-clauses-eight-connectors` | `g-temporal` | grammar |
+| `b1-goethe-indirect-questions-phone-calls` | `b1-indirect-questions-on-the-phone` | `g-indirekte-fragen` + `k-telefonieren` | grammar |
+| `b1-goethe-reflexive-and-prepositional-verbs` | `b1-reflexive-and-prepositional-verbs` | `g-reflexive-verben` + `g-verben-praepositionen` | grammar |
+| `b1-goethe-word-order-middle-field-bracket` | `b1-word-order-middle-field-and-bracket` | `g-wortstellung` | grammar |
+| `b1-goethe-vocab-housing-renting` | `b1-vocab-housing-renting-moving` | `t-wohnen` | vocabulary |
+| `b1-goethe-vocab-health-and-advice` | `b1-vocab-health-doctor-and-advice` | `k-rat` + `t-gesundheit` | vocabulary |
+| `b1-goethe-vocab-travel-transport` | `b1-vocab-travel-and-transport` | `t-reisen` | vocabulary |
+| `b1-goethe-vocab-shopping-and-complaints` | `b1-vocab-shopping-and-complaints` | `k-beschwerde` + `t-einkaufen` | vocabulary |
+| `b1-goethe-vocab-family-and-feelings` | `b1-vocab-family-relationships-feelings` | `k-gefuehle` + `t-familie` | vocabulary |
+
+#### B2 links (32)
+
+| Lesson A | Lesson B | Items | Skill |
+|---|---|---|---|
+| `b2-goethe-passiv-zeitformen-zustandspassiv` | `b2-telc-passiv-zeitformen-zustandspassiv` | `g-passiv-erweitert` + `g-zustandspassiv` | grammar |
+| `b2-passiv-zeitformen-zustandspassiv` | `b2-telc-passiv-zeitformen-zustandspassiv` | `g-passiv-erweitert` + `g-zustandspassiv` | grammar |
+| `b2-goethe-passiversatzformen-man-lassen-zu-bar` | `b2-telc-passiversatzformen` | `g-passiv-ersatzformen` | grammar |
+| `b2-passiversatz-man-lassen-zu-bar-lich` | `b2-telc-passiversatzformen` | `g-passiv-ersatzformen` | grammar |
+| `b2-goethe-konjunktiv-2-vergangenheit-als-ob` | `b2-telc-konjunktiv-2-vergangenheit-als-ob` | `g-als-ob` + `g-konjunktiv-2-vergangenheit` | grammar |
+| `b2-konjunktiv-2-vergangenheit-als-ob` | `b2-telc-konjunktiv-2-vergangenheit-als-ob` | `g-als-ob` + `g-konjunktiv-2-vergangenheit` | grammar |
+| `b2-goethe-partizipialattribute-nominalisierung` | `b2-telc-partizipialattribute-nominalisierung` | `g-nominalisierung` + `g-partizipialattribute` | grammar |
+| `b2-goethe-konnektoren-indem-sodass-ohne-statt` | `b2-telc-konnektoren-indem-sodass-ohne-statt` | `g-konnektoren-modal-konsekutiv` | grammar |
+| `b2-konnektoren-indem-sodass-ohne-statt` | `b2-telc-konnektoren-indem-sodass-ohne-statt` | `g-konnektoren-modal-konsekutiv` | grammar |
+| `b2-goethe-modalpartikeln-doch-ja-mal-eben-halt` | `b2-telc-modalpartikeln-doch-ja-mal-eben` | `g-modalpartikeln` | grammar |
+| `b2-modalpartikeln-doch-ja-mal-eben-halt` | `b2-telc-modalpartikeln-doch-ja-mal-eben` | `g-modalpartikeln` | grammar |
+| `b2-goethe-vermutungen-modalverben-futur` | `b2-telc-subjektive-modalverben-futur-vermutung` | `g-futur-vermutung` + `g-modalverben-subjektiv` | grammar |
+| `b2-telc-subjektive-modalverben-futur-vermutung` | `b2-vermutung-behauptung-modalverben-futur` | `g-futur-vermutung` + `g-modalverben-subjektiv` | grammar |
+| `b2-goethe-infinitiv-vergangenheit-passiv` | `b2-telc-infinitiv-vergangenheit-passiv` | `g-infinitiv-vergangenheit-passiv` | grammar |
+| `b2-goethe-vocab-gesundheit-ernaehrung-stress` | `b2-telc-vocab-gesundheit-lebensstil` | `t-gesundheit-lebensstil` | vocabulary |
+| `b2-telc-vocab-gesundheit-lebensstil` | `b2-vocab-gesundheit-ernaehrung-stress` | `t-gesundheit-lebensstil` | vocabulary |
+| `b2-goethe-passiv-zeitformen-zustandspassiv` | `b2-passiv-zeitformen-zustandspassiv` | `g-passiv-erweitert` + `g-zustandspassiv` | grammar |
+| `b2-goethe-passiversatzformen-man-lassen-zu-bar` | `b2-passiversatz-man-lassen-zu-bar-lich` | `g-passiv-ersatzformen` | grammar |
+| `b2-goethe-konjunktiv-2-vergangenheit-als-ob` | `b2-konjunktiv-2-vergangenheit-als-ob` | `g-als-ob` + `g-konjunktiv-2-vergangenheit` | grammar |
+| `b2-goethe-konnektoren-indem-sodass-ohne-statt` | `b2-konnektoren-indem-sodass-ohne-statt` | `g-konnektoren-modal-konsekutiv` | grammar |
+| `b2-goethe-modalpartikeln-doch-ja-mal-eben-halt` | `b2-modalpartikeln-doch-ja-mal-eben-halt` | `g-modalpartikeln` | grammar |
+| `b2-goethe-n-deklination-relativsaetze-dessen-deren-wer` | `b2-relativsaetze-dessen-deren-wer-n-deklination` | `g-n-deklination-wiederholung` + `g-relativsaetze-erweitert` | grammar |
+| `b2-goethe-vermutungen-modalverben-futur` | `b2-vermutung-behauptung-modalverben-futur` | `g-futur-vermutung` + `g-modalverben-subjektiv` | grammar |
+| `b2-genitivpraepositionen-nomen-verb-formell` | `b2-goethe-genitivpraepositionen-nomen-verb-verbindungen` | `g-nomen-verb-verbindungen-formell` + `g-praepositionen-genitiv-erweitert` | grammar |
+| `b2-goethe-textverweise-feste-praepositionen` | `b2-textverweise-feste-praepositionen` | `g-nomen-adjektive-praepositionen` + `g-textverweise` | grammar |
+| `b2-goethe-vocab-klimawandel-klimaschutz` | `b2-vocab-klimaschutz-energiewende` | `t-nachhaltigkeit-klima` | vocabulary |
+| `b2-goethe-sprechen-vermuten-digitalisierung-ki` | `b2-vermuten-spekulieren-kuenstliche-intelligenz` | `k-vermuten-spekulieren` + `t-digitalisierung` | speaking |
+| `b2-goethe-sprechen-zusammenfassen-medien-werbung` | `b2-zusammenfassen-berichten-medien-werbung` | `k-zusammenfassen-berichten` + `t-medienkompetenz-werbung` | speaking |
+| `b2-formelle-anfrage-bildungswege` | `b2-goethe-schreiben-anfrage-bildungssystem` | `k-formelle-anfrage` + `t-bildungschancen` | writing |
+| `b2-goethe-vocab-gesundheit-ernaehrung-stress` | `b2-vocab-gesundheit-ernaehrung-stress` | `t-gesundheit-lebensstil` | vocabulary |
+| `b2-einwaende-entkraeften-verkehrspolitik` | `b2-goethe-sprechen-einwaende-mobilitaet` | `k-einwaende-entkraeften` + `t-mobilitaet` | speaking |
+| `b2-gespraech-steuern-politik-beteiligung` | `b2-goethe-sprechen-gespraech-steuern-politik` | `k-gespraech-steuern` + `t-politik-beteiligung` | speaking |
+
+#### C1 links (39)
+
+| Lesson A | Lesson B | Items | Skill |
+|---|---|---|---|
+| `c1-goethe-nominalstil-und-funktionsverbgefuege` | `c1-telc-nominalstil-funktionsverbgefuege` | `g-funktionsverbgefuege` + `g-nominalstil-verbalstil` | grammar |
+| `c1-goethe-konjunktiv-1-und-quellenangaben` | `c1-telc-konjunktiv-1-redewiedergabe` | `g-konjunktiv-1-indirekte-rede` + `g-redewiedergabe-distanzierung` | grammar |
+| `c1-konjunktiv-ersatzformen-und-quellenangaben` | `c1-telc-konjunktiv-1-redewiedergabe` | `g-konjunktiv-1-indirekte-rede` + `g-redewiedergabe-distanzierung` | grammar |
+| `c1-goethe-register-formell-neutral-umgangssprachlich` | `c1-telc-register-formell-neutral-umgangssprachlich` | `g-register` | grammar |
+| `c1-register-formell-neutral-umgangssprachlich` | `c1-telc-register-formell-neutral-umgangssprachlich` | `g-register` | grammar |
+| `c1-goethe-gewissheitsgrade-und-modalpartikeln` | `c1-telc-vermutungsgrade-modalpartikeln` | `g-modalitaet-vermutungsgrade` + `g-modalpartikeln-nuancen` | grammar |
+| `c1-telc-vermutungsgrade-modalpartikeln` | `c1-vermutungsgrade-und-partikelkombinationen` | `g-modalitaet-vermutungsgrade` + `g-modalpartikeln-nuancen` | grammar |
+| `c1-goethe-subjektloses-passiv-und-informationsstruktur` | `c1-telc-subjektloses-passiv-informationsstruktur` | `g-informationsstruktur` + `g-subjektloses-passiv` | grammar |
+| `c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung` | `c1-telc-vocab-wirtschaft-unternehmen` | `t-unternehmen-fuehrung` + `t-wirtschaft-globalisierung` | vocabulary |
+| `c1-telc-vocab-wirtschaft-unternehmen` | `c1-wortschatz-wirtschaft-und-unternehmensfuehrung` | `t-unternehmen-fuehrung` + `t-wirtschaft-globalisierung` | vocabulary |
+| `c1-goethe-vocab-technikethik-und-medienwandel` | `c1-telc-vocab-technikethik-medienwandel` | `t-journalismus-medienwandel` + `t-technikethik-ki` | vocabulary |
+| `c1-telc-vocab-technikethik-medienwandel` | `c1-wortschatz-technikethik-und-medienwandel` | `t-journalismus-medienwandel` + `t-technikethik-ki` | vocabulary |
+| `c1-goethe-vocab-sprache-identitaet-und-literatur` | `c1-telc-vocab-sprache-literatur` | `t-literatur-kulturdebatte` + `t-sprache-identitaet` | vocabulary |
+| `c1-telc-vocab-sprache-literatur` | `c1-wortschatz-sprache-identitaet-und-literatur` | `t-literatur-kulturdebatte` + `t-sprache-identitaet` | vocabulary |
+| `c1-goethe-vocab-psychologie-und-gesundheitswesen` | `c1-telc-vocab-psychologie-medizin` | `t-gesundheitssystem-medizin` + `t-psychologie-verhalten` | vocabulary |
+| `c1-telc-vocab-psychologie-medizin` | `c1-wortschatz-psychologie-und-gesundheitssystem` | `t-gesundheitssystem-medizin` + `t-psychologie-verhalten` | vocabulary |
+| `c1-goethe-vocab-recht-und-demokratie` | `c1-telc-vocab-recht-demokratie` | `t-demokratie-zivilgesellschaft` + `t-recht-gerechtigkeit` | vocabulary |
+| `c1-telc-vocab-recht-demokratie` | `c1-wortschatz-recht-und-demokratie` | `t-demokratie-zivilgesellschaft` + `t-recht-gerechtigkeit` | vocabulary |
+| `c1-goethe-vocab-energie-und-umweltpolitik` | `c1-telc-vocab-energie-umweltpolitik` | `t-energie-ressourcen` | vocabulary |
+| `c1-telc-vocab-energie-umweltpolitik` | `c1-wortschatz-energie-und-umweltpolitik` | `t-energie-ressourcen` | vocabulary |
+| `c1-goethe-vocab-erinnerungskultur-und-philosophie` | `c1-telc-vocab-geschichte-werte` | `t-geschichte-erinnerung` + `t-werte-philosophie` | vocabulary |
+| `c1-telc-vocab-geschichte-werte` | `c1-wortschatz-erinnerungskultur-und-werte` | `t-geschichte-erinnerung` + `t-werte-philosophie` | vocabulary |
+| `c1-grafiken-beschreiben-und-deuten` | `c1-telc-grafikbeschreibung-und-synthese` | `k-grafiken-beschreiben` | writing |
+| `c1-goethe-sprechen-moderieren-und-ueberzeugen` | `c1-telc-sprechen-moderieren-ueberzeugen` | `k-diskussion-moderieren` + `k-ueberzeugen-rhetorik` | speaking |
+| `c1-goethe-sprechen-relativieren-und-schlussfolgern` | `c1-telc-sprechen-relativieren-schlussfolgern` | `k-relativieren-einschraenken` + `k-schlussfolgern-empfehlen` | speaking |
+| `c1-goethe-erweiterte-partizipialattribute-gerundiv` | `c1-mehrstufige-partizipialattribute-und-gerundiv` | `g-gerundiv` + `g-partizipialattribute-erweitert` | grammar |
+| `c1-goethe-konjunktiv-1-und-quellenangaben` | `c1-konjunktiv-ersatzformen-und-quellenangaben` | `g-konjunktiv-1-indirekte-rede` + `g-redewiedergabe-distanzierung` | grammar |
+| `c1-goethe-register-formell-neutral-umgangssprachlich` | `c1-register-formell-neutral-umgangssprachlich` | `g-register` | grammar |
+| `c1-goethe-gewissheitsgrade-und-modalpartikeln` | `c1-vermutungsgrade-und-partikelkombinationen` | `g-modalitaet-vermutungsgrade` + `g-modalpartikeln-nuancen` | grammar |
+| `c1-genitivpraepositionen-und-feste-praepositionalphrasen` | `c1-goethe-genitivpraepositionen-und-feste-praepositionalphrasen` | `g-praepositionalphrasen-fest` + `g-praepositionen-genitiv-gehoben` | grammar |
+| `c1-goethe-wortbildung-und-substantivierung` | `c1-wortbildung-und-substantivierung` | `g-substantivierte-adjektive-partizipien` + `g-wortbildung` | grammar |
+| `c1-goethe-vocab-wissenschaft-und-hochschule` | `c1-wortschatz-wissenschaft-und-hochschule` | `t-hochschule-studium` + `t-wissenschaft-forschung` | vocabulary |
+| `c1-goethe-vocab-wirtschaft-und-unternehmensfuehrung` | `c1-wortschatz-wirtschaft-und-unternehmensfuehrung` | `t-unternehmen-fuehrung` + `t-wirtschaft-globalisierung` | vocabulary |
+| `c1-goethe-vocab-technikethik-und-medienwandel` | `c1-wortschatz-technikethik-und-medienwandel` | `t-journalismus-medienwandel` + `t-technikethik-ki` | vocabulary |
+| `c1-goethe-vocab-sprache-identitaet-und-literatur` | `c1-wortschatz-sprache-identitaet-und-literatur` | `t-literatur-kulturdebatte` + `t-sprache-identitaet` | vocabulary |
+| `c1-goethe-vocab-psychologie-und-gesundheitswesen` | `c1-wortschatz-psychologie-und-gesundheitssystem` | `t-gesundheitssystem-medizin` + `t-psychologie-verhalten` | vocabulary |
+| `c1-goethe-vocab-recht-und-demokratie` | `c1-wortschatz-recht-und-demokratie` | `t-demokratie-zivilgesellschaft` + `t-recht-gerechtigkeit` | vocabulary |
+| `c1-goethe-vocab-energie-und-umweltpolitik` | `c1-wortschatz-energie-und-umweltpolitik` | `t-energie-ressourcen` | vocabulary |
+| `c1-goethe-vocab-erinnerungskultur-und-philosophie` | `c1-wortschatz-erinnerungskultur-und-werte` | `t-geschichte-erinnerung` + `t-werte-philosophie` | vocabulary |
+
+### Known issues / follow-ups
+
+- **Existing exercise, wrong key (generic B1):** `b1-relative-clauses-cases__ex2` ("zu ___ Fachkompetenz") keys "dem" where the genitive "dessen" is needed. It is not counted for any label part.
+- **Existing exercise, wrong case cue (goethe B2):** `b2-goethe-meinungsausdruck-argumentationsstrukturen__ex1` cues "Meines Erachtens" as a Dativ phrase, but it is genitive.
+- **Existing B1 concept links that the new link rules would not allow:** 7 of the 17 existing B1 links join a lesson that this expansion lists only as a partial listing or supplement, so completing it marks the linked telc lesson done although it covers only part of the item: `b1-goethe-subjunctive-ii-advice-opinions` ↔ `b1-telc-advice-asking-and-giving`, `b1-goethe-subordinate-clauses-final-consecutive` ↔ `b1-telc-purpose-clauses-um-zu-damit`, `b1-relative-clauses-cases` ↔ `b1-telc-relative-clauses-housing-and-services`, `b1-relative-clauses-prepositions` ↔ `b1-telc-relative-clauses-housing-and-services`, `b1-subjunctive-ii-wishes-hypotheticals` ↔ `b1-telc-konjunktiv-ii-wishes-and-unreal-conditions`, `b1-subordinate-clauses-temporal` ↔ `b1-telc-temporal-clauses-work-and-daily-life` and `b1-telc-two-part-connectors` ↔ `b1-two-part-connectors`. They were left unchanged, as the expansion required; whether to remove them is a decision for later.
+- **Label and count mismatches in existing lessons:** the per-track notes for telc B2, goethe A2, goethe B2 and goethe C1 list existing lessons whose titles or explanations give the wrong Teil number, item count or replay count. The lessons are credited by their real format.
+
+All of these were left unchanged, because existing lessons must not change in this expansion.
+
 ## telc A1
 
 The telc A1 seed now has 46 lessons in 4 milestones; 28 of them are new in this expansion. Every one of the 36 inventory items and all 11 exam parts, plus the Sprachbausteine practice item, are covered by at least one lesson.
@@ -910,6 +1112,7 @@ The goethe A2 seed now has 45 lessons in 4 milestones; 22 of them are new in thi
 ### 3. Concept links added
 
 None for goethe A2. Concept links across tracks are added in the final task of the expansion.
+
 ### 4. Notes
 
 - The existing lessons were credited only where their explanation teaches the item (and every part its label names) and at least 2 exercises practise it. A named part with only 1 practice counted as a gap (war and hatte in the Präteritum, and dass clauses). Items whose label names a part the old lesson does not teach have a new lesson alongside the existing one:
@@ -1080,6 +1283,7 @@ The goethe B1 seed now has 51 lessons in 4 milestones; 28 of them are new in thi
 ### 3. Concept links added
 
 None for goethe B1. Concept links across tracks are added in the final task of the expansion.
+
 ### 4. Notes
 
 - The existing lessons were credited only where their explanation teaches the item and at least 2 exercises practise it. Every part a label names needs at least 2 keyed practices.

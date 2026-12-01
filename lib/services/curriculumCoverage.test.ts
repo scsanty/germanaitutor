@@ -18,9 +18,6 @@ type InventoryItem = { id: string; kind: string; label: string; labelDe: string 
 type Coverage = Record<string, string[]> & { _new?: string[] };
 type Exercise = SeedFile['exercises'][number];
 
-// Each content task adds its key here once its coverage map is complete (Task 16 removes the gate).
-const DONE = new Set(['telc-b1', 'telc-a1', 'telc-a2', 'telc-b2', 'telc-c1', 'generic-a1', 'generic-a2', 'goethe-a1', 'goethe-a2', 'goethe-b1', 'goethe-b2', 'goethe-c1', 'generic-b2', 'generic-c1', 'generic-b1']);
-
 const TYPES_BY_SKILL: Record<string, string[]> = {
   grammar: ['multiple_choice', 'fill_blank', 'cloze'],
   vocabulary: ['multiple_choice', 'fill_blank', 'cloze', 'flashcard'],
@@ -102,11 +99,11 @@ describe.each(cases)('coverage %s %s', (track, level) => {
     expect(text).toBe(JSON.stringify(JSON.parse(text), null, 2) + '\n');
   });
 
-  it.skipIf(!DONE.has(key))('covers every inventory item and exam part', () => {
+  it('covers every inventory item and exam part', () => {
     for (const id of [...inventory.map((i) => i.id), ...examItems]) expect(coverage[id]?.length ?? 0, id).toBeGreaterThan(0);
   });
 
-  it.skipIf(!DONE.has(key))('has exactly the inventory and exam items as keys', () => {
+  it('has exactly the inventory and exam items as keys', () => {
     const expected = [...new Set([...inventory.map((i) => i.id), ...examItems, '_new'])].sort();
     expect(Object.keys(coverage).sort()).toEqual(expected);
   });
@@ -119,7 +116,7 @@ describe.each(cases)('coverage %s %s', (track, level) => {
     }
   });
 
-  it.skipIf(!DONE.has(key))('maps every lesson', () => {
+  it('maps every lesson', () => {
     for (const id of lessonIds) expect(mapped.has(id), `${id} is not mapped`).toBe(true);
   });
 
