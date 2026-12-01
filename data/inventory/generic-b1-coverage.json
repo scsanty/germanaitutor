@@ -93,25 +93,43 @@
   "t-einkaufen": [
     "b1-vocab-shopping-and-complaints"
   ],
-  "t-essen": [],
-  "t-geld": [],
-  "t-behoerden": [],
-  "t-medien": [],
-  "t-bildung": [],
+  "t-essen": [
+    "b1-vocab-food-restaurants-and-suggestions"
+  ],
+  "t-geld": [
+    "b1-vocab-money-banking-offices-forms"
+  ],
+  "t-behoerden": [
+    "b1-vocab-money-banking-offices-forms"
+  ],
+  "t-medien": [
+    "b1-vocab-media-and-communication"
+  ],
+  "t-bildung": [
+    "b1-vocab-education-and-learning"
+  ],
   "t-umwelt": [
     "b1-vocab-environment-sustainability"
   ],
   "t-technik": [
     "b1-vocab-digital-media-technology"
   ],
-  "t-freizeit": [],
-  "t-familie": [],
-  "t-feste": [],
+  "t-freizeit": [
+    "b1-vocab-leisure-culture-festivals"
+  ],
+  "t-familie": [
+    "b1-vocab-family-relationships-feelings"
+  ],
+  "t-feste": [
+    "b1-vocab-leisure-culture-festivals"
+  ],
   "k-meinung": [
     "b1-writing-argumentative-forum-post"
   ],
   "k-zustimmen-widersprechen": [],
-  "k-vorschlaege": [],
+  "k-vorschlaege": [
+    "b1-vocab-food-restaurants-and-suggestions"
+  ],
   "k-beschwerde": [
     "b1-vocab-shopping-and-complaints"
   ],
@@ -122,7 +140,9 @@
   "k-plaene": [
     "b1-futur-i-plans-and-intentions"
   ],
-  "k-gefuehle": [],
+  "k-gefuehle": [
+    "b1-vocab-family-relationships-feelings"
+  ],
   "k-telefonieren": [
     "b1-indirect-questions-on-the-phone"
   ],
@@ -161,6 +181,12 @@
     "b1-vocab-housing-renting-moving",
     "b1-vocab-health-doctor-and-advice",
     "b1-vocab-travel-and-transport",
-    "b1-vocab-shopping-and-complaints"
+    "b1-vocab-shopping-and-complaints",
+    "b1-vocab-food-restaurants-and-suggestions",
+    "b1-vocab-money-banking-offices-forms",
+    "b1-vocab-media-and-communication",
+    "b1-vocab-education-and-learning",
+    "b1-vocab-leisure-culture-festivals",
+    "b1-vocab-family-relationships-feelings"
   ]
 }
