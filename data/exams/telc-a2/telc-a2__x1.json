@@ -1,0 +1,742 @@
+{
+  "examId": "telc-a2__x1",
+  "formatId": "telc-a2",
+  "version": "1",
+  "parts": {
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Mitarbeiter m] Guten Tag, Herr Wagner, hier ist die Autowerkstatt Becker.\n[Mitarbeiter m] Ihr Auto ist leider noch nicht fertig. Wir warten noch auf ein Ersatzteil, und das kommt erst am Mittwoch.\n[Mitarbeiter m] Sie können das Auto dann am Donnerstag ab zehn Uhr bei uns abholen. Am Freitag haben wir übrigens geschlossen.\n[Mitarbeiter m] Auf Wiederhören!\n[Ansage f] Text 2.\n[Anrufer m] Hallo, hier ist Sven. Es geht um Sonntag.\n[Anrufer m] Normalerweise treffen wir uns ja zum Joggen am Parkplatz. Aber dort ist am Sonntag das Stadtfest, und alles ist gesperrt.\n[Anrufer m] Lass uns doch an der alten Brücke treffen, um neun Uhr wie immer. Bis dann!\n[Ansage f] Text 3.\n[Mitarbeiterin f] Guten Tag, hier ist die Praxis für Physiotherapie Wendt. Sie haben am Montag um acht Uhr Ihren ersten Termin bei uns.\n[Mitarbeiterin f] Ihre Versichertenkarte haben wir schon, die brauchen Sie nicht noch einmal. Ein Handtuch bekommen Sie bei uns.\n[Mitarbeiterin f] Bitte bringen Sie aber unbedingt das Rezept von Ihrem Arzt mit. Vielen Dank und bis Montag!\n[Ansage f] Text 4.\n[Mitarbeiter m] Guten Tag, Frau Celik, hier ist das Reisebüro Sonnenschein.\n[Mitarbeiter m] Ihr Flug nach Lissabon am Samstag ist leider verschoben. Sie fliegen nicht um sechs Uhr vierzig, sondern erst um acht Uhr vierzig.\n[Mitarbeiter m] Bitte seien Sie trotzdem zwei Stunden vor dem Abflug am Flughafen. Gute Reise!\n[Ansage f] Text 5.\n[Erzieherin f] Hallo, Frau Petersen, hier ist Maria vom Kindergarten Sonnenblume.\n[Erzieherin f] Am Freitag machen wir mit den Kindern einen Ausflug in den Wald. Das Essen bringen wir mit, und Geld brauchen die Kinder nicht.\n[Erzieherin f] Es soll aber regnen. Geben Sie Ihrem Sohn deshalb bitte eine Regenjacke mit. Danke und tschüs!",
+        "questions": [
+          {
+            "question": "Autowerkstatt Becker – Auto abholen am:",
+            "options": [
+              "Mittwoch",
+              "Donnerstag",
+              "Freitag"
+            ],
+            "correctIndex": 1,
+            "evidence": "Sie können das Auto dann am Donnerstag ab zehn Uhr bei uns abholen."
+          },
+          {
+            "question": "Sven – Joggen am Sonntag, Treffpunkt:",
+            "options": [
+              "an der alten Brücke",
+              "am Parkplatz",
+              "vor dem Stadion"
+            ],
+            "correctIndex": 0,
+            "evidence": "Lass uns doch an der alten Brücke treffen"
+          },
+          {
+            "question": "Physiotherapie Wendt – bitte mitbringen:",
+            "options": [
+              "ein Handtuch",
+              "die Versichertenkarte",
+              "das Rezept"
+            ],
+            "correctIndex": 2,
+            "evidence": "Bitte bringen Sie aber unbedingt das Rezept von Ihrem Arzt mit."
+          },
+          {
+            "question": "Reisebüro Sonnenschein – Abflug am Samstag um:",
+            "options": [
+              "6.40 Uhr",
+              "8.40 Uhr",
+              "8.10 Uhr"
+            ],
+            "correctIndex": 1,
+            "evidence": "sondern erst um acht Uhr vierzig"
+          },
+          {
+            "question": "Kindergarten Sonnenblume – Ausflug am Freitag, das Kind braucht:",
+            "options": [
+              "eine Regenjacke",
+              "Geld",
+              "etwas zu essen"
+            ],
+            "correctIndex": 0,
+            "evidence": "Geben Sie Ihrem Sohn deshalb bitte eine Regenjacke mit."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The spare part arrives on Wednesday; the car can be picked up on Thursday: \"Sie können das Auto dann am Donnerstag ab zehn Uhr bei uns abholen.\" On Friday the garage is closed.",
+          "de": "Das Ersatzteil kommt am Mittwoch. Abholen kann man das Auto am Donnerstag: „Sie können das Auto dann am Donnerstag ab zehn Uhr bei uns abholen.“ Am Freitag ist die Werkstatt geschlossen."
+        },
+        {
+          "en": "They usually meet at the car park, but it is closed for the town festival. Sven suggests: \"Lass uns doch an der alten Brücke treffen\".",
+          "de": "Normalerweise treffen sie sich am Parkplatz, aber dort ist das Stadtfest. Sven sagt: „Lass uns doch an der alten Brücke treffen“."
+        },
+        {
+          "en": "The practice already has the insurance card and provides a towel. You must bring the prescription: \"Bitte bringen Sie aber unbedingt das Rezept von Ihrem Arzt mit.\"",
+          "de": "Die Versichertenkarte hat die Praxis schon, und ein Handtuch bekommt man dort. Mitbringen muss man das Rezept: „Bitte bringen Sie aber unbedingt das Rezept von Ihrem Arzt mit.“"
+        },
+        {
+          "en": "The flight was moved: \"nicht um sechs Uhr vierzig, sondern erst um acht Uhr vierzig\". 6.40 is the old time.",
+          "de": "Der Flug ist verschoben: „nicht um sechs Uhr vierzig, sondern erst um acht Uhr vierzig“. 6.40 Uhr ist die alte Zeit."
+        },
+        {
+          "en": "The kindergarten brings the food and the children need no money. Because of the rain: \"Geben Sie Ihrem Sohn deshalb bitte eine Regenjacke mit.\"",
+          "de": "Das Essen bringt der Kindergarten mit, und Geld brauchen die Kinder nicht. Wegen des Regens: „Geben Sie Ihrem Sohn deshalb bitte eine Regenjacke mit.“"
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Moderatorin f] Und jetzt das Wetter für das Wochenende.\n[Moderatorin f] Am Samstag scheint überall die Sonne, und es wird bis zu zweiundzwanzig Grad warm.\n[Moderatorin f] Am Sonntag wird es kühler, und ab Mittag regnet es im ganzen Land. Wind gibt es an beiden Tagen kaum.\n[Ansage f] Text 2.\n[Reporter m] Am Samstag ist in der Altstadt wieder das große Weinfest.\n[Reporter m] Die Altstadt ist deshalb den ganzen Tag für Autos gesperrt. Auch am Bahnhof gibt es kaum freie Parkplätze.\n[Reporter m] Besucher parken bitte auf dem großen Parkplatz am Stadion. Von dort fährt alle fünfzehn Minuten ein kostenloser Bus zum Fest.\n[Ansage f] Text 3.\n[Moderator m] Eine gute Nachricht für alle, die am Wochenende gern lange unterwegs sind.\n[Moderator m] Ab dem ersten Juni fahren die Stadtbusse am Freitag und am Samstag auch in der Nacht, jede Stunde bis vier Uhr morgens.\n[Moderator m] Die Tickets kosten aber genauso viel wie am Tag. Zum Flughafen fahren die Nachtbusse leider nicht.\n[Ansage f] Text 4.\n[Reporterin f] Der Zirkus Stella ist noch bis Sonntag auf der Festwiese am Fluss.\n[Reporterin f] Die Vorstellungen sind jeden Tag um sechzehn Uhr, am Samstag auch um zwanzig Uhr.\n[Reporterin f] Kinder unter sechs Jahren zahlen keinen Eintritt. Ältere Kinder zahlen acht Euro, Erwachsene zwölf Euro.\n[Ansage f] Text 5.\n[Moderatorin f] Ist Ihr Fahrrad fit für den Frühling? Am Mittwoch prüft der Fahrradclub auf dem Marktplatz Licht, Bremsen und Reifen.\n[Moderatorin f] Die Kontrolle ist kostenlos, und auch kleine Reparaturen kosten nichts.\n[Moderatorin f] Nur neue Teile, zum Beispiel eine neue Lampe, müssen Sie selbst bezahlen. Kommen Sie zwischen zehn und vierzehn Uhr vorbei.",
+        "questions": [
+          {
+            "question": "Wie wird das Wetter am Sonntag?",
+            "options": [
+              "sonnig und warm",
+              "kühl und regnerisch",
+              "sehr windig"
+            ],
+            "correctIndex": 1,
+            "evidence": "Am Sonntag wird es kühler, und ab Mittag regnet es im ganzen Land."
+          },
+          {
+            "question": "Wo sollen die Besucher des Weinfests parken?",
+            "options": [
+              "am Bahnhof",
+              "in der Altstadt",
+              "am Stadion"
+            ],
+            "correctIndex": 2,
+            "evidence": "Besucher parken bitte auf dem großen Parkplatz am Stadion."
+          },
+          {
+            "question": "Was ist ab Juni neu?",
+            "options": [
+              "Die Busse sind kostenlos.",
+              "Die Busse fahren auch nachts.",
+              "Die Busse fahren zum Flughafen."
+            ],
+            "correctIndex": 1,
+            "evidence": "fahren die Stadtbusse am Freitag und am Samstag auch in der Nacht"
+          },
+          {
+            "question": "Wer darf kostenlos in den Zirkus?",
+            "options": [
+              "Kinder unter sechs Jahren",
+              "alle Schulkinder",
+              "Familien am Samstag"
+            ],
+            "correctIndex": 0,
+            "evidence": "Kinder unter sechs Jahren zahlen keinen Eintritt."
+          },
+          {
+            "question": "Was müssen die Radfahrer am Mittwoch bezahlen?",
+            "options": [
+              "die Kontrolle",
+              "kleine Reparaturen",
+              "neue Teile"
+            ],
+            "correctIndex": 2,
+            "evidence": "Nur neue Teile, zum Beispiel eine neue Lampe, müssen Sie selbst bezahlen."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Saturday is sunny and warm, but \"Am Sonntag wird es kühler, und ab Mittag regnet es im ganzen Land.\" There is hardly any wind.",
+          "de": "Am Samstag ist es sonnig und warm, aber „Am Sonntag wird es kühler, und ab Mittag regnet es im ganzen Land.“ Wind gibt es kaum."
+        },
+        {
+          "en": "The old town is closed to cars and there is hardly any space at the station: \"Besucher parken bitte auf dem großen Parkplatz am Stadion.\"",
+          "de": "Die Altstadt ist für Autos gesperrt, und am Bahnhof gibt es kaum Parkplätze: „Besucher parken bitte auf dem großen Parkplatz am Stadion.“"
+        },
+        {
+          "en": "From June the city buses also run \"in der Nacht\" on Fridays and Saturdays. Tickets cost the same as during the day, and the night buses do not go to the airport.",
+          "de": "Ab Juni fahren die Stadtbusse am Freitag und Samstag „auch in der Nacht“. Die Tickets kosten so viel wie am Tag, und zum Flughafen fahren die Nachtbusse nicht."
+        },
+        {
+          "en": "\"Kinder unter sechs Jahren zahlen keinen Eintritt.\" Older children pay eight euros.",
+          "de": "„Kinder unter sechs Jahren zahlen keinen Eintritt.“ Ältere Kinder zahlen acht Euro."
+        },
+        {
+          "en": "The check and small repairs are free. \"Nur neue Teile … müssen Sie selbst bezahlen.\"",
+          "de": "Die Kontrolle und kleine Reparaturen kosten nichts. „Nur neue Teile … müssen Sie selbst bezahlen.“"
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Nina f] Marco, ab Montag sind viele Kollegen im Urlaub. Ich schreibe gerade den Plan für die Vertretungen. Weißt du, wohin Frau Berger fährt?\n[Marco m] Frau Berger wollte erst nach Spanien fliegen, aber im August ist es ihr dort zu heiß.\n[Marco m] Jetzt fährt sie mit ihrem Mann in die Berge. Die beiden wandern zwei Wochen in Österreich.\n[Nina f] Schön. Und Herr Kühn? Fährt er wieder an die Ostsee?\n[Marco m] Nein, dieses Jahr nicht. Sein Sohn heiratet im August, deshalb bleibt er die ganze Zeit zu Hause und hilft bei der Hochzeit.\n[Nina f] Ach, wie schön. Und Katja? Sie hat doch immer so verrückte Ideen.\n[Marco m] Ja, Katja fährt mit dem Fahrrad von Passau bis nach Wien, jeden Tag ungefähr sechzig Kilometer. Sie hat sich extra ein neues Rad gekauft.\n[Nina f] Toll! Und Ömer? Fliegt er wieder zu seinen Eltern in die Türkei?\n[Marco m] Nein, diesmal nicht. Er möchte endlich besser Englisch sprechen. Darum macht er zwei Wochen lang einen Sprachkurs in Irland.\n[Nina f] Und der Chef? Herr Wolf hat doch auch Urlaub, oder?\n[Marco m] Ja, er fliegt nach Kanada. Seine Tochter wohnt seit einem Jahr in Toronto, und er besucht sie dort zum ersten Mal.\n[Nina f] Schön für ihn. Und du, Marco?\n[Marco m] Ich bleibe hier in der Gegend und gehe mit meinen Kindern am See zelten. Und du fährst an die Ostsee, oder?\n[Nina f] Genau, mit meiner Schwester. Aber vorher muss ich diesen Plan fertig machen!",
+        "questions": [
+          {
+            "question": "Was macht Frau Berger im Urlaub?",
+            "options": [
+              "a) an die Ostsee fahren",
+              "b) einen Sprachkurs machen",
+              "c) in die Berge fahren",
+              "d) nach Spanien fliegen",
+              "e) zu Hause bleiben",
+              "f) nach Paris fahren",
+              "g) eine Radtour machen",
+              "h) am See zelten",
+              "i) die Familie besuchen"
+            ],
+            "correctIndex": 2,
+            "evidence": "Jetzt fährt sie mit ihrem Mann in die Berge."
+          },
+          {
+            "question": "Was macht Herr Kühn?",
+            "options": [
+              "a) an die Ostsee fahren",
+              "b) einen Sprachkurs machen",
+              "c) in die Berge fahren",
+              "d) nach Spanien fliegen",
+              "e) zu Hause bleiben",
+              "f) nach Paris fahren",
+              "g) eine Radtour machen",
+              "h) am See zelten",
+              "i) die Familie besuchen"
+            ],
+            "correctIndex": 4,
+            "evidence": "deshalb bleibt er die ganze Zeit zu Hause"
+          },
+          {
+            "question": "Was macht Katja?",
+            "options": [
+              "a) an die Ostsee fahren",
+              "b) einen Sprachkurs machen",
+              "c) in die Berge fahren",
+              "d) nach Spanien fliegen",
+              "e) zu Hause bleiben",
+              "f) nach Paris fahren",
+              "g) eine Radtour machen",
+              "h) am See zelten",
+              "i) die Familie besuchen"
+            ],
+            "correctIndex": 6,
+            "evidence": "Katja fährt mit dem Fahrrad von Passau bis nach Wien"
+          },
+          {
+            "question": "Was macht Ömer?",
+            "options": [
+              "a) an die Ostsee fahren",
+              "b) einen Sprachkurs machen",
+              "c) in die Berge fahren",
+              "d) nach Spanien fliegen",
+              "e) zu Hause bleiben",
+              "f) nach Paris fahren",
+              "g) eine Radtour machen",
+              "h) am See zelten",
+              "i) die Familie besuchen"
+            ],
+            "correctIndex": 1,
+            "evidence": "Darum macht er zwei Wochen lang einen Sprachkurs in Irland."
+          },
+          {
+            "question": "Was macht Herr Wolf?",
+            "options": [
+              "a) an die Ostsee fahren",
+              "b) einen Sprachkurs machen",
+              "c) in die Berge fahren",
+              "d) nach Spanien fliegen",
+              "e) zu Hause bleiben",
+              "f) nach Paris fahren",
+              "g) eine Radtour machen",
+              "h) am See zelten",
+              "i) die Familie besuchen"
+            ],
+            "correctIndex": 8,
+            "evidence": "Seine Tochter wohnt seit einem Jahr in Toronto, und er besucht sie dort zum ersten Mal."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Frau Berger first wanted to fly to Spain, but it is too hot there in August. Now: \"Jetzt fährt sie mit ihrem Mann in die Berge.\"",
+          "de": "Frau Berger wollte zuerst nach Spanien, aber dort ist es ihr zu heiß. Jetzt gilt: „Jetzt fährt sie mit ihrem Mann in die Berge.“"
+        },
+        {
+          "en": "Herr Kühn does not go to the Baltic Sea this year. His son is getting married, \"deshalb bleibt er die ganze Zeit zu Hause\".",
+          "de": "Herr Kühn fährt dieses Jahr nicht an die Ostsee. Sein Sohn heiratet, „deshalb bleibt er die ganze Zeit zu Hause“."
+        },
+        {
+          "en": "Katja cycles from Passau to Vienna: \"Katja fährt mit dem Fahrrad von Passau bis nach Wien\". That is a cycling tour.",
+          "de": "Katja fährt mit dem Fahrrad von Passau bis nach Wien. Das ist eine Radtour."
+        },
+        {
+          "en": "Ömer does not visit his parents in Turkey this time. He wants to speak better English: \"Darum macht er zwei Wochen lang einen Sprachkurs in Irland.\"",
+          "de": "Ömer fliegt diesmal nicht zu seinen Eltern. Er möchte besser Englisch sprechen: „Darum macht er zwei Wochen lang einen Sprachkurs in Irland.“"
+        },
+        {
+          "en": "Herr Wolf flies to Canada to see his daughter: \"er besucht sie dort zum ersten Mal\". He visits family. Camping at the lake is Marco's plan, and the Baltic Sea is Nina's.",
+          "de": "Herr Wolf fliegt nach Kanada zu seiner Tochter: „er besucht sie dort zum ersten Mal“. Er besucht also die Familie. Am See zelten will Marco, an die Ostsee fährt Nina."
+        }
+      ]
+    },
+    "lesen-1": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Volkshochschule am Ring – Wegweiser\n\n4. Stock: Lehrküche und Kochkurse · Kurse „Gesund essen“ · Nähwerkstatt\n\n3. Stock: Computerräume · Kurse für Word und Excel · Bewerbungstraining (Lebenslauf und Anschreiben) · Fotowerkstatt\n\n2. Stock: Sprachkurse: Deutsch, Englisch, Spanisch, Türkisch · Einstufungstests für alle Sprachkurse · Prüfungsbüro\n\n1. Stock: Musikraum · Malatelier · Tanzsaal · Yoga und Gymnastik\n\nErdgeschoss: Anmeldung und Kasse · Information · Cafeteria · Kinderbetreuung während der Kurse\n\nUntergeschoss: Fahrradkeller · Garderobe und Schließfächer · Fundbüro",
+        "questions": [
+          {
+            "question": "Sie suchen eine neue Arbeit und möchten lernen, wie man gute Unterlagen für eine Firma schreibt.",
+            "options": [
+              "2. Stock",
+              "3. Stock",
+              "anderer Stock"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Sie haben gestern nach dem Kurs Ihren Schal vergessen. Vielleicht hat ihn jemand gefunden.",
+            "options": [
+              "Erdgeschoss",
+              "1. Stock",
+              "anderer Stock"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Sie möchten einen Spanischkurs machen. Vorher möchten Sie testen, wie gut Ihr Spanisch schon ist.",
+            "options": [
+              "2. Stock",
+              "Erdgeschoss",
+              "anderer Stock"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Sie haben einen Kurs gefunden und möchten die Kursgebühr bar bezahlen.",
+            "options": [
+              "4. Stock",
+              "Erdgeschoss",
+              "anderer Stock"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Sie möchten sich selbst eine Hose machen.",
+            "options": [
+              "1. Stock",
+              "3. Stock",
+              "anderer Stock"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Application documents are taught on the 3rd floor: \"3. Stock: … Bewerbungstraining (Lebenslauf und Anschreiben)\". The 2nd floor only has language courses.",
+          "de": "Bewerbungen lernt man im 3. Stock: „Bewerbungstraining (Lebenslauf und Anschreiben)“. Im 2. Stock gibt es nur Sprachkurse."
+        },
+        {
+          "en": "Lost things go to the lost property office in the basement: \"Untergeschoss: … Fundbüro\". The basement is not a or b, so the answer is c.",
+          "de": "Verlorene Sachen sind im Fundbüro im Untergeschoss. Das Untergeschoss steht nicht bei a oder b, also ist c richtig."
+        },
+        {
+          "en": "Testing your level is a placement test: \"2. Stock: … Einstufungstests für alle Sprachkurse\". The information desk on the ground floor does not test you.",
+          "de": "Das Niveau testet man mit einem Einstufungstest: „2. Stock: … Einstufungstests für alle Sprachkurse“. Die Information im Erdgeschoss macht keine Tests."
+        },
+        {
+          "en": "You pay at the cash desk on the ground floor: \"Erdgeschoss: Anmeldung und Kasse\".",
+          "de": "Bezahlen kann man an der Kasse im Erdgeschoss: „Anmeldung und Kasse“."
+        },
+        {
+          "en": "Sewing is on the 4th floor: \"4. Stock: … Nähwerkstatt\". The 4th floor is not a or b, so the answer is c. The 1st floor has painting, not sewing.",
+          "de": "Nähen kann man in der Nähwerkstatt im 4. Stock. Der 4. Stock steht nicht bei a oder b, also ist c richtig. Im 1. Stock gibt es ein Malatelier, aber keine Nähwerkstatt."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Reparieren statt wegwerfen: das Reparatur-Café in Lindenau\n\nDer Toaster geht nicht mehr, die Hose hat ein Loch, die Lampe ist kaputt? Viele Menschen werfen solche Sachen einfach weg und kaufen neue. Im Reparatur-Café im Gemeindehaus von Lindenau ist das anders: Hier reparieren die Besucher ihre Sachen zusammen mit Helfern.\n\nDas Café gibt es seit einem Jahr. Die Idee hatte Günter Maaß. Er hat vierzig Jahre lang als Elektriker gearbeitet und ist jetzt Rentner. „Ich wollte etwas Sinnvolles machen und nicht nur zu Hause sitzen“, sagt er. Heute helfen ihm zwölf Frauen und Männer, zum Beispiel eine Schneiderin und zwei Studenten, die sich gut mit Computern auskennen.\n\nDas Reparatur-Café ist jeden ersten Samstag im Monat von 14 bis 18 Uhr geöffnet. Die Hilfe kostet nichts, aber viele Besucher geben eine kleine Spende. Mit diesem Geld kauft das Team neues Werkzeug. Ersatzteile müssen die Besucher selbst mitbringen.\n\nNicht alles kann man reparieren: Ungefähr jede dritte Sache bleibt kaputt. Trotzdem kommen jedes Mal mehr als fünfzig Besucher. Und während sie warten, gibt es Kaffee und selbst gebackenen Kuchen.",
+        "questions": [
+          {
+            "question": "Im Reparatur-Café reparieren die Besucher ihre Sachen nicht allein.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Günter Maaß arbeitet noch als Elektriker.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Das Café ist an jedem Samstag geöffnet.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Von den Spenden kauft das Team Werkzeug.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Im Reparatur-Café kann man alle kaputten Sachen reparieren.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "True. \"Hier reparieren die Besucher ihre Sachen zusammen mit Helfern.\"",
+          "de": "Richtig. „Hier reparieren die Besucher ihre Sachen zusammen mit Helfern.“"
+        },
+        {
+          "en": "False. He worked as an electrician for forty years \"und ist jetzt Rentner\".",
+          "de": "Falsch. Er hat vierzig Jahre als Elektriker gearbeitet „und ist jetzt Rentner“."
+        },
+        {
+          "en": "False. It is open only \"jeden ersten Samstag im Monat\".",
+          "de": "Falsch. Das Café ist nur „jeden ersten Samstag im Monat“ geöffnet."
+        },
+        {
+          "en": "True. \"Mit diesem Geld kauft das Team neues Werkzeug.\"",
+          "de": "Richtig. „Mit diesem Geld kauft das Team neues Werkzeug.“"
+        },
+        {
+          "en": "False. \"Nicht alles kann man reparieren: Ungefähr jede dritte Sache bleibt kaputt.\"",
+          "de": "Falsch. „Nicht alles kann man reparieren: Ungefähr jede dritte Sache bleibt kaputt.“"
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Sie haben einen Hund und fahren für zwei Wochen in den Urlaub. Jemand soll in dieser Zeit für Ihren Hund sorgen.",
+          "Sie möchten Gitarre spielen lernen. Sie haben aber nur am Wochenende Zeit.",
+          "Ihre Mutter ist 68 Jahre alt. Sie hat einen Computer bekommen und möchte lernen, wie man E-Mails schreibt.",
+          "Ihre Tochter heiratet. Sie suchen einen Raum für eine Feier mit 80 Gästen.",
+          "Die Wände in Ihrer Wohnung sind schmutzig und sollen wieder weiß werden. Sie möchten das nicht selbst machen."
+        ],
+        "targets": [
+          "Hundeschule Pfote: Kurse für junge Hunde bis 1 Jahr. Ihr Hund lernt „Sitz“, „Platz“ und „Bleib“. Dienstags und donnerstags um 18 Uhr auf dem Platz am Sportpark.",
+          "Malerbetrieb Farbenfroh: Wir streichen Wände, Decken und Türen – schnell, sauber und zu fairen Preisen. Kostenloses Angebot unter Tel. 0621 448812.",
+          "Klavier und Gitarre: Einzelunterricht für Kinder und Erwachsene, montags bis freitags von 15 bis 20 Uhr. Musikstudio Melodie, Gartenstraße 9.",
+          "Restaurant Krone: Feiern Sie bei uns! Unser gemütlicher Saal hat Platz für bis zu 30 Personen. Wir kochen ein Menü nach Ihren Wünschen.",
+          "Musikschule Saitenklang: Gitarre für Anfänger in kleinen Gruppen, samstags von 10 bis 12 Uhr. Die Gitarre können Sie bei uns leihen.",
+          "Hundepension Waldblick: Sie verreisen? Wir kümmern uns um Ihren Hund – für einen Tag oder für mehrere Wochen. Großer Garten, lange Spaziergänge.",
+          "Malkurs „Aquarell“ für Erwachsene: Wir malen Blumen und Landschaften. Mittwochs von 19 bis 21 Uhr im Kulturhaus. Material bitte mitbringen.",
+          "Neu im Internet? Computerkurs für Seniorinnen und Senioren: E-Mails schreiben, Fotos schicken, im Internet suchen. Vormittags, in kleinen Gruppen, Stadtteilzentrum Ost."
+        ],
+        "answers": [
+          5,
+          4,
+          7,
+          null,
+          1
+        ],
+        "allowNone": true
+      },
+      "explanations": [
+        {
+          "en": "Ad f: the boarding kennel looks after your dog \"für einen Tag oder für mehrere Wochen\" while you travel. Ad a is only a training course for young dogs.",
+          "de": "Anzeige f: Die Hundepension kümmert sich um Ihren Hund, wenn Sie verreisen, „für einen Tag oder für mehrere Wochen“. Anzeige a ist nur ein Kurs für junge Hunde."
+        },
+        {
+          "en": "Ad e: guitar for beginners \"samstags von 10 bis 12 Uhr\". Ad c is only Monday to Friday.",
+          "de": "Anzeige e: Gitarre für Anfänger „samstags von 10 bis 12 Uhr“. Anzeige c ist nur von Montag bis Freitag."
+        },
+        {
+          "en": "Ad h: a computer course for senior citizens, including \"E-Mails schreiben\".",
+          "de": "Anzeige h: ein Computerkurs für Seniorinnen und Senioren, auch zum Thema „E-Mails schreiben“."
+        },
+        {
+          "en": "No ad fits (x). The only room for parties, in ad d, holds \"bis zu 30 Personen\", not 80.",
+          "de": "Keine Anzeige passt (x). Der Saal in Anzeige d hat nur Platz „für bis zu 30 Personen“, nicht für 80."
+        },
+        {
+          "en": "Ad b: the painting company says \"Wir streichen Wände, Decken und Türen\". Ad g is an art class, not a painter for your flat.",
+          "de": "Anzeige b: Der Malerbetrieb schreibt „Wir streichen Wände, Decken und Türen“. Anzeige g ist ein Malkurs, kein Maler für die Wohnung."
+        }
+      ]
+    },
+    "schreiben-1": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Ihr Freund Tomasz Nowak schreibt Ihnen eine E-Mail.\n\nHallo,\n\nich möchte mich im Fitnessstudio Kraftwerk anmelden, aber das Formular gibt es nur auf Deutsch. Kannst du mir bitte helfen? Hier sind meine Daten: Ich bin am 14. März 1991 geboren. Seit Januar wohne ich in der Bergstraße 22 in 35781 Wiesental. Ich möchte zuerst nur sechs Monate trainieren, nicht gleich ein ganzes Jahr. Morgens muss ich sehr früh zur Arbeit, darum kann ich nur abends ins Studio gehen. Ich möchte auch gern einen Kurs machen. Es gibt Yoga und Rückentraining. Mein Rücken tut oft weh, deshalb nehme ich lieber das Rückentraining. Bezahlen möchte ich jeden Monat per Lastschrift.\n\nDanke!\nTomasz\n\nFitnessstudio Kraftwerk – Anmeldung\n\nName: Nowak\nVorname: Tomasz\nGeburtsdatum: {{1}}\nStraße, Hausnummer: Bergstraße 22\nPLZ: 35781\nOrt: {{2}}\nVertragsdauer: {{3}}\nTrainingszeit: {{4}}\nKurs: {{5}}\nZahlungsart: Lastschrift",
+        "gaps": [
+          {
+            "mode": "typed",
+            "answer": "14.03.1991",
+            "variants": [
+              "14.3.1991",
+              "14. März 1991",
+              "14.03.91",
+              "14.3.91",
+              "14. 03. 1991",
+              "14. 3. 1991",
+              "14. Maerz 1991"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "Wiesental"
+          },
+          {
+            "mode": "typed",
+            "answer": "6 Monate",
+            "variants": [
+              "sechs Monate",
+              "Sechs Monate",
+              "6",
+              "sechs",
+              "6 Mon.",
+              "6 Monaten",
+              "sechs Monaten"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "abends",
+            "variants": [
+              "Abends",
+              "am Abend",
+              "Am Abend",
+              "nur abends",
+              "Nur abends",
+              "Abend"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "Rückentraining",
+            "variants": [
+              "Rueckentraining",
+              "rückentraining",
+              "rueckentraining",
+              "Rücken-Training",
+              "Ruecken-Training"
+            ]
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Tomasz writes: \"Ich bin am 14. März 1991 geboren.\" Write the date, e.g. 14.03.1991.",
+          "de": "Tomasz schreibt: „Ich bin am 14. März 1991 geboren.“ Schreiben Sie das Datum, z. B. 14.03.1991."
+        },
+        {
+          "en": "He lives \"in 35781 Wiesental\", so the town is Wiesental.",
+          "de": "Er wohnt „in 35781 Wiesental“, der Ort ist also Wiesental."
+        },
+        {
+          "en": "He wants to train \"zuerst nur sechs Monate … nicht gleich ein ganzes Jahr\". Write 6 Monate.",
+          "de": "Er möchte „zuerst nur sechs Monate“ trainieren, „nicht gleich ein ganzes Jahr“. Schreiben Sie 6 Monate."
+        },
+        {
+          "en": "He goes to work early in the morning, so he can only go \"abends\".",
+          "de": "Morgens muss er früh zur Arbeit, er kann also „nur abends“ ins Studio gehen."
+        },
+        {
+          "en": "He chooses the back course, not yoga: \"deshalb nehme ich lieber das Rückentraining\".",
+          "de": "Er nimmt nicht Yoga, sondern das Rückentraining: „deshalb nehme ich lieber das Rückentraining“."
+        }
+      ]
+    },
+    "schreiben-2": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie sind vor einem Monat in eine neue Wohnung umgezogen. Am Samstag machen Sie eine kleine Feier und möchten Ihre Freundin Anna einladen. Schreiben Sie Anna eine E-Mail. Wählen Sie drei der vier Punkte aus.",
+            "leitpunkte": [
+              "Neue Wohnung",
+              "Uhrzeit",
+              "Essen und Trinken",
+              "Weg"
+            ],
+            "register": "informal",
+            "wordTarget": {
+              "min": 32,
+              "max": 48
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Your first chosen point in one or two full sentences. For \"Neue Wohnung\", for example: \"Meine neue Wohnung hat drei Zimmer und einen Balkon.\"",
+          "de": "Ihr erster gewählter Punkt in ein bis zwei ganzen Sätzen. Zu „Neue Wohnung“ zum Beispiel: „Meine neue Wohnung hat drei Zimmer und einen Balkon.“"
+        },
+        {
+          "en": "Your second chosen point. For \"Uhrzeit\", give a concrete time, e.g. \"Die Feier beginnt am Samstag um sieben Uhr.\"",
+          "de": "Ihr zweiter gewählter Punkt. Zu „Uhrzeit“ nennen Sie eine konkrete Zeit, z. B. „Die Feier beginnt am Samstag um sieben Uhr.“"
+        },
+        {
+          "en": "Your third chosen point. For \"Essen und Trinken\" or \"Weg\", e.g. \"Kannst du einen Salat mitbringen?\" or \"Du nimmst am besten die Straßenbahn Linie 4.\" You may leave out one of the four points.",
+          "de": "Ihr dritter gewählter Punkt. Zu „Essen und Trinken“ oder „Weg“ zum Beispiel: „Kannst du einen Salat mitbringen?“ oder „Du nimmst am besten die Straßenbahn Linie 4.“ Einen der vier Punkte dürfen Sie weglassen."
+        },
+        {
+          "en": "Anna is a friend: start with \"Liebe Anna,\" and end with \"Viele Grüße\" and your name. Join sentences with \"und\", \"aber\", \"denn\" or \"dann\".",
+          "de": "Anna ist eine Freundin: Beginnen Sie mit „Liebe Anna,“ und enden Sie mit „Viele Grüße“ und Ihrem Namen. Verbinden Sie die Sätze mit „und“, „aber“, „denn“ oder „dann“."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie lernen Ihren Partner / Ihre Partnerin in der Prüfung kennen. Stellen Sie sich vor. Die Stichworte helfen Ihnen. Danach beantworten Sie zwei Zusatzfragen Ihrer Partnerin.",
+        "materials": [
+          {
+            "title": "Stichworte",
+            "points": [
+              "Name",
+              "Alter",
+              "Herkunft",
+              "Wohnort",
+              "Familie",
+              "Beruf / Arbeit",
+              "Sprachen",
+              "Hobbys"
+            ]
+          },
+          {
+            "title": "Zusatzfragen Ihrer Partnerin",
+            "points": [
+              "Wie sieht Ihre Wohnung aus?",
+              "Wohin möchten Sie gern einmal reisen?"
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir fangen mit Teil 1 an. Bitte stellen Sie sich zuerst Ihrer Partnerin vor. Auf dem Aufgabenblatt stehen Stichworte, die helfen Ihnen. Ihre Partnerin stellt Ihnen danach noch zwei Fragen. Bitte fangen Sie an.",
+        "partner": {
+          "name": "Daria",
+          "gender": "f",
+          "profile": "Daria ist 30, kommt aus der Ukraine und arbeitet als Krankenpflegerin in einem Altenheim in Bremen. Sie hört ruhig zu und stellt nach der Vorstellung genau zwei Zusatzfragen: „Wie sieht deine Wohnung aus?“ und „Wohin möchtest du gern einmal reisen?“. Sie spricht langsam und freundlich."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Use simple, varied phrases for each key word and link them: „Ich komme aus …, aber jetzt wohne ich in …“, „Ich habe zwei Kinder“, „In meiner Freizeit …“.",
+          "de": "Benutze einfache, abwechslungsreiche Wendungen zu jedem Stichwort und verbinde sie: „Ich komme aus …, aber jetzt wohne ich in …“, „Ich habe zwei Kinder“, „In meiner Freizeit …“."
+        },
+        {
+          "en": "Cover all eight key words, then answer both extra questions with a detail: describe your flat (rooms, size, balcony) and name a place you would like to visit and why.",
+          "de": "Sprich über alle acht Stichworte und beantworte dann beide Zusatzfragen mit einem Detail: Beschreibe deine Wohnung (Zimmer, Größe, Balkon) und nenne einen Ort, wohin du gern reisen möchtest, und warum."
+        },
+        {
+          "en": "Watch the endings after haben and es gibt („Ich habe einen Balkon“, „Es gibt ein kleines Bad“) and use möchte + infinitive at the end: „Ich möchte gern nach Kanada fahren.“",
+          "de": "Achte auf die Endungen nach haben und es gibt („Ich habe einen Balkon“, „Es gibt ein kleines Bad“) und benutze möchte + Infinitiv am Satzende: „Ich möchte gern nach Kanada fahren.“"
+        },
+        {
+          "en": "Speak calmly and clearly, and stress the key information such as your name, your city and your country.",
+          "de": "Sprich ruhig und deutlich und betone die wichtigen Informationen wie deinen Namen, deine Stadt und dein Land."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie und Ihr Partner / Ihre Partnerin unterhalten sich über das Thema „Wohnen“. Jeder hat drei Karten. Stellen Sie zu jeder Karte eine Frage und beantworten Sie die Fragen Ihres Partners / Ihrer Partnerin.",
+        "materials": [
+          {
+            "title": "Thema: Wohnen – Ihre drei Karten",
+            "points": [
+              "Zimmer",
+              "Nachbarn",
+              "Miete"
+            ]
+          },
+          {
+            "title": "Die Karten Ihres Partners / Ihrer Partnerin",
+            "points": [
+              "Stadt oder Land",
+              "Garten",
+              "Umzug"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2. Das Thema ist „Wohnen“. Sie haben drei Karten. Stellen Sie Ihrem Partner zu jeder Karte eine Frage. Ihr Partner antwortet und stellt Ihnen dann auch seine Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Rafael",
+          "gender": "m",
+          "profile": "Rafael ist 41, kommt aus Brasilien und arbeitet als Busfahrer in Leipzig. Er wohnt mit seiner Frau und zwei Söhnen in einer Vierzimmerwohnung am Stadtrand. Seine Nachbarn sind nett, im Sommer grillen sie zusammen. Die Miete ist ihm ein bisschen zu hoch. Er fragt zu Stadt oder Land, Garten und Umzug."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Use words from the topic of housing (Zimmer, Küche, Balkon, Miete, Nebenkosten) and simple reasons: „…, denn …“, „…, weil …“.",
+          "de": "Benutze Wörter zum Thema Wohnen (Zimmer, Küche, Balkon, Miete, Nebenkosten) und einfache Gründe: „…, denn …“, „…, weil …“."
+        },
+        {
+          "en": "Ask one question for each card (rooms, neighbours, rent), e.g. „Wie viele Zimmer hat deine Wohnung?“, and answer Rafael’s three questions with a reason or an example.",
+          "de": "Stell zu jeder Karte (Zimmer, Nachbarn, Miete) eine Frage, z. B. „Wie viele Zimmer hat deine Wohnung?“, und beantworte Rafaels drei Fragen mit einem Grund oder einem Beispiel."
+        },
+        {
+          "en": "In yes/no questions the verb comes first („Hast du einen Garten?“); in W-questions it comes right after the W-word („Wie viel kostet …?“).",
+          "de": "In Ja/Nein-Fragen steht das Verb am Anfang („Hast du einen Garten?“), in W-Fragen direkt nach dem W-Wort („Wie viel kostet …?“)."
+        },
+        {
+          "en": "Let your voice go up at the end of yes/no questions and down at the end of statements.",
+          "de": "Lass die Stimme am Ende von Ja/Nein-Fragen nach oben gehen und am Ende von Aussagesätzen nach unten."
+        }
+      ]
+    },
+    "sprechen-3": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie und Ihr Partner / Ihre Partnerin machen bald die Deutschprüfung. Sie möchten am Mittwoch zwei Stunden zusammen lernen. Finden Sie einen Termin.",
+        "materials": [
+          {
+            "title": "Ihr Terminkalender: Mittwoch",
+            "points": [
+              "7:30–12:30 Arbeit im Supermarkt",
+              "13:00 Mittagessen mit meiner Schwester",
+              "14:00–15:00 frei",
+              "15:30 Termin beim Arzt",
+              "17:00–19:00 frei",
+              "ab 19:30 Kino mit Freunden"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 3. Sie machen bald beide die Deutschprüfung und möchten am Mittwoch zusammen lernen. Sie haben beide einen Terminkalender. Finden Sie zusammen eine Zeit und einen Ort zum Lernen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Bogdan",
+          "gender": "m",
+          "profile": "Bogdan ist 35 und sitzt im Deutschkurs neben Ihnen. Sein Mittwoch: von 6 bis 14 Uhr arbeitet er in einer Bäckerei, von 14:30 bis 16:30 Uhr holt er seine Tochter von der Schule ab und bringt sie zum Schwimmen, von 17 bis 19 Uhr ist er frei, um 19 Uhr hat er einen Elternabend. Er möchte gern in der Stadtbibliothek lernen, weil es dort ruhig ist."
+        },
+        "turns": 5
+      },
+      "explanations": [
+        {
+          "en": "Use phrases for suggesting and reacting: „Hast du am Nachmittag Zeit?“, „Wie wäre es mit …?“, „Da kann ich leider nicht, da habe ich …“, „Gut, das passt mir.“",
+          "de": "Benutze Redemittel zum Vorschlagen und Reagieren: „Hast du am Nachmittag Zeit?“, „Wie wäre es mit …?“, „Da kann ich leider nicht, da habe ich …“, „Gut, das passt mir.“"
+        },
+        {
+          "en": "Suggest times from your calendar, explain why other times do not work, react to Bogdan’s times and agree at the end on one time (from 17 to 19) and a place to study.",
+          "de": "Schlag Zeiten aus deinem Kalender vor, erkläre, warum andere Zeiten nicht gehen, reagiere auf Bogdans Zeiten und einigt euch am Ende auf eine Zeit (von 17 bis 19 Uhr) und einen Ort zum Lernen."
+        },
+        {
+          "en": "Use modal verbs correctly with the infinitive at the end („Ich muss bis halb eins arbeiten“, „Wir können in der Bibliothek lernen“).",
+          "de": "Benutze Modalverben richtig mit dem Infinitiv am Ende („Ich muss bis halb eins arbeiten“, „Wir können in der Bibliothek lernen“)."
+        },
+        {
+          "en": "Say times slowly and clearly („um fünf Uhr“, „um halb drei“) so that the appointment is not misunderstood.",
+          "de": "Sprich Uhrzeiten langsam und deutlich („um fünf Uhr“, „um halb drei“), damit es beim Termin kein Missverständnis gibt."
+        }
+      ]
+    }
+  }
+}
