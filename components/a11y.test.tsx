@@ -15,6 +15,7 @@ import { LessonPage } from './tutoring/LessonPage';
 import { ExerciseCard } from './tutoring/ExerciseCard';
 import { SettingsPage } from './settings/SettingsPage';
 import { ProfilePage } from './profile/ProfilePage';
+import { CertificateList } from './profile/CertificateList';
 import { TestOutPage } from './tutoring/TestOutPage';
 import { LevelExamPage } from './levelExam/LevelExamPage';
 import { ShellProvider } from './shell/ShellContext';
@@ -168,6 +169,13 @@ describe('accessibility', () => {
     stubProfileRoutes();
     const { container } = renderWithIntl(<ProfilePage />);
     await screen.findByLabelText('Level');
+    expectNoViolations(await axe(container));
+  });
+
+  it('the certificate list has no axe violations', async () => {
+    const cert = { id: 'c-1', level: 'A2' as const, holderName: 'NaDoch! learner', issuedAt: '2026-10-05T10:00:00.000Z', writtenPercent: 80, oralPercent: 75 };
+    const { container } = renderWithIntl(<CertificateList certificates={[cert]} issuable={['B1']} onChanged={() => {}} />);
+    await screen.findByRole('button', { name: 'Issue the B1 certificate' });
     expectNoViolations(await axe(container));
   });
 

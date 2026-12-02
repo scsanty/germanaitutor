@@ -21,6 +21,7 @@ import { viewTask, type TaskAnswer, type TaskView } from '../tasks/taskTypes';
 import { cooldownEndsAt } from '../tutoring/testOut';
 import type { CefrLevel, Track } from '../types';
 import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
+import { createCertificateService } from './certificateService';
 import { createErrorLogService, type TopMistakeItem } from './errorLogService';
 import { createExamContentService } from './examContentService';
 import { createNotificationService, type NotificationService } from './notificationService';
@@ -44,6 +45,8 @@ export interface ExamSittingDeps {
   exams?: { generateExam(formatId: string): Promise<string> };
   // B1: after a passed block, the level clearing check.
   onPassed?: (format: ExamFormat) => void;
+  // S14: after a passed block, the NaDoch certificate (issued only for a generic level passed in both blocks).
+  certificates?: { issueIfEligible(track: Track, level: CefrLevel): Promise<unknown> };
   // S7: grading runs after the request, never awaited by it. Tests collect the tasks and run them.
   background?: (task: () => Promise<void>) => void;
 }
@@ -201,6 +204,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   const notify = () => deps.notify ?? createNotificationService(db);
   const exams = () => deps.exams ?? createExamContentService(db, { generate, now: clock });
   const onPassed = deps.onPassed ?? ((format: ExamFormat) => void createUnlockService(db).checkLevelFinishedAfterCompletion(format.level));
+  const certificates = () => deps.certificates ?? createCertificateService(db, { now: clock });
   const background =
     deps.background ??
     ((task: () => Promise<void>) => {
@@ -745,6 +749,12 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
         onPassed(format);
       } catch (err) {
         console.error('The level clearing check failed:', err);
+      }
+      // Spec: a signing or PDF failure still records the pass; Profile then offers to issue the certificate.
+      try {
+        await certificates().issueIfEligible(format.track, format.level);
+      } catch (err) {
+        console.error('Issuing the certificate failed:', err);
       }
     }
   }

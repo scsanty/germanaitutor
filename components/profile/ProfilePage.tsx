@@ -93,6 +93,7 @@ export function ProfilePage() {
       )}
       <SectionCard title={tProfile('name')}>
         <Input
+          id="profile-name"
           aria-label={tProfile('nameLabel')}
           defaultValue={profile.displayName}
           onBlur={(e) => e.target.value !== profile.displayName && handleProfileChange({ displayName: e.target.value })}

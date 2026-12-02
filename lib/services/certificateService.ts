@@ -1,0 +1,163 @@
+// Server-only. NaDoch! certificates (spec: Certificate and Open Badge): issued once per level when both blocks of
+// a NaDoch-track level exam are passed, each with its signed Open Badge credential. A signing failure stores no
+// row (credential_jwt is NOT NULL); Profile then offers to issue it (S14). The PDF is rendered per request.
+import { randomUUID } from 'node:crypto';
+import type Database from 'better-sqlite3';
+import { formatId } from '../exam/formats';
+import { ExamError } from '../levelExam/examError';
+import { holderNameOf, type Certificate } from '../certificates/certificateText';
+import { LEVELS } from '../tutoring/levels';
+import type { CefrLevel, Track } from '../types';
+import { getSetting } from './appSettings';
+import { createProfileService } from './profileService';
+
+export type { Certificate } from '../certificates/certificateText';
+
+// What the Open Badge credential is built from (Task 8's buildCredential input).
+export interface CredentialInput {
+  id: string;
+  level: CefrLevel;
+  holderName: string;
+  issuedAt: string;
+  baseUrl: string;
+  writtenPercent: number;
+  oralPercent: number;
+}
+
+export interface CertificateDeps {
+  // Signs the credential and returns the compact JWT. Task 8 supplies the real signer.
+  sign?: (input: CredentialInput) => Promise<string>;
+  now?: () => Date;
+  newId?: () => string;
+}
+
+export const DEFAULT_BASE_URL = 'http://localhost:3000';
+
+// The admin's public base URL (the Funnel URL), without a trailing slash; the local address until it is set.
+export function publicBaseUrl(db: Database.Database): string {
+  const url = getSetting(db, 'public_base_url')?.trim();
+  return (url || DEFAULT_BASE_URL).replace(/\/+$/, '');
+}
+
+// Until Task 8 wires signCredential in, issuing fails and stores nothing.
+const signingUnavailable = async (): Promise<string> => {
+  throw new Error('Open Badge signing is not set up yet');
+};
+
+interface Row {
+  id: string;
+  level: CefrLevel;
+  holder_name: string;
+  issued_at: string;
+  written_percent: number;
+  oral_percent: number;
+  credential_jwt: string;
+}
+
+const toCertificate = (r: Row): Certificate => ({
+  id: r.id,
+  level: r.level,
+  holderName: r.holder_name,
+  issuedAt: r.issued_at,
+  writtenPercent: r.written_percent,
+  oralPercent: r.oral_percent,
+  credentialJwt: r.credential_jwt,
+});
+
+export function createCertificateService(db: Database.Database, deps: CertificateDeps = {}) {
+  const sign = deps.sign ?? signingUnavailable;
+  const clock = deps.now ?? (() => new Date());
+  const newId = deps.newId ?? randomUUID;
+
+  function get(id: string): Certificate | null {
+    const row = db.prepare('SELECT * FROM certificates WHERE id = ?').get(id) as Row | undefined;
+    return row ? toCertificate(row) : null;
+  }
+
+  function byLevel(level: CefrLevel): Certificate | null {
+    const row = db.prepare('SELECT * FROM certificates WHERE level = ? ORDER BY issued_at LIMIT 1').get(level) as Row | undefined;
+    return row ? toCertificate(row) : null;
+  }
+
+  // The best passed percentage of each block of the NaDoch exam of a level, or null unless both are passed.
+  function passedPercents(level: CefrLevel): { written: number; oral: number } | null {
+    const rows = db
+      .prepare(
+        `SELECT block, MAX(score * 100.0 / max_score) AS percent FROM exam_sittings
+         WHERE format_id = ? AND status = 'passed' AND max_score > 0 GROUP BY block`
+      )
+      .all(formatId('generic', level)) as { block: 'written' | 'oral'; percent: number }[];
+    const of = (block: string) => rows.find((r) => r.block === block)?.percent;
+    const written = of('written');
+    const oral = of('oral');
+    return written === undefined || oral === undefined ? null : { written: Math.round(written), oral: Math.round(oral) };
+  }
+
+  const holderName = () => holderNameOf(createProfileService(db).getProfile().displayName);
+
+  async function signed(input: CredentialInput): Promise<string> {
+    try {
+      return await sign(input);
+    } catch (err) {
+      console.error('Signing the certificate credential failed:', err);
+      throw new ExamError('The certificate could not be signed', 'ai_failed', 'certificate_failed');
+    }
+  }
+
+  // Only the NaDoch (generic) track, only with both blocks passed, and only once per level.
+  async function issueIfEligible(track: Track, level: CefrLevel): Promise<Certificate | null> {
+    if (track !== 'generic') return null;
+    const existing = byLevel(level);
+    if (existing) return existing;
+    const percents = passedPercents(level);
+    if (!percents) return null;
+    const input: CredentialInput = {
+      id: newId(),
+      level,
+      holderName: holderName(),
+      issuedAt: clock().toISOString(),
+      baseUrl: publicBaseUrl(db),
+      writtenPercent: percents.written,
+      oralPercent: percents.oral,
+    };
+    const jwt = await signed(input);
+    // Signing is async: a concurrent issue may have stored one meanwhile, and the first one stays.
+    return db.transaction(() => {
+      const raced = byLevel(level);
+      if (raced) return raced;
+      db.prepare(
+        'INSERT INTO certificates (id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES (?, ?, ?, ?, ?, ?, ?)'
+      ).run(input.id, level, input.holderName, input.issuedAt, input.writtenPercent, input.oralPercent, jwt);
+      return get(input.id)!;
+    })();
+  }
+
+  // NaDoch levels with both blocks passed but no certificate (a signing failure): Profile offers "Issue".
+  function issuable(): CefrLevel[] {
+    return LEVELS.filter((level) => !byLevel(level) && passedPercents(level) !== null);
+  }
+
+  // S14: the current display name, re-signed with the same id (the name is inside the signed credential).
+  async function regenerate(id: string): Promise<Certificate> {
+    const cert = get(id);
+    if (!cert) throw new ExamError('Certificate not found', 'not_found');
+    const name = holderName();
+    const jwt = await signed({
+      id,
+      level: cert.level,
+      holderName: name,
+      issuedAt: cert.issuedAt,
+      baseUrl: publicBaseUrl(db),
+      writtenPercent: cert.writtenPercent,
+      oralPercent: cert.oralPercent,
+    });
+    db.prepare('UPDATE certificates SET holder_name = ?, credential_jwt = ? WHERE id = ?').run(name, jwt, id);
+    return get(id)!;
+  }
+
+  const verifyUrl = (id: string) => `${publicBaseUrl(db)}/badges/verify/${id}`;
+
+  return { get, issueIfEligible, issuable, regenerate, verifyUrl };
+}
+
+export type CertificateService = ReturnType<typeof createCertificateService>;

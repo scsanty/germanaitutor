@@ -1,14 +1,16 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
 import type { ExamHistoryCertificate, ExamHistorySitting } from '@/app/api/level-exam/history/route';
 import { Alert, AlertDescription } from '@/components/ui/alert';
 import { Skeleton } from '@/components/ui/skeleton';
 import { SectionCard } from '@/components/SectionCard';
+import type { CefrLevel } from '@/lib/types';
+import { CertificateList } from './CertificateList';
 
-type History = { sittings: ExamHistorySitting[]; certificates: ExamHistoryCertificate[] };
+type History = { sittings: ExamHistorySitting[]; certificates: ExamHistoryCertificate[]; issuable: CefrLevel[] };
 
 const linkClass = 'inline-flex min-h-11 items-center text-sm font-medium text-primary underline-offset-4 hover:underline';
 
@@ -20,16 +22,18 @@ export function ExamHistoryCard() {
   const [history, setHistory] = useState<History | null>(null);
   const [failed, setFailed] = useState(false);
 
-  useEffect(() => {
+  const load = useCallback(() => {
     fetch('/api/level-exam/history')
       .then(async (res) => {
         if (!res.ok) throw new Error(String(res.status));
         const data = await res.json();
         if (!Array.isArray(data?.sittings) || !Array.isArray(data?.certificates)) throw new Error('bad shape');
-        setHistory(data);
+        setHistory({ ...data, issuable: Array.isArray(data.issuable) ? data.issuable : [] });
       })
       .catch(() => setFailed(true));
   }, []);
+
+  useEffect(load, [load]);
 
   const statusText = (s: ExamHistorySitting) =>
     s.status === 'passed' ? t('examPassed') : s.status === 'failed' ? t('examFailed') : s.status === 'grading' ? t('examGrading') : t('examOpen');
@@ -64,27 +68,7 @@ export function ExamHistoryCard() {
           })}
         </ul>
       )}
-      {history && history.certificates.length > 0 && (
-        <div className="flex flex-col gap-1">
-          <h3 className="text-base font-semibold">{t('certificates')}</h3>
-          <ul className="divide-y divide-border">
-            {history.certificates.map((c) => (
-              <li key={c.id} className="flex flex-wrap items-center justify-between gap-x-4 py-2">
-                <p className="text-sm font-medium">{t('certificateRow', { level: c.level, date: c.issuedAt.slice(0, 10) })}</p>
-                <div className="flex gap-4">
-                  {/* Plain anchors: the PDF is a download and the badge page is public, outside the app shell. */}
-                  <a href={`/api/certificates/${c.id}/pdf`} className={linkClass} aria-label={t('certificateDownloadLabel', { level: c.level })}>
-                    {t('certificateDownload')}
-                  </a>
-                  <a href={`/badges/verify/${c.id}`} className={linkClass} aria-label={t('certificateBadgeLabel', { level: c.level })}>
-                    {t('certificateBadge')}
-                  </a>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
+      {history && <CertificateList certificates={history.certificates} issuable={history.issuable} onChanged={load} />}
     </SectionCard>
   );
 }

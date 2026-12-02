@@ -36,7 +36,8 @@
     "exam_cooldown": "Du kannst diesen Prüfungsteil ab {retryAt} wiederholen",
     "exam_passed": "Diesen Prüfungsteil hast du schon bestanden",
     "exam_in_progress": "Ein anderer Teil dieser Prüfung läuft noch oder wird gerade bewertet",
-    "exam_deadline_passed": "Die Zeit für diesen Prüfungsteil ist um: Deine Antworten wurden abgegeben"
+    "exam_deadline_passed": "Die Zeit für diesen Prüfungsteil ist um: Deine Antworten wurden abgegeben",
+    "certificate_failed": "Das Zertifikat konnte gerade nicht ausgestellt werden. Bitte versuche es später noch einmal."
   },
   "languageToggle": {
     "lesson": "Sprache der Lektion",
@@ -371,7 +372,16 @@
     "certificateDownload": "PDF herunterladen",
     "certificateDownloadLabel": "Das Zertifikat {level} als PDF herunterladen",
     "certificateBadge": "Badge öffnen",
-    "certificateBadgeLabel": "Das Badge {level} öffnen"
+    "certificateBadgeLabel": "Das Badge {level} öffnen",
+    "certificateHolder": "Ausgestellt für {name}",
+    "certificateNameMissing": "<link>Trage deinen Namen ein</link> und stelle das Zertifikat dann neu aus.",
+    "certificateRegenerate": "Neu ausstellen",
+    "certificateRegenerateLabel": "Das {level}-Zertifikat mit deinem aktuellen Namen neu ausstellen",
+    "certificateUpdated": "Das {level}-Zertifikat ist aktuell.",
+    "certificateMissing": "Du hast die NaDoch!-Prüfung {level} bestanden, aber das Zertifikat wurde noch nicht ausgestellt.",
+    "certificateIssue": "Zertifikat ausstellen",
+    "certificateIssueLabel": "Das {level}-Zertifikat ausstellen",
+    "certificateActionFailed": "Das Zertifikat konnte nicht aktualisiert werden."
   },
   "testOut": {
     "title": "Per Test überspringen: {milestone}",

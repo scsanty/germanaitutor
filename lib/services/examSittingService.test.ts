@@ -108,6 +108,7 @@ function setup(opts: SetupOptions = {}) {
   const tasks: (() => Promise<void>)[] = [];
   const notify = { raise: vi.fn(async () => {}), resolve: vi.fn(async () => {}), info: vi.fn(async () => {}) };
   const onPassed = vi.fn();
+  const issueIfEligible = vi.fn(async (_track: string, _level: string): Promise<unknown> => null);
   const generateExam = vi.fn(async (formatId: string) => {
     await new Promise((r) => setTimeout(r, 20));
     const id = `${formatId}__gtest${generateExam.mock.calls.length}`;
@@ -125,6 +126,7 @@ function setup(opts: SetupOptions = {}) {
     spoken: { provider, clipsDir, readAnchors: () => ANCHORS },
     notify,
     onPassed: opts.realOnPassed ? undefined : onPassed,
+    certificates: { issueIfEligible },
     exams: { generateExam },
     background: (task) => void tasks.push(task),
   };
@@ -141,7 +143,7 @@ function setup(opts: SetupOptions = {}) {
   const sitting = (id: number) => db.prepare('SELECT * FROM exam_sittings WHERE id = ?').get(id) as Record<string, any>;
   const attempt = (id: number) => db.prepare('SELECT * FROM teil_attempts WHERE id = ?').get(id) as Record<string, any>;
   const advance = (sec: number) => (now = new Date(now.getTime() + sec * 1000));
-  return { db, service, generate, provider, notify, onPassed, generateExam, say, flush, tasks, sitting, attempt, advance, state, clock, clips };
+  return { db, service, generate, provider, notify, onPassed, issueIfEligible, generateExam, say, flush, tasks, sitting, attempt, advance, state, clock, clips };
 }
 
 const MIN = 60;
@@ -149,7 +151,9 @@ const letter = (text = LETTER_TEXT) => ({ type: 'letter', taskIndex: 0, text });
 
 describe('written sitting', () => {
   it('runs to its deadline: submitted parts, drafts auto-submitted, unanswered parts 0, the draft letter graded, then passed', async () => {
-    const { service, flush, sitting, attempt, advance, onPassed, generate } = setup();
+    const { service, flush, sitting, attempt, advance, onPassed, generate, issueIfEligible } = setup();
+    // S14: a failing certificate issue never undoes the pass.
+    issueIfEligible.mockRejectedValueOnce(new Error('no signing key'));
     const view = await service.start('telc', 'B1', 'written');
     expect(view).toMatchObject({ status: 'in_progress', examId: EXAM, block: 'written', startedAt: '2026-09-30T10:00:00.000Z', deadlineAt: '2026-09-30T12:30:00.000Z' });
     expect(view.parts.map((p) => p.partId)).toEqual(['lesen-1', 'lesen-2', 'lesen-3', 'sprachbausteine-1', 'sprachbausteine-2', 'hoeren-1', 'hoeren-2', 'hoeren-3', 'schreiben']);
@@ -185,10 +189,12 @@ describe('written sitting', () => {
     expect(sitting(view.id)).toMatchObject({ status: 'passed', score: 146, max_score: 225, finished_at: '2026-09-30T12:30:00.000Z' });
     expect(attempt(schreiben.attemptId)).toMatchObject({ score: 21, answers: JSON.stringify(letter()) });
     expect(onPassed).toHaveBeenCalledWith(expect.objectContaining({ id: 'telc-b1' }));
+    // S14: every passed block asks the certificate service, which issues only for a NaDoch level passed in both.
+    expect(issueIfEligible).toHaveBeenCalledWith('telc', 'B1');
   });
 
   it('ends early on finish, and fails below 60% with a 24 h cooldown', async () => {
-    const { service, flush, onPassed, advance } = setup();
+    const { service, flush, onPassed, advance, issueIfEligible } = setup();
     const view = await service.start('telc', 'B1', 'written');
     const lesen = await service.openPart(view.id, 'lesen-1');
     await service.submitPart(view.id, lesen.attemptId, rightAnswers('lesen-1'));
@@ -200,6 +206,7 @@ describe('written sitting', () => {
     // Only Lesen 1 (25), an empty letter (0): 25 of 225.
     expect(await service.get(view.id)).toMatchObject({ status: 'failed', finishedAt: '2026-09-30T10:10:00.000Z', result: { score: 25, passed: false } });
     expect(onPassed).not.toHaveBeenCalled();
+    expect(issueIfEligible).not.toHaveBeenCalled();
     const refused = await service.start('telc', 'B1', 'written').catch((e) => e);
     expect(refused).toMatchObject({ kind: 'bad_request', code: 'exam_cooldown', params: { retryAt: '2026-10-01T10:10:00.000Z' } });
   });

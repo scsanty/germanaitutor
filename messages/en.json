@@ -36,7 +36,8 @@
     "exam_cooldown": "You can take this part of the exam again from {retryAt}",
     "exam_passed": "You've already passed this part of the exam",
     "exam_in_progress": "Another part of this exam is still running or being graded",
-    "exam_deadline_passed": "Time is up for this part of the exam: your answers were submitted"
+    "exam_deadline_passed": "Time is up for this part of the exam: your answers were submitted",
+    "certificate_failed": "The certificate could not be issued right now. Please try again later."
   },
   "languageToggle": {
     "lesson": "Lesson language",
@@ -371,7 +372,16 @@
     "certificateDownload": "Download PDF",
     "certificateDownloadLabel": "Download the {level} certificate as a PDF",
     "certificateBadge": "Open the badge",
-    "certificateBadgeLabel": "Open the {level} badge"
+    "certificateBadgeLabel": "Open the {level} badge",
+    "certificateHolder": "Issued to {name}",
+    "certificateNameMissing": "<link>Set your name</link>, then regenerate the certificate.",
+    "certificateRegenerate": "Regenerate",
+    "certificateRegenerateLabel": "Regenerate the {level} certificate with your current name",
+    "certificateUpdated": "The {level} certificate is up to date.",
+    "certificateMissing": "You passed the NaDoch! {level} exam, but its certificate hasn't been issued yet.",
+    "certificateIssue": "Issue certificate",
+    "certificateIssueLabel": "Issue the {level} certificate",
+    "certificateActionFailed": "The certificate could not be updated."
   },
   "testOut": {
     "title": "Test out: {milestone}",
