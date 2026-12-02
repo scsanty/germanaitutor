@@ -32,6 +32,8 @@ export interface ExamBlock {
   minutes: number;
   partIds: string[];
   passRatio: number;
+  // 'skill': every skill module must reach passRatio on its own (Goethe B1–C1 written). Default 'block'.
+  passBy?: 'block' | 'skill';
 }
 
 export interface ExamFormat {
@@ -118,6 +120,9 @@ export function formatProblems(format: ExamFormat): string[] {
     if (part.taskType === 'spoken') problems.push(...spokenPartProblems(part));
   }
   for (const block of format.blocks) {
+    if (block.passBy !== undefined && block.passBy !== 'block' && block.passBy !== 'skill') {
+      problems.push(`block ${block.id}: passBy must be 'block' or 'skill'`);
+    }
     const missing = block.partIds.filter((id) => !byId.has(id));
     for (const id of missing) problems.push(`block ${block.id}: unknown part ${id}`);
     if (missing.length === 0) {

@@ -39,6 +39,14 @@ describe('formatProblems', () => {
       'block written: minutes 45 differ from its parts (30)',
     ]);
   });
+
+  // Level exams (B3): Goethe B1–C1 written blocks pass per skill module.
+  it('accepts passBy block or skill, and names anything else', () => {
+    for (const passBy of ['block', 'skill'] as const) expect(formatProblems({ ...base, blocks: [{ ...base.blocks[0], passBy }] })).toEqual([]);
+    expect(formatProblems({ ...base, blocks: [{ ...base.blocks[0], passBy: 'module' as never }] })).toEqual([
+      "block written: passBy must be 'block' or 'skill'",
+    ]);
+  });
 });
 
 describe('formatProblems for letter parts', () => {

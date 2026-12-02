@@ -185,6 +185,8 @@ export function runMigrations(db: Database.Database): void {
     migrateFlashcardReviewsToDeck(db);
     migrateExerciseTypeCheck(db, EXERCISE_TYPES);
     migrateTeilAttemptColumns(db);
+    migrateTeilAttemptKindCheck(db);
+    migrateTeilSetExamId(db);
     migrateSpeechClipRoles(db);
     migratePlacementQuestionTypeCheck(db);
     migratePlacementServedIds(db);
@@ -618,7 +620,8 @@ function createTablesIfMissing(db: Database.Database): void {
       format_id TEXT NOT NULL, part_id TEXT NOT NULL,
       status TEXT NOT NULL CHECK (status IN ('starter','unreviewed','approved','rejected','reserved')),
       content TEXT NOT NULL,
-      created_at TEXT NOT NULL, reviewed_at TEXT
+      created_at TEXT NOT NULL, reviewed_at TEXT,
+      exam_id TEXT
     );
     CREATE INDEX IF NOT EXISTS idx_teil_sets_part ON teil_sets(format_id, part_id);
     CREATE TABLE IF NOT EXISTS teil_seen (
@@ -628,7 +631,7 @@ function createTablesIfMissing(db: Database.Database): void {
     CREATE TABLE IF NOT EXISTS teil_attempts (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       format_id TEXT NOT NULL, part_id TEXT NOT NULL, set_id TEXT,
-      kind TEXT NOT NULL CHECK (kind IN ('practice','mock')),
+      kind TEXT NOT NULL CHECK (kind IN ('practice','mock','exam')),
       mock_id TEXT,
       score REAL, max_score REAL, overtime_seconds INTEGER,
       started_at TEXT NOT NULL, finished_at TEXT,
@@ -687,7 +690,82 @@ function createTablesIfMissing(db: Database.Database): void {
       created_at TEXT NOT NULL
     );
     CREATE INDEX IF NOT EXISTS idx_speech_clips_scope ON speech_clips(scope);
+
+    -- Level exams: one complete exam (its sets are teil_sets rows with exam_id set, always status 'reserved').
+    -- 'source' tells a bundled file (updated on a new version) from an admin upload or a generated exam.
+    CREATE TABLE IF NOT EXISTS exams (
+      id TEXT PRIMARY KEY,
+      format_id TEXT NOT NULL,
+      kind TEXT NOT NULL CHECK (kind IN ('reserved','generated')),
+      review_status TEXT NOT NULL CHECK (review_status IN ('approved','unreviewed','rejected')),
+      version TEXT NOT NULL DEFAULT '1',
+      source TEXT NOT NULL DEFAULT 'bundled' CHECK (source IN ('bundled','uploaded','generated')),
+      created_at TEXT NOT NULL
+    );
+    -- One sitting of one block. parts is JSON: per part { partId, score, maxScore, attemptId }.
+    -- grading_attempts and next_grading_at drive the background grading retries.
+    CREATE TABLE IF NOT EXISTS exam_sittings (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      exam_id TEXT NOT NULL REFERENCES exams(id),
+      format_id TEXT NOT NULL,
+      block TEXT NOT NULL CHECK (block IN ('written','oral')),
+      status TEXT NOT NULL CHECK (status IN ('preparing','in_progress','grading','passed','failed')),
+      started_at TEXT NOT NULL, deadline_at TEXT, finished_at TEXT,
+      notes TEXT,
+      score REAL, max_score REAL, parts TEXT,
+      grading_attempts INTEGER NOT NULL DEFAULT 0,
+      next_grading_at TEXT
+    );
+    -- At most one open sitting per format and block, even from two tabs.
+    CREATE UNIQUE INDEX IF NOT EXISTS idx_exam_sittings_open ON exam_sittings(format_id, block)
+      WHERE status IN ('preparing','in_progress','grading');
+    CREATE INDEX IF NOT EXISTS idx_exam_sittings_format ON exam_sittings(format_id, block, status);
+    CREATE TABLE IF NOT EXISTS level_clearances (
+      track TEXT NOT NULL, level TEXT NOT NULL, cleared_at TEXT NOT NULL,
+      PRIMARY KEY (track, level)
+    );
+    CREATE TABLE IF NOT EXISTS certificates (
+      id TEXT PRIMARY KEY,
+      level TEXT NOT NULL, holder_name TEXT NOT NULL, issued_at TEXT NOT NULL,
+      written_percent REAL NOT NULL, oral_percent REAL NOT NULL,
+      credential_jwt TEXT NOT NULL
+    );
   `);
+}
+
+// Level exams (S3): an exam's parts are teil_attempts rows of kind 'exam', so the kind CHECK is rebuilt once
+// (create-copy-drop-rename). The column list comes from the old table, so later-added columns (answers,
+// grading_started_at, result) are copied too, and ids are kept: speech scopes `teil:<id>` stay valid.
+// Runs after migrateTeilAttemptColumns, with foreign keys OFF (see runMigrations).
+function migrateTeilAttemptKindCheck(db: Database.Database): void {
+  const row = db.prepare("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'teil_attempts'").get() as { sql: string } | undefined;
+  if (!row || row.sql.includes("'exam'")) return;
+  if (db.pragma('foreign_keys', { simple: true }) !== 0) {
+    throw new Error('Cannot rebuild teil_attempts with foreign keys on; run migrations outside any transaction');
+  }
+  const columns = (db.prepare('PRAGMA table_info(teil_attempts)').all() as { name: string }[]).map((c) => c.name).join(', ');
+  db.exec(`
+    CREATE TABLE teil_attempts_new (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      format_id TEXT NOT NULL, part_id TEXT NOT NULL, set_id TEXT,
+      kind TEXT NOT NULL CHECK (kind IN ('practice','mock','exam')),
+      mock_id TEXT,
+      score REAL, max_score REAL, overtime_seconds INTEGER,
+      started_at TEXT NOT NULL, finished_at TEXT,
+      answers TEXT,
+      grading_started_at TEXT, result TEXT
+    );
+    INSERT INTO teil_attempts_new (${columns}) SELECT ${columns} FROM teil_attempts;
+    DROP TABLE teil_attempts;
+    ALTER TABLE teil_attempts_new RENAME TO teil_attempts;
+  `);
+}
+
+// Level exams: groups the sets of one complete exam (reserved or generated).
+function migrateTeilSetExamId(db: Database.Database): void {
+  const columns = (db.prepare('PRAGMA table_info(teil_sets)').all() as { name: string }[]).map((c) => c.name);
+  if (!columns.includes('exam_id')) db.exec('ALTER TABLE teil_sets ADD COLUMN exam_id TEXT');
+  db.exec('CREATE INDEX IF NOT EXISTS idx_teil_sets_exam ON teil_sets(exam_id)');
 }
 
 // Speaking (fix round 1): an AI line's clip records who spoke it, the examiner or the partner. A table from before
