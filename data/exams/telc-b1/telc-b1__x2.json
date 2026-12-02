@@ -1,7 +1,7 @@
 {
   "examId": "telc-b1__x2",
   "formatId": "telc-b1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "matching",
@@ -361,7 +361,7 @@
     "sprachbausteine-2": {
       "taskType": "cloze",
       "content": {
-        "text": "Liebe Kolleginnen und Kollegen,\n\nviele von Ihnen sitzen den ganzen Tag am Schreibtisch und haben abends Rückenschmerzen. Deshalb organisiert die Geschäftsleitung am Donnerstag, dem 8. Mai, einen Gesundheitstag {{1}} alle Mitarbeiterinnen und Mitarbeiter. Das Programm beginnt um 9 Uhr in der Kantine und dauert {{2}} 15 Uhr.\n\nEine Physiotherapeutin zeigt Ihnen einfache Übungen, {{3}} Sie auch im Büro machen können. Außerdem können Sie kostenlos Ihren Blutdruck messen lassen. Wer {{4}} für gesunde Ernährung interessiert, kann um 12 Uhr an einem kurzen Kochkurs teilnehmen. Dort lernen Sie, wie man gesund kocht, {{5}} man nach der Arbeit nur wenig Zeit hat.\n\nDie Plätze im Kochkurs sind begrenzt. Bitte melden Sie sich deshalb {{6}} Frau Krüger aus der Personalabteilung an.\n\nSie dürfen Ihre Arbeit für die Angebote unterbrechen. Bitte sprechen Sie aber vorher mit Ihrer Abteilungsleitung, {{7}} die Arbeit in Ihrer Abteilung auch während Ihrer Pause gut weiterlaufen kann. Die Teilnahme zählt als Arbeitszeit. Sie müssen also {{8}} Urlaub nehmen noch die Stunden später nacharbeiten.\n\nWir hoffen, {{9}} viele von Ihnen mitmachen. Bei Fragen wenden Sie sich bitte {{10}} den Betriebsrat.\n\nMit freundlichen Grüßen\nIhre Geschäftsleitung",
+        "text": "Liebe Kolleginnen und Kollegen,\n\nviele von Ihnen sitzen den ganzen Tag am Schreibtisch und haben abends Rückenschmerzen. Deshalb organisiert die Geschäftsleitung am Donnerstag, dem 8. Mai, einen Gesundheitstag {{1}} alle Mitarbeiterinnen und Mitarbeiter. Das Programm beginnt um 9 Uhr in der Kantine und dauert {{2}} 15 Uhr.\n\nEine Physiotherapeutin zeigt Ihnen einfache Übungen, {{3}} Sie auch im Büro machen können. Außerdem können Sie kostenlos Ihren Blutdruck messen lassen. Wer {{4}} für gesunde Ernährung interessiert, kann um 12 Uhr an einem kurzen Kochkurs teilnehmen. Dort lernen Sie, wie man gesund kocht, {{5}} man nach der Arbeit nur wenig Zeit hat.\n\nDie Plätze im Kochkurs sind begrenzt. Bitte melden Sie sich deshalb {{6}} Frau Krüger aus der Personalabteilung an.\n\nSie dürfen Ihre Arbeit für die Angebote unterbrechen. Bitte sprechen Sie aber vorher mit Ihrer Abteilungsleitung, {{7}} die Arbeit in Ihrer Abteilung auch während Ihrer Abwesenheit gut weiterlaufen kann. Die Teilnahme zählt als Arbeitszeit. Sie müssen also {{8}} Urlaub nehmen noch die Stunden später nacharbeiten.\n\nWir hoffen, {{9}} viele von Ihnen mitmachen. Bei Fragen wenden Sie sich bitte {{10}} den Betriebsrat.\n\nMit freundlichen Grüßen\nIhre Geschäftsleitung",
         "gaps": [
           {
             "mode": "bank",
@@ -448,8 +448,8 @@
           "de": "„sich bei jemandem anmelden“ verwendet die Präposition „bei“."
         },
         {
-          "en": "\"damit\" introduces a purpose: talk to your manager beforehand so that the work in your department can go on during your break.",
-          "de": "„damit“ nennt ein Ziel: Sprechen Sie vorher mit der Abteilungsleitung, damit die Arbeit in Ihrer Abteilung auch während Ihrer Pause gut weiterlaufen kann."
+          "en": "\"damit\" introduces a purpose: talk to your manager beforehand so that the work in your department can go on while you are away.",
+          "de": "„damit“ nennt ein Ziel: Sprechen Sie vorher mit der Abteilungsleitung, damit die Arbeit in Ihrer Abteilung auch während Ihrer Abwesenheit gut weiterlaufen kann."
         },
         {
           "en": "\"weder … noch\" (neither … nor) is a fixed pair: you need neither take holiday nor make up the hours.",
@@ -683,7 +683,7 @@
     "hoeren-3": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Herr Kessler m] Guten Tag, Frau Ivanova, hier ist Kessler vom Optikgeschäft Klarblick. Ihre neue Brille für die Arbeit ist fertig, Sie können sie ab heute abholen.\n[Herr Kessler m] Bei der Sonnenbrille dauert es leider noch eine Woche, weil die Gläser noch nicht geliefert wurden. Wir rufen Sie an, sobald sie da ist.\n[Ansage f] Text 2.\n[Jan m] Hallo Nina, hier ist Jan. Ich fliege morgen für zwei Wochen nach Portugal. Könntest du in der Zeit meine Pflanzen gießen?\n[Jan m] Es reicht, wenn du zweimal pro Woche gießt, am besten am Montag und am Donnerstag. Den Schlüssel werfe ich dir heute Abend in den Briefkasten. Danke dir!\n[Ansage f] Text 3.\n[Frau Hoffmann f] Guten Tag, Herr Okafor, hier ist Hoffmann aus dem Sekretariat der Lindenschule. Ihre Tochter Lea hat Fieber und kann nicht mehr am Unterricht teilnehmen.\n[Frau Hoffmann f] Bitte holen Sie sie so bald wie möglich ab. Lea wartet bei uns im Sekretariat, sie liegt hier auf dem Sofa.\n[Ansage f] Text 4.\n[Ansage f] Sie sind verbunden mit dem Fundbüro der Stadtwerke. Gegenstände, die in Bussen und Straßenbahnen gefunden werden, sind ab dem zweiten Tag bei uns.\n[Ansage f] Wir sind von Montag bis Freitag von acht bis zwölf Uhr für Sie da. Am Donnerstag haben wir zusätzlich von vierzehn bis achtzehn Uhr geöffnet.\n[Ansage f] Text 5.\n[Frau Rossi f] Guten Tag, Frau Petrović, hier ist Rossi vom Restaurant Olivenbaum. Sie haben für Samstag einen Tisch für acht Personen reserviert.\n[Frau Rossi f] Auf der Terrasse ist leider kein Platz mehr, Sie sitzen deshalb im Wintergarten. Bitte bestätigen Sie die Reservierung bis Freitag um zwölf Uhr. Sonst müssen wir den Tisch an andere Gäste geben.",
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Herr Kessler m] Guten Tag, Frau Ivanova, hier ist Kessler vom Optikgeschäft Klarblick. Ihre neue Brille für die Arbeit ist fertig, Sie können sie ab heute abholen.\n[Herr Kessler m] Bei der Sonnenbrille dauert es leider noch eine Woche, weil die Gläser noch nicht geliefert wurden. Wir rufen Sie an, sobald sie da ist.\n[Ansage f] Text 2.\n[Jan m] Hallo Nina, hier ist Jan. Ich fliege morgen für zwei Wochen nach Portugal. Könntest du in der Zeit meine Pflanzen gießen?\n[Jan m] Es reicht, wenn du zweimal pro Woche gießt, am besten am Montag und am Donnerstag. Den Schlüssel werfe ich dir heute Abend in den Briefkasten. Danke dir!\n[Ansage f] Text 3.\n[Frau Hoffmann f] Guten Tag, Herr Okafor, hier ist Hoffmann aus dem Sekretariat der Lindenschule. Ihre Tochter Lea hat Fieber und kann nicht mehr am Unterricht teilnehmen.\n[Frau Hoffmann f] Bitte holen Sie sie so bald wie möglich ab. Lea wartet bei uns im Sekretariat, sie liegt hier auf dem Sofa.\n[Ansage f] Text 4.\n[Ansage f] Sie sind verbunden mit dem Fundbüro der Stadtwerke. Gegenstände, die in Bussen und Straßenbahnen gefunden werden, sind ab dem zweiten Tag bei uns.\n[Ansage f] Wir heben alle Fundsachen ein halbes Jahr lang für Sie auf. Was danach niemand abgeholt hat, wird versteigert. Bitte bringen Sie zum Abholen Ihren Ausweis mit.\n[Ansage f] Text 5.\n[Frau Rossi f] Guten Tag, Frau Petrović, hier ist Rossi vom Restaurant Olivenbaum. Sie haben für Samstag einen Tisch für acht Personen reserviert.\n[Frau Rossi f] Auf der Terrasse ist leider kein Platz mehr, Sie sitzen deshalb im Wintergarten. Bitte bestätigen Sie die Reservierung bis Freitag um zwölf Uhr. Sonst müssen wir den Tisch an andere Gäste geben.",
         "questions": [
           {
             "question": "Frau Ivanova kann jetzt beide Brillen abholen.",
@@ -713,13 +713,13 @@
             "evidence": "Lea wartet bei uns im Sekretariat"
           },
           {
-            "question": "Am Donnerstag ist das Fundbüro auch am Nachmittag geöffnet.",
+            "question": "Gefundene Sachen bleiben sechs Monate im Fundbüro.",
             "options": [
               "Richtig",
               "Falsch"
             ],
             "correctIndex": 0,
-            "evidence": "Am Donnerstag haben wir zusätzlich von vierzehn bis achtzehn Uhr geöffnet."
+            "evidence": "Wir heben alle Fundsachen ein halbes Jahr lang für Sie auf."
           },
           {
             "question": "Frau Petrović muss die Reservierung noch bestätigen.",
@@ -746,8 +746,8 @@
           "de": "Falsch: Lea wartet im Sekretariat und liegt dort auf dem Sofa."
         },
         {
-          "en": "On Thursday the lost-property office is also open from two to six in the afternoon.",
-          "de": "Am Donnerstag ist das Fundbüro zusätzlich von vierzehn bis achtzehn Uhr geöffnet."
+          "en": "The office keeps everything it finds \"ein halbes Jahr lang\" – six months; after that it is auctioned.",
+          "de": "Das Fundbüro hebt alle Fundsachen „ein halbes Jahr lang“ auf – also sechs Monate; danach werden sie versteigert."
         },
         {
           "en": "The restaurant asks her to confirm the booking by Friday at twelve; otherwise the table goes to other guests.",
