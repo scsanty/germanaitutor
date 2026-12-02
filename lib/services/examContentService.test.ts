@@ -154,7 +154,7 @@ describe('exam sets never reach practice (B5)', () => {
     const { db, service } = setup();
     service.loadBundled();
     await service.generateExam('telc-b1');
-    expect((db.prepare("SELECT COUNT(DISTINCT exam_id) AS n FROM teil_sets WHERE status = 'reserved'").get() as { n: number }).n).toBe(2);
+    expect((db.prepare("SELECT COUNT(DISTINCT exam_id) AS n FROM teil_sets WHERE status = 'reserved' AND exam_id LIKE 'telc-b1__%'").get() as { n: number }).n).toBe(2);
     // No practice sets loaded and no AI: the only sets of the part are exam sets.
     const practice = createTeilSetService(db, { setsDir: tempDir('no-sets-'), generate: async () => ({ ok: false, error: 'off' }) });
     for (const partId of ['lesen-1', 'lesen-2', 'lesen-3']) {

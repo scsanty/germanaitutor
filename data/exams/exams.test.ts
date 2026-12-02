@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { readFormat } from '@/lib/exam/formats';
 import { examFileProblems, type ExamFile } from '@/lib/levelExam/examFiles';
 import type { BundledSetFile } from '@/lib/exam/teilSets';
-import { overlapProblems } from '@/scripts/merge-exams';
+import { examTexts, overlapProblems } from '@/scripts/merge-exams';
 
 const DIR = join(process.cwd(), 'data', 'exams');
 
@@ -56,5 +56,36 @@ describe('bundled level exams', () => {
         expect(overlapProblems(set, others), `${file.examId}/${partId}`).toEqual([]);
       }
     }
+  });
+
+  // Task 10: the near-copy check above skips a whole text kind when the practice sets overlap on it; this
+  // one is narrower. No passage, transcript, letter situation or speaking situation of an exam may equal
+  // (after normalising case, punctuation and spacing) the same text of a practice starter set of that
+  // part, or of the other exam of the format. The only exception is fixed format wording: a text that
+  // two or more practice sets of the part share verbatim (the telc B1 "Kontaktaufnahme" situation).
+  it('has no set text identical to a practice starter set or the other exam', () => {
+    const SET_TEXT = new Set(['passage', 'transcript', 'situation']);
+    const texts = (set: Parameters<typeof examTexts>[0]) => examTexts(set).filter((t) => SET_TEXT.has(t.kind));
+    const all = examFiles();
+    const hits: string[] = [];
+    for (const { folder, file } of all) {
+      for (const [partId, set] of Object.entries(file.parts)) {
+        const others = [
+          ...practiceSets(folder, partId),
+          ...all.filter((o) => o.folder === folder && o.file.examId !== file.examId).map((o) => ({ id: o.file.examId, set: o.file.parts[partId] })),
+        ].filter((o) => o.set);
+        const practiceTexts = practiceSets(folder, partId).map((p) => texts(p.set).map((t) => `${t.kind}:${t.text}`));
+        const fixed = (key: string) => practiceTexts.filter((ts) => ts.includes(key)).length >= 2;
+        for (const mine of texts(set)) {
+          if (fixed(`${mine.kind}:${mine.text}`)) continue;
+          for (const other of others) {
+            if (texts(other.set).some((t) => t.kind === mine.kind && t.text === mine.text)) {
+              hits.push(`${file.examId}/${partId}: ${mine.kind} is identical to ${other.id}`);
+            }
+          }
+        }
+      }
+    }
+    expect(hits).toEqual([]);
   });
 });
