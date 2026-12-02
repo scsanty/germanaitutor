@@ -1,6 +1,7 @@
 import type Database from 'better-sqlite3';
 import type { CefrLevel, Profile } from '../types';
 import { higherLevel, isAtOrBelow, nextLevel, TRACKS } from '../tutoring/levels';
+import { examPassed, isClearedInAnyTrack, recordClearance } from '../levelExam/clearance';
 import { createProfileService } from './profileService';
 import { createProgressService } from './progressService';
 
@@ -32,15 +33,18 @@ export function createUnlockService(db: Database.Database) {
     });
   }
 
-  // Spec: Level Unlocking. Runs after every lesson completion. A completion can finish its level
-  // in its own track, or in another track through a concept link (links always join the same
-  // level), so every track is checked; either way the next level unlocks everywhere.
+  // Spec: Level Clearing and Unlocking (B1). Runs after lesson completions, test-out passes, exam
+  // passes and every tree read. A track clears the level when its lessons are finished (in its own
+  // track, or through a concept link, which always joins the same level) AND its exam is passed; the
+  // clearance is recorded once. If any track has cleared the level, now or earlier, the next level
+  // unlocks everywhere. Unlocks never go down, so levels unlocked before exams existed stay unlocked.
   function checkLevelFinishedAfterCompletion(level: CefrLevel): Profile {
-    const next = nextLevel(level);
     const progress = createProgressService(db);
-    if (next && TRACKS.some((track) => progress.isLevelFinished(track, level))) {
-      return raiseUnlockedLevel(next, { notify: true });
+    for (const track of TRACKS) {
+      if (progress.isLevelFinished(track, level) && examPassed(db, track, level)) recordClearance(db, track, level, new Date());
     }
+    const next = nextLevel(level);
+    if (next && isClearedInAnyTrack(db, level)) return raiseUnlockedLevel(next, { notify: true });
     return profiles.getProfile();
   }
 

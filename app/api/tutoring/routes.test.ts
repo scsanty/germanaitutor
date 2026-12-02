@@ -3,7 +3,7 @@ import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
-import { addSecondMilestone, seedTutoringCurriculum, markComplete } from '@/test/tutoringFixtures';
+import { addSecondMilestone, seedTutoringCurriculum, markComplete, passLevelExam } from '@/test/tutoringFixtures';
 import { createProfileService } from '@/lib/services/profileService';
 import { LETTER_MAX_LENGTH } from '@/lib/tasks/letter';
 import { GET as getTree } from './tree/route';
@@ -44,8 +44,10 @@ describe('/api/tutoring', () => {
 
   // M-3: an admin edit (here, deleting the level's last unfinished lesson) can finish a level
   // without a new completion ever being recorded; the tree load must still catch it up.
+  // B1: with the level's exam passed, as the lessons alone no longer clear it.
   it('GET tree unlocks the next level when an admin edit already finished the active one', async () => {
     const db = getDb();
+    passLevelExam(db, 'generic', 'A1');
     markComplete(db, 'a1-greet');
     db.prepare('DELETE FROM lessons WHERE id = ?').run('a1-sein');
 
@@ -54,6 +56,29 @@ describe('/api/tutoring', () => {
 
     const profile = createProfileService(db).getProfile();
     expect(profile).toMatchObject({ highestUnlockedLevel: 'A2', unlockNoticeLevel: 'A2' });
+  });
+
+  // B1: the tree GET runs the level check on every read; finished lessons alone must not unlock.
+  it('GET tree does not unlock on finished lessons alone', async () => {
+    const db = getDb();
+    markComplete(db, 'a1-greet');
+    markComplete(db, 'a1-sein');
+    await getTree();
+    expect(createProfileService(db).getProfile()).toMatchObject({ highestUnlockedLevel: 'A1', unlockNoticeLevel: null });
+  });
+
+  it('GET tree shows the exam node locked, then open once the milestones are complete', async () => {
+    const db = getDb();
+    expect((await (await getTree()).json()).exam).toEqual({ status: 'locked' });
+    markComplete(db, 'a1-greet');
+    markComplete(db, 'a1-sein');
+    expect((await (await getTree()).json()).exam).toEqual({
+      status: 'open',
+      blocks: [
+        { block: 'written', passed: false, retryAt: null },
+        { block: 'oral', passed: false, retryAt: null },
+      ],
+    });
   });
 
   it('GET lesson returns the lesson, a locked view, or 404', async () => {

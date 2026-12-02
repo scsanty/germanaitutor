@@ -2,7 +2,20 @@ import { describe, it, expect } from 'vitest';
 import { createDbClient } from '../db/client';
 import { createProfileService } from './profileService';
 import { createUnlockService } from './unlockService';
-import { markComplete, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import { markComplete, passLevelExam, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import type Database from 'better-sqlite3';
+
+function clearances(db: Database.Database) {
+  return db.prepare('SELECT track, level FROM level_clearances ORDER BY track, level').all();
+}
+
+function addTelcB1(db: Database.Database) {
+  db.exec(`
+    INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('t-b1-m1', 'telc', 'B1', 'B1 basics', 1);
+    INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('t-b1-l1', 'telc', 'B1', 'grammar', 'Lesson');
+    INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('t-b1-l1', 't-b1-m1');
+  `);
+}
 
 function setup() {
   const db = createDbClient(':memory:');
@@ -64,16 +77,86 @@ describe('unlockService', () => {
     expect(unlocks.resolveUnlockNotice('switch')).toMatchObject({ activeLevel: 'A1', unlockNoticeLevel: null });
   });
 
-  it('raises the unlock with a notice when a completion finished the level in any track', () => {
+  // B1: a level clears only when its lessons are done AND its exam is passed. Here the Goethe A1 exam is
+  // passed first; the lessons follow, and the unlock happens at the last one.
+  it('raises the unlock with a notice once the lessons are done and the exam was passed earlier', () => {
     const db = createDbClient(':memory:');
     seedTutoringCurriculum(db);
     const unlocks = createUnlockService(db);
+    passLevelExam(db, 'goethe', 'A1');
     expect(unlocks.checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A1');
+    expect(clearances(db)).toEqual([]);
     markComplete(db, 'a1-goethe-greet');
     expect(unlocks.checkLevelFinishedAfterCompletion('A1')).toMatchObject({
       highestUnlockedLevel: 'A2',
       unlockNoticeLevel: 'A2',
     });
+    expect(clearances(db)).toEqual([{ track: 'goethe', level: 'A1' }]);
+  });
+
+  it('does not unlock when the lessons are done but the exam is not passed', () => {
+    const db = createDbClient(':memory:');
+    seedTutoringCurriculum(db);
+    markComplete(db, 'a1-goethe-greet');
+    expect(createUnlockService(db).checkLevelFinishedAfterCompletion('A1')).toMatchObject({
+      highestUnlockedLevel: 'A1',
+      unlockNoticeLevel: null,
+    });
+    expect(clearances(db)).toEqual([]);
+  });
+
+  it('needs both blocks passed: the written block alone does not clear the level', () => {
+    const db = createDbClient(':memory:');
+    seedTutoringCurriculum(db);
+    markComplete(db, 'a1-goethe-greet');
+    passLevelExam(db, 'goethe', 'A1', ['written']);
+    const unlocks = createUnlockService(db);
+    expect(unlocks.checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A1');
+    passLevelExam(db, 'goethe', 'A1', ['oral']);
+    expect(unlocks.checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A2');
+  });
+
+  it('ignores a passed exam of another level or track', () => {
+    const db = createDbClient(':memory:');
+    seedTutoringCurriculum(db);
+    markComplete(db, 'a1-goethe-greet');
+    passLevelExam(db, 'goethe', 'A2');
+    passLevelExam(db, 'telc', 'A1');
+    expect(createUnlockService(db).checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A1');
+  });
+
+  // The unlock is profile-wide, so a telc clear opens the next level in every track.
+  it('a clear in telc unlocks the next level in all tracks', () => {
+    const db = createDbClient(':memory:');
+    addTelcB1(db);
+    createProfileService(db).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
+    markComplete(db, 't-b1-l1');
+    passLevelExam(db, 'telc', 'B1');
+    const unlocks = createUnlockService(db);
+    expect(unlocks.checkLevelFinishedAfterCompletion('B1')).toMatchObject({ highestUnlockedLevel: 'B2', unlockNoticeLevel: 'B2' });
+    expect(clearances(db)).toEqual([{ track: 'telc', level: 'B1' }]);
+    expect(unlocks.isLevelUnlocked('B2')).toBe(true);
+  });
+
+  // Spec: existing profiles keep their unlocks; nothing is re-locked and no clearance is invented.
+  it('a profile already at B2 stays at B2 with no exam passes', () => {
+    const db = createDbClient(':memory:');
+    seedTutoringCurriculum(db);
+    createProfileService(db).writeLevelState({ highestUnlockedLevel: 'B2', activeLevel: 'A1' });
+    markComplete(db, 'a1-greet');
+    markComplete(db, 'a1-sein');
+    const unlocks = createUnlockService(db);
+    for (const level of ['A1', 'A2', 'B1', 'B2'] as const) {
+      expect(unlocks.checkLevelFinishedAfterCompletion(level)).toMatchObject({ highestUnlockedLevel: 'B2', unlockNoticeLevel: null });
+    }
+    expect(clearances(db)).toEqual([]);
+  });
+
+  // A clearance, once recorded, keeps counting even if an admin edit later adds an unfinished lesson.
+  it('raises the unlock from an earlier clearance', () => {
+    const db = createDbClient(':memory:');
+    db.prepare("INSERT INTO level_clearances (track, level, cleared_at) VALUES ('telc', 'A1', '2026-09-01T00:00:00.000Z')").run();
+    expect(createUnlockService(db).checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A2');
   });
 
   it('does nothing after finishing C1, since there is no level above it', () => {

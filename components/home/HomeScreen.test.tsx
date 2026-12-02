@@ -4,7 +4,7 @@ import { renderWithIntl } from '@/test/renderWithIntl';
 import { delayedResponse } from '@/test/delayedResponse';
 import { HomeScreen } from './HomeScreen';
 
-const TREE = { track: 'generic', level: 'A1', milestones: [] };
+const TREE = { track: 'generic', level: 'A1', milestones: [], exam: { status: 'locked' } };
 
 describe('HomeScreen', () => {
   it('reloads the tree after switching to a newly unlocked level', async () => {

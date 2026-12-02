@@ -1,5 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
-import { screen } from '@testing-library/react';
+import { screen, within } from '@testing-library/react';
 import { renderWithIntl } from '@/test/renderWithIntl';
 import { delayedResponse } from '@/test/delayedResponse';
 import { CurriculumTree } from './CurriculumTree';
@@ -52,6 +52,7 @@ const TREE = {
       ],
     },
   ],
+  exam: { status: 'locked' },
 };
 
 function stubTree(response: () => Promise<unknown>) {
@@ -104,8 +105,57 @@ describe('CurriculumTree', () => {
     expect(await screen.findByText('Not enough questions to test out')).toBeInTheDocument();
   });
 
+  it('shows the locked exam node after the last milestone, without a link', async () => {
+    stubTree(() => delayedResponse(TREE));
+    renderWithIntl(<CurriculumTree reloadKey={0} />);
+    const heading = await screen.findByRole('heading', { name: 'A1 exam' });
+    const last = screen.getByRole('heading', { name: 'Talking about the past' });
+    expect(last.compareDocumentPosition(heading) & Node.DOCUMENT_POSITION_FOLLOWING).toBeTruthy();
+    const node = within(screen.getByRole('region', { name: 'A1 exam' }));
+    expect(node.getByText('Locked')).toBeInTheDocument();
+    expect(node.getByText('Finish every step of this level to take the exam.')).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: /exam/ })).not.toBeInTheDocument();
+  });
+
+  it('shows the exam node in each of its states, linking to the exam page', async () => {
+    const blocks = (written: unknown, oral: unknown) => [
+      { block: 'written', ...(written as object) },
+      { block: 'oral', ...(oral as object) },
+    ];
+    const notYet = { passed: false, retryAt: null };
+    const withExam = (exam: unknown) => ({ ...TREE, track: 'telc', level: 'B1', exam });
+
+    stubTree(() => delayedResponse(withExam({ status: 'open', blocks: blocks(notYet, notYet) })));
+    const first = renderWithIntl(<CurriculumTree reloadKey={0} />);
+    expect(await screen.findByRole('link', { name: 'Take the exam' })).toHaveAttribute('href', '/exam/telc/B1');
+    expect(within(screen.getByRole('region', { name: 'B1 exam' })).getByText('Open')).toBeInTheDocument();
+    expect(screen.getByText('Written: not yet passed')).toBeInTheDocument();
+    expect(screen.getByText('Oral: not yet passed')).toBeInTheDocument();
+    first.unmount();
+
+    stubTree(() => delayedResponse(withExam({ status: 'in_progress', block: 'oral', sittingId: 4, phase: 'preparing' })));
+    const second = renderWithIntl(<CurriculumTree reloadKey={0} />);
+    expect(await screen.findByRole('link', { name: 'Continue the exam' })).toHaveAttribute('href', '/exam/telc/B1');
+    expect(within(screen.getByRole('region', { name: 'B1 exam' })).getByText('In progress')).toBeInTheDocument();
+    second.unmount();
+
+    const retryAt = '2026-09-30T10:00:00.000Z';
+    stubTree(() => delayedResponse(withExam({ status: 'cooldown', retryAt, blocks: blocks({ passed: true, retryAt: null }, { passed: false, retryAt }) })));
+    const third = renderWithIntl(<CurriculumTree reloadKey={0} />);
+    expect(await screen.findByRole('link', { name: 'View the exam' })).toHaveAttribute('href', '/exam/telc/B1');
+    expect(screen.getByText('Written: passed')).toBeInTheDocument();
+    expect(screen.getByText(/^Oral: retake after /)).toBeInTheDocument();
+    third.unmount();
+
+    stubTree(() => delayedResponse(withExam({ status: 'passed', blocks: blocks({ passed: true, retryAt: null }, { passed: true, retryAt: null }) })));
+    renderWithIntl(<CurriculumTree reloadKey={0} />);
+    expect(await screen.findByRole('link', { name: 'View the exam' })).toHaveAttribute('href', '/exam/telc/B1');
+    expect(within(screen.getByRole('region', { name: 'B1 exam' })).getByText('Passed')).toBeInTheDocument();
+    expect(screen.getByText('Oral: passed')).toBeInTheDocument();
+  });
+
   it('says when a level has no lessons yet', async () => {
-    stubTree(() => delayedResponse({ track: 'telc', level: 'A1', milestones: [] }));
+    stubTree(() => delayedResponse({ track: 'telc', level: 'A1', milestones: [], exam: { status: 'locked' } }));
     renderWithIntl(<CurriculumTree reloadKey={0} />);
     expect(await screen.findByText('There are no lessons at this level yet.')).toBeInTheDocument();
   });
@@ -122,5 +172,7 @@ describe('CurriculumTree', () => {
     expect(await screen.findByRole('heading', { name: 'NaDoch! A1' })).toBeInTheDocument();
     expect(screen.getByText('Stufe 2 · Gesperrt · 0 von 1 erledigt')).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Per Test überspringen' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Prüfung A1' })).toBeInTheDocument();
+    expect(within(screen.getByRole('region', { name: 'Prüfung A1' })).getByText('Gesperrt')).toBeInTheDocument();
   });
 });

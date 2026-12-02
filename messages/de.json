@@ -214,7 +214,28 @@
     "testOutStart": "Per Test überspringen",
     "testOutResume": "Test fortsetzen ({answered} von {total})",
     "testOutCooldown": "Test wieder möglich ab {time}",
-    "testOutTooFew": "Zu wenige Fragen für einen Test"
+    "testOutTooFew": "Zu wenige Fragen für einen Test",
+    "examNode": {
+      "title": "Prüfung {level}",
+      "state": {
+        "locked": "Gesperrt",
+        "open": "Offen",
+        "in_progress": "Läuft",
+        "cooldown": "Wartezeit",
+        "passed": "Bestanden"
+      },
+      "lockedHint": "Schließe alle Stufen dieses Niveaus ab, um die Prüfung abzulegen.",
+      "block": {
+        "written": "Schriftlich",
+        "oral": "Mündlich"
+      },
+      "blockPassed": "{block}: bestanden",
+      "blockNotPassed": "{block}: noch nicht bestanden",
+      "blockRetry": "{block}: Wiederholung ab {time}",
+      "start": "Prüfung ablegen",
+      "resume": "Prüfung fortsetzen",
+      "view": "Zur Prüfung"
+    }
   },
   "queue": {
     "title": "Tägliche Wiederholung",

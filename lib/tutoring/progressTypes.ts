@@ -5,6 +5,7 @@ import type { LessonStatus } from './completion';
 import type { ExerciseView } from './exerciseView';
 import type { MilestoneState } from './gating';
 import type { TestOutStatus } from './testOutViews';
+import type { ExamNodeState } from '../levelExam/rules';
 
 export interface TreeLesson {
   id: string;
@@ -36,6 +37,8 @@ export interface CurriculumTree {
   track: Track;
   level: CefrLevel;
   milestones: TreeMilestone[];
+  // Spec: the level's formal exam, shown after the last milestone (S20).
+  exam: ExamNodeState;
 }
 
 export type LessonView =

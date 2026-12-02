@@ -7,7 +7,8 @@ import { createDbClient } from '../db/client';
 import { ensureUnsortedExists } from '../curriculum-admin/unsortedBucket';
 import { createProfileService } from './profileService';
 import { createProgressService } from './progressService';
-import { addAttempt, addListeningExercise, addSecondMilestone, listeningHash, markComplete, scheduleReview, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import { createUnlockService } from './unlockService';
+import { addAttempt, addListeningExercise, addSecondMilestone, listeningHash, markComplete, passLevelExam, scheduleReview, seedTutoringCurriculum } from '@/test/tutoringFixtures';
 
 function setup() {
   const db = createDbClient(':memory:');
@@ -96,6 +97,44 @@ describe('progressService.getTree', () => {
     // a1-late has only two eligible exercises, so the draw would be too small.
     expect(tree.milestones[1].testOut).toEqual({ status: 'too_few_questions' });
     expect(tree.milestones[0].testOut).toEqual({ status: 'none' });
+  });
+});
+
+describe('progressService.getTree exam node', () => {
+  it('shows the exam node locked until the milestones are complete, then open, then passed', () => {
+    const { db, progress } = setup();
+    expect(progress.getTree().exam).toEqual({ status: 'locked' });
+    markComplete(db, 'a1-greet');
+    markComplete(db, 'a1-sein');
+    expect(progress.getTree().exam).toMatchObject({ status: 'open' });
+    passLevelExam(db, 'generic', 'A1');
+    expect(progress.getTree().exam).toMatchObject({ status: 'passed' });
+  });
+
+  // Spec: NaDoch cross-track rule. The NaDoch exam opens once the level is cleared in any track, while its
+  // own milestones stay gated.
+  it('opens the NaDoch node after a telc B1 clearance while NaDoch B1 milestones are locked', () => {
+    const { db, progress, profiles } = setup();
+    db.exec(`
+      INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES
+        ('g-b1-m1', 'generic', 'B1', 'B1 one', 1), ('g-b1-m2', 'generic', 'B1', 'B1 two', 2),
+        ('t-b1-m1', 'telc', 'B1', 'telc B1', 1);
+      INSERT INTO lessons (id, track, source_level, skill, title) VALUES
+        ('g-b1-l1', 'generic', 'B1', 'grammar', 'G one'), ('g-b1-l2', 'generic', 'B1', 'grammar', 'G two'),
+        ('t-b1-l1', 'telc', 'B1', 'grammar', 'T one');
+      INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES
+        ('g-b1-l1', 'g-b1-m1'), ('g-b1-l2', 'g-b1-m2'), ('t-b1-l1', 't-b1-m1');
+    `);
+    profiles.writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
+    expect(progress.getTree().exam).toEqual({ status: 'locked' });
+
+    markComplete(db, 't-b1-l1');
+    passLevelExam(db, 'telc', 'B1');
+    createUnlockService(db).checkLevelFinishedAfterCompletion('B1');
+
+    const tree = progress.getTree();
+    expect(tree.milestones.map((m) => m.state)).toEqual(['open', 'locked']);
+    expect(tree.exam).toMatchObject({ status: 'open' });
   });
 });
 

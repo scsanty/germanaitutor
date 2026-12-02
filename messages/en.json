@@ -214,7 +214,28 @@
     "testOutStart": "Test out",
     "testOutResume": "Resume the test-out ({answered} of {total})",
     "testOutCooldown": "Try the test-out again after {time}",
-    "testOutTooFew": "Not enough questions to test out"
+    "testOutTooFew": "Not enough questions to test out",
+    "examNode": {
+      "title": "{level} exam",
+      "state": {
+        "locked": "Locked",
+        "open": "Open",
+        "in_progress": "In progress",
+        "cooldown": "Waiting to retake",
+        "passed": "Passed"
+      },
+      "lockedHint": "Finish every step of this level to take the exam.",
+      "block": {
+        "written": "Written",
+        "oral": "Oral"
+      },
+      "blockPassed": "{block}: passed",
+      "blockNotPassed": "{block}: not yet passed",
+      "blockRetry": "{block}: retake after {time}",
+      "start": "Take the exam",
+      "resume": "Continue the exam",
+      "view": "View the exam"
+    }
   },
   "queue": {
     "title": "Daily review",

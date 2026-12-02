@@ -12,6 +12,7 @@ import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Progress } from '@/components/ui/progress';
 import { Skeleton } from '@/components/ui/skeleton';
 import { cn } from '@/lib/utils';
+import { ExamNode } from './ExamNode';
 import { MilestoneGrid } from './MilestoneGrid';
 
 // Spec: Student UI. Milestones in rank order, each a band; inside it, lessons are round nodes
@@ -67,6 +68,7 @@ export function CurriculumTree({ reloadKey }: { reloadKey: number }) {
       {tree.milestones.map((milestone) => (
         <MilestoneBand key={milestone.id} milestone={milestone} />
       ))}
+      <ExamNode track={tree.track} level={tree.level} exam={tree.exam} />
     </div>
   );
 }

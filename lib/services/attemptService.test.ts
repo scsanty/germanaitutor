@@ -9,7 +9,7 @@ import { createProfileService } from './profileService';
 import { createProgressService } from './progressService';
 import { AttemptError, createAttemptService, toAttemptErrorResponse, type AttemptDeps } from './attemptService';
 import type { LetterGrade } from '../writing/letterGrading';
-import { addListeningExercise, listeningHash, markComplete, scheduleReview, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import { addListeningExercise, listeningHash, markComplete, passLevelExam, scheduleReview, seedTutoringCurriculum } from '@/test/tutoringFixtures';
 
 type GradeFreeText = NonNullable<AttemptDeps['gradeFreeText']>;
 
@@ -194,8 +194,18 @@ describe('attemptService.recordAttempt', () => {
     ).rejects.toMatchObject({ kind: 'grading_failed', code: 'no_provider' });
   });
 
+  // B1: a lesson completion clears the level only when its exam is passed too.
+  it('does not unlock when a completion finishes a level whose exam is not passed', async () => {
+    const { db, service, profiles } = setup();
+    await service.recordAttempt('a1-greet__ex1', right, 'lesson');
+    await service.recordAttempt('a1-greet__ex2', knew, 'lesson');
+    expect(profiles.getProfile()).toMatchObject({ highestUnlockedLevel: 'A1', unlockNoticeLevel: null });
+    expect(db.prepare('SELECT COUNT(*) AS n FROM level_clearances').get()).toEqual({ n: 0 });
+  });
+
   it('unlocks the next level when a completion finishes a level, including through a concept link', async () => {
-    const { service, profiles } = setup();
+    const { db, service, profiles } = setup();
+    passLevelExam(db, 'goethe', 'A1');
     await service.recordAttempt('a1-greet__ex1', right, 'lesson');
     expect(profiles.getProfile().highestUnlockedLevel).toBe('A1');
     // Completing a1-greet also covers Goethe A1's only lesson, which finishes Goethe A1.
@@ -429,6 +439,7 @@ describe('attemptService.markLessonDone', () => {
   // I-1: an admin deleting the only unpassed exercise must not strand the lesson.
   it('completes a lesson after an admin deletes its last unpassed exercise, seeding review for what remains', async () => {
     const { db, service, srs, count, profiles } = setup();
+    passLevelExam(db, 'goethe', 'A1');
     await service.recordAttempt('a1-greet__ex1', right, 'lesson');
     expect(count('lesson_completions')).toBe(0);
 

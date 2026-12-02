@@ -16,6 +16,7 @@ import { lessonLock, loadDoneState, loadLevelGating, loadPrerequisites, type Don
 import { createProfileService } from './profileService';
 import { testOutStatusFor } from './testOutStatus';
 import { resolveAudioGate, type AudioAvailabilityDeps } from '../audio/audioAvailability';
+import { loadExamNode } from '../levelExam/examNode';
 
 export interface ProgressDeps {
   // Listening availability (S7): tests inject fakes for the speech service and the audio cache.
@@ -67,7 +68,8 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
     const attempted = new Set(
       (db.prepare('SELECT DISTINCT lesson_id FROM lesson_attempts').all() as { lesson_id: string }[]).map((r) => r.lesson_id)
     );
-    const statusOpts = { now: new Date(), aiAvailable: isAiAvailable(db), audioCached: deps.audio?.cached };
+    const now = new Date();
+    const statusOpts = { now, aiAvailable: isAiAvailable(db), audioCached: deps.audio?.cached };
 
     return {
       track,
@@ -117,6 +119,7 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
           }),
         };
       }),
+      exam: loadExamNode(db, track, level, now, gating),
     };
   }
 

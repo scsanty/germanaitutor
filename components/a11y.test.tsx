@@ -97,6 +97,14 @@ describe('accessibility', () => {
               ],
             },
           ],
+          exam: {
+            status: 'cooldown',
+            retryAt: '2026-09-30T10:00:00.000Z',
+            blocks: [
+              { block: 'written', passed: true, retryAt: null },
+              { block: 'oral', passed: false, retryAt: '2026-09-30T10:00:00.000Z' },
+            ],
+          },
         })
       )
     );

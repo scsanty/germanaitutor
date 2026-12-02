@@ -10,6 +10,7 @@ import type { AiRequest, AiResult } from './aiService';
 import { createExamContentService } from './examContentService';
 import { createExamSittingService, type ExamSittingDeps } from './examSittingService';
 import { createSpeechClipService } from './speechClipService';
+import { passLevelExam } from '@/test/tutoringFixtures';
 
 const EXAM = 'telc-b1__x1';
 const X1 = JSON.parse(readFileSync(join(process.cwd(), 'data', 'exams', 'telc-b1', `${EXAM}.json`), 'utf8')) as { parts: Record<string, { content: any }> };
@@ -67,6 +68,8 @@ interface SetupOptions {
   provider?: boolean;
   letterFails?: boolean;
   spokenGrade?: string;
+  // B1: use the service's own onPassed (the level check) instead of the spy.
+  realOnPassed?: boolean;
 }
 
 function setup(opts: SetupOptions = {}) {
@@ -121,7 +124,7 @@ function setup(opts: SetupOptions = {}) {
     audio: { speechUp: async () => opts.speechUp ?? true, cached: () => opts.cached ?? false },
     spoken: { provider, clipsDir, readAnchors: () => ANCHORS },
     notify,
-    onPassed,
+    onPassed: opts.realOnPassed ? undefined : onPassed,
     exams: { generateExam },
     background: (task) => void tasks.push(task),
   };
@@ -280,6 +283,37 @@ describe('starting a block', () => {
         { id: 'oral', minutes: 15, prepMinutes: 20 },
       ],
     });
+  });
+});
+
+describe('level clearing (B1)', () => {
+  const passWritten = async (s: ReturnType<typeof setup>) => {
+    const view = await s.service.start('telc', 'B1', 'written');
+    for (const partId of ['lesen-1', 'lesen-2', 'lesen-3', 'hoeren-1', 'hoeren-2']) {
+      const run = await s.service.openPart(view.id, partId);
+      await s.service.submitPart(view.id, run.attemptId, rightAnswers(partId));
+    }
+    const schreiben = await s.service.openPart(view.id, 'schreiben');
+    await s.service.submitPart(view.id, schreiben.attemptId, letter());
+    await s.service.finish(view.id);
+    await s.flush();
+    return s.service.get(view.id);
+  };
+  const level = (s: ReturnType<typeof setup>) => s.db.prepare('SELECT highest_unlocked_level AS l, unlock_notice_level AS n FROM profile').get();
+
+  it('a block pass that completes the exam clears the level and unlocks the next one in all tracks', async () => {
+    const s = setup({ realOnPassed: true });
+    passLevelExam(s.db, 'telc', 'B1', ['oral']);
+    expect(await passWritten(s)).toMatchObject({ status: 'passed' });
+    expect(s.db.prepare('SELECT track, level FROM level_clearances').all()).toEqual([{ track: 'telc', level: 'B1' }]);
+    expect(level(s)).toEqual({ l: 'B2', n: 'B2' });
+  });
+
+  it('a written pass alone, with the oral block not passed, does not clear the level', async () => {
+    const s = setup({ realOnPassed: true });
+    expect(await passWritten(s)).toMatchObject({ status: 'passed' });
+    expect(s.db.prepare('SELECT COUNT(*) AS n FROM level_clearances').get()).toEqual({ n: 0 });
+    expect(level(s)).toEqual({ l: 'A1', n: null });
   });
 });
 
