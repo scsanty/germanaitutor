@@ -1,22 +1,22 @@
 {
   "examId": "telc-a2__x1",
   "formatId": "telc-a2",
-  "version": "2",
+  "version": "3",
   "parts": {
     "hoeren-1": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Anruferin f] Guten Tag, Herr Wagner, hier ist Lisa, die Babysitterin. Am Mittwochabend kann ich leider nicht, da schreibe ich eine Prüfung.\n[Anruferin f] Am Donnerstag geht es aber. Bis siebzehn Uhr bin ich noch an der Uni, ab achtzehn Uhr kann ich bei Ihnen sein.\n[Anruferin f] Um zwanzig Uhr bringe ich die Kinder dann ins Bett, wie immer. Schreiben Sie mir bitte, ob das passt. Tschüs!\n[Ansage f] Text 2.\n[Anrufer m] Hallo, hier ist Sven. Am Sonntag kann ich leider nicht joggen, ich habe mir den Fuß verletzt.\n[Anrufer m] Aber besuch mich doch! Ich wohne jetzt in der Lindenstraße siebenundzwanzig, nicht mehr in der Hauptstraße siebzehn.\n[Anrufer m] Klingel bitte zweimal, die Klingel ist leise. Bis Sonntag!\n[Ansage f] Text 3.\n[Mitarbeiterin f] Guten Tag, hier ist die Praxis für Physiotherapie Wendt. Sie haben am Montag um acht Uhr Ihren ersten Termin bei uns.\n[Mitarbeiterin f] Ihre Versichertenkarte haben wir schon, die brauchen Sie nicht noch einmal. Ein Handtuch bekommen Sie bei uns.\n[Mitarbeiterin f] Bitte bringen Sie aber unbedingt das Rezept von Ihrem Arzt mit. Vielen Dank und bis Montag!\n[Ansage f] Text 4.\n[Mitarbeiter m] Guten Tag, Frau Celik, hier ist das Reisebüro Sonnenschein.\n[Mitarbeiter m] Ihr Flug nach Lissabon am Samstag ist leider verschoben. Sie fliegen nicht um sechs Uhr vierzig, sondern erst um acht Uhr vierzig.\n[Mitarbeiter m] Bitte seien Sie trotzdem zwei Stunden vor dem Abflug am Flughafen. Gute Reise!\n[Ansage f] Text 5.\n[Mitarbeiterin f] Hallo, Frau Petersen, hier ist Maria vom Kindergarten Sonnenblume.\n[Mitarbeiterin f] Am Freitag machen wir mit den Kindern einen Ausflug in den Wald. Das Essen bringen wir mit, und Geld brauchen die Kinder nicht.\n[Mitarbeiterin f] Es soll aber regnen. Geben Sie Ihrem Sohn deshalb bitte eine Regenjacke mit. Danke und tschüs!",
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Verkäuferin f] Guten Tag, Herr Wagner, hier ist das Schuhhaus Bergmann. Es geht um die Winterschuhe, die Sie bestellt haben.\n[Verkäuferin f] In Schwarz bekommen wir sie leider nicht mehr. Blau gibt es nur noch in Größe neununddreißig, und Sie brauchen ja vierundvierzig.\n[Verkäuferin f] Aber in Braun haben wir die Schuhe noch in Ihrer Größe. Rufen Sie uns bitte zurück, ob das für Sie in Ordnung ist. Auf Wiederhören!\n[Ansage f] Text 2.\n[Anrufer m] Hallo, hier ist Sven. Am Sonntag kann ich leider nicht joggen, ich habe mir den Fuß verletzt.\n[Anrufer m] Aber besuch mich doch! Ich wohne jetzt in der Lindenstraße siebenundzwanzig, nicht mehr in der Hauptstraße siebzehn.\n[Anrufer m] Klingel bitte zweimal, die Klingel ist leise. Bis Sonntag!\n[Ansage f] Text 3.\n[Mitarbeiterin f] Guten Tag, hier ist die Praxis für Physiotherapie Wendt. Sie haben am Montag um acht Uhr Ihren ersten Termin bei uns.\n[Mitarbeiterin f] Ihre Versichertenkarte haben wir schon, die brauchen Sie nicht noch einmal. Ein Handtuch bekommen Sie bei uns.\n[Mitarbeiterin f] Bitte bringen Sie aber unbedingt das Rezept von Ihrem Arzt mit. Vielen Dank und bis Montag!\n[Ansage f] Text 4.\n[Mitarbeiter m] Guten Tag, Frau Celik, hier ist das Reisebüro Sonnenschein.\n[Mitarbeiter m] Ihr Flug nach Lissabon am Samstag ist leider verschoben. Sie fliegen nicht um sechs Uhr vierzig, sondern erst um acht Uhr vierzig.\n[Mitarbeiter m] Bitte seien Sie trotzdem zwei Stunden vor dem Abflug am Flughafen. Gute Reise!\n[Ansage f] Text 5.\n[Mitarbeiterin f] Hallo, Frau Petersen, hier ist Maria vom Kindergarten Sonnenblume.\n[Mitarbeiterin f] Am Freitag machen wir mit den Kindern einen Ausflug in den Wald. Das Essen bringen wir mit, und Geld brauchen die Kinder nicht.\n[Mitarbeiterin f] Es soll aber regnen. Geben Sie Ihrem Sohn deshalb bitte eine Regenjacke mit. Danke und tschüs!",
         "questions": [
           {
-            "question": "Babysitterin Lisa – kommt am Donnerstag ab:",
+            "question": "Schuhhaus Bergmann – die Winterschuhe gibt es in Ihrer Größe noch in:",
             "options": [
-              "17 Uhr",
-              "18 Uhr",
-              "20 Uhr"
+              "Schwarz",
+              "Braun",
+              "Blau"
             ],
             "correctIndex": 1,
-            "evidence": "ab achtzehn Uhr kann ich bei Ihnen sein."
+            "evidence": "Aber in Braun haben wir die Schuhe noch in Ihrer Größe."
           },
           {
             "question": "Sven – neue Adresse: Lindenstraße",
@@ -62,8 +62,8 @@
       },
       "explanations": [
         {
-          "en": "Lisa is at university until 5 pm: \"ab achtzehn Uhr kann ich bei Ihnen sein.\" At 8 pm she puts the children to bed.",
-          "de": "Bis siebzehn Uhr ist Lisa an der Uni: „ab achtzehn Uhr kann ich bei Ihnen sein.“ Um zwanzig Uhr bringt sie die Kinder ins Bett."
+          "en": "Black is no longer available, and blue only comes in size 39, which is too small. \"Aber in Braun haben wir die Schuhe noch in Ihrer Größe.\"",
+          "de": "In Schwarz gibt es die Schuhe nicht mehr, und Blau gibt es nur in Größe neununddreißig, das ist zu klein. „Aber in Braun haben wir die Schuhe noch in Ihrer Größe.“"
         },
         {
           "en": "Sven says: \"Ich wohne jetzt in der Lindenstraße siebenundzwanzig\". 17 is his old house number in another street (Hauptstraße).",
