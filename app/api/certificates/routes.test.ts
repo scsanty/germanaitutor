@@ -24,6 +24,9 @@ afterEach(() => {
 const ctx = (id: string) => ({ params: Promise.resolve({ id }) });
 const post = (body: unknown) => new Request('http://localhost/api/certificates', { method: 'POST', body: JSON.stringify(body) });
 
+// A corrupt badge key store makes signing fail (it is never silently replaced).
+const breakKeyStore = () => getDb().prepare("INSERT INTO app_settings (key, value) VALUES ('badge_keys', 'corrupt')").run();
+
 function storeCertificate() {
   getDb()
     .prepare(
@@ -59,8 +62,18 @@ describe('POST /api/certificates/[id]/regenerate', () => {
     expect(res.status).toBe(404);
   });
 
-  it('reports a signing failure and keeps the stored certificate', async () => {
+  it('re-signs the stored certificate with the current name', async () => {
     storeCertificate();
+    const res = await regenerate(new Request('http://localhost', { method: 'POST' }), ctx('c-1'));
+    expect(res.status).toBe(200);
+    const row = getDb().prepare("SELECT holder_name, credential_jwt FROM certificates WHERE id = 'c-1'").get() as { holder_name: string; credential_jwt: string };
+    expect(row.holder_name).toBe('NaDoch! learner');
+    expect(row.credential_jwt.split('.')).toHaveLength(3);
+  });
+
+  it('reports a signing failure (an unreadable key store) and keeps the stored certificate', async () => {
+    storeCertificate();
+    breakKeyStore();
     const res = await regenerate(new Request('http://localhost', { method: 'POST' }), ctx('c-1'));
     expect(res.status).toBe(502);
     expect(await res.json()).toMatchObject({ code: 'certificate_failed' });
@@ -77,8 +90,16 @@ describe('POST /api/certificates', () => {
     expect(await res.json()).toMatchObject({ code: 'bad_request' });
   });
 
+  it('issues and stores a signed certificate for an eligible level', async () => {
+    passLevelExam(getDb(), 'generic', 'B1');
+    const res = await issue(post({ level: 'B1' }));
+    expect(res.status).toBeLessThan(300);
+    expect(getDb().prepare("SELECT level FROM certificates").all()).toEqual([{ level: 'B1' }]);
+  });
+
   it('reports a signing failure for an eligible level, storing nothing', async () => {
     passLevelExam(getDb(), 'generic', 'B1');
+    breakKeyStore();
     const res = await issue(post({ level: 'B1' }));
     expect(res.status).toBe(502);
     expect(getDb().prepare('SELECT COUNT(*) AS n FROM certificates').get()).toEqual({ n: 0 });

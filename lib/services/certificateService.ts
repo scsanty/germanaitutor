@@ -10,6 +10,7 @@ import { LEVELS } from '../tutoring/levels';
 import type { CefrLevel, Track } from '../types';
 import { getSetting } from './appSettings';
 import { createProfileService } from './profileService';
+import { buildCredential, signCredential } from '../badges/credential';
 
 export type { Certificate } from '../certificates/certificateText';
 
@@ -25,8 +26,9 @@ export interface CredentialInput {
 }
 
 export interface CertificateDeps {
-  // Signs the credential and returns the compact JWT. Task 8 supplies the real signer.
+  // Signs the credential and returns the compact JWT; defaults to the Open Badge signer (lib/badges).
   sign?: (input: CredentialInput) => Promise<string>;
+  keyFilePath?: string; // the master key for the default signer (S22: tests use a temp path)
   now?: () => Date;
   newId?: () => string;
 }
@@ -38,11 +40,6 @@ export function publicBaseUrl(db: Database.Database): string {
   const url = getSetting(db, 'public_base_url')?.trim();
   return (url || DEFAULT_BASE_URL).replace(/\/+$/, '');
 }
-
-// Until Task 8 wires signCredential in, issuing fails and stores nothing.
-const signingUnavailable = async (): Promise<string> => {
-  throw new Error('Open Badge signing is not set up yet');
-};
 
 interface Row {
   id: string;
@@ -65,7 +62,7 @@ const toCertificate = (r: Row): Certificate => ({
 });
 
 export function createCertificateService(db: Database.Database, deps: CertificateDeps = {}) {
-  const sign = deps.sign ?? signingUnavailable;
+  const sign = deps.sign ?? ((input: CredentialInput) => signCredential(db, buildCredential(input), { keyFilePath: deps.keyFilePath }));
   const clock = deps.now ?? (() => new Date());
   const newId = deps.newId ?? randomUUID;
 

@@ -16,6 +16,7 @@ export interface Certificate {
 export const FALLBACK_HOLDER = 'NaDoch! learner';
 // The spec's notice, verbatim.
 export const MOCK_NOTICE = 'NaDoch! mock exam — not an official telc or Goethe certificate';
+export const MOCK_NOTICE_DE = 'NaDoch!-Übungsprüfung — kein offizielles telc- oder Goethe-Zertifikat';
 
 export interface Bilingual {
   de: string;
@@ -42,7 +43,7 @@ export function certificateTitle(level: CefrLevel): string {
   return `NaDoch! Sprachnachweis ${level}`;
 }
 
-const dateIn = (locale: string, iso: string) => new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
+export const dateIn = (locale: string, iso: string) => new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
 const pct = (n: number) => String(Math.round(n));
 
 export function certificateText(cert: Certificate, verifyUrl: string): CertificateText {
@@ -58,7 +59,7 @@ export function certificateText(cert: Certificate, verifyUrl: string): Certifica
       de: `Schriftliche Prüfung: ${pct(cert.writtenPercent)} %  ·  Mündliche Prüfung: ${pct(cert.oralPercent)} %`,
       en: `Written exam: ${pct(cert.writtenPercent)}%  ·  Oral exam: ${pct(cert.oralPercent)}%`,
     },
-    notice: { de: 'NaDoch!-Übungsprüfung — kein offizielles telc- oder Goethe-Zertifikat', en: MOCK_NOTICE },
+    notice: { de: MOCK_NOTICE_DE, en: MOCK_NOTICE },
     verifyLine: { de: `Prüfnummer: ${cert.id}`, en: `Verification ID: ${cert.id}` },
     verifyUrl,
   };

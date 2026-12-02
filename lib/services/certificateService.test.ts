@@ -8,6 +8,10 @@ import { certificateText, FALLBACK_HOLDER, MOCK_NOTICE, type Certificate } from 
 import { renderCertificatePdf } from '../certificates/certificatePdf';
 import { createCertificateService, type CredentialInput } from './certificateService';
 import { passLevelExam } from '@/test/tutoringFixtures';
+import { mkdtempSync } from 'node:fs';
+import { join } from 'node:path';
+import { tmpdir } from 'node:os';
+import { verifyCredentialJwt } from '../badges/credential';
 
 const CERT: Certificate = {
   id: '6f1c2a9e-0000-4000-8000-000000000001',
@@ -143,5 +147,21 @@ describe('certificate service', () => {
   it('defaults the verify URL to the local address without a public base URL', () => {
     const db = createDbClient(':memory:');
     expect(createCertificateService(db).verifyUrl('x')).toBe('http://localhost:3000/badges/verify/x');
+  });
+
+  it('signs with the real Open Badge signer by default, storing the certificate end to end', async () => {
+    const db = createDbClient(':memory:');
+    const keyFilePath = join(mkdtempSync(join(tmpdir(), 'cert-keys-')), 'master.key');
+    setSetting(db, 'public_base_url', 'https://nadoch.example.ts.net');
+    createProfileService(db).updateProfile({ displayName: 'Anna Schmidt' });
+    passLevelExam(db, 'generic', 'B1');
+    const cert = await createCertificateService(db, { keyFilePath }).issueIfEligible('generic', 'B1');
+    expect(cert).not.toBeNull();
+    expect(db.prepare('SELECT COUNT(*) AS n FROM certificates').get()).toEqual({ n: 1 });
+    const result = await verifyCredentialJwt(db, cert!.credentialJwt);
+    expect(result.valid).toBe(true);
+    if (!result.valid) return;
+    expect(result.credential.id).toBe(`https://nadoch.example.ts.net/badges/credentials/${cert!.id}`);
+    expect(result.credential.credentialSubject.name).toBe('Anna Schmidt');
   });
 });
