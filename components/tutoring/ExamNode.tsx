@@ -21,7 +21,9 @@ export function ExamNode({ track, level, exam }: { track: Track; level: CefrLeve
   const Icon = STATE_ICON[exam.status];
   const locked = exam.status === 'locked';
   const passed = exam.status === 'passed';
-  const action = exam.status === 'open' ? 'start' : exam.status === 'in_progress' ? 'resume' : 'view';
+  // B9: a block being graded can't be continued; it says its results are being prepared (as the exam page does).
+  const grading = exam.status === 'in_progress' && exam.phase === 'grading';
+  const action = exam.status === 'open' ? 'start' : exam.status === 'in_progress' && !grading ? 'resume' : 'view';
   // Dark text on the orange gradient in both themes, as for the test-out button.
   const cta = 'min-h-11 bg-highlight-gradient px-5 font-semibold text-text shadow-sm hover:opacity-90 dark:text-background';
   return (
@@ -38,7 +40,7 @@ export function ExamNode({ track, level, exam }: { track: Track; level: CefrLeve
                 className={cn('whitespace-normal', passed && 'border-success text-success', locked && 'text-text-muted')}
               >
                 <Icon aria-hidden />
-                <span>{t(`state.${exam.status}`)}</span>
+                <span>{grading ? t('state.grading') : t(`state.${exam.status}`)}</span>
               </Badge>
             </div>
             {!locked && (

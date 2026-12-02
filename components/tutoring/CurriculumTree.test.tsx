@@ -139,6 +139,14 @@ describe('CurriculumTree', () => {
     expect(within(screen.getByRole('region', { name: 'B1 exam' })).getByText('In progress')).toBeInTheDocument();
     second.unmount();
 
+    // B9 (Task 5): a grading sitting says the results are being prepared, as the exam page does.
+    stubTree(() => delayedResponse(withExam({ status: 'in_progress', block: 'written', sittingId: 5, phase: 'grading' })));
+    const grading = renderWithIntl(<CurriculumTree reloadKey={0} />);
+    expect(await screen.findByRole('link', { name: 'View the exam' })).toHaveAttribute('href', '/exam/telc/B1');
+    expect(within(screen.getByRole('region', { name: 'B1 exam' })).getByText('Your results are being prepared')).toBeInTheDocument();
+    expect(within(screen.getByRole('region', { name: 'B1 exam' })).queryByText('In progress')).not.toBeInTheDocument();
+    grading.unmount();
+
     const retryAt = '2026-09-30T10:00:00.000Z';
     stubTree(() => delayedResponse(withExam({ status: 'cooldown', retryAt, blocks: blocks({ passed: true, retryAt: null }, { passed: false, retryAt }) })));
     const third = renderWithIntl(<CurriculumTree reloadKey={0} />);

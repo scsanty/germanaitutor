@@ -203,6 +203,30 @@ describe('written sitting', () => {
     expect(refused).toMatchObject({ kind: 'bad_request', code: 'exam_cooldown', params: { retryAt: '2026-10-01T10:10:00.000Z' } });
   });
 
+  it('shows the results page data once graded (Task 5): pass mark, focus points since the start, and the letter review', async () => {
+    const { db, service, flush, advance } = setup();
+    db.prepare("INSERT INTO error_log (source, category, wrong, \"right\", created_at) VALUES ('lesson', 'genitive', 'wegen dem', 'wegen des', '2026-09-29T10:00:00.000Z')").run();
+    const view = await service.start('telc', 'B1', 'written');
+    const lesen = await service.openPart(view.id, 'lesen-1');
+    // Task 5: the run carries its part (title, instructions, replays) for the runner.
+    expect(lesen.part).toMatchObject({ id: 'lesen-1', instructions: expect.any(String) });
+    await service.submitPart(view.id, lesen.attemptId, rightAnswers('lesen-1'));
+    const schreiben = await service.openPart(view.id, 'schreiben');
+    await service.submitPart(view.id, schreiben.attemptId, letter());
+    advance(10 * MIN);
+    db.prepare("INSERT INTO error_log (source, category, wrong, \"right\", created_at) VALUES ('teil', 'adjective_endings', 'ein gute', 'eine gute', '2026-09-30T10:05:00.000Z')").run();
+    await service.finish(view.id);
+    await flush();
+    const done = await service.get(view.id);
+    expect(done.result).toMatchObject({ passed: false, passRatio: 0.6, passBy: 'block', retryAt: '2026-10-01T10:10:00.000Z' });
+    // Parts under 60% in exam order, and the mistakes since the sitting started (not the older genitive one).
+    expect(done.result!.focus!.weakParts.map((p) => p.partId)).toEqual(['lesen-2', 'lesen-3', 'sprachbausteine-1', 'sprachbausteine-2', 'hoeren-1', 'hoeren-2', 'hoeren-3', 'schreiben']);
+    expect(done.result!.focus!.mistakes.map((m) => m.categoryId)).toEqual(['adjective_endings']);
+    const letterPart = done.parts.find((p) => p.partId === 'schreiben')!;
+    expect(letterPart.review).toMatchObject({ rubric: { criteria: expect.any(Array) }, result: { score: 21, letter: { points: 21 }, text: LETTER_TEXT } });
+    expect(done.parts.find((p) => p.partId === 'lesen-1')!.review).toBeUndefined();
+  });
+
   it('returns the running sitting on a second start, and refuses answers after the deadline', async () => {
     const { service, advance } = setup();
     const view = await service.start('telc', 'B1', 'written');
@@ -278,9 +302,10 @@ describe('starting a block', () => {
     expect(await service.node('telc', 'B1')).toMatchObject({
       formatId: 'telc-b1',
       state: { status: 'open' },
+      name: 'telc Deutsch B1',
       blocks: [
-        { id: 'written', minutes: 150, prepMinutes: null },
-        { id: 'oral', minutes: 15, prepMinutes: 20 },
+        { id: 'written', minutes: 150, prepMinutes: null, passRatio: 0.6, passBy: 'block' },
+        { id: 'oral', minutes: 15, prepMinutes: 20, passRatio: 0.6, passBy: 'block' },
       ],
     });
   });
@@ -344,7 +369,11 @@ describe('oral sitting', () => {
     // The last part closes the block.
     expect((await service.get(view.id)).status).toBe('grading');
     await flush();
-    expect(await service.get(view.id)).toMatchObject({ status: 'passed', result: { score: 75, maxScore: 75, passed: true } });
+    const passed = await service.get(view.id);
+    expect(passed).toMatchObject({ status: 'passed', result: { score: 75, maxScore: 75, passed: true } });
+    // No focus points on a pass; each spoken part has its stored grade for the results page.
+    expect(passed.result!.focus).toBeUndefined();
+    expect(passed.parts[0].review).toMatchObject({ partnerName: expect.any(String), result: { spoken: { grade: { points: expect.any(Number) }, turns: [] } } });
     expect(onPassed).toHaveBeenCalled();
     for (const id of ids) expect(attempt(id)).toMatchObject({ score: expect.any(Number), finished_at: expect.any(String) });
     expect(clock().toISOString()).toBe('2026-09-30T10:00:00.000Z');

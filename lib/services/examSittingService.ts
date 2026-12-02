@@ -4,26 +4,31 @@ import type Database from 'better-sqlite3';
 import { audioHashOf, type AudioAvailabilityDeps } from '../audio/audioAvailability';
 import { hasAudio } from '../audio/audioStore';
 import { formatId as formatIdOf, readFormat, type ExamBlock, type ExamFormat, type ExamPart } from '../exam/formats';
-import type { SpokenRunView, SpokenTurnView } from '../exam/practiceViews';
+import type { PracticeResult, SpokenRunView, SpokenTurnView } from '../exam/practiceViews';
 import type { TeilSetContent } from '../exam/teilSets';
 import { ExamError } from '../levelExam/examError';
 import { examSetId } from '../levelExam/examFiles';
 import { loadExamNode } from '../levelExam/examNode';
-import { blockResult, chooseExam, EXAM_COOLDOWN_HOURS, type BlockId, type BlockResult, type ExamCandidate, type ExamNodeState, type SittingStatus } from '../levelExam/rules';
+import { blockResult, chooseExam, EXAM_COOLDOWN_HOURS, focusPoints, type BlockId, type BlockResult, type ExamCandidate, type ExamNodeState, type FocusPart, type SittingStatus } from '../levelExam/rules';
 import type { LocalizedText } from '../i18n/localizedText';
 import { EXAM_CLIP_HOLD_HOURS } from '../speech/clips';
 import { isSpeechUp } from '../speech/speechAvailability';
 import type { SpokenPartContent } from '../tasks/spoken';
+import type { LetterAnswer } from '../tasks/letter';
+import type { LetterGrade } from '../writing/letterGrading';
+import type { WritingRubric } from '../writing/rubric';
 import { viewTask, type TaskAnswer, type TaskView } from '../tasks/taskTypes';
 import { cooldownEndsAt } from '../tutoring/testOut';
 import type { CefrLevel, Track } from '../types';
 import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
+import { createErrorLogService, type TopMistakeItem } from './errorLogService';
 import { createExamContentService } from './examContentService';
 import { createNotificationService, type NotificationService } from './notificationService';
 import { emptyLetterGrade, gradeLetterPart, parsePartAnswer, scoreObjective } from './partScoring';
 import { PracticeError } from './practiceError';
 import { createSpeechClipService } from './speechClipService';
-import { createSpokenPartService, type SpokenPartDeps } from './spokenPartService';
+import { createProfileService } from './profileService';
+import { createSpokenPartService, spokenStoredResult, type SpokenPartDeps } from './spokenPartService';
 import { requireAttempt, round2, setOf, takeGradingLock, type AttemptRow } from './teilAttempts';
 import { createUnlockService } from './unlockService';
 
@@ -88,7 +93,25 @@ export interface SittingPartView {
   submitted: boolean;
   // Only once the block is graded.
   score: number | null;
+  // Task 5: once graded, a letter's or spoken part's stored grade for the results page.
+  review?: PartReview;
 }
+
+export interface PartReview {
+  result: PracticeResult;
+  rubric: WritingRubric | null;
+  // Spoken parts: the conversation partner, for the result's labels.
+  partnerName?: string;
+}
+
+// Task 5: the results page's block result: the pass mark, and on a failure the focus points (spec): the parts
+// under 60% and the top 5 error-log categories since the sitting started (S13), linked like the Dashboard card.
+export type SittingResult = BlockResult & {
+  retryAt: string | null;
+  passRatio: number;
+  passBy: 'block' | 'skill';
+  focus?: { weakParts: FocusPart[]; mistakes: TopMistakeItem[] };
+};
 
 export interface SittingView {
   id: number;
@@ -108,12 +131,14 @@ export interface SittingView {
   // Oral: every speaking part's task sheet, for the preparation and the side panel.
   sheets?: { partId: string; view: TaskView }[];
   // Once graded; retryAt is the end of the cooldown of a failed block.
-  result?: BlockResult & { retryAt: string | null };
+  result?: SittingResult;
 }
 
 export interface PartRun {
   attemptId: number;
   partId: string;
+  // Task 5: the part as the runners need it (title, instructions, replays).
+  part: ExamPart;
   set: { id: string; view: TaskView };
   minutes: number;
   startedAt: string;
@@ -124,12 +149,16 @@ export interface PartRun {
 
 export interface ExamNodeView {
   formatId: string;
+  // The format's name ("telc Deutsch B1").
+  name: string;
   state: ExamNodeState;
   blocks: {
     id: BlockId;
     title: LocalizedText;
     minutes: number;
     prepMinutes: number | null;
+    passRatio: number;
+    passBy: 'block' | 'skill';
     parts: { id: string; title: LocalizedText; skill: ExamPart['skill']; minutes: number; points: number }[];
   }[];
 }
@@ -210,7 +239,19 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     const entries = partsOf(row);
     const parts = entries.map((p): SittingPartView => {
       const def = partDef(format, p.partId);
-      return { partId: p.partId, title: def.title, skill: def.skill, taskType: def.taskType, minutes: def.minutes, points: def.points, attemptId: p.attemptId, submitted: p.submitted, score: graded ? p.score : null };
+      const review = graded && p.attemptId ? partReview(def, p.attemptId) : undefined;
+      return {
+        partId: p.partId,
+        title: def.title,
+        skill: def.skill,
+        taskType: def.taskType,
+        minutes: def.minutes,
+        points: def.points,
+        attemptId: p.attemptId,
+        submitted: p.submitted,
+        score: graded ? p.score : null,
+        ...(review ? { review } : {}),
+      };
     });
     const sheets =
       row.block === 'oral'
@@ -235,7 +276,33 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       notes: row.notes,
       parts,
       ...(sheets ? { sheets } : {}),
-      ...(graded ? { result: { ...resultOf(format, row.block, entries), retryAt } } : {}),
+      ...(graded ? { result: sittingResult(row, format, parts, retryAt) } : {}),
+    };
+  }
+
+  function sittingResult(row: SittingRow, format: ExamFormat, parts: SittingPartView[], retryAt: string | null): SittingResult {
+    const block = blockOf(format, row.block);
+    const result = { ...resultOf(format, row.block, partsOf(row)), retryAt, passRatio: block.passRatio, passBy: block.passBy ?? 'block' };
+    if (result.passed) return result;
+    const weak = parts.map((p) => ({ partId: p.partId, title: p.title, percent: p.points > 0 ? Math.round(((p.score ?? 0) / p.points) * 100) : 0 }));
+    const language = createProfileService(db).getProfile().uiLanguage;
+    const mistakes = createErrorLogService(db, { now: clock }).topMistakeItems({ since: new Date(row.started_at), track: format.track, level: format.level, language });
+    return { ...result, focus: focusPoints(weak, mistakes) };
+  }
+
+  // A graded letter or spoken part replays its stored grade (the conversation itself is gone).
+  function partReview(part: ExamPart, attemptId: number): PartReview | undefined {
+    if (part.taskType !== 'letter' && part.taskType !== 'spoken') return undefined;
+    const row = requireAttempt(db, attemptId);
+    if (!row.finished_at || !row.result) return undefined;
+    const set = setOf(db, row.set_id);
+    const rubric = part.rubric ?? null;
+    if (part.taskType === 'spoken') return { result: spokenStoredResult(row, set), rubric, partnerName: (set.content as SpokenPartContent).partner.name };
+    const answer = JSON.parse(row.answers ?? 'null') as LetterAnswer | null;
+    const letter = JSON.parse(row.result) as LetterGrade;
+    return {
+      rubric,
+      result: { attemptId, score: row.score ?? 0, maxScore: row.max_score ?? part.points, overtimeSeconds: 0, review: [], letter, text: answer?.text ?? '', taskIndex: answer?.taskIndex ?? 0, tips: set.explanations },
     };
   }
 
@@ -250,12 +317,15 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     closeDue(format.id);
     return {
       formatId: format.id,
+      name: format.name,
       state: loadExamNode(db, track, level, clock()),
       blocks: format.blocks.map((b) => ({
         id: b.id,
         title: b.title,
         minutes: b.minutes,
         prepMinutes: b.id === 'oral' ? (b.prepMinutes ?? 0) : null,
+        passRatio: b.passRatio,
+        passBy: b.passBy ?? 'block',
         parts: b.partIds.map((id) => {
           const p = partDef(format, id);
           return { id, title: p.title, skill: p.skill, minutes: p.minutes, points: p.points };
@@ -388,7 +458,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     })();
     const attempt = requireAttempt(db, attemptId);
     const up = set.taskType === 'audio_questions' ? await askSpeech() : false;
-    const run = { attemptId, partId, set: { id: setId, view: viewTask(set.taskType, set.content, (hash) => up || cached(hash)) }, minutes: part.minutes, startedAt: attempt.started_at };
+    const run = { attemptId, partId, part, set: { id: setId, view: viewTask(set.taskType, set.content, (hash) => up || cached(hash)) }, minutes: part.minutes, startedAt: attempt.started_at };
     if (set.taskType !== 'spoken') return { ...run, draft: attempt.answers ? parsePartAnswer(set, JSON.parse(attempt.answers)) : null };
     if (created) {
       try {
