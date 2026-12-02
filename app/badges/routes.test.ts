@@ -138,3 +138,15 @@ describe('GET /badges/verify/[id]', () => {
     }
   });
 });
+
+describe('unmatched /badges paths', () => {
+  it('are the JSON 404, not the app not-found page', async () => {
+    const { GET: root } = await import('./route');
+    const { GET: rest } = await import('./[...rest]/route');
+    for (const res of [await root(), await rest()]) {
+      expect(res.status).toBe(404);
+      expect(res.headers.get('content-type')).toMatch(/application\/json/);
+      expect(await res.json()).toEqual({ error: 'Not found' });
+    }
+  });
+});
