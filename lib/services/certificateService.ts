@@ -71,6 +71,11 @@ export function createCertificateService(db: Database.Database, deps: Certificat
     return row ? toCertificate(row) : null;
   }
 
+  // Every certificate, newest first (the admin list).
+  function list(): Certificate[] {
+    return (db.prepare('SELECT * FROM certificates ORDER BY issued_at DESC, id').all() as Row[]).map(toCertificate);
+  }
+
   function byLevel(level: CefrLevel): Certificate | null {
     const row = db.prepare('SELECT * FROM certificates WHERE level = ? ORDER BY issued_at LIMIT 1').get(level) as Row | undefined;
     return row ? toCertificate(row) : null;
@@ -154,7 +159,7 @@ export function createCertificateService(db: Database.Database, deps: Certificat
 
   const verifyUrl = (id: string) => `${publicBaseUrl(db)}/badges/verify/${id}`;
 
-  return { get, issueIfEligible, issuable, regenerate, verifyUrl };
+  return { get, list, issueIfEligible, issuable, regenerate, verifyUrl };
 }
 
 export type CertificateService = ReturnType<typeof createCertificateService>;

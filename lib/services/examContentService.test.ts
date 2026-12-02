@@ -267,13 +267,54 @@ describe('examContentService admin calls', () => {
     expect(examRow(db, 'telc-b1__x1')!.source).toBe('bundled');
   });
 
-  it('uploads a new exam as an approved one, with reserved sets and queued audio', () => {
+  it('uploads a new generated-style exam as an approved one, with reserved sets and queued audio', () => {
     const { db, service } = setup();
-    const file = { ...clone(X1), examId: 'telc-b1__x2', version: '4' };
-    expect(service.uploadExam(file)).toEqual({ examId: 'telc-b1__x2', created: true });
-    expect(examRow(db, 'telc-b1__x2')).toEqual({ kind: 'reserved', review_status: 'approved', version: '4', source: 'uploaded' });
-    expect(setsOf(db, 'telc-b1__x2').every((s) => s.status === 'reserved')).toBe(true);
+    const file = { ...clone(X1), examId: 'telc-b1__gabc12345', version: '4' };
+    expect(service.uploadExam(file)).toEqual({ examId: 'telc-b1__gabc12345', created: true });
+    expect(examRow(db, 'telc-b1__gabc12345')).toEqual({ kind: 'generated', review_status: 'approved', version: '4', source: 'uploaded' });
+    expect(setsOf(db, 'telc-b1__gabc12345').every((s) => s.status === 'reserved')).toBe(true);
     expect((db.prepare('SELECT COUNT(*) AS n FROM audio_jobs').get() as { n: number }).n).toBe(3);
+  });
+
+  // Task 9: an upload may replace a reserved exam but never add one (2 per format).
+  it('refuses a new reserved exam id, and changes nothing', () => {
+    const { db, service } = setup();
+    service.loadBundled();
+    for (const examId of ['telc-b1__x2', 'telc-b1__x9', 'telc-b1__mine']) {
+      expect(() => service.uploadExam({ ...clone(X1), examId })).toThrow(/replace an existing reserved exam/);
+      expect(examRow(db, examId)).toBeUndefined();
+      expect(setsOf(db, examId)).toEqual([]);
+    }
+  });
+
+  it('bumps the version when an upload replaces an exam', () => {
+    const { db, service } = setup();
+    service.loadBundled();
+    const v = Number(X1.version);
+    service.uploadExam(service.exportExam('telc-b1__x1'));
+    expect(examRow(db, 'telc-b1__x1')!.version).toBe(String(v + 1));
+    service.uploadExam({ ...service.exportExam('telc-b1__x1'), version: String(v + 5) });
+    expect(examRow(db, 'telc-b1__x1')!.version).toBe(String(v + 5));
+    service.uploadExam({ ...service.exportExam('telc-b1__x1'), version: '1' });
+    expect(examRow(db, 'telc-b1__x1')!.version).toBe(String(v + 6));
+  });
+
+  // Task 9: generation runs the same checks as an upload, so a downloaded generated exam uploads back.
+  it('treats a generated part failing the exam file checks as a failed reply, and its download uploads back', async () => {
+    const good = replyByPart();
+    let broken = 0;
+    const generate = vi.fn(async (req: { systemPrompt: string }) => {
+      const reply = await good(req);
+      if (!req.systemPrompt.includes('"Hörverstehen Teil 1"') || broken++ > 0) return reply;
+      const set = JSON.parse(reply.text);
+      for (const q of set.content.questions) delete q.evidence;
+      return { ok: true as const, text: JSON.stringify(set) };
+    });
+    const { db, service } = setup({ generate: generate as never });
+    const id = await service.generateExam('telc-b1');
+    expect(generate).toHaveBeenCalledTimes(FORMAT.parts.length + 1);
+    expect(service.uploadExam(service.exportExam(id))).toEqual({ examId: id, created: false });
+    expect(examRow(db, id)).toMatchObject({ kind: 'generated', review_status: 'unreviewed', source: 'uploaded' });
   });
 
   it('refuses an upload of an unknown format or a malformed file', () => {

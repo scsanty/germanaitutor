@@ -1,4 +1,4 @@
-import type { ExamFormat } from '../exam/formats';
+import { FORMAT_ID, readFormat, type ExamFormat } from '../exam/formats';
 import { teilSetProblems, type TeilSetContent } from '../exam/teilSets';
 import { audioContentProblems } from '../../scripts/audio-content-checks';
 
@@ -21,7 +21,16 @@ export function examSetId(examId: string, partId: string): string {
 const examIdPattern = (formatId: string) => new RegExp(`^${formatId}__[a-z0-9]{1,40}$`);
 const bundledIdPattern = (formatId: string) => new RegExp(`^${formatId}__x\\d+$`);
 
-function partProblems(set: TeilSetContent, part: ExamFormat['parts'][number]): string[] {
+// Task 9: practice set ids must stay out of this shape (<formatId>__<exam>__<partId of that format>), or a later
+// exam with that id would collide with the practice row when it loads.
+export function isExamSetIdShape(id: string): boolean {
+  const [formatId, exam, partId, ...rest] = id.split('__');
+  if (rest.length > 0 || !partId || !FORMAT_ID.test(formatId) || !/^[a-z0-9]{1,40}$/.test(exam)) return false;
+  return readFormat(formatId)?.parts.some((p) => p.id === partId) ?? false;
+}
+
+// One part's checks, shared by files, uploads and generation (Task 9: a generated exam must upload back).
+export function examPartProblems(set: TeilSetContent, part: ExamFormat['parts'][number]): string[] {
   if (!set || typeof set !== 'object') return ['the set must be an object'];
   // A malformed set can make a validator throw; it is a problem, not a crash.
   try {
@@ -53,7 +62,7 @@ export function examFileProblems(file: ExamFile, format: ExamFormat, opts: { bun
   const known = new Set(format.parts.map((p) => p.id));
   for (const part of format.parts) {
     if (!(part.id in parts)) problems.push(`missing part ${part.id}`);
-    else for (const p of partProblems(parts[part.id], part)) problems.push(`${part.id}: ${p}`);
+    else for (const p of examPartProblems(parts[part.id], part)) problems.push(`${part.id}: ${p}`);
   }
   for (const id of Object.keys(parts)) if (!known.has(id)) problems.push(`unknown part ${id}`);
   return problems;

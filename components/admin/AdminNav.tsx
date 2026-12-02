@@ -14,6 +14,7 @@ const ITEMS = [
   { href: '/admin/placement-exam', label: 'Placement exam' },
   { href: '/admin/practice-review', label: 'Practice review' },
   { href: '/admin/exam-practice', label: 'Exam practice' },
+  { href: '/admin/exams', label: 'Exams' },
   { href: '/admin/notifications', label: 'Notifications' },
   { href: '/admin/settings', label: 'Settings' },
 ];

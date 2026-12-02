@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { randomSuffix } from '../curriculum-admin/randomId';
 import { FORMAT_ID, readFormat, type ExamFormat, type ExamPart } from '../exam/formats';
 import { buildTeilSetPrompt, parseTeilSetReply, type TeilSetContent } from '../exam/teilSets';
-import { examFileProblems, examSetId, type ExamFile } from '../levelExam/examFiles';
+import { examFileProblems, examPartProblems, examSetId, type ExamFile } from '../levelExam/examFiles';
 import { isSetTaskType } from '../tasks/taskTypes';
 import type { ErrorCode } from '../tutoring/errorCodes';
 import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
@@ -81,6 +81,12 @@ function readExamFile(dir: string, formatDir: string, file: string): ExamFile {
   if (exam && `${exam.examId}.json` !== file) problems.push(`examId ${String(exam.examId)} does not match the file name`);
   if (problems.length > 0) throw new Error(`Invalid level exam ${name}:\n${problems.join('\n')}`);
   return exam;
+}
+
+// Task 9: a replacement always moves the version forward; a higher version in the file is kept.
+function nextVersion(current: string, uploaded: string): string {
+  const n = (v: string) => (/^\d+$/.test(v.trim()) ? Number(v.trim()) : 0);
+  return String(Math.max(n(current) + 1, n(uploaded)));
 }
 
 // Runs `task` over `items` with at most `limit` running at once; results keep the input order.
@@ -165,7 +171,8 @@ export function createExamContentService(db: Database.Database, deps: ExamConten
     for (let attempt = 0; attempt < 2; attempt++) {
       const reply = await generate(buildTeilSetPrompt(part, format.level)).catch(() => null);
       const set = reply?.ok ? parseTeilSetReply(reply.text, part) : null;
-      if (set) return set;
+      // Task 9: the same checks as an exam file (allowNone, listening content), so a download uploads back.
+      if (set && examPartProblems(set, part).length === 0) return set;
     }
     return null;
   }
@@ -226,7 +233,7 @@ export function createExamContentService(db: Database.Database, deps: ExamConten
     return { examId: exam.id, formatId: exam.format_id, version: exam.version, parts: Object.fromEntries(partIds.map((p) => [p, byPart.get(p)!])) };
   }
 
-  // Replace (or add) a whole exam. Every part is checked first; one problem rejects the upload and nothing
+  // Replace a whole exam (or add a generated-style one). Every part is checked first; one problem rejects the upload and nothing
   // changes. S2: the exam becomes source 'uploaded', so a newer bundled file never overwrites it.
   function uploadExam(file: ExamFile): { examId: string; created: boolean } {
     if (!file || typeof file !== 'object') throw new ExamContentError('The upload must be an exam file', 'bad_request');
@@ -236,12 +243,16 @@ export function createExamContentService(db: Database.Database, deps: ExamConten
     if (problems.length > 0) throw new ExamContentError(problems.join('; '), 'bad_request');
     const existing = getExam(file.examId);
     if (existing && existing.format_id !== file.formatId) throw new ExamContentError(`${file.examId} belongs to ${existing.format_id}`, 'bad_request');
+    // Task 9: replace-only for reserved exams; a new reserved id would add a third reserved exam to the format.
+    const kind: ExamKind = /__g[a-z0-9]+$/.test(file.examId) ? 'generated' : 'reserved';
+    if (!existing && kind === 'reserved') {
+      throw new ExamContentError(`${file.examId} is not an exam of ${file.formatId}: an upload can only replace an existing reserved exam`, 'bad_request');
+    }
     db.transaction(() => {
       const at = now();
-      if (existing) db.prepare("UPDATE exams SET version = ?, source = 'uploaded' WHERE id = ?").run(file.version, file.examId);
+      if (existing) db.prepare("UPDATE exams SET version = ?, source = 'uploaded' WHERE id = ?").run(nextVersion(existing.version, file.version), file.examId);
       else {
-        // An admin's new exam is ready to use. A generated-style id stays generated; anything else is reserved.
-        const kind: ExamKind = /__g[a-z0-9]+$/.test(file.examId) ? 'generated' : 'reserved';
+        // An admin's new generated-style exam is ready to use.
         db.prepare("INSERT INTO exams (id, format_id, kind, review_status, version, source, created_at) VALUES (?, ?, ?, 'approved', ?, 'uploaded', ?)").run(
           file.examId,
           file.formatId,
