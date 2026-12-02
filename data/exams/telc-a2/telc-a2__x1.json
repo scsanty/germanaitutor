@@ -1,32 +1,32 @@
 {
   "examId": "telc-a2__x1",
   "formatId": "telc-a2",
-  "version": "1",
+  "version": "2",
   "parts": {
     "hoeren-1": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Mitarbeiter m] Guten Tag, Herr Wagner, hier ist die Autowerkstatt Becker.\n[Mitarbeiter m] Ihr Auto ist leider noch nicht fertig. Wir warten noch auf ein Ersatzteil, und das kommt erst am Mittwoch.\n[Mitarbeiter m] Sie können das Auto dann am Donnerstag ab zehn Uhr bei uns abholen. Am Freitag haben wir übrigens geschlossen.\n[Mitarbeiter m] Auf Wiederhören!\n[Ansage f] Text 2.\n[Anrufer m] Hallo, hier ist Sven. Es geht um Sonntag.\n[Anrufer m] Normalerweise treffen wir uns ja zum Joggen am Parkplatz. Aber dort ist am Sonntag das Stadtfest, und alles ist gesperrt.\n[Anrufer m] Lass uns doch an der alten Brücke treffen, um neun Uhr wie immer. Bis dann!\n[Ansage f] Text 3.\n[Mitarbeiterin f] Guten Tag, hier ist die Praxis für Physiotherapie Wendt. Sie haben am Montag um acht Uhr Ihren ersten Termin bei uns.\n[Mitarbeiterin f] Ihre Versichertenkarte haben wir schon, die brauchen Sie nicht noch einmal. Ein Handtuch bekommen Sie bei uns.\n[Mitarbeiterin f] Bitte bringen Sie aber unbedingt das Rezept von Ihrem Arzt mit. Vielen Dank und bis Montag!\n[Ansage f] Text 4.\n[Mitarbeiter m] Guten Tag, Frau Celik, hier ist das Reisebüro Sonnenschein.\n[Mitarbeiter m] Ihr Flug nach Lissabon am Samstag ist leider verschoben. Sie fliegen nicht um sechs Uhr vierzig, sondern erst um acht Uhr vierzig.\n[Mitarbeiter m] Bitte seien Sie trotzdem zwei Stunden vor dem Abflug am Flughafen. Gute Reise!\n[Ansage f] Text 5.\n[Erzieherin f] Hallo, Frau Petersen, hier ist Maria vom Kindergarten Sonnenblume.\n[Erzieherin f] Am Freitag machen wir mit den Kindern einen Ausflug in den Wald. Das Essen bringen wir mit, und Geld brauchen die Kinder nicht.\n[Erzieherin f] Es soll aber regnen. Geben Sie Ihrem Sohn deshalb bitte eine Regenjacke mit. Danke und tschüs!",
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Anruferin f] Guten Tag, Herr Wagner, hier ist Lisa, die Babysitterin. Am Mittwochabend kann ich leider nicht, da schreibe ich eine Prüfung.\n[Anruferin f] Am Donnerstag geht es aber. Bis siebzehn Uhr bin ich noch an der Uni, ab achtzehn Uhr kann ich bei Ihnen sein.\n[Anruferin f] Um zwanzig Uhr bringe ich die Kinder dann ins Bett, wie immer. Schreiben Sie mir bitte, ob das passt. Tschüs!\n[Ansage f] Text 2.\n[Anrufer m] Hallo, hier ist Sven. Am Sonntag kann ich leider nicht joggen, ich habe mir den Fuß verletzt.\n[Anrufer m] Aber besuch mich doch! Ich wohne jetzt in der Lindenstraße siebenundzwanzig, nicht mehr in der Hauptstraße siebzehn.\n[Anrufer m] Klingel bitte zweimal, die Klingel ist leise. Bis Sonntag!\n[Ansage f] Text 3.\n[Mitarbeiterin f] Guten Tag, hier ist die Praxis für Physiotherapie Wendt. Sie haben am Montag um acht Uhr Ihren ersten Termin bei uns.\n[Mitarbeiterin f] Ihre Versichertenkarte haben wir schon, die brauchen Sie nicht noch einmal. Ein Handtuch bekommen Sie bei uns.\n[Mitarbeiterin f] Bitte bringen Sie aber unbedingt das Rezept von Ihrem Arzt mit. Vielen Dank und bis Montag!\n[Ansage f] Text 4.\n[Mitarbeiter m] Guten Tag, Frau Celik, hier ist das Reisebüro Sonnenschein.\n[Mitarbeiter m] Ihr Flug nach Lissabon am Samstag ist leider verschoben. Sie fliegen nicht um sechs Uhr vierzig, sondern erst um acht Uhr vierzig.\n[Mitarbeiter m] Bitte seien Sie trotzdem zwei Stunden vor dem Abflug am Flughafen. Gute Reise!\n[Ansage f] Text 5.\n[Mitarbeiterin f] Hallo, Frau Petersen, hier ist Maria vom Kindergarten Sonnenblume.\n[Mitarbeiterin f] Am Freitag machen wir mit den Kindern einen Ausflug in den Wald. Das Essen bringen wir mit, und Geld brauchen die Kinder nicht.\n[Mitarbeiterin f] Es soll aber regnen. Geben Sie Ihrem Sohn deshalb bitte eine Regenjacke mit. Danke und tschüs!",
         "questions": [
           {
-            "question": "Autowerkstatt Becker – Auto abholen am:",
+            "question": "Babysitterin Lisa – kommt am Donnerstag ab:",
             "options": [
-              "Mittwoch",
-              "Donnerstag",
-              "Freitag"
+              "17 Uhr",
+              "18 Uhr",
+              "20 Uhr"
             ],
             "correctIndex": 1,
-            "evidence": "Sie können das Auto dann am Donnerstag ab zehn Uhr bei uns abholen."
+            "evidence": "ab achtzehn Uhr kann ich bei Ihnen sein."
           },
           {
-            "question": "Sven – Joggen am Sonntag, Treffpunkt:",
+            "question": "Sven – neue Adresse: Lindenstraße",
             "options": [
-              "an der alten Brücke",
-              "am Parkplatz",
-              "vor dem Stadion"
+              "27",
+              "17",
+              "72"
             ],
             "correctIndex": 0,
-            "evidence": "Lass uns doch an der alten Brücke treffen"
+            "evidence": "Ich wohne jetzt in der Lindenstraße siebenundzwanzig"
           },
           {
             "question": "Physiotherapie Wendt – bitte mitbringen:",
@@ -62,12 +62,12 @@
       },
       "explanations": [
         {
-          "en": "The spare part arrives on Wednesday; the car can be picked up on Thursday: \"Sie können das Auto dann am Donnerstag ab zehn Uhr bei uns abholen.\" On Friday the garage is closed.",
-          "de": "Das Ersatzteil kommt am Mittwoch. Abholen kann man das Auto am Donnerstag: „Sie können das Auto dann am Donnerstag ab zehn Uhr bei uns abholen.“ Am Freitag ist die Werkstatt geschlossen."
+          "en": "Lisa is at university until 5 pm: \"ab achtzehn Uhr kann ich bei Ihnen sein.\" At 8 pm she puts the children to bed.",
+          "de": "Bis siebzehn Uhr ist Lisa an der Uni: „ab achtzehn Uhr kann ich bei Ihnen sein.“ Um zwanzig Uhr bringt sie die Kinder ins Bett."
         },
         {
-          "en": "They usually meet at the car park, but it is closed for the town festival. Sven suggests: \"Lass uns doch an der alten Brücke treffen\".",
-          "de": "Normalerweise treffen sie sich am Parkplatz, aber dort ist das Stadtfest. Sven sagt: „Lass uns doch an der alten Brücke treffen“."
+          "en": "Sven says: \"Ich wohne jetzt in der Lindenstraße siebenundzwanzig\". 17 is his old house number in another street (Hauptstraße).",
+          "de": "Sven sagt: „Ich wohne jetzt in der Lindenstraße siebenundzwanzig“. 17 ist die alte Hausnummer in einer anderen Straße (Hauptstraße)."
         },
         {
           "en": "The practice already has the insurance card and provides a towel. You must bring the prescription: \"Bitte bringen Sie aber unbedingt das Rezept von Ihrem Arzt mit.\"",
@@ -276,7 +276,7 @@
     "lesen-1": {
       "taskType": "passage_questions",
       "content": {
-        "passage": "Volkshochschule am Ring – Wegweiser\n\n4. Stock: Lehrküche und Kochkurse · Kurse „Gesund essen“ · Nähwerkstatt\n\n3. Stock: Computerräume · Kurse für Word und Excel · Bewerbungstraining (Lebenslauf und Anschreiben) · Fotowerkstatt\n\n2. Stock: Sprachkurse: Deutsch, Englisch, Spanisch, Türkisch · Einstufungstests für alle Sprachkurse · Prüfungsbüro\n\n1. Stock: Musikraum · Malatelier · Tanzsaal · Yoga und Gymnastik\n\nErdgeschoss: Anmeldung und Kasse · Information · Cafeteria · Kinderbetreuung während der Kurse\n\nUntergeschoss: Fahrradkeller · Garderobe und Schließfächer · Fundbüro",
+        "passage": "Volkshochschule am Ring – Wegweiser\n\n4. Stock: Lehrküche und Kochkurse · Kurse „Gesund essen“ · Nähwerkstatt\n\n3. Stock: Computerräume · Kurse für Word und Excel · Bewerbungstraining (Lebenslauf und Anschreiben) · Fotowerkstatt\n\n2. Stock: Sprachkurse: Deutsch, Englisch, Spanisch, Türkisch · Einstufungstests für alle Sprachkurse · Prüfungsbüro\n\n1. Stock: Musikraum · Malatelier · Tanzsaal · Yoga und Gymnastik\n\nErdgeschoss: Anmeldung und Kasse · Information · Cafeteria · Kinderbetreuung während der Kurse\n\nUntergeschoss: Fahrradkeller · Garderobe und Schließfächer",
         "questions": [
           {
             "question": "Sie suchen eine neue Arbeit und möchten lernen, wie man gute Unterlagen für eine Firma schreibt.",
@@ -288,7 +288,7 @@
             "correctIndex": 1
           },
           {
-            "question": "Sie haben gestern nach dem Kurs Ihren Schal vergessen. Vielleicht hat ihn jemand gefunden.",
+            "question": "Sie möchten Ihre Tasche und Ihre Jacke während des Kurses sicher einschließen.",
             "options": [
               "Erdgeschoss",
               "1. Stock",
@@ -331,8 +331,8 @@
           "de": "Bewerbungen lernt man im 3. Stock: „Bewerbungstraining (Lebenslauf und Anschreiben)“. Im 2. Stock gibt es nur Sprachkurse."
         },
         {
-          "en": "Lost things go to the lost property office in the basement: \"Untergeschoss: … Fundbüro\". The basement is not a or b, so the answer is c.",
-          "de": "Verlorene Sachen sind im Fundbüro im Untergeschoss. Das Untergeschoss steht nicht bei a oder b, also ist c richtig."
+          "en": "Lockers are in the basement: \"Untergeschoss: … Garderobe und Schließfächer\". The basement is not a or b, so the answer is c.",
+          "de": "Schließfächer gibt es im Untergeschoss: „Untergeschoss: … Garderobe und Schließfächer“. Das Untergeschoss steht nicht bei a oder b, also ist c richtig."
         },
         {
           "en": "Testing your level is a placement test: \"2. Stock: … Einstufungstests für alle Sprachkurse\". The information desk on the ground floor does not test you.",
@@ -473,7 +473,7 @@
     "schreiben-1": {
       "taskType": "cloze",
       "content": {
-        "text": "Ihr Freund Tomasz Nowak schreibt Ihnen eine E-Mail.\n\nHallo,\n\nich möchte mich im Fitnessstudio Kraftwerk anmelden, aber das Formular gibt es nur auf Deutsch. Kannst du mir bitte helfen? Hier sind meine Daten: Ich bin am 14. März 1991 geboren. Seit Januar wohne ich in der Bergstraße 22 in 35781 Wiesental. Ich möchte zuerst nur sechs Monate trainieren, nicht gleich ein ganzes Jahr. Morgens muss ich sehr früh zur Arbeit, darum kann ich nur abends ins Studio gehen. Ich möchte auch gern einen Kurs machen. Es gibt Yoga und Rückentraining. Mein Rücken tut oft weh, deshalb nehme ich lieber das Rückentraining. Bezahlen möchte ich jeden Monat per Lastschrift.\n\nDanke!\nTomasz\n\nFitnessstudio Kraftwerk – Anmeldung\n\nName: Nowak\nVorname: Tomasz\nGeburtsdatum: {{1}}\nStraße, Hausnummer: Bergstraße 22\nPLZ: 35781\nOrt: {{2}}\nVertragsdauer: {{3}}\nTrainingszeit: {{4}}\nKurs: {{5}}\nZahlungsart: Lastschrift",
+        "text": "Ihr Freund Tomasz Nowak schreibt Ihnen eine E-Mail.\n\nHallo,\n\nich möchte mich im Fitnessstudio Kraftwerk anmelden, aber das Formular gibt es nur auf Deutsch. Kannst du mir bitte helfen? Hier sind meine Daten: Ich bin am 14. März 1991 geboren. Seit Januar wohne ich in der Bergstraße 22 in 35781 Wiesental. Ich möchte zuerst nur sechs Monate trainieren, nicht gleich ein ganzes Jahr. Ich arbeite als Koch in einem Hotel, deshalb bin ich abends oft sehr müde. Ich möchte auch gern einen Kurs machen. Es gibt Yoga und Rückentraining. Mein Rücken tut oft weh, deshalb nehme ich lieber das Rückentraining. Bezahlen möchte ich jeden Monat per Lastschrift.\n\nDanke!\nTomasz\n\nFitnessstudio Kraftwerk – Anmeldung\n\nName: Nowak\nVorname: Tomasz\nGeburtsdatum: {{1}}\nStraße, Hausnummer: Bergstraße 22\nPLZ: 35781\nOrt: {{2}}\nVertragsdauer: {{3}}\nBeruf: {{4}}\nKurs: {{5}}\nZahlungsart: Lastschrift",
         "gaps": [
           {
             "mode": "typed",
@@ -507,14 +507,11 @@
           },
           {
             "mode": "typed",
-            "answer": "abends",
+            "answer": "Koch",
             "variants": [
-              "Abends",
-              "am Abend",
-              "Am Abend",
-              "nur abends",
-              "Nur abends",
-              "Abend"
+              "koch",
+              "Koch im Hotel",
+              "Koch in einem Hotel"
             ]
           },
           {
@@ -544,8 +541,8 @@
           "de": "Er möchte „zuerst nur sechs Monate“ trainieren, „nicht gleich ein ganzes Jahr“. Schreiben Sie 6 Monate."
         },
         {
-          "en": "He goes to work early in the morning, so he can only go \"abends\".",
-          "de": "Morgens muss er früh zur Arbeit, er kann also „nur abends“ ins Studio gehen."
+          "en": "He writes \"Ich arbeite als Koch in einem Hotel\".",
+          "de": "Er schreibt: „Ich arbeite als Koch in einem Hotel“."
         },
         {
           "en": "He chooses the back course, not yoga: \"deshalb nehme ich lieber das Rückentraining\".",
