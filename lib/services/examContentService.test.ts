@@ -94,7 +94,8 @@ describe('examContentService.loadBundled', () => {
   });
 
   it('loads once per file version, and never overwrites an uploaded replacement (S2)', () => {
-    const v1 = clone(X1);
+    // Pinned versions, independent of the bundled file's own version.
+    const v1 = { ...clone(X1), version: '1' };
     const dir = examsDir(v1);
     const { db, service } = setup({ dir });
     service.loadBundled();

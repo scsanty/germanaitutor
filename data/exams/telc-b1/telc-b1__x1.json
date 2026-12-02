@@ -1,7 +1,7 @@
 {
   "examId": "telc-b1__x1",
   "formatId": "telc-b1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "matching",
@@ -683,7 +683,7 @@
     "hoeren-3": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Herr Brandt m] Guten Tag, hier spricht Brandt von der Hausverwaltung. Ich rufe an, weil am Donnerstag im ganzen Haus das Wasser abgestellt wird.\n[Herr Brandt m] Die Firma muss im Keller ein Rohr austauschen. Von acht Uhr morgens bis etwa zwölf Uhr gibt es kein Wasser.\n[Herr Brandt m] Bitte füllen Sie sich vorher ein paar Flaschen oder einen Eimer mit Wasser ab.\n[Ansage f] Text 2.\n[Melanie f] Hallo Tobias, hier ist Melanie. Ich habe die Theaterkarten für Freitag abgeholt. Leider waren keine Plätze mehr in der Mitte frei, wir sitzen ganz links.\n[Melanie f] Lass uns um halb acht vor dem Haupteingang treffen. Das Stück beginnt erst um acht, dann haben wir noch Zeit für ein Getränk.\n[Ansage f] Text 3.\n[Frau Wagner f] Guten Tag, hier ist Wagner von der Sprachschule Lingua. Ihr Deutschkurs am Mittwochabend kann diese Woche leider nicht stattfinden, weil Ihre Lehrerin krank ist.\n[Frau Wagner f] Wir holen die Stunde am Samstagvormittag nach. Wenn Sie da nicht kommen können, schicken wir Ihnen die Aufgaben per E-Mail.\n[Ansage f] Text 4.\n[Paketbote m] Ja, guten Tag, hier ist der Paketdienst Express. Ich war gerade bei Ihnen, aber es hat niemand aufgemacht.\n[Paketbote m] Ich habe Ihr Paket bei Ihrer Nachbarin im ersten Stock abgegeben, bei Frau Albers. Einen Zettel habe ich Ihnen in den Briefkasten gelegt.\n[Ansage f] Text 5.\n[Ansage f] Sie sind verbunden mit der Hausarztpraxis Doktor Yilmaz. Unsere Praxis ist vom zweiten bis zum sechzehnten August wegen Urlaub geschlossen.\n[Ansage f] In dringenden Fällen wenden Sie sich bitte an die Praxis Doktor Krause in der Lindenstraße. Rezepte können Sie schon jetzt online bestellen.",
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Herr Brandt m] Guten Tag, hier spricht Brandt von der Hausverwaltung. Ich rufe an, weil am Donnerstag im ganzen Haus das Wasser abgestellt wird.\n[Herr Brandt m] Die Firma muss im Keller ein Rohr austauschen. Von acht Uhr morgens bis etwa zwölf Uhr gibt es kein Wasser.\n[Herr Brandt m] Bitte füllen Sie sich vorher ein paar Flaschen oder einen Eimer mit Wasser ab.\n[Ansage f] Text 2.\n[Melanie f] Hallo Tobias, hier ist Melanie. Ich habe die Theaterkarten für Freitag abgeholt. Leider waren keine Plätze mehr in der Mitte frei, wir sitzen ganz links.\n[Melanie f] Lass uns um halb acht vor dem Haupteingang treffen. Das Stück beginnt erst um acht, dann haben wir noch Zeit für ein Getränk.\n[Ansage f] Text 3.\n[Frau Wagner f] Guten Tag, hier ist Wagner von der Sprachschule Lingua. Ihr Deutschkurs am Mittwochabend kann diese Woche leider nicht stattfinden, weil Ihre Lehrerin krank ist.\n[Frau Wagner f] Wir holen die Stunde am Samstagvormittag nach. Wenn Sie da nicht kommen können, schicken wir Ihnen die Aufgaben per E-Mail.\n[Ansage f] Text 4.\n[Paketbote m] Ja, guten Tag, hier ist der Paketdienst Express. Ich war gerade bei Ihnen, aber es hat niemand aufgemacht.\n[Paketbote m] Ich habe Ihr Paket bei Ihrer Nachbarin im ersten Stock abgegeben, bei Frau Albers. Einen Zettel habe ich Ihnen in den Briefkasten gelegt.\n[Ansage f] Text 5.\n[Ansage f] Sie sind verbunden mit der Hausarztpraxis Doktor Yilmaz. Unsere Praxis ist vom zweiten bis zum sechzehnten August wegen Urlaub geschlossen.\n[Ansage f] In dringenden Fällen wenden Sie sich bitte an die Praxis Doktor Krause in der Lindenstraße. Auch während unseres Urlaubs können Sie Rezepte online bestellen und dann in der Praxis Doktor Krause abholen.",
         "questions": [
           {
             "question": "Am Donnerstag gibt es den ganzen Tag kein Wasser im Haus.",
@@ -728,7 +728,7 @@
               "Falsch"
             ],
             "correctIndex": 1,
-            "evidence": "Rezepte können Sie schon jetzt online bestellen."
+            "evidence": "Auch während unseres Urlaubs können Sie Rezepte online bestellen"
           }
         ]
       },
@@ -750,8 +750,8 @@
           "de": "Der Paketbote hat das Paket bei der Nachbarin im ersten Stock, Frau Albers, abgegeben."
         },
         {
-          "en": "False: prescriptions can already be ordered online now.",
-          "de": "Falsch: Rezepte kann man schon jetzt online bestellen."
+          "en": "False: even during the holiday you can order prescriptions online and pick them up at Doktor Krause's practice.",
+          "de": "Falsch: Auch während des Urlaubs kann man Rezepte online bestellen und in der Praxis Doktor Krause abholen."
         }
       ]
     },
