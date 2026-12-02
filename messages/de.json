@@ -354,7 +354,24 @@
   "profile": {
     "title": "Profil",
     "name": "Name",
-    "nameLabel": "Dein Name"
+    "nameLabel": "Dein Name",
+    "exams": "Prüfungen",
+    "examsNone": "Du hast noch keine Stufenprüfung abgelegt.",
+    "examsLoadFailed": "Dein Prüfungsverlauf konnte nicht geladen werden.",
+    "examRow": "{date}: {track} {level}, {block}",
+    "examScore": "{score} von {max} Punkten",
+    "examPassed": "Bestanden",
+    "examFailed": "Nicht bestanden",
+    "examOpen": "Läuft",
+    "examGrading": "Wird bewertet",
+    "examResult": "Ergebnis ansehen",
+    "examResultLabel": "Ergebnis von {track} {level}, {block}, {date} ansehen",
+    "certificates": "Zertifikate",
+    "certificateRow": "Zertifikat {level}, {date}",
+    "certificateDownload": "PDF herunterladen",
+    "certificateDownloadLabel": "Das Zertifikat {level} als PDF herunterladen",
+    "certificateBadge": "Badge öffnen",
+    "certificateBadgeLabel": "Das Badge {level} öffnen"
   },
   "testOut": {
     "title": "Per Test überspringen: {milestone}",

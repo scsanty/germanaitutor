@@ -354,7 +354,24 @@
   "profile": {
     "title": "Profile",
     "name": "Name",
-    "nameLabel": "Your name"
+    "nameLabel": "Your name",
+    "exams": "Exams",
+    "examsNone": "You haven't taken a level exam yet.",
+    "examsLoadFailed": "Could not load your exam history.",
+    "examRow": "{date}: {track} {level}, {block}",
+    "examScore": "{score} of {max} points",
+    "examPassed": "Passed",
+    "examFailed": "Not passed",
+    "examOpen": "In progress",
+    "examGrading": "Being graded",
+    "examResult": "View result",
+    "examResultLabel": "View the result of {track} {level}, {block}, {date}",
+    "certificates": "Certificates",
+    "certificateRow": "{level} certificate, {date}",
+    "certificateDownload": "Download PDF",
+    "certificateDownloadLabel": "Download the {level} certificate as a PDF",
+    "certificateBadge": "Open the badge",
+    "certificateBadgeLabel": "Open the {level} badge"
   },
   "testOut": {
     "title": "Test out: {milestone}",
