@@ -1,7 +1,7 @@
 {
   "examId": "telc-a1__x2",
   "formatId": "telc-a1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "hoeren-1": {
       "taskType": "audio_questions",
@@ -100,16 +100,16 @@
     "hoeren-2": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter station\n[Ansage f] Text 1.\n[Sprecherin f] Information für die Passagiere des Fluges nach London.\n[Sprecherin f] Ihr Flug geht heute nicht von Ausgang B fünf, sondern von Ausgang C zwölf. Bitte gehen Sie jetzt zum Ausgang C zwölf.\n[Ansage f] Text 2.\n[Sprecher m] Liebe Kundinnen und Kunden, unser Kaufhaus schließt in zehn Minuten.\n[Sprecher m] Bitte kommen Sie jetzt zur Kasse. Morgen sind wir ab neun Uhr wieder für Sie da.\n[Ansage f] Text 3.\n[Sprecherin f] Liebe Fahrgäste, die Straßenbahn Linie vier fährt heute nur bis zum Rathaus.\n[Sprecherin f] Zum Stadion fahren heute Busse. Die Busse halten vor dem Rathaus.\n[Ansage f] Text 4.\n[Sprecher m] Liebe Besucherinnen und Besucher, heute um fünfzehn Uhr gibt es im Museum eine Führung für Kinder.\n[Sprecher m] Wir treffen uns an der Kasse. Die Führung kostet nichts.",
+        "transcript": "@filter station\n[Ansage f] Text 1.\n[Sprecherin f] Liebe Gäste, heute gibt es im Zoo eine Fütterung bei den Pinguinen.\n[Sprecherin f] Die Fütterung beginnt um vierzehn Uhr. Bitte kommen Sie zum Pinguinhaus neben dem Restaurant.\n[Ansage f] Text 2.\n[Sprecher m] Liebe Kundinnen und Kunden, unser Kaufhaus schließt in zehn Minuten.\n[Sprecher m] Bitte kommen Sie jetzt zur Kasse. Morgen sind wir ab neun Uhr wieder für Sie da.\n[Ansage f] Text 3.\n[Sprecherin f] Liebe Fahrgäste, die Straßenbahn Linie vier fährt heute nur bis zum Rathaus.\n[Sprecherin f] Zum Stadion fahren heute Busse. Die Busse halten vor dem Rathaus.\n[Ansage f] Text 4.\n[Sprecher m] Liebe Besucherinnen und Besucher, heute um fünfzehn Uhr gibt es im Museum eine Führung für Kinder.\n[Sprecher m] Wir treffen uns an der Kasse. Die Führung kostet nichts.",
         "questions": [
           {
-            "question": "Der Flug nach London geht von Ausgang C zwölf.",
+            "question": "Die Fütterung bei den Pinguinen beginnt um vierzehn Uhr.",
             "options": [
               "Richtig",
               "Falsch"
             ],
             "correctIndex": 0,
-            "evidence": "Bitte gehen Sie jetzt zum Ausgang C zwölf."
+            "evidence": "Die Fütterung beginnt um vierzehn Uhr."
           },
           {
             "question": "Das Kaufhaus ist noch eine Stunde geöffnet.",
@@ -142,8 +142,8 @@
       },
       "explanations": [
         {
-          "en": "The gate has changed from B5 to C12: \"Bitte gehen Sie jetzt zum Ausgang C zwölf.\"",
-          "de": "Der Ausgang ist neu, nicht B5, sondern C12: „Bitte gehen Sie jetzt zum Ausgang C zwölf.“ Das ist richtig."
+          "en": "The announcement gives the time of the penguin feeding: \"Die Fütterung beginnt um vierzehn Uhr.\"",
+          "de": "In der Durchsage heißt es: „Die Fütterung beginnt um vierzehn Uhr.“ Das ist richtig."
         },
         {
           "en": "The store closes in ten minutes, not in an hour: \"unser Kaufhaus schließt in zehn Minuten\".",
@@ -162,7 +162,7 @@
     "hoeren-3": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Herr Kühn m] Guten Tag, Herr Ivanov, hier ist Kühn vom Uhren- und Brillengeschäft Klarblick.\n[Herr Kühn m] Ihre neue Brille ist fertig. Ihre Uhr ist leider noch nicht fertig. Sie können die Brille morgen abholen.\n[Ansage f] Text 2.\n[Kemal m] Hallo Anna, hier ist Kemal. Ich komme heute Abend leider später.\n[Kemal m] Ich sitze im Zug, und der Zug hat eine Stunde Verspätung. Ich bin dann um acht Uhr bei dir.\n[Ansage f] Text 3.\n[Frau Meier f] Guten Tag, Herr Schulte, hier ist Meier vom Kindergarten Sonnenblume.\n[Frau Meier f] Ihre Tochter Emily hat Fieber. Bitte holen Sie Emily heute schon um zwölf Uhr ab. Einen Arzt haben wir schon angerufen.\n[Ansage f] Text 4.\n[Ben m] Hallo Lars, hier ist Ben. Am Samstag hat Tim Geburtstag. Wir kaufen zusammen ein Geschenk.\n[Ben m] Das Geschenk kostet sechzig Euro. Bitte bring zehn Euro mit. Danke!\n[Ansage f] Text 5.\n[Frau Engel f] Guten Tag, Frau Rossi, hier ist Engel vom Fitnessstudio Aktiv.\n[Frau Engel f] Der Rückenkurs am Dienstag um achtzehn Uhr fällt diese Woche aus. Der neue Termin ist am Donnerstag um neunzehn Uhr.",
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Herr Kühn m] Guten Tag, Herr Ivanov, hier ist Kühn vom Uhren- und Brillengeschäft Klarblick.\n[Herr Kühn m] Ihre neue Brille ist fertig. Ihre Uhr ist leider noch nicht fertig. Sie können die Brille morgen abholen.\n[Ansage f] Text 2.\n[Kemal m] Hallo Anna, hier ist Kemal. Ich komme heute Abend leider später.\n[Kemal m] Ich bin noch beim Arzt, und hier warten sehr viele Leute. Ich bin dann um acht Uhr bei dir.\n[Ansage f] Text 3.\n[Frau Meier f] Guten Tag, Herr Schulte, hier ist Meier vom Kindergarten Sonnenblume.\n[Frau Meier f] Ihre Tochter Emily hat Fieber. Bitte holen Sie Emily heute schon um zwölf Uhr ab. Einen Arzt haben wir schon angerufen.\n[Ansage f] Text 4.\n[Ben m] Hallo Lars, hier ist Ben. Am Samstag hat Tim Geburtstag. Wir kaufen zusammen ein Geschenk.\n[Ben m] Das Geschenk kostet sechzig Euro. Bitte bring zehn Euro mit. Danke!\n[Ansage f] Text 5.\n[Frau Engel f] Guten Tag, Frau Rossi, hier ist Engel vom Fitnessstudio Aktiv.\n[Frau Engel f] Der Rückenkurs am Dienstag um achtzehn Uhr fällt diese Woche aus. Der neue Termin ist am Donnerstag um neunzehn Uhr.",
         "questions": [
           {
             "question": "Was ist fertig?",
@@ -177,12 +177,12 @@
           {
             "question": "Warum kommt Kemal später?",
             "options": [
+              "Er wartet beim Arzt.",
               "Sein Zug hat Verspätung.",
-              "Er ist krank.",
               "Er muss arbeiten."
             ],
             "correctIndex": 0,
-            "evidence": "der Zug hat eine Stunde Verspätung"
+            "evidence": "Ich bin noch beim Arzt, und hier warten sehr viele Leute."
           },
           {
             "question": "Was soll Herr Schulte machen?",
@@ -222,8 +222,8 @@
           "de": "Nur die Brille ist fertig: „Ihre neue Brille ist fertig. Ihre Uhr ist leider noch nicht fertig.“"
         },
         {
-          "en": "Kemal is on the train: \"der Zug hat eine Stunde Verspätung\".",
-          "de": "Kemal sitzt im Zug, und „der Zug hat eine Stunde Verspätung“."
+          "en": "Kemal is still at the doctor's and has to wait: \"Ich bin noch beim Arzt, und hier warten sehr viele Leute.\"",
+          "de": "Kemal ist noch beim Arzt und muss warten: „Ich bin noch beim Arzt, und hier warten sehr viele Leute.“"
         },
         {
           "en": "Emily has a fever. The kindergarten has already called a doctor and asks: \"Bitte holen Sie Emily heute schon um zwölf Uhr ab.\"",
@@ -698,7 +698,7 @@
         "partner": {
           "name": "Aylin",
           "gender": "f",
-          "profile": "Aylin ist eine Freundin, 24 Jahre alt, aus der Türkei. Sie ist lustig und hilft gern. Sonnencreme hat sie heute leider nicht dabei, aber sonst hilft sie sofort. Sie bittet selbst um einen Apfel, um eine Serviette und um Hilfe beim Tragen von ihrer Tasche."
+          "profile": "Aylin ist eine Freundin, 24 Jahre alt, aus der Türkei. Sie ist lustig und hilft gern. Sonnencreme hat sie heute leider nicht dabei, aber sonst hilft sie sofort. Sie bittet selbst um einen Apfel, um eine Serviette und um Hilfe beim Tragen ihrer Tasche."
         },
         "turns": 6
       },
