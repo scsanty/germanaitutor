@@ -34,6 +34,8 @@ export interface ExamBlock {
   passRatio: number;
   // 'skill': every skill module must reach passRatio on its own (Goethe B1–C1 written). Default 'block'.
   passBy?: 'block' | 'skill';
+  // Oral blocks only (S9): the preparation minutes before the speaking parts; 0 starts them directly.
+  prepMinutes?: number;
 }
 
 export interface ExamFormat {
@@ -123,6 +125,10 @@ export function formatProblems(format: ExamFormat): string[] {
     if (block.passBy !== undefined && block.passBy !== 'block' && block.passBy !== 'skill') {
       problems.push(`block ${block.id}: passBy must be 'block' or 'skill'`);
     }
+    if (block.id === 'oral' && !(typeof block.prepMinutes === 'number' && Number.isInteger(block.prepMinutes) && block.prepMinutes >= 0)) {
+      problems.push(`block ${block.id}: prepMinutes must be a whole number of at least 0`);
+    }
+    if (block.id !== 'oral' && block.prepMinutes !== undefined) problems.push(`block ${block.id}: only the oral block has prepMinutes`);
     const missing = block.partIds.filter((id) => !byId.has(id));
     for (const id of missing) problems.push(`block ${block.id}: unknown part ${id}`);
     if (missing.length === 0) {

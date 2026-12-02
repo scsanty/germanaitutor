@@ -6,7 +6,7 @@
   "sources": ["https://www.goethe.de/pro/relaunch/prf/sr/Pruefungsziele_Testbeschreibung_A1_SD1.pdf"],
   "blocks": [
     { "id": "written", "title": { "en": "Written exam", "de": "Schriftliche Prüfung" }, "minutes": 65, "partIds": ["hoeren-1", "hoeren-2", "hoeren-3", "lesen-1", "lesen-2", "lesen-3", "schreiben-1", "schreiben-2"], "passRatio": 0.6 },
-    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 15, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6 }
+    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 15, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6, "prepMinutes": 0 }
   ],
   "parts": [
     { "id": "hoeren-1", "skill": "listening", "title": { "en": "Listening Part 1", "de": "Hören Teil 1" }, "taskType": "audio_questions", "items": 6, "points": 6, "minutes": 8, "instructions": "Sie hören sechs kurze Gespräche. Sie hören jeden Text zweimal. Kreuzen Sie bei jeder Aufgabe die richtige Lösung an: a, b oder c.", "replays": 2 },

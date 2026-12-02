@@ -31,7 +31,12 @@
     "speech_unavailable": "Der Sprachdienst ist gerade nicht verfügbar",
     "audio_too_long": "Diese Aufnahme ist zu lang (max. 5 Minuten)",
     "spoken_grading": "Dein Gespräch wird gerade bewertet.",
-    "exam_generation_failed": "Eine neue Prüfung konnte nicht vorbereitet werden. Bitte versuch es später noch einmal."
+    "exam_generation_failed": "Eine neue Prüfung konnte nicht vorbereitet werden. Bitte versuch es später noch einmal.",
+    "exam_locked": "Diese Prüfung öffnet sich, sobald du alle Meilensteine des Niveaus abgeschlossen hast",
+    "exam_cooldown": "Du kannst diesen Prüfungsteil ab {retryAt} wiederholen",
+    "exam_passed": "Diesen Prüfungsteil hast du schon bestanden",
+    "exam_in_progress": "Ein anderer Teil dieser Prüfung läuft noch oder wird gerade bewertet",
+    "exam_deadline_passed": "Die Zeit für diesen Prüfungsteil ist um: Deine Antworten wurden abgegeben"
   },
   "languageToggle": {
     "lesson": "Sprache der Lektion",

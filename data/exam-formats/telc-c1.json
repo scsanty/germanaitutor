@@ -6,7 +6,7 @@
   "sources": ["https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-c1/", "https://shop.telc.net/media/catalog/product/file/2/0/20201224_5029-b00-010101_web_1.pdf"],
   "blocks": [
     { "id": "written", "title": { "en": "Written exam", "de": "Schriftliche Prüfung" }, "minutes": 200, "partIds": ["lesen-1", "lesen-2", "lesen-3", "sprachbausteine", "hoeren-1", "hoeren-2", "hoeren-3", "schreiben"], "passRatio": 0.6 },
-    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 16, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6 }
+    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 16, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6, "prepMinutes": 20 }
   ],
   "parts": [
     { "id": "lesen-1", "skill": "reading", "title": { "en": "Reading Part 1", "de": "Leseverstehen Teil 1" }, "taskType": "cloze", "items": 6, "points": 12, "minutes": 20, "instructions": "Textrekonstruktion: Lesen Sie den folgenden Text. Welche der Sätze a–h gehören in die Lücken 1–6? Es gibt jeweils nur eine richtige Lösung. Zwei Sätze können nicht zugeordnet werden." },

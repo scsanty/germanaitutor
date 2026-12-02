@@ -9,7 +9,7 @@ export interface Mailer {
   send(subject: string, text: string): Promise<void>;
 }
 
-export type NotificationKind = 'speech_down' | 'audio_failed' | 'pool_items' | 'provider_errors' | 'content_issues';
+export type NotificationKind = 'speech_down' | 'audio_failed' | 'pool_items' | 'provider_errors' | 'content_issues' | 'exam_grading_failed';
 
 export interface AdminNotification {
   id: number;

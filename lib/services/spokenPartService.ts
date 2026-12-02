@@ -1,6 +1,7 @@
 // Server-only. The spoken Teil runtime: the examiner's intro, the turn loop with the AI partner, and oral grading.
 import type Database from 'better-sqlite3';
 import type { PracticeResult, SpokenRunView, SpokenState, SpokenTurnView } from '../exam/practiceViews';
+import type { ExamPart } from '../exam/formats';
 import type { TeilSetContent } from '../exam/teilSets';
 import { readSpokenAnchors } from '../speaking/anchors';
 import { pronunciationEstimate } from '../speaking/pronunciation';
@@ -16,6 +17,7 @@ import { generateParsed } from './freestyleAi';
 import { createNotificationService } from './notificationService';
 import { PracticeError } from './practiceError';
 import { createSpeechClipService } from './speechClipService';
+import { emptySpokenGrade } from './partScoring';
 import { ABANDONED_MS, GRADING_LOCK_MS, isGrading, overtimeSecondsOf, partOf, requireAttempt, round2, setOf, takeGradingLock, type AttemptRow } from './teilAttempts';
 
 // S19: the examiner's fixed closing line, spoken when the student's last turn is in or Finish is pressed.
@@ -36,6 +38,16 @@ export interface SpokenPartDeps {
   clipsDir?: string;
   // The anchor file reader (tests inject it).
   readAnchors?: typeof readSpokenAnchors;
+  // Level exams: which attempts this instance acts on. Practice (the default) never touches a sitting's parts
+  // (kind 'exam'); the sitting service's instance acts only on them.
+  attempts?: 'practice' | 'exam';
+}
+
+// B2: the level exam's finish. allowExpired: the sitting's own deadline gates it, not the 3 h abandon rule.
+// allowEmpty: a part closed with nothing said scores 0 (emptySpokenGrade), with no AI call.
+export interface SpokenFinishOptions {
+  allowExpired?: boolean;
+  allowEmpty?: boolean;
 }
 
 // B2: what teil_attempts.result keeps of a spoken grade: no marks, no turns, no unclear words.
@@ -104,8 +116,10 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
   }
   const stateOf = (turns: SpokenTurnView[], set: SpokenPartContent): SpokenState => (isClosed(turns, set) ? 'closing' : 'student');
 
+  const forExam = deps.attempts === 'exam';
   function spokenAttempt(attemptId: number) {
     const row = requireAttempt(db, attemptId);
+    if ((row.kind === 'exam') !== forExam) throw new PracticeError('Attempt not found', 'not_found');
     const { format, part } = partOf(row.format_id, row.part_id);
     const teilSet = setOf(db, row.set_id);
     if (teilSet.taskType !== 'spoken') throw new PracticeError('This attempt is not a spoken part', 'bad_request');
@@ -186,15 +200,18 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
   }
 
   // B7: graded once, under the grading lock. A failure releases the lock and leaves the attempt open.
-  async function finish(attemptId: number): Promise<PracticeResult> {
+  async function finish(attemptId: number, options: SpokenFinishOptions = {}): Promise<PracticeResult> {
     const now = clock();
     const { row, format, part, teilSet, set } = spokenAttempt(attemptId);
     if (row.finished_at) return spokenStoredResult(row, teilSet);
-    if (expired(row, now)) throw new PracticeError('This attempt has expired', 'not_found');
+    if (!options.allowExpired && expired(row, now)) throw new PracticeError('This attempt has expired', 'not_found');
     const rubric = part.rubric;
     if (!rubric) throw new PracticeError(`${part.id} has no rubric yet`, 'unavailable');
-    if (!turnsOf(answerOf(row).clipIds).some(isStudent)) throw new PracticeError('Say something before you finish', 'bad_request');
     const overtimeSeconds = overtimeSecondsOf(db, row, part, format, now);
+    if (!turnsOf(answerOf(row).clipIds).some(isStudent)) {
+      if (!options.allowEmpty) throw new PracticeError('Say something before you finish', 'bad_request');
+      return finishEmpty(row, rubric, teilSet, overtimeSeconds, now);
+    }
     const refuse = () => {
       const current = requireAttempt(db, row.id);
       if (current.finished_at) return spokenStoredResult(current, teilSet);
@@ -293,6 +310,28 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
     }
   }
 
+  // B2: nothing was said. Written like a grade, unless a live grading lock or another write got there first.
+  function finishEmpty(row: AttemptRow, rubric: NonNullable<ExamPart['rubric']>, teilSet: TeilSetContent, overtimeSeconds: number, now: Date): PracticeResult {
+    const grade = emptySpokenGrade(rubric);
+    const { criteria, points, maxPoints, percent, pronunciation, summary } = grade;
+    const stored: StoredSpokenGrade = { criteria, points, maxPoints, percent, pronunciation, summary, estimate: null };
+    const staleBefore = new Date(now.getTime() - GRADING_LOCK_MS).toISOString();
+    db.prepare(
+      `UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = ?, finished_at = ?, result = ?, grading_started_at = NULL
+       WHERE id = ? AND finished_at IS NULL AND (grading_started_at IS NULL OR grading_started_at < ?)`
+    ).run(round2(grade.points), row.max_score, overtimeSeconds, now.toISOString(), JSON.stringify(stored), row.id, staleBefore);
+    const current = requireAttempt(db, row.id);
+    if (!current.finished_at) throw gradingError();
+    return spokenStoredResult(current, teilSet);
+  }
+
+  // S10: an open conversation as the runner resumes it. Throws not_found when its clips have expired.
+  function view(attemptId: number): SpokenRunView {
+    const { row, set } = spokenAttempt(attemptId);
+    const turns = turnsOf(answerOf(row).clipIds);
+    return { set, turns, state: stateOf(turns, set) };
+  }
+
   // A conversation that never got going (its block failed to start): the attempt and its clips go. The clip files
   // are best effort; the worker removes any it leaves.
   function discard(attemptId: number): void {
@@ -304,5 +343,5 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
     }
   }
 
-  return { open, turn, finish, discard };
+  return { open, turn, finish, view, discard };
 }

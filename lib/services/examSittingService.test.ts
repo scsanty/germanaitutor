@@ -1,0 +1,392 @@
+// @vitest-environment node
+import { afterEach, beforeEach, describe, it, expect, vi } from 'vitest';
+import { mkdtempSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { createDbClient } from '../db/client';
+import type { SpeechProvider, Transcription } from '../speech/speechProvider';
+import type { SpokenAnchor } from '../speaking/spokenGrading';
+import type { AiRequest, AiResult } from './aiService';
+import { createExamContentService } from './examContentService';
+import { createExamSittingService, type ExamSittingDeps } from './examSittingService';
+import { createSpeechClipService } from './speechClipService';
+
+const EXAM = 'telc-b1__x1';
+const X1 = JSON.parse(readFileSync(join(process.cwd(), 'data', 'exams', 'telc-b1', `${EXAM}.json`), 'utf8')) as { parts: Record<string, { content: any }> };
+
+// The right answers of each objective part of x1, in its answer shape.
+function rightAnswers(partId: string): unknown {
+  const c = X1.parts[partId].content;
+  if ('answers' in c) return { type: 'matching', selected: c.answers.map((a: number | null) => a) };
+  if ('passage' in c) return { type: 'passage_questions', selected: c.questions.map((q: { correctIndex: number }) => q.correctIndex) };
+  if ('transcript' in c) return { type: 'audio_questions', selected: c.questions.map((q: { correctIndex: number }) => q.correctIndex) };
+  return { type: 'cloze', values: c.gaps.map((g: { mode: string; answer?: unknown; correctIndex?: number }) => (g.mode === 'select' ? g.correctIndex : g.answer)) };
+}
+
+const LETTER_TEXT = 'Lieber Daniel, vielen Dank für deine Nachricht. Ich komme gern mit in den Urlaub. Viele Grüße';
+// aufgabe B (9) + gestaltung B (9) + richtigkeit C (3) = 21 of 45.
+const LETTER_GRADE = JSON.stringify({
+  marks: [],
+  criteria: [
+    { id: 'aufgabe', grade: 'B', justification_en: 'Ok.', justification_de: 'Ok.' },
+    { id: 'gestaltung', grade: 'B', justification_en: 'Ok.', justification_de: 'Ok.' },
+    { id: 'richtigkeit', grade: 'C', justification_en: 'Errors.', justification_de: 'Fehler.' },
+  ],
+  corrected: LETTER_TEXT,
+  summary_en: 'Fair.',
+  summary_de: 'Ordentlich.',
+});
+const SPOKEN_GRADE = (grade: string) =>
+  JSON.stringify({
+    marks: [],
+    criteria: ['ausdruck', 'aufgabe', 'richtigkeit', 'aussprache'].map((id) => ({ id, grade, justification_en: 'x', justification_de: 'x' })),
+    pronunciation_en: 'Clear.',
+    pronunciation_de: 'Deutlich.',
+    summary_en: 'Good.',
+    summary_de: 'Gut.',
+  });
+const ANCHORS: SpokenAnchor[] = [
+  { band: 'A', turns: ['a'], grades: { ausdruck: 'A', aufgabe: 'A', richtigkeit: 'A', aussprache: 'A' }, justification: 'Sehr gut.' },
+  { band: 'D', turns: ['a'], grades: { ausdruck: 'D', aufgabe: 'D', richtigkeit: 'D', aussprache: 'D' }, justification: 'Schwach.' },
+];
+
+let dir: string;
+beforeEach(() => {
+  dir = mkdtempSync(join(tmpdir(), 'gait-sitting-'));
+  process.env.GAIT_DATA_DIR = dir;
+});
+afterEach(() => {
+  delete process.env.GAIT_DATA_DIR;
+  rmSync(dir, { recursive: true, force: true });
+});
+
+interface SetupOptions {
+  speechUp?: boolean;
+  cached?: boolean;
+  milestones?: boolean;
+  provider?: boolean;
+  letterFails?: boolean;
+  spokenGrade?: string;
+}
+
+function setup(opts: SetupOptions = {}) {
+  const db = createDbClient(':memory:');
+  if (opts.milestones !== false) {
+    db.exec(`
+      INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('t-b1-m1', 'telc', 'B1', 'B1 basics', 1);
+      INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('t-b1-l1', 'telc', 'B1', 'grammar', 'Lesson');
+      INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('t-b1-l1', 't-b1-m1');
+      INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('t-b1-l1', '2026-09-01T00:00:00.000Z');
+    `);
+  }
+  if (opts.provider !== false) {
+    db.exec("INSERT INTO provider_connections (provider_type, selected_model, is_active, last_validated_status) VALUES ('anthropic', 'm', 1, 'valid')");
+  }
+  createExamContentService(db).loadBundled();
+  let now = new Date('2026-09-30T10:00:00.000Z');
+  const clock = () => now;
+  const state = { letterFails: opts.letterFails ?? false, spokenGrade: opts.spokenGrade ?? 'A' };
+  const generate = vi.fn(async (request: AiRequest): Promise<AiResult> => {
+    if (request.systemPrompt.startsWith('You grade a German letter')) {
+      return state.letterFails ? { ok: false, error: 'offline', code: 'ai_failed' } : { ok: true, text: LETTER_GRADE };
+    }
+    if (request.systemPrompt.startsWith('You grade the speaking')) return { ok: true, text: SPOKEN_GRADE(state.spokenGrade) };
+    return { ok: true, text: JSON.stringify({ speaker: 'partner', text: 'Das finde ich gut.' }) };
+  });
+  const provider: SpeechProvider = {
+    health: async () => ({ ok: true, voices: [] }),
+    render: vi.fn(async () => Buffer.from('OggS-rendered')),
+    convert: async (d) => d,
+    transcribe: vi.fn(async (): Promise<Transcription> => ({ text: '', language: 'de', duration: 1, words: [] })),
+  };
+  const clipsDir = join(dir, 'speech-tmp');
+  const tasks: (() => Promise<void>)[] = [];
+  const notify = { raise: vi.fn(async () => {}), resolve: vi.fn(async () => {}), info: vi.fn(async () => {}) };
+  const onPassed = vi.fn();
+  const generateExam = vi.fn(async (formatId: string) => {
+    await new Promise((r) => setTimeout(r, 20));
+    const id = `${formatId}__gtest${generateExam.mock.calls.length}`;
+    db.prepare("INSERT INTO exams (id, format_id, kind, review_status, source, created_at) VALUES (?, ?, 'generated', 'unreviewed', 'generated', ?)").run(id, formatId, now.toISOString());
+    db.prepare(
+      `INSERT INTO teil_sets (id, format_id, part_id, status, content, created_at, exam_id)
+       SELECT ? || '__' || part_id, format_id, part_id, 'reserved', content, created_at, ? FROM teil_sets WHERE exam_id = ?`
+    ).run(id, id, EXAM);
+    return id;
+  });
+  const deps: ExamSittingDeps = {
+    now: clock,
+    generate,
+    audio: { speechUp: async () => opts.speechUp ?? true, cached: () => opts.cached ?? false },
+    spoken: { provider, clipsDir, readAnchors: () => ANCHORS },
+    notify,
+    onPassed,
+    exams: { generateExam },
+    background: (task) => void tasks.push(task),
+  };
+  const service = createExamSittingService(db, deps);
+  const clips = createSpeechClipService(db, { provider, dir: clipsDir, now: clock });
+  const say = async (attemptId: number, text: string) => {
+    vi.mocked(provider.transcribe).mockResolvedValueOnce({ text, language: 'de', duration: 2, words: text.split(' ').map((word) => ({ word, start: 0, end: 1, probability: 0.9 })) });
+    return (await clips.transcribeForScope(`teil:${attemptId}`, Buffer.from('rec'), 'audio/webm')).clipId;
+  };
+  // Runs the grading the service fired in the background (S7: never awaited by the request).
+  const flush = async () => {
+    while (tasks.length) await tasks.shift()!();
+  };
+  const sitting = (id: number) => db.prepare('SELECT * FROM exam_sittings WHERE id = ?').get(id) as Record<string, any>;
+  const attempt = (id: number) => db.prepare('SELECT * FROM teil_attempts WHERE id = ?').get(id) as Record<string, any>;
+  const advance = (sec: number) => (now = new Date(now.getTime() + sec * 1000));
+  return { db, service, generate, provider, notify, onPassed, generateExam, say, flush, tasks, sitting, attempt, advance, state, clock };
+}
+
+const MIN = 60;
+const letter = (text = LETTER_TEXT) => ({ type: 'letter', taskIndex: 0, text });
+
+describe('written sitting', () => {
+  it('runs to its deadline: submitted parts, drafts auto-submitted, unanswered parts 0, the draft letter graded, then passed', async () => {
+    const { service, flush, sitting, attempt, advance, onPassed, generate } = setup();
+    const view = await service.start('telc', 'B1', 'written');
+    expect(view).toMatchObject({ status: 'in_progress', examId: EXAM, block: 'written', startedAt: '2026-09-30T10:00:00.000Z', deadlineAt: '2026-09-30T12:30:00.000Z' });
+    expect(view.parts.map((p) => p.partId)).toEqual(['lesen-1', 'lesen-2', 'lesen-3', 'sprachbausteine-1', 'sprachbausteine-2', 'hoeren-1', 'hoeren-2', 'hoeren-3', 'schreiben']);
+
+    for (const partId of ['lesen-1', 'lesen-2', 'lesen-3', 'hoeren-1']) {
+      const run = await service.openPart(view.id, partId);
+      expect(attempt(run.attemptId)).toMatchObject({ kind: 'exam', set_id: `${EXAM}__${partId}`, format_id: 'telc-b1', part_id: partId });
+      await service.submitPart(view.id, run.attemptId, rightAnswers(partId));
+    }
+    // A draft is kept but not submitted; the letter is only drafted.
+    const hoeren2 = await service.openPart(view.id, 'hoeren-2');
+    await service.saveDraft(view.id, hoeren2.attemptId, rightAnswers('hoeren-2'));
+    const schreiben = await service.openPart(view.id, 'schreiben');
+    expect(schreiben.set.view).toMatchObject({ tasks: expect.any(Array) });
+    await service.saveDraft(view.id, schreiben.attemptId, letter());
+    expect(generate).not.toHaveBeenCalled();
+
+    advance(150 * MIN + 1);
+    const closed = await service.get(view.id);
+    // S7: the read closes it and leaves the AI grading to the background.
+    expect(closed.status).toBe('grading');
+    expect(attempt(hoeren2.attemptId)).toMatchObject({ score: 25, finished_at: expect.any(String) });
+    expect(attempt(schreiben.attemptId).finished_at).toBeNull();
+    expect(generate).not.toHaveBeenCalled();
+
+    await flush();
+    const done = await service.get(view.id);
+    // 5 × 25 + the letter's 21 = 146 of 225 (≥ 60%); Sprachbausteine and Hören 3 were never opened.
+    expect(done).toMatchObject({ status: 'passed', result: { score: 146, maxScore: 225, percent: 65, passed: true } });
+    expect(done.parts.find((p) => p.partId === 'sprachbausteine-1')).toMatchObject({ score: 0, attemptId: null });
+    expect(done.parts.find((p) => p.partId === 'schreiben')).toMatchObject({ score: 21 });
+    expect(sitting(view.id)).toMatchObject({ status: 'passed', score: 146, max_score: 225, finished_at: '2026-09-30T12:30:00.000Z' });
+    expect(attempt(schreiben.attemptId)).toMatchObject({ score: 21, answers: JSON.stringify(letter()) });
+    expect(onPassed).toHaveBeenCalledWith(expect.objectContaining({ id: 'telc-b1' }));
+  });
+
+  it('ends early on finish, and fails below 60% with a 24 h cooldown', async () => {
+    const { service, flush, onPassed, advance } = setup();
+    const view = await service.start('telc', 'B1', 'written');
+    const lesen = await service.openPart(view.id, 'lesen-1');
+    await service.submitPart(view.id, lesen.attemptId, rightAnswers('lesen-1'));
+    const schreiben = await service.openPart(view.id, 'schreiben');
+    await service.submitPart(view.id, schreiben.attemptId, letter(''));
+    advance(10 * MIN);
+    expect((await service.finish(view.id)).status).toBe('grading');
+    await flush();
+    // Only Lesen 1 (25), an empty letter (0): 25 of 225.
+    expect(await service.get(view.id)).toMatchObject({ status: 'failed', finishedAt: '2026-09-30T10:10:00.000Z', result: { score: 25, passed: false } });
+    expect(onPassed).not.toHaveBeenCalled();
+    const refused = await service.start('telc', 'B1', 'written').catch((e) => e);
+    expect(refused).toMatchObject({ kind: 'bad_request', code: 'exam_cooldown', params: { retryAt: '2026-10-01T10:10:00.000Z' } });
+  });
+
+  it('returns the running sitting on a second start, and refuses answers after the deadline', async () => {
+    const { service, advance } = setup();
+    const view = await service.start('telc', 'B1', 'written');
+    expect((await service.start('telc', 'B1', 'written')).id).toBe(view.id);
+    const run = await service.openPart(view.id, 'lesen-1');
+    advance(150 * MIN + 1);
+    await expect(service.submitPart(view.id, run.attemptId, rightAnswers('lesen-1'))).rejects.toMatchObject({ kind: 'bad_request', code: 'exam_deadline_passed' });
+    await expect(service.saveDraft(view.id, run.attemptId, rightAnswers('lesen-1'))).rejects.toMatchObject({ kind: 'bad_request', code: 'exam_deadline_passed' });
+    await expect(service.openPart(view.id, 'lesen-2')).rejects.toMatchObject({ kind: 'bad_request', code: 'exam_deadline_passed' });
+  });
+
+  it('refuses a draft that does not fit, a null matching item without "none" (S8), and an attempt of another sitting', async () => {
+    const { service } = setup();
+    const view = await service.start('telc', 'B1', 'written');
+    const run = await service.openPart(view.id, 'lesen-1');
+    await expect(service.saveDraft(view.id, run.attemptId, { type: 'matching', selected: [0] })).rejects.toMatchObject({ kind: 'bad_request' });
+    await expect(service.saveDraft(view.id, run.attemptId, { type: 'matching', selected: [null, -1, -1, -1, -1] })).rejects.toMatchObject({ kind: 'bad_request' });
+    await service.saveDraft(view.id, run.attemptId, { type: 'matching', selected: [-1, -1, -1, -1, -1] });
+    // Reopening returns the same attempt with its draft.
+    expect(await service.openPart(view.id, 'lesen-1')).toMatchObject({ attemptId: run.attemptId, draft: { selected: [-1, -1, -1, -1, -1] } });
+    await expect(service.submitPart(view.id + 1, run.attemptId, rightAnswers('lesen-1'))).rejects.toMatchObject({ kind: 'not_found' });
+  });
+});
+
+describe('starting a block', () => {
+  it('refuses a locked level, a missing AI provider, and audio that cannot play', async () => {
+    await expect(setup({ milestones: false }).service.start('telc', 'B1', 'written')).rejects.toMatchObject({ code: 'exam_locked' });
+    await expect(setup({ provider: false }).service.start('telc', 'B1', 'written')).rejects.toMatchObject({ code: 'no_provider' });
+    // B6: the chosen exam's listening sets need cached audio or the speech service.
+    await expect(setup({ speechUp: false }).service.start('telc', 'B1', 'written')).rejects.toMatchObject({ code: 'audio_unavailable' });
+    const cached = setup({ speechUp: false, cached: true });
+    expect((await cached.service.start('telc', 'B1', 'written')).status).toBe('in_progress');
+    await expect(setup({ speechUp: false, cached: true }).service.start('telc', 'B1', 'oral')).rejects.toMatchObject({ code: 'speech_unavailable' });
+  });
+
+  it('runs one block at a time', async () => {
+    const { service } = setup();
+    await service.start('telc', 'B1', 'written');
+    await expect(service.start('telc', 'B1', 'oral')).rejects.toMatchObject({ kind: 'unavailable', code: 'exam_in_progress' });
+  });
+
+  it('generates an exam once when none is left, even for two starts at the same moment', async () => {
+    const { db, service, generateExam } = setup();
+    db.prepare("UPDATE exams SET review_status = 'rejected' WHERE id = ?").run(EXAM);
+    const [a, b] = await Promise.all([service.start('telc', 'B1', 'written'), service.start('telc', 'B1', 'written')]);
+    expect(generateExam).toHaveBeenCalledTimes(1);
+    expect(a.id).toBe(b.id);
+    expect(a.examId).toBe('telc-b1__gtest1');
+  });
+
+  it('picks an exam not yet sat for the block after the cooldown, and refuses a passed block', async () => {
+    const { service, flush, advance, generateExam } = setup();
+    const first = await service.start('telc', 'B1', 'written');
+    await service.finish(first.id);
+    await flush();
+    advance(24 * 3600 + 1);
+    const second = await service.start('telc', 'B1', 'written');
+    expect(generateExam).toHaveBeenCalledTimes(1);
+    expect(second.examId).toBe('telc-b1__gtest1');
+    for (const p of second.parts.filter((x) => x.partId !== 'schreiben')) {
+      const run = await service.openPart(second.id, p.partId);
+      await service.submitPart(second.id, run.attemptId, rightAnswers(p.partId));
+    }
+    const run = await service.openPart(second.id, 'schreiben');
+    await service.submitPart(second.id, run.attemptId, letter());
+    await flush();
+    expect((await service.get(second.id)).status).toBe('passed');
+    await expect(service.start('telc', 'B1', 'written')).rejects.toMatchObject({ code: 'exam_passed' });
+  });
+
+  it('shows the node with its blocks', async () => {
+    const { service } = setup();
+    expect(await service.node('telc', 'B1')).toMatchObject({
+      formatId: 'telc-b1',
+      state: { status: 'open' },
+      blocks: [
+        { id: 'written', minutes: 150, prepMinutes: null },
+        { id: 'oral', minutes: 15, prepMinutes: 20 },
+      ],
+    });
+  });
+});
+
+describe('oral sitting', () => {
+  it('prepares with notes, begins, runs the speaking parts and grades them', async () => {
+    const { service, say, flush, generate, onPassed, attempt, clock } = setup({ spokenGrade: 'A' });
+    const view = await service.start('telc', 'B1', 'oral');
+    // S9: telc B1 prepares for 20 minutes, with every part's task sheet.
+    expect(view).toMatchObject({ status: 'preparing', deadlineAt: '2026-09-30T10:20:00.000Z' });
+    expect(view.sheets?.map((s) => s.partId)).toEqual(['sprechen-1', 'sprechen-2', 'sprechen-3']);
+    await expect(service.openPart(view.id, 'sprechen-1')).rejects.toMatchObject({ kind: 'bad_request' });
+    await service.saveNotes(view.id, 'Ideen: Kino, Picknick');
+    const begun = await service.begin(view.id);
+    // The spec's 2 h expiry, counted from the start.
+    expect(begun).toMatchObject({ status: 'in_progress', notes: 'Ideen: Kino, Picknick', deadlineAt: '2026-09-30T12:00:00.000Z' });
+
+    const ids: number[] = [];
+    for (const partId of ['sprechen-1', 'sprechen-2', 'sprechen-3']) {
+      const run = await service.openPart(view.id, partId);
+      expect(run.spoken).toMatchObject({ state: 'student', turns: [{ speaker: 'examiner' }] });
+      const turn = await service.spokenTurn(view.id, run.attemptId, await say(run.attemptId, 'Ich schlage vor, dass wir ins Kino gehen'));
+      expect(turn.turns.at(-1)).toMatchObject({ speaker: 'partner' });
+      const finished = await service.spokenFinish(view.id, run.attemptId);
+      expect(finished.turns.at(-1)).toMatchObject({ speaker: 'examiner' });
+      ids.push(run.attemptId);
+    }
+    expect(generate.mock.calls.filter(([r]) => r.systemPrompt.startsWith('You grade the speaking'))).toHaveLength(3);
+    // The last part closes the block.
+    expect((await service.get(view.id)).status).toBe('grading');
+    await flush();
+    expect(await service.get(view.id)).toMatchObject({ status: 'passed', result: { score: 75, maxScore: 75, passed: true } });
+    expect(onPassed).toHaveBeenCalled();
+    for (const id of ids) expect(attempt(id)).toMatchObject({ score: expect.any(Number), finished_at: expect.any(String) });
+    expect(clock().toISOString()).toBe('2026-09-30T10:00:00.000Z');
+  });
+
+  it('moves to the speaking parts when the preparation time is up, and closes untouched parts at 2 h with 0', async () => {
+    const { service, say, flush, advance, generate } = setup();
+    const view = await service.start('telc', 'B1', 'oral');
+    advance(20 * MIN);
+    expect((await service.get(view.id)).status).toBe('in_progress');
+    const run = await service.openPart(view.id, 'sprechen-1');
+    await service.spokenTurn(view.id, run.attemptId, await say(run.attemptId, 'Ich heiße Anna und komme aus Polen'));
+    const silent = await service.openPart(view.id, 'sprechen-2');
+    advance(100 * MIN);
+    await expect(service.spokenTurn(view.id, silent.attemptId, await say(silent.attemptId, 'Hallo'))).rejects.toMatchObject({ code: 'exam_deadline_passed' });
+    await flush();
+    // Sprechen 1 graded (all A: 15), Sprechen 2 opened but silent (0, no AI call), Sprechen 3 never opened (0).
+    expect(await service.get(view.id)).toMatchObject({ status: 'failed', result: { score: 15, maxScore: 75 } });
+    expect(generate.mock.calls.filter(([r]) => r.systemPrompt.startsWith('You grade the speaking'))).toHaveLength(1);
+  });
+
+  it('refuses to start while the speech service is down', async () => {
+    await expect(setup({ speechUp: false }).service.start('telc', 'B1', 'oral')).rejects.toMatchObject({ kind: 'unavailable', code: 'speech_unavailable' });
+  });
+});
+
+describe('grading retries', () => {
+  it('closes a sitting past its deadline without a read (the worker)', async () => {
+    const { service, advance, sitting, tasks } = setup();
+    const view = await service.start('telc', 'B1', 'written');
+    advance(150 * MIN);
+    expect(service.closeDueSittings()).toBe(1);
+    expect(sitting(view.id).status).toBe('grading');
+    expect(tasks).toHaveLength(1);
+    expect(service.closeDueSittings()).toBe(0);
+  });
+
+  it('stays grading when the letter grading fails, retries on the back-off, then passes', async () => {
+    const { service, flush, advance, sitting, state, notify } = setup({ letterFails: true });
+    const view = await service.start('telc', 'B1', 'written');
+    for (const p of view.parts.filter((x) => x.partId !== 'schreiben')) {
+      const run = await service.openPart(view.id, p.partId);
+      await service.submitPart(view.id, run.attemptId, rightAnswers(p.partId));
+    }
+    const run = await service.openPart(view.id, 'schreiben');
+    await service.submitPart(view.id, run.attemptId, letter());
+    await flush();
+    expect(sitting(view.id)).toMatchObject({ status: 'grading', grading_attempts: 1, next_grading_at: '2026-09-30T10:01:00.000Z' });
+    // Not due yet: nothing happens.
+    await service.retryGrading();
+    expect(sitting(view.id).grading_attempts).toBe(1);
+    advance(61);
+    await service.retryGrading();
+    expect(sitting(view.id)).toMatchObject({ status: 'grading', grading_attempts: 2, next_grading_at: '2026-09-30T10:06:01.000Z' });
+    state.letterFails = false;
+    advance(5 * MIN);
+    await service.retryGrading();
+    expect(await service.get(view.id)).toMatchObject({ status: 'passed', result: { score: 201 } });
+    expect(notify.raise).not.toHaveBeenCalled();
+    expect(notify.resolve).toHaveBeenCalledWith(`exam_grading:${view.id}`);
+  });
+
+  it('raises exam_grading_failed after the 5th failure and keeps retrying hourly', async () => {
+    const { service, flush, advance, sitting, notify } = setup({ letterFails: true });
+    const view = await service.start('telc', 'B1', 'written');
+    const run = await service.openPart(view.id, 'schreiben');
+    await service.submitPart(view.id, run.attemptId, letter());
+    await service.finish(view.id);
+    await flush();
+    for (const wait of [1, 5, 15, 30]) {
+      advance(wait * MIN);
+      await service.retryGrading();
+    }
+    expect(sitting(view.id)).toMatchObject({ status: 'grading', grading_attempts: 5 });
+    expect(notify.raise).toHaveBeenCalledWith('exam_grading_failed', `exam_grading:${view.id}`, expect.any(String), expect.stringContaining(`sitting ${view.id}`));
+    advance(60 * MIN);
+    await service.retryGrading();
+    expect(sitting(view.id).grading_attempts).toBe(6);
+    expect(notify.raise).toHaveBeenCalledTimes(1);
+  });
+});

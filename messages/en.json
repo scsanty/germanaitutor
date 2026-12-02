@@ -31,7 +31,12 @@
     "speech_unavailable": "The speech service isn't available right now",
     "audio_too_long": "That recording is too long (max. 5 minutes)",
     "spoken_grading": "This conversation is being graded.",
-    "exam_generation_failed": "A new exam could not be prepared. Please try again later."
+    "exam_generation_failed": "A new exam could not be prepared. Please try again later.",
+    "exam_locked": "This exam opens once you've finished every milestone of the level",
+    "exam_cooldown": "You can take this part of the exam again from {retryAt}",
+    "exam_passed": "You've already passed this part of the exam",
+    "exam_in_progress": "Another part of this exam is still running or being graded",
+    "exam_deadline_passed": "Time is up for this part of the exam: your answers were submitted"
   },
   "languageToggle": {
     "lesson": "Lesson language",

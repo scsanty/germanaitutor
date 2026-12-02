@@ -49,6 +49,15 @@ describe('bundled exam formats', () => {
     }
   });
 
+  // S9 + N2: the oral preparation minutes from the Modellsätze (telc B1–C1 20, Goethe B1–C1 15, NaDoch B1–C1 15, A1/A2 none).
+  it('gives every oral block its preparation minutes', () => {
+    const prep: Record<string, number> = { telc: 20, goethe: 15, generic: 15 };
+    for (const f of listFormats()) {
+      const oral = f.blocks.find((b) => b.id === 'oral')!;
+      expect(oral.prepMinutes, f.id).toBe(f.level === 'A1' || f.level === 'A2' ? 0 : prep[f.track]);
+    }
+  });
+
   it('gives every listening part one or two plays', () => {
     const listening = listFormats().flatMap((f) => f.parts.filter((p) => p.taskType === 'audio_questions').map((p) => [f, p] as const));
     expect(listening.length).toBeGreaterThan(0);

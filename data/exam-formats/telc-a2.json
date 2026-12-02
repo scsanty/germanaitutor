@@ -6,7 +6,7 @@
   "sources": ["https://www.telc.net/en/language-examinations/certificate-exams/german/start-german-2-telc-german-a2/", "https://shop.telc.net/media/catalog/product/file/t/e/telc_deutsch_a2_uebungstest_1-1_20241212_5090-b00-010107.pdf"],
   "blocks": [
     { "id": "written", "title": { "en": "Written exam", "de": "Schriftliche Prüfung" }, "minutes": 70, "partIds": ["hoeren-1", "hoeren-2", "hoeren-3", "lesen-1", "lesen-2", "lesen-3", "schreiben-1", "schreiben-2"], "passRatio": 0.6 },
-    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 11, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6 }
+    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 11, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6, "prepMinutes": 0 }
   ],
   "parts": [
     { "id": "hoeren-1", "skill": "listening", "title": { "en": "Listening Part 1", "de": "Hören Teil 1" }, "taskType": "audio_questions", "items": 5, "points": 5, "minutes": 7, "instructions": "Sie hören fünf Ansagen am Telefon. Zu jedem Text gibt es eine Aufgabe. Ergänzen Sie die Telefonnotizen. Sie hören jeden Text zweimal.", "replays": 2 },

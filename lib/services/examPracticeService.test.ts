@@ -444,3 +444,35 @@ describe('examPracticeService letters', () => {
     for (const p of letters) expect(p, p.part.id).toMatchObject({ runnable: true, mockOnly: false });
   });
 });
+
+// Level exams: a sitting's parts are teil_attempts of kind 'exam'. They never count in practice, and the
+// practice routes never act on them.
+describe('examPracticeService and exam attempts', () => {
+  const examAttempt = (db: ReturnType<typeof setup>['db'], partId: string, finished: boolean) =>
+    Number(
+      db
+        .prepare(
+          `INSERT INTO teil_attempts (format_id, part_id, set_id, kind, max_score, score, started_at, finished_at, answers)
+           VALUES ('telc-b1', ?, (SELECT id FROM teil_sets WHERE format_id = 'telc-b1' AND part_id = ? LIMIT 1), 'exam', 25, ?, ?, ?, ?)`
+        )
+        .run(partId, partId, finished ? 25 : null, '2026-09-29T09:00:00.000Z', finished ? '2026-09-29T09:10:00.000Z' : null, finished ? '{"type":"matching","selected":[0,1,2,3,4]}' : null)
+        .lastInsertRowid
+    );
+
+  it('leaves exam attempts out of the last score and the readiness averages', async () => {
+    const { db, service } = setup();
+    examAttempt(db, 'lesen-1', true);
+    expect((await service.overview()).parts.find((p) => p.part.id === 'lesen-1')?.lastPercent).toBeNull();
+    expect(service.readiness().parts.find((p) => p.partId === 'lesen-1')).toMatchObject({ averagePercent: null, attempts: 0 });
+  });
+
+  it('refuses to submit or explain an exam attempt', async () => {
+    const { db, service } = setup();
+    const open = examAttempt(db, 'lesen-1', false);
+    const done = examAttempt(db, 'lesen-1', true);
+    await expect(service.submit(open, { type: 'matching', selected: [0, 1, 2, 3, 4] })).rejects.toMatchObject({ kind: 'not_found' });
+    await expect(service.submit(done, { type: 'matching', selected: [0, 1, 2, 3, 4] })).rejects.toMatchObject({ kind: 'not_found' });
+    await expect(service.explain(done, 0, 'Warum?')).rejects.toMatchObject({ kind: 'not_found' });
+    expect(db.prepare('SELECT finished_at FROM teil_attempts WHERE id = ?').get(open)).toEqual({ finished_at: null });
+  });
+});

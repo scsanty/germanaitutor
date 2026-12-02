@@ -6,7 +6,7 @@
   "sources": ["https://www.goethe.de/pro/relaunch/prf/materialien/B1/b1_modellsatz_erwachsene.pdf", "https://bfu.goethe.de/b1_mod/lesen.php", "https://bfu.goethe.de/b1_mod/hoeren.php", "https://bfu.goethe.de/b1_mod/schreiben.php", "https://bfu.goethe.de/b1_mod/sprechen.php"],
   "blocks": [
     { "id": "written", "title": { "en": "Written exam", "de": "Schriftliche Prüfung" }, "minutes": 165, "partIds": ["lesen-1", "lesen-2", "lesen-3", "lesen-4", "lesen-5", "hoeren-1", "hoeren-2", "hoeren-3", "hoeren-4", "schreiben-1", "schreiben-2", "schreiben-3"], "passRatio": 0.6, "passBy": "skill" },
-    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 15, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6 }
+    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 15, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6, "prepMinutes": 15 }
   ],
   "parts": [
     { "id": "lesen-1", "skill": "reading", "title": { "en": "Reading Part 1", "de": "Lesen Teil 1" }, "taskType": "passage_questions", "items": 6, "points": 20, "minutes": 10, "instructions": "Lesen Sie den Text und die Aufgaben 1 bis 6. Wählen Sie: Sind die Aussagen Richtig oder Falsch?" },

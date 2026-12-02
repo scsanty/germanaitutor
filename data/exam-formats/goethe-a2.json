@@ -6,7 +6,7 @@
   "sources": ["https://www.goethe.de/pro/relaunch/prf/materialien/A2/A2_Modellsatz_Erwachsene.pdf"],
   "blocks": [
     { "id": "written", "title": { "en": "Written exam", "de": "Schriftliche Prüfung" }, "minutes": 90, "partIds": ["lesen-1", "lesen-2", "lesen-3", "lesen-4", "hoeren-1", "hoeren-2", "hoeren-3", "hoeren-4", "schreiben-1", "schreiben-2"], "passRatio": 0.6 },
-    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 15, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6 }
+    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 15, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6, "prepMinutes": 0 }
   ],
   "parts": [
     { "id": "lesen-1", "skill": "reading", "title": { "en": "Reading Part 1", "de": "Lesen Teil 1" }, "taskType": "passage_questions", "items": 5, "points": 5, "minutes": 7, "instructions": "Lesen Sie den Text aus der Zeitung und die Aufgaben 1 bis 5. Welche Lösung (a, b oder c) ist richtig?" },

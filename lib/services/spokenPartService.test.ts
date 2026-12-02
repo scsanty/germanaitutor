@@ -497,3 +497,60 @@ describe('spoken parts in exam practice', () => {
     expect(practice.readiness().parts.map((p) => p.partId)).toContain('sprechen-3');
   });
 });
+
+// Level exams (B2): the exam's own instance acts only on exam attempts, and its finish can score a part
+// closed past 3 h or with nothing said; the practice instance never touches an exam attempt.
+describe('spoken parts of a level exam', () => {
+  function examSetup(opts: Parameters<typeof setup>[0] = {}) {
+    const s = setup(opts);
+    const exam = createSpokenPartService(s.db, {
+      now: () => new Date(Date.parse('2026-10-22T10:00:00Z') + elapsed * 1000),
+      generate: s.generate,
+      provider: s.provider,
+      clipsDir: s.clipsDir,
+      readAnchors: () => ANCHORS,
+      attempts: 'exam',
+    });
+    let elapsed = 0;
+    const advance = (sec: number) => {
+      elapsed += sec;
+      s.advance(sec);
+    };
+    const setRow = s.db.prepare("SELECT id, content FROM teil_sets WHERE part_id = 'sprechen-3' LIMIT 1").get() as { id: string; content: string };
+    const attemptId = Number(
+      s.db
+        .prepare("INSERT INTO teil_attempts (format_id, part_id, set_id, kind, max_score, started_at) VALUES ('telc-b1', 'sprechen-3', ?, 'exam', 30, ?)")
+        .run(setRow.id, '2026-10-22T10:00:00.000Z').lastInsertRowid
+    );
+    return { ...s, exam, advance, attemptId, content: JSON.parse(setRow.content).content };
+  }
+
+  it('the practice instance refuses an exam attempt, and the exam instance a practice one', async () => {
+    const { spoken, exam, practice, attemptId, content, say } = examSetup();
+    await exam.open(attemptId, content);
+    await expect(spoken.turn(attemptId, await say(attemptId, 'Hallo'))).rejects.toMatchObject({ kind: 'not_found' });
+    await expect(spoken.finish(attemptId)).rejects.toMatchObject({ kind: 'not_found' });
+    const run = await practice.start('telc-b1', 'sprechen-3');
+    await expect(exam.finish(run.attemptId)).rejects.toMatchObject({ kind: 'not_found' });
+  });
+
+  it('allowEmpty scores a silent part 0 without the AI; without it, finishing still needs a turn', async () => {
+    const { exam, attemptId, content, generate, row } = examSetup();
+    await exam.open(attemptId, content);
+    await expect(exam.finish(attemptId)).rejects.toMatchObject({ kind: 'bad_request' });
+    const result = await exam.finish(attemptId, { allowEmpty: true });
+    expect(result).toMatchObject({ score: 0, maxScore: 30, spoken: { grade: { points: 0, summary: { en: 'Nothing was said.' } } } });
+    expect(generate).not.toHaveBeenCalled();
+    expect(row(attemptId)).toMatchObject({ score: 0, max_score: 30, finished_at: expect.any(String) });
+  });
+
+  it('allowExpired grades a part past 3 h', async () => {
+    const { exam, attemptId, content, say, advance, row } = examSetup({ replies: [{ speaker: 'partner', text: 'Gut.' }] });
+    await exam.open(attemptId, content);
+    await exam.turn(attemptId, await say(attemptId, 'Ich schlage Freitag vor'));
+    advance(3 * 3600 + 1);
+    await expect(exam.finish(attemptId)).rejects.toMatchObject({ kind: 'not_found' });
+    expect(await exam.finish(attemptId, { allowExpired: true })).toMatchObject({ maxScore: 30 });
+    expect(row(attemptId).finished_at).not.toBeNull();
+  });
+});
