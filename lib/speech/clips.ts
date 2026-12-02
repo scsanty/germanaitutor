@@ -4,6 +4,9 @@ import { dataDir } from '../db/client';
 // Speech clips live only in `speech_clips` and this folder; backups skip both.
 export const MAX_UPLOAD_BYTES = 10 * 1024 * 1024;
 export const CLIP_MAX_AGE_HOURS = 6;
+// Level exams (fix round 1): the clips of an oral sitting still in grading are kept past the 6 h sweep for at most
+// this long after the block ended, so its grading can retry; after it the sitting is graded with what exists.
+export const EXAM_CLIP_HOLD_HOURS = 48;
 
 export function speechTmpDir(): string {
   return join(dataDir(), 'speech-tmp');

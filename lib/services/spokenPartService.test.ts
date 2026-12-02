@@ -553,4 +553,23 @@ describe('spoken parts of a level exam', () => {
     expect(await exam.finish(attemptId, { allowExpired: true })).toMatchObject({ maxScore: 30 });
     expect(row(attemptId).finished_at).not.toBeNull();
   });
+
+  // Fix round 1: grading from the clips that still exist; a missing turn counts as not said.
+  it('allowMissingClips grades without the expired turns, and forceEmpty scores 0 with its reason', async () => {
+    const { exam, attemptId, content, say, clips, row, generate } = examSetup({ replies: [{ speaker: 'partner', text: 'Gut.' }] });
+    await exam.open(attemptId, content);
+    const clipId = await say(attemptId, 'Ich schlage Freitag vor');
+    await exam.turn(attemptId, clipId);
+    clips.deleteClip(clipId);
+    await expect(exam.finish(attemptId, { allowEmpty: true })).rejects.toMatchObject({ kind: 'not_found' });
+    const calls = generate.mock.calls.length;
+    expect(await exam.finish(attemptId, { allowEmpty: true, allowMissingClips: true })).toMatchObject({ score: 0 });
+    expect(generate.mock.calls.length).toBe(calls);
+    expect(row(attemptId).finished_at).not.toBeNull();
+
+    const other = examSetup();
+    await other.exam.open(other.attemptId, other.content);
+    const why = { en: 'Not graded in time.', de: 'Nicht rechtzeitig bewertet.' };
+    expect(await other.exam.finish(other.attemptId, { forceEmpty: why })).toMatchObject({ score: 0, spoken: { grade: { summary: why } } });
+  });
 });

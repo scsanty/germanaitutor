@@ -156,6 +156,30 @@ describe('speechClipService', () => {
     expect(tmpFiles().sort()).toEqual([`${recent}.ogg`, `${fresh}.ogg`, 'orphan-new.webm'].sort());
   });
 
+  // Level exams (fix round 1): a grading sitting's clips outlive the 6 h sweep, for at most 48 h after the block.
+  it('keeps the clips of an exam sitting in grading for up to 48 h after it ended, and no longer', () => {
+    const db = createDbClient(':memory:');
+    db.prepare("INSERT INTO exams (id, format_id, kind, review_status, created_at) VALUES ('telc-b1__x1', 'telc-b1', 'reserved', 'approved', '2026-01-01T00:00:00Z')").run();
+    // One open sitting per format and block (the index), so each case uses its own format.
+    const sitting = (formatId: string, status: string, endedHoursAgo: number, attemptId: number) =>
+      db
+        .prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at, finished_at, parts) VALUES ('telc-b1__x1', ?, 'oral', ?, ?, ?, ?)")
+        .run(formatId, status, new Date(Date.now() - (endedHoursAgo + 1) * 3600_000).toISOString(), new Date(Date.now() - endedHoursAgo * 3600_000).toISOString(), JSON.stringify([{ partId: 'sprechen-1', attemptId, submitted: true, score: null, maxScore: 15 }]));
+    sitting('telc-b1', 'grading', 7, 11); // held
+    sitting('goethe-b1', 'grading', 49, 12); // past the 48 h bound
+    sitting('generic-b1', 'failed', 7, 13); // graded: nothing to hold
+    const old = createSpeechClipService(db, { now: () => new Date(Date.now() - 8 * 3600_000) });
+    const held = old.savePartnerClip('teil:11', Buffer.from('OggS'), 'held');
+    const expired = old.savePartnerClip('teil:12', Buffer.from('OggS'), 'expired');
+    const done = old.savePartnerClip('teil:13', Buffer.from('OggS'), 'done');
+    const service = createSpeechClipService(db);
+    expect(service.cleanupOlderThan(6)).toBe(2);
+    expect(service.getClip(held)).not.toBeNull();
+    expect(service.getClip(expired)).toBeNull();
+    expect(service.getClip(done)).toBeNull();
+    expect(tmpFiles()).toContain(`${held}.ogg`);
+  });
+
   it('cleanup works before the folder exists', () => {
     mkdirSync(dir, { recursive: true });
     expect(createSpeechClipService(createDbClient(':memory:')).cleanupOlderThan()).toBe(0);

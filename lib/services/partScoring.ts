@@ -55,14 +55,14 @@ function lowestGrades(rubric: WritingRubric, nothing: LocalizedText) {
 }
 
 // Nothing was written: every criterion at its lowest grade, and no AI call.
-export function emptyLetterGrade(rubric: WritingRubric): LetterGrade {
-  const nothing = { en: 'Nothing was written.', de: 'Es wurde nichts geschrieben.' };
+export function emptyLetterGrade(rubric: WritingRubric, summary?: LocalizedText): LetterGrade {
+  const nothing = summary ?? { en: 'Nothing was written.', de: 'Es wurde nichts geschrieben.' };
   return { marks: [], ...lowestGrades(rubric, nothing), corrected: '', summary: nothing };
 }
 
 // B2: nothing was said (an exam part closed at its deadline untouched): the spoken counterpart of emptyLetterGrade.
-export function emptySpokenGrade(rubric: WritingRubric): SpokenGrade {
-  const nothing = { en: 'Nothing was said.', de: 'Es wurde nichts gesagt.' };
+export function emptySpokenGrade(rubric: WritingRubric, summary?: LocalizedText): SpokenGrade {
+  const nothing = summary ?? { en: 'Nothing was said.', de: 'Es wurde nichts gesagt.' };
   return { marks: [], ...lowestGrades(rubric, nothing), pronunciation: null, summary: nothing, estimate: null };
 }
 

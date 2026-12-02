@@ -85,12 +85,14 @@ function setup(opts: SetupOptions = {}) {
   createExamContentService(db).loadBundled();
   let now = new Date('2026-09-30T10:00:00.000Z');
   const clock = () => now;
-  const state = { letterFails: opts.letterFails ?? false, spokenGrade: opts.spokenGrade ?? 'A' };
+  const state = { letterFails: opts.letterFails ?? false, spokenFails: false, spokenGrade: opts.spokenGrade ?? 'A' };
   const generate = vi.fn(async (request: AiRequest): Promise<AiResult> => {
     if (request.systemPrompt.startsWith('You grade a German letter')) {
       return state.letterFails ? { ok: false, error: 'offline', code: 'ai_failed' } : { ok: true, text: LETTER_GRADE };
     }
-    if (request.systemPrompt.startsWith('You grade the speaking')) return { ok: true, text: SPOKEN_GRADE(state.spokenGrade) };
+    if (request.systemPrompt.startsWith('You grade the speaking')) {
+      return state.spokenFails ? { ok: false, error: 'offline', code: 'ai_failed' } : { ok: true, text: SPOKEN_GRADE(state.spokenGrade) };
+    }
     return { ok: true, text: JSON.stringify({ speaker: 'partner', text: 'Das finde ich gut.' }) };
   });
   const provider: SpeechProvider = {
@@ -136,7 +138,7 @@ function setup(opts: SetupOptions = {}) {
   const sitting = (id: number) => db.prepare('SELECT * FROM exam_sittings WHERE id = ?').get(id) as Record<string, any>;
   const attempt = (id: number) => db.prepare('SELECT * FROM teil_attempts WHERE id = ?').get(id) as Record<string, any>;
   const advance = (sec: number) => (now = new Date(now.getTime() + sec * 1000));
-  return { db, service, generate, provider, notify, onPassed, generateExam, say, flush, tasks, sitting, attempt, advance, state, clock };
+  return { db, service, generate, provider, notify, onPassed, generateExam, say, flush, tasks, sitting, attempt, advance, state, clock, clips };
 }
 
 const MIN = 60;
@@ -388,5 +390,80 @@ describe('grading retries', () => {
     await service.retryGrading();
     expect(sitting(view.id).grading_attempts).toBe(6);
     expect(notify.raise).toHaveBeenCalledTimes(1);
+  });
+});
+
+// Fix round 1: oral grading always ends. The sweep keeps a grading sitting's clips for up to 48 h after the block,
+// so a retry can grade from the transcripts; past that bound the sitting is graded with what exists.
+describe('oral grading past the clip lifetime', () => {
+  async function failedOral(s: ReturnType<typeof setup>) {
+    s.state.spokenFails = true;
+    const view = await s.service.start('telc', 'B1', 'oral');
+    await s.service.begin(view.id);
+    const run = await s.service.openPart(view.id, 'sprechen-1');
+    await s.service.spokenTurn(view.id, run.attemptId, await s.say(run.attemptId, 'Ich heiße Anna und komme aus Polen'));
+    await s.service.spokenFinish(view.id, run.attemptId);
+    await s.service.finish(view.id);
+    await s.flush();
+    expect(s.sitting(view.id)).toMatchObject({ status: 'grading', grading_attempts: 1 });
+    return { id: view.id, attemptId: run.attemptId };
+  }
+  const clipCount = (s: ReturnType<typeof setup>, attemptId: number) =>
+    (s.db.prepare('SELECT COUNT(*) AS n FROM speech_clips WHERE scope = ?').get(`teil:${attemptId}`) as { n: number }).n;
+
+  it('the 6 h sweep spares the clips while grading is pending, and the retry grades from the transcripts', async () => {
+    const s = setup();
+    const { id, attemptId } = await failedOral(s);
+    const before = clipCount(s, attemptId);
+    expect(before).toBeGreaterThan(1);
+    s.advance(7 * 3600);
+    s.clips.cleanupOlderThan(6);
+    expect(clipCount(s, attemptId)).toBe(before);
+    s.state.spokenFails = false;
+    await s.service.retryGrading();
+    // Sprechen 1 all A (15) from its stored transcripts; the other two parts never opened.
+    expect(await s.service.get(id)).toMatchObject({ status: 'failed', result: { score: 15, maxScore: 75 } });
+    expect(clipCount(s, attemptId)).toBe(0);
+    expect(s.notify.info).not.toHaveBeenCalledWith('exam_grading_failed', expect.anything(), expect.anything());
+  });
+
+  it('after 48 h the clips are swept and the part is graded with what exists (nothing: 0), and the admin is told', async () => {
+    const s = setup();
+    const { id, attemptId } = await failedOral(s);
+    s.advance(48 * 3600 + 1);
+    s.clips.cleanupOlderThan(6);
+    expect(clipCount(s, attemptId)).toBe(0);
+    s.state.spokenFails = false;
+    const grading = s.generate.mock.calls.length;
+    await s.service.retryGrading();
+    expect(await s.service.get(id)).toMatchObject({ status: 'failed', result: { score: 0 } });
+    // No student turn survives, so no AI call: the allowEmpty path.
+    expect(s.generate.mock.calls.length).toBe(grading);
+    expect(s.notify.info).toHaveBeenCalledWith('exam_grading_failed', 'Exam graded late', expect.stringContaining(`sitting ${id}`));
+  });
+
+  it('after 48 h a part whose AI grading still fails scores 0, so the sitting ends', async () => {
+    const s = setup();
+    const { id, attemptId } = await failedOral(s);
+    s.advance(48 * 3600 + 1);
+    await s.service.retryGrading();
+    expect(await s.service.get(id)).toMatchObject({ status: 'failed', result: { score: 0 } });
+    expect(JSON.parse(s.attempt(attemptId).result).summary.en).toContain('could not be graded in time');
+    // The level is free again: after the cooldown the oral block can start.
+    s.advance(24 * 3600);
+    s.state.spokenFails = false;
+    expect((await s.service.start('telc', 'B1', 'oral')).status).toBe('preparing');
+  });
+
+  it('a letter whose grading keeps failing ends at 48 h too', async () => {
+    const s = setup({ letterFails: true });
+    const view = await s.service.start('telc', 'B1', 'written');
+    const run = await s.service.openPart(view.id, 'schreiben');
+    await s.service.submitPart(view.id, run.attemptId, letter());
+    await s.service.finish(view.id);
+    await s.flush();
+    s.advance(48 * 3600 + 1);
+    await s.service.retryGrading();
+    expect(s.sitting(view.id)).toMatchObject({ status: 'failed', score: 0 });
   });
 });

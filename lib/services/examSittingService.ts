@@ -11,6 +11,7 @@ import { examSetId } from '../levelExam/examFiles';
 import { loadExamNode } from '../levelExam/examNode';
 import { blockResult, chooseExam, EXAM_COOLDOWN_HOURS, type BlockId, type BlockResult, type ExamCandidate, type ExamNodeState, type SittingStatus } from '../levelExam/rules';
 import type { LocalizedText } from '../i18n/localizedText';
+import { EXAM_CLIP_HOLD_HOURS } from '../speech/clips';
 import { isSpeechUp } from '../speech/speechAvailability';
 import type { SpokenPartContent } from '../tasks/spoken';
 import { viewTask, type TaskAnswer, type TaskView } from '../tasks/taskTypes';
@@ -19,7 +20,7 @@ import type { CefrLevel, Track } from '../types';
 import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
 import { createExamContentService } from './examContentService';
 import { createNotificationService, type NotificationService } from './notificationService';
-import { gradeLetterPart, parsePartAnswer, scoreObjective } from './partScoring';
+import { emptyLetterGrade, gradeLetterPart, parsePartAnswer, scoreObjective } from './partScoring';
 import { PracticeError } from './practiceError';
 import { createSpeechClipService } from './speechClipService';
 import { createSpokenPartService, type SpokenPartDeps } from './spokenPartService';
@@ -33,7 +34,7 @@ export interface ExamSittingDeps {
   audio?: AudioAvailabilityDeps;
   // The spoken parts' voice renderer, clip folder and anchor reader (tests inject them).
   spoken?: Omit<SpokenPartDeps, 'generate' | 'now' | 'attempts'>;
-  notify?: Pick<NotificationService, 'raise' | 'resolve'>;
+  notify?: Pick<NotificationService, 'raise' | 'resolve' | 'info'>;
   // A new exam when none is left to sit (tests inject a fake).
   exams?: { generateExam(formatId: string): Promise<string> };
   // B1: after a passed block, the level clearing check.
@@ -139,6 +140,8 @@ const deadlinePassed = () => new ExamError('Time is up for this part of the exam
 const audioUnavailable = () => new ExamError("This exam's audio isn't available right now", 'unavailable', 'audio_unavailable');
 const notInSitting = () => new ExamError('That part is not in this sitting', 'not_found');
 const alreadySubmitted = () => new ExamError('This part is already submitted', 'bad_request');
+// Fix round 1: what a part scores when its grading could not finish within EXAM_CLIP_HOLD_HOURS of the block's end.
+const NOT_GRADED = { en: 'This part could not be graded in time, so it scores 0.', de: 'Dieser Teil konnte nicht rechtzeitig bewertet werden und zählt 0 Punkte.' };
 
 // Review: two starts at the same moment must not generate two exams. Starts of one format run one at a time
 // (per database handle, in this process); the open-sitting index guards the rest.
@@ -566,7 +569,10 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   }
 
   // A part's score, 'pending' while another grader holds it, or 'failed' when its AI grading failed.
-  async function gradePart(format: ExamFormat, attemptId: number): Promise<number | 'pending' | 'failed'> {
+  // Fix round 1: grading always ends. Spoken parts grade from the clips that still exist (the sweep holds them for
+  // EXAM_CLIP_HOLD_HOURS while the sitting grades); past that bound (`givingUp`) a part whose grading still fails
+  // scores 0 instead of failing again.
+  async function gradePart(format: ExamFormat, attemptId: number, givingUp: boolean): Promise<number | 'pending' | 'failed'> {
     const attempt = requireAttempt(db, attemptId);
     if (attempt.finished_at) return attempt.score ?? 0;
     const set = setOf(db, attempt.set_id);
@@ -574,11 +580,16 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     if (set.taskType === 'spoken') {
       try {
         // B2: closed at the deadline or after a long block, and a silent part scores 0.
-        return (await spoken.finish(attemptId, { allowExpired: true, allowEmpty: true })).score;
+        return (await spoken.finish(attemptId, { allowExpired: true, allowEmpty: true, allowMissingClips: true })).score;
       } catch (err) {
         if (err instanceof PracticeError && err.code === 'spoken_grading') return 'pending';
         console.error(`Grading exam part ${attemptId} failed:`, err);
-        return 'failed';
+        if (!givingUp) return 'failed';
+        try {
+          return (await spoken.finish(attemptId, { allowExpired: true, forceEmpty: NOT_GRADED })).score;
+        } catch {
+          return 'pending';
+        }
       }
     }
     if (set.taskType !== 'letter') {
@@ -599,7 +610,12 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       return requireAttempt(db, attemptId).score ?? 0;
     } catch (err) {
       console.error(`Grading exam letter ${attemptId} failed:`, err);
-      return 'failed';
+      if (!givingUp || !part.rubric) return 'failed';
+      const zero = emptyLetterGrade(part.rubric, NOT_GRADED);
+      db.prepare(
+        'UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = 0, finished_at = ?, answers = ?, result = ?, grading_started_at = NULL WHERE id = ? AND finished_at IS NULL'
+      ).run(round2(zero.points), part.points, clock().toISOString(), JSON.stringify(answer), JSON.stringify(zero), attemptId);
+      return requireAttempt(db, attemptId).score ?? 0;
     } finally {
       unlock();
     }
@@ -610,11 +626,12 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     const row = getRow(id);
     if (!row || row.status !== 'grading') return;
     const format = formatOf(row);
+    const givingUp = row.finished_at !== null && Date.parse(row.finished_at) <= clock().getTime() - EXAM_CLIP_HOLD_HOURS * 3600_000;
     const parts: SittingPart[] = [];
     let failed = false;
     let pending = false;
     for (const entry of partsOf(row)) {
-      const outcome = entry.attemptId ? await gradePart(format, entry.attemptId) : 0;
+      const outcome = entry.attemptId ? await gradePart(format, entry.attemptId, givingUp) : 0;
       if (outcome === 'failed') failed = true;
       if (outcome === 'pending') pending = true;
       parts.push({ ...entry, score: typeof outcome === 'number' ? outcome : null });
@@ -627,6 +644,13 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       .run(result.passed ? 'passed' : 'failed', result.score, result.maxScore, JSON.stringify(parts), id).changes;
     if (written === 0) return;
     await notify().resolve(`exam_grading:${id}`);
+    if (givingUp) {
+      await notify().info(
+        'exam_grading_failed',
+        'Exam graded late',
+        `Exam sitting ${id} (${row.format_id}, ${row.block} block) was graded more than ${EXAM_CLIP_HOLD_HOURS} h after it ended: expired recordings and parts that could not be graded scored 0. Result: ${result.score} of ${result.maxScore}.`
+      );
+    }
     // S10 + spec retention: the recordings and transcripts go once the block is graded.
     const clips = createSpeechClipService(db, { provider: deps.spoken?.provider, dir: deps.spoken?.clipsDir, now: clock });
     for (const p of parts.filter((x) => x.attemptId && partDef(format, x.partId).taskType === 'spoken')) {

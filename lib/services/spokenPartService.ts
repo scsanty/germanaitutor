@@ -2,6 +2,7 @@
 import type Database from 'better-sqlite3';
 import type { PracticeResult, SpokenRunView, SpokenState, SpokenTurnView } from '../exam/practiceViews';
 import type { ExamPart } from '../exam/formats';
+import type { LocalizedText } from '../i18n/localizedText';
 import type { TeilSetContent } from '../exam/teilSets';
 import { readSpokenAnchors } from '../speaking/anchors';
 import { pronunciationEstimate } from '../speaking/pronunciation';
@@ -45,9 +46,13 @@ export interface SpokenPartDeps {
 
 // B2: the level exam's finish. allowExpired: the sitting's own deadline gates it, not the 3 h abandon rule.
 // allowEmpty: a part closed with nothing said scores 0 (emptySpokenGrade), with no AI call.
+// Fix round 1 (oral grading must always end): allowMissingClips grades from the turns whose clips still exist (a
+// missing turn counts as not said); forceEmpty writes the zero grade without the AI, with its own summary.
 export interface SpokenFinishOptions {
   allowExpired?: boolean;
   allowEmpty?: boolean;
+  allowMissingClips?: boolean;
+  forceEmpty?: LocalizedText;
 }
 
 // B2: what teil_attempts.result keeps of a spoken grade: no marks, no turns, no unclear words.
@@ -96,12 +101,14 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
     return parsed?.type === 'spoken' && Array.isArray(parsed.clipIds) ? { type: 'spoken', clipIds: parsed.clipIds } : { type: 'spoken', clipIds: [] };
   }
 
+  const turnsOf = (clipIds: string[]) => turnsIn(clipIds);
   // B2: the conversation lives only in its clips (the attempt keeps their ids); each clip row records its speaker.
-  function turnsOf(clipIds: string[]): SpokenTurnView[] {
-    return clipIds.map((clipId) => {
+  function turnsIn(clipIds: string[], skipMissing = false): SpokenTurnView[] {
+    return clipIds.flatMap((clipId) => {
       const clip = clips.getClip(clipId);
+      if (!clip && skipMissing) return [];
       if (!clip) throw new PracticeError('This conversation has expired', 'not_found');
-      return { speaker: clip.role, text: clip.transcript ?? '', clipId, audio: clip.path !== null };
+      return [{ speaker: clip.role, text: clip.transcript ?? '', clipId, audio: clip.path !== null }];
     });
   }
 
@@ -208,6 +215,8 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
     const rubric = part.rubric;
     if (!rubric) throw new PracticeError(`${part.id} has no rubric yet`, 'unavailable');
     const overtimeSeconds = overtimeSecondsOf(db, row, part, format, now);
+    const turnsOf = (clipIds: string[]) => turnsIn(clipIds, options.allowMissingClips);
+    if (options.forceEmpty) return finishEmpty(row, rubric, teilSet, overtimeSeconds, now, options.forceEmpty);
     if (!turnsOf(answerOf(row).clipIds).some(isStudent)) {
       if (!options.allowEmpty) throw new PracticeError('Say something before you finish', 'bad_request');
       return finishEmpty(row, rubric, teilSet, overtimeSeconds, now);
@@ -311,8 +320,15 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
   }
 
   // B2: nothing was said. Written like a grade, unless a live grading lock or another write got there first.
-  function finishEmpty(row: AttemptRow, rubric: NonNullable<ExamPart['rubric']>, teilSet: TeilSetContent, overtimeSeconds: number, now: Date): PracticeResult {
-    const grade = emptySpokenGrade(rubric);
+  function finishEmpty(
+    row: AttemptRow,
+    rubric: NonNullable<ExamPart['rubric']>,
+    teilSet: TeilSetContent,
+    overtimeSeconds: number,
+    now: Date,
+    why?: LocalizedText
+  ): PracticeResult {
+    const grade = emptySpokenGrade(rubric, why);
     const { criteria, points, maxPoints, percent, pronunciation, summary } = grade;
     const stored: StoredSpokenGrade = { criteria, points, maxPoints, percent, pronunciation, summary, estimate: null };
     const staleBefore = new Date(now.getTime() - GRADING_LOCK_MS).toISOString();
