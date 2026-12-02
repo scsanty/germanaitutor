@@ -54,6 +54,10 @@ export const ORAL_EXPIRY_MS = 2 * 3600 * 1000;
 export const GRADING_BACKOFF_MINUTES = [1, 5, 15, 30, 60];
 export const GRADING_ALERT_AFTER = 5;
 export const NOTES_MAX_LENGTH = 5000;
+// Fix round 1 (I3, controller ruling): the client flushes its drafts when the clock reaches zero, so a written
+// block takes draft saves this long past its deadline, and its auto-submit (and grading) waits until then.
+// Everything else is refused at the deadline itself.
+export const DRAFT_GRACE_MS = 15_000;
 
 interface SittingRow {
   id: number;
@@ -413,9 +417,13 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   }
 
   // Answers are taken only while the sitting runs and before its deadline (auto-submit closes it first).
-  function requireRunning(id: number): { row: SittingRow; format: ExamFormat } {
+  function requireRunning(id: number, opts: { draftGrace?: boolean } = {}): { row: SittingRow; format: ExamFormat } {
     const row = closeIfDue(requireRow(id));
-    if (row.status === 'in_progress') return { row, format: formatOf(row) };
+    if (row.status === 'in_progress') {
+      const lateBy = clock().getTime() - Date.parse(row.deadline_at!);
+      if (lateBy >= (opts.draftGrace ? DRAFT_GRACE_MS : 0)) throw deadlinePassed();
+      return { row, format: formatOf(row) };
+    }
     if (row.status === 'preparing') throw new ExamError('The exam has not begun yet', 'bad_request');
     if (row.finished_at !== null && row.finished_at === row.deadline_at) throw deadlinePassed();
     throw new ExamError('This sitting is finished', 'bad_request');
@@ -489,7 +497,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
 
   // S8: the client saves each part's draft every 10 s; auto-submit takes the last one.
   async function saveDraft(id: number, attemptId: number, draft: unknown): Promise<{ savedAt: string }> {
-    const { row } = requireRunning(id);
+    const { row } = requireRunning(id, { draftGrace: true });
     entryOf(row, attemptId);
     const { answer } = draftAnswer(attemptId, draft);
     db.prepare('UPDATE teil_attempts SET answers = ? WHERE id = ? AND finished_at IS NULL').run(JSON.stringify(answer), attemptId);
@@ -591,7 +599,9 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       toSpeaking(row);
       row = requireRow(row.id);
     }
-    if (row.status === 'in_progress' && Date.parse(row.deadline_at!) <= now) {
+    // A written block closes once its draft grace is over; it still finishes at its deadline.
+    const grace = row.block === 'written' ? DRAFT_GRACE_MS : 0;
+    if (row.status === 'in_progress' && Date.parse(row.deadline_at!) + grace <= now) {
       close(row, row.deadline_at!);
       row = requireRow(row.id);
     }

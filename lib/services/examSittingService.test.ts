@@ -167,7 +167,8 @@ describe('written sitting', () => {
     await service.saveDraft(view.id, schreiben.attemptId, letter());
     expect(generate).not.toHaveBeenCalled();
 
-    advance(150 * MIN + 1);
+    // Fix round 1 (I3): the block closes once the 15 s draft grace after the deadline is over.
+    advance(150 * MIN + 15);
     const closed = await service.get(view.id);
     // S7: the read closes it and leaves the AI grading to the background.
     expect(closed.status).toBe('grading');
@@ -234,8 +235,26 @@ describe('written sitting', () => {
     const run = await service.openPart(view.id, 'lesen-1');
     advance(150 * MIN + 1);
     await expect(service.submitPart(view.id, run.attemptId, rightAnswers('lesen-1'))).rejects.toMatchObject({ kind: 'bad_request', code: 'exam_deadline_passed' });
-    await expect(service.saveDraft(view.id, run.attemptId, rightAnswers('lesen-1'))).rejects.toMatchObject({ kind: 'bad_request', code: 'exam_deadline_passed' });
     await expect(service.openPart(view.id, 'lesen-2')).rejects.toMatchObject({ kind: 'bad_request', code: 'exam_deadline_passed' });
+    await expect(service.finish(view.id)).rejects.toMatchObject({ kind: 'bad_request', code: 'exam_deadline_passed' });
+  });
+
+  it('takes a draft save up to 15 s past the deadline (I3), and closes the block only after that grace', async () => {
+    const { service, advance, flush, attempt } = setup();
+    const view = await service.start('telc', 'B1', 'written');
+    const run = await service.openPart(view.id, 'lesen-1');
+    advance(150 * MIN + 10);
+    // Deadline + 10 s: the client's flush at zero is accepted, and the block is still open (not yet graded).
+    await service.saveDraft(view.id, run.attemptId, rightAnswers('lesen-1'));
+    expect((await service.get(view.id)).status).toBe('in_progress');
+    advance(10);
+    // Deadline + 20 s: refused, and the block is handed in at its deadline with the flushed draft.
+    await expect(service.saveDraft(view.id, run.attemptId, rightAnswers('lesen-1'))).rejects.toMatchObject({ kind: 'bad_request', code: 'exam_deadline_passed' });
+    const closed = await service.get(view.id);
+    expect(closed).toMatchObject({ status: 'grading', finishedAt: '2026-09-30T12:30:00.000Z' });
+    expect(attempt(run.attemptId)).toMatchObject({ score: 25 });
+    await flush();
+    expect((await service.get(view.id)).parts[0]).toMatchObject({ score: 25 });
   });
 
   it('refuses a draft that does not fit, a null matching item without "none" (S8), and an attempt of another sitting', async () => {
@@ -405,6 +424,9 @@ describe('grading retries', () => {
     const { service, advance, sitting, tasks } = setup();
     const view = await service.start('telc', 'B1', 'written');
     advance(150 * MIN);
+    // Within the draft grace the worker leaves it open.
+    expect(service.closeDueSittings()).toBe(0);
+    advance(15);
     expect(service.closeDueSittings()).toBe(1);
     expect(sitting(view.id).status).toBe('grading');
     expect(tasks).toHaveLength(1);

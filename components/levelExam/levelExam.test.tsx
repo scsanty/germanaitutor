@@ -51,6 +51,7 @@ describe('wording shared with the tree node', () => {
     for (const m of [en, de]) expect(m.levelExam.preparing).toBe(m.tree.examNode.state.grading);
     expect(en.levelExam.title).toBe(en.tree.examNode.title);
     expect(de.levelExam.title).toBe(de.tree.examNode.title);
+    for (const m of [en, de]) expect(m.levelExam.lockedHint).toBe(m.tree.examNode.lockedHint);
   });
 });
 
@@ -164,18 +165,59 @@ describe('the written sitting', () => {
     const fetchMock = routes({ 'POST /api/level-exam/sittings/11/finish': () => delayedResponse(running({ status: 'grading', finishedAt: at(5) })) });
     page();
     fireEvent.click(await screen.findByRole('radio', { name: 'Köln' }));
-    fireEvent.click(screen.getByRole('button', { name: 'Hand in' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Hand in the written exam' }));
     const dialog = await screen.findByRole('alertdialog');
-    expect(dialog).toHaveTextContent('Hand in this part of the exam?');
+    // I2: it says the whole block ends, and how many parts have no answers (Schreiben was never opened).
+    expect(dialog).toHaveTextContent('Hand in the whole written exam?');
+    expect(dialog).toHaveTextContent('all 2 parts are handed in together');
+    expect(dialog).toHaveTextContent('1 part has no answers yet.');
     fireEvent.click(within(dialog).getByRole('button', { name: 'Keep working' }));
     expect(calls(fetchMock, 'POST /api/level-exam/sittings/11/finish')).toHaveLength(0);
 
-    fireEvent.click(screen.getByRole('button', { name: 'Hand in' }));
-    fireEvent.click(within(await screen.findByRole('alertdialog')).getByRole('button', { name: 'Hand in' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Hand in the written exam' }));
+    fireEvent.click(within(await screen.findByRole('alertdialog')).getByRole('button', { name: 'Hand in the written exam' }));
     expect(await screen.findByText('Your results are being prepared')).toBeInTheDocument();
     expect(calls(fetchMock, 'PUT /api/level-exam/sittings/11/part')).toEqual([{ attemptId: 101, draft: { type: 'passage_questions', selected: [null, 0] } }]);
     expect(calls(fetchMock, 'POST /api/level-exam/sittings/11/finish')).toHaveLength(1);
     expect(screen.queryByText("Time's up — your answers were handed in")).not.toBeInTheDocument();
+  });
+
+  it('does not hand in when the last answers cannot be saved, and offers to try again (I1)', async () => {
+    let saveOk = false;
+    const fetchMock = routes({
+      'PUT /api/level-exam/sittings/11/part': () => (saveOk ? delayedResponse({ savedAt: T0 }) : delayedResponse({ error: 'x' }, { ok: false, status: 500 })),
+      'POST /api/level-exam/sittings/11/finish': () => delayedResponse(running({ status: 'grading', finishedAt: at(5) })),
+    });
+    page();
+    fireEvent.click(await screen.findByRole('radio', { name: 'Köln' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Hand in the written exam' }));
+    fireEvent.click(within(await screen.findByRole('alertdialog')).getByRole('button', { name: 'Hand in the written exam' }));
+    const alert = await screen.findByRole('alert');
+    expect(alert).toHaveTextContent('Your latest answers could not be saved, so the exam was not handed in.');
+    expect(calls(fetchMock, 'POST /api/level-exam/sittings/11/finish')).toHaveLength(0);
+    expect(screen.getByRole('radio', { name: 'Köln' })).toBeChecked();
+
+    saveOk = true;
+    fireEvent.click(within(alert).getByRole('button', { name: 'Try again' }));
+    expect(await screen.findByText('Your results are being prepared')).toBeInTheDocument();
+    expect(calls(fetchMock, 'PUT /api/level-exam/sittings/11/part').at(-1)).toEqual({ attemptId: 101, draft: { type: 'passage_questions', selected: [null, 0] } });
+    expect(calls(fetchMock, 'POST /api/level-exam/sittings/11/finish')).toHaveLength(1);
+  });
+
+  it('flushes the drafts at once when the clock reaches zero (I3)', async () => {
+    // The deadline is 5 s off the 10 s save cadence, so only the flush at zero can save the last answer.
+    const deadlineAt = new Date(Date.parse(at(150)) + 5000).toISOString();
+    const fetchMock = routes({
+      'GET /api/level-exam/sittings/11': () => delayedResponse(running({ deadlineAt, status: 'in_progress' })),
+    });
+    page();
+    await screen.findByRole('radio', { name: 'Anna' });
+    await tick(150 * 60_000 + 1000);
+    expect(calls(fetchMock, 'PUT /api/level-exam/sittings/11/part')).toHaveLength(0);
+    fireEvent.click(screen.getByRole('radio', { name: 'Köln' }));
+    await tick(4500);
+    expect(await screen.findByText("Time's up — your answers were handed in")).toBeInTheDocument();
+    expect(calls(fetchMock, 'PUT /api/level-exam/sittings/11/part')).toEqual([{ attemptId: 101, draft: { type: 'passage_questions', selected: [null, 0] } }]);
   });
 
   it('at zero says the answers were handed in, then polls the sitting until the results are ready', async () => {
