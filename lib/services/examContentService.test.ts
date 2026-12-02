@@ -151,7 +151,8 @@ describe('examContentService.loadBundled', () => {
 
 describe('exam sets never reach practice (B5)', () => {
   it("Reading's pickForPractice never returns reserved or generated exam sets", async () => {
-    const { db, service } = setup();
+    // Scoped to x1 alone, so the count does not depend on how many telc-b1 exams are bundled.
+    const { db, service } = setup({ dir: examsDir(X1) });
     service.loadBundled();
     await service.generateExam('telc-b1');
     expect((db.prepare("SELECT COUNT(DISTINCT exam_id) AS n FROM teil_sets WHERE status = 'reserved' AND exam_id LIKE 'telc-b1__%'").get() as { n: number }).n).toBe(2);
@@ -221,7 +222,7 @@ describe('examContentService.generateExam', () => {
 
 describe('examContentService admin calls', () => {
   it('lists the exams of a format with their sittings', async () => {
-    const { db, service } = setup();
+    const { db, service } = setup({ dir: examsDir(X1) });
     service.loadBundled();
     const gen = await service.generateExam('telc-b1');
     db.prepare(
@@ -278,7 +279,8 @@ describe('examContentService admin calls', () => {
 
   // Task 9: an upload may replace a reserved exam but never add one (2 per format).
   it('refuses a new reserved exam id, and changes nothing', () => {
-    const { db, service } = setup();
+    // Only x1 is bundled here, so x2 counts as a new reserved id.
+    const { db, service } = setup({ dir: examsDir(X1) });
     service.loadBundled();
     for (const examId of ['telc-b1__x2', 'telc-b1__x9', 'telc-b1__mine']) {
       expect(() => service.uploadExam({ ...clone(X1), examId })).toThrow(/replace an existing reserved exam/);

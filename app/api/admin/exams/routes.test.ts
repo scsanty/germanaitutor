@@ -52,7 +52,9 @@ describe('/api/admin/exams', () => {
 
   it('lists the exams of a format, and refuses a missing or unknown format', async () => {
     const listed = await rows();
-    expect(listed).toEqual([expect.objectContaining({ id: X1, kind: 'reserved', reviewStatus: 'approved', sittings: 0 })]);
+    // Every bundled telc-b1 exam is listed, x1 first; the test does not pin how many are bundled.
+    expect(listed[0]).toEqual(expect.objectContaining({ id: X1, kind: 'reserved', reviewStatus: 'approved', sittings: 0 }));
+    expect(listed.every((e) => e.kind === 'reserved' && e.source === 'bundled' && /^telc-b1__x\d+$/.test(e.id))).toBe(true);
     expect((await list(new Request('http://localhost/api/admin/exams'))).status).toBe(400);
     expect((await list(new Request('http://localhost/api/admin/exams?formatId=../../x'))).status).toBe(404);
   });
@@ -107,7 +109,7 @@ describe('/api/admin/exams', () => {
     expect(await res.json()).toEqual({ examId: X1, created: false, sittings: 1 });
     expect((await rows())[0].source).toBe('uploaded');
 
-    const added = await upload(json('PUT', { format: 'json', text: JSON.stringify({ ...file, examId: 'telc-b1__x2' }) }));
+    const added = await upload(json('PUT', { format: 'json', text: JSON.stringify({ ...file, examId: 'telc-b1__x9' }) }));
     expect(added.status).toBe(400);
     expect((await added.json()).error).toMatch(/can only replace an existing reserved exam/);
   });

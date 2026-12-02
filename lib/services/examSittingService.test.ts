@@ -296,7 +296,8 @@ describe('starting a block', () => {
 
   it('generates an exam once when none is left, even for two starts at the same moment', async () => {
     const { db, service, generateExam } = setup();
-    db.prepare("UPDATE exams SET review_status = 'rejected' WHERE id = ?").run(EXAM);
+    // Reject every bundled telc-b1 exam, however many there are, so none is left.
+    db.prepare("UPDATE exams SET review_status = 'rejected' WHERE format_id = 'telc-b1' AND kind = 'reserved'").run();
     const [a, b] = await Promise.all([service.start('telc', 'B1', 'written'), service.start('telc', 'B1', 'written')]);
     expect(generateExam).toHaveBeenCalledTimes(1);
     expect(a.id).toBe(b.id);
@@ -304,8 +305,11 @@ describe('starting a block', () => {
   });
 
   it('picks an exam not yet sat for the block after the cooldown, and refuses a passed block', async () => {
-    const { service, flush, advance, generateExam } = setup();
+    const { db, service, flush, advance, generateExam } = setup();
+    // Scoped to x1: the other bundled telc-b1 exams are rejected, so after x1 only a generated exam is left.
+    db.prepare("UPDATE exams SET review_status = 'rejected' WHERE format_id = 'telc-b1' AND kind = 'reserved' AND id <> ?").run(EXAM);
     const first = await service.start('telc', 'B1', 'written');
+    expect(first.examId).toBe(EXAM);
     await service.finish(first.id);
     await flush();
     advance(24 * 3600 + 1);
