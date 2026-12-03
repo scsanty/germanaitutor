@@ -1,7 +1,7 @@
 {
   "examId": "telc-c1__x2",
   "formatId": "telc-c1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "cloze",
@@ -301,41 +301,41 @@
             "mode": "select",
             "options": [
               "ab",
-              "an",
               "auf",
+              "an",
               "bei"
             ],
-            "correctIndex": 1
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "denen",
+              "die",
               "deren",
               "welcher",
-              "die"
-            ],
-            "correctIndex": 3
-          },
-          {
-            "mode": "select",
-            "options": [
-              "ist",
-              "hat",
-              "wird",
-              "wurde"
+              "denen"
             ],
             "correctIndex": 0
           },
           {
             "mode": "select",
             "options": [
+              "wurde",
+              "hat",
+              "wird",
+              "ist"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
               "Mit",
               "Gegen",
-              "Für",
-              "Um"
+              "Um",
+              "Für"
             ],
-            "correctIndex": 2
+            "correctIndex": 3
           },
           {
             "mode": "select",
@@ -350,12 +350,12 @@
           {
             "mode": "select",
             "options": [
-              "entweder",
+              "weder",
               "sowohl",
               "nicht",
-              "weder"
+              "entweder"
             ],
-            "correctIndex": 3
+            "correctIndex": 0
           },
           {
             "mode": "select",
@@ -370,132 +370,132 @@
           {
             "mode": "select",
             "options": [
-              "dazu",
               "dafür",
+              "dazu",
               "davon",
               "daran"
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
               "um",
-              "zu",
+              "zum",
               "für",
-              "zum"
-            ],
-            "correctIndex": 1
-          },
-          {
-            "mode": "select",
-            "options": [
-              "als",
-              "wie",
-              "dass",
-              "ob"
-            ],
-            "correctIndex": 2
-          },
-          {
-            "mode": "select",
-            "options": [
-              "sieht",
-              "seht",
-              "sehe",
-              "sehen"
+              "zu"
             ],
             "correctIndex": 3
           },
           {
             "mode": "select",
             "options": [
-              "verlassen",
-              "entlassen",
-              "überlassen",
-              "hinterlassen"
+              "dass",
+              "wie",
+              "als",
+              "ob"
             ],
             "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "sehen",
+              "seht",
+              "sehe",
+              "sieht"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "überlassen",
+              "entlassen",
+              "verlassen",
+              "hinterlassen"
+            ],
+            "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
               "dessen",
-              "denen",
               "deren",
+              "denen",
               "die"
             ],
-            "correctIndex": 2
+            "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
               "lenkt",
-              "lenken",
+              "lenkend",
               "gelenkt",
-              "lenkend"
+              "lenken"
             ],
-            "correctIndex": 1
+            "correctIndex": 3
           },
           {
             "mode": "select",
             "options": [
               "denen",
               "deren",
-              "das",
-              "die"
-            ],
-            "correctIndex": 3
-          },
-          {
-            "mode": "select",
-            "options": [
-              "zum",
-              "zur",
-              "nach",
-              "bis"
-            ],
-            "correctIndex": 0
-          },
-          {
-            "mode": "select",
-            "options": [
-              "sollten",
-              "gesollt",
-              "sollte",
-              "sollst"
+              "die",
+              "das"
             ],
             "correctIndex": 2
           },
           {
             "mode": "select",
             "options": [
-              "erhalten",
-              "behalten",
-              "enthalten",
-              "verhalten"
+              "zur",
+              "zum",
+              "nach",
+              "bis"
             ],
             "correctIndex": 1
           },
           {
             "mode": "select",
             "options": [
-              "wenigen",
-              "wenig",
-              "wenige",
-              "weniger"
+              "sollte",
+              "gesollt",
+              "sollten",
+              "sollst"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "erhalten",
+              "verhalten",
+              "enthalten",
+              "behalten"
             ],
             "correctIndex": 3
           },
           {
             "mode": "select",
             "options": [
-              "falls",
-              "obwohl",
+              "wenigen",
+              "weniger",
+              "wenige",
+              "wenig"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
               "damit",
+              "obwohl",
+              "falls",
               "ob"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
@@ -510,12 +510,12 @@
           {
             "mode": "select",
             "options": [
-              "worauf",
               "warum",
+              "worauf",
               "wobei",
               "wonach"
             ],
-            "correctIndex": 1
+            "correctIndex": 0
           }
         ]
       },
