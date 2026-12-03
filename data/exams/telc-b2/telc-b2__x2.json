@@ -1,7 +1,7 @@
 {
   "examId": "telc-b2__x2",
   "formatId": "telc-b2",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "matching",
@@ -468,7 +468,7 @@
     "hoeren-1": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Sprecher m] In Neustadt am Kamp gilt ab Januar eine neue Regel für Kaffee zum Mitnehmen.\n[Sprecher m] Alle Cafés und Bäckereien müssen dann wiederverwendbare Becher anbieten, für die die Kunden einen Euro Pfand bezahlen.\n[Sprecher m] Zurückgeben kann man die Becher in jedem Geschäft, das an dem System teilnimmt.\n[Sprecher m] Wer trotzdem lieber einen Einwegbecher nimmt, darf das weiterhin tun, muss dafür aber zwanzig Cent mehr bezahlen.\n[Ansage f] Text 2.\n[Sprecherin f] Nach fast dreißig Jahren fahren auf der Strecke zwischen Birkenau und Talheim wieder Personenzüge.\n[Sprecherin f] Ab Sonntag verkehren die Züge montags bis freitags stündlich, am Wochenende alle zwei Stunden.\n[Sprecherin f] Für die neue Verbindung wurden vier Bahnhöfe modernisiert und zwei neue Haltepunkte gebaut.\n[Sprecherin f] In der ersten Woche ist die Fahrt für alle Fahrgäste kostenlos.\n[Ansage f] Text 3.\n[Sprecher m] Der Wetterdienst warnt für die kommende Nacht vor schweren Sturmböen im Norden des Landes.\n[Sprecher m] Im Kreis Nordheide bleiben die Schulen deshalb morgen geschlossen.\n[Sprecher m] Für Kinder bis zur vierten Klasse, deren Eltern arbeiten müssen, bieten die Grundschulen allerdings eine Notbetreuung an.\n[Sprecher m] Autofahrer werden gebeten, Waldstrecken möglichst zu meiden.\n[Ansage f] Text 4.\n[Sprecherin f] In der Innenstadt von Waldkirchen dürfen Elektroroller ab sofort nur noch auf markierten Flächen abgestellt werden.\n[Sprecherin f] Davon gibt es inzwischen rund sechzig, die meisten in der Nähe von Haltestellen.\n[Sprecherin f] Wer seinen Roller woanders parkt, kann die Fahrt in der App nicht beenden, und die Miete läuft weiter.\n[Sprecherin f] Die Stadt reagiert damit auf zahlreiche Beschwerden über Roller, die auf Gehwegen herumlagen.\n[Ansage f] Text 5.\n[Sprecher m] Und zum Sport: Die Basketballer aus Lindenberg haben sich nach sechs Niederlagen in Folge von ihrem Trainer getrennt.\n[Sprecher m] Der Verein bedankte sich für die dreijährige Zusammenarbeit.\n[Sprecher m] Bis ein Nachfolger gefunden ist, übernimmt Co-Trainer Felix Brandl die Mannschaft.\n[Sprecher m] Das nächste Heimspiel findet am Samstagabend statt.",
+        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Sprecher m] In Neustadt am Kamp gilt ab Januar eine neue Regel für Kaffee zum Mitnehmen.\n[Sprecher m] Alle Cafés und Bäckereien müssen dann wiederverwendbare Becher anbieten, für die die Kunden einen Euro Pfand bezahlen.\n[Sprecher m] Zurückgeben kann man die Becher in jedem Geschäft, das an dem System teilnimmt.\n[Sprecher m] Wer trotzdem lieber einen Einwegbecher nimmt, darf das weiterhin tun, muss dafür aber zwanzig Cent mehr bezahlen.\n[Ansage f] Text 2.\n[Sprecherin f] Nach fast dreißig Jahren fahren auf der Strecke zwischen Birkenau und Talheim wieder Personenzüge.\n[Sprecherin f] Ab Sonntag verkehren die Züge montags bis freitags stündlich, am Wochenende alle zwei Stunden.\n[Sprecherin f] Für die neue Verbindung wurden vier Bahnhöfe modernisiert und zwei neue Haltepunkte gebaut.\n[Sprecherin f] In der ersten Woche ist die Fahrt für alle Fahrgäste kostenlos.\n[Ansage f] Text 3.\n[Sprecher m] Die Stadtbibliothek Rosenau öffnet ab dem ersten März auch sonntags.\n[Sprecher m] Zwischen elf und siebzehn Uhr können Besucherinnen und Besucher dann lesen, lernen, Medien ausleihen und zurückgeben.\n[Sprecher m] Das Lesecafé im Erdgeschoss bleibt sonntags allerdings geschlossen, weil sich dafür kein Pächter gefunden hat.\n[Sprecher m] Möglich wird die Sonntagsöffnung durch zwei zusätzliche Stellen, die der Stadtrat im Herbst bewilligt hat.\n[Ansage f] Text 4.\n[Sprecherin f] In der Innenstadt von Waldkirchen dürfen Elektroroller ab sofort nur noch auf markierten Flächen abgestellt werden.\n[Sprecherin f] Davon gibt es inzwischen rund sechzig, die meisten in der Nähe von Haltestellen.\n[Sprecherin f] Wer seinen Roller woanders parkt, kann die Fahrt in der App nicht beenden, und die Miete läuft weiter.\n[Sprecherin f] Die Stadt reagiert damit auf zahlreiche Beschwerden über Roller, die auf Gehwegen herumlagen.\n[Ansage f] Text 5.\n[Sprecher m] Und zum Sport: Die Basketballer aus Lindenberg haben sich nach sechs Niederlagen in Folge von ihrem Trainer getrennt.\n[Sprecher m] Der Verein bedankte sich für die dreijährige Zusammenarbeit.\n[Sprecher m] Bis ein Nachfolger gefunden ist, übernimmt Co-Trainer Felix Brandl die Mannschaft.\n[Sprecher m] Das nächste Heimspiel findet am Samstagabend statt.",
         "questions": [
           {
             "question": "In Neustadt am Kamp darf man ab Januar keinen Kaffee mehr in Einwegbechern verkaufen.",
@@ -489,13 +489,13 @@
             "evidence": "In der ersten Woche ist die Fahrt für alle Fahrgäste kostenlos."
           },
           {
-            "question": "Morgen werden an den Schulen im Kreis Nordheide überhaupt keine Kinder betreut.",
+            "question": "Auch das Lesecafé der Bibliothek ist künftig am Sonntag geöffnet.",
             "options": [
               "Richtig",
               "Falsch"
             ],
             "correctIndex": 1,
-            "evidence": "bieten die Grundschulen allerdings eine Notbetreuung an"
+            "evidence": "Das Lesecafé im Erdgeschoss bleibt sonntags allerdings geschlossen"
           },
           {
             "question": "Wer einen Roller außerhalb der markierten Flächen abstellt, muss weiter bezahlen.",
@@ -527,8 +527,8 @@
           "de": "Richtig: „In der ersten Woche ist die Fahrt für alle Fahrgäste kostenlos.“"
         },
         {
-          "en": "False: the schools are closed, but primary schools offer emergency care for children up to year four whose parents have to work.",
-          "de": "Falsch: Die Schulen sind geschlossen, aber die Grundschulen bieten für Kinder bis zur vierten Klasse eine Notbetreuung an."
+          "en": "False: the library opens on Sundays, but \"Das Lesecafé im Erdgeschoss bleibt sonntags allerdings geschlossen\".",
+          "de": "Falsch: Die Bibliothek öffnet sonntags, aber „Das Lesecafé im Erdgeschoss bleibt sonntags allerdings geschlossen“."
         },
         {
           "en": "True: if you park elsewhere you cannot end the ride in the app, \"und die Miete läuft weiter\".",
