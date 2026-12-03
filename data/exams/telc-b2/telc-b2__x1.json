@@ -1,0 +1,938 @@
+{
+  "examId": "telc-b2__x1",
+  "formatId": "telc-b2",
+  "version": "1",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Wer nur zweimal im Jahr ein Loch in die Wand bohrt, braucht keine eigene Bohrmaschine – davon ist man in der Stadtbibliothek Rheinfelden überzeugt. Seit dem Sommer können Leserinnen und Leser dort nicht nur Bücher und Filme, sondern auch rund 150 Alltagsgegenstände ausleihen: Werkzeug, Nähmaschinen, Zelte, ein Raclette-Gerät und sogar einen Beamer. Die Ausleihe ist mit dem normalen Bibliotheksausweis kostenlos und dauert jeweils zwei Wochen. Die Idee stammt aus einer Umfrage, in der viele Bürgerinnen und Bürger angaben, zu Hause Geräte zu besitzen, die sie kaum benutzen. Die Bilanz nach drei Monaten fällt positiv aus: Fast alle Gegenstände waren mindestens einmal unterwegs, die Bohrmaschine stand praktisch nie im Regal.",
+          "In vielen Dörfern des Landkreises Oberwald finden Hausärzte, die in den Ruhestand gehen, keine Nachfolger mehr. Der Kreis will nun gegensteuern und unterstützt Medizinstudierende mit monatlich 600 Euro. Im Gegenzug verpflichten sich die jungen Leute, nach ihrer Facharztausbildung mindestens fünf Jahre lang als Hausärztin oder Hausarzt auf dem Land zu arbeiten. Wer sich später anders entscheidet, muss das Geld zurückzahlen. Für das erste Jahr haben sich bereits 23 Studierende beworben – deutlich mehr als erwartet. Kritiker halten das Programm dennoch nicht für eine Dauerlösung: Viele Ärztinnen und Ärzte scheuten nicht das Landleben, sondern die langen Arbeitszeiten in einer Einzelpraxis.",
+          "Jeden Tag fallen in den Cafés und Kantinen einer Großstadt mehrere Tonnen Kaffeesatz an, der normalerweise im Müll landet. Zwei Biologinnen aus Leipzig haben dafür eine bessere Verwendung gefunden: In einem ehemaligen Brauereikeller züchten sie auf dem Kaffeesatz Austernpilze. Die Reste holen sie mit einem Elektrotransporter bei rund 40 Betrieben ab. Nach etwa sechs Wochen können die Pilze geerntet werden; sie werden an Restaurants und auf dem Wochenmarkt verkauft. Was danach übrig bleibt, ist ein wertvoller Dünger, den Gärtnereien gern abnehmen. Inzwischen erhalten die Gründerinnen Anfragen aus ganz Deutschland von Menschen, die das Konzept übernehmen möchten.",
+          "Immer mehr Kinder brauchen schon im Grundschulalter eine Brille, weil sie in der Ferne nicht mehr scharf sehen. Augenärzte machen dafür vor allem einen Grund verantwortlich: Kinder verbringen zu wenig Zeit im Freien. Entscheidend ist offenbar das helle Tageslicht, das selbst an bewölkten Tagen viel stärker ist als jede Zimmerbeleuchtung. Eine Langzeitstudie aus Taiwan stützt diese Annahme: Dort haben Schulen eine zusätzliche Pause im Freien eingeführt, und die Zahl der kurzsichtigen Kinder ist seitdem deutlich gesunken. Die Ärzte empfehlen Eltern deshalb, ihre Kinder täglich mindestens zwei Stunden nach draußen zu schicken – egal ob zum Sport, zum Spielen oder auf dem Schulweg.",
+          "Nach 18 Uhr und am Wochenende werden bei einem Energieversorger in Köln keine dienstlichen E-Mails mehr zugestellt. Wer einer Kollegin am Abend schreibt, erhält eine automatische Nachricht, dass die Mail erst am nächsten Morgen ankommt. Ausgenommen sind nur echte Notfälle. Die Unternehmensleitung reagiert damit auf eine Befragung, nach der sich fast die Hälfte der Beschäftigten verpflichtet fühlte, auch in der Freizeit ständig erreichbar zu sein. Nach einem Jahr zieht der Betriebsrat eine positive Bilanz: Die Zahl der Krankmeldungen wegen Erschöpfung ist zurückgegangen, und die Arbeit wird trotzdem pünktlich erledigt."
+        ],
+        "targets": [
+          "Krankenkassen zahlen keine Kinderbrillen mehr",
+          "Geld fürs Studium gegen Arbeit auf dem Land",
+          "Feierabend auch für das Postfach",
+          "Bibliothek verlängert ihre Öffnungszeiten",
+          "Aus Abfall wird ein Lebensmittel",
+          "Immer weniger junge Menschen wollen Medizin studieren",
+          "Ausleihen, was man nur selten braucht",
+          "Kaffee wird immer teurer",
+          "Tageslicht schützt die Augen",
+          "Firmen verbieten private Handys im Büro"
+        ],
+        "answers": [
+          6,
+          1,
+          4,
+          8,
+          2
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1: the library now lends out about 150 everyday objects such as tools and tents, for people who own devices they \"kaum benutzen\": headline g. Headline d is wrong: the text says nothing about opening hours.",
+          "de": "Text 1: Die Bibliothek verleiht jetzt rund 150 Alltagsgegenstände wie Werkzeug und Zelte, weil viele Menschen Geräte besitzen, „die sie kaum benutzen“: Überschrift g. Überschrift d ist falsch: Von Öffnungszeiten ist keine Rede."
+        },
+        {
+          "en": "Text 2: students get 600 euros a month and in return work \"mindestens fünf Jahre lang … auf dem Land\": headline b. Headline f is wrong: more students applied \"als erwartet\".",
+          "de": "Text 2: Studierende bekommen 600 Euro im Monat und arbeiten dafür „mindestens fünf Jahre lang … auf dem Land“: Überschrift b. Überschrift f ist falsch: Es haben sich mehr Studierende beworben „als erwartet“."
+        },
+        {
+          "en": "Text 3: coffee grounds that normally end up \"im Müll\" are used to grow oyster mushrooms, which are sold to restaurants: headline e. Headline h is wrong: the price of coffee is not mentioned.",
+          "de": "Text 3: Aus Kaffeesatz, der sonst „im Müll landet“, werden Austernpilze gezüchtet und an Restaurants verkauft: Überschrift e. Überschrift h ist falsch: Vom Kaffeepreis ist nicht die Rede."
+        },
+        {
+          "en": "Text 4: bright daylight outdoors protects children from short-sightedness (\"Entscheidend ist offenbar das helle Tageslicht\"): headline i. Headline a is wrong: health insurers are not mentioned.",
+          "de": "Text 4: Helles Tageslicht im Freien schützt Kinder vor Kurzsichtigkeit („Entscheidend ist offenbar das helle Tageslicht“): Überschrift i. Überschrift a ist falsch: Krankenkassen kommen im Text nicht vor."
+        },
+        {
+          "en": "Text 5: after 6 pm and at weekends no work e-mails are delivered, so the inbox also has time off: headline c. Headline j is wrong: the company does not ban phones.",
+          "de": "Text 5: Nach 18 Uhr und am Wochenende werden „keine dienstlichen E-Mails mehr zugestellt“, das Postfach hat also auch Feierabend: Überschrift c. Überschrift j ist falsch: Handys werden nicht verboten."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Zwei Köpfe, ein Chefsessel\n\nWer bei den Stadtwerken Bergheim die Leiterin der Kundenabteilung sprechen möchte, muss zuerst klären, welche er meint. Denn seit zwei Jahren teilen sich Anna Lorenz und Stefanie Kühn eine Führungsposition: Lorenz arbeitet von Montag bis Mittwoch, Kühn von Mittwoch bis Freitag. Am Mittwoch sind beide im Büro und besprechen, was in der Woche passiert ist. Für die 32 Mitarbeiterinnen und Mitarbeiter der Abteilung sind sie gemeinsam zuständig, wichtige Entscheidungen treffen sie zusammen.\n\nAuf die Idee kamen die beiden, als sie nach der Elternzeit in den Beruf zurückkehren wollten. „Wir wollten beide nicht Vollzeit arbeiten, aber auch nicht auf eine Führungsaufgabe verzichten“, erzählt Lorenz. „Teilzeit und Chefin – das galt bei uns bis dahin als unvereinbar.“ Die Geschäftsführung war zunächst skeptisch. Sie befürchtete vor allem, dass Informationen zwischen den beiden verloren gehen und Mitarbeiter die eine Chefin gegen die andere ausspielen könnten. Erst nach einer Probezeit von sechs Monaten wurde das Modell fest eingeführt.\n\nHeute sieht man die Sache im Unternehmen anders. Die Abteilung sei sogar besser erreichbar als früher, heißt es, weil bei Urlaub oder Krankheit immer eine der beiden Leiterinnen da ist. Außerdem profitiere man davon, dass zwei Menschen mit unterschiedlichen Stärken die Abteilung führen: Lorenz ist Juristin, Kühn hat lange im Vertrieb gearbeitet.\n\nDer Arbeitsforscher Michael Brandt beobachtet, dass immer mehr Unternehmen solche Modelle anbieten, vor allem, weil sie erfahrene Fachkräfte halten wollen. Er warnt allerdings davor, das sogenannte Jobsharing für eine einfache Lösung zu halten. „Das funktioniert nur, wenn sich die beiden Partner wirklich vertrauen und ähnliche Vorstellungen davon haben, wie man ein Team führt“, sagt er. Wer nur zusammenarbeite, weil die Personalabteilung zwei Teilzeitkräfte zusammengebracht habe, scheitere oft schon nach kurzer Zeit.\n\nAuch Lorenz und Kühn verschweigen die Nachteile nicht. Die Abstimmung kostet Zeit, und zusammen verdienen sie nicht mehr, als eine einzelne Chefin verdienen würde. Und manchmal, gibt Kühn zu, falle es ihr schwer, eine Entscheidung mitzutragen, die die Kollegin am Montag allein getroffen hat. „Dann rufe ich nicht an und mache alles rückgängig, sondern wir sprechen am Mittwoch in Ruhe darüber. Das ist unsere wichtigste Regel.“ Ob sie das Modell anderen empfehlen würden? „Unbedingt“, sagen beide – „aber nur mit der richtigen Partnerin.“",
+        "questions": [
+          {
+            "question": "Wie organisieren Anna Lorenz und Stefanie Kühn ihre Arbeit?",
+            "options": [
+              "Jede leitet an ihren Arbeitstagen ein eigenes Team.",
+              "An einem Tag pro Woche arbeiten beide gleichzeitig.",
+              "Sie wechseln sich jede Woche ab."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was befürchtete die Geschäftsführung am Anfang?",
+            "options": [
+              "Dass die Kosten für die Abteilung steigen.",
+              "Dass die beiden Frauen bald wieder kündigen.",
+              "Dass wichtige Informationen nicht weitergegeben werden."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Welchen Vorteil sieht man heute im Unternehmen?",
+            "options": [
+              "Auch wenn eine Leiterin fehlt, ist jemand für die Abteilung da.",
+              "Die Abteilung kommt mit weniger Mitarbeitern aus.",
+              "Die beiden Leiterinnen haben die gleiche Ausbildung."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was sagt Michael Brandt über Jobsharing?",
+            "options": [
+              "Es eignet sich vor allem für große Unternehmen.",
+              "Es gelingt nur, wenn die Partner gut zueinander passen.",
+              "Die Partner sollten von der Personalabteilung ausgewählt werden."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wie gehen Lorenz und Kühn damit um, wenn eine von ihnen eine Entscheidung der anderen nicht gut findet?",
+            "options": [
+              "Jede darf die Entscheidungen der anderen sofort ändern.",
+              "Sie lassen die Geschäftsführung entscheiden.",
+              "Sie sprechen erst an ihrem gemeinsamen Tag darüber."
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Lorenz works Monday to Wednesday and Kühn Wednesday to Friday: \"Am Mittwoch sind beide im Büro\". They are jointly responsible for all 32 staff, so they do not lead separate teams.",
+          "de": "Lorenz arbeitet von Montag bis Mittwoch, Kühn von Mittwoch bis Freitag: „Am Mittwoch sind beide im Büro“. Für alle 32 Beschäftigten sind sie „gemeinsam zuständig“, es gibt also keine getrennten Teams."
+        },
+        {
+          "en": "The management feared \"dass Informationen zwischen den beiden verloren gehen\" – that information would not be passed on.",
+          "de": "Die Geschäftsführung befürchtete, „dass Informationen zwischen den beiden verloren gehen“, also nicht weitergegeben werden."
+        },
+        {
+          "en": "The department is easier to reach \"weil bei Urlaub oder Krankheit immer eine der beiden Leiterinnen da ist\". Option c is wrong: one is a lawyer, the other worked in sales.",
+          "de": "Die Abteilung ist besser erreichbar, „weil bei Urlaub oder Krankheit immer eine der beiden Leiterinnen da ist“. Antwort c ist falsch: Lorenz ist Juristin, Kühn kommt aus dem Vertrieb."
+        },
+        {
+          "en": "Brandt: it only works \"wenn sich die beiden Partner wirklich vertrauen und ähnliche Vorstellungen davon haben, wie man ein Team führt\". Pairs put together by HR often fail, so c is wrong.",
+          "de": "Brandt: Es funktioniert nur, „wenn sich die beiden Partner wirklich vertrauen und ähnliche Vorstellungen davon haben, wie man ein Team führt“. Paare, die die Personalabteilung zusammenbringt, scheitern oft, also ist c falsch."
+        },
+        {
+          "en": "Kühn does not call and reverse the decision: \"wir sprechen am Mittwoch in Ruhe darüber\" – on the day they both work.",
+          "de": "Kühn ruft nicht an und macht nichts rückgängig: „wir sprechen am Mittwoch in Ruhe darüber“ – an dem Tag, an dem beide arbeiten."
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Ein Kollege raucht seit zwanzig Jahren und möchte endlich aufhören – am liebsten gemeinsam mit anderen, die das gleiche Ziel haben.",
+          "Sie haben am Sonntagmorgen plötzlich starke Zahnschmerzen, und Ihre eigene Zahnarztpraxis ist geschlossen.",
+          "Ihre Tante versteht in Gesprächen immer häufiger nicht alles und möchte zunächst unverbindlich prüfen lassen, ob sie ein Hörgerät braucht.",
+          "Ihr Vater braucht nach einer Knieoperation Krankengymnastik, kann aber noch nicht selbst in eine Praxis fahren.",
+          "Ihre Schwester bekommt im März Zwillinge. Für die Zeit nach der Geburt sucht sie jemanden, der zu ihr nach Hause kommt und nach Mutter und Kindern sieht.",
+          "Ihr fünfzehnjähriger Sohn hat deutliches Übergewicht und möchte zusammen mit Gleichaltrigen lernen, gesünder zu essen und sich mehr zu bewegen.",
+          "Sie pflegen Ihre an Demenz erkrankte Mutter zu Hause und möchten sich regelmäßig mit Menschen austauschen, die in der gleichen Lage sind.",
+          "Sie möchten Blut spenden, arbeiten aber von Montag bis Freitag jeweils bis 17 Uhr.",
+          "Ihre Freundin ist Erzieherin und möchte sich neben ihrem Beruf in Teilzeit zur Pflegefachkraft ausbilden lassen.",
+          "Sie schlafen seit Monaten schlecht, und Ihr Mann hat bemerkt, dass Sie nachts im Schlaf manchmal kurz aufhören zu atmen."
+        ],
+        "targets": [
+          "Zahnarztpraxis Dr. Wiegand: Wir nehmen neue Patientinnen und Patienten auf! Moderne Behandlung, auch für Angstpatienten. Sprechzeiten Mo–Fr 8–18 Uhr, Termine bequem online buchen.",
+          "Hörakustik Klangwerk: Haben Sie das Gefühl, dass alle zu leise sprechen? Machen Sie bei uns einen kostenlosen Hörtest – ohne Termin und ohne Kaufverpflichtung. Mo–Sa, Lindenplatz 4.",
+          "Gesprächskreis „Nicht allein“: Angehörige, die einen Menschen mit Demenz betreuen, treffen sich jeden zweiten Dienstag im Monat im Seniorenzentrum. Mit Fachberatung, Teilnahme kostenlos.",
+          "Rauchfrei in sechs Wochen: Unser Gruppenkurs begleitet Sie Schritt für Schritt in ein Leben ohne Zigarette. Sechs Abende mit max. 12 Teilnehmenden; die Kosten übernimmt Ihre Krankenkasse zum größten Teil.",
+          "Yoga für Schwangere: Sanfte Übungen und Atemtechniken zur Vorbereitung auf die Geburt. Ab der 12. Schwangerschaftswoche, donnerstags 18 Uhr, Hebammenhaus am Park.",
+          "Schlafmedizinisches Zentrum am St.-Josef-Krankenhaus: Untersuchung bei Ein- und Durchschlafstörungen, Schnarchen und Atemaussetzern im Schlaf. Übernachtung im Schlaflabor nach ärztlicher Überweisung.",
+          "Physiotherapie Bewegt: Krankengymnastik, Massage und Lymphdrainage – auf Verordnung auch als Hausbesuch, wenn Sie nicht mobil sind. Wir kommen im ganzen Stadtgebiet zu Ihnen.",
+          "Pflegeschule am Klinikum Nord: Ausbildung zur Pflegefachfrau / zum Pflegefachmann. Beginn jeweils am 1. Oktober, Dauer drei Jahre in Vollzeit, mit Ausbildungsvergütung. Jetzt bewerben!",
+          "Zahnärztlicher Notdienst: An Wochenenden und Feiertagen ist immer eine Praxis in Ihrer Nähe für Sie da. Welche, erfahren Sie rund um die Uhr unter der Notdienstnummer 0800 1122330.",
+          "Hebammenpraxis Kinderleicht: Wir betreuen Sie im Wochenbett bei Ihnen zu Hause – auch bei Mehrlingsgeburten. Bitte melden Sie sich möglichst früh in der Schwangerschaft an.",
+          "Blutspendezentrum der Uniklinik: Spenden Sie Leben! Geöffnet Mo–Fr von 14 bis 20 Uhr und jeden Samstag von 9 bis 13 Uhr. Bitte Personalausweis mitbringen.",
+          "Fit und Fun für Teens: Unser Programm für 13- bis 17-Jährige mit Übergewicht verbindet Ernährungsberatung, Kochen und Sport in der Gruppe. Ein Jahr lang, einmal pro Woche."
+        ],
+        "answers": [
+          3,
+          8,
+          1,
+          6,
+          9,
+          11,
+          2,
+          10,
+          null,
+          5
+        ],
+        "allowNone": true
+      },
+      "explanations": [
+        {
+          "en": "Ad d: a group course (\"Gruppenkurs\") for giving up smoking – he wants to quit together with others.",
+          "de": "Anzeige d: ein „Gruppenkurs“ für ein Leben ohne Zigarette – der Kollege möchte gemeinsam mit anderen aufhören."
+        },
+        {
+          "en": "Ad i: the dental emergency service is available \"an Wochenenden und Feiertagen\". The practice in ad a is only open Monday to Friday.",
+          "de": "Anzeige i: Der zahnärztliche Notdienst ist „an Wochenenden und Feiertagen“ da. Die Praxis in Anzeige a hat nur Montag bis Freitag geöffnet."
+        },
+        {
+          "en": "Ad b: a free hearing test \"ohne Kaufverpflichtung\" – a way to check without commitment.",
+          "de": "Anzeige b: ein kostenloser Hörtest „ohne Kaufverpflichtung“ – also unverbindlich."
+        },
+        {
+          "en": "Ad g: physiotherapy \"auch als Hausbesuch, wenn Sie nicht mobil sind\".",
+          "de": "Anzeige g: Krankengymnastik „auch als Hausbesuch, wenn Sie nicht mobil sind“."
+        },
+        {
+          "en": "Ad j: midwives who care for mothers after the birth at home, \"auch bei Mehrlingsgeburten\". Ad e is only for preparation before the birth.",
+          "de": "Anzeige j: Die Hebammen betreuen Mütter nach der Geburt zu Hause, „auch bei Mehrlingsgeburten“. Anzeige e dient nur der Vorbereitung vor der Geburt."
+        },
+        {
+          "en": "Ad l: a programme for overweight 13- to 17-year-olds with nutrition advice, cooking and sport \"in der Gruppe\".",
+          "de": "Anzeige l: ein Programm für 13- bis 17-Jährige mit Übergewicht mit Ernährungsberatung, Kochen und Sport „in der Gruppe“."
+        },
+        {
+          "en": "Ad c: a regular discussion group for relatives who care for someone with dementia.",
+          "de": "Anzeige c: Ein Gesprächskreis für Angehörige, „die einen Menschen mit Demenz betreuen“, trifft sich regelmäßig."
+        },
+        {
+          "en": "Ad k: the blood donation centre is open on weekdays until 8 pm and on Saturdays, so it fits after work.",
+          "de": "Anzeige k: Das Blutspendezentrum hat werktags bis 20 Uhr und samstags geöffnet – das passt nach Feierabend."
+        },
+        {
+          "en": "No ad fits (x): the nursing school in h only offers training \"in Vollzeit\", but your friend wants to train part-time alongside her job.",
+          "de": "Keine Anzeige passt (x): Die Pflegeschule in h bietet die Ausbildung nur „in Vollzeit“ an, die Freundin möchte aber neben dem Beruf in Teilzeit lernen."
+        },
+        {
+          "en": "Ad f: the sleep centre examines \"Atemaussetzer im Schlaf\" – pauses in breathing during sleep.",
+          "de": "Anzeige f: Das Schlafzentrum untersucht „Atemaussetzer im Schlaf“."
+        }
+      ]
+    },
+    "sprachbausteine-1": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Sehr geehrte Frau Seidel,\n\nauf der Internetseite Ihres Verlags habe ich gelesen, {{1}} Sie für das kommende Frühjahr Praktikantinnen und Praktikanten für die Redaktion Ihrer Zeitschrift „Grünes Leben“ suchen. Da ich mich schon lange für Umweltthemen interessiere, möchte ich mich hiermit um einen Praktikumsplatz bewerben.\n\nZurzeit studiere ich im fünften Semester Journalistik an der Universität Leipzig. Im Rahmen meines Studiums muss ich ein dreimonatiges Praktikum absolvieren, {{2}} ich gern in einer Fachredaktion machen würde. Erste Erfahrungen im Schreiben habe ich bereits bei unserer Studierendenzeitung gesammelt, für {{3}} ich seit zwei Jahren regelmäßig Artikel verfasse. {{4}} habe ich im letzten Sommer einen Blog über nachhaltigen Tourismus gestartet, der inzwischen über tausend Leserinnen und Leser hat.\n\nAn Ihrer Zeitschrift schätze ich besonders, dass komplizierte Zusammenhänge verständlich erklärt werden, {{5}} dass die Artikel oberflächlich wirken. Ich würde gern lernen, wie eine Ausgabe von der ersten Idee {{6}} zum Druck entsteht.\n\nIch könnte das Praktikum ab dem 1. März beginnen. {{7}} es für Sie möglich ist, würde ich gern auch an Terminen am Wochenende teilnehmen, {{8}} ich Erfahrung mit Reportagen vor Ort sammeln möchte. Meine Arbeitsproben finden Sie im Anhang.\n\nÜber eine Einladung zu einem persönlichen Gespräch {{9}} ich mich sehr freuen. Für Rückfragen bin ich jederzeit telefonisch oder per E-Mail {{10}}.\n\nMit freundlichen Grüßen\nLena Marković",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "ob",
+              "dass",
+              "weil"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "das",
+              "dem",
+              "was"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "der",
+              "deren",
+              "die"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Trotzdem",
+              "Außerdem",
+              "Stattdessen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "damit",
+              "sodass",
+              "ohne"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "bis",
+              "nach",
+              "an"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Ob",
+              "Damit",
+              "Falls"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "denn",
+              "da",
+              "deshalb"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "würde",
+              "hätte",
+              "wäre"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "erreicht",
+              "erreichbar",
+              "erreichend"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "\"gelesen, dass …\" reports a fact she has read (b). \"ob\" would be an open question, and \"weil\" gives no sense after \"gelesen\".",
+          "de": "„gelesen, dass …“ gibt eine Tatsache wieder (b). „ob“ wäre eine offene Frage, „weil“ ergibt nach „gelesen“ keinen Sinn."
+        },
+        {
+          "en": "A relative clause about \"ein Praktikum\" (neuter, accusative object of \"machen\"): \"das\" (a). \"was\" cannot refer to a noun like this.",
+          "de": "Relativsatz zu „ein Praktikum“ (neutral, Akkusativ als Objekt von „machen“): „das“ (a). „was“ kann sich nicht so auf ein Nomen beziehen."
+        },
+        {
+          "en": "\"für\" takes the accusative; \"Studierendenzeitung\" is feminine, so \"für die\" (c).",
+          "de": "„für“ verlangt den Akkusativ; „Studierendenzeitung“ ist feminin, also „für die“ (c)."
+        },
+        {
+          "en": "The blog is a further qualification, so \"Außerdem\" (b). \"Trotzdem\" would need a contrast, \"Stattdessen\" a replacement.",
+          "de": "Der Blog ist eine weitere Erfahrung, also „Außerdem“ (b). „Trotzdem“ bräuchte einen Gegensatz, „Stattdessen“ einen Ersatz."
+        },
+        {
+          "en": "\"ohne dass\" (c): things are explained clearly without the articles seeming superficial. \"damit dass\" and \"sodass dass\" are not German.",
+          "de": "„ohne dass“ (c): Zusammenhänge werden erklärt, ohne dass die Artikel oberflächlich wirken. „damit dass“ und „sodass dass“ gibt es nicht."
+        },
+        {
+          "en": "\"von … bis zu …\" marks the start and end of the process (a).",
+          "de": "„von … bis zu …“ nennt Anfang und Ende des Prozesses (a)."
+        },
+        {
+          "en": "A condition with the verb at the end: \"Falls es … möglich ist\" (c). \"Ob\" and \"Damit\" make no sense here.",
+          "de": "Eine Bedingung mit Verb am Ende: „Falls es … möglich ist“ (c). „Ob“ und „Damit“ ergeben hier keinen Sinn."
+        },
+        {
+          "en": "A reason with the verb at the end (\"sammeln möchte\") needs \"da\" (b). After \"denn\" the verb would come second; \"deshalb\" gives a consequence.",
+          "de": "Ein Grund mit dem Verb am Ende („sammeln möchte“) braucht „da“ (b). Nach „denn“ stünde das Verb an zweiter Stelle; „deshalb“ nennt eine Folge."
+        },
+        {
+          "en": "Polite Konjunktiv II with an infinitive: \"würde ich mich sehr freuen\" (a). \"hätte\" and \"wäre\" would need a participle.",
+          "de": "Höflicher Konjunktiv II mit Infinitiv: „würde ich mich sehr freuen“ (a). „hätte“ und „wäre“ bräuchten ein Partizip."
+        },
+        {
+          "en": "\"erreichbar sein\" means \"can be contacted\" (b).",
+          "de": "„erreichbar sein“ heißt, dass man jemanden kontaktieren kann (b)."
+        }
+      ]
+    },
+    "sprachbausteine-2": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Mit siebzig zurück in den Hörsaal\n\nWenn morgens um zehn die Vorlesung zur Kunstgeschichte beginnt, sitzen in den ersten Reihen nicht nur Zwanzigjährige. Immer mehr Menschen im Ruhestand nutzen die Möglichkeit, als Gasthörer an einer Universität zu studieren. Allein an der Universität Kiel {{1}} in diesem Semester über 1.200 Seniorinnen und Senioren eingeschrieben. Ein Abitur brauchen sie dafür nicht, und auch Prüfungen müssen sie nicht ablegen – es {{2}} denn, sie möchten einen Abschluss machen.\n\nDie Gründe für das späte Studium sind ganz unterschiedlich. Manche holen nach, {{3}} ihnen in jungen Jahren die Zeit oder das Geld fehlte. Andere wollen geistig fit bleiben oder suchen nach dem Berufsleben neue Kontakte. „Ich habe vierzig Jahre in einer Bank gearbeitet“, erzählt der 71-jährige Werner Holt. „Jetzt kann ich mich endlich mit Philosophie beschäftigen. {{4}} habe ich mich schon als Schüler interessiert.“\n\nNicht alle jungen Studierenden sind von den älteren Kommilitonen begeistert. In beliebten Seminaren sind die Plätze knapp, und manche Gasthörer stellen {{5}} viele Fragen, dass für die anderen kaum Zeit bleibt. Viele Universitäten haben deshalb Regeln eingeführt: Bei Platzmangel haben die regulären Studierenden Vorrang, und zu manchen Kursen werden Gasthörer gar nicht {{6}}.\n\n{{7}} überwiegen nach Ansicht der meisten Lehrenden die Vorteile. Die älteren Studierenden bringen Lebenserfahrung mit und sind meist sehr motiviert, {{8}} in gemischten Arbeitsgruppen oft besonders lebhafte Diskussionen entstehen. Werner Holt hat übrigens ein Seminar über Ethik besucht, in {{9}} er neben einer 19-jährigen Studentin saß. Die beiden treffen sich inzwischen regelmäßig zum Kaffee – und streiten sich {{10}} wie vor über Kant.",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 13
+          },
+          {
+            "mode": "bank",
+            "answer": 11
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 7
+          },
+          {
+            "mode": "bank",
+            "answer": 14
+          },
+          {
+            "mode": "bank",
+            "answer": 10
+          },
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 8
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          }
+        ],
+        "bank": [
+          "dafür",
+          "seit",
+          "sind",
+          "deren",
+          "sodass",
+          "nach",
+          "gewesen",
+          "so",
+          "dem",
+          "darauf",
+          "trotzdem",
+          "wofür",
+          "beworben",
+          "sei",
+          "zugelassen"
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The plural subject \"über 1.200 Seniorinnen und Senioren\" needs the plural verb: \"sind … eingeschrieben\" (c). \"sei\" is singular.",
+          "de": "Das Subjekt „über 1.200 Seniorinnen und Senioren“ steht im Plural: „sind … eingeschrieben“ (c). „sei“ ist Singular."
+        },
+        {
+          "en": "\"es sei denn\" (unless) is a fixed expression (n).",
+          "de": "„es sei denn“ ist ein fester Ausdruck (n)."
+        },
+        {
+          "en": "\"nachholen, wofür …\": they make up for what they lacked the time or money for – \"Zeit/Geld für etwas\" (l).",
+          "de": "„nachholen, wofür …“: Sie holen nach, wofür ihnen früher Zeit oder Geld fehlte – „Zeit/Geld für etwas haben“ (l)."
+        },
+        {
+          "en": "\"sich interessieren für\": \"Dafür\" points back to philosophy (a). \"darauf\" does not go with \"interessieren\".",
+          "de": "„sich interessieren für“: „Dafür“ verweist auf die Philosophie (a). „darauf“ passt nicht zu „interessieren“."
+        },
+        {
+          "en": "\"so viele …, dass …\" expresses a consequence (h).",
+          "de": "„so viele …, dass …“ drückt eine Folge aus (h)."
+        },
+        {
+          "en": "\"zu einem Kurs zugelassen werden\" means being admitted to a course (o).",
+          "de": "„zu einem Kurs zugelassen werden“ bedeutet, dass man teilnehmen darf (o)."
+        },
+        {
+          "en": "After the problems comes a contrast: despite them the advantages prevail, \"trotzdem\" (k).",
+          "de": "Nach den Problemen folgt ein Gegensatz: Die Vorteile überwiegen „trotzdem“ (k)."
+        },
+        {
+          "en": "\"sodass\" introduces the result of their experience and motivation: lively discussions (e).",
+          "de": "„sodass“ nennt die Folge von Erfahrung und Motivation: lebhafte Diskussionen (e)."
+        },
+        {
+          "en": "\"in + dative\" for a place; \"Seminar\" is neuter, so \"in dem\" (i).",
+          "de": "„in“ mit Dativ für den Ort; „Seminar“ ist neutral, also „in dem“ (i)."
+        },
+        {
+          "en": "\"nach wie vor\" (still) is a fixed expression (f).",
+          "de": "„nach wie vor“ (immer noch) ist ein fester Ausdruck (f)."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Sprecher m] In Lindenfeld wird es ab dem ersten November nachts auf vielen Straßen deutlich dunkler.\n[Sprecher m] Um Strom zu sparen, schalten die Stadtwerke in den Wohngebieten zwischen ein Uhr und fünf Uhr morgens jede zweite Laterne aus.\n[Sprecher m] An Hauptstraßen, Kreuzungen und Bushaltestellen bleibt die Beleuchtung dagegen wie bisher die ganze Nacht an.\n[Sprecher m] Die Stadt rechnet mit Einsparungen von rund achtzigtausend Euro im Jahr.\n[Ansage f] Text 2.\n[Sprecherin f] Bei den Bauarbeiten für die neue Tiefgarage am Domplatz in Rheinau sind Archäologen auf die Reste einer römischen Siedlung gestoßen.\n[Sprecherin f] Gefunden wurden unter anderem die Mauern eines Wohnhauses, Münzen und gut erhaltene Tongefäße.\n[Sprecherin f] Bevor weitergebaut werden kann, wird das Gelände nun gründlich untersucht.\n[Sprecherin f] Die Eröffnung der Tiefgarage verschiebt sich dadurch um mindestens ein halbes Jahr.\n[Ansage f] Text 3.\n[Sprecher m] Gute Nachricht für Familien: Ab dem nächsten Schuljahr bekommen alle Grundschulkinder im Land ein kostenloses Mittagessen.\n[Sprecher m] Bisher mussten die Eltern dafür bis zu fünfundsechzig Euro im Monat bezahlen.\n[Sprecher m] Die Kosten übernimmt künftig vollständig das Land.\n[Sprecher m] Die Schulküchen sollen außerdem mehr frische Zutaten aus der Region verwenden.\n[Ansage f] Text 4.\n[Sprecherin f] Im Tierpark Grünau gibt es Nachwuchs bei den Schneeleoparden: Zwei Jungtiere sind vor drei Wochen zur Welt gekommen.\n[Sprecherin f] Mutter und Junge sind wohlauf, wie der Tierpark mitteilt.\n[Sprecherin f] Die Besucher müssen sich allerdings gedulden: Die Kleinen bleiben vorerst mit ihrer Mutter in einem geschützten Bereich hinter den Kulissen.\n[Sprecherin f] Frühestens im Mai sollen sie zum ersten Mal ins Außengehege dürfen.\n[Ansage f] Text 5.\n[Sprecher m] Und zum Sport: Der Stadtmarathon am Sonntag nimmt in diesem Jahr einen anderen Weg.\n[Sprecher m] Weil die Brücke am Hafen saniert wird, führt die Strecke durch die Nordstadt.\n[Sprecher m] Auch das Ziel ist neu: Die Läuferinnen und Läufer kommen nicht auf dem Marktplatz an, sondern im Stadion am Wall.\n[Sprecher m] Anmeldungen sind noch bis Freitag möglich.",
+        "questions": [
+          {
+            "question": "In Lindenfeld bleiben nachts sämtliche Straßen ohne Licht.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "bleibt die Beleuchtung dagegen wie bisher die ganze Nacht an"
+          },
+          {
+            "question": "Die Tiefgarage am Domplatz wird zum geplanten Termin fertig.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Eröffnung der Tiefgarage verschiebt sich dadurch um mindestens ein halbes Jahr."
+          },
+          {
+            "question": "Eltern von Grundschulkindern müssen für das Mittagessen künftig nichts mehr zahlen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Kosten übernimmt künftig vollständig das Land."
+          },
+          {
+            "question": "Die jungen Schneeleoparden können von den Besuchern schon jetzt beobachtet werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Kleinen bleiben vorerst mit ihrer Mutter in einem geschützten Bereich hinter den Kulissen."
+          },
+          {
+            "question": "Der Lauf endet in diesem Jahr an einem anderen Ort als bisher.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Läuferinnen und Läufer kommen nicht auf dem Marktplatz an, sondern im Stadion am Wall."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "False: only every second lamp in residential areas is switched off; on main roads, at crossings and bus stops the lights stay on all night.",
+          "de": "Falsch: Nur in den Wohngebieten wird jede zweite Laterne ausgeschaltet; an Hauptstraßen, Kreuzungen und Bushaltestellen bleibt das Licht die ganze Nacht an."
+        },
+        {
+          "en": "False: because of the Roman finds the opening is delayed \"um mindestens ein halbes Jahr\".",
+          "de": "Falsch: Wegen der römischen Funde verschiebt sich die Eröffnung „um mindestens ein halbes Jahr“."
+        },
+        {
+          "en": "True: lunch becomes free; \"Die Kosten übernimmt künftig vollständig das Land\".",
+          "de": "Richtig: Das Mittagessen wird kostenlos; „Die Kosten übernimmt künftig vollständig das Land“."
+        },
+        {
+          "en": "False: the cubs stay with their mother behind the scenes and go into the outdoor enclosure in May at the earliest.",
+          "de": "Falsch: Die Jungtiere bleiben vorerst hinter den Kulissen und dürfen frühestens im Mai ins Außengehege."
+        },
+        {
+          "en": "True: the finish is no longer on the market square but in the stadium.",
+          "de": "Richtig: Das Ziel ist nicht mehr auf dem Marktplatz, sondern im Stadion am Wall."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderator m] Willkommen zu unserer Sendung Arbeitswelten. Mein Gast ist heute Miriam Albrecht. Sie arbeitet als Gebärdensprachdolmetscherin. Frau Albrecht, wie sind Sie zu diesem Beruf gekommen?\n[Frau Albrecht f] Über meine Familie. Meine Großeltern waren beide gehörlos, und als Kind habe ich sehr viel Zeit bei ihnen verbracht. Die Gebärdensprache habe ich also ganz nebenbei gelernt, so wie andere Kinder eine zweite Sprache in der Familie lernen.\n[Moderator m] Und dann war Ihnen der Beruf sofort klar?\n[Frau Albrecht f] Nein, überhaupt nicht. Ich habe zuerst Grafikdesign studiert und ein paar Jahre in einer Werbeagentur gearbeitet. Erst als meine Großmutter krank wurde und ich sie oft zum Arzt begleitet habe, habe ich gemerkt, wie selten professionelle Dolmetscher zur Verfügung stehen.\n[Moderator m] Ist die Gebärdensprache eigentlich überall gleich?\n[Frau Albrecht f] Das glauben viele, aber es stimmt nicht. Jedes Land hat seine eigene Gebärdensprache, und selbst innerhalb Deutschlands gibt es regionale Unterschiede, ähnlich wie bei Dialekten. Eine Gehörlose aus Bayern gebärdet manche Wörter anders als ein Gehörloser aus Hamburg.\n[Moderator m] Wo arbeiten Sie denn hauptsächlich?\n[Frau Albrecht f] Das ist sehr unterschiedlich. Am häufigsten bin ich bei Arztterminen und bei Behörden. Dazu kommen Elternabende, Hochzeiten und manchmal Gerichtsverhandlungen. Fernsehen mache ich dagegen kaum, das ist eher die Ausnahme.\n[Moderator m] Wie bereiten Sie sich auf einen Einsatz vor?\n[Frau Albrecht f] Wenn ich zum Beispiel einen Fachvortrag dolmetsche, bitte ich vorher um die Unterlagen und lerne die Fachbegriffe. Für manche Wörter gibt es keine feste Gebärde. Dann spreche ich vorher mit den gehörlosen Zuhörern ab, wie wir sie darstellen.\n[Moderator m] Gibt es Situationen, die Ihnen besonders nahegehen?\n[Frau Albrecht f] Ja. Manchmal dolmetsche ich Gespräche, in denen jemand eine schlimme Diagnose bekommt. Ich darf dann meine Gefühle nicht zeigen, sondern muss neutral bleiben. Das fällt mir bis heute schwer.\n[Frau Albrecht f] Und natürlich gilt für uns die Schweigepflicht. Was ich bei einem Arzttermin höre, erzähle ich niemandem, auch nicht meinem Mann.\n[Moderator m] Wer bezahlt eigentlich die Dolmetscher?\n[Frau Albrecht f] Das hängt vom Termin ab. Beim Arzt übernimmt das die Krankenkasse, bei Behörden das Amt. Schwierig wird es bei privaten Anlässen, etwa bei einer Hochzeit oder einer Beerdigung. Dann müssen die Gehörlosen die Kosten oft selbst tragen.\n[Moderator m] Gibt es denn genug Dolmetscher?\n[Frau Albrecht f] Leider nein. In manchen Regionen wartet man mehrere Wochen auf einen Termin. Deshalb dolmetschen wir inzwischen auch per Video. Das ersetzt den persönlichen Einsatz nicht immer, aber bei einem kurzen Telefonat mit einer Behörde funktioniert es sehr gut.\n[Moderator m] Was wünschen Sie sich für die Zukunft?\n[Frau Albrecht f] Dass mehr hörende Menschen wenigstens ein paar Gebärden lernen. Ich gebe deshalb einmal im Monat einen kostenlosen Anfängerkurs in der Stadtbibliothek, und der ist jedes Mal ausgebucht.\n[Moderator m] Frau Albrecht, vielen Dank für das Gespräch.",
+        "questions": [
+          {
+            "question": "Frau Albrecht hat die Gebärdensprache erst während ihrer Ausbildung gelernt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Gebärdensprache habe ich also ganz nebenbei gelernt"
+          },
+          {
+            "question": "Bevor sie Dolmetscherin wurde, hatte sie einen ganz anderen Beruf.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ich habe zuerst Grafikdesign studiert und ein paar Jahre in einer Werbeagentur gearbeitet."
+          },
+          {
+            "question": "Gehörlose aus verschiedenen Teilen Deutschlands benutzen für manche Begriffe unterschiedliche Zeichen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Eine Gehörlose aus Bayern gebärdet manche Wörter anders als ein Gehörloser aus Hamburg."
+          },
+          {
+            "question": "Die meisten Aufträge bekommt Frau Albrecht vom Fernsehen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Fernsehen mache ich dagegen kaum, das ist eher die Ausnahme."
+          },
+          {
+            "question": "Für jeden Fachbegriff gibt es in der Gebärdensprache ein festes Zeichen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Für manche Wörter gibt es keine feste Gebärde."
+          },
+          {
+            "question": "Gespräche mit schlechten Nachrichten belasten Frau Albrecht auch nach Jahren noch.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Das fällt mir bis heute schwer."
+          },
+          {
+            "question": "Über den Inhalt von Arztgesprächen darf sie mit niemandem reden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Was ich bei einem Arzttermin höre, erzähle ich niemandem"
+          },
+          {
+            "question": "Bei privaten Feiern bezahlt die Krankenkasse die Dolmetscherin.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Dann müssen die Gehörlosen die Kosten oft selbst tragen."
+          },
+          {
+            "question": "Weil es zu wenige Dolmetscher gibt, wird teilweise über Video gedolmetscht.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Deshalb dolmetschen wir inzwischen auch per Video."
+          },
+          {
+            "question": "Für ihren Anfängerkurs interessieren sich nur wenige Menschen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "und der ist jedes Mal ausgebucht"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "False: she learned sign language as a child with her deaf grandparents, \"ganz nebenbei\".",
+          "de": "Falsch: Sie hat die Gebärdensprache als Kind bei ihren gehörlosen Großeltern „ganz nebenbei gelernt“."
+        },
+        {
+          "en": "True: she first studied graphic design and worked in an advertising agency.",
+          "de": "Richtig: Sie hat zuerst Grafikdesign studiert und in einer Werbeagentur gearbeitet."
+        },
+        {
+          "en": "True: there are regional differences – someone from Bavaria signs some words differently from someone from Hamburg.",
+          "de": "Richtig: Es gibt regionale Unterschiede – eine Gehörlose aus Bayern gebärdet manche Wörter anders als ein Gehörloser aus Hamburg."
+        },
+        {
+          "en": "False: most often she works at doctors' appointments and public offices; television is \"eher die Ausnahme\".",
+          "de": "Falsch: Am häufigsten arbeitet sie bei Ärzten und Behörden; Fernsehen ist „eher die Ausnahme“."
+        },
+        {
+          "en": "False: \"Für manche Wörter gibt es keine feste Gebärde\", so she agrees on signs with the audience beforehand.",
+          "de": "Falsch: „Für manche Wörter gibt es keine feste Gebärde“, deshalb spricht sie die Zeichen vorher ab."
+        },
+        {
+          "en": "True: staying neutral when someone gets a bad diagnosis \"fällt mir bis heute schwer\".",
+          "de": "Richtig: Bei einer schlimmen Diagnose neutral zu bleiben, „fällt mir bis heute schwer“."
+        },
+        {
+          "en": "True: interpreters are bound to confidentiality; she tells nobody, not even her husband.",
+          "de": "Richtig: Es gilt die Schweigepflicht; sie erzählt niemandem davon, auch nicht ihrem Mann."
+        },
+        {
+          "en": "False: for private occasions like a wedding, deaf people often have to pay themselves.",
+          "de": "Falsch: Bei privaten Anlässen wie einer Hochzeit müssen die Gehörlosen die Kosten oft selbst tragen."
+        },
+        {
+          "en": "True: people wait weeks for an interpreter, \"Deshalb dolmetschen wir inzwischen auch per Video\".",
+          "de": "Richtig: Man wartet oft wochenlang, „Deshalb dolmetschen wir inzwischen auch per Video“."
+        },
+        {
+          "en": "False: her free beginners' course is fully booked every time.",
+          "de": "Falsch: Ihr kostenloser Anfängerkurs „ist jedes Mal ausgebucht“."
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Frau Becker f] Guten Tag, Frau Brandt, hier ist Becker von der Volkshochschule Westend. Leider kann der Töpferkurs am Dienstagabend nicht stattfinden, weil sich zu wenige Teilnehmer angemeldet haben.\n[Frau Becker f] Die Kursgebühr überweisen wir Ihnen in den nächsten Tagen automatisch zurück, Sie müssen dafür nichts weiter tun.\n[Frau Becker f] Falls Sie Interesse haben: Im Kurs am Samstagvormittag sind noch zwei Plätze frei. Rufen Sie mich einfach an.\n[Ansage f] Text 2.\n[Emre m] Hallo Sophie, hier ist Emre. Es geht um unsere Weihnachtsfeier im Restaurant Seeblick.\n[Emre m] Das Restaurant möchte bis Montag wissen, wer welches Hauptgericht nimmt: Fisch, Rinderbraten oder das vegetarische Gericht.\n[Emre m] Du bist die Einzige aus dem Team, von der ich noch keine Antwort habe. Schreib mir doch kurz, wofür du dich entscheidest.\n[Ansage f] Text 3.\n[Herr Vogt m] Guten Tag, Frau Brandt, hier ist die Tierarztpraxis Doktor Vogt. Ihr Kater Felix ist im nächsten Monat für die jährliche Impfung dran.\n[Herr Vogt m] Wir haben noch keinen Termin für Sie eingetragen, weil wir nicht wissen, ob Ihnen vormittags oder nachmittags besser passt.\n[Herr Vogt m] Bitte rufen Sie uns zurück, damit wir das zusammen ausmachen können.\n[Ansage f] Text 4.\n[Jule f] Hallo Sophie, Jule hier. Hast du es schon gehört? Das Konzert von Marie Lenz am Freitag fällt aus, weil die Sängerin krank ist.\n[Jule f] Aber keine Sorge: Es gibt einen Ersatztermin am vierzehnten März, und unsere Karten gelten dafür weiter.\n[Jule f] Wer an dem Tag nicht kann, bekommt das Geld an der Vorverkaufsstelle zurück. Ich kann auf jeden Fall, du hoffentlich auch!\n[Ansage f] Text 5.\n[Herr Krüger m] Guten Tag, Frau Brandt, hier spricht Krüger vom Bürgeramt Mitte. Ihr neuer Reisepass ist fertig und liegt zur Abholung bereit.\n[Herr Krüger m] Bitte beachten Sie, dass Sie den Pass persönlich abholen müssen; eine andere Person darf das leider nicht für Sie tun.\n[Herr Krüger m] Bringen Sie bitte Ihren alten Pass mit. Ohne Termin können Sie dienstags und donnerstags vormittags vorbeikommen.",
+        "questions": [
+          {
+            "question": "Frau Brandt bekommt ihr Geld für den Kurs zurück, ohne sich darum kümmern zu müssen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Sie müssen dafür nichts weiter tun"
+          },
+          {
+            "question": "Sophie soll Emre mitteilen, welches Essen sie haben möchte.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Schreib mir doch kurz, wofür du dich entscheidest."
+          },
+          {
+            "question": "Die Praxis hat für die Impfung bereits einen festen Termin vereinbart.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Wir haben noch keinen Termin für Sie eingetragen"
+          },
+          {
+            "question": "Mit den gekauften Karten kann man auch das Konzert im März besuchen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "unsere Karten gelten dafür weiter"
+          },
+          {
+            "question": "Frau Brandt kann ihren Mann schicken, um den Pass abzuholen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "eine andere Person darf das leider nicht für Sie tun"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "True: the fee is transferred back automatically – \"Sie müssen dafür nichts weiter tun\".",
+          "de": "Richtig: Die Kursgebühr wird automatisch zurücküberwiesen – „Sie müssen dafür nichts weiter tun“."
+        },
+        {
+          "en": "True: the restaurant needs everyone's main course by Monday, and Emre asks Sophie to tell him her choice.",
+          "de": "Richtig: Das Restaurant braucht bis Montag die Hauptgerichte, und Emre bittet Sophie, ihm ihre Wahl zu schreiben."
+        },
+        {
+          "en": "False: the practice has not entered an appointment yet because it does not know if mornings or afternoons suit her.",
+          "de": "Falsch: Die Praxis hat noch keinen Termin eingetragen, weil sie nicht weiß, ob vormittags oder nachmittags besser passt."
+        },
+        {
+          "en": "True: there is a new date on 14 March, \"und unsere Karten gelten dafür weiter\".",
+          "de": "Richtig: Es gibt einen Ersatztermin am 14. März, „und unsere Karten gelten dafür weiter“."
+        },
+        {
+          "en": "False: she must collect the passport in person; \"eine andere Person darf das leider nicht für Sie tun\".",
+          "de": "Falsch: Sie muss den Pass persönlich abholen; „eine andere Person darf das leider nicht für Sie tun“."
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie haben in der Stadtteilzeitung folgende Anzeige gelesen: „Projektchor ‚Stimmen der Stadt‘ sucht neue Sängerinnen und Sänger! Von September bis Dezember proben wir jeden Donnerstag um 19.30 Uhr im Gemeindehaus am Rosenhof für ein großes Weihnachtskonzert. Notenkenntnisse sind nicht nötig, Freude am Singen schon. Kontakt: Ruth Hoffmann.“ Schreiben Sie Frau Hoffmann eine E-Mail.",
+            "leitpunkte": [
+              "Warum Sie im Projektchor mitsingen möchten",
+              "Ihre bisherigen Erfahrungen mit Musik oder Gesang",
+              "Ob Sie an allen Proben teilnehmen können",
+              "Ihre Fragen zu Kosten und Stimmlage"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 150,
+              "max": 200
+            }
+          },
+          {
+            "situation": "Sie haben auf einem Internetportal für Wohnungstausch folgende Anzeige gelesen: „Familie aus Hamburg (zwei Erwachsene, ein Kind) möchte in den Sommerferien für drei Wochen ihre Vierzimmerwohnung gegen eine Wohnung in Süddeutschland tauschen. Unsere Wohnung liegt zentral, hat einen Balkon, und drei Fahrräder stehen zur freien Verfügung. Kontakt: Daniel Nowak.“ Schreiben Sie Herrn Nowak eine E-Mail.",
+            "leitpunkte": [
+              "Wer bei Ihnen wohnt und wo Ihre Wohnung liegt",
+              "Wie Ihre Wohnung ausgestattet ist",
+              "In welchem Zeitraum ein Tausch für Sie möglich wäre",
+              "Was Sie vor dem Tausch noch klären möchten (z. B. Schlüsselübergabe, Haustiere)"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 150,
+              "max": 200
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Develop all four Leitpunkte in detail and refer to the ad (the Thursday rehearsals until December, the three-week swap in the summer holidays). For the choir, connect your experience with music to your wish to join and ask concrete questions; for the flat swap, describe your household, location and equipment and name dates. Stay semi-formal throughout. Only an e-mail that misses the situation or hardly touches the Leitpunkte gets a D, and then the whole e-mail scores 0; a short or missing Leitpunkt costs points, but not everything.",
+          "de": "Führen Sie alle vier Leitpunkte ausführlich aus und beziehen Sie sich auf die Anzeige (die Proben donnerstags bis Dezember, der Tausch für drei Wochen in den Sommerferien). Verbinden Sie beim Chor Ihre Erfahrungen mit Musik mit Ihrem Wunsch mitzusingen und stellen Sie konkrete Fragen; beschreiben Sie beim Wohnungstausch Ihren Haushalt, die Lage und die Ausstattung und nennen Sie Termine. Bleiben Sie durchgehend halbformell. Ein D gibt es nur, wenn die E-Mail nicht zur Situation passt oder kaum einen Leitpunkt behandelt; dann zählt die ganze E-Mail 0 Punkte. Ein knapper oder fehlender Leitpunkt kostet Punkte, aber nicht alles."
+        },
+        {
+          "en": "Give each Leitpunkt its own paragraph in a sensible order and vary your connectors (zudem, allerdings, was … betrifft, aus diesem Grund). Open with „Sehr geehrte Frau Hoffmann“ or „Sehr geehrter Herr Nowak“ and a sentence about the ad, and close with a request for a reply and „Mit freundlichen Grüßen“.",
+          "de": "Geben Sie jedem Leitpunkt einen eigenen Absatz in einer sinnvollen Reihenfolge und variieren Sie die Konnektoren (zudem, allerdings, was … betrifft, aus diesem Grund). Beginnen Sie mit „Sehr geehrte Frau Hoffmann“ oder „Sehr geehrter Herr Nowak“ und einem Satz zur Anzeige, und schließen Sie mit der Bitte um Antwort und „Mit freundlichen Grüßen“."
+        },
+        {
+          "en": "Show B2 range: Konjunktiv II for polite questions and offers (Wäre es möglich, …? Wir könnten Ihnen … anbieten), indirect questions (ob man für die Teilnahme etwas bezahlen muss), relative clauses and passive forms (Die Wohnung wurde letztes Jahr renoviert), while keeping errors rare.",
+          "de": "Zeigen Sie die Bandbreite des B2-Niveaus: Konjunktiv II für höfliche Fragen und Angebote (Wäre es möglich, …? Wir könnten Ihnen … anbieten), indirekte Fragen (ob man für die Teilnahme etwas bezahlen muss), Relativsätze und Passiv (Die Wohnung wurde letztes Jahr renoviert), und achten Sie darauf, dass Fehler selten bleiben."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie haben in der Vorbereitungszeit ein Thema vorbereitet: „Ein Hobby, mit dem Sie als Erwachsener neu angefangen haben“. Sprechen Sie etwa zwei Minuten über Ihre Erfahrungen. Danach stellt Ihnen Ihr Partner / Ihre Partnerin Fragen.",
+        "materials": [
+          {
+            "title": "Thema: Ein Hobby, mit dem Sie als Erwachsener neu angefangen haben",
+            "points": [
+              "Welches Hobby ist es, und wie sind Sie dazu gekommen?",
+              "Was war am Anfang schwierig oder ungewohnt?",
+              "Wie viel Zeit und Geld investieren Sie dafür?",
+              "Was hat sich durch das Hobby in Ihrem Leben verändert?",
+              "Welche Ziele haben Sie mit diesem Hobby noch?"
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Im ersten Teil sprechen Sie über ein Thema, das Sie in der Vorbereitungszeit vorbereitet haben. Erzählen Sie bitte etwa zwei Minuten von einem Hobby, mit dem Sie als Erwachsener neu angefangen haben. Ihre Partnerin hört zu und stellt Ihnen danach einige Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Katarzyna",
+          "gender": "f",
+          "profile": "Katarzyna ist 44 und arbeitet als Steuerberaterin. Mit 41 hat sie mit dem Rudern angefangen und trainiert jetzt zweimal pro Woche in einem Verein am See. Sie hört aufmerksam zu und fragt danach nach Einzelheiten: wie man neben Beruf und Familie Zeit dafür findet, ob man einen Kurs oder einen Verein braucht, was Familie und Freunde dazu sagen und ob es Momente gab, in denen man aufhören wollte."
+        },
+        "turns": 5
+      },
+      "explanations": [
+        {
+          "en": "Structure your talk clearly („Zuerst möchte ich erzählen, wie …“, „Was mich am Anfang überrascht hat, war …“, „Rückblickend kann ich sagen, dass …“) and link your points with varied connectors such as allerdings, inzwischen and deshalb.",
+          "de": "Gliedere deinen Beitrag klar („Zuerst möchte ich erzählen, wie …“, „Was mich am Anfang überrascht hat, war …“, „Rückblickend kann ich sagen, dass …“) und verbinde deine Punkte mit abwechslungsreichen Konnektoren wie allerdings, inzwischen und deshalb."
+        },
+        {
+          "en": "Speak for about two minutes about all points on the sheet with concrete examples from your own experience, then answer Katarzyna's questions in detail – for example how you find time for the hobby and whether you ever wanted to give up.",
+          "de": "Sprich etwa zwei Minuten über alle Punkte auf dem Blatt und bring konkrete Beispiele aus deiner eigenen Erfahrung; beantworte danach Katarzynas Fragen ausführlich – zum Beispiel, wie du Zeit für das Hobby findest und ob du einmal aufhören wolltest."
+        },
+        {
+          "en": "Use the past tenses correctly (Perfekt in speech, Präteritum for war, hatte and modal verbs: „Am Anfang konnte ich kaum …“) and put the verb at the end in subordinate clauses with als, nachdem and obwohl.",
+          "de": "Benutze die Vergangenheitsformen richtig (Perfekt beim Erzählen, Präteritum bei war, hatte und den Modalverben: „Am Anfang konnte ich kaum …“) und stell das Verb in Nebensätzen mit als, nachdem und obwohl ans Ende."
+        },
+        {
+          "en": "Speak at a steady pace and stress the key words of each point, for example the name of your hobby or what changed, so that your partner can follow and ask questions.",
+          "de": "Sprich in gleichmäßigem Tempo und betone die Schlüsselwörter jedes Punktes, zum Beispiel den Namen deines Hobbys oder was sich verändert hat, damit deine Partnerin folgen und nachfragen kann."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie haben in der Vorbereitungszeit einen kurzen Zeitungsartikel gelesen. Geben Sie die Hauptaussagen wieder und diskutieren Sie mit Ihrem Partner / Ihrer Partnerin über das Thema. Begründen Sie Ihre Meinung und reagieren Sie auf seine / ihre Argumente.",
+        "materials": [
+          {
+            "title": "Zeitungsartikel: „Ein Handyverbot für alle Schulen?“",
+            "points": [
+              "Mehrere Bundesländer diskutieren, die private Nutzung von Smartphones an Schulen während des ganzen Schultags zu verbieten, auch in den Pausen.",
+              "Einige Schulen sammeln die Geräte schon morgens ein und geben sie erst nach dem Unterricht zurück.",
+              "Befürworter: bessere Konzentration, mehr Bewegung und Gespräche in den Pausen, weniger Mobbing über soziale Netzwerke.",
+              "Kritiker: Jugendliche sollen einen verantwortungsvollen Umgang mit dem Handy lernen, statt es verboten zu bekommen; Eltern wollen ihre Kinder erreichen können.",
+              "Eine Studie aus Norwegen zeigt bessere Noten an Schulen mit Handyverbot, andere Forscher halten die Wirkung für gering."
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zum zweiten Teil. Sie haben einen Artikel zu der Frage gelesen, ob Smartphones an Schulen ganz verboten werden sollen. Geben Sie bitte zuerst die Hauptaussagen des Artikels wieder. Diskutieren Sie dann mit Ihrem Partner darüber und begründen Sie Ihre Meinung. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Sven",
+          "gender": "m",
+          "profile": "Sven ist 47, arbeitet als Krankenpfleger im Schichtdienst und hat zwei Kinder (12 und 15). Er ist gegen ein komplettes Verbot: Er möchte seine Kinder nach der Schule erreichen können, wenn er Spätschicht hat, und findet, dass Jugendliche den Umgang mit dem Handy in der Schule lernen sollten. Er stimmt zu, dass Handys im Unterricht stören, und wäre zu einem Kompromiss bereit, zum Beispiel handyfreie Klassenzimmer, aber erlaubte Nutzung in der Mittagspause."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Report neutrally and then argue: „Laut dem Artikel …“, „Befürworter sind der Meinung, dass …“, „Ich sehe das etwas anders, denn …“, „Da gebe ich dir recht, allerdings …“.",
+          "de": "Berichte zuerst neutral und argumentiere dann: „Laut dem Artikel …“, „Befürworter sind der Meinung, dass …“, „Ich sehe das etwas anders, denn …“, „Da gebe ich dir recht, allerdings …“."
+        },
+        {
+          "en": "Summarise the article's main points (the planned ban, what some schools already do, the arguments for and against, the Norwegian study), state your own position with reasons and examples, and respond to Sven's arguments about reaching his children and learning responsible use – a compromise is welcome.",
+          "de": "Fasse die Hauptaussagen des Artikels zusammen (das geplante Verbot, was manche Schulen schon tun, die Argumente dafür und dagegen, die Studie aus Norwegen), vertritt deine eigene Meinung mit Gründen und Beispielen und reagiere auf Svens Argumente zur Erreichbarkeit seiner Kinder und zum verantwortungsvollen Umgang – ein Kompromiss ist willkommen."
+        },
+        {
+          "en": "Use indirect speech or „laut“/„nach Ansicht von“ to report („Kritiker meinen, Jugendliche sollten …“), and the Konjunktiv II for hypotheses („Wenn Handys verboten wären, würden die Schüler …“).",
+          "de": "Benutze die indirekte Rede oder „laut“/„nach Ansicht von“ zum Berichten („Kritiker meinen, Jugendliche sollten …“) und den Konjunktiv II für Annahmen („Wenn Handys verboten wären, würden die Schüler …“)."
+        },
+        {
+          "en": "Make the structure of your arguments audible: a short pause before „aber“ or „allerdings“, stress on the key words, and a falling tone at the end of your conclusion.",
+          "de": "Mach den Aufbau deiner Argumente hörbar: eine kurze Pause vor „aber“ oder „allerdings“, Betonung auf den Schlüsselwörtern und eine fallende Stimme am Ende deiner Schlussfolgerung."
+        }
+      ]
+    },
+    "sprechen-3": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Ihre Kollegin Monika Herrmann geht nach dreißig Jahren in Ihrer Firma in den Ruhestand. Sie und Ihr Partner / Ihre Partnerin sollen für sie eine Abschiedsfeier organisieren.",
+        "materials": [
+          {
+            "title": "Abschiedsfeier für Frau Herrmann planen",
+            "points": [
+              "Termin und Ort",
+              "Gäste: auch ehemalige Kolleginnen und Kollegen?",
+              "Essen und Getränke",
+              "Abschiedsgeschenk",
+              "Rede oder kleines Programm",
+              "Geld: Sammlung im Team oder Zuschuss der Firma?"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zum dritten Teil. Ihre Kollegin Frau Herrmann geht bald in Rente, und Sie sollen gemeinsam eine Abschiedsfeier für sie planen. Machen Sie Vorschläge, reagieren Sie auf die Ideen Ihrer Partnerin und einigen Sie sich. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Aylin",
+          "gender": "f",
+          "profile": "Aylin ist 33 und arbeitet seit fünf Jahren in derselben Abteilung wie Frau Herrmann, die sie eingearbeitet hat. Sie möchte eine Überraschungsfeier an einem Freitagnachmittag in einem Restaurant und schlägt als Geschenk einen Gutschein für eine Reise vor, weil Frau Herrmann gern verreist. Sie würde gern ehemalige Kollegen einladen, möchte aber selbst keine Rede halten, weil sie vor vielen Menschen nervös wird."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Use the language of planning and negotiating: „Ich schlage vor, dass …“, „Wie wäre es, wenn …?“, „Das klingt gut, aber hast du daran gedacht, dass …?“, „Dann einigen wir uns also auf …“.",
+          "de": "Benutze Redemittel zum Planen und Verhandeln: „Ich schlage vor, dass …“, „Wie wäre es, wenn …?“, „Das klingt gut, aber hast du daran gedacht, dass …?“, „Dann einigen wir uns also auf …“."
+        },
+        {
+          "en": "Bring your own ideas to every point on the sheet (date and place, guests, food, gift, speech, money), weigh Aylin's suggestions – the surprise party, the travel voucher, her wish not to speak – and agree on who does what before the end.",
+          "de": "Bring zu jedem Punkt auf dem Blatt eigene Ideen ein (Termin und Ort, Gäste, Essen, Geschenk, Rede, Geld), wäge Aylins Vorschläge ab – die Überraschungsfeier, den Reisegutschein, ihren Wunsch, keine Rede zu halten – und einigt euch vor dem Ende, wer was übernimmt."
+        },
+        {
+          "en": "Use the Konjunktiv II for suggestions („Wir könnten …“, „Es wäre schön, wenn …“), zu-infinitives („Ich hätte Lust, die Rede zu halten“) and the correct case after prepositions („bei der Feier“, „für unsere Kollegin“).",
+          "de": "Benutze den Konjunktiv II für Vorschläge („Wir könnten …“, „Es wäre schön, wenn …“), den Infinitiv mit zu („Ich hätte Lust, die Rede zu halten“) und den richtigen Kasus nach Präpositionen („bei der Feier“, „für unsere Kollegin“)."
+        },
+        {
+          "en": "Keep a lively, friendly tone; let your voice rise on suggestions and questions so that Aylin feels invited to respond.",
+          "de": "Sprich lebendig und freundlich; lass die Stimme bei Vorschlägen und Fragen steigen, damit Aylin sich eingeladen fühlt zu antworten."
+        }
+      ]
+    }
+  }
+}
