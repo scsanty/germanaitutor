@@ -1,7 +1,7 @@
 {
   "examId": "goethe-a1__x1",
   "formatId": "goethe-a1",
-  "version": "1",
+  "version": "3",
   "parts": {
     "hoeren-1": {
       "taskType": "audio_questions",
@@ -19,7 +19,7 @@
             "evidence": "Zum Zoo fahren Sie mit der Sieben."
           },
           {
-            "question": "Wie viel kostet die Tasche von der Frau?",
+            "question": "Wie viel bezahlt die Frau für die Tasche?",
             "options": [
               "25 Euro",
               "29 Euro",
@@ -162,7 +162,7 @@
     "hoeren-3": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Mitarbeiter m] Guten Tag, Frau Haddad, hier ist die Autowerkstatt Brandt. Ihr Auto ist fertig. Wir haben auch das Licht repariert.\n[Mitarbeiter m] Darum kostet die Reparatur jetzt nicht hundertvierzig, sondern zweihundertvierzig Euro. Sie können das Auto heute bis achtzehn Uhr abholen.\n[Ansage f] Text 2.\n[Ben m] Hallo Mira, hier ist Ben. Wir gehen doch morgen ins Theater. Ich kann leider nicht schon um sieben Uhr da sein, ich arbeite bis halb sieben.\n[Ben m] Treffen wir uns um halb acht vor dem Theater? Das Stück beginnt erst um acht. Bis morgen!\n[Ansage f] Text 3.\n[Mitarbeiterin f] Guten Tag, Herr Costa, hier ist die Sprachschule Lingua. Ihr Deutschkurs beginnt am Montag um neun Uhr in Raum vier.\n[Mitarbeiterin f] Bitte bringen Sie am ersten Tag ein Foto für Ihren Kursausweis mit. Das Kursbuch bekommen Sie bei uns, und bezahlt haben Sie schon. Auf Wiederhören!\n[Ansage f] Text 4.\n[Mitarbeiter m] Guten Tag, Frau Weiß, hier ist der Paketdienst Blitz. Wir waren heute um zehn Uhr bei Ihnen, aber Sie waren nicht zu Hause. Ihre Nachbarin war auch nicht da.\n[Mitarbeiter m] Ihr Paket ist jetzt im Kiosk in der Bahnhofstraße. Sie können es dort ab morgen abholen. Sie brauchen Ihren Ausweis.\n[Ansage f] Text 5.\n[Frau f] Hallo Herr Nowak, hier ist Frau Busch, Ihre Vermieterin. Am Samstag kommen die Maler und machen das Treppenhaus neu.\n[Frau f] Bitte nehmen Sie bis Freitag Ihre Schuhe und den Schuhschrank aus dem Treppenhaus. Helfen müssen Sie nicht. Danke!",
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Mitarbeiter m] Guten Tag, Frau Haddad, hier ist die Autowerkstatt Brandt. Ihr Auto ist fertig. Wir haben auch das Licht repariert.\n[Mitarbeiter m] Darum kostet die Reparatur jetzt nicht hundertvierzig, sondern zweihundertvierzig Euro. Sie können das Auto heute bis achtzehn Uhr abholen.\n[Ansage f] Text 2.\n[Ben m] Hallo Mira, hier ist Ben. Wir wollen doch morgen zusammen joggen. Aber im Park ist morgen ein Stadtfest, da können wir nicht laufen.\n[Ben m] Treffen wir uns am Fluss, an der Brücke? Die Zeit bleibt gleich, um neun Uhr. Bis morgen!\n[Ansage f] Text 3.\n[Mitarbeiterin f] Guten Tag, Herr Costa, hier ist der Fußballverein Blau-Weiß. Ihr Sohn Pedro möchte bei uns spielen. Montags und mittwochs trainieren bei uns die Großen.\n[Mitarbeiterin f] Das Training für Kinder ist dienstags und donnerstags, von fünf bis sechs Uhr. Am Samstag gibt es manchmal Spiele. Auf Wiederhören!\n[Ansage f] Text 4.\n[Mitarbeiter m] Guten Tag, Frau Weiß, hier ist der Paketdienst Blitz. Wir waren heute um zehn Uhr bei Ihnen, aber Sie waren nicht zu Hause. Ihre Nachbarin war auch nicht da.\n[Mitarbeiter m] Ihr Paket ist jetzt im Kiosk in der Bahnhofstraße. Sie können es dort ab morgen abholen. Sie brauchen Ihren Ausweis.\n[Ansage f] Text 5.\n[Frau f] Hallo Herr Nowak, hier ist Frau Busch, Ihre Vermieterin. Am Samstag kommen die Maler und machen das Treppenhaus neu.\n[Frau f] Bitte nehmen Sie bis Freitag Ihre Schuhe und den Schuhschrank aus dem Treppenhaus. Helfen müssen Sie nicht. Danke!",
         "questions": [
           {
             "question": "Was muss Frau Haddad für die Reparatur bezahlen?",
@@ -175,24 +175,24 @@
             "evidence": "Darum kostet die Reparatur jetzt nicht hundertvierzig, sondern zweihundertvierzig Euro."
           },
           {
-            "question": "Wann möchte Ben Mira treffen?",
+            "question": "Wo möchte Ben Mira treffen?",
             "options": [
-              "um sieben Uhr",
-              "um acht Uhr",
-              "um halb acht"
+              "im Park",
+              "am Bahnhof",
+              "an der Brücke"
             ],
             "correctIndex": 2,
-            "evidence": "Treffen wir uns um halb acht vor dem Theater?"
+            "evidence": "Treffen wir uns am Fluss, an der Brücke?"
           },
           {
-            "question": "Was soll Herr Costa mitbringen?",
+            "question": "Wann ist das Training für Pedro?",
             "options": [
-              "ein Foto",
-              "ein Kursbuch",
-              "Geld für den Kurs"
+              "dienstags und donnerstags",
+              "montags und mittwochs",
+              "nur am Samstag"
             ],
             "correctIndex": 0,
-            "evidence": "Bitte bringen Sie am ersten Tag ein Foto für Ihren Kursausweis mit."
+            "evidence": "Das Training für Kinder ist dienstags und donnerstags, von fünf bis sechs Uhr."
           },
           {
             "question": "Wo ist das Paket jetzt?",
@@ -222,12 +222,12 @@
           "de": "Die Werkstatt hat auch das Licht repariert: „Darum kostet die Reparatur jetzt nicht hundertvierzig, sondern zweihundertvierzig Euro.“"
         },
         {
-          "en": "Ben works until half past six and cannot come at seven. The play starts at eight. He suggests: \"Treffen wir uns um halb acht vor dem Theater?\"",
-          "de": "Ben arbeitet bis halb sieben und kann nicht um sieben Uhr kommen. Das Stück beginnt um acht. Er fragt: „Treffen wir uns um halb acht vor dem Theater?“"
+          "en": "They can't run in the park because of a street festival: \"Treffen wir uns am Fluss, an der Brücke?\"",
+          "de": "Im Park ist ein Stadtfest: „Treffen wir uns am Fluss, an der Brücke?“"
         },
         {
-          "en": "He gets the course book at the school and has already paid: \"Bitte bringen Sie am ersten Tag ein Foto für Ihren Kursausweis mit.\"",
-          "de": "Das Kursbuch bekommt er in der Schule, und bezahlt hat er schon: „Bitte bringen Sie am ersten Tag ein Foto für Ihren Kursausweis mit.“"
+          "en": "Monday and Wednesday are for the adults; Saturday is only for matches: \"Das Training für Kinder ist dienstags und donnerstags.\"",
+          "de": "Montags und mittwochs trainieren die Großen, am Samstag gibt es nur manchmal Spiele: „Das Training für Kinder ist dienstags und donnerstags.“"
         },
         {
           "en": "The neighbour was not at home either: \"Ihr Paket ist jetzt im Kiosk in der Bahnhofstraße.\"",
@@ -382,7 +382,7 @@
     "lesen-3": {
       "taskType": "passage_questions",
       "content": {
-        "passage": "1 – An einer Arztpraxis\nPraxis Dr. Huber\nWir machen Urlaub: vom 2. bis 16. August.\nIn dieser Zeit gehen Sie bitte zu Dr. Kühn, Lindenstraße 8.\n\n2 – Auf einem Spielplatz\nSpielplatz für Kinder bis 12 Jahre\nRauchen und Glasflaschen verboten!\n\n3 – An der Post\nPakete abholen: Schalter 3\nBriefmarken gibt es auch am Automaten vor dem Eingang – 24 Stunden am Tag.\n\n4 – Am Hallenbad\nMittwoch von 18 bis 21 Uhr:\nSchwimmen nur für Frauen\n\n5 – An einem Blumenladen\nHeute wegen Krankheit geschlossen.\nAb morgen sind wir wieder von 8 bis 18 Uhr für Sie da.",
+        "passage": "1 – An einer Arztpraxis\nPraxis Dr. Huber\nWir machen Urlaub: vom 2. bis 16. August.\nIn dieser Zeit gehen Sie bitte zu Dr. Kühn, Lindenstraße 8.\n\n2 – Auf einem Spielplatz\nSpielplatz für Kinder bis 12 Jahre\nRauchen und Glasflaschen verboten!\n\n3 – An der Post\nPakete abholen: Schalter 3\nBriefmarken gibt es auch am Automaten vor dem Eingang – 24 Stunden am Tag.\n\n4 – Am Hallenbad\nFreitag von 18 bis 21 Uhr:\nSchwimmen nur für Frauen\n\n5 – An einem Blumenladen\nHeute wegen Krankheit geschlossen.\nAb morgen sind wir wieder von 8 bis 18 Uhr für Sie da.",
         "questions": [
           {
             "question": "Am 10. August ist die Praxis von Dr. Huber geöffnet.",
@@ -409,7 +409,7 @@
             "correctIndex": 0
           },
           {
-            "question": "Am Mittwoch um 19 Uhr können Männer hier schwimmen.",
+            "question": "Am Freitag um 19 Uhr können Männer hier schwimmen.",
             "options": [
               "Richtig",
               "Falsch"
@@ -440,8 +440,8 @@
           "de": "Es gibt einen Automaten für Briefmarken vor dem Eingang, „24 Stunden am Tag“ – also auch in der Nacht. Das ist richtig."
         },
         {
-          "en": "On Wednesday from 6 to 9 p.m. swimming is \"nur für Frauen\". At 7 p.m. men cannot swim.",
-          "de": "Am Mittwoch von 18 bis 21 Uhr ist das Schwimmen „nur für Frauen“. Um 19 Uhr können Männer nicht schwimmen. Das ist falsch."
+          "en": "On Friday from 6 to 9 p.m. swimming is \"nur für Frauen\". At 7 p.m. men cannot swim.",
+          "de": "Am Freitag von 18 bis 21 Uhr ist das Schwimmen „nur für Frauen“. Um 19 Uhr können Männer nicht schwimmen. Das ist falsch."
         },
         {
           "en": "The shop is closed today, but: \"Ab morgen sind wir wieder von 8 bis 18 Uhr für Sie da.\" 9 a.m. is in this time.",
@@ -452,16 +452,20 @@
     "schreiben-1": {
       "taskType": "cloze",
       "content": {
-        "text": "Ihre Freundin Ana Ferreira kommt aus Portugal. Sie möchte im Mai mit ihrem Sohn Rui eine Busreise nach Dresden machen. Rui ist neun Jahre alt. Ana und Rui möchten zusammen in einem Zimmer schlafen, sie brauchen also ein Doppelzimmer. Der Bus fährt am Bahnhof und am Rathausplatz ab. Ana wohnt am Rathausplatz und steigt dort ein. Ihre Handynummer ist 0176 4482913. Sie helfen Ana und füllen das Formular aus.\n\nReisebüro Kaiser – Anmeldung Busreise nach Dresden (12. bis 14. Mai)\n\nFamilienname: Ferreira\nVorname: Ana\nHandynummer: {{1}}\nMitreisende Person (Vorname): {{2}}\nAlter der mitreisenden Person: {{3}}\nZimmer (Einzelzimmer oder Doppelzimmer?): {{4}}\nEinstieg (Bahnhof oder Rathausplatz?): {{5}}",
+        "text": "Ihre Freundin Ana Ferreira kommt aus Portugal. Sie möchte im Mai mit ihrem Sohn Rui eine Busreise nach Dresden machen. Rui ist neun Jahre alt. Ana und Rui möchten zusammen in einem Zimmer schlafen, sie brauchen also ein Doppelzimmer. Der Bus fährt am Bahnhof und am Rathausplatz ab. Ana wohnt am Rathausplatz und steigt dort ein. Am Samstagabend gibt es für die Reisegruppe ein Abendessen auf einem Schiff. Ana und Rui möchten gern mitessen. Sie helfen Ana und füllen das Formular aus.\n\nReisebüro Kaiser – Anmeldung Busreise nach Dresden (12. bis 14. Mai)\n\nFamilienname: Ferreira\nVorname: Ana\nAbendessen auf dem Schiff (ja oder nein?): {{1}}\nMitreisende Person (Vorname): {{2}}\nAlter der mitreisenden Person: {{3}}\nZimmer (Einzelzimmer oder Doppelzimmer?): {{4}}\nEinstieg (Bahnhof oder Rathausplatz?): {{5}}",
         "gaps": [
           {
             "mode": "typed",
-            "answer": "0176 4482913",
+            "answer": "ja",
             "variants": [
-              "01764482913",
-              "0176-4482913",
-              "0176/4482913",
-              "0176 448 29 13"
+              "Ja",
+              "JA",
+              "ja, gern",
+              "Ja, gern",
+              "ja, bitte",
+              "Ja, bitte",
+              "ja gern",
+              "Ja gern"
             ]
           },
           {
@@ -469,7 +473,10 @@
             "answer": "Rui",
             "variants": [
               "rui",
-              "Rui Ferreira"
+              "RUI",
+              "Rui Ferreira",
+              "rui ferreira",
+              "Rui ferreira"
             ]
           },
           {
@@ -480,8 +487,12 @@
               "Neun",
               "9 Jahre",
               "neun Jahre",
+              "Neun Jahre",
               "9 Jahre alt",
-              "neun Jahre alt"
+              "neun Jahre alt",
+              "Neun Jahre alt",
+              "9 jahre",
+              "neun jahre"
             ]
           },
           {
@@ -489,8 +500,13 @@
             "answer": "Doppelzimmer",
             "variants": [
               "doppelzimmer",
+              "Doppelzimmer.",
               "ein Doppelzimmer",
-              "Ein Doppelzimmer"
+              "Ein Doppelzimmer",
+              "ein doppelzimmer",
+              "Ein doppelzimmer",
+              "DZ",
+              "ein DZ"
             ]
           },
           {
@@ -499,15 +515,20 @@
             "variants": [
               "rathausplatz",
               "am Rathausplatz",
-              "Am Rathausplatz"
+              "Am Rathausplatz",
+              "am rathausplatz",
+              "Am rathausplatz",
+              "Rathausplatz.",
+              "der Rathausplatz",
+              "Der Rathausplatz"
             ]
           }
         ]
       },
       "explanations": [
         {
-          "en": "The text gives her mobile number: \"Ihre Handynummer ist 0176 4482913.\"",
-          "de": "Im Text steht: „Ihre Handynummer ist 0176 4482913.“"
+          "en": "They want to join the dinner: \"Ana und Rui möchten gern mitessen.\"",
+          "de": "Sie möchten beim Abendessen dabei sein: „Ana und Rui möchten gern mitessen.“"
         },
         {
           "en": "Ana travels with her son: \"mit ihrem Sohn Rui\". His first name is Rui.",

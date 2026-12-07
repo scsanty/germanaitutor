@@ -1,12 +1,12 @@
 {
   "examId": "goethe-a1__x2",
   "formatId": "goethe-a1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "hoeren-1": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter none\n[Ansage f] Text 1.\n[Kellner m] Guten Abend. Was möchten Sie trinken? Einen Kaffee?\n[Frau f] Nein danke, am Abend trinke ich keinen Kaffee. Haben Sie Orangensaft?\n[Kellner m] Orangensaft haben wir heute leider nicht mehr.\n[Frau f] Schade. Dann einen Tee, bitte. Mit Zitrone.\n[Ansage f] Text 2.\n[Mann m] Habt ihr jetzt eigentlich einen Hund? Deine Kinder wollten doch so gern einen.\n[Frau f] Nein, ein Hund ist zu groß für unsere Wohnung. Mein Sohn möchte auch einen Vogel, aber Vögel sind mir zu laut.\n[Frau f] Wir haben jetzt eine Katze. Sie heißt Mimi.\n[Ansage f] Text 3.\n[Frau f] Fährst du am Freitag mit dem Auto nach Köln?\n[Mann m] Nein, mit dem Auto brauche ich vier Stunden. Ich nehme den Zug.\n[Frau f] Und wie lange fährt der Zug? Zwei Stunden?\n[Mann m] Nein, so schnell ist er nicht. Die Fahrt mit dem Zug dauert drei Stunden.\n[Ansage f] Text 4.\n[Mann m] Frau Berger, spielt Ihre Tochter Klavier? Ich höre jeden Abend Musik aus Ihrer Wohnung.\n[Frau f] Nein, Klavier spielt mein Mann. Meine Tochter Lisa lernt Gitarre, schon seit einem Jahr.\n[Mann m] Ah, schön. Ich spiele Geige, aber nicht so gut.\n[Ansage f] Text 5.\n[Mann m] Morgen hat meine Mutter Geburtstag. Ich kaufe ihr ein Buch.\n[Frau f] Ein Buch? Deine Mutter hat doch schon so viele Bücher. Und Schokolade isst sie auch nicht.\n[Mann m] Stimmt. Dann kaufe ich ihr Blumen. Gelbe Rosen findet sie sehr schön.\n[Ansage f] Text 6.\n[Frau f] Ist das dein neues Auto? Das weiße da?\n[Mann m] Nein, das ist das Auto von meinem Nachbarn. Ich wollte ein schwarzes Auto, aber das war zu teuer.\n[Mann m] Mein Auto steht da hinten. Das blaue.\n[Frau f] Oh, das ist aber schön!",
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Kellner m] Guten Abend. Was möchten Sie trinken? Einen Kaffee?\n[Frau f] Nein danke, am Abend trinke ich keinen Kaffee. Haben Sie Orangensaft?\n[Kellner m] Orangensaft haben wir heute leider nicht mehr.\n[Frau f] Schade. Dann einen Tee, bitte. Mit Zitrone.\n[Ansage f] Text 2.\n[Mann m] Habt ihr jetzt eigentlich einen Hund? Deine Kinder wollten doch so gern einen.\n[Frau f] Nein, ein Hund ist zu groß für unsere Wohnung. Mein Sohn möchte auch einen Vogel, aber Vögel sind mir zu laut.\n[Frau f] Wir haben jetzt eine Katze. Sie heißt Mimi.\n[Ansage f] Text 3.\n[Frau f] Fährst du am Freitag mit dem Auto nach Köln?\n[Mann m] Nein, mit dem Auto brauche ich vier Stunden. Ich nehme den Zug.\n[Frau f] Und wie lange fährt der Zug? Zwei Stunden?\n[Mann m] Nein, so schnell ist er nicht. Die Fahrt mit dem Zug dauert drei Stunden.\n[Ansage f] Text 4.\n[Mann m] Frau Berger, spielt Ihre Tochter Klavier? Ich höre jeden Abend Musik aus Ihrer Wohnung.\n[Frau f] Nein, Klavier spielt mein Mann. Meine Tochter Lisa lernt Gitarre, schon seit einem Jahr.\n[Mann m] Ah, schön. Ich spiele Geige, aber nicht so gut.\n[Ansage f] Text 5.\n[Mann m] Morgen hat meine Mutter Geburtstag. Ich kaufe ihr ein Buch.\n[Frau f] Ein Buch? Deine Mutter hat doch schon so viele Bücher. Und Schokolade isst sie auch nicht.\n[Mann m] Stimmt. Dann kaufe ich ihr Blumen. Gelbe Rosen findet sie sehr schön.\n[Ansage f] Text 6.\n[Frau f] Ist das dein neues Auto? Das weiße da?\n[Mann m] Nein, das ist das Auto von meinem Nachbarn. Ich wollte ein schwarzes Auto, aber das war zu teuer.\n[Mann m] Mein neues Auto steht da hinten. Das blaue.\n[Frau f] Oh, das ist aber schön!",
         "questions": [
           {
             "question": "Was trinkt die Frau?",
@@ -66,7 +66,7 @@
               "weiß"
             ],
             "correctIndex": 1,
-            "evidence": "Mein Auto steht da hinten. Das blaue."
+            "evidence": "Mein neues Auto steht da hinten. Das blaue."
           }
         ]
       },
@@ -81,7 +81,7 @@
         },
         {
           "en": "By car it takes four hours, and the train is not as fast as two hours: \"Die Fahrt mit dem Zug dauert drei Stunden.\"",
-          "de": "Mit dem Auto braucht er vier Stunden, zwei Stunden mit dem Zug sind zu schnell: „Die Fahrt mit dem Zug dauert drei Stunden.“"
+          "de": "Mit dem Auto braucht er vier Stunden, und so schnell, in zwei Stunden, ist der Zug nicht: „Die Fahrt mit dem Zug dauert drei Stunden.“"
         },
         {
           "en": "Her husband plays the piano and the neighbour plays the violin: \"Meine Tochter Lisa lernt Gitarre.\"",
@@ -92,8 +92,8 @@
           "de": "Die Mutter hat schon viele Bücher und isst keine Schokolade: „Dann kaufe ich ihr Blumen.“"
         },
         {
-          "en": "The white car belongs to the neighbour and a black car was too expensive: \"Mein Auto steht da hinten. Das blaue.\"",
-          "de": "Das weiße Auto ist vom Nachbarn, ein schwarzes war zu teuer: „Mein Auto steht da hinten. Das blaue.“"
+          "en": "The white car belongs to the neighbour and a black car was too expensive: \"Mein neues Auto steht da hinten. Das blaue.\"",
+          "de": "Das weiße Auto ist vom Nachbarn, ein schwarzes war zu teuer: „Mein neues Auto steht da hinten. Das blaue.“"
         }
       ]
     },
@@ -103,13 +103,13 @@
         "transcript": "@filter station\n[Ansage f] Text 1.\n[Sprecherin f] Liebe Besucherinnen und Besucher, in zehn Minuten beginnt unsere Führung durch die Ausstellung über alte Fahrräder.\n[Sprecherin f] Wir treffen uns am Museumsshop. Die Führung kostet nichts. Kommen Sie gern!\n[Ansage f] Text 2.\n[Sprecher m] Liebe Kundinnen und Kunden, eine Information für den Fahrer von dem grünen Kleinbus auf dem Parkplatz vor dem Eingang.\n[Sprecher m] Bei Ihrem Auto ist das Licht noch an. Bitte kommen Sie schnell zu Ihrem Auto.\n[Ansage f] Text 3.\n[Sprecher m] Meine Damen und Herren, in wenigen Minuten erreichen wir Frankfurt Hauptbahnhof. Dieser Zug endet hier.\n[Sprecher m] Bitte steigen Sie alle aus und vergessen Sie Ihr Gepäck nicht.\n[Ansage f] Text 4.\n[Sprecherin f] Liebe Fluggäste nach Lissabon, wir beginnen jetzt mit dem Einsteigen am Ausgang B zwölf.\n[Sprecherin f] Zuerst steigen bitte Familien mit kleinen Kindern ein. Danach kommen alle anderen Fluggäste.",
         "questions": [
           {
-            "question": "Die Führung im Museum ist kostenlos.",
+            "question": "Die Besucher treffen sich am Museumsshop.",
             "options": [
               "Richtig",
               "Falsch"
             ],
             "correctIndex": 0,
-            "evidence": "Die Führung kostet nichts."
+            "evidence": "Wir treffen uns am Museumsshop."
           },
           {
             "question": "Das Licht von dem grünen Kleinbus ist aus.",
@@ -142,8 +142,8 @@
       },
       "explanations": [
         {
-          "en": "The museum tour is free: \"Die Führung kostet nichts.\"",
-          "de": "Die Führung kostet kein Geld: „Die Führung kostet nichts.“"
+          "en": "The tour meets at the museum shop: \"Wir treffen uns am Museumsshop.\"",
+          "de": "Treffpunkt für die Führung ist der Museumsshop: „Wir treffen uns am Museumsshop.“"
         },
         {
           "en": "The driver must come because the lights are still on: \"Bei Ihrem Auto ist das Licht noch an.\"",
@@ -162,7 +162,7 @@
     "hoeren-3": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Mitarbeiter m] Guten Tag, Frau Petersen, hier ist das Restaurant Krone. Sie waren gestern Abend bei uns und haben Ihren Regenschirm vergessen.\n[Mitarbeiter m] Er ist schwarz und steht bei uns an der Garderobe. Sie können ihn jeden Tag ab elf Uhr abholen.\n[Ansage f] Text 2.\n[Frau f] Hallo Lina, hier ist Mama. Ich muss heute länger arbeiten und kann dich nicht von der Schule abholen. Papa ist noch in Stuttgart.\n[Frau f] Darum holt dich heute Oma ab, um ein Uhr am Schultor. Bis heute Abend, mein Schatz!\n[Ansage f] Text 3.\n[Mitarbeiter m] Guten Tag, Frau Ahmadi, hier ist Taxi Stern. Sie haben für morgen um sechs Uhr ein Taxi zum Flughafen bestellt. Ihr Flug ist um acht Uhr, richtig?\n[Mitarbeiter m] Morgen früh gibt es auf der Autobahn eine Baustelle. Darum kommt das Taxi schon um halb sechs. Bitte warten Sie dann vor dem Haus.\n[Ansage f] Text 4.\n[Jana f] Hallo Kemal, hier ist Jana. Ich habe im Möbelhaus einen neuen Schrank gekauft, aber er ist zu groß für mein kleines Auto.\n[Jana f] Kannst du mir am Samstag dein Auto leihen? Am Abend bekommst du es zurück, mit vollem Tank! Ruf mich bitte an.\n[Ansage f] Text 5.\n[Arzt m] Guten Tag, Herr Santos, hier ist Doktor Albrecht aus der Praxis am Markt. Ihr Rezept ist fertig. Es liegt bei uns an der Anmeldung.\n[Arzt m] Heute sind wir nur am Vormittag da, bis zwölf Uhr. Am Nachmittag und morgen ist die Praxis geschlossen. Bitte kommen Sie also bis zwölf Uhr.",
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Mitarbeiter m] Guten Tag, Frau Petersen, hier ist das Restaurant Krone. Sie waren gestern Abend bei uns und haben Ihren Regenschirm vergessen.\n[Mitarbeiter m] Er ist schwarz und steht bei uns an der Garderobe. Sie können ihn jeden Tag ab elf Uhr abholen.\n[Ansage f] Text 2.\n[Frau f] Hallo Lina, hier ist Mama. Ich muss heute länger arbeiten und kann dich nicht von der Schule abholen. Papa ist noch in Stuttgart.\n[Frau f] Darum holt dich heute Oma ab, um ein Uhr am Schultor. Bis heute Abend, mein Schatz!\n[Ansage f] Text 3.\n[Mitarbeiter m] Guten Tag, Frau Ahmadi, hier ist Taxi Stern. Sie haben für morgen um sechs Uhr ein Taxi zum Flughafen bestellt. Ihr Flug ist um acht Uhr, richtig?\n[Mitarbeiter m] Morgen früh gibt es auf der Autobahn eine Baustelle. Darum kommt das Taxi schon um halb sechs. Bitte warten Sie dann vor dem Haus.\n[Ansage f] Text 4.\n[Jana f] Hallo Kemal, hier ist Jana. Ich habe im Möbelhaus einen neuen Schrank gekauft, aber er ist zu groß für mein kleines Auto.\n[Jana f] Kannst du mir am Samstag dein Auto leihen? Am Abend bekommst du es zurück, mit vollem Tank! Ruf mich bitte an.\n[Ansage f] Text 5.\n[Arzt m] Guten Tag, Herr Santos, hier ist Doktor Albrecht aus der Praxis am Markt. Morgen um acht Uhr machen wir bei Ihnen den Bluttest. Bitte frühstücken Sie vorher nicht.\n[Arzt m] Wasser können Sie trinken, aber bitte keinen Kaffee und keinen Tee mit Zucker. Ihre Tabletten nehmen Sie bitte erst nach dem Test.",
         "questions": [
           {
             "question": "Was hat Frau Petersen im Restaurant vergessen?",
@@ -205,14 +205,14 @@
             "evidence": "Kannst du mir am Samstag dein Auto leihen?"
           },
           {
-            "question": "Wann kann Herr Santos das Rezept abholen?",
+            "question": "Was darf Herr Santos vor dem Test trinken?",
             "options": [
-              "morgen früh",
-              "heute Nachmittag",
-              "heute Vormittag"
+              "Kaffee",
+              "Tee mit Zucker",
+              "Wasser"
             ],
             "correctIndex": 2,
-            "evidence": "Heute sind wir nur am Vormittag da, bis zwölf Uhr."
+            "evidence": "Wasser können Sie trinken"
           }
         ]
       },
@@ -234,8 +234,8 @@
           "de": "Den Schrank hat sie schon gekauft, und das Auto bekommt Kemal mit vollem Tank zurück: „Kannst du mir am Samstag dein Auto leihen?“"
         },
         {
-          "en": "The practice is closed in the afternoon and tomorrow: \"Heute sind wir nur am Vormittag da, bis zwölf Uhr.\"",
-          "de": "Am Nachmittag und morgen ist die Praxis geschlossen: „Heute sind wir nur am Vormittag da, bis zwölf Uhr.“"
+          "en": "No coffee and no tea with sugar before the test: \"Wasser können Sie trinken.\"",
+          "de": "Kaffee und Tee mit Zucker sind vor dem Test verboten: „Wasser können Sie trinken.“"
         }
       ]
     },
@@ -312,7 +312,7 @@
     "lesen-2": {
       "taskType": "passage_questions",
       "content": {
-        "passage": "1a) www.musikschule-klang.de\nMusikschule Klang: Klavier und Gitarre für Kinder und Erwachsene. Unterricht Montag bis Freitag von 14 bis 17 Uhr.\n\n1b) www.gitarre-mit-marco.de\nGitarrenlehrer Marco: Unterricht bei Ihnen zu Hause – auch abends und am Wochenende.\n\n2a) www.fernbus-ost.de\nFernbus Ost: Jeden Tag mit dem Bus nach Prag, Wien und Budapest. Fahrkarten ab 19 Euro.\n\n2b) www.reisebuero-fernweh.de\nReisebüro Fernweh: Flugreisen nach Spanien, Griechenland und in die Türkei.\n\n3a) www.zahnarzt-dr-wolf.de\nZahnarztpraxis Dr. Wolf: Montag bis Freitag 8–12 und 14–18 Uhr. Neue Patienten sind willkommen.\n\n3b) www.zahn-notdienst.de\nZahnärztlicher Notdienst: Hilfe für Ihre Zähne am Samstag, am Sonntag und in der Nacht.\n\n4a) www.woerterbuch-online.de\nWörterbuch online: Deutsch – Englisch, Deutsch – Arabisch und viele andere Sprachen. Kostenlos!\n\n4b) www.uebersetzungsbuero-meyer.de\nÜbersetzungsbüro Meyer: Wir übersetzen Ihre Papiere und Dokumente aus 30 Sprachen ins Deutsche.\n\n5a) www.kleiderverleih-anna.de\nKleiderverleih Anna: Schöne Kleider und Anzüge für Ihre Feier – leihen statt kaufen!\n\n5b) www.modehaus-schick.de\nModehaus Schick: Neue Kleider und Anzüge für jede Feier – jetzt 20 % billiger!",
+        "passage": "1a) www.musikschule-klang.de\nMusikschule Klang: Klavier und Gitarre für Kinder und Erwachsene. Unterricht Montag bis Freitag von 14 bis 17 Uhr.\n\n1b) www.gitarre-mit-marco.de\nGitarrenlehrer Marco: Unterricht bei Ihnen zu Hause – auch abends und am Wochenende.\n\n2a) www.fernbus-ost.de\nFernbus Ost: Jeden Tag mit dem Bus nach Prag, Wien und Budapest. Fahrkarten ab 19 Euro.\n\n2b) www.reisebuero-fernweh.de\nReisebüro Fernweh: Flugreisen nach Spanien, Griechenland und in die Türkei.\n\n3a) www.zahnarzt-dr-wolf.de\nZahnarztpraxis Dr. Wolf: Montag bis Freitag 8–12 und 14–18 Uhr. Neue Patienten sind willkommen.\n\n3b) www.zahn-notdienst.de\nZahnärztlicher Notdienst: Hilfe für Ihre Zähne am Samstag, am Sonntag und in der Nacht.\n\n4a) www.woerterbuch-online.de\nWörterbuch online: Deutsch – Englisch, Deutsch – Arabisch und viele andere Sprachen. Kostenlos!\n\n4b) www.uebersetzungsbuero-meyer.de\nÜbersetzungsbüro Meyer: Wir übersetzen Ihre Papiere und Dokumente aus 30 Sprachen ins Deutsche.\n\n5a) www.foto-klick.de\nFotostudio Klick: Passfotos sofort – in 5 Minuten fertig. Ohne Termin.\n\n5b) www.fotoschule-blende.de\nFotoschule Blende: Kurse für Anfänger – schöne Fotos mit dem Handy machen.",
         "questions": [
           {
             "question": "Sie möchten Gitarre spielen lernen. Sie arbeiten jeden Tag bis 18 Uhr.",
@@ -339,7 +339,7 @@
             "correctIndex": 1
           },
           {
-            "question": "Ihre Heiratsurkunde ist auf Portugiesisch. Das Amt möchte sie auf Deutsch haben.",
+            "question": "Ihre Papiere aus Portugal sind auf Portugiesisch. Sie brauchen die Papiere auf Deutsch.",
             "options": [
               "a) www.woerterbuch-online.de",
               "b) www.uebersetzungsbuero-meyer.de"
@@ -347,10 +347,10 @@
             "correctIndex": 1
           },
           {
-            "question": "Sie brauchen für eine Hochzeit ein Kleid. Sie möchten aber kein Kleid kaufen.",
+            "question": "Sie brauchen heute noch ein Foto für Ihren Pass.",
             "options": [
-              "a) www.kleiderverleih-anna.de",
-              "b) www.modehaus-schick.de"
+              "a) www.foto-klick.de",
+              "b) www.fotoschule-blende.de"
             ],
             "correctIndex": 0
           }
@@ -370,12 +370,12 @@
           "de": "Dr. Wolf hat nur „Montag bis Freitag“ geöffnet. Der Notdienst hilft „am Samstag, am Sonntag und in der Nacht“. Die Lösung ist b."
         },
         {
-          "en": "An office needs a real translation of the document. Meyer writes: \"Wir übersetzen Ihre Papiere und Dokumente aus 30 Sprachen ins Deutsche.\" A dictionary only gives single words.",
-          "de": "Das Amt braucht eine Übersetzung von dem Dokument. Meyer schreibt: „Wir übersetzen Ihre Papiere und Dokumente aus 30 Sprachen ins Deutsche.“ Ein Wörterbuch hilft nur bei einzelnen Wörtern. Die Lösung ist b."
+          "en": "You need a real translation of your papers. Meyer writes: \"Wir übersetzen Ihre Papiere und Dokumente aus 30 Sprachen ins Deutsche.\" A dictionary only gives single words.",
+          "de": "Sie brauchen eine Übersetzung von den Papieren. Meyer schreibt: „Wir übersetzen Ihre Papiere und Dokumente aus 30 Sprachen ins Deutsche.“ Ein Wörterbuch hilft nur bei einzelnen Wörtern. Die Lösung ist b."
         },
         {
-          "en": "You don't want to buy a dress. Anna lends dresses: \"leihen statt kaufen!\" Modehaus Schick sells new dresses.",
-          "de": "Sie möchten kein Kleid kaufen. Anna verleiht Kleider: „leihen statt kaufen!“ Das Modehaus Schick verkauft neue Kleider. Die Lösung ist a."
+          "en": "Klick makes passport photos \"sofort – in 5 Minuten fertig\". Blende only offers photography courses.",
+          "de": "Das Fotostudio Klick macht „Passfotos sofort – in 5 Minuten fertig“. Die Fotoschule Blende hat nur Kurse. Die Lösung ist a."
         }
       ]
     },
