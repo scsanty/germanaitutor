@@ -1,7 +1,7 @@
 {
   "examId": "generic-a1__x1",
   "formatId": "generic-a1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "matching",
@@ -57,7 +57,7 @@
     "lesen-2": {
       "taskType": "passage_questions",
       "content": {
-        "passage": "Tag der offenen Tür bei der Feuerwehr Bergheim\n\nLiebe Bürgerinnen und Bürger,\n\nam Samstag, dem 14. Juni, laden wir Sie herzlich zu unserem Tag der offenen Tür ein. Das Fest beginnt um 10 Uhr und endet um 17 Uhr. Der Eintritt ist frei.\n\nFür Kinder gibt es viel zu tun: Sie können in unserem großen roten Feuerwehrauto sitzen und mit Wasser spielen. Um 11 Uhr und um 15 Uhr zeigen unsere Feuerwehrleute: So löschen wir ein kleines Feuer.\n\nHaben Sie Hunger? Wir verkaufen Würstchen für 2,50 Euro. Den Kuchen backen die Familien von unseren Feuerwehrleuten. Ein Stück kostet 1,50 Euro.\n\nBitte kommen Sie zu Fuß oder mit dem Fahrrad. Bei der Feuerwehr können Sie nicht parken. Autos parken bitte am Sportplatz. Von dort gehen Sie fünf Minuten.\n\nUnd wenn es regnet? Kein Problem! Dann feiern wir in unserer großen Halle.\n\nIhre Feuerwehr Bergheim",
+        "passage": "Tag der offenen Tür bei der Freiwilligen Feuerwehr Nordstadt\n\nLiebe Bürgerinnen und Bürger,\n\nam Samstag, dem 14. Juni, laden wir Sie herzlich zu unserem Tag der offenen Tür ein. Das Fest beginnt um 10 Uhr und endet um 17 Uhr. Der Eintritt ist frei.\n\nFür Kinder gibt es viel zu tun: Sie können in unserem großen roten Feuerwehrauto sitzen und mit Wasser spielen. Um 11 Uhr und um 15 Uhr zeigen unsere Feuerwehrleute: So löschen wir ein kleines Feuer.\n\nHaben Sie Hunger? Wir verkaufen Würstchen für 2,50 Euro. Den Kuchen backen die Familien von unseren Feuerwehrleuten. Ein Stück kostet 1,50 Euro.\n\nBitte kommen Sie zu Fuß oder mit dem Fahrrad. Bei der Feuerwehr können Sie nicht parken. Autos parken bitte am Sportplatz. Von dort gehen Sie fünf Minuten.\n\nUnd wenn es regnet? Kein Problem! Dann feiern wir in unserer großen Halle.\n\nIhre Freiwillige Feuerwehr Nordstadt",
         "questions": [
           {
             "question": "Das Fest ist …",
@@ -171,13 +171,13 @@
             "evidence": "Das ist im zweiten Stock."
           },
           {
-            "question": "Die Frau geht heute nicht in die Kantine.",
+            "question": "Die Frau isst heute Fisch in der Kantine.",
             "options": [
               "Richtig",
               "Falsch"
             ],
-            "correctIndex": 0,
-            "evidence": "Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht"
+            "correctIndex": 1,
+            "evidence": "Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht, einen Nudelsalat."
           }
         ]
       },
@@ -199,8 +199,8 @@
           "de": "Die Frau an der Rezeption sagt: „Sie haben Zimmer zweihundertvierzehn. Das ist im zweiten Stock.“ Nicht im dritten Stock. Die Aussage ist falsch."
         },
         {
-          "en": "Asked about the canteen, she says: \"Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht.\" So the statement is true.",
-          "de": "Sie sagt: „Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht.“ Sie geht nicht in die Kantine. Die Aussage ist richtig."
+          "en": "The man says there is fish in the canteen, but she answers: \"Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht, einen Nudelsalat.\" So the statement is false.",
+          "de": "In der Kantine gibt es Fisch, aber die Frau sagt: „Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht, einen Nudelsalat.“ Die Aussage ist falsch."
         }
       ]
     },
@@ -243,10 +243,10 @@
             "question": "Ab wann ist die Wohnung frei?",
             "options": [
               "ab dem 1. März",
-              "ab dem 1. April",
-              "ab dem 1. Mai"
+              "ab dem 1. Mai",
+              "ab dem 1. April"
             ],
-            "correctIndex": 1,
+            "correctIndex": 2,
             "evidence": "Sie können am ersten April einziehen."
           },
           {
