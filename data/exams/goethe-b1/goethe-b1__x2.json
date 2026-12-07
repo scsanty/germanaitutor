@@ -1,7 +1,7 @@
 {
   "examId": "goethe-b1__x2",
   "formatId": "goethe-b1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "passage_questions",
@@ -93,29 +93,29 @@
           {
             "question": "In Text 1 geht es um …",
             "options": [
+              "ein Dorf, in dem es nachts weniger Licht gibt.",
               "ein neues Observatorium in einem Dorf.",
-              "ein Dorf, das moderne Straßenlampen verkauft.",
-              "ein Dorf, in dem es nachts weniger Licht gibt."
+              "ein Dorf, das moderne Straßenlampen verkauft."
             ],
-            "correctIndex": 2
+            "correctIndex": 0
           },
           {
             "question": "Am Anfang …",
             "options": [
-              "hatten manche Bewohner Angst, nachts im Dunkeln unterwegs zu sein.",
               "wollten alle Bewohner sofort mitmachen.",
-              "hat das Dorf viel Geld für die neuen Lampen bekommen."
+              "hat das Dorf viel Geld für die neuen Lampen bekommen.",
+              "hatten manche Bewohner Angst, nachts im Dunkeln unterwegs zu sein."
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "question": "Heute …",
             "options": [
               "bleiben alle Lampen im Ort die ganze Nacht aus.",
-              "kommen Besucher, um sich den Himmel anzusehen.",
-              "leitet die Bürgermeisterin Führungen auf dem Hügel."
+              "leitet die Bürgermeisterin Führungen auf dem Hügel.",
+              "kommen Besucher, um sich den Himmel anzusehen."
             ],
-            "correctIndex": 1
+            "correctIndex": 2
           },
           {
             "question": "In Text 2 geht es um …",
@@ -129,26 +129,26 @@
           {
             "question": "Jana Frick …",
             "options": [
+              "muss ihren Platz im Bahnhof nicht selbst bezahlen.",
               "arbeitet inzwischen gar nicht mehr in Frankfurt.",
-              "fährt jetzt jeden Tag nach Frankfurt.",
-              "muss ihren Platz im Bahnhof nicht selbst bezahlen."
+              "fährt jetzt jeden Tag nach Frankfurt."
             ],
-            "correctIndex": 2
+            "correctIndex": 0
           },
           {
             "question": "Im nächsten Frühjahr …",
             "options": [
-              "soll es im Bahnhof ein Café geben.",
               "wird die Miete für die Plätze teurer.",
+              "soll es im Bahnhof ein Café geben.",
               "kann man im Bahnhof wieder Fahrkarten kaufen."
             ],
-            "correctIndex": 0
+            "correctIndex": 1
           }
         ]
       },
       "explanations": [
         {
-          "en": "Since two years the street lamps stay off between 23 and 5 Uhr, and the new lamps give a weak light. There is no observatory, and the village does not sell lamps.",
+          "en": "For two years the street lamps stay off between 23 and 5 Uhr, and the new lamps give a weak light. There is no observatory, and the village does not sell lamps.",
           "de": "Seit zwei Jahren „bleiben die Straßenlampen in dem kleinen Ort zwischen 23 und 5 Uhr dunkel“. Ein Observatorium gibt es nicht, und Lampen verkauft das Dorf nicht."
         },
         {
@@ -242,10 +242,10 @@
     "lesen-4": {
       "taskType": "passage_questions",
       "content": {
-        "passage": "Leserbriefe zum Thema: Sollen Flüge innerhalb von Deutschland verboten werden?\n\nKatrin, 34, Hamburg\nIch fahre für meine Firma jeden Monat nach München, und zwar mit dem Zug. Die Fahrt dauert zwar fast sechs Stunden, aber ich kann die ganze Zeit am Laptop arbeiten. Ein Flugzeug verbraucht auf so einer Strecke viel mehr Energie als ein Zug. Deshalb finde ich: Inlandsflüge sollte man verbieten, wenigstens dort, wo es eine gute Bahnverbindung gibt.\n\nJürgen, 58, Rosenheim\nWer in einer Großstadt wohnt, hat leicht reden. Ich wohne auf dem Land, und bis Berlin muss ich mit dem Zug dreimal umsteigen. Für meine Geschäftsreisen brauche ich das Flugzeug, sonst verliere ich jedes Mal einen ganzen Tag. Ein Verbot würde dem Klima kaum helfen, aber Leuten wie mir das Leben schwer machen.\n\nSelma, 27, Leipzig\nEigentlich fahre ich gern Bahn. Aber im letzten Jahr waren fast alle meine Züge verspätet, und zweimal habe ich deshalb einen wichtigen Termin verpasst. Solange die Bahn so unzuverlässig ist, kann man den Menschen das Fliegen nicht wegnehmen. Ein Verbot halte ich deshalb für den falschen Weg.\n\nFlorian, 41, Köln\nNeulich habe ich gelesen, dass es immer noch Flüge von Köln nach Frankfurt gibt. Mit dem Schnellzug braucht man für diese Strecke nur eine Stunde! Das ist doch verrückt. Solche Flüge sind schlecht für die Umwelt und völlig unnötig. Die Politik sollte sie endlich verbieten.\n\nHeike, 63, Bremen\nFrüher bin ich immer nach München geflogen, wenn ich meine Tochter besucht habe. Letzten Herbst habe ich zum ersten Mal den Nachtzug genommen: Ich bin abends eingestiegen und morgens ausgeruht angekommen. Seitdem vermisse ich das Fliegen überhaupt nicht. Von mir aus kann man diese Flüge ruhig abschaffen.\n\nRainer, 49, Stuttgart\nIch arbeite seit zwanzig Jahren am Flughafen, und viele meiner Kollegen hätten ohne die Inlandsflüge keine Arbeit mehr. Außerdem sollen die Menschen selbst entscheiden, wie sie reisen. Verbote lösen keine Probleme. Besser wäre es, die Bahn billiger zu machen, dann steigen die Leute von allein um.\n\nMarlene, 22, Freiburg\nIch studiere Umweltwissenschaften, und ich weiß, wie viel CO2 ein kurzer Flug produziert. Viele fliegen nur, weil es schneller geht oder weil das Ticket billig ist. Freiwillig ändert sich da wenig. Ich bin klar für ein Verbot, zumindest auf Strecken, die man mit dem Zug in wenigen Stunden schafft.",
+        "passage": "Leserbriefe zum Thema: Sollen Flüge innerhalb von Deutschland verboten werden?\n\nJohanna, 34, Hamburg\nIch fahre für meine Firma jeden Monat nach München, und zwar mit dem Zug. Die Fahrt dauert zwar fast sechs Stunden, aber ich kann die ganze Zeit am Laptop arbeiten. Ein Flugzeug verbraucht auf so einer Strecke viel mehr Energie als ein Zug. Deshalb finde ich: Inlandsflüge sollte man verbieten, wenigstens dort, wo es eine gute Bahnverbindung gibt.\n\nJürgen, 58, Rosenheim\nWer in einer Großstadt wohnt, hat leicht reden. Ich wohne auf dem Land, und bis Berlin muss ich mit dem Zug dreimal umsteigen. Für meine Geschäftsreisen brauche ich das Flugzeug, sonst verliere ich jedes Mal einen ganzen Tag. Ein Verbot würde dem Klima kaum helfen, aber Leuten wie mir das Leben schwer machen.\n\nSelma, 27, Leipzig\nEigentlich fahre ich gern Bahn. Aber im letzten Jahr waren fast alle meine Züge verspätet, und zweimal habe ich deshalb einen wichtigen Termin verpasst. Solange die Bahn so unzuverlässig ist, kann man den Menschen das Fliegen nicht wegnehmen. Ein Verbot halte ich deshalb für den falschen Weg.\n\nFlorian, 44, Köln\nNeulich habe ich gelesen, dass es immer noch Flüge von Köln nach Frankfurt gibt. Mit dem Schnellzug braucht man für diese Strecke nur eine Stunde! Das ist doch verrückt. Solche Flüge sind schlecht für die Umwelt und völlig unnötig. Die Politik sollte sie endlich verbieten.\n\nHeike, 66, Bremen\nFrüher bin ich immer nach München geflogen, wenn ich meine Tochter besucht habe. Letzten Herbst habe ich zum ersten Mal den Nachtzug genommen: Ich bin abends eingestiegen und morgens ausgeruht angekommen. Seitdem vermisse ich das Fliegen überhaupt nicht. Von mir aus kann man diese Flüge ruhig abschaffen.\n\nRainer, 49, Stuttgart\nIch arbeite seit zwanzig Jahren am Flughafen, und viele meiner Kollegen hätten ohne die Inlandsflüge keine Arbeit mehr. Außerdem sollen die Menschen selbst entscheiden, wie sie reisen. Verbote lösen keine Probleme. Besser wäre es, die Bahn billiger zu machen, dann steigen die Leute von allein um.\n\nMarlene, 22, Göttingen\nIch studiere Umweltwissenschaften, und ich weiß, wie viel CO2 ein kurzer Flug produziert. Viele fliegen nur, weil es schneller geht oder weil das Ticket billig ist. Freiwillig ändert sich da wenig. Ich bin klar für ein Verbot, zumindest auf Strecken, die man mit dem Zug in wenigen Stunden schafft.",
         "questions": [
           {
-            "question": "Ist Katrin für ein Verbot von Flügen innerhalb Deutschlands?",
+            "question": "Ist Johanna für ein Verbot von Flügen innerhalb Deutschlands?",
             "options": [
               "Ja",
               "Nein"
@@ -304,8 +304,8 @@
       },
       "explanations": [
         {
-          "en": "Yes. Katrin takes the train and says: „Inlandsflüge sollte man verbieten, wenigstens dort, wo es eine gute Bahnverbindung gibt.“",
-          "de": "Ja. Katrin schreibt: „Inlandsflüge sollte man verbieten, wenigstens dort, wo es eine gute Bahnverbindung gibt.“"
+          "en": "Yes. Johanna takes the train and says: „Inlandsflüge sollte man verbieten, wenigstens dort, wo es eine gute Bahnverbindung gibt.“",
+          "de": "Ja. Johanna schreibt: „Inlandsflüge sollte man verbieten, wenigstens dort, wo es eine gute Bahnverbindung gibt.“"
         },
         {
           "en": "No. Jürgen needs the plane for business trips: „Ein Verbot würde dem Klima kaum helfen, aber Leuten wie mir das Leben schwer machen.“",
@@ -336,7 +336,7 @@
     "lesen-5": {
       "taskType": "passage_questions",
       "content": {
-        "passage": "Jugendherberge Burg Falkenstein – Hausordnung\n\nLiebe Gäste,\nherzlich willkommen auf Burg Falkenstein! Damit sich alle bei uns wohlfühlen, bitten wir Sie, die folgenden Regeln zu beachten.\n\nAnreise und Abreise\nIhr Zimmer ist am Anreisetag ab 15 Uhr für Sie bereit. Am Abreisetag müssen die Zimmer bis 10 Uhr frei sein. Wenn Sie danach noch einen Ausflug machen möchten, können Sie Ihr Gepäck kostenlos in unserem Gepäckraum neben der Rezeption lassen. Bitte holen Sie es bis spätestens 18 Uhr ab.\n\nBettwäsche und Handtücher\nBettwäsche ist im Übernachtungspreis enthalten. Handtücher können Sie an der Rezeption für 3 Euro leihen. Bitte ziehen Sie am Abreisetag Ihre Betten selbst ab und bringen Sie die Wäsche zu den Wäschewagen im Flur.\n\nMahlzeiten\nDas Frühstück gibt es täglich von 7.30 bis 9 Uhr im Speisesaal. Wer tagsüber unterwegs ist, kann ein Lunchpaket bekommen. Bitte bestellen Sie es bis 18 Uhr am Abend vorher an der Rezeption; am Morgen selbst ist keine Bestellung mehr möglich. Eigene Lebensmittel dürfen Sie gern mitbringen. Kochen und essen können Sie damit in der Gästeküche im Erdgeschoss. In den Zimmern ist Essen nicht erlaubt.\n\nNachtruhe\nVon 22 bis 7 Uhr ist Nachtruhe. Um 23 Uhr wird die Haupttür abgeschlossen. Sie können aber auch später zurückkommen: Bei der Anreise bekommen alle Gäste einen Zahlencode, mit dem sie die Seitentür am Parkplatz öffnen können. Bitte geben Sie diesen Code nicht an andere Personen weiter.\n\nSchlüsselkarten\nMit Ihrer Schlüsselkarte öffnen Sie Ihr Zimmer. Wenn Sie die Karte verlieren, berechnen wir 10 Euro für eine neue Karte.\n\nWir wünschen Ihnen einen schönen Aufenthalt!\nIhr Team der Jugendherberge Burg Falkenstein",
+        "passage": "Jugendherberge Burg Falkenstein – Hausordnung\n\nLiebe Gäste,\nherzlich willkommen auf Burg Falkenstein! Bitte lesen Sie die folgenden Regeln, damit Ihr Aufenthalt für alle angenehm wird.\n\nAnreise und Abreise\nIhr Zimmer ist am Anreisetag ab 15 Uhr für Sie bereit. Am Abreisetag müssen die Zimmer bis 10 Uhr frei sein. Wenn Sie danach noch einen Ausflug machen möchten, können Sie Ihr Gepäck kostenlos in unserem Gepäckraum neben der Rezeption lassen. Bitte holen Sie es bis spätestens 18 Uhr ab.\n\nBettwäsche und Handtücher\nBettwäsche ist im Übernachtungspreis enthalten. Handtücher können Sie an der Rezeption für 3 Euro leihen. Bitte ziehen Sie am Abreisetag Ihre Betten selbst ab und bringen Sie die Wäsche zu den Wäschewagen im Flur.\n\nMahlzeiten\nDas Frühstück gibt es täglich von 7.30 bis 9 Uhr im Speisesaal. Wer tagsüber unterwegs ist, kann ein Lunchpaket bekommen. Bitte bestellen Sie es bis 18 Uhr am Abend vorher an der Rezeption; am Morgen selbst ist keine Bestellung mehr möglich. Eigene Lebensmittel dürfen Sie gern mitbringen. Kochen und essen können Sie damit in der Gästeküche im Erdgeschoss. In den Zimmern ist Essen nicht erlaubt.\n\nNachtruhe\nVon 22 bis 7 Uhr ist Nachtruhe. Um 23 Uhr wird die Haupttür abgeschlossen. Sie können aber auch später zurückkommen: Bei der Anreise bekommen alle Gäste einen Zahlencode, mit dem sie die Seitentür am Parkplatz öffnen können. Bitte geben Sie diesen Code nicht an andere Personen weiter.\n\nWir wünschen Ihnen einen schönen Aufenthalt!\nIhr Team der Jugendherberge Burg Falkenstein",
         "questions": [
           {
             "question": "Am Abreisetag …",
@@ -398,16 +398,16 @@
     "hoeren-1": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Sprecherin f] Eine Information der Stadtwerke: Der Wertstoffhof in der Industriestraße hat ab nächster Woche neue Öffnungszeiten. Er ist dann auch am Samstagvormittag geöffnet, dafür bleibt er montags geschlossen.\n[Sprecherin f] Alte Elektrogeräte wie Toaster, Handys oder Computer können Sie dort weiterhin kostenlos abgeben. Für Sperrmüll, zum Beispiel alte Sofas oder Schränke, zahlen Sie ab sofort zehn Euro pro Kubikmeter.\n[Ansage f] Text 2.\n[Sprecher m] Und jetzt Nachrichten aus der Stadt. Ab dem ersten Juli dürfen Leihroller mit Elektromotor in der Innenstadt nicht mehr einfach auf dem Gehweg abgestellt werden.\n[Sprecher m] Wer seine Fahrt beenden will, muss den Roller auf einer der vierzig markierten Parkflächen abstellen. Sonst läuft die Miete weiter, und der Verleiher berechnet zusätzlich fünfzehn Euro.\n[Sprecher m] Die Stadt reagiert damit auf viele Beschwerden von Fußgängern, vor allem von Menschen mit Kinderwagen oder Rollstuhl.\n[Ansage f] Text 3.\n[Moderatorin f] Zeit für unseren Digitaltipp. Viele Menschen nutzen im Café oder am Bahnhof das kostenlose Internet. Das ist praktisch, aber nicht immer sicher.\n[Moderatorin f] Unser Rat: Erledigen Sie in einem offenen Netz keine Bankgeschäfte und kaufen Sie dort nichts ein. Benutzen Sie dafür lieber die mobilen Daten Ihres Handys.\n[Moderatorin f] Und schalten Sie die automatische Verbindung mit offenen Netzen aus. Wie das geht, erklären wir Ihnen Schritt für Schritt auf unserer Internetseite.\n[Ansage f] Text 4.\n[Moderator m] Heute Abend um acht geht es in unserer Sendung Berufsstart um Ausbildungsplätze im Handwerk. Viele Betriebe in der Region finden keine Auszubildenden, zum Beispiel Bäckereien, Dachdecker und Elektrofirmen.\n[Moderator m] Im Studio sitzen zwei Ausbilder und eine junge Elektrikerin. Sie beantworten die Fragen von Jugendlichen, aber auch von Eltern, die ihren Kindern bei der Berufswahl helfen möchten.\n[Moderator m] Schicken Sie uns Ihre Fragen bitte nicht per E-Mail, sondern rufen Sie während der Sendung direkt bei uns im Studio an.\n[Ansage f] Text 5.\n[Sprecherin f] Machen Sie mit bei der großen Vogelzählung! Am kommenden Wochenende sollen möglichst viele Menschen eine Stunde lang die Vögel in ihrem Garten, auf dem Balkon oder im Park zählen.\n[Sprecherin f] Besondere Kenntnisse brauchen Sie dafür nicht. Auf der Internetseite des Naturschutzbundes finden Sie Bilder der häufigsten Vögel.\n[Sprecherin f] Ihre Ergebnisse können Sie bis zum zwanzigsten Mai im Internet melden. Unter allen Teilnehmern verlosen wir zehn Ferngläser.",
+        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Sprecherin f] Eine Information der Stadtwerke: Der Wertstoffhof in der Industriestraße hat ab nächster Woche neue Öffnungszeiten. Er öffnet dann von Dienstag bis Freitag schon um sieben Uhr, dafür schließt er abends eine Stunde früher, um siebzehn Uhr.\n[Sprecherin f] Alte Elektrogeräte wie Toaster, Handys oder Computer können Sie dort weiterhin kostenlos abgeben. Für Sperrmüll, zum Beispiel alte Sofas oder Schränke, zahlen Sie ab sofort zehn Euro pro Kubikmeter.\n[Ansage f] Text 2.\n[Sprecher m] Und jetzt Nachrichten aus der Stadt. Ab dem ersten Juli dürfen Leihroller mit Elektromotor in der Innenstadt nicht mehr einfach auf dem Gehweg abgestellt werden.\n[Sprecher m] Wer seine Fahrt beenden will, muss den Roller auf einer der vierzig markierten Parkflächen abstellen. Sonst läuft die Miete weiter, und der Verleiher berechnet zusätzlich fünfzehn Euro.\n[Sprecher m] Die Stadt reagiert damit auf viele Beschwerden von Fußgängern, vor allem von Menschen mit Kinderwagen oder Rollstuhl.\n[Ansage f] Text 3.\n[Moderatorin f] Zeit für unseren Digitaltipp. Viele Menschen nutzen im Café oder am Bahnhof das kostenlose Internet. Das ist praktisch, aber nicht immer sicher.\n[Moderatorin f] Unser Rat: Erledigen Sie in einem offenen Netz keine Bankgeschäfte und kaufen Sie dort nichts ein. Benutzen Sie dafür lieber die mobilen Daten Ihres Handys.\n[Moderatorin f] Und schalten Sie die automatische Verbindung mit offenen Netzen aus. Wie das geht, erklären wir Ihnen Schritt für Schritt auf unserer Internetseite.\n[Ansage f] Text 4.\n[Moderator m] Heute Abend um acht geht es in unserer Sendung Berufsstart um Ausbildungsplätze im Handwerk. Viele Betriebe in der Region finden keine Auszubildenden, zum Beispiel Bäckereien, Dachdecker und Elektrofirmen.\n[Moderator m] Im Studio sitzen zwei Ausbilder und eine junge Elektrikerin. Sie beantworten die Fragen von Jugendlichen, aber auch von Eltern, die ihren Kindern bei der Berufswahl helfen möchten.\n[Moderator m] Schicken Sie uns Ihre Fragen bitte nicht per E-Mail, sondern rufen Sie während der Sendung direkt bei uns im Studio an.\n[Ansage f] Text 5.\n[Sprecherin f] Machen Sie mit bei der großen Vogelzählung! Am kommenden Wochenende sollen möglichst viele Menschen eine Stunde lang die Vögel in ihrem Garten, auf dem Balkon oder im Park zählen.\n[Sprecherin f] Besondere Kenntnisse brauchen Sie dafür nicht. Auf der Internetseite des Naturschutzbundes finden Sie Bilder der häufigsten Vögel.\n[Sprecherin f] Ihre Ergebnisse können Sie bis zum zwanzigsten Mai im Internet melden. Unter allen Teilnehmern verlosen wir zehn Ferngläser.",
         "questions": [
           {
-            "question": "Der Wertstoffhof hat bald auch am Wochenende geöffnet.",
+            "question": "Der Wertstoffhof öffnet bald morgens früher als bisher.",
             "options": [
               "Richtig",
               "Falsch"
             ],
             "correctIndex": 0,
-            "evidence": "Er ist dann auch am Samstagvormittag geöffnet"
+            "evidence": "Er öffnet dann von Dienstag bis Freitag schon um sieben Uhr"
           },
           {
             "question": "Was kann man im Wertstoffhof kostenlos abgeben?",
@@ -499,8 +499,8 @@
       },
       "explanations": [
         {
-          "en": "True. From next week it is „auch am Samstagvormittag geöffnet“; Saturday is part of the weekend. It closes on Mondays instead.",
-          "de": "Richtig. Der Wertstoffhof ist „auch am Samstagvormittag geöffnet“. Dafür bleibt er montags geschlossen."
+          "en": "True. From next week it opens „von Dienstag bis Freitag schon um sieben Uhr“; in return it closes an hour earlier in the evening.",
+          "de": "Richtig. Er öffnet „von Dienstag bis Freitag schon um sieben Uhr“. Dafür schließt er abends eine Stunde früher."
         },
         {
           "en": "Old electrical devices such as toasters, mobile phones or computers are free. Bulky waste such as sofas or cupboards now costs ten euros per cubic metre.",
@@ -1042,11 +1042,11 @@
             ]
           }
         ],
-        "examinerIntro": "Wir kommen zu Teil 2. Sie präsentieren jetzt Ihr Thema „Online lernen oder im Kursraum?“. Ihre Präsentation hat fünf Schritte; die Folien helfen Ihnen. Sprechen Sie bitte etwa drei bis vier Minuten. Ihr Partner hört zu. Bitte beginnen Sie.",
+        "examinerIntro": "Wir kommen zu Teil 2. Sie präsentieren jetzt Ihr Thema „Online lernen oder im Kursraum?“. Ihre Präsentation hat fünf Schritte; die Folien helfen Ihnen. Sprechen Sie bitte etwa drei bis vier Minuten. Ihre Partnerin hört zu. Bitte beginnen Sie.",
         "partner": {
-          "name": "Matteo",
-          "gender": "m",
-          "profile": "Matteo ist 33, kommt aus Italien und arbeitet als Koch. Er hört aufmerksam zu und unterbricht nicht. Zwischen den Teilen sagt er höchstens ganz kurz etwas wie „Mhm, verstehe.“ oder „Und wie ist das bei dir zu Hause?“, damit du weitersprichst. Feedback und Fragen kommen erst in Teil 3."
+          "name": "Lucía",
+          "gender": "f",
+          "profile": "Lucía ist 36, kommt aus Mexiko und arbeitet als Ingenieurin in einer Firma bei Stuttgart. Während deiner Präsentation macht sie sich leise Notizen für ihre Rückmeldung und lässt dich in Ruhe ausreden. Wenn du eine längere Pause machst, nickt sie nur oder fragt kurz: „Wie lernt man das in deinem Land?“ Ihre Rückmeldung und ihre Frage hebt sie sich für Teil 3 auf."
         },
         "turns": 4
       },

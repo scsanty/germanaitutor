@@ -1,7 +1,7 @@
 {
   "examId": "goethe-b1__x1",
   "formatId": "goethe-b1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "passage_questions",
@@ -336,23 +336,23 @@
     "lesen-5": {
       "taskType": "passage_questions",
       "content": {
-        "passage": "StadtAuto Neuburg – Nutzungsbedingungen für Mitglieder\n\nAnmeldung\nMitglied werden kann jede Person ab 21 Jahren, die seit mindestens zwei Jahren einen Führerschein hat. Bitte kommen Sie zur Anmeldung mit Ihrem Führerschein und Ihrem Personalausweis persönlich in unser Kundenbüro. Eine Anmeldung nur über das Internet ist leider nicht möglich. Die Aufnahmegebühr beträgt einmalig 50 Euro.\n\nBuchung und Stornierung\nSie buchen ein Fahrzeug über unsere App oder telefonisch. Buchungen sind bis zu vier Wochen im Voraus möglich. Wenn Sie eine Buchung bis spätestens eine Stunde vor Fahrtbeginn stornieren, zahlen Sie nichts. Bei einer späteren Stornierung berechnen wir die Hälfte des Fahrpreises.\n\nWährend der Fahrt\nIn allen Fahrzeugen ist das Rauchen verboten. Tiere dürfen nur in einer geschlossenen Transportbox mitfahren. Ist der Tank weniger als ein Viertel voll, tanken Sie bitte mit der Tankkarte, die im Handschuhfach liegt. Die Kosten für das Benzin übernehmen wir; sie sind im Fahrpreis bereits enthalten.\n\nRückgabe\nBitte bringen Sie das Fahrzeug pünktlich zu seinem Stellplatz zurück. Wenn Sie merken, dass Sie später kommen, können Sie die Buchung rechtzeitig in der App verlängern, falls das Auto danach nicht schon von einem anderen Mitglied gebucht ist. Wer zu spät kommt, ohne die Buchung zu verlängern, zahlt 15 Euro für jede angefangene halbe Stunde. Schäden am Fahrzeug melden Sie bitte immer vor Beginn der Fahrt über unsere Servicenummer.",
+        "passage": "StadtAuto Neuburg – Nutzungsbedingungen für Mitglieder\n\nAnmeldung\nMitglied werden kann jede Person ab 21 Jahren, die seit mindestens zwei Jahren einen Führerschein hat. Sie können sich online oder in unserem Kundenbüro anmelden; bitte halten Sie Führerschein und Personalausweis bereit. Die Aufnahmegebühr beträgt einmalig 50 Euro.\n\nBuchung und Stornierung\nSie buchen ein Fahrzeug über unsere App oder telefonisch. Buchungen sind bis zu vier Wochen im Voraus möglich. Wenn Sie eine Buchung bis spätestens eine Stunde vor Fahrtbeginn stornieren, zahlen Sie nichts. Bei einer späteren Stornierung berechnen wir die Hälfte des Fahrpreises.\n\nWährend der Fahrt\nIn allen Fahrzeugen ist das Rauchen verboten. Tiere dürfen nur in einer geschlossenen Transportbox mitfahren. Ist der Tank weniger als ein Viertel voll, tanken Sie bitte mit der Tankkarte, die im Handschuhfach liegt. Die Kosten für das Benzin übernehmen wir; sie sind im Fahrpreis bereits enthalten.\n\nRückgabe\nBitte bringen Sie das Fahrzeug pünktlich zu seinem Stellplatz zurück. Wenn Sie merken, dass Sie später kommen, können Sie die Buchung rechtzeitig in der App verlängern, falls das Auto danach nicht schon von einem anderen Mitglied gebucht ist. Wer zu spät kommt, ohne die Buchung zu verlängern, zahlt 15 Euro für jede angefangene halbe Stunde. Schäden am Fahrzeug melden Sie bitte immer vor Beginn der Fahrt über unsere Servicenummer.",
         "questions": [
           {
             "question": "Wer Mitglied werden möchte, …",
             "options": [
-              "kann sich einfach online anmelden.",
-              "muss persönlich ins Kundenbüro kommen.",
-              "braucht seit fünf Jahren einen Führerschein."
+              "kann das schon mit 18 Jahren.",
+              "muss seit mindestens zwei Jahren einen Führerschein haben.",
+              "zahlt jeden Monat 50 Euro Aufnahmegebühr."
             ],
             "correctIndex": 1
           },
           {
-            "question": "Wer seine Buchung eine halbe Stunde vor der Fahrt storniert, …",
+            "question": "Tiere …",
             "options": [
-              "muss nichts bezahlen.",
-              "bezahlt den ganzen Fahrpreis.",
-              "bezahlt die Hälfte des Fahrpreises."
+              "dürfen nicht mitfahren.",
+              "kosten 15 Euro extra.",
+              "dürfen nur in einer geschlossenen Box mitfahren."
             ],
             "correctIndex": 2
           },
@@ -378,12 +378,12 @@
       },
       "explanations": [
         {
-          "en": "b: „Bitte kommen Sie zur Anmeldung … persönlich in unser Kundenbüro. Eine Anmeldung nur über das Internet ist leider nicht möglich.“ Two years with a licence are enough.",
-          "de": "b: „Bitte kommen Sie zur Anmeldung … persönlich in unser Kundenbüro.“ Eine Anmeldung nur über das Internet ist nicht möglich."
+          "en": "b: „Mitglied werden kann jede Person ab 21 Jahren, die seit mindestens zwei Jahren einen Führerschein hat.“ The 50 euros are a one-off fee („einmalig“), not monthly.",
+          "de": "b: „Mitglied werden kann jede Person ab 21 Jahren, die seit mindestens zwei Jahren einen Führerschein hat.“ Die 50 Euro zahlt man nur einmal, nicht jeden Monat."
         },
         {
-          "en": "c: free cancellation is only possible up to one hour before; „Bei einer späteren Stornierung berechnen wir die Hälfte des Fahrpreises.“",
-          "de": "c: Kostenlos ist es nur bis eine Stunde vorher. „Bei einer späteren Stornierung berechnen wir die Hälfte des Fahrpreises.“"
+          "en": "c: „Tiere dürfen nur in einer geschlossenen Transportbox mitfahren.“ Animals are allowed, and no extra charge is mentioned.",
+          "de": "c: „Tiere dürfen nur in einer geschlossenen Transportbox mitfahren.“ Tiere sind also erlaubt, und von zusätzlichen Kosten steht nichts im Text."
         },
         {
           "en": "a: „Die Kosten für das Benzin übernehmen wir; sie sind im Fahrpreis bereits enthalten.“",
