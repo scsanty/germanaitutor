@@ -1,0 +1,422 @@
+{
+  "examId": "generic-a1__x1",
+  "formatId": "generic-a1",
+  "version": "1",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Liebe Leserinnen und Leser, ab dem 1. März ist die Stadtbibliothek auch am Samstag geöffnet, von 10 bis 14 Uhr. Von Montag bis Freitag bleiben die Zeiten gleich: 9 bis 18 Uhr. Am Samstag können Sie Bücher ausleihen und zurückgeben. Auch das Lesecafé ist dann offen. Ihre Stadtbibliothek",
+          "Hallo Herr Nowak, heute Vormittag war der Paketbote da, aber Sie waren nicht zu Hause. Jetzt habe ich Ihr Paket. Es ist groß und ein bisschen schwer. Sie können es heute ab 17 Uhr bei mir holen. Ich wohne im Erdgeschoss links. Klingeln Sie einfach! Viele Grüße, Petra Lang",
+          "Yoga im Stadtpark! Jeden Dienstag um 18 Uhr machen wir eine Stunde Yoga auf der großen Wiese. Alle können mitmachen: Männer und Frauen, Jung und Alt. Sie bezahlen nichts. Bringen Sie bitte eine Matte und eine Flasche Wasser mit. Bei Regen machen wir leider kein Yoga. Ihr Sportverein Grün-Weiß",
+          "Wir ziehen nach Österreich und können unser Sofa nicht mitnehmen. Es ist grau, drei Meter lang und erst ein Jahr alt. Drei Personen sitzen gut darauf. Das Sofa kostet nur 150 Euro. Sie müssen es aber selbst abholen, im 3. Stock ohne Aufzug. Rufen Sie uns bitte am Abend an. Familie Brandt",
+          "Liebe Eltern, am Mittwoch, dem 8. Mai, kommt Herr Lenz in den Kindergarten. Er macht schon seit vielen Jahren die Fotos von unseren Kindern. Bitte bringen Sie Ihr Kind an diesem Tag schon um 8:30 Uhr. Die Fotos sind nach zwei Wochen fertig. Ein Foto kostet 5 Euro. Ihr Kita-Team Sonnenblume"
+        ],
+        "targets": [
+          "Ein Paket ist bei der Nachbarin",
+          "Neuer Fotograf in der Stadt",
+          "Sofa für wenig Geld",
+          "Fototag im Kindergarten",
+          "Bibliothek jetzt auch am Samstag offen",
+          "Yoga nur für Frauen",
+          "Sport im Park ohne Kosten"
+        ],
+        "answers": [
+          4,
+          0,
+          6,
+          2,
+          3
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1 says the library is now also open on Saturdays: \"ab dem 1. März ist die Stadtbibliothek auch am Samstag geöffnet\". So the heading is e.",
+          "de": "Im Text steht: „ab dem 1. März ist die Stadtbibliothek auch am Samstag geöffnet“. Das passt zu e."
+        },
+        {
+          "en": "Text 2: the neighbour Petra Lang has Mr Nowak's parcel: \"Jetzt habe ich Ihr Paket. … Sie können es heute ab 17 Uhr bei mir holen.\" So the heading is a.",
+          "de": "Petra Lang schreibt: „Jetzt habe ich Ihr Paket.“ und „Sie können es heute ab 17 Uhr bei mir holen.“ Das passt zu a."
+        },
+        {
+          "en": "Text 3: yoga in the park costs nothing: \"Sie bezahlen nichts.\" It is for everyone, \"Männer und Frauen\", so f is wrong. The heading is g.",
+          "de": "Das Yoga im Park kostet nichts: „Sie bezahlen nichts.“ Es ist für „Männer und Frauen“, also passt f nicht. Richtig ist g."
+        },
+        {
+          "en": "Text 4: the Brandt family is selling their sofa: \"Das Sofa kostet nur 150 Euro.\" So the heading is c.",
+          "de": "Familie Brandt verkauft das Sofa: „Das Sofa kostet nur 150 Euro.“ Das ist wenig Geld. Das passt zu c."
+        },
+        {
+          "en": "Text 5: the photographer comes to the kindergarten on Wednesday. He is not new: \"Er macht schon seit vielen Jahren die Fotos von unseren Kindern.\" So b is wrong and the heading is d.",
+          "de": "Herr Lenz kommt am Mittwoch in den Kindergarten und macht Fotos. Er ist nicht neu: „Er macht schon seit vielen Jahren die Fotos von unseren Kindern.“ b passt nicht. Richtig ist d."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Tag der offenen Tür bei der Feuerwehr Bergheim\n\nLiebe Bürgerinnen und Bürger,\n\nam Samstag, dem 14. Juni, laden wir Sie herzlich zu unserem Tag der offenen Tür ein. Das Fest beginnt um 10 Uhr und endet um 17 Uhr. Der Eintritt ist frei.\n\nFür Kinder gibt es viel zu tun: Sie können in unserem großen roten Feuerwehrauto sitzen und mit Wasser spielen. Um 11 Uhr und um 15 Uhr zeigen unsere Feuerwehrleute: So löschen wir ein kleines Feuer.\n\nHaben Sie Hunger? Wir verkaufen Würstchen für 2,50 Euro. Den Kuchen backen die Familien von unseren Feuerwehrleuten. Ein Stück kostet 1,50 Euro.\n\nBitte kommen Sie zu Fuß oder mit dem Fahrrad. Bei der Feuerwehr können Sie nicht parken. Autos parken bitte am Sportplatz. Von dort gehen Sie fünf Minuten.\n\nUnd wenn es regnet? Kein Problem! Dann feiern wir in unserer großen Halle.\n\nIhre Feuerwehr Bergheim",
+        "questions": [
+          {
+            "question": "Das Fest ist …",
+            "options": [
+              "am Samstag von 10 bis 15 Uhr.",
+              "am Samstag von 10 bis 17 Uhr.",
+              "am Sonntag von 11 bis 17 Uhr."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Die Kinder können …",
+            "options": [
+              "im Feuerwehrauto sitzen.",
+              "ein kleines Feuer löschen.",
+              "Kuchen backen."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was kostet ein Stück Kuchen?",
+            "options": [
+              "2,50 Euro",
+              "nichts",
+              "1,50 Euro"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Mit dem Auto parkt man …",
+            "options": [
+              "am Sportplatz.",
+              "bei der Feuerwehr.",
+              "vor der Schule."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Wenn es regnet, …",
+            "options": [
+              "gibt es kein Fest.",
+              "beginnt das Fest später.",
+              "ist das Fest in der Halle."
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The text says: \"Das Fest beginnt um 10 Uhr und endet um 17 Uhr\", on Saturday 14 June. 15 Uhr is the time of the second fire show, not the end.",
+          "de": "Im Text steht: „Das Fest beginnt um 10 Uhr und endet um 17 Uhr.“ Es ist am Samstag. Um 15 Uhr ist nur die zweite Vorführung."
+        },
+        {
+          "en": "Children \"können in unserem großen roten Feuerwehrauto sitzen\". The firefighters put out the small fire, and the families bake the cake.",
+          "de": "Die Kinder „können in unserem großen roten Feuerwehrauto sitzen“. Das Feuer löschen die Feuerwehrleute, den Kuchen backen die Familien."
+        },
+        {
+          "en": "\"Ein Stück kostet 1,50 Euro.\" 2,50 Euro is the price of a sausage, and only the entry is free.",
+          "de": "„Ein Stück kostet 1,50 Euro.“ 2,50 Euro kostet ein Würstchen. Nur der Eintritt ist frei."
+        },
+        {
+          "en": "\"Bei der Feuerwehr können Sie nicht parken. Autos parken bitte am Sportplatz.\"",
+          "de": "„Bei der Feuerwehr können Sie nicht parken. Autos parken bitte am Sportplatz.“"
+        },
+        {
+          "en": "\"Und wenn es regnet? Kein Problem! Dann feiern wir in unserer großen Halle.\"",
+          "de": "„Und wenn es regnet? Kein Problem! Dann feiern wir in unserer großen Halle.“"
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Frau f] Guten Morgen. Mein Name ist Kowalski. Ich habe um neun Uhr einen Termin bei Doktor Haas.\n[Mitarbeiter m] Guten Morgen, Frau Kowalski. Ihre Karte, bitte. Danke. Doktor Haas hat heute viele Patienten. Bitte nehmen Sie im Wartezimmer Platz. Es dauert ungefähr zwanzig Minuten.\n[Frau f] Okay, kein Problem.\n[Ansage f] Text 2.\n[Mitarbeiterin f] Guten Tag. Was möchten Sie trinken?\n[Mann m] Einen Tee mit Zitrone, bitte.\n[Mitarbeiterin f] Möchten Sie auch einen Kaffee? Wir haben heute frischen Kuchen.\n[Mann m] Nein, danke. Kaffee trinke ich nur am Morgen. Aber ein Stück Apfelkuchen nehme ich gern.\n[Ansage f] Text 3.\n[Frau f] Entschuldigung, die Hose ist zu klein. Haben Sie die Hose auch in Größe vierzig?\n[Mitarbeiter m] Einen Moment, bitte. Ja, hier ist sie, in Größe vierzig.\n[Frau f] Danke. Haben Sie sie auch in Blau?\n[Mitarbeiter m] Nein, in Blau leider nicht. Nur in Schwarz.\n[Ansage f] Text 4.\n[Mann m] Guten Abend. Ich habe ein Zimmer reserviert. Mein Name ist Okafor.\n[Mitarbeiterin f] Guten Abend, Herr Okafor. Sie haben Zimmer zweihundertvierzehn. Das ist im zweiten Stock. Der Aufzug ist dort links.\n[Mann m] Danke. Und wann gibt es Frühstück?\n[Mitarbeiterin f] Von sieben bis zehn Uhr, hier im Erdgeschoss.\n[Ansage f] Text 5.\n[Mann m] Kommst du mit in die Kantine? Heute gibt es Fisch.\n[Frau f] Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht, einen Nudelsalat.\n[Mann m] Okay, dann bis später!",
+        "questions": [
+          {
+            "question": "Frau Kowalski muss ungefähr zwanzig Minuten warten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Es dauert ungefähr zwanzig Minuten."
+          },
+          {
+            "question": "Der Mann bestellt einen Kaffee.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Kaffee trinke ich nur am Morgen."
+          },
+          {
+            "question": "Die Hose ist der Frau zu klein.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "die Hose ist zu klein."
+          },
+          {
+            "question": "Das Zimmer von Herrn Okafor ist im dritten Stock.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Das ist im zweiten Stock."
+          },
+          {
+            "question": "Die Frau geht heute nicht in die Kantine.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The man at the practice says: \"Bitte nehmen Sie im Wartezimmer Platz. Es dauert ungefähr zwanzig Minuten.\" So the statement is true.",
+          "de": "Der Mitarbeiter sagt: „Bitte nehmen Sie im Wartezimmer Platz. Es dauert ungefähr zwanzig Minuten.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "He orders tea with lemon and says no to coffee: \"Nein, danke. Kaffee trinke ich nur am Morgen.\" So the statement is false.",
+          "de": "Er bestellt Tee mit Zitrone. Kaffee möchte er nicht: „Nein, danke. Kaffee trinke ich nur am Morgen.“ Die Aussage ist falsch."
+        },
+        {
+          "en": "The woman says: \"Entschuldigung, die Hose ist zu klein.\" and asks for size 40. So the statement is true.",
+          "de": "Die Frau sagt: „Entschuldigung, die Hose ist zu klein.“ Sie möchte Größe vierzig. Die Aussage ist richtig."
+        },
+        {
+          "en": "The woman at reception says room 214 is \"im zweiten Stock\", on the second floor, not the third. So the statement is false.",
+          "de": "Die Frau an der Rezeption sagt: „Sie haben Zimmer zweihundertvierzehn. Das ist im zweiten Stock.“ Nicht im dritten Stock. Die Aussage ist falsch."
+        },
+        {
+          "en": "Asked about the canteen, she says: \"Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht.\" So the statement is true.",
+          "de": "Sie sagt: „Nein, heute nicht. Ich habe mein Essen von zu Hause mitgebracht.“ Sie geht nicht in die Kantine. Die Aussage ist richtig."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Herr Vogel m] Guten Tag, Frau Haddad. Kommen Sie bitte herein. Hier ist die Wohnung.\n[Frau Haddad f] Guten Tag, Herr Vogel. Oh, die Wohnung ist schön hell! In der Anzeige steht: zwei Zimmer. Ist das richtig?\n[Herr Vogel m] Nein, das ist nicht richtig. Die Wohnung hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und ein kleines Kinderzimmer.\n[Frau Haddad f] Super, ich habe eine Tochter. Und wie hoch ist die Miete?\n[Herr Vogel m] Die Miete ist siebenhundertzwanzig Euro im Monat, mit Heizung und Wasser.\n[Frau Haddad f] Gut. Gibt es auch einen Balkon?\n[Herr Vogel m] Nein, einen Balkon gibt es leider nicht. Aber hinter dem Haus ist ein Garten. Den Garten können alle Mieter benutzen.\n[Frau Haddad f] Das ist schön. Meine Tochter spielt gern draußen. Wann ist die Wohnung frei? Ab März?\n[Herr Vogel m] Nein, im März noch nicht. Die alte Mieterin wohnt bis Ende März hier. Sie können am ersten April einziehen.\n[Frau Haddad f] Das passt gut. Und darf ich hier ein Tier haben? Ich habe eine Katze.\n[Herr Vogel m] Eine Katze ist kein Problem. Aber einen Hund möchte ich in der Wohnung nicht.\n[Frau Haddad f] Ich habe keinen Hund. Danke, Herr Vogel. Ich rufe Sie morgen an.",
+        "questions": [
+          {
+            "question": "Wie viele Zimmer hat die Wohnung?",
+            "options": [
+              "zwei Zimmer",
+              "vier Zimmer",
+              "drei Zimmer"
+            ],
+            "correctIndex": 2,
+            "evidence": "Die Wohnung hat drei Zimmer"
+          },
+          {
+            "question": "Wie viel kostet die Wohnung im Monat?",
+            "options": [
+              "720 Euro",
+              "620 Euro",
+              "750 Euro"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Miete ist siebenhundertzwanzig Euro im Monat"
+          },
+          {
+            "question": "Was gibt es hinter dem Haus?",
+            "options": [
+              "einen Parkplatz",
+              "einen Garten",
+              "einen Spielplatz"
+            ],
+            "correctIndex": 1,
+            "evidence": "Aber hinter dem Haus ist ein Garten."
+          },
+          {
+            "question": "Ab wann ist die Wohnung frei?",
+            "options": [
+              "ab dem 1. März",
+              "ab dem 1. April",
+              "ab dem 1. Mai"
+            ],
+            "correctIndex": 1,
+            "evidence": "Sie können am ersten April einziehen."
+          },
+          {
+            "question": "Welches Tier darf Frau Haddad in der Wohnung haben?",
+            "options": [
+              "eine Katze",
+              "einen Hund",
+              "kein Tier"
+            ],
+            "correctIndex": 0,
+            "evidence": "Eine Katze ist kein Problem."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The advert says two rooms, but Herr Vogel corrects it: \"Die Wohnung hat drei Zimmer: ein Wohnzimmer, ein Schlafzimmer und ein kleines Kinderzimmer.\"",
+          "de": "In der Anzeige steht „zwei Zimmer“, aber Herr Vogel sagt: „Die Wohnung hat drei Zimmer.“"
+        },
+        {
+          "en": "Herr Vogel says: \"Die Miete ist siebenhundertzwanzig Euro im Monat, mit Heizung und Wasser.\" That is 720 euros.",
+          "de": "Herr Vogel sagt: „Die Miete ist siebenhundertzwanzig Euro im Monat.“ Das sind 720 Euro."
+        },
+        {
+          "en": "There is no balcony, \"aber hinter dem Haus ist ein Garten\", and all tenants can use it.",
+          "de": "Einen Balkon gibt es nicht, „aber hinter dem Haus ist ein Garten“. Alle Mieter können ihn benutzen."
+        },
+        {
+          "en": "Not in March: the old tenant lives there until the end of March. \"Sie können am ersten April einziehen.\"",
+          "de": "Im März geht es noch nicht. Herr Vogel sagt: „Sie können am ersten April einziehen.“"
+        },
+        {
+          "en": "Herr Vogel says: \"Eine Katze ist kein Problem. Aber einen Hund möchte ich in der Wohnung nicht.\"",
+          "de": "Herr Vogel sagt: „Eine Katze ist kein Problem.“ Einen Hund möchte er nicht."
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie fahren eine Woche in Urlaub. Ihre Kollegin Frau Roth wohnt in Ihrer Straße. Sie soll in dieser Zeit Ihre Blumen gießen. Schreiben Sie Frau Roth eine Nachricht.",
+            "leitpunkte": [
+              "Wann sind Sie weg?",
+              "Was soll Frau Roth machen?",
+              "Wo ist der Schlüssel?"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 24,
+              "max": 36
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all three points: the dates you are away (e.g. \"vom 3. bis 10. Juli\"), what Frau Roth should do (water the flowers, e.g. twice a week) and where the key is, e.g. \"Der Schlüssel liegt bei Herrn Kaiser im Erdgeschoss.\"",
+          "de": "Behandeln Sie alle drei Punkte: wann Sie weg sind (z. B. „vom 3. bis 10. Juli“), was Frau Roth machen soll (die Blumen gießen, z. B. zweimal pro Woche) und wo der Schlüssel ist, z. B. „Der Schlüssel liegt bei Herrn Kaiser im Erdgeschoss.“"
+        },
+        {
+          "en": "Frau Roth is a colleague: start with \"Liebe Frau Roth,\" and end with \"Viele Grüße\" and your name. Say thank you, e.g. \"Vielen Dank für Ihre Hilfe!\", and join sentences with \"und\" or \"aber\".",
+          "de": "Frau Roth ist eine Kollegin: Beginnen Sie mit „Liebe Frau Roth,“ und enden Sie mit „Viele Grüße“ und Ihrem Namen. Bedanken Sie sich, z. B. „Vielen Dank für Ihre Hilfe!“, und verbinden Sie die Sätze mit „und“ oder „aber“."
+        },
+        {
+          "en": "Write \"Sie\" and \"Ihre\" with a capital letter, put the verb in second place (\"Am Montag fahre ich nach Spanien.\") and use \"Können Sie bitte …?\" for a polite request.",
+          "de": "Schreiben Sie „Sie“ und „Ihre“ groß, stellen Sie das Verb auf Position 2 („Am Montag fahre ich nach Spanien.“) und bitten Sie höflich mit „Können Sie bitte …?“."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie möchten in einem Gemeinschaftsgarten mitmachen. Beim ersten Treffen stellen sich alle vor. Erzählen Sie etwas über sich. Danach stellt Ihnen der Leiter vom Garten zwei Fragen.",
+        "materials": [
+          {
+            "title": "Erzählen Sie über sich",
+            "points": [
+              "Name?",
+              "Land?",
+              "Wohnort?",
+              "Familie?",
+              "Beruf?",
+              "Lieblingsessen?"
+            ]
+          },
+          {
+            "title": "Danach",
+            "points": [
+              "Beantworten Sie die Fragen von Herrn Albers."
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1. Sie sind beim ersten Treffen im Gemeinschaftsgarten. Bitte stellen Sie sich vor. Die Stichwörter auf dem Blatt helfen Ihnen. Danach stellt Ihnen Herr Albers zwei Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Herr Albers",
+          "gender": "m",
+          "profile": "Herr Albers ist 61 und leitet den Gemeinschaftsgarten. Er ist ruhig und geduldig, siezt alle und spricht langsam und einfach. Nach der Vorstellung sagt er kurz „Herzlich willkommen!“ und fragt dann, eine Frage nach der anderen: „Haben Sie zu Hause einen Garten oder einen Balkon?“ und „Was möchten Sie hier gern pflanzen?“"
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Use short, complete sentences about yourself and link them with und and aber: „Ich bin Krankenpfleger, und ich koche gern.“",
+          "de": "Sprechen Sie in kurzen, vollständigen Sätzen über sich und verbinden Sie sie mit und und aber: „Ich bin Krankenpfleger, und ich koche gern.“"
+        },
+        {
+          "en": "Say something about each key word (name, country, town, family, job, favourite food), then answer Herr Albers’s two questions about a garden or balcony and about what you want to plant, each with a full sentence.",
+          "de": "Sagen Sie etwas zu jedem Stichwort (Name, Land, Wohnort, Familie, Beruf, Lieblingsessen) und beantworten Sie dann die zwei Fragen von Herrn Albers zu Garten oder Balkon und zu den Pflanzen mit je einem ganzen Satz."
+        },
+        {
+          "en": "Put the verb in second place and use the right forms: „Ich komme aus …“, „Ich habe zwei Kinder“, „Mein Lieblingsessen ist …“. Answer with „Ja, ich habe …“ or „Nein, ich habe keinen …“.",
+          "de": "Stellen Sie das Verb an die zweite Stelle und benutzen Sie die richtigen Formen: „Ich komme aus …“, „Ich habe zwei Kinder“, „Mein Lieblingsessen ist …“. Antworten Sie mit „Ja, ich habe …“ oder „Nein, ich habe keinen …“."
+        },
+        {
+          "en": "Speak slowly and clearly, say names of places and vegetables carefully („Tomaten“, „Kartoffeln“) and let your voice go down at the end of each sentence.",
+          "de": "Sprechen Sie langsam und deutlich, sagen Sie Ortsnamen und Gemüse sorgfältig („Tomaten“, „Kartoffeln“) und lassen Sie die Stimme am Ende jedes Satzes nach unten gehen."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Ihre Kollegin Lena hat nächste Woche Geburtstag. Sie und Ihr Kollege möchten zusammen ein Geschenk für Lena kaufen. Planen Sie zusammen: Was schenken Sie? Wie viel Geld geben Sie aus? Wann kaufen Sie das Geschenk? Wo kaufen Sie es? Machen Sie Vorschläge und einigen Sie sich.",
+        "materials": [
+          {
+            "title": "Ein Geschenk für Lena",
+            "points": [
+              "Was schenken wir?",
+              "Wie viel Geld?",
+              "Wann gehen wir einkaufen?",
+              "Wo kaufen wir das Geschenk?"
+            ]
+          },
+          {
+            "title": "Ihre Notizen",
+            "points": [
+              "Lena mag Blumen und Bücher.",
+              "Sie möchten nur 15 Euro bezahlen.",
+              "Montag und Dienstag: Arbeit bis 18 Uhr"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2. Ihre Kollegin Lena hat bald Geburtstag. Sie möchten mit Ihrem Partner zusammen ein Geschenk kaufen. Planen Sie bitte zusammen. Die Punkte auf dem Blatt helfen Ihnen. Machen Sie Vorschläge und einigen Sie sich. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Emil",
+          "gender": "m",
+          "profile": "Emil ist 38 und arbeitet mit dir im Büro. Er möchte Lena gern ein Kochbuch schenken, weil sie gern kocht. Er möchte zehn Euro pro Person bezahlen. Am Montag und Dienstag hat er keine Zeit, aber am Mittwoch kann er nach der Arbeit, um 17 Uhr. Er möchte in der Buchhandlung am Bahnhof einkaufen. Er duzt dich, spricht einfach und freundlich und ist offen für andere Ideen."
+        },
+        "turns": 5
+      },
+      "explanations": [
+        {
+          "en": "Use simple phrases for planning: „Was schenken wir …?“, „Ich finde … gut.“, „Hast du am Mittwoch Zeit?“, „Das ist zu teuer.“, „Okay, machen wir das!“",
+          "de": "Benutzen Sie einfache Redemittel zum Planen: „Was schenken wir …?“, „Ich finde … gut.“, „Hast du am Mittwoch Zeit?“, „Das ist zu teuer.“, „Okay, machen wir das!“"
+        },
+        {
+          "en": "Make your own suggestions for the present, the money, the day and the shop, react to Emil’s ideas (a cookbook, ten euros each, Wednesday at five) and agree on all four points at the end.",
+          "de": "Machen Sie eigene Vorschläge zu Geschenk, Geld, Tag und Geschäft, reagieren Sie auf Emils Ideen (ein Kochbuch, zehn Euro pro Person, Mittwoch um 17 Uhr) und einigen Sie sich am Ende auf alle vier Punkte."
+        },
+        {
+          "en": "Use the accusative after schenken and kaufen („Wir schenken ihr einen Blumenstrauß.“), put the verb first in yes/no questions and use am and um for times („am Mittwoch um fünf“).",
+          "de": "Benutzen Sie den Akkusativ nach schenken und kaufen („Wir schenken ihr einen Blumenstrauß.“), stellen Sie das Verb in Ja/Nein-Fragen an den Anfang und benutzen Sie am und um für Zeiten („am Mittwoch um fünf“)."
+        },
+        {
+          "en": "Let your voice go up at the end of a question and say prices and times clearly, so your partner understands them the first time.",
+          "de": "Lassen Sie die Stimme am Ende einer Frage nach oben gehen und sagen Sie Preise und Uhrzeiten deutlich, damit Ihr Partner sie gleich beim ersten Mal versteht."
+        }
+      ]
+    }
+  }
+}
