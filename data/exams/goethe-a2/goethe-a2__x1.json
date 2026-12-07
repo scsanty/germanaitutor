@@ -1,7 +1,7 @@
 {
   "examId": "goethe-a2__x1",
   "formatId": "goethe-a2",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "passage_questions",
@@ -20,11 +20,11 @@
           {
             "question": "Karin Seidel …",
             "options": [
-              "hat früher an einer Schule Sport unterrichtet.",
+              "gibt seit zehn Jahren Schwimmkurse.",
               "hatte als Kind einen Unfall im Wasser.",
-              "gibt seit zehn Jahren Schwimmkurse."
+              "hat früher an einer Schule Sport unterrichtet."
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "question": "In den ersten Stunden …",
@@ -223,7 +223,7 @@
           "de": "„Als Geschenk machen wir ein Fotobuch mit vielen alten Bildern von der Familie.“"
         },
         {
-          "en": "\"Wenn du mit Mama oder Papa telefonierst, sag bitte kein Wort von der Party!\" Deniz sends the invitations himself, and the photos are due by the end of April.",
+          "en": "\"Wenn du mit Mama oder Papa telefonierst, sag bitte kein Wort von der Party!\" Deniz sends the invitations, and the photos are due by the end of April.",
           "de": "„Wenn du mit Mama oder Papa telefonierst, sag bitte kein Wort von der Party!“ Die Einladungen verschickt Deniz selbst, und die Fotos sollen bis Ende April kommen."
         }
       ]
@@ -296,11 +296,11 @@
           {
             "question": "Was sollen die Eltern zur Anmeldung mitbringen?",
             "options": [
-              "die Geburtsurkunde",
               "ein Foto vom Kind",
+              "die Geburtsurkunde",
               "das Kind"
             ],
-            "correctIndex": 0,
+            "correctIndex": 1,
             "evidence": "Bringen Sie zur Anmeldung bitte die Geburtsurkunde von Ihrem Kind mit."
           },
           {
@@ -361,7 +361,7 @@
     "hoeren-2": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter none\n[Mira f] Hallo Jonas! So viele Kisten! Wann bist du denn eingezogen?\n[Jonas m] Gestern. Schön, dass du mir hilfst, Mira. Ich weiß noch gar nicht, wohin ich alles stellen soll.\n[Mira f] Fangen wir mit dem großen Bücherregal an. Das kommt doch ins Wohnzimmer, oder?\n[Jonas m] Das wollte ich zuerst auch. Aber im Wohnzimmer stehen schon das Sofa und der Fernseher, da ist kein Platz mehr.\n[Jonas m] Der Flur ist zum Glück sehr breit, dort stellen wir das Regal hin.\n[Mira f] Gut. Und der kleine Tisch mit den zwei Stühlen? Für die Küche?\n[Jonas m] Die Küche ist leider sehr klein. Aber ich habe ja jetzt einen Balkon! Tisch und Stühle kommen nach draußen, da kann ich im Sommer frühstücken.\n[Mira f] Wunderbar. Und der große Spiegel hier? Den hängen wir ins Bad.\n[Jonas m] Der ist viel zu groß für das Bad. Ich hänge ihn ins Schlafzimmer, neben den Kleiderschrank.\n[Mira f] Okay. Und deine vielen Pflanzen? Auf den Balkon?\n[Jonas m] Im Sommer ja, aber im Winter ist es draußen zu kalt für sie. Die Küche hat ein großes Fenster mit viel Sonne, da stehen die Pflanzen am besten.\n[Mira f] Und was ist in diesen zwei schweren Kisten? Sollen die ins Schlafzimmer?\n[Jonas m] Nein, da sind meine Skisachen drin. Die brauche ich nur im Februar. Die Kisten bringen wir gleich runter in den Keller.\n[Mira f] Prima. Und wo schlafe ich, wenn ich dich mal besuche?\n[Jonas m] Natürlich auf dem Sofa im Wohnzimmer!",
+        "transcript": "@filter none\n[Mira f] Hallo Jonas! So viele Kisten! Wann bist du denn eingezogen?\n[Jonas m] Gestern. Schön, dass du mir hilfst, Mira. Ich weiß noch gar nicht, wohin ich alles stellen soll.\n[Mira f] Fangen wir mit dem großen Bücherregal an. Das kommt doch ins Wohnzimmer, oder?\n[Jonas m] Das wollte ich zuerst auch. Aber im Wohnzimmer stehen schon das Sofa und der Fernseher, da ist kein Platz mehr.\n[Jonas m] Der Flur ist zum Glück sehr breit, dort stellen wir das Regal hin.\n[Mira f] Gut. Und der kleine Tisch mit den zwei Stühlen? Für die Küche?\n[Jonas m] Die Küche ist leider sehr klein. Aber ich habe ja jetzt einen Balkon! Tisch und Stühle kommen nach draußen, da kann ich im Sommer frühstücken.\n[Mira f] Wunderbar. Und der große Spiegel hier? Den hängen wir ins Bad.\n[Jonas m] Der ist viel zu groß für das Bad. Ich hänge ihn ins Schlafzimmer, neben den Kleiderschrank.\n[Mira f] Okay. Und deine vielen Pflanzen? Auf den Balkon?\n[Jonas m] Nein, auf dem Balkon ist es zu windig für sie. Die Küche hat ein großes Fenster mit viel Sonne, da stehen die Pflanzen am besten.\n[Mira f] Und was ist in diesen zwei schweren Kisten? Sollen die ins Schlafzimmer?\n[Jonas m] Nein, da sind meine Skisachen drin. Die brauche ich nur im Februar. Die Kisten bringen wir gleich runter in den Keller.\n[Mira f] Prima. Und wo schlafe ich, wenn ich dich mal besuche?\n[Jonas m] Natürlich auf dem Sofa im Wohnzimmer!",
         "questions": [
           {
             "question": "Wohin kommt das Bücherregal?",
@@ -459,8 +459,8 @@
           "de": "Der Spiegel ist zu groß für das Bad: „Ich hänge ihn ins Schlafzimmer, neben den Kleiderschrank.“"
         },
         {
-          "en": "The balcony is too cold in winter: \"Die Küche hat ein großes Fenster mit viel Sonne, da stehen die Pflanzen am besten.\"",
-          "de": "Im Winter ist es auf dem Balkon zu kalt: „Die Küche hat ein großes Fenster mit viel Sonne, da stehen die Pflanzen am besten.“"
+          "en": "The balcony is too windy: \"Die Küche hat ein großes Fenster mit viel Sonne, da stehen die Pflanzen am besten.\"",
+          "de": "Auf dem Balkon ist es zu windig: „Die Küche hat ein großes Fenster mit viel Sonne, da stehen die Pflanzen am besten.“"
         },
         {
           "en": "Not the bedroom: Jonas only needs his ski things in February. \"Die Kisten bringen wir gleich runter in den Keller.\"",
@@ -506,11 +506,11 @@
           {
             "question": "Was macht die Friseurin heute?",
             "options": [
-              "Sie schneidet die Haare.",
               "Sie färbt die Haare rot.",
+              "Sie schneidet die Haare.",
               "Sie wäscht nur die Haare."
             ],
-            "correctIndex": 0,
+            "correctIndex": 1,
             "evidence": "Dann heute nur schneiden, bitte, fünf Zentimeter kürzer."
           },
           {
@@ -551,7 +551,7 @@
     "hoeren-4": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter radio\n[Moderator m] Guten Abend und willkommen bei Familie heute. Bei mir im Studio ist Sabine Kraus aus Würzburg. Ihre Familie hat seit August einen Gastschüler. Frau Kraus, erzählen Sie doch mal!\n[Frau Kraus f] Gern. Er heißt Lucas, ist sechzehn Jahre alt und kommt aus Brasilien. Er geht hier in die zehnte Klasse. Bei uns bleibt er zehn Monate, also bis Ende Juni.\n[Moderator m] Konnte Lucas schon Deutsch, als er gekommen ist?\n[Frau Kraus f] Nur ein paar Wörter. In den ersten Wochen haben wir zu Hause deshalb fast nur Englisch gesprochen. Heute sprechen wir nur noch Deutsch, und er macht das wirklich toll.\n[Moderator m] Und wie findet er das deutsche Essen?\n[Frau Kraus f] Brezeln liebt er! Aber er vermisst die Küche seiner Mutter. Darum steht er jeden Sonntag selbst in der Küche und kocht für uns alle etwas aus Brasilien.\n[Moderator m] Sie haben ja auch eine Tochter. Wie ist das für sie?\n[Frau Kraus f] Lena ist fünfzehn. Am Morgen streiten die beiden manchmal, wer zuerst ins Bad darf. Aber sonst sind sie wie Geschwister und machen fast alles zusammen.\n[Moderator m] Und wie geht es weiter, wenn Lucas im Sommer nach Hause fliegt?\n[Frau Kraus f] Dann ist der Abschied sicher schwer. Aber Lena möchte nächstes Jahr für drei Monate zu seiner Familie nach Brasilien. Das haben die Eltern von Lucas schon angeboten.",
+        "transcript": "@filter radio\n[Moderator m] Guten Abend und willkommen bei Familie heute. Bei mir im Studio ist Sabine Kraus aus Würzburg. Ihre Familie hat seit Anfang September einen Gastschüler. Frau Kraus, erzählen Sie doch mal!\n[Frau Kraus f] Gern. Er heißt Lucas, ist sechzehn Jahre alt und kommt aus Brasilien. Er geht hier in die zehnte Klasse. Bei uns bleibt er zehn Monate, also bis Ende Juni.\n[Moderator m] Konnte Lucas schon Deutsch, als er gekommen ist?\n[Frau Kraus f] Nur ein paar Wörter. In den ersten Wochen haben wir zu Hause deshalb fast nur Englisch gesprochen. Heute sprechen wir nur noch Deutsch, und er macht das wirklich toll.\n[Moderator m] Und wie findet er das deutsche Essen?\n[Frau Kraus f] Brezeln liebt er! Aber er vermisst die Küche seiner Mutter. Darum steht er jeden Sonntag selbst in der Küche und kocht für uns alle etwas aus Brasilien.\n[Moderator m] Sie haben ja auch eine Tochter. Wie ist das für sie?\n[Frau Kraus f] Lena ist fünfzehn. Am Morgen streiten die beiden manchmal, wer zuerst ins Bad darf. Aber sonst sind sie wie Geschwister und machen fast alles zusammen.\n[Moderator m] Und wie geht es weiter, wenn Lucas im Sommer nach Hause fliegt?\n[Frau Kraus f] Dann ist der Abschied sicher schwer. Aber Lena möchte nächstes Jahr für drei Monate zu seiner Familie nach Brasilien. Das haben die Eltern von Lucas schon angeboten.",
         "questions": [
           {
             "question": "Lucas bleibt ein ganzes Jahr bei Familie Kraus.",
