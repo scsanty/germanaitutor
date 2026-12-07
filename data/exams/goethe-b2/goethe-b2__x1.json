@@ -1,46 +1,42 @@
 {
   "examId": "goethe-b2__x1",
   "formatId": "goethe-b2",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "matching",
       "content": {
         "items": [
-          "Wer fordert, dass der Staat ehrenamtliches Engagement stärker belohnt?",
           "Wer berichtet, dass sich für eine bestimmte Aufgabe seit Langem niemand findet?",
           "Wer meint, dass auch Unternehmen einen Beitrag leisten sollten?",
+          "Wer ist überzeugt, dass ein Ehrenamt auch beruflich Vorteile bringt?",
           "Wer hat eine Tätigkeit aufgegeben, weil neben der Hochschule keine Zeit mehr dafür blieb?",
-          "Wer hilft inzwischen lieber bei einzelnen Aktionen als dauerhaft?",
-          "Wer ist über Bekannte zu seiner Aufgabe gekommen?",
+          "Wer fordert, dass der Staat ehrenamtliches Engagement stärker belohnt?",
           "Wer erwähnt, dass Ehrenamtliche kostenlos weitergebildet werden?",
-          "Wer bezweifelt, dass die Menschen heute weniger hilfsbereit sind als früher?",
-          "Wer ist überzeugt, dass ein Ehrenamt auch beruflich Vorteile bringt?"
+          "Wer hatte anfangs körperliche Beschwerden bei seiner Tätigkeit?",
+          "Wer hilft inzwischen lieber bei einzelnen Aktionen als dauerhaft?",
+          "Wer hat eine Aufgabe übernommen, weil andere ihn oder sie darum gebeten haben?"
         ],
         "targets": [
           "Brigitte, 58: Seit zwanzig Jahren bin ich Vorsitzende unseres Turnvereins, und noch nie war es so schwer, Leute für den Vorstand zu gewinnen. Unser Kassenwart hat schon vor drei Jahren angekündigt, dass er aufhören möchte, aber bis heute hat sich kein Nachfolger gemeldet. Ich verstehe das sogar: Wer heute die Kasse eines Vereins führt, muss sich mit Steuerrecht und Datenschutz auskennen, und davor haben viele Angst. Wir versuchen deshalb, große Ämter in kleinere Aufgaben zu zerlegen, die man in ein paar Stunden im Monat schafft. Außerdem übernimmt der Verein für alle, die bei uns mitarbeiten, die Gebühren für Lehrgänge, zum Beispiel für den Trainerschein. Trotzdem fürchte ich, dass manche Vereine in den nächsten Jahren schließen müssen.",
           "Kevin, 24: Ich habe vier Jahre lang ehrenamtlich die C-Jugend in meinem Handballverein trainiert, und das hat mir großen Spaß gemacht. Als ich dann mein Lehramtsstudium angefangen habe, ging es einfach nicht mehr: Die Seminare lagen genau zu den Trainingszeiten, und in der Prüfungsphase hatte ich kaum Zeit für etwas anderes. Schweren Herzens habe ich das Training abgegeben; zum Glück hat eine Mutter aus der Mannschaft die Gruppe übernommen. Heute suche ich mir über eine App gezielt Einsätze, die zu meinem Kalender passen: mal ein Stadtteilfest, mal eine Müllsammelaktion am Fluss. Ich möchte gern helfen, aber ich will mich nicht für Jahre an feste Termine binden. Den Vereinen würde ich raten, solche kurzen Einsätze viel stärker anzubieten.",
-          "Horst, 71: Nach meiner Pensionierung habe ich in der Zeitung eine Anzeige der Tafel gelesen und mich gemeldet. Seitdem sortiere ich dreimal pro Woche Lebensmittel. Oft höre ich, dass sich die jungen Leute für nichts mehr engagieren und nur noch an sich denken. Das halte ich für Unsinn. Die Bereitschaft zu helfen ist nicht kleiner geworden, sie sieht nur anders aus als zu meiner Zeit. Was mich allerdings ärgert: Von uns Rentnern wird stillschweigend erwartet, dass wir die Lücken füllen, und ein Dankeschön gibt es selten. Ich finde, das Land sollte endlich eine Ehrenamtskarte einführen, mit der man zum Beispiel günstiger Bus fahren oder ins Schwimmbad gehen kann. Andere Bundesländer haben das längst.",
+          "Horst, 71: Nach meiner Pensionierung habe ich in der Zeitung eine Anzeige der Tafel gelesen und mich gemeldet. Seitdem sortiere ich dreimal pro Woche Lebensmittel. Am Anfang hatte ich nach jeder Schicht Rückenschmerzen, weil wir die schweren Kisten von Hand schleppen mussten. Inzwischen hat der Verein zwei Hubwagen angeschafft, und es geht viel besser. Was mich allerdings ärgert: Von uns Rentnern wird stillschweigend erwartet, dass wir die Lücken füllen, und ein Dankeschön gibt es selten. Ich finde, das Land sollte endlich eine Ehrenamtskarte einführen, mit der man zum Beispiel günstiger Bus fahren oder ins Schwimmbad gehen kann. Andere Bundesländer haben das längst.",
           "Selin, 39: Ich leite die Personalabteilung eines Logistikunternehmens, und bei uns bekommt jede Mitarbeiterin und jeder Mitarbeiter zwei bezahlte Tage im Jahr für ein Ehrenamt. Ich bin der Meinung, dass Firmen hier eine Verantwortung haben, denn sie profitieren ja auch von einer funktionierenden Gesellschaft. Bei Bewerbungsgesprächen achte ich übrigens genau darauf, ob jemand sich engagiert: Wer eine Jugendgruppe leitet oder ein Fest organisiert, hat meistens gelernt, Verantwortung zu übernehmen und im Team zu arbeiten. Das hilft im Job enorm. Ich selbst trainiere die Fußballmannschaft meiner Tochter. Dazu bin ich gekommen, weil mich andere Eltern am Spielfeldrand angesprochen haben, ob ich nicht einspringen könnte."
         ],
         "answers": [
-          2,
           0,
           3,
-          1,
-          1,
           3,
+          1,
+          2,
           0,
           2,
+          1,
           3
         ],
         "allowNone": false
       },
       "explanations": [
-        {
-          "en": "Horst (c): „das Land sollte endlich eine Ehrenamtskarte einführen, mit der man zum Beispiel günstiger Bus fahren … kann“ – a reward from the state.",
-          "de": "Horst (c) fordert: „das Land sollte endlich eine Ehrenamtskarte einführen“. Das wäre eine Belohnung durch den Staat."
-        },
         {
           "en": "Brigitte (a): the treasurer wants to stop, „aber bis heute hat sich kein Nachfolger gemeldet“ – for three years.",
           "de": "Brigitte (a): Der Kassenwart will seit drei Jahren aufhören, „aber bis heute hat sich kein Nachfolger gemeldet“."
@@ -50,8 +46,24 @@
           "de": "Selin (d): „Ich bin der Meinung, dass Firmen hier eine Verantwortung haben“. Ihre Firma gibt zwei bezahlte Tage im Jahr."
         },
         {
+          "en": "Selin (d): people who volunteer have learned to take responsibility and work in a team – „Das hilft im Job enorm.“",
+          "de": "Selin (d): Wer sich engagiert, hat Verantwortung und Teamarbeit gelernt – „Das hilft im Job enorm.“"
+        },
+        {
           "en": "Kevin (b) gave up coaching when he started university: „Die Seminare lagen genau zu den Trainingszeiten“.",
-          "de": "Kevin (b) hat das Training abgegeben, weil „die Seminare genau zu den Trainingszeiten“ lagen."
+          "de": "Kevin (b) hat das Training abgegeben: „Die Seminare lagen genau zu den Trainingszeiten.“"
+        },
+        {
+          "en": "Horst (c): „das Land sollte endlich eine Ehrenamtskarte einführen, mit der man zum Beispiel günstiger Bus fahren … kann“ – a reward from the state.",
+          "de": "Horst (c) fordert: „das Land sollte endlich eine Ehrenamtskarte einführen“. Das wäre eine Belohnung durch den Staat."
+        },
+        {
+          "en": "Brigitte (a): „übernimmt der Verein für alle, die bei uns mitarbeiten, die Gebühren für Lehrgänge“.",
+          "de": "Brigitte (a): „übernimmt der Verein … die Gebühren für Lehrgänge, zum Beispiel für den Trainerschein“."
+        },
+        {
+          "en": "Horst (c): „Am Anfang hatte ich nach jeder Schicht Rückenschmerzen, weil wir die schweren Kisten von Hand schleppen mussten.“",
+          "de": "Horst (c): „Am Anfang hatte ich nach jeder Schicht Rückenschmerzen“, weil die Kisten von Hand geschleppt wurden."
         },
         {
           "en": "Kevin (b) now picks single events via an app: „ich will mich nicht für Jahre an feste Termine binden“.",
@@ -60,18 +72,6 @@
         {
           "en": "Selin (d) became a coach because „mich andere Eltern am Spielfeldrand angesprochen haben“. Horst answered a newspaper ad, Kevin uses an app.",
           "de": "Selin (d) wurde Trainerin, weil „mich andere Eltern am Spielfeldrand angesprochen haben“. Horst kam über eine Zeitungsanzeige, Kevin über eine App."
-        },
-        {
-          "en": "Brigitte (a): „übernimmt der Verein für alle, die bei uns mitarbeiten, die Gebühren für Lehrgänge“.",
-          "de": "Brigitte (a): „übernimmt der Verein … die Gebühren für Lehrgänge, zum Beispiel für den Trainerschein“."
-        },
-        {
-          "en": "Horst (c): „Die Bereitschaft zu helfen ist nicht kleiner geworden, sie sieht nur anders aus“.",
-          "de": "Horst (c): „Die Bereitschaft zu helfen ist nicht kleiner geworden, sie sieht nur anders aus als zu meiner Zeit.“"
-        },
-        {
-          "en": "Selin (d): people who volunteer have learned to take responsibility and work in a team – „Das hilft im Job enorm.“",
-          "de": "Selin (d): Wer sich engagiert, hat Verantwortung und Teamarbeit gelernt – „Das hilft im Job enorm.“"
         }
       ]
     },
@@ -330,7 +330,7 @@
     "hoeren-1": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter none\n[Ansage f] Text 1.\n[Herr Dietrich m] Guten Tag, Frau Ansari, hier spricht Dietrich von der Hausverwaltung Kranich. Ich rufe an, weil in Ihrem Haus in der Lindenallee nächste Woche alle Rauchmelder überprüft werden.\n[Herr Dietrich m] Der Techniker kommt am Dienstag zwischen acht und zwölf Uhr. Er muss dafür in jede Wohnung, auch in Ihre.\n[Herr Dietrich m] Falls Sie an dem Vormittag nicht zu Hause sind, können Sie den Schlüssel bei Ihrer Nachbarin oder bei uns im Büro abgeben. Einen zweiten Termin kann ich Ihnen leider nicht anbieten, weil die Firma nur an diesem einen Tag kommt.\n[Herr Dietrich m] Bitte sagen Sie mir bis Freitag Bescheid, welche Lösung Sie wählen. Vielen Dank und auf Wiederhören.\n[Ansage f] Text 2.\n[Reporterin f] Im Tierpark Ostheide ist vor drei Wochen ein kleines Nashorn zur Welt gekommen, das erste seit über zwanzig Jahren. Mutter und Jungtier sind wohlauf, allerdings bleiben sie vorerst im Stall.\n[Reporterin f] Die Besucherinnen und Besucher können die beiden zunächst nur über eine Kamera auf einem großen Bildschirm am Eingang sehen.\n[Reporterin f] Einen Namen hat das kleine Weibchen noch nicht. Der Tierpark bittet deshalb alle Kinder bis zwölf Jahre, Vorschläge einzuschicken. Wichtig ist: Der Name soll mit demselben Buchstaben beginnen wie der Name der Mutter, Kira.\n[Reporterin f] Aus allen Einsendungen wählen die Tierpflegerinnen drei Namen aus, über die dann im Internet abgestimmt wird. Das Kind mit dem siegreichen Vorschlag darf mit seiner Familie bei der ersten Fütterung im Außengehege dabei sein.\n[Ansage f] Text 3.\n[Durchsage m] Sehr geehrtes Publikum, wir bitten um Ihre Aufmerksamkeit. Die heutige Vorstellung von Kabale und Liebe beginnt mit etwa zwanzig Minuten Verspätung.\n[Durchsage m] Grund ist eine technische Störung an der Drehbühne, die unsere Techniker gerade beheben. Die Vorstellung findet aber auf jeden Fall statt.\n[Durchsage m] Damit der Abend nicht zu spät endet, entfällt heute die Pause. Das Stück wird trotzdem vollständig gespielt.\n[Durchsage m] Die Bar im Foyer bleibt bis zum Beginn für Sie geöffnet. Wir bitten um Ihr Verständnis.\n[Ansage f] Text 4.\n[Lena f] Hallo Tarek, hier ist Lena. Es geht um unsere Kanutour am Wochenende. Ich habe gerade mit dem Bootsverleih telefoniert.\n[Lena f] Weil es seit Wochen kaum geregnet hat, ist der Wasserstand im Fluss so niedrig, dass sie im Moment gar keine Kanus verleihen. Schade, ich hatte mich echt gefreut.\n[Lena f] Aber ich hab eine Idee: Wir könnten stattdessen mit den Rädern am Fluss entlangfahren und trotzdem in der Jugendherberge übernachten. Die Zimmer haben wir ja schon bezahlt, die behalten wir auf jeden Fall.\n[Lena f] Die Anzahlung für die Boote bekommen wir komplett zurück, das hat mir der Verleih versprochen. Kannst du die anderen fragen, ob sie bei der Radtour dabei sind? Ich hab ihre Nummern nicht. Ruf mich an!\n[Ansage f] Text 5.\n[Moderator m] Und nun unser Verbrauchertipp. Viele melden sich im Januar im Fitnessstudio an und merken im März, dass sie kaum noch hingehen. Wer dann kündigen will, erlebt oft eine Überraschung, denn die meisten Verträge laufen mindestens ein Jahr.\n[Moderator m] Nach dieser ersten Laufzeit verlängert sich ein Vertrag aber nicht mehr automatisch um ein ganzes Jahr. Dann kann man jederzeit mit einer Frist von einem Monat kündigen.\n[Moderator m] Ein Umzug allein ist übrigens kein Grund für eine sofortige Kündigung, wenn das Studio auch in der neuen Stadt eine Filiale hat.\n[Moderator m] Anders bei Krankheit: Wer dauerhaft keinen Sport treiben darf, kann mit einem ärztlichen Attest vorzeitig kündigen. Und ganz wichtig: Kündigen Sie schriftlich und lassen Sie sich den Eingang bestätigen.",
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Herr Dietrich m] Guten Tag, Frau Ansari, hier spricht Dietrich von der Hausverwaltung Kranich. Ich rufe an, weil in Ihrem Haus in der Lindenallee nächste Woche alle Rauchmelder überprüft werden.\n[Herr Dietrich m] Der Techniker kommt am Dienstag zwischen zehn und vierzehn Uhr. Er muss dafür in jede Wohnung, auch in Ihre.\n[Herr Dietrich m] Falls Sie zu dieser Zeit nicht zu Hause sind, können Sie den Schlüssel bei Ihrer Nachbarin oder bei uns im Büro abgeben. Einen zweiten Termin kann ich Ihnen leider nicht anbieten, weil die Firma nur an diesem einen Tag kommt.\n[Herr Dietrich m] Rufen Sie mich bitte kurz an, wenn Sie den Schlüssel bei uns abgeben möchten. Vielen Dank und auf Wiederhören.\n[Ansage f] Text 2.\n[Reporterin f] Im Tierpark Ostheide ist vor drei Wochen ein kleines Nashorn zur Welt gekommen, das erste seit über zwanzig Jahren. Mutter und Jungtier sind wohlauf, allerdings bleiben sie vorerst im Stall.\n[Reporterin f] Die Besucherinnen und Besucher können die beiden zunächst nur über eine Kamera auf einem großen Bildschirm am Eingang sehen.\n[Reporterin f] Einen Namen hat das kleine Weibchen noch nicht. Der Tierpark bittet deshalb alle Kinder bis zwölf Jahre, Vorschläge einzuschicken. Wichtig ist: Der Name soll mit demselben Buchstaben beginnen wie der Name der Mutter, Kira.\n[Reporterin f] Aus allen Einsendungen wählen die Tierpflegerinnen drei Namen aus, über die dann im Internet abgestimmt wird. Das Kind mit dem siegreichen Vorschlag darf mit seiner Familie bei der ersten Fütterung im Außengehege dabei sein.\n[Ansage f] Text 3.\n[Durchsage m] Sehr geehrtes Publikum, wir bitten um Ihre Aufmerksamkeit. Die heutige Vorstellung von Kabale und Liebe beginnt mit etwa zwanzig Minuten Verspätung.\n[Durchsage m] Grund ist eine technische Störung an der Drehbühne, die unsere Techniker gerade beheben. Die Vorstellung findet aber auf jeden Fall statt.\n[Durchsage m] Damit der Abend nicht zu spät endet, entfällt heute die Pause. Das Stück wird trotzdem vollständig gespielt.\n[Durchsage m] Die Bar im Foyer bleibt bis zum Beginn für Sie geöffnet. Wir bitten um Ihr Verständnis.\n[Ansage f] Text 4.\n[Lena f] Hallo Tarek, hier ist Lena. Es geht um unsere Kanutour am Wochenende. Ich habe gerade mit dem Bootsverleih telefoniert.\n[Lena f] Weil es seit Wochen kaum geregnet hat, ist der Wasserstand im Fluss so niedrig, dass sie im Moment gar keine Kanus verleihen. Schade, ich hatte mich echt gefreut.\n[Lena f] Aber ich hab eine Idee: Wir könnten stattdessen mit den Rädern am Fluss entlangfahren und trotzdem in der Jugendherberge übernachten. Die Zimmer haben wir ja schon bezahlt, die behalten wir auf jeden Fall.\n[Lena f] Die Anzahlung für die Boote bekommen wir komplett zurück, das hat mir der Verleih versprochen. Kannst du die anderen fragen, ob sie bei der Radtour dabei sind? Ich hab ihre Nummern nicht. Ruf mich an!\n[Ansage f] Text 5.\n[Moderator m] Und nun unser Verbrauchertipp. Viele melden sich im Januar im Fitnessstudio an und merken im März, dass sie kaum noch hingehen. Wer dann kündigen will, erlebt oft eine Überraschung, denn die meisten Verträge laufen mindestens ein Jahr.\n[Moderator m] Nach dieser ersten Laufzeit verlängert sich ein Vertrag aber nicht mehr automatisch um ein ganzes Jahr. Dann kann man jederzeit mit einer Frist von einem Monat kündigen.\n[Moderator m] Ein Umzug allein ist übrigens kein Grund für eine sofortige Kündigung, wenn das Studio auch in der neuen Stadt eine Filiale hat.\n[Moderator m] Anders bei Krankheit: Wer dauerhaft keinen Sport treiben darf, kann mit einem ärztlichen Attest vorzeitig kündigen. Und ganz wichtig: Kündigen Sie schriftlich und lassen Sie sich den Eingang bestätigen.",
         "questions": [
           {
             "question": "Der Techniker muss auch Frau Ansaris Wohnung betreten.",
@@ -342,14 +342,14 @@
             "evidence": "Er muss dafür in jede Wohnung, auch in Ihre."
           },
           {
-            "question": "Was soll Frau Ansari tun?",
+            "question": "Was kann Frau Ansari tun, wenn sie am Dienstag nicht zu Hause ist?",
             "options": [
-              "Herrn Dietrich mitteilen, wie der Techniker in die Wohnung kommt",
-              "mit der Firma einen anderen Termin vereinbaren",
-              "den Schlüssel bei ihrer Nachbarin abholen"
+              "den Schlüssel im Büro der Hausverwaltung abgeben",
+              "mit der Firma einen zweiten Termin vereinbaren",
+              "den Techniker für den Abend bestellen"
             ],
             "correctIndex": 0,
-            "evidence": "Bitte sagen Sie mir bis Freitag Bescheid, welche Lösung Sie wählen."
+            "evidence": "können Sie den Schlüssel bei Ihrer Nachbarin oder bei uns im Büro abgeben"
           },
           {
             "question": "Die Besucher können das junge Nashorn schon im Außengehege beobachten.",
@@ -435,8 +435,8 @@
           "de": "Richtig. „Er muss dafür in jede Wohnung, auch in Ihre.“"
         },
         {
-          "en": "She should tell him by Friday which solution she chooses (being at home, or leaving the key). A second date is not possible: „Einen zweiten Termin kann ich Ihnen leider nicht anbieten“.",
-          "de": "Sie soll bis Freitag sagen, welche Lösung sie wählt. Einen anderen Termin gibt es nicht: „Einen zweiten Termin kann ich Ihnen leider nicht anbieten“."
+          "en": "If she is not at home, she can leave the key with her neighbour or at the office: „können Sie den Schlüssel bei Ihrer Nachbarin oder bei uns im Büro abgeben“. A second date is not possible: „Einen zweiten Termin kann ich Ihnen leider nicht anbieten“.",
+          "de": "Wenn sie nicht zu Hause ist, „können Sie den Schlüssel bei Ihrer Nachbarin oder bei uns im Büro abgeben“. Einen anderen Termin gibt es nicht: „Einen zweiten Termin kann ich Ihnen leider nicht anbieten“."
         },
         {
           "en": "False. Mother and baby „bleiben … vorerst im Stall“; visitors only see them on a screen at the entrance.",
@@ -475,7 +475,7 @@
     "hoeren-2": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter radio\n[Moderator m] Willkommen bei Hinter den Kulissen. Wenn wir im Kino Schritte im Schnee oder ein knisterndes Feuer hören, dann stammen diese Geräusche oft gar nicht vom Drehort, sondern von Menschen wie meiner heutigen Gästin. Judith Halbach ist Geräuschemacherin. Frau Halbach, wie sind Sie zu diesem Beruf gekommen?\n[Frau Halbach f] Über Umwege. Ich habe ursprünglich Schlagzeug studiert und wollte Musikerin werden. Eine Ausbildung zur Geräuschemacherin habe ich nie gemacht.\n[Frau Halbach f] Nebenbei habe ich in einem Tonstudio gejobbt, und eines Tages durfte ich einspringen, weil der Geräuschemacher krank war. Ich musste für einen Krimi eine Tür quietschen lassen und Schritte auf einer Holztreppe machen. Danach wusste ich: Das ist es.\n[Moderator m] Warum nimmt man die Geräusche nicht einfach beim Dreh mit auf?\n[Frau Halbach f] Am Set geht es vor allem um die Stimmen der Schauspieler. Die Mikrofone sind auf die Gesichter gerichtet, alles andere wäre zu leise oder würde stören.\n[Frau Halbach f] Außerdem werden viele Filme in andere Sprachen übersetzt. Dabei wird die Originalsprache entfernt, und mit ihr würden auch alle Geräusche verschwinden. Deshalb braucht man eine eigene Tonspur nur mit Geräuschen.\n[Moderator m] Womit arbeiten Sie denn? Sicher nicht immer mit dem echten Gegenstand.\n[Frau Halbach f] Die Zuschauer wären überrascht, wie selten das echte Ding gut klingt. Für ein Feuer zerknülle ich Folie, Schritte im Schnee mache ich mit einem Säckchen Kartoffelstärke, das ich in der Hand zusammendrücke.\n[Frau Halbach f] Und ein Pferd im Galopp mache ich immer noch mit zwei halben Kokosnüssen, wie vor hundert Jahren. Ich habe es einmal mit echten Hufeisen probiert, aber das klang im Film einfach falsch.\n[Moderator m] Wie sieht ein typischer Arbeitstag aus?\n[Frau Halbach f] Ich stehe im Studio vor einer großen Leinwand, auf der der Film läuft, und mache die Geräusche genau passend zum Bild. Für einen Spielfilm brauche ich etwa drei Wochen.\n[Frau Halbach f] Am anstrengendsten sind übrigens nicht Explosionen oder Verfolgungsjagden, sondern ganz leise Szenen. Wenn sich zwei Menschen in einem stillen Raum unterhalten, hört man jedes Rascheln der Kleidung. Das muss alles stimmen, sonst wirkt die Szene künstlich.\n[Moderator m] Es gibt doch inzwischen riesige Geräuscharchive im Computer. Wird Ihr Beruf bald überflüssig?\n[Frau Halbach f] Das fragen mich viele. Für Fernsehserien mit kleinem Budget wird tatsächlich immer mehr aus Archiven genommen.\n[Frau Halbach f] Aber ein Archivgeräusch passt nie genau zu dieser einen Bewegung, zu diesem Schuh, zu diesem Boden. Gute Regisseurinnen und Regisseure hören das. Ich habe deshalb eher mehr Aufträge als früher, vor allem von großen Streamingdiensten.\n[Moderator m] Was raten Sie jungen Leuten, die diesen Beruf ergreifen wollen?\n[Frau Halbach f] Ein Praktikum in einem Tonstudio und viel Geduld. Wichtiger als jede Technik ist ein gutes Gefühl für Rhythmus, deshalb kommen viele von uns aus der Musik.\n[Frau Halbach f] Und man darf sich nicht zu schade sein, stundenlang auf dem Boden zu knien und mit Kies zu rascheln.\n[Moderator m] Frau Halbach, vielen Dank für diesen Blick hinter die Kulissen.",
+        "transcript": "@filter radio\n[Moderator m] Willkommen bei Hinter den Kulissen. Wenn wir im Kino Schritte im Schnee oder ein knisterndes Feuer hören, dann stammen diese Geräusche oft gar nicht vom Drehort, sondern von Menschen wie meinem heutigen Gast. Judith Halbach ist Geräuschemacherin. Frau Halbach, wie sind Sie zu diesem Beruf gekommen?\n[Frau Halbach f] Über Umwege. Ich habe ursprünglich Schlagzeug studiert und wollte Musikerin werden. Eine Ausbildung zur Geräuschemacherin habe ich nie gemacht.\n[Frau Halbach f] Nebenbei habe ich in einem Tonstudio gejobbt, und eines Tages durfte ich einspringen, weil der Geräuschemacher krank war. Ich musste für einen Krimi eine Tür quietschen lassen und Schritte auf einer Holztreppe machen. Danach wusste ich: Das ist es.\n[Moderator m] Warum nimmt man die Geräusche nicht einfach beim Dreh mit auf?\n[Frau Halbach f] Am Set geht es vor allem um die Stimmen der Schauspieler. Die Mikrofone sind auf die Gesichter gerichtet, alles andere wäre zu leise oder würde stören.\n[Frau Halbach f] Außerdem werden viele Filme in andere Sprachen übersetzt. Dabei wird die Originalsprache entfernt, und mit ihr würden auch alle Geräusche verschwinden. Deshalb braucht man eine eigene Tonspur nur mit Geräuschen.\n[Moderator m] Womit arbeiten Sie denn? Sicher nicht immer mit dem echten Gegenstand.\n[Frau Halbach f] Die Zuschauer wären überrascht, wie selten das echte Ding gut klingt. Für ein Feuer zerknülle ich Folie, Schritte im Schnee mache ich mit einem Säckchen Kartoffelstärke, das ich in der Hand zusammendrücke.\n[Frau Halbach f] Und ein Pferd im Galopp mache ich immer noch mit zwei halben Kokosnüssen, wie vor hundert Jahren. Ich habe es einmal mit echten Hufeisen probiert, aber das klang im Film einfach falsch.\n[Moderator m] Wie sieht ein typischer Arbeitstag aus?\n[Frau Halbach f] Ich stehe im Studio vor einer großen Leinwand, auf der der Film läuft, und mache die Geräusche genau passend zum Bild. Für einen Spielfilm brauche ich etwa drei Wochen.\n[Frau Halbach f] Am anstrengendsten sind übrigens nicht Explosionen oder Verfolgungsjagden, sondern ganz leise Szenen. Wenn sich zwei Menschen in einem stillen Raum unterhalten, hört man jedes Rascheln der Kleidung. Das muss alles stimmen, sonst wirkt die Szene künstlich.\n[Moderator m] Es gibt doch inzwischen riesige Geräuscharchive im Computer. Wird Ihr Beruf bald überflüssig?\n[Frau Halbach f] Das fragen mich viele. Für Fernsehserien mit kleinem Budget wird tatsächlich immer mehr aus Archiven genommen.\n[Frau Halbach f] Aber ein Archivgeräusch passt nie genau zu dieser einen Bewegung, zu diesem Schuh, zu diesem Boden. Gute Regisseurinnen und Regisseure hören das. Ich habe deshalb eher mehr Aufträge als früher, vor allem von großen Streamingdiensten.\n[Moderator m] Was raten Sie jungen Leuten, die diesen Beruf ergreifen wollen?\n[Frau Halbach f] Ein Praktikum in einem Tonstudio und viel Geduld. Wichtiger als jede Technik ist ein gutes Gefühl für Rhythmus, deshalb kommen viele von uns aus der Musik.\n[Frau Halbach f] Und man darf sich nicht zu schade sein, stundenlang auf dem Boden zu knien und mit Kies zu rascheln.\n[Moderator m] Frau Halbach, vielen Dank für diesen Blick hinter die Kulissen.",
         "questions": [
           {
             "question": "Wie ist Frau Halbach zu ihrem Beruf gekommen?",
@@ -592,6 +592,16 @@
             "evidence": "In der Pubertät verschiebt sich die innere Uhr"
           },
           {
+            "question": "Nennt, wie viel Schlaf Jugendlichen unter der Woche fehlt.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Frau Kessler",
+              "Gast 2: Herr Albrecht"
+            ],
+            "correctIndex": 1,
+            "evidence": "Viele schlafen unter der Woche ein bis zwei Stunden zu wenig."
+          },
+          {
             "question": "Erzählt, dass Lehrkräfte die Schüler jetzt aufmerksamer erleben.",
             "options": [
               "Moderator/in",
@@ -600,16 +610,6 @@
             ],
             "correctIndex": 2,
             "evidence": "dass die Leute in der zweiten Stunde deutlich wacher sind als früher"
-          },
-          {
-            "question": "Rät davon ab, am Wochenende sehr lange zu schlafen.",
-            "options": [
-              "Moderator/in",
-              "Gast 1: Frau Kessler",
-              "Gast 2: Herr Albrecht"
-            ],
-            "correctIndex": 1,
-            "evidence": "Lieber auch am Samstag nicht später als neun Uhr aufstehen."
           },
           {
             "question": "Gibt einen Einwand aus dem Publikum weiter.",
@@ -643,12 +643,12 @@
           "de": "Frau Kessler: „In der Pubertät verschiebt sich die innere Uhr um bis zu zwei Stunden nach hinten.“ Das ist Biologie, keine Faulheit."
         },
         {
-          "en": "Mr Albrecht: the teachers tell him „dass die Leute in der zweiten Stunde deutlich wacher sind als früher“.",
-          "de": "Herr Albrecht: Die Lehrkräfte berichten, „dass die Leute in der zweiten Stunde deutlich wacher sind als früher“."
+          "en": "Ms Kessler: „Viele schlafen unter der Woche ein bis zwei Stunden zu wenig.“",
+          "de": "Frau Kessler: „Viele schlafen unter der Woche ein bis zwei Stunden zu wenig.“"
         },
         {
-          "en": "Ms Kessler warns that sleeping until noon at the weekend shifts the inner clock further: „Lieber auch am Samstag nicht später als neun Uhr aufstehen.“",
-          "de": "Frau Kessler warnt, dass Ausschlafen bis mittags die innere Uhr weiter verschiebt: „Lieber auch am Samstag nicht später als neun Uhr aufstehen.“"
+          "en": "Mr Albrecht: the teachers tell him „dass die Leute in der zweiten Stunde deutlich wacher sind als früher“.",
+          "de": "Herr Albrecht: Die Lehrkräfte berichten, „dass die Leute in der zweiten Stunde deutlich wacher sind als früher“."
         },
         {
           "en": "The presenter reads out a listener's question: „Eine Hörerin hat uns dazu geschrieben.“ Mr Albrecht only answers it.",
@@ -668,11 +668,11 @@
           {
             "question": "Wie entstand Frau Janssens Interesse an Mooren?",
             "options": [
-              "bei einer Exkursion während des Studiums",
               "durch die Geschichten ihrer Großmutter",
+              "bei einer Exkursion während des Studiums",
               "durch ein Buch über die Pflanzen im Moor"
             ],
-            "correctIndex": 0,
+            "correctIndex": 1,
             "evidence": "Das änderte sich erst bei einer Exkursion im zweiten Semester"
           },
           {
@@ -689,20 +689,20 @@
             "question": "Was sagt Frau Janssen über Moore und Klima?",
             "options": [
               "Moore bedecken einen großen Teil der Landfläche.",
-              "Moore speichern mehr Kohlenstoff als alle Wälder.",
-              "Moore nehmen Kohlenstoff schneller auf als Wälder."
+              "Moore nehmen Kohlenstoff schneller auf als Wälder.",
+              "Moore speichern mehr Kohlenstoff als alle Wälder."
             ],
-            "correctIndex": 1,
+            "correctIndex": 2,
             "evidence": "speichern aber doppelt so viel Kohlenstoff wie alle Wälder zusammen"
           },
           {
             "question": "Was passiert, wenn ein Moor entwässert wird?",
             "options": [
-              "Es nimmt mehr Kohlendioxid auf.",
               "Es setzt Kohlendioxid frei.",
+              "Es nimmt mehr Kohlendioxid auf.",
               "Es wächst schneller."
             ],
-            "correctIndex": 1,
+            "correctIndex": 0,
             "evidence": "gibt ein trockenes Moor das gespeicherte Kohlendioxid wieder an die Luft ab"
           },
           {
@@ -719,30 +719,30 @@
             "question": "Warum sind viele Landwirte gegen die Wiedervernässung?",
             "options": [
               "Sie bekommen dafür kein Geld vom Staat.",
-              "Sie halten nasse Flächen für gefährlich für ihre Tiere.",
-              "Sie könnten die Flächen nicht mehr wie bisher nutzen."
+              "Sie könnten die Flächen nicht mehr wie bisher nutzen.",
+              "Sie halten nasse Flächen für gefährlich für ihre Tiere."
             ],
-            "correctIndex": 2,
+            "correctIndex": 1,
             "evidence": "denn auf nassen Flächen kann man keinen Mais anbauen"
           },
           {
             "question": "Was erfährt man über das Pilotprojekt?",
             "options": [
-              "Die Betriebe verdienen dort so viel wie vorher.",
               "Die Betriebe bauen dort weiterhin Mais an.",
-              "Das Projekt bekommt keine Unterstützung vom Land."
+              "Das Projekt bekommt keine Unterstützung vom Land.",
+              "Die Betriebe verdienen dort so viel wie vorher."
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "evidence": "verdienen drei Betriebe damit inzwischen genauso viel wie früher mit Mais"
           },
           {
             "question": "Wie schätzt Frau Janssen die Zukunft der Moore ein?",
             "options": [
-              "Sie ist sicher, dass alle Moore gerettet werden.",
               "Sie ist vorsichtig optimistisch.",
+              "Sie ist sicher, dass alle Moore gerettet werden.",
               "Sie glaubt, dass es für die meisten Moore zu spät ist."
             ],
-            "correctIndex": 1,
+            "correctIndex": 0,
             "evidence": "Trotzdem bin ich vorsichtig optimistisch"
           }
         ]
