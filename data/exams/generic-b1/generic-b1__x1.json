@@ -1,0 +1,490 @@
+{
+  "examId": "generic-b1__x1",
+  "formatId": "generic-b1",
+  "version": "1",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Eine Bohrmaschine benutzt man im Durchschnitt nur wenige Minuten im Jahr – trotzdem kauft fast jeder Haushalt eine. Die Stadtbibliothek Kirchfeld hat deshalb ihr Angebot erweitert: Neben Büchern und Filmen kann man dort jetzt auch Werkzeug, eine Nähmaschine, ein Zelt oder einen Beamer ausleihen. Insgesamt stehen rund 80 Gegenstände zur Auswahl. Man braucht nur einen gültigen Bibliotheksausweis. Die Ausleihe ist kostenlos und dauert zwei Wochen, für manche Geräte muss man aber eine Kaution hinterlegen. „Viele Leute haben wenig Platz in der Wohnung und wollen nicht alles selbst besitzen“, sagt Bibliotheksleiterin Ulrike Morawetz. Wer ein gut erhaltenes Gerät spenden möchte, kann es an der Theke abgeben.",
+          "In der Bäckerei Feldmann in der Gartenstraße bleibt am Abend oft Brot übrig. Früher wurde es weggeworfen oder einem Bauern als Tierfutter gegeben. Seit März gibt es nun ein eigenes Regal für Brot und Brötchen vom Vortag. Dort kostet alles nur die Hälfte. „Das Brot ist genauso gesund wie frisches, es ist nur ein bisschen fester“, erklärt Bäckermeister Holger Feldmann. Die Idee kommt bei der Kundschaft gut an: Oft ist das Regal schon am Vormittag leer. Studierende und Familien mit wenig Geld kaufen dort besonders gern ein. Kuchen gibt es in dem Regal allerdings nicht, denn Sahne und Obst halten nicht lange genug.",
+          "Wie schicke ich ein Foto an meine Enkel? Wie kaufe ich eine Fahrkarte mit dem Handy? Solche Fragen beantworten seit dem Herbst Schülerinnen und Schüler des Schiller-Gymnasiums. Jeden Mittwochnachmittag treffen sie sich im Seniorentreff am Marktplatz mit älteren Menschen, die mit ihrem Smartphone oder Tablet Probleme haben. Jede Seniorin und jeder Senior bekommt dabei eine eigene Helferin oder einen eigenen Helfer. „Am Anfang war ich unsicher, ob ich gut erklären kann“, sagt die 15-jährige Merve. „Aber die Leute sind so geduldig und dankbar.“ Das Angebot ist kostenlos, eine Anmeldung ist nicht nötig. Bitte bringen Sie Ihr Gerät mit vollem Akku mit.",
+          "Ins Theater zu gehen ist für viele junge Menschen zu teuer. Das Stadttheater Rosenau möchte das ändern: Ab der neuen Spielzeit können alle unter 27 Jahren an der Abendkasse Restkarten für nur acht Euro kaufen. Das Angebot gilt für alle Vorstellungen, also auch für Oper und Ballett. Allerdings gibt es die günstigen Karten erst eine halbe Stunde vor Beginn und nur dann, wenn die Vorstellung noch nicht ausverkauft ist. An der Kasse muss man einen Ausweis zeigen. Reservieren kann man diese Karten nicht. „Wir möchten mehr junge Zuschauerinnen und Zuschauer gewinnen“, sagt Intendant Klaus Wehner.",
+          "Ob beim Bäcker, im Supermarkt oder im Restaurant: Immer mehr Menschen in Deutschland bezahlen mit Karte oder mit dem Handy. Das zeigt eine neue Umfrage. Vor zehn Jahren wurde noch fast jeder zweite Einkauf bar bezahlt, heute ist es nur noch etwa jeder dritte. Besonders junge Leute haben kaum noch Münzen und Scheine im Geldbeutel. Ältere Menschen zahlen dagegen weiterhin gern bar, weil sie so einen besseren Überblick über ihre Ausgaben haben. Ganz verschwinden wird das Bargeld aber wohl nicht: Neun von zehn Befragten möchten auch in Zukunft selbst entscheiden, wie sie bezahlen.",
+          "Hundebesitzer in Kirchfeld können sich freuen: Am Rand des Stadtparks hat die Stadt eine Hundewiese mit Zaun eröffnet. Auf der großen Fläche dürfen Hunde ohne Leine laufen, spielen und toben. Es gibt Bänke für die Besitzerinnen und Besitzer und einen Wasserhahn für die Tiere. Im übrigen Stadtpark dürfen Hunde weiterhin spazieren gehen, aber nur an der Leine. Die Stadt bittet außerdem darum, die Hinterlassenschaften der Tiere sofort aufzusammeln. Tüten dafür gibt es kostenlos am Eingang. Die Wiese ist täglich von sieben Uhr morgens bis zum Sonnenuntergang geöffnet.",
+          "Mit dem Rad statt mit dem Auto zur Arbeit: Bei der Firma Holzbau Riedl ist das seit diesem Frühjahr für viele Beschäftigte Alltag. Die Firma bietet allen Mitarbeiterinnen und Mitarbeitern ein Dienstfahrrad an, auf Wunsch auch ein E-Bike. Man sucht sich sein Rad selbst in einem Fachgeschäft aus. Die Firma mietet das Rad für drei Jahre, und die monatliche Rate wird direkt vom Lohn abgezogen. Das ist günstiger, als selbst ein Fahrrad zu kaufen. Das Rad darf man auch in der Freizeit und im Urlaub benutzen. Schon 40 von 120 Beschäftigten machen mit. „Wer Rad fährt, ist seltener krank“, sagt Chef Anton Riedl."
+        ],
+        "targets": [
+          "Mit dem Firmenrad zur Arbeit",
+          "Theater sucht junge Schauspieler",
+          "Immer seltener mit Bargeld bezahlt",
+          "Nicht nur Bücher in der Bibliothek",
+          "Hier dürfen Hunde frei laufen",
+          "Jugendliche erklären Älteren das Handy",
+          "Hunde im Stadtpark bald verboten",
+          "Kurz vor der Vorstellung günstig ins Theater",
+          "Brot von gestern zum halben Preis"
+        ],
+        "answers": [
+          3,
+          8,
+          5,
+          7,
+          2,
+          4,
+          0
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1: the library now lends tools and devices, because many people \"wollen nicht alles selbst besitzen\". So the heading is d.",
+          "de": "Die Bibliothek verleiht jetzt Werkzeug und Geräte, denn viele Leute „wollen nicht alles selbst besitzen“. Das passt zu d."
+        },
+        {
+          "en": "Text 2: the bakery sells yesterday's bread and rolls cheaply: \"Seit März gibt es nun ein eigenes Regal für Brot und Brötchen vom Vortag. Dort kostet alles nur die Hälfte.\" So the heading is i.",
+          "de": "Im Text steht: „Seit März gibt es nun ein eigenes Regal für Brot und Brötchen vom Vortag. Dort kostet alles nur die Hälfte.“ Das passt zu i."
+        },
+        {
+          "en": "Text 3: pupils help older people \"die mit ihrem Smartphone oder Tablet Probleme haben\". So the heading is f.",
+          "de": "Schülerinnen und Schüler helfen älteren Menschen, „die mit ihrem Smartphone oder Tablet Probleme haben“. Das passt zu f."
+        },
+        {
+          "en": "Text 4: people under 27 get cheap tickets: \"Restkarten für nur acht Euro\", available \"erst eine halbe Stunde vor Beginn\". The theatre is looking for young audiences, not actors (b). So the heading is h.",
+          "de": "Junge Leute unter 27 bekommen „Restkarten für nur acht Euro“, und zwar „erst eine halbe Stunde vor Beginn“. Das Theater sucht junges Publikum, keine Schauspieler (b). Richtig ist h."
+        },
+        {
+          "en": "Text 5: fewer purchases are paid in cash: \"heute ist es nur noch etwa jeder dritte\". So the heading is c.",
+          "de": "Früher wurde fast jeder zweite Einkauf bar bezahlt, „heute ist es nur noch etwa jeder dritte“. Das passt zu c."
+        },
+        {
+          "en": "Text 6: on the new meadow \"dürfen Hunde ohne Leine laufen\". Dogs are not banned from the park (g): \"Im übrigen Stadtpark dürfen Hunde weiterhin spazieren gehen, aber nur an der Leine.\" So the heading is e.",
+          "de": "Auf der neuen Wiese „dürfen Hunde ohne Leine laufen“. Verboten sind Hunde im Park nicht (g): „Im übrigen Stadtpark dürfen Hunde weiterhin spazieren gehen, aber nur an der Leine.“ Richtig ist e."
+        },
+        {
+          "en": "Text 7: the company offers its staff bikes: \"Die Firma bietet allen Mitarbeiterinnen und Mitarbeitern ein Dienstfahrrad an\". So the heading is a.",
+          "de": "Im Text steht: „Die Firma bietet allen Mitarbeiterinnen und Mitarbeitern ein Dienstfahrrad an“. Das passt zu a."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Ein Opa zum Ausleihen\n\nJeden Dienstag um halb drei klingelt es an der Tür von Familie Petrović. Mila, sechs Jahre alt, und ihr kleiner Bruder Luka rennen sofort in den Flur, denn sie wissen genau, wer da kommt: Werner Haubold, 71 Jahre alt, ihr „Leihopa“. Verwandt ist er mit der Familie nicht. Kennengelernt haben sie sich vor zwei Jahren über ein Projekt des Mehrgenerationenhauses in Oberlinden.\n\nDie Idee ist einfach: Ältere Menschen, die Zeit haben und gern mit Kindern zusammen sind, lernen Familien kennen, deren eigene Großeltern weit weg wohnen. Bei Familie Petrović leben die Großeltern in Kroatien und in Bosnien. „Wir sehen sie höchstens zweimal im Jahr“, erzählt Mutter Ivana Petrović, die als Krankenpflegerin im Schichtdienst arbeitet. „Mir war vor allem wichtig, dass die Kinder einen älteren Menschen in ihrer Nähe haben, nicht nur einen Babysitter.“\n\nWerner Haubold war früher Schreiner. Nach dem Tod seiner Frau fühlte er sich oft einsam, und seine eigenen Enkel wohnen in Kanada. Ein Plakat im Wartezimmer seines Hausarztes brachte ihn auf die Idee, sich zu melden. Bevor er die Familie zum ersten Mal treffen durfte, musste er ein Gespräch mit der Projektleiterin Dagmar Teichmann führen und ein polizeiliches Führungszeugnis vorlegen. „Das ist für die Sicherheit der Kinder selbstverständlich“, sagt Teichmann.\n\nGeld bekommt Haubold für seine Zeit nicht. Die Familie bezahlt nur, wenn sie zusammen etwas unternehmen, zum Beispiel den Eintritt in den Zoo oder ein Eis. Am liebsten ist Haubold mit den Kindern aber in seiner kleinen Werkstatt im Keller. Dort hat Mila schon ein Vogelhaus gebaut, und Luka darf Nägel in ein Brett schlagen. „Fernsehen gibt es bei mir nicht“, sagt Haubold und lacht.\n\nGanz ohne Probleme lief der Anfang allerdings nicht. Luka war damals erst zwei Jahre alt und weinte, sobald seine Mutter aus dem Zimmer ging. Deshalb blieb Ivana Petrović in den ersten Wochen immer dabei. Erst nach etwa einem Monat konnte sie die Kinder mit Haubold allein lassen.\n\nInzwischen gibt es in dem Projekt 34 Leihgroßeltern, aber fast doppelt so viele Familien stehen auf der Warteliste. Vor allem Männer werden gesucht: Bisher sind nur fünf der Leihgroßeltern Großväter. Dagmar Teichmann hofft, dass sich das bald ändert. Für Werner Haubold ist klar, dass er weitermacht. „Die beiden halten mich jung“, sagt er. „Und wenn Mila mir erzählt, was sie in der Schule erlebt hat, ist das das Schönste an meiner Woche.“",
+        "questions": [
+          {
+            "question": "Wer ist Werner Haubold?",
+            "options": [
+              "ein Verwandter von Ivana Petrović",
+              "ein Babysitter, den die Familie für seine Zeit bezahlt",
+              "ein älterer Mann, den die Familie über ein Projekt kennt"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was war Ivana Petrović bei dem Projekt besonders wichtig?",
+            "options": [
+              "Ihre Kinder sollten einen älteren Menschen in der Nähe haben.",
+              "Sie wollte, dass ihre Kinder Kroatisch und Bosnisch lernen.",
+              "Sie brauchte jemanden, der nachts auf die Kinder aufpasst."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Wie hat Werner Haubold von dem Projekt erfahren?",
+            "options": [
+              "durch ein Plakat in einer Arztpraxis",
+              "durch seine Enkel in Kanada",
+              "durch einen Artikel in der Zeitung"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was musste Haubold tun, bevor er die Familie treffen durfte?",
+            "options": [
+              "einen Kurs in Erster Hilfe besuchen",
+              "mit der Projektleiterin sprechen und ein Dokument vorlegen",
+              "die Familie zuerst zu sich nach Hause einladen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was erfährt man über das Geld?",
+            "options": [
+              "Haubold bekommt für jede Stunde einen kleinen Betrag.",
+              "Das Mehrgenerationenhaus bezahlt die Ausflüge.",
+              "Die Familie bezahlt die Kosten für gemeinsame Unternehmungen."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was war am Anfang schwierig?",
+            "options": [
+              "Haubold hatte nur selten Zeit für die Familie.",
+              "Luka wollte nicht ohne seine Mutter bleiben.",
+              "Mila wollte nicht mit in die Werkstatt gehen."
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "\"Verwandt ist er mit der Familie nicht. Kennengelernt haben sie sich vor zwei Jahren über ein Projekt des Mehrgenerationenhauses\". He is not paid either: \"Geld bekommt Haubold für seine Zeit nicht.\" So c is right.",
+          "de": "Im Text steht: „Verwandt ist er mit der Familie nicht. Kennengelernt haben sie sich vor zwei Jahren über ein Projekt des Mehrgenerationenhauses …“. Bezahlt wird er auch nicht: „Geld bekommt Haubold für seine Zeit nicht.“ Richtig ist c."
+        },
+        {
+          "en": "The mother says: \"Mir war vor allem wichtig, dass die Kinder einen älteren Menschen in ihrer Nähe haben, nicht nur einen Babysitter.\" Languages and night care are not mentioned. So a is right.",
+          "de": "Die Mutter sagt: „Mir war vor allem wichtig, dass die Kinder einen älteren Menschen in ihrer Nähe haben, nicht nur einen Babysitter.“ Sprachen oder Betreuung in der Nacht kommen nicht vor. Richtig ist a."
+        },
+        {
+          "en": "\"Ein Plakat im Wartezimmer seines Hausarztes brachte ihn auf die Idee, sich zu melden.\" His grandchildren in Canada are only mentioned because they live far away. So a is right.",
+          "de": "Im Text steht: „Ein Plakat im Wartezimmer seines Hausarztes brachte ihn auf die Idee, sich zu melden.“ Die Enkel in Kanada werden nur erwähnt, weil sie weit weg wohnen. Richtig ist a."
+        },
+        {
+          "en": "\"… musste er ein Gespräch mit der Projektleiterin Dagmar Teichmann führen und ein polizeiliches Führungszeugnis vorlegen.\" So b is right.",
+          "de": "Im Text steht: „… musste er ein Gespräch mit der Projektleiterin Dagmar Teichmann führen und ein polizeiliches Führungszeugnis vorlegen.“ Richtig ist b."
+        },
+        {
+          "en": "\"Die Familie bezahlt nur, wenn sie zusammen etwas unternehmen, zum Beispiel den Eintritt in den Zoo oder ein Eis.\" Haubold himself gets no money. So c is right.",
+          "de": "Im Text steht: „Die Familie bezahlt nur, wenn sie zusammen etwas unternehmen, zum Beispiel den Eintritt in den Zoo oder ein Eis.“ Haubold selbst bekommt kein Geld. Richtig ist c."
+        },
+        {
+          "en": "\"Luka war damals erst zwei Jahre alt und weinte, sobald seine Mutter aus dem Zimmer ging.\" So b is right.",
+          "de": "Im Text steht: „Luka war damals erst zwei Jahre alt und weinte, sobald seine Mutter aus dem Zimmer ging.“ Richtig ist b."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Mitarbeiterin f] So, Herr Szabo, Sie möchten sich also in Ihrer neuen Wohnung anmelden. Haben Sie Ihren Pass dabei und die Bestätigung von Ihrem Vermieter?\n[Mann m] Den Pass ja. Die Bestätigung habe ich leider auf dem Küchentisch liegen lassen. Geht es heute vielleicht auch ohne?\n[Mitarbeiterin f] Ohne die Bestätigung kann ich Sie leider nicht anmelden. Aber kommen Sie einfach morgen Vormittag mit dem Formular wieder. Sie brauchen dafür keinen neuen Termin, melden Sie sich direkt bei mir an Schalter vier.\n[Ansage f] Text 2.\n[Frau f] Guten Tag, ich wollte mein Fahrrad abholen. Ich hatte es am Montag wegen der Bremsen gebracht. Der Name ist Lindqvist.\n[Mitarbeiter m] Ah ja, das blaue Damenrad. Die Bremsen sind repariert, die funktionieren wieder einwandfrei. Beim Licht vorne ist aber leider ein Kabel kaputt.\n[Mitarbeiter m] Das Ersatzteil kommt erst am Freitag. Sie können das Rad heute trotzdem mitnehmen, fahren Sie dann aber bitte nicht im Dunkeln. Am Freitag bauen wir das Teil in zehn Minuten ein.\n[Ansage f] Text 3.\n[Mann m] Hast du schon eine Idee, was wir Frau Kaminski zum Abschied schenken? Ich dachte an einen Gutschein für ein schönes Restaurant.\n[Frau f] Hm, ein Gutschein ist so unpersönlich. Sie hat doch so gern mit uns allen zusammengearbeitet. Was hältst du von einem Fotobuch mit Bildern vom ganzen Team und ein paar persönlichen Worten von jedem?\n[Mann m] Das ist viel schöner, du hast recht. Dann lassen wir das mit dem Gutschein und machen das Fotobuch. Ich sammle bis Mittwoch die Fotos.\n[Ansage f] Text 4.\n[Mann m] Guten Tag, ich habe seit gestern starke Halsschmerzen und kann kaum schlucken. Haben Sie etwas dagegen?\n[Mitarbeiterin f] Ich gebe Ihnen diese Tabletten hier. Nehmen Sie bitte dreimal am Tag eine, und zwar immer nach dem Essen, sonst bekommen Sie leicht Bauchschmerzen.\n[Mitarbeiterin f] Und trinken Sie viel warmen Tee. Wenn es in drei Tagen nicht besser ist, gehen Sie bitte zum Arzt.\n[Ansage f] Text 5.\n[Frau f] Ach, Herr Brandauer, gut, dass ich Sie treffe! Haben Sie den Zettel unten an der Haustür gesehen? Am Donnerstag wird von acht bis zwölf Uhr im ganzen Haus das Wasser abgestellt.\n[Mann m] Nein, den habe ich nicht gelesen. Warum denn?\n[Frau f] Im Keller werden alte Rohre ausgetauscht. Am besten stellen Sie sich am Mittwochabend ein paar Flaschen Wasser in die Küche.\n[Mann m] Danke, dass Sie es mir sagen! Dann wasche ich meine Wäsche lieber schon morgen.\n[Ansage f] Text 6.\n[Frau f] Guten Tag, ich habe diese Jacke letzte Woche hier gekauft, aber sie ist mir zu eng. Ich möchte sie gern zurückgeben.\n[Mitarbeiterin f] Haben Sie den Kassenbon dabei?\n[Frau f] Nein, den habe ich leider nicht mehr.\n[Mitarbeiterin f] Ohne Kassenbon kann ich Ihnen das Geld leider nicht zurückgeben. Sie können die Jacke aber gegen eine andere Größe umtauschen, oder Sie bekommen einen Gutschein.\n[Frau f] Gut, dann nehme ich die Jacke eine Nummer größer.",
+        "questions": [
+          {
+            "question": "Herr Szabo kann am nächsten Tag ohne Termin wiederkommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Sie brauchen dafür keinen neuen Termin"
+          },
+          {
+            "question": "Am Fahrrad von Frau Lindqvist ist schon alles repariert.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Das Ersatzteil kommt erst am Freitag."
+          },
+          {
+            "question": "Die beiden Kollegen schenken Frau Kaminski einen Gutschein.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Dann lassen wir das mit dem Gutschein und machen das Fotobuch."
+          },
+          {
+            "question": "Der Mann soll die Tabletten erst nehmen, wenn er etwas gegessen hat.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "und zwar immer nach dem Essen"
+          },
+          {
+            "question": "Am Donnerstagvormittag kommt im Haus kein Wasser aus der Leitung.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Am Donnerstag wird von acht bis zwölf Uhr im ganzen Haus das Wasser abgestellt."
+          },
+          {
+            "question": "Die Frau bekommt für die Jacke ihr Geld zurück.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Ohne Kassenbon kann ich Ihnen das Geld leider nicht zurückgeben."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The clerk says he can come back tomorrow morning with the form: \"Sie brauchen dafür keinen neuen Termin\". So the statement is right.",
+          "de": "Die Mitarbeiterin sagt, er soll morgen Vormittag mit dem Formular wiederkommen: „Sie brauchen dafür keinen neuen Termin“. Die Aussage ist richtig."
+        },
+        {
+          "en": "Only the brakes are repaired. The front light still has a broken cable: \"Das Ersatzteil kommt erst am Freitag.\" So the statement is wrong.",
+          "de": "Nur die Bremsen sind repariert. Am Licht ist noch ein Kabel kaputt: „Das Ersatzteil kommt erst am Freitag.“ Die Aussage ist falsch."
+        },
+        {
+          "en": "The man first suggests a voucher, but then agrees: \"Dann lassen wir das mit dem Gutschein und machen das Fotobuch.\" So the statement is wrong.",
+          "de": "Der Mann schlägt zuerst einen Gutschein vor, sagt dann aber: „Dann lassen wir das mit dem Gutschein und machen das Fotobuch.“ Die Aussage ist falsch."
+        },
+        {
+          "en": "The pharmacist says to take one tablet three times a day, \"und zwar immer nach dem Essen\". So the statement is right.",
+          "de": "Die Apothekerin sagt, er soll dreimal am Tag eine Tablette nehmen, „und zwar immer nach dem Essen“. Die Aussage ist richtig."
+        },
+        {
+          "en": "The neighbour says: \"Am Donnerstag wird von acht bis zwölf Uhr im ganzen Haus das Wasser abgestellt.\" So the statement is right.",
+          "de": "Die Nachbarin sagt: „Am Donnerstag wird von acht bis zwölf Uhr im ganzen Haus das Wasser abgestellt.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "She has no receipt: \"Ohne Kassenbon kann ich Ihnen das Geld leider nicht zurückgeben.\" She exchanges the jacket for a bigger size. So the statement is wrong.",
+          "de": "Sie hat keinen Kassenbon: „Ohne Kassenbon kann ich Ihnen das Geld leider nicht zurückgeben.“ Sie tauscht die Jacke gegen eine größere. Die Aussage ist falsch."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Herr Pohlmann m] Guten Tag, Sie müssen Frau Adeyemi sein. Ich bin Pohlmann, der Vorsitzende vom Gartenverein. Schön, dass Sie den Weg gefunden haben.\n[Frau Adeyemi f] Guten Tag, Herr Pohlmann. Ja, ich bin mit dem Fahrrad gekommen, das ging ganz schnell.\n[Herr Pohlmann m] Darf ich fragen, warum Sie sich für einen Garten interessieren? Wir haben sehr viele Anfragen.\n[Frau Adeyemi f] Wir wohnen im vierten Stock ohne Balkon. Und meine Kinder glauben, dass Karotten im Supermarkt wachsen. Sie sollen endlich mal sehen, wo das Gemüse herkommt.\n[Herr Pohlmann m] Das ist ein guter Grund. So, hier ist es, Garten Nummer siebzehn. Frau Gerlach hat ihn dreißig Jahre lang gepflegt, aber mit ihren Knien schafft sie die Arbeit leider nicht mehr.\n[Frau Adeyemi f] Oh, das tut mir leid für sie.\n[Herr Pohlmann m] Sie wohnt aber gleich gegenüber und kommt bestimmt mal vorbei. Sie gibt gern Tipps.\n[Frau Adeyemi f] Und die Hütte da hinten, gehört die zum Garten?\n[Herr Pohlmann m] Ja. Die Hütte und die Obstbäume gehören aber Frau Gerlach. Die kaufen Sie ihr ab, sie möchte dafür dreihundert Euro.\n[Frau Adeyemi f] Muss man an der Hütte viel machen?\n[Herr Pohlmann m] Nein, das Dach ist erst zwei Jahre alt, und gestrichen hat sie letzten Sommer auch. Da können Sie einfach einziehen, sozusagen.\n[Frau Adeyemi f] Und was kostet der Garten selbst?\n[Herr Pohlmann m] Pacht, Wasser und Mitgliedsbeitrag sind zusammen ungefähr zweihundertfünfzig Euro im Jahr. Dazu kommt am Anfang einmal eine Aufnahmegebühr von fünfzig Euro.\n[Frau Adeyemi f] Das ist weniger, als ich gedacht habe. Gibt es denn viele Regeln?\n[Herr Pohlmann m] Ein paar. Die wichtigste: Mindestens ein Drittel der Fläche muss für Obst und Gemüse sein. Nur Rasen und Blumen, das geht bei uns nicht.\n[Frau Adeyemi f] Das ist kein Problem, wir wollen ja gerade Gemüse anbauen.\n[Herr Pohlmann m] Dann gibt es noch die Gemeinschaftsarbeit. Jedes Mitglied arbeitet zehn Stunden im Jahr für den Verein, zum Beispiel schneidet man die Hecken an den Wegen. Wer keine Zeit hat, zahlt fünfzehn Euro pro Stunde.\n[Frau Adeyemi f] Und das Vereinshaus da vorne, muss man das auch putzen?\n[Herr Pohlmann m] Nein, das macht eine Reinigungsfirma. Zur Versammlung im Frühjahr müssen Sie übrigens auch nicht kommen, aber wir freuen uns natürlich über jeden.\n[Frau Adeyemi f] Darf man hier eigentlich jederzeit Rasen mähen? Meine Kinder sind ja nur am Wochenende frei.\n[Herr Pohlmann m] Von Montag bis Samstag ja, nur nicht in der Mittagsruhe von eins bis drei. Aber am Sonntag ist es ganz verboten, da möchten alle ihre Ruhe haben.\n[Frau Adeyemi f] Gut zu wissen. Und wann könnten wir anfangen? Am liebsten sofort!\n[Herr Pohlmann m] Das verstehe ich. Aber Frau Gerlach räumt bis Ende März noch ihre Sachen aus der Hütte. Den Vertrag schicke ich Ihnen diese Woche. Wenn Sie ihn unterschrieben haben, bekommen Sie den Schlüssel, und ab dem ersten April gehört der Garten Ihnen.\n[Frau Adeyemi f] Wunderbar. Dann freuen wir uns auf den Frühling!",
+        "questions": [
+          {
+            "question": "Warum möchte Frau Adeyemi einen Garten haben?",
+            "options": [
+              "Ihr Arzt hat ihr mehr Bewegung empfohlen.",
+              "Ihre Kinder sollen lernen, wo Gemüse herkommt.",
+              "Sie möchte Gemüse auf dem Markt verkaufen."
+            ],
+            "correctIndex": 1,
+            "evidence": "Sie sollen endlich mal sehen, wo das Gemüse herkommt."
+          },
+          {
+            "question": "Warum ist der Garten frei?",
+            "options": [
+              "Die frühere Pächterin ist in eine andere Stadt gezogen.",
+              "Der Verein hat der früheren Pächterin gekündigt.",
+              "Die frühere Pächterin kann die Arbeit nicht mehr machen."
+            ],
+            "correctIndex": 2,
+            "evidence": "aber mit ihren Knien schafft sie die Arbeit leider nicht mehr"
+          },
+          {
+            "question": "Was erfährt Frau Adeyemi über die Hütte?",
+            "options": [
+              "Sie wird bald abgerissen.",
+              "Sie braucht ein neues Dach.",
+              "Sie muss sie Frau Gerlach abkaufen."
+            ],
+            "correctIndex": 2,
+            "evidence": "Die kaufen Sie ihr ab, sie möchte dafür dreihundert Euro."
+          },
+          {
+            "question": "Wie viel kostet der Garten jedes Jahr?",
+            "options": [
+              "ungefähr zweihundertfünfzig Euro",
+              "dreihundert Euro",
+              "fünfzig Euro"
+            ],
+            "correctIndex": 0,
+            "evidence": "Pacht, Wasser und Mitgliedsbeitrag sind zusammen ungefähr zweihundertfünfzig Euro im Jahr."
+          },
+          {
+            "question": "Was ist die wichtigste Regel für den Garten?",
+            "options": [
+              "Man darf dort nur Blumen und Rasen haben.",
+              "Auf einem Teil der Fläche muss Obst und Gemüse wachsen.",
+              "Man darf keine neuen Bäume pflanzen."
+            ],
+            "correctIndex": 1,
+            "evidence": "Mindestens ein Drittel der Fläche muss für Obst und Gemüse sein."
+          },
+          {
+            "question": "Was müssen alle Mitglieder des Vereins machen?",
+            "options": [
+              "jedes Jahr einige Stunden für den Verein arbeiten",
+              "zu jeder Versammlung kommen",
+              "abwechselnd das Vereinshaus putzen"
+            ],
+            "correctIndex": 0,
+            "evidence": "Jedes Mitglied arbeitet zehn Stunden im Jahr für den Verein"
+          },
+          {
+            "question": "Wann darf man im Garten keinen Rasen mähen?",
+            "options": [
+              "am Samstagvormittag",
+              "am Montagabend",
+              "am Sonntag"
+            ],
+            "correctIndex": 2,
+            "evidence": "Aber am Sonntag ist es ganz verboten"
+          },
+          {
+            "question": "Ab wann kann die Familie den Garten nutzen?",
+            "options": [
+              "ab dem ersten April",
+              "sofort nach dem Gespräch",
+              "ab Ende Mai"
+            ],
+            "correctIndex": 0,
+            "evidence": "und ab dem ersten April gehört der Garten Ihnen"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Her children think carrots grow in the supermarket: \"Sie sollen endlich mal sehen, wo das Gemüse herkommt.\" So b is right.",
+          "de": "Ihre Kinder glauben, dass Karotten im Supermarkt wachsen. Sie sagt: „Sie sollen endlich mal sehen, wo das Gemüse herkommt.“ Richtig ist b."
+        },
+        {
+          "en": "Frau Gerlach has bad knees: \"mit ihren Knien schafft sie die Arbeit leider nicht mehr\". She did not move away: \"Sie wohnt aber gleich gegenüber\". So c is right.",
+          "de": "Frau Gerlach hat Probleme mit den Knien: „… mit ihren Knien schafft sie die Arbeit leider nicht mehr.“ Weggezogen ist sie nicht: „Sie wohnt aber gleich gegenüber.“ Richtig ist c."
+        },
+        {
+          "en": "The hut belongs to Frau Gerlach: \"Die kaufen Sie ihr ab, sie möchte dafür dreihundert Euro.\" The roof is only two years old. So c is right.",
+          "de": "Die Hütte gehört Frau Gerlach: „Die kaufen Sie ihr ab, sie möchte dafür dreihundert Euro.“ Das Dach ist erst zwei Jahre alt. Richtig ist c."
+        },
+        {
+          "en": "\"Pacht, Wasser und Mitgliedsbeitrag sind zusammen ungefähr zweihundertfünfzig Euro im Jahr.\" 300 euros is the price of the hut, and 50 euros is a one-off joining fee. So a is right.",
+          "de": "„Pacht, Wasser und Mitgliedsbeitrag sind zusammen ungefähr zweihundertfünfzig Euro im Jahr.“ Dreihundert Euro kostet die Hütte, und fünfzig Euro zahlt man nur einmal am Anfang. Richtig ist a."
+        },
+        {
+          "en": "\"Mindestens ein Drittel der Fläche muss für Obst und Gemüse sein. Nur Rasen und Blumen, das geht bei uns nicht.\" So b is right.",
+          "de": "Herr Pohlmann sagt: „Mindestens ein Drittel der Fläche muss für Obst und Gemüse sein. Nur Rasen und Blumen, das geht bei uns nicht.“ Richtig ist b."
+        },
+        {
+          "en": "\"Jedes Mitglied arbeitet zehn Stunden im Jahr für den Verein\". A cleaning company cleans the clubhouse, and the meeting is not compulsory. So a is right.",
+          "de": "„Jedes Mitglied arbeitet zehn Stunden im Jahr für den Verein.“ Das Vereinshaus putzt eine Firma, und zur Versammlung muss man nicht kommen. Richtig ist a."
+        },
+        {
+          "en": "Mowing is allowed Monday to Saturday except from one to three: \"Aber am Sonntag ist es ganz verboten\". So c is right.",
+          "de": "Von Montag bis Samstag darf man mähen, nur nicht von eins bis drei: „Aber am Sonntag ist es ganz verboten.“ Richtig ist c."
+        },
+        {
+          "en": "Frau Gerlach is still clearing the hut until the end of March: \"und ab dem ersten April gehört der Garten Ihnen\". So a is right.",
+          "de": "Frau Gerlach räumt die Hütte noch bis Ende März aus: „… und ab dem ersten April gehört der Garten Ihnen.“ Richtig ist a."
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie besuchen am Abend einen Deutschkurs bei Herrn Ostermann. Sie haben eine neue Stelle gefunden und arbeiten in den nächsten drei Wochen in der Spätschicht. Deshalb können Sie nicht zum Kurs kommen. Schreiben Sie Herrn Ostermann eine E-Mail.",
+            "leitpunkte": [
+              "Warum Sie nicht kommen können und wie lange",
+              "Bitte um die Materialien und Hausaufgaben",
+              "Frage, ob Sie den Test am Kursende trotzdem machen können",
+              "Wann Sie wieder im Kurs sind"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 80,
+              "max": 120
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four points: you have a new job and work late shifts for three weeks, you ask for the materials and homework (e.g. by e-mail), you ask whether you can still take the test at the end of the course, and you say when you will be back (give a date).",
+          "de": "Behandeln Sie alle vier Punkte: Sie haben eine neue Stelle und arbeiten drei Wochen in der Spätschicht, Sie bitten um die Materialien und Hausaufgaben (z. B. per E-Mail), Sie fragen, ob Sie den Test am Kursende trotzdem machen können, und Sie sagen, wann Sie wieder kommen (mit Datum)."
+        },
+        {
+          "en": "Herr Ostermann is your teacher: use \"Sie\", start with \"Lieber Herr Ostermann,\" or \"Sehr geehrter Herr Ostermann,\" and end with \"Viele Grüße\" or \"Mit freundlichen Grüßen\" and your name. Link the points with \"leider\", \"deshalb\", \"außerdem\" and \"trotzdem\".",
+          "de": "Herr Ostermann ist Ihr Kursleiter: Schreiben Sie „Sie“, beginnen Sie mit „Lieber Herr Ostermann,“ oder „Sehr geehrter Herr Ostermann,“ und enden Sie mit „Viele Grüße“ oder „Mit freundlichen Grüßen“ und Ihrem Namen. Verbinden Sie die Punkte mit „leider“, „deshalb“, „außerdem“ und „trotzdem“."
+        },
+        {
+          "en": "Make polite requests with the Konjunktiv II (\"Könnten Sie mir bitte die Arbeitsblätter schicken?\") and indirect questions with \"ob\" and the verb at the end (\"Ich möchte fragen, ob ich den Test trotzdem machen kann.\").",
+          "de": "Formulieren Sie höfliche Bitten mit dem Konjunktiv II („Könnten Sie mir bitte die Arbeitsblätter schicken?“) und indirekte Fragen mit „ob“ und dem Verb am Ende („Ich möchte fragen, ob ich den Test trotzdem machen kann.“)."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Halten Sie eine kurze Präsentation von etwa drei Minuten über das Thema auf Ihrer Karte und sprechen Sie zu jedem Punkt. Anschließend beantworten Sie die Fragen Ihrer Partnerin.",
+        "materials": [
+          {
+            "title": "Themenkarte: Sport im Alltag – wie bleiben wir fit?",
+            "points": [
+              "Ihre eigenen Erfahrungen mit dem Thema „Sport und Bewegung“",
+              "Wie ist das in Ihrem Heimatland?",
+              "Vor- und Nachteile",
+              "Ihre Meinung"
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1. Bitte sprechen Sie jetzt etwa drei Minuten über das Thema auf Ihrer Karte: „Sport im Alltag – wie bleiben wir fit?“ Gehen Sie bitte auf alle Punkte ein. Danach stellt Ihnen Ihre Partnerin Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Mirela",
+          "gender": "f",
+          "profile": "Mirela ist 33, arbeitet als Physiotherapeutin in einer Praxis in Kassel und geht dreimal pro Woche schwimmen. Während der Präsentation hört sie aufmerksam zu und sagt höchstens kurz „Mhm“ oder „Ach so“. Danach stellt sie zwei Fragen, eine nach der anderen: „Machst du lieber allein Sport oder in einer Gruppe?“ und „Was kann man tun, wenn man nach der Arbeit zu müde für Sport ist?“ Sie duzt dich."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Structure your talk and say what comes next: „Zuerst erzähle ich von mir, dann …“, „Ein Vorteil ist, dass …“, „Meiner Meinung nach …“, „Zum Schluss …“. Link your ideas with weil, deshalb and trotzdem.",
+          "de": "Gliedere deinen Vortrag und sag, was als Nächstes kommt: „Zuerst erzähle ich von mir, dann …“, „Ein Vorteil ist, dass …“, „Meiner Meinung nach …“, „Zum Schluss …“. Verbinde deine Gedanken mit weil, deshalb und trotzdem."
+        },
+        {
+          "en": "Talk about all four points (the sport or exercise you do, how people keep fit in your home country, advantages and disadvantages, e.g. health versus time and cost, your opinion), then answer Mirela’s questions about sport alone or in a group and about tiredness after work.",
+          "de": "Sprich über alle vier Punkte (welchen Sport oder welche Bewegung du machst, wie man sich in deinem Heimatland fit hält, Vor- und Nachteile, z. B. Gesundheit gegen Zeit und Kosten, deine Meinung) und beantworte dann Mirelas Fragen zu Sport allein oder in der Gruppe und zur Müdigkeit nach der Arbeit."
+        },
+        {
+          "en": "Tell your own experience in the Perfekt, compare with your home country („In … ist das anders als hier, weil …“) and check the verb position in weil-, dass- and wenn-clauses.",
+          "de": "Erzähl deine eigenen Erfahrungen im Perfekt, vergleiche mit deinem Heimatland („In … ist das anders als hier, weil …“) und achte auf die Verbstellung in weil-, dass- und wenn-Sätzen."
+        },
+        {
+          "en": "Speak freely from the points on the card, not from a script; pause briefly between the points and stress the key words.",
+          "de": "Sprich frei nach den Punkten auf der Karte, nicht nach einem Skript; mach zwischen den Punkten kurze Pausen und betone die wichtigen Wörter."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sprechen Sie mit Ihrem Partner über die Frage auf dem Aufgabenblatt. Sagen Sie, was Sie denken, und begründen Sie Ihre Meinung. Gehen Sie auch auf das ein, was Ihr Partner sagt.",
+        "materials": [
+          {
+            "title": "Frage: Sollen Geschäfte auch am Sonntag öffnen?",
+            "points": [
+              "mehr Zeit zum Einkaufen für Berufstätige",
+              "ein freier Tag für die Verkäuferinnen und Verkäufer",
+              "Familie, Ruhe und Freizeit",
+              "kleine Geschäfte und große Supermärkte",
+              "Ihre Erfahrungen"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2, der Diskussion. Die Frage lautet: „Sollen Geschäfte auch am Sonntag öffnen?“ Diskutieren Sie bitte mit Ihrem Partner. Begründen Sie Ihre Meinung und reagieren Sie auf seine Argumente. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Stefan",
+          "gender": "m",
+          "profile": "Stefan ist 48, arbeitet seit zwanzig Jahren als Verkäufer in einem Möbelhaus und hat zwei Kinder im Teenageralter. Er ist gegen offene Geschäfte am Sonntag: Der Sonntag ist der einzige Tag, an dem seine ganze Familie zusammen frei hat, und kleine Läden können sich zusätzliche Öffnungszeiten nicht leisten. Er gibt aber zu, dass Menschen mit langen Arbeitszeiten unter der Woche kaum Zeit zum Einkaufen haben. Er hört zu, gibt zu, wenn ein Argument gut ist, und fragt nach („Und wer soll dann am Sonntag arbeiten?“). Er duzt dich."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Give your opinion with a reason and react to your partner: „Ich bin dafür, weil …“, „Du sagst, dass … Das verstehe ich, aber …“, „Da hast du recht.“, „Ich sehe das anders, denn …“.",
+          "de": "Sag deine Meinung mit einem Grund und reagiere auf deinen Partner: „Ich bin dafür, weil …“, „Du sagst, dass … Das verstehe ich, aber …“, „Da hast du recht.“, „Ich sehe das anders, denn …“."
+        },
+        {
+          "en": "State your opinion on Sunday shopping with at least two reasons from the sheet or your experience, respond directly to Stefan’s points about his family and small shops, and say at the end where you agree or disagree, for example a few Sundays a year as a compromise.",
+          "de": "Sag deine Meinung zum Einkaufen am Sonntag mit mindestens zwei Gründen vom Blatt oder aus deiner Erfahrung, geh direkt auf Stefans Punkte zu seiner Familie und zu kleinen Läden ein und sag am Ende, wo ihr einig oder uneinig seid, zum Beispiel ein paar Sonntage im Jahr als Kompromiss."
+        },
+        {
+          "en": "Use dass- and weil-clauses with the verb at the end, the Konjunktiv II for suggestions („Man könnte …“, „Es wäre besser, wenn …“) and correct comparatives (länger, ruhiger als).",
+          "de": "Benutze dass- und weil-Sätze mit dem Verb am Ende, den Konjunktiv II für Vorschläge („Man könnte …“, „Es wäre besser, wenn …“) und korrekte Komparative (länger, ruhiger als)."
+        },
+        {
+          "en": "Stress the word that carries your argument and speak fluently, without long pauses, so the discussion keeps moving.",
+          "de": "Betone das Wort, das dein Argument trägt, und sprich flüssig, ohne lange Pausen, damit die Diskussion in Gang bleibt."
+        }
+      ]
+    }
+  }
+}
