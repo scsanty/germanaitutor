@@ -1,0 +1,444 @@
+{
+  "examId": "generic-a2__x1",
+  "formatId": "generic-a2",
+  "version": "1",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Ihr Toaster funktioniert nicht mehr, oder Ihre Lampe geht nicht an? Werfen Sie die Sachen nicht gleich weg! Jeden zweiten Samstag im Monat öffnet im Stadtteilzentrum Süd das Reparaturcafé. Von 14 bis 17 Uhr helfen Ihnen Ehrenamtliche, Ihre Geräte, Ihre Kleidung oder Ihr Fahrrad selbst wieder in Ordnung zu bringen. Werkzeug ist da. Die Hilfe kostet nichts, aber wir freuen uns über eine kleine Spende für Kaffee und Kuchen.",
+          "Sehr geehrte Mieterinnen und Mieter, am Donnerstag, dem 12. März, kommt zwischen 8 und 12 Uhr ein Techniker der Firma Sicherhaus in alle Wohnungen. Er prüft, ob die Rauchmelder in Schlafzimmern, Kinderzimmern und Fluren richtig funktionieren. Das dauert pro Wohnung etwa fünf Minuten. Wenn Sie an diesem Tag nicht zu Hause sind, geben Sie Ihren Schlüssel bitte einer Nachbarin oder einem Nachbarn. Ihre Hausverwaltung Kramer",
+          "Gute Nachricht für alle, die am Wochenende lange unterwegs sind: Ab dem 1. Mai fahren in der Nacht von Freitag auf Samstag und von Samstag auf Sonntag drei neue Buslinien. Zwischen 1 und 5 Uhr fahren die Busse jede Stunde vom Marktplatz in alle Stadtteile. Sie brauchen kein besonderes Ticket, und der Fahrpreis ist genauso hoch wie am Tag. Die genauen Fahrzeiten finden Sie in der App der Stadtwerke.",
+          "Unsere Katze Lotta ist seit Montagabend verschwunden. Sie ist zwei Jahre alt, schwarz und hat eine weiße Pfote. Lotta ist sehr scheu und kommt nicht zu fremden Menschen. Vielleicht ist sie in einem Keller oder in einer Garage eingeschlossen. Bitte schauen Sie dort einmal nach! Wenn Sie Lotta sehen, sagen Sie uns bitte Bescheid. Unsere Kinder vermissen sie sehr. Familie Gruber, Lindenweg 7, Erdgeschoss",
+          "Ihr Kind ist gefallen und blutet, oder es hat etwas Kleines verschluckt? In solchen Momenten wissen viele Eltern nicht, was sie tun sollen. In unserem Kurs lernen Mütter, Väter und Großeltern, wie sie kleinen Kindern bei Unfällen schnell helfen können. Der Kurs ist am Samstag, dem 21. März, von 9 bis 16 Uhr im Familienzentrum und kostet 40 Euro. Viele Krankenkassen bezahlen einen Teil davon. Bitte melden Sie sich bis zum 15. März an.",
+          "In Deutschland arbeiten immer mehr Menschen nicht nur im Büro, sondern auch zu Hause. Das zeigt eine neue Umfrage: Vier von zehn Angestellten arbeiten mindestens einen Tag pro Woche am Küchentisch oder im Arbeitszimmer. Die meisten finden das gut, denn sie sparen Zeit und Geld für den Weg zur Arbeit. Aber es gibt auch Nachteile: Viele vermissen ihre Kolleginnen und Kollegen, und manche können zu Hause schlecht mit der Arbeit aufhören."
+        ],
+        "targets": [
+          "Nachts mit dem Bus nach Hause",
+          "Wer hat unsere Katze gesehen?",
+          "Busfahren wird teurer",
+          "Kaputte Sachen reparieren statt wegwerfen",
+          "Viele arbeiten jetzt auch zu Hause",
+          "Tiere aus dem Tierheim suchen ein Zuhause",
+          "Kontrolle in allen Wohnungen",
+          "Was tun, wenn ein Kind sich verletzt?"
+        ],
+        "answers": [
+          3,
+          6,
+          0,
+          1,
+          7,
+          4
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1 is about the repair café: \"Werfen Sie die Sachen nicht gleich weg!\" Volunteers help you fix your devices, clothes or bike. So the heading is d.",
+          "de": "Im Text steht: „Werfen Sie die Sachen nicht gleich weg!“ Im Reparaturcafé helfen Ehrenamtliche, Geräte, Kleidung oder Fahrräder wieder in Ordnung zu bringen. Das passt zu d."
+        },
+        {
+          "en": "Text 2: a technician comes into every flat: \"kommt … ein Techniker … in alle Wohnungen. Er prüft, ob die Rauchmelder … richtig funktionieren.\" So the heading is g.",
+          "de": "Die Hausverwaltung schreibt: „… kommt … ein Techniker … in alle Wohnungen. Er prüft, ob die Rauchmelder … richtig funktionieren.“ Das passt zu g."
+        },
+        {
+          "en": "Text 3: new buses run at night at weekends, \"zwischen 1 und 5 Uhr\". The price does not go up: \"der Fahrpreis ist genauso hoch wie am Tag\", so c is wrong. The heading is a.",
+          "de": "Am Wochenende fahren neue Busse in der Nacht, „zwischen 1 und 5 Uhr“. Teurer wird es nicht: „der Fahrpreis ist genauso hoch wie am Tag“. c passt also nicht. Richtig ist a."
+        },
+        {
+          "en": "Text 4: the Gruber family's own cat is missing: \"Unsere Katze Lotta ist seit Montagabend verschwunden.\" It is not about an animal shelter (f). The heading is b.",
+          "de": "Die Katze von Familie Gruber ist weg: „Unsere Katze Lotta ist seit Montagabend verschwunden.“ Ein Tierheim kommt nicht vor, f passt nicht. Richtig ist b."
+        },
+        {
+          "en": "Text 5 is a first-aid course for parents: they learn \"wie sie kleinen Kindern bei Unfällen schnell helfen können\". So the heading is h.",
+          "de": "Im Kurs lernen Eltern und Großeltern, „wie sie kleinen Kindern bei Unfällen schnell helfen können“. Das passt zu h."
+        },
+        {
+          "en": "Text 6: a survey shows that more people work at home: \"Vier von zehn Angestellten arbeiten mindestens einen Tag pro Woche am Küchentisch oder im Arbeitszimmer.\" So the heading is e.",
+          "de": "Eine Umfrage zeigt: „Vier von zehn Angestellten arbeiten mindestens einen Tag pro Woche am Küchentisch oder im Arbeitszimmer.“ Immer mehr Menschen arbeiten zu Hause. Das passt zu e."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Die Bibliothek auf Rädern\n\nEs ist Dienstag, 8 Uhr. Vor der Grundschule in Wiesenau hält ein großer gelber Bus. Schon warten zwanzig Kinder davor. Sie wollen keine Fahrt machen, sie wollen Bücher ausleihen. Denn das ist kein normaler Bus, das ist der Bücherbus vom Landkreis.\n\nAm Steuer sitzt Gül Demir. Früher hat sie zwölf Jahre lang in der Stadtbibliothek gearbeitet. Seit sechs Jahren fährt sie den Bücherbus durch die Dörfer. „In vielen Dörfern gibt es keine Bibliothek und keine Buchhandlung“, erklärt sie. „Deshalb kommen wir zu den Menschen.“\n\nDer Bus fährt jeden Tag eine andere Strecke. So kommt er alle zwei Wochen in jedes der 14 Dörfer und bleibt dort ein oder zwei Stunden. Im Bus stehen etwa 3000 Bücher, aber auch Hörbücher und Spiele. Für Kinder und Jugendliche ist das Ausleihen kostenlos, Erwachsene bezahlen zehn Euro im Jahr.\n\nDie Kinder in Wiesenau lesen sehr gern, am liebsten Comics und Tiergeschichten. Aber auch viele ältere Menschen kommen. „Für manche Seniorinnen ist der Bücherbus der schönste Termin der Woche“, sagt Frau Demir und lacht. „Sie trinken einen Kaffee mit mir und erzählen, was sie gelesen haben.“\n\nEin Problem gibt es aber: Der Bus ist schon 25 Jahre alt. Im Winter funktioniert die Heizung oft nicht, und dann ist es im Bus sehr kalt. Doch bald wird es besser: Im nächsten Frühling bekommt Frau Demir einen neuen Bus mit Elektromotor. Die Strecke und die 14 Dörfer bleiben gleich.",
+        "questions": [
+          {
+            "question": "Was macht Gül Demir heute beruflich?",
+            "options": [
+              "Sie arbeitet in der Stadtbibliothek.",
+              "Sie fährt mit Büchern in die Dörfer.",
+              "Sie ist Lehrerin an der Grundschule."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wie oft kommt der Bücherbus in ein Dorf?",
+            "options": [
+              "alle zwei Wochen",
+              "jeden Tag",
+              "einmal im Monat"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was müssen Erwachsene für das Ausleihen bezahlen?",
+            "options": [
+              "nichts",
+              "zehn Euro im Monat",
+              "zehn Euro im Jahr"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was ist ein Problem mit dem Bus?",
+            "options": [
+              "Die Kinder lesen zu wenig.",
+              "Es gibt zu wenig Platz für die Bücher.",
+              "Im Winter ist es oft kalt im Bus."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was passiert im nächsten Frühling?",
+            "options": [
+              "Frau Demir bekommt einen neuen Bus.",
+              "Der Bus fährt in mehr Dörfer.",
+              "Frau Demir arbeitet wieder in der Stadt."
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "She used to work in the city library, but now: \"Seit sechs Jahren fährt sie den Bücherbus durch die Dörfer.\" The school is only where the bus stops.",
+          "de": "Früher hat sie in der Stadtbibliothek gearbeitet. Heute gilt: „Seit sechs Jahren fährt sie den Bücherbus durch die Dörfer.“ An der Grundschule hält nur der Bus."
+        },
+        {
+          "en": "The bus drives a different route every day: \"So kommt er alle zwei Wochen in jedes der 14 Dörfer.\"",
+          "de": "Der Bus fährt jeden Tag eine andere Strecke: „So kommt er alle zwei Wochen in jedes der 14 Dörfer.“"
+        },
+        {
+          "en": "\"Für Kinder und Jugendliche ist das Ausleihen kostenlos, Erwachsene bezahlen zehn Euro im Jahr.\" Free is only for children and teenagers.",
+          "de": "„Für Kinder und Jugendliche ist das Ausleihen kostenlos, Erwachsene bezahlen zehn Euro im Jahr.“ Kostenlos ist es nur für Kinder und Jugendliche."
+        },
+        {
+          "en": "The bus is 25 years old: \"Im Winter funktioniert die Heizung oft nicht, und dann ist es im Bus sehr kalt.\" The children read a lot: \"Die Kinder in Wiesenau lesen sehr gern\".",
+          "de": "Der Bus ist 25 Jahre alt: „Im Winter funktioniert die Heizung oft nicht, und dann ist es im Bus sehr kalt.“ Die Kinder lesen viel: „Die Kinder in Wiesenau lesen sehr gern“."
+        },
+        {
+          "en": "\"Im nächsten Frühling bekommt Frau Demir einen neuen Bus mit Elektromotor.\" The villages stay the same: \"Die Strecke und die 14 Dörfer bleiben gleich.\"",
+          "de": "„Im nächsten Frühling bekommt Frau Demir einen neuen Bus mit Elektromotor.“ Die Dörfer bleiben gleich: „Die Strecke und die 14 Dörfer bleiben gleich.“"
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter station\n[Ansage f] Text 1.\n[Sprecherin f] Liebe Kundinnen und Kunden, eine kurze Information: Der kleine Leo, fünf Jahre alt, sucht seine Eltern.\n[Sprecherin f] Leo trägt eine rote Jacke und eine blaue Mütze. Er wartet bei uns an der Information direkt neben dem Haupteingang.\n[Sprecherin f] Liebe Eltern von Leo, bitte kommen Sie dorthin. Vielen Dank.\n[Ansage f] Text 2.\n[Sprecher m] Liebe Badegäste, heute schließt das Hallenbad schon um neunzehn Uhr, denn das große Becken wird am Abend gereinigt.\n[Sprecher m] Die Sauna ist wie immer bis einundzwanzig Uhr geöffnet. Ab morgen früh können Sie wieder ganz normal schwimmen.\n[Ansage f] Text 3.\n[Sprecherin f] Liebe Besucherinnen und Besucher des Tierparks, in einer Viertelstunde bekommen unsere Pinguine ihr Futter.\n[Sprecherin f] Kommen Sie zum Pinguinbecken neben dem Restaurant Safari und schauen Sie zu. Unsere Tierpflegerin erzählt Ihnen dabei viel über die Tiere.\n[Ansage f] Text 4.\n[Sprecher m] Liebe Kunden, heute haben wir ein besonderes Angebot für Sie: frische Erdbeeren aus der Region, ein Kilo für nur drei Euro neunundneunzig.\n[Sprecher m] Aber Achtung: Dieser Preis gilt nur heute bis zum Ladenschluss. Ab morgen kosten die Erdbeeren wieder fünf Euro fünfzig.\n[Ansage f] Text 5.\n[Sprecherin f] Sehr geehrtes Publikum, die Vorstellung beginnt in fünf Minuten. Bitte schalten Sie jetzt Ihre Handys aus.\n[Sprecherin f] Das Stück dauert zwei Stunden. Nach dem ersten Teil gibt es eine Pause von zwanzig Minuten. Getränke bekommen Sie dann im Foyer.",
+        "questions": [
+          {
+            "question": "Leo wartet in der Nähe vom Haupteingang.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Er wartet bei uns an der Information direkt neben dem Haupteingang."
+          },
+          {
+            "question": "Heute kann man bis einundzwanzig Uhr im großen Becken schwimmen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "heute schließt das Hallenbad schon um neunzehn Uhr"
+          },
+          {
+            "question": "Bald können die Besucher sehen, wie die Pinguine gefüttert werden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "in einer Viertelstunde bekommen unsere Pinguine ihr Futter"
+          },
+          {
+            "question": "Die Erdbeeren sind die ganze Woche billiger.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Dieser Preis gilt nur heute bis zum Ladenschluss."
+          },
+          {
+            "question": "In der Pause hat man eine halbe Stunde Zeit.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Nach dem ersten Teil gibt es eine Pause von zwanzig Minuten."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The announcement says: \"Er wartet bei uns an der Information direkt neben dem Haupteingang.\" Right next to the main entrance means near it, so the statement is true.",
+          "de": "In der Durchsage heißt es: „Er wartet bei uns an der Information direkt neben dem Haupteingang.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "The pool closes early today: \"heute schließt das Hallenbad schon um neunzehn Uhr\". Only the sauna is open until 21:00. So the statement is false.",
+          "de": "„Heute schließt das Hallenbad schon um neunzehn Uhr.“ Nur die Sauna ist bis einundzwanzig Uhr offen. Die Aussage ist falsch."
+        },
+        {
+          "en": "\"In einer Viertelstunde bekommen unsere Pinguine ihr Futter\", and visitors are invited to come and watch. So the statement is true.",
+          "de": "„In einer Viertelstunde bekommen unsere Pinguine ihr Futter.“ Die Besucher sollen kommen und zuschauen. Die Aussage ist richtig."
+        },
+        {
+          "en": "The special price is only for today: \"Dieser Preis gilt nur heute bis zum Ladenschluss.\" From tomorrow they cost 5.50 euros again. So the statement is false.",
+          "de": "Das Angebot gilt nur einen Tag: „Dieser Preis gilt nur heute bis zum Ladenschluss.“ Ab morgen kosten die Erdbeeren wieder 5,50 Euro. Die Aussage ist falsch."
+        },
+        {
+          "en": "The break is shorter: \"Nach dem ersten Teil gibt es eine Pause von zwanzig Minuten.\" Twenty minutes is not half an hour, so the statement is false.",
+          "de": "„Nach dem ersten Teil gibt es eine Pause von zwanzig Minuten.“ Das ist keine halbe Stunde. Die Aussage ist falsch."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Selin f] Hallo Tom! Na, wie war dein Wochenende in Hamburg?\n[Tom m] Hallo Selin! Es war super, aber auch ein bisschen anstrengend.\n[Selin f] Warst du mit Jana dort?\n[Tom m] Nein. Eigentlich wollte Jana mitkommen, aber sie musste am Samstag arbeiten. Deshalb bin ich mit meinem Bruder Ben gefahren.\n[Selin f] Ach so. Und seid ihr mit dem Zug gefahren?\n[Tom m] Nein, der Zug war uns zu teuer, und Ben hat sein Auto letzten Monat verkauft. Wir haben den Fernbus genommen. Das hat fast sieben Stunden gedauert!\n[Selin f] Oh, das ist lang. Und wo habt ihr geschlafen? In einem Hotel?\n[Tom m] Ein Hotel war zu teuer. Wir haben zwei Nächte in einer Jugendherberge am Hafen geschlafen. Das Zimmer war klein, aber sauber.\n[Selin f] Und was habt ihr gemacht? Wart ihr in einem Musical?\n[Tom m] Das wollten wir, aber es gab keine Karten mehr. Am Sonntagmorgen waren wir auf dem Fischmarkt. Der war ganz nett, aber sehr voll.\n[Tom m] Am besten hat mir die Hafenrundfahrt gefallen. Die großen Schiffe waren toll!\n[Selin f] Und das Wetter? Ich habe gehört, es hat geregnet.\n[Tom m] Ja, am Samstag hat es den ganzen Tag geregnet. Aber am Sonntag hat die Sonne geschienen, und es war richtig warm.\n[Selin f] Möchtest du noch einmal hinfahren?\n[Tom m] Ja, im Sommer fahre ich noch einmal hin, dann mit Jana. Sie war noch nie in Hamburg.\n[Selin f] Fahrt ihr dann auch nach Lübeck? Das ist nicht weit.\n[Tom m] Nein, dafür haben wir keine Zeit. Wir bleiben nur drei Tage.",
+        "questions": [
+          {
+            "question": "Mit wem war Tom in Hamburg?",
+            "options": [
+              "mit seiner Freundin Jana",
+              "mit seinem Bruder",
+              "mit Kollegen"
+            ],
+            "correctIndex": 1,
+            "evidence": "Deshalb bin ich mit meinem Bruder Ben gefahren."
+          },
+          {
+            "question": "Wie sind Tom und Ben nach Hamburg gefahren?",
+            "options": [
+              "mit dem Zug",
+              "mit dem Auto",
+              "mit dem Bus"
+            ],
+            "correctIndex": 2,
+            "evidence": "Wir haben den Fernbus genommen."
+          },
+          {
+            "question": "Wo haben die beiden geschlafen?",
+            "options": [
+              "in einer Jugendherberge",
+              "in einem Hotel",
+              "bei Freunden"
+            ],
+            "correctIndex": 0,
+            "evidence": "Wir haben zwei Nächte in einer Jugendherberge am Hafen geschlafen."
+          },
+          {
+            "question": "Was hat Tom am besten gefallen?",
+            "options": [
+              "das Musical",
+              "die Hafenrundfahrt",
+              "der Fischmarkt"
+            ],
+            "correctIndex": 1,
+            "evidence": "Am besten hat mir die Hafenrundfahrt gefallen."
+          },
+          {
+            "question": "Wie war das Wetter am Samstag?",
+            "options": [
+              "Es hat geregnet.",
+              "Die Sonne hat geschienen.",
+              "Es war sehr windig."
+            ],
+            "correctIndex": 0,
+            "evidence": "am Samstag hat es den ganzen Tag geregnet"
+          },
+          {
+            "question": "Was plant Tom für den Sommer?",
+            "options": [
+              "Er fährt mit Ben nach Lübeck.",
+              "Er fährt mit Selin an den Hafen.",
+              "Er fährt mit Jana nach Hamburg."
+            ],
+            "correctIndex": 2,
+            "evidence": "im Sommer fahre ich noch einmal hin, dann mit Jana"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Jana had to work on Saturday: \"Deshalb bin ich mit meinem Bruder Ben gefahren.\"",
+          "de": "Jana musste am Samstag arbeiten. Tom sagt: „Deshalb bin ich mit meinem Bruder Ben gefahren.“"
+        },
+        {
+          "en": "The train was too expensive and Ben sold his car: \"Wir haben den Fernbus genommen.\" A Fernbus is a long-distance bus.",
+          "de": "Der Zug war zu teuer, und Ben hat kein Auto mehr: „Wir haben den Fernbus genommen.“ Sie sind also mit dem Bus gefahren."
+        },
+        {
+          "en": "A hotel was too expensive: \"Wir haben zwei Nächte in einer Jugendherberge am Hafen geschlafen.\"",
+          "de": "Ein Hotel war zu teuer: „Wir haben zwei Nächte in einer Jugendherberge am Hafen geschlafen.“"
+        },
+        {
+          "en": "There were no musical tickets left, and the fish market was only \"ganz nett\". \"Am besten hat mir die Hafenrundfahrt gefallen.\"",
+          "de": "Für das Musical gab es keine Karten mehr, und der Fischmarkt war nur „ganz nett“. Tom sagt: „Am besten hat mir die Hafenrundfahrt gefallen.“"
+        },
+        {
+          "en": "\"Am Samstag hat es den ganzen Tag geregnet.\" The sun only came out on Sunday.",
+          "de": "„Am Samstag hat es den ganzen Tag geregnet.“ Die Sonne hat erst am Sonntag geschienen."
+        },
+        {
+          "en": "Tom says: \"Im Sommer fahre ich noch einmal hin, dann mit Jana.\" They will not go to Lübeck: \"Nein, dafür haben wir keine Zeit.\"",
+          "de": "Tom sagt: „Im Sommer fahre ich noch einmal hin, dann mit Jana.“ Nach Lübeck fahren sie nicht: „Nein, dafür haben wir keine Zeit.“"
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "In Ihrer Wohnung funktioniert die Heizung im Badezimmer seit drei Tagen nicht. Der Hausmeister heißt Herr Winkler. Schreiben Sie ihm eine E-Mail.",
+            "leitpunkte": [
+              "Was kaputt ist und seit wann",
+              "Warum das ein Problem für Sie ist",
+              "Wann Sie zu Hause sind",
+              "Bitte um einen schnellen Termin"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 40,
+              "max": 60
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four points: the heating in the bathroom has not worked for three days, why that is a problem (e.g. it is very cold, you have a small child), when you are at home (e.g. \"montags und mittwochs ab 15 Uhr\") and ask for an appointment soon.",
+          "de": "Behandeln Sie alle vier Punkte: Die Heizung im Bad funktioniert seit drei Tagen nicht, warum das ein Problem ist (z. B. es ist sehr kalt, Sie haben ein kleines Kind), wann Sie zu Hause sind (z. B. „montags und mittwochs ab 15 Uhr“), und bitten Sie um einen baldigen Termin."
+        },
+        {
+          "en": "Herr Winkler is the caretaker, so write politely: start with \"Sehr geehrter Herr Winkler,\" and end with \"Mit freundlichen Grüßen\" and your full name. Join sentences with \"denn\", \"deshalb\" or \"aber\".",
+          "de": "Herr Winkler ist der Hausmeister, schreiben Sie also höflich: Beginnen Sie mit „Sehr geehrter Herr Winkler,“ und enden Sie mit „Mit freundlichen Grüßen“ und Ihrem vollen Namen. Verbinden Sie die Sätze mit „denn“, „deshalb“ oder „aber“."
+        },
+        {
+          "en": "Use \"seit\" with the present tense (\"Die Heizung funktioniert seit Montag nicht.\") and a polite request such as \"Könnten Sie bitte bald vorbeikommen?\". After \"weil\" the verb goes to the end.",
+          "de": "Benutzen Sie „seit“ mit dem Präsens („Die Heizung funktioniert seit Montag nicht.“) und eine höfliche Bitte wie „Könnten Sie bitte bald vorbeikommen?“. Nach „weil“ steht das Verb am Ende."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Heute ist Ihr erster Arbeitstag in einer Bäckerei. Die Chefin möchte Sie vor der Arbeit kennenlernen. Erzählen Sie etwas über sich. Danach stellt Ihnen die Chefin zwei Fragen.",
+        "materials": [
+          {
+            "title": "Erzählen Sie über sich",
+            "points": [
+              "Herkunft und Wohnort",
+              "seit wann in Deutschland?",
+              "Sprachen",
+              "Familie",
+              "frühere Arbeit",
+              "Freizeit"
+            ]
+          },
+          {
+            "title": "Danach",
+            "points": [
+              "Beantworten Sie die Fragen von Frau Brenner."
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1. Heute ist Ihr erster Tag in der Bäckerei, und Ihre Chefin, Frau Brenner, möchte Sie kennenlernen. Bitte erzählen Sie etwas über sich. Die Punkte auf dem Blatt helfen Ihnen. Danach stellt Ihnen Frau Brenner zwei Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Frau Brenner",
+          "gender": "f",
+          "profile": "Frau Brenner ist 52 und hat die Bäckerei vor zwanzig Jahren von ihren Eltern übernommen. Sie ist herzlich, ein bisschen in Eile und siezt alle neuen Mitarbeiter. Sie spricht deutlich und nicht zu schnell. Nach der Vorstellung sagt sie „Schön, dass Sie da sind!“ und fragt dann, eine Frage nach der anderen: „Haben Sie schon einmal in einem Geschäft oder mit Kunden gearbeitet?“ und „Was essen Sie selbst am liebsten zum Frühstück?“"
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Tell a little more than the facts: add a detail or a feeling („Ich spreche drei Sprachen, aber Deutsch ist noch schwer für mich.“) and link your sentences with denn, deshalb and weil.",
+          "de": "Erzählen Sie ein bisschen mehr als nur Fakten: Ergänzen Sie ein Detail oder ein Gefühl („Ich spreche drei Sprachen, aber Deutsch ist noch schwer für mich.“) und verbinden Sie Ihre Sätze mit denn, deshalb und weil."
+        },
+        {
+          "en": "Talk about all six points, including your languages and your earlier work, then answer Frau Brenner: say whether you have worked with customers before (where, how long) and describe your favourite breakfast.",
+          "de": "Sprechen Sie über alle sechs Punkte, auch über Ihre Sprachen und Ihre frühere Arbeit, und antworten Sie dann Frau Brenner: Sagen Sie, ob Sie schon mit Kunden gearbeitet haben (wo, wie lange), und beschreiben Sie Ihr Lieblingsfrühstück."
+        },
+        {
+          "en": "Use the Perfekt for the past („Ich habe zwei Jahre in einem Supermarkt gearbeitet.“), seit with the present tense („Ich wohne seit einem Jahr in …“) and the verb at the end after weil.",
+          "de": "Benutzen Sie das Perfekt für die Vergangenheit („Ich habe zwei Jahre in einem Supermarkt gearbeitet.“), seit mit dem Präsens („Ich wohne seit einem Jahr in …“) und das Verb nach weil am Ende."
+        },
+        {
+          "en": "Speak clearly and not too fast, say numbers and years carefully („seit zweitausenddreiundzwanzig“) and pause briefly between your topics.",
+          "de": "Sprechen Sie deutlich und nicht zu schnell, sagen Sie Zahlen und Jahre sorgfältig („seit zweitausenddreiundzwanzig“) und machen Sie zwischen Ihren Themen kurze Pausen."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie und Ihr Nachbar möchten im Hof von Ihrem Haus einen Flohmarkt für alle Nachbarn machen. Planen Sie zusammen. Machen Sie Vorschläge, reagieren Sie auf die Vorschläge Ihres Partners und einigen Sie sich.",
+        "materials": [
+          {
+            "title": "Flohmarkt im Hof",
+            "points": [
+              "Tag und Uhrzeit?",
+              "Wie informieren wir die Nachbarn?",
+              "Was verkaufen wir?",
+              "Tische: woher?",
+              "Was machen wir mit den Sachen, die übrig bleiben?"
+            ]
+          },
+          {
+            "title": "Ihre Notizen",
+            "points": [
+              "Am Samstag arbeiten Sie bis 13 Uhr.",
+              "Sie haben zwei Klapptische im Keller."
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2. Sie und Ihr Nachbar möchten im Hof einen Flohmarkt für das ganze Haus machen. Planen Sie bitte zusammen. Die Punkte auf dem Blatt helfen Ihnen. Machen Sie Vorschläge und einigen Sie sich am Ende. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Jonas",
+          "gender": "m",
+          "profile": "Jonas ist 29, wohnt im zweiten Stock und hat zwei kleine Töchter. Er möchte den Flohmarkt am Samstag um neun Uhr beginnen. Er möchte Zettel im Treppenhaus und an der Haustür aufhängen. Er verkauft alte Schallplatten und Spielzeug von seinen Kindern. Er hat keinen Tisch. Die Sachen, die übrig bleiben, möchte er dem Sozialkaufhaus schenken. Er duzt dich, ist fröhlich und findet für jedes Problem eine Lösung."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Make suggestions and react to your partner’s: „Wollen wir …?“, „Ich schlage vor, dass …“, „Das ist eine gute Idee.“, „Am Samstagvormittag kann ich leider nicht, aber …“, and sum up at the end: „Also, wir …“.",
+          "de": "Machen Sie Vorschläge und reagieren Sie auf die Ihres Partners: „Wollen wir …?“, „Ich schlage vor, dass …“, „Das ist eine gute Idee.“, „Am Samstagvormittag kann ich leider nicht, aber …“, und fassen Sie am Ende zusammen: „Also, wir …“."
+        },
+        {
+          "en": "Make your own suggestions for each point (day and time, informing the neighbours, things to sell, tables, leftovers), react to Jonas’s ideas (Saturday at nine, notes in the stairwell, no table) with your work until 1 p.m. and your two folding tables, and agree on a complete plan.",
+          "de": "Machen Sie zu jedem Punkt eigene Vorschläge (Tag und Uhrzeit, Nachbarn informieren, Verkaufssachen, Tische, Reste), reagieren Sie auf Jonas’ Ideen (Samstag um neun, Zettel im Treppenhaus, kein Tisch) mit Ihrer Arbeit bis 13 Uhr und Ihren zwei Klapptischen, und einigen Sie sich auf einen vollständigen Plan."
+        },
+        {
+          "en": "Use modal verbs with the infinitive at the end („Wir können um vierzehn Uhr anfangen.“), the verb at the end after dass and weil, and the dative after prepositions of place (im Hof, im Keller, an der Haustür).",
+          "de": "Benutzen Sie Modalverben mit dem Infinitiv am Ende („Wir können um vierzehn Uhr anfangen.“), das Verb nach dass und weil am Ende und den Dativ nach Präpositionen für den Ort (im Hof, im Keller, an der Haustür)."
+        },
+        {
+          "en": "Let your voice go up at the end of yes/no questions and say days and times clearly, so your partner understands your plan the first time.",
+          "de": "Lassen Sie die Stimme am Ende von Ja/Nein-Fragen nach oben gehen und sagen Sie Tage und Uhrzeiten deutlich, damit Ihr Partner Ihren Plan gleich beim ersten Mal versteht."
+        }
+      ]
+    }
+  }
+}
