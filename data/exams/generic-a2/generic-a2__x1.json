@@ -1,7 +1,7 @@
 {
   "examId": "generic-a2__x1",
   "formatId": "generic-a2",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "matching",
@@ -139,7 +139,7 @@
     "hoeren-1": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter station\n[Ansage f] Text 1.\n[Sprecherin f] Liebe Kundinnen und Kunden, eine kurze Information: Der kleine Leo, fünf Jahre alt, sucht seine Eltern.\n[Sprecherin f] Leo trägt eine rote Jacke und eine blaue Mütze. Er wartet bei uns an der Information direkt neben dem Haupteingang.\n[Sprecherin f] Liebe Eltern von Leo, bitte kommen Sie dorthin. Vielen Dank.\n[Ansage f] Text 2.\n[Sprecher m] Liebe Badegäste, heute schließt das Hallenbad schon um neunzehn Uhr, denn das große Becken wird am Abend gereinigt.\n[Sprecher m] Die Sauna ist wie immer bis einundzwanzig Uhr geöffnet. Ab morgen früh können Sie wieder ganz normal schwimmen.\n[Ansage f] Text 3.\n[Sprecherin f] Liebe Besucherinnen und Besucher des Tierparks, in einer Viertelstunde bekommen unsere Pinguine ihr Futter.\n[Sprecherin f] Kommen Sie zum Pinguinbecken neben dem Restaurant Safari und schauen Sie zu. Unsere Tierpflegerin erzählt Ihnen dabei viel über die Tiere.\n[Ansage f] Text 4.\n[Sprecher m] Liebe Kunden, heute haben wir ein besonderes Angebot für Sie: frische Erdbeeren aus der Region, ein Kilo für nur drei Euro neunundneunzig.\n[Sprecher m] Aber Achtung: Dieser Preis gilt nur heute bis zum Ladenschluss. Ab morgen kosten die Erdbeeren wieder fünf Euro fünfzig.\n[Ansage f] Text 5.\n[Sprecherin f] Sehr geehrtes Publikum, die Vorstellung beginnt in fünf Minuten. Bitte schalten Sie jetzt Ihre Handys aus.\n[Sprecherin f] Das Stück dauert zwei Stunden. Nach dem ersten Teil gibt es eine Pause von zwanzig Minuten. Getränke bekommen Sie dann im Foyer.",
+        "transcript": "@filter station\n[Ansage f] Text 1.\n[Sprecherin f] Liebe Kundinnen und Kunden, eine kurze Information: Der kleine Leo, fünf Jahre alt, sucht seine Eltern.\n[Sprecherin f] Leo trägt eine rote Jacke und eine blaue Mütze. Er wartet bei uns an der Information direkt neben dem Haupteingang.\n[Sprecherin f] Liebe Eltern von Leo, bitte kommen Sie dorthin. Vielen Dank.\n[Ansage f] Text 2.\n[Sprecher m] Liebe Badegäste, heute schließt das Hallenbad schon um neunzehn Uhr, denn das große Becken wird am Abend gereinigt.\n[Sprecher m] Die Sauna ist wie immer bis einundzwanzig Uhr geöffnet. Ab morgen früh können Sie wieder ganz normal schwimmen.\n[Ansage f] Text 3.\n[Sprecherin f] Liebe Besucherinnen und Besucher des Tierparks, in einer Viertelstunde bekommen unsere Pinguine ihr Futter.\n[Sprecherin f] Kommen Sie zum Pinguinbecken neben dem Restaurant Safari und schauen Sie zu. Unsere Tierpflegerin erzählt Ihnen dabei viel über die Tiere.\n[Ansage f] Text 4.\n[Sprecher m] Liebe Kunden, leider ist heute unser Automat für Pfandflaschen kaputt.\n[Sprecher m] Bitte geben Sie Ihre leeren Flaschen heute an der Kasse ab. Morgen ab Mittag funktioniert der Automat wieder.\n[Ansage f] Text 5.\n[Sprecherin f] Sehr geehrtes Publikum, die Vorstellung beginnt in fünf Minuten. Bitte schalten Sie jetzt Ihre Handys aus.\n[Sprecherin f] Das Stück dauert zwei Stunden. Nach dem ersten Teil gibt es eine Pause von zwanzig Minuten. Getränke bekommen Sie dann im Foyer.",
         "questions": [
           {
             "question": "Leo wartet in der Nähe vom Haupteingang.",
@@ -169,13 +169,13 @@
             "evidence": "in einer Viertelstunde bekommen unsere Pinguine ihr Futter"
           },
           {
-            "question": "Die Erdbeeren sind die ganze Woche billiger.",
+            "question": "Heute kann man die leeren Flaschen nicht im Geschäft zurückgeben.",
             "options": [
               "Richtig",
               "Falsch"
             ],
             "correctIndex": 1,
-            "evidence": "Dieser Preis gilt nur heute bis zum Ladenschluss."
+            "evidence": "Bitte geben Sie Ihre leeren Flaschen heute an der Kasse ab."
           },
           {
             "question": "In der Pause hat man eine halbe Stunde Zeit.",
@@ -202,8 +202,8 @@
           "de": "„In einer Viertelstunde bekommen unsere Pinguine ihr Futter.“ Die Besucher sollen kommen und zuschauen. Die Aussage ist richtig."
         },
         {
-          "en": "The special price is only for today: \"Dieser Preis gilt nur heute bis zum Ladenschluss.\" From tomorrow they cost 5.50 euros again. So the statement is false.",
-          "de": "Das Angebot gilt nur einen Tag: „Dieser Preis gilt nur heute bis zum Ladenschluss.“ Ab morgen kosten die Erdbeeren wieder 5,50 Euro. Die Aussage ist falsch."
+          "en": "The machine is broken, but: \"Bitte geben Sie Ihre leeren Flaschen heute an der Kasse ab.\" You can return them at the till, so the statement is false.",
+          "de": "Der Automat ist kaputt, aber: „Bitte geben Sie Ihre leeren Flaschen heute an der Kasse ab.“ Man kann sie an der Kasse zurückgeben. Die Aussage ist falsch."
         },
         {
           "en": "The break is shorter: \"Nach dem ersten Teil gibt es eine Pause von zwanzig Minuten.\" Twenty minutes is not half an hour, so the statement is false.",
@@ -214,27 +214,27 @@
     "hoeren-2": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter none\n[Selin f] Hallo Tom! Na, wie war dein Wochenende in Hamburg?\n[Tom m] Hallo Selin! Es war super, aber auch ein bisschen anstrengend.\n[Selin f] Warst du mit Jana dort?\n[Tom m] Nein. Eigentlich wollte Jana mitkommen, aber sie musste am Samstag arbeiten. Deshalb bin ich mit meinem Bruder Ben gefahren.\n[Selin f] Ach so. Und seid ihr mit dem Zug gefahren?\n[Tom m] Nein, der Zug war uns zu teuer, und Ben hat sein Auto letzten Monat verkauft. Wir haben den Fernbus genommen. Das hat fast sieben Stunden gedauert!\n[Selin f] Oh, das ist lang. Und wo habt ihr geschlafen? In einem Hotel?\n[Tom m] Ein Hotel war zu teuer. Wir haben zwei Nächte in einer Jugendherberge am Hafen geschlafen. Das Zimmer war klein, aber sauber.\n[Selin f] Und was habt ihr gemacht? Wart ihr in einem Musical?\n[Tom m] Das wollten wir, aber es gab keine Karten mehr. Am Sonntagmorgen waren wir auf dem Fischmarkt. Der war ganz nett, aber sehr voll.\n[Tom m] Am besten hat mir die Hafenrundfahrt gefallen. Die großen Schiffe waren toll!\n[Selin f] Und das Wetter? Ich habe gehört, es hat geregnet.\n[Tom m] Ja, am Samstag hat es den ganzen Tag geregnet. Aber am Sonntag hat die Sonne geschienen, und es war richtig warm.\n[Selin f] Möchtest du noch einmal hinfahren?\n[Tom m] Ja, im Sommer fahre ich noch einmal hin, dann mit Jana. Sie war noch nie in Hamburg.\n[Selin f] Fahrt ihr dann auch nach Lübeck? Das ist nicht weit.\n[Tom m] Nein, dafür haben wir keine Zeit. Wir bleiben nur drei Tage.",
+        "transcript": "@filter none\n[Selin f] Hallo Tom! Na, wie war dein Wochenende in Dresden?\n[Tom m] Hallo Selin! Es war super, aber auch ein bisschen anstrengend.\n[Selin f] Warst du mit Jana dort?\n[Tom m] Nein. Eigentlich wollte Jana mitkommen, aber sie musste am Samstag arbeiten. Deshalb bin ich mit meinem Cousin Ben gefahren.\n[Selin f] Ach so. Und seid ihr mit dem Zug gefahren?\n[Tom m] Nein, der Zug war uns zu teuer, und Ben hat sein Auto letzten Monat verkauft. Wir haben den Fernbus genommen. Das hat fast sieben Stunden gedauert!\n[Selin f] Oh, das ist lang. Und wo habt ihr geschlafen? In einem Hotel?\n[Tom m] Ein Hotel war zu teuer. Wir haben zwei Nächte in einer Jugendherberge in der Neustadt geschlafen. Das Zimmer war klein, aber sauber.\n[Selin f] Und was habt ihr gemacht? Wart ihr in der Oper?\n[Tom m] Das wollten wir, aber es gab keine Karten mehr. Am Sonntagmorgen waren wir auf dem Flohmarkt an der Elbe. Der war ganz nett, aber sehr voll.\n[Tom m] Am besten hat mir der Blick von der Frauenkirche gefallen. Man sieht die ganze Stadt!\n[Selin f] Und das Wetter? Ich habe gehört, es hat geregnet.\n[Tom m] Ja, am Samstag hat es den ganzen Tag geregnet. Aber am Sonntag hat die Sonne geschienen, und es war richtig warm.\n[Selin f] Möchtest du noch einmal hinfahren?\n[Tom m] Ja, im Sommer fahre ich noch einmal hin, dann mit Jana. Sie war noch nie in Dresden.\n[Selin f] Fahrt ihr dann auch nach Meißen? Das ist nicht weit.\n[Tom m] Nein, dafür haben wir keine Zeit. Wir bleiben nur drei Tage.",
         "questions": [
           {
-            "question": "Mit wem war Tom in Hamburg?",
+            "question": "Mit wem war Tom in Dresden?",
             "options": [
               "mit seiner Freundin Jana",
-              "mit seinem Bruder",
+              "mit seinem Cousin",
               "mit Kollegen"
             ],
             "correctIndex": 1,
-            "evidence": "Deshalb bin ich mit meinem Bruder Ben gefahren."
+            "evidence": "Deshalb bin ich mit meinem Cousin Ben gefahren."
           },
           {
-            "question": "Wie sind Tom und Ben nach Hamburg gefahren?",
+            "question": "Wie lange hat die Fahrt gedauert?",
             "options": [
-              "mit dem Zug",
-              "mit dem Auto",
-              "mit dem Bus"
+              "etwa drei Stunden",
+              "mehr als zehn Stunden",
+              "fast sieben Stunden"
             ],
             "correctIndex": 2,
-            "evidence": "Wir haben den Fernbus genommen."
+            "evidence": "Das hat fast sieben Stunden gedauert!"
           },
           {
             "question": "Wo haben die beiden geschlafen?",
@@ -244,17 +244,17 @@
               "bei Freunden"
             ],
             "correctIndex": 0,
-            "evidence": "Wir haben zwei Nächte in einer Jugendherberge am Hafen geschlafen."
+            "evidence": "Wir haben zwei Nächte in einer Jugendherberge in der Neustadt geschlafen."
           },
           {
             "question": "Was hat Tom am besten gefallen?",
             "options": [
-              "das Musical",
-              "die Hafenrundfahrt",
-              "der Fischmarkt"
+              "die Oper",
+              "der Blick von der Frauenkirche",
+              "der Flohmarkt"
             ],
             "correctIndex": 1,
-            "evidence": "Am besten hat mir die Hafenrundfahrt gefallen."
+            "evidence": "Am besten hat mir der Blick von der Frauenkirche gefallen."
           },
           {
             "question": "Wie war das Wetter am Samstag?",
@@ -269,9 +269,9 @@
           {
             "question": "Was plant Tom für den Sommer?",
             "options": [
-              "Er fährt mit Ben nach Lübeck.",
-              "Er fährt mit Selin an den Hafen.",
-              "Er fährt mit Jana nach Hamburg."
+              "Er fährt mit Ben nach Meißen.",
+              "Er fährt mit Selin an die Elbe.",
+              "Er fährt mit Jana nach Dresden."
             ],
             "correctIndex": 2,
             "evidence": "im Sommer fahre ich noch einmal hin, dann mit Jana"
@@ -280,28 +280,28 @@
       },
       "explanations": [
         {
-          "en": "Jana had to work on Saturday: \"Deshalb bin ich mit meinem Bruder Ben gefahren.\"",
-          "de": "Jana musste am Samstag arbeiten. Tom sagt: „Deshalb bin ich mit meinem Bruder Ben gefahren.“"
+          "en": "Jana had to work on Saturday: \"Deshalb bin ich mit meinem Cousin Ben gefahren.\"",
+          "de": "Jana musste am Samstag arbeiten. Tom sagt: „Deshalb bin ich mit meinem Cousin Ben gefahren.“"
         },
         {
-          "en": "The train was too expensive and Ben sold his car: \"Wir haben den Fernbus genommen.\" A Fernbus is a long-distance bus.",
-          "de": "Der Zug war zu teuer, und Ben hat kein Auto mehr: „Wir haben den Fernbus genommen.“ Sie sind also mit dem Bus gefahren."
+          "en": "They took the long-distance bus: \"Das hat fast sieben Stunden gedauert!\"",
+          "de": "Sie sind mit dem Fernbus gefahren: „Das hat fast sieben Stunden gedauert!“"
         },
         {
-          "en": "A hotel was too expensive: \"Wir haben zwei Nächte in einer Jugendherberge am Hafen geschlafen.\"",
-          "de": "Ein Hotel war zu teuer: „Wir haben zwei Nächte in einer Jugendherberge am Hafen geschlafen.“"
+          "en": "A hotel was too expensive: \"Wir haben zwei Nächte in einer Jugendherberge in der Neustadt geschlafen.\"",
+          "de": "Ein Hotel war zu teuer: „Wir haben zwei Nächte in einer Jugendherberge in der Neustadt geschlafen.“"
         },
         {
-          "en": "There were no musical tickets left, and the fish market was only \"ganz nett\". \"Am besten hat mir die Hafenrundfahrt gefallen.\"",
-          "de": "Für das Musical gab es keine Karten mehr, und der Fischmarkt war nur „ganz nett“. Tom sagt: „Am besten hat mir die Hafenrundfahrt gefallen.“"
+          "en": "There were no opera tickets left, and the flea market was only \"ganz nett\". \"Am besten hat mir der Blick von der Frauenkirche gefallen.\"",
+          "de": "Für die Oper gab es keine Karten mehr, und der Flohmarkt war nur „ganz nett“. Tom sagt: „Am besten hat mir der Blick von der Frauenkirche gefallen.“"
         },
         {
           "en": "\"Am Samstag hat es den ganzen Tag geregnet.\" The sun only came out on Sunday.",
           "de": "„Am Samstag hat es den ganzen Tag geregnet.“ Die Sonne hat erst am Sonntag geschienen."
         },
         {
-          "en": "Tom says: \"Im Sommer fahre ich noch einmal hin, dann mit Jana.\" They will not go to Lübeck: \"Nein, dafür haben wir keine Zeit.\"",
-          "de": "Tom sagt: „Im Sommer fahre ich noch einmal hin, dann mit Jana.“ Nach Lübeck fahren sie nicht: „Nein, dafür haben wir keine Zeit.“"
+          "en": "Tom says: \"Im Sommer fahre ich noch einmal hin, dann mit Jana.\" They will not go to Meißen: \"Nein, dafür haben wir keine Zeit.\"",
+          "de": "Tom sagt: „Im Sommer fahre ich noch einmal hin, dann mit Jana.“ Nach Meißen fahren sie nicht: „Nein, dafür haben wir keine Zeit.“"
         }
       ]
     },
