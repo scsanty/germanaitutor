@@ -1,0 +1,490 @@
+{
+  "examId": "generic-b1__x2",
+  "formatId": "generic-b1",
+  "version": "1",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Wer im Sommer durch die Fußgängerzone von Wiesenau bummelt, muss kein Wasser mehr kaufen. Die Stadtwerke haben dort vier Trinkbrunnen aufgestellt, zwei weitere stehen am Bahnhof und am Spielplatz im Schlossgarten. Das Wasser ist kostenlos und hat die gleiche Qualität wie das Wasser aus der Leitung zu Hause. Es wird jede Woche kontrolliert. Man kann direkt aus dem Brunnen trinken oder seine eigene Flasche füllen. „An heißen Tagen sollen vor allem ältere Menschen und Kinder genug trinken“, sagt die Sprecherin der Stadtwerke, Katja Wendling. Von November bis März werden die Brunnen abgestellt, damit die Leitungen bei Frost nicht kaputtgehen.",
+          "Rote Nase, bunte Hose, riesige Schuhe: Zweimal in der Woche besuchen „Doktor Knopf“ und „Schwester Pünktchen“ die Kinderstation des Kreiskrankenhauses Lorchheim. Die beiden sind ausgebildete Klinikclowns. Sie gehen von Zimmer zu Zimmer, machen Musik, zaubern und erzählen Witze. „Ein Kind, das lacht, vergisst für einen Moment seine Schmerzen und seine Angst“, sagt die Oberärztin Dr. Hanna Vogt. Viele Kinder essen nach dem Besuch auch wieder besser. Bezahlt werden die Clowns nicht vom Krankenhaus, sondern von einem Verein, der Spenden sammelt. Besonders wichtig ist den beiden: Wenn ein Kind keine Lust auf Späße hat, gehen sie leise wieder hinaus.",
+          "Als vor zwei Jahren der letzte Supermarkt in Hohenfeld schloss, mussten die 1200 Einwohner zum Einkaufen in die nächste Stadt fahren. Für viele Ältere ohne Auto war das ein großes Problem. Deshalb haben die Hohenfelder selbst einen Laden gegründet. Über 200 Familien haben Anteile gekauft, jede für 100 Euro. Im alten Gasthaus gibt es jetzt Brot, Milch, Käse und Gemüse, vieles von Bauern aus der Umgebung. Zwei Verkäuferinnen sind fest angestellt, am Samstag helfen Freiwillige. Und der Laden läuft gut: Im ersten Jahr hat er sogar einen kleinen Gewinn gemacht. Neben der Kasse steht ein Tisch mit Kaffee, an dem man Nachbarn trifft.",
+          "Der erste Schnee ist schön – aber er macht Gehwege auch gefährlich. Die Stadtverwaltung erinnert deshalb an die Regeln: Hausbesitzer müssen den Gehweg vor ihrem Haus von Schnee und Eis befreien. In vielen Mietshäusern steht allerdings im Mietvertrag, dass diese Aufgabe die Mieter übernehmen. Geräumt werden muss werktags ab sieben Uhr und sonntags ab neun Uhr, und zwar so breit, dass zwei Fußgänger aneinander vorbeigehen können. Statt Salz soll man Sand oder Splitt streuen, denn Salz schadet den Bäumen. Wer krank oder im Urlaub ist, muss selbst eine Vertretung organisieren. Passiert ein Unfall, kann es teuer werden.",
+          "In fast jedem zweiten Haushalt in Deutschland lebt mindestens ein Haustier. Das zeigt eine neue Studie. Die Zahl der Tiere ist in den letzten fünf Jahren weiter gestiegen. Auf Platz eins liegt wie schon seit vielen Jahren die Katze: Es gibt fast doppelt so viele Katzen wie Hunde. Danach folgen Kaninchen, Meerschweinchen und Vögel. Katzen sind vor allem bei Menschen beliebt, die viel arbeiten, denn sie können auch einmal einen Tag allein bleiben. Ein Hund braucht dagegen jeden Tag mehrere Spaziergänge. Die Studie zeigt außerdem: Für ihr Tier geben die Deutschen im Durchschnitt fast 1000 Euro im Jahr aus.",
+          "Wie bereitet man das Frühstück für einen Elefanten vor? Wer das wissen möchte, kann jetzt im Tierpark Wiesenau einen Morgen lang mit einer Tierpflegerin unterwegs sein. Die Führung beginnt um halb acht, also anderthalb Stunden bevor der Park für die anderen Besucher öffnet. Die Gruppen sind klein, höchstens sechs Personen. Man schaut zu, wie die Ställe sauber gemacht werden, und darf an manchen Stationen sogar beim Füttern helfen. Teilnehmen dürfen Erwachsene und Kinder ab zehn Jahren. Die Führung kostet 45 Euro pro Person, der Eintritt für den restlichen Tag ist im Preis enthalten. Wegen der großen Nachfrage sollte man früh buchen.",
+          "Heiraten auf dem Wasser: Das ist in Seebach ab Mai möglich. Das Standesamt hat einen Vertrag mit dem Verein geschlossen, dem der alte Raddampfer „Luise“ gehört. An jedem zweiten Freitag im Monat können sich Paare an Bord trauen lassen. Während der Trauung liegt das Schiff fest am Ufer, danach können die Paare mit ihren Gästen eine Rundfahrt auf dem See machen. Bis zu 35 Gäste haben auf dem Deck Platz. Die Trauung auf dem Schiff kostet 180 Euro mehr als im Rathaus. Trotzdem sind die Termine für dieses Jahr schon fast alle vergeben."
+        ],
+        "targets": [
+          "Schneeschippen ist Pflicht",
+          "Lachen hilft beim Gesundwerden",
+          "Ein Blick hinter die Kulissen, bevor die Tore aufgehen",
+          "Wasser in der Stadt bald teurer",
+          "Ein Geschäft, das den Bewohnern selbst gehört",
+          "Ja-Wort an Bord eines alten Schiffes",
+          "Erfrischung gratis beim Stadtbummel",
+          "Dorfladen muss schon wieder schließen",
+          "Die Katze bleibt das beliebteste Haustier"
+        ],
+        "answers": [
+          6,
+          1,
+          4,
+          0,
+          8,
+          2,
+          5
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1: the new fountains give free water in the town centre: \"Das Wasser ist kostenlos\". It does not get more expensive (d). So the heading is g.",
+          "de": "Die neuen Brunnen geben in der Innenstadt Wasser: „Das Wasser ist kostenlos.“ Teurer wird es also nicht (d). Richtig ist g."
+        },
+        {
+          "en": "Text 2: hospital clowns visit sick children: \"Ein Kind, das lacht, vergisst für einen Moment seine Schmerzen und seine Angst\". So the heading is b.",
+          "de": "Klinikclowns besuchen kranke Kinder: „Ein Kind, das lacht, vergisst für einen Moment seine Schmerzen und seine Angst.“ Das passt zu b."
+        },
+        {
+          "en": "Text 3: the villagers founded the shop themselves: \"Über 200 Familien haben Anteile gekauft\". It is not closing (h): \"der Laden läuft gut: Im ersten Jahr hat er sogar einen kleinen Gewinn gemacht.\" So the heading is e.",
+          "de": "Die Einwohner haben den Laden selbst gegründet: „Über 200 Familien haben Anteile gekauft.“ Er muss nicht schließen (h): „… der Laden läuft gut: Im ersten Jahr hat er sogar einen kleinen Gewinn gemacht.“ Richtig ist e."
+        },
+        {
+          "en": "Text 4: \"Hausbesitzer müssen den Gehweg vor ihrem Haus von Schnee und Eis befreien\", often the tenants. So the heading is a.",
+          "de": "Im Text steht: „Hausbesitzer müssen den Gehweg vor ihrem Haus von Schnee und Eis befreien“, oft übernehmen das die Mieter. Das passt zu a."
+        },
+        {
+          "en": "Text 5: \"Auf Platz eins liegt wie schon seit vielen Jahren die Katze\". So the heading is i.",
+          "de": "Im Text steht: „Auf Platz eins liegt wie schon seit vielen Jahren die Katze.“ Das passt zu i."
+        },
+        {
+          "en": "Text 6: the tour starts \"anderthalb Stunden bevor der Park für die anderen Besucher öffnet\". So the heading is c.",
+          "de": "Die Führung beginnt „anderthalb Stunden bevor der Park für die anderen Besucher öffnet“. Das passt zu c."
+        },
+        {
+          "en": "Text 7: couples can marry on the old paddle steamer: \"können sich Paare an Bord trauen lassen\". So the heading is f.",
+          "de": "Paare können auf dem alten Raddampfer heiraten: „… können sich Paare an Bord trauen lassen.“ Das passt zu f."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Honig vom Hoteldach\n\nWer im Hotel Lindengarten in Wiesenau frühstückt, findet auf dem Buffet kleine Gläser mit der Aufschrift „Vom eigenen Dach“. Der Honig kommt tatsächlich von ganz oben: Auf dem Flachdach des Hotels, sieben Stockwerke über der Stadt, stehen sechs Bienenkästen. Sie gehören Jannik Sommerfeld, 31 Jahre alt, den in der Stadt viele nur „den Bienenmann“ nennen.\n\nEigentlich hat Sommerfeld Bauzeichner gelernt und zehn Jahre lang in einem Architekturbüro gearbeitet. Zu den Bienen kam er durch Zufall. Ein Nachbar, der schon über achtzig war, konnte seine Bienen nicht mehr versorgen und suchte jemanden, der sie übernimmt. „Ich hatte keine Ahnung von Bienen und ehrlich gesagt sogar ein bisschen Angst vor ihnen“, erzählt Sommerfeld und lacht. Der Nachbar zeigte ihm ein ganzes Jahr lang alles, was er wissen musste. Danach besuchte Sommerfeld noch einen Kurs beim Imkerverein.\n\nDie Hotelchefin Sibylle Harnisch hatte in einer Zeitschrift gelesen, dass es in Paris und London Bienen auf Hoteldächern gibt. Als sie Sommerfeld ansprach, hatte er seine Bienen schon drei Jahre. „Viele denken, dass Bienen in der Stadt hungern müssen“, sagt er. „Aber das Gegenteil ist der Fall.“ In den Parks, auf Balkonen und in den Gärten blüht von März bis Oktober immer etwas, und anders als auf dem Land werden dort kaum Pflanzenschutzmittel gespritzt. Deshalb produzieren seine Stadtbienen oft sogar mehr Honig als die Bienen von Kollegen auf dem Land.\n\nAngst vor Stichen müssen die Hotelgäste nicht haben. Das Dach ist nicht öffentlich, nur Sommerfeld und der Hausmeister haben einen Schlüssel. Die Bienen fliegen hoch über den Köpfen der Menschen zu den Blüten, und noch kein einziger Gast hat sich beschwert. Im Gegenteil: Einmal im Monat bietet das Hotel eine Führung an, bei der Gäste im Schutzanzug mit aufs Dach dürfen. Die Plätze sind meistens schnell ausgebucht.\n\nInzwischen arbeitet Sommerfeld im Architekturbüro nur noch zwanzig Stunden pro Woche. Seine Bienen stehen nicht nur auf dem Hotel, sondern auch auf dem Dach einer Bank und in einem Schulgarten. Ganz von der Imkerei leben kann er aber noch nicht. „Der Honig bringt im Jahr etwa so viel Geld wie ein Monatsgehalt im Büro“, sagt er.\n\nDie größte Sorge ist für ihn nicht das Geld, sondern das Wetter. Seine Bienenvölker haben den letzten Winter alle gut überstanden. Doch danach war es lange kalt und nass, und die Bienen konnten kaum ausfliegen. Statt der üblichen 200 Kilogramm hat er nur die Hälfte geerntet. An Käufern fehlte es nicht: Jedes Glas war schon im Herbst verkauft.\n\nWieder voll ins Büro? „Auf keinen Fall“, sagt Sommerfeld. „Wenn ich auf dem Dach stehe und die Bienen höre, vergesse ich jeden Stress.“ Aufs Land ziehen will er mit seinen Bienen aber auch nicht – die Stadt ist für sie der bessere Ort. Im nächsten Jahr möchte er an der Volkshochschule selbst einen Imkerkurs für Anfängerinnen und Anfänger geben.",
+        "questions": [
+          {
+            "question": "Wie kam Jannik Sommerfeld zu den Bienen?",
+            "options": [
+              "Ein älterer Nachbar konnte sich nicht mehr um seine Bienen kümmern.",
+              "Die Hotelchefin hat ihn gefragt, ob er Bienen halten möchte.",
+              "Er hat sich schon immer sehr für Bienen interessiert."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was sagt Sommerfeld über Bienen in der Stadt?",
+            "options": [
+              "Sie produzieren weniger Honig als Bienen auf dem Land.",
+              "Sie leiden unter den vielen Pflanzenschutzmitteln.",
+              "Sie finden dort viele Monate lang genug Blüten."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was erfährt man über die Hotelgäste?",
+            "options": [
+              "Sie können jederzeit allein auf das Dach gehen.",
+              "Sie können bei einer Führung die Bienen besuchen.",
+              "Einige haben sich schon über die Bienen beschwert."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wie sieht Sommerfelds Arbeit heute aus?",
+            "options": [
+              "Er lebt nur noch vom Verkauf des Honigs.",
+              "Er hat Bienen nur auf dem Dach des Hotels.",
+              "Er arbeitet weiter im Büro, aber weniger als früher."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was war im letzten Jahr das Problem?",
+            "options": [
+              "Wegen des Wetters gab es nur halb so viel Honig.",
+              "Sommerfeld konnte seinen Honig schlecht verkaufen.",
+              "Viele Bienen sind im Winter gestorben."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was plant Sommerfeld für die Zukunft?",
+            "options": [
+              "Er möchte wieder Vollzeit im Architekturbüro arbeiten.",
+              "Er möchte anderen das Imkern beibringen.",
+              "Er möchte mit seinen Bienen aufs Land ziehen."
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "\"Ein Nachbar, der schon über achtzig war, konnte seine Bienen nicht mehr versorgen\". He had no interest before (\"Ich hatte keine Ahnung von Bienen\"), and the hotel manager came later: \"Als sie Sommerfeld ansprach, hatte er seine Bienen schon drei Jahre.\" So a is right.",
+          "de": "Im Text steht: „Ein Nachbar, der schon über achtzig war, konnte seine Bienen nicht mehr versorgen.“ Vorher hatte er „keine Ahnung von Bienen“, und die Hotelchefin kam erst später: „Als sie Sommerfeld ansprach, hatte er seine Bienen schon drei Jahre.“ Richtig ist a."
+        },
+        {
+          "en": "\"blüht von März bis Oktober immer etwas\". City bees often make \"sogar mehr Honig\", and \"kaum Pflanzenschutzmittel\" are sprayed in town. So c is right.",
+          "de": "In der Stadt „blüht von März bis Oktober immer etwas“. Die Stadtbienen produzieren oft „sogar mehr Honig“, und es werden „kaum Pflanzenschutzmittel gespritzt“. Richtig ist c."
+        },
+        {
+          "en": "\"Einmal im Monat bietet das Hotel eine Führung an, bei der Gäste im Schutzanzug mit aufs Dach dürfen.\" The roof is not public, and \"noch kein einziger Gast hat sich beschwert\". So b is right.",
+          "de": "Im Text steht: „Einmal im Monat bietet das Hotel eine Führung an, bei der Gäste im Schutzanzug mit aufs Dach dürfen.“ Das Dach ist nicht öffentlich, und „noch kein einziger Gast hat sich beschwert“. Richtig ist b."
+        },
+        {
+          "en": "\"Inzwischen arbeitet Sommerfeld im Architekturbüro nur noch zwanzig Stunden pro Woche.\" He cannot live from honey alone yet, and he also has bees on a bank and in a school garden. So c is right.",
+          "de": "Im Text steht: „Inzwischen arbeitet Sommerfeld im Architekturbüro nur noch zwanzig Stunden pro Woche.“ Vom Honig allein kann er noch nicht leben, und Bienen stehen auch auf einer Bank und in einem Schulgarten. Richtig ist c."
+        },
+        {
+          "en": "\"Statt der üblichen 200 Kilogramm hat er nur die Hälfte geerntet\", because it was cold and wet. The colonies survived the winter, and \"Jedes Glas war schon im Herbst verkauft.\" So a is right.",
+          "de": "Weil es kalt und nass war: „Statt der üblichen 200 Kilogramm hat er nur die Hälfte geerntet.“ Die Völker haben den Winter gut überstanden, und „Jedes Glas war schon im Herbst verkauft.“ Richtig ist a."
+        },
+        {
+          "en": "\"Im nächsten Jahr möchte er an der Volkshochschule selbst einen Imkerkurs für Anfängerinnen und Anfänger geben.\" Back to the office full-time: \"Auf keinen Fall\"; to the countryside: \"will er … aber auch nicht\". So b is right.",
+          "de": "Im Text steht: „Im nächsten Jahr möchte er an der Volkshochschule selbst einen Imkerkurs für Anfängerinnen und Anfänger geben.“ Wieder voll ins Büro: „Auf keinen Fall“; aufs Land ziehen „will er … aber auch nicht“. Richtig ist b."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Mitarbeiter m] Guten Tag, Herr Ferreira, hier ist Hentschel von der Fahrschule Hentschel. Ich habe gute Nachrichten: Ihre praktische Prüfung ist am Dienstag in zwei Wochen, um zehn nach neun.\n[Mitarbeiter m] Wir treffen uns eine halbe Stunde vorher an der Fahrschule und fahren noch eine kleine Runde zum Aufwärmen. Ganz wichtig: Bringen Sie bitte Ihren Personalausweis mit, sonst darf der Prüfer Sie nicht prüfen.\n[Mitarbeiter m] Die Prüfungsgebühr haben Sie ja schon bezahlt. Bis dann, und schlafen Sie vorher gut!\n[Ansage f] Text 2.\n[Mitarbeiterin f] Hallo, Herr Nowicki, hier ist Sandra aus der Kita Sonnenblume. Ihre Tochter Zoe hat seit dem Mittagsschlaf Fieber, fast neununddreißig Grad. Bitte holen Sie sie so bald wie möglich ab.\n[Mitarbeiterin f] Sie schläft gerade ein bisschen auf dem Sofa in der Leseecke. Und denken Sie bitte daran: Nach Fieber muss ein Kind einen ganzen Tag ohne Fieber zu Hause bleiben. Morgen kann Zoe also auf keinen Fall kommen.\n[Ansage f] Text 3.\n[Mann m] Hi Ella, hier ist Tobias. Danke noch mal, dass du dich um unsere Wohnung kümmerst, solange wir in Portugal sind! Den Schlüssel hat Frau Grabowski im Erdgeschoss.\n[Mann m] Die Blumen musst du nur zweimal pro Woche gießen, das reicht völlig. Aber die Fische brauchen jeden Tag ein bisschen Futter, bitte nicht vergessen! Das Futter steht neben dem Aquarium.\n[Mann m] Und nimm dir aus dem Kühlschrank, was du willst. Wir sind am Sonntag in zwei Wochen zurück.\n[Ansage f] Text 4.\n[Frau f] Liebe Chormitglieder, hier ist Barbara Rautenberg mit einer Information zu unserem Konzert im Advent. Bitte kommt alle in schwarzer Hose oder schwarzem Rock und in einem weißen Hemd oder einer weißen Bluse.\n[Frau f] Die roten Schals müsst ihr nicht selbst kaufen. Die bekommt jeder von uns, ihr könnt sie nach dem Konzert behalten.\n[Frau f] Wir treffen uns um achtzehn Uhr in der Sakristei zum Einsingen. Ich freue mich auf euch!\n[Ansage f] Text 5.\n[Mitarbeiterin f] Guten Tag, Frau Steinmetz, hier spricht Quast von der Hausverwaltung. Am Montag kommt der Schornsteinfeger und prüft in allen Wohnungen die Heizung. Er kommt zwischen neun und elf Uhr.\n[Mitarbeiterin f] Wenn Sie da nicht zu Hause sein können, ist das kein Problem. Geben Sie Ihren Schlüssel einfach vorher bei Ihrer Nachbarin, Frau Kühn, ab, sie lässt ihn dann rein.\n[Mitarbeiterin f] Bitte räumen Sie nur den Platz vor der Heizung frei. Vielen Dank.\n[Ansage f] Text 6.\n[Mitarbeiter m] Guten Tag, hier ist die Textilreinigung Blitzblank. Ihr dunkelblauer Anzug ist fertig, Sie können ihn ab morgen abholen.\n[Mitarbeiter m] Leider haben wir den Fleck am rechten Ärmel nicht ganz entfernen können. Man sieht ihn jetzt viel weniger, aber ein kleiner Rand ist noch da.\n[Mitarbeiter m] Für die Fleckbehandlung berechnen wir Ihnen deshalb nichts, Sie zahlen nur die normale Reinigung. Wir haben bis neunzehn Uhr geöffnet.",
+        "questions": [
+          {
+            "question": "Herr Ferreira muss zur Prüfung seinen Ausweis mitbringen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Bringen Sie bitte Ihren Personalausweis mit"
+          },
+          {
+            "question": "Zoe darf morgen wieder in die Kita kommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Morgen kann Zoe also auf keinen Fall kommen."
+          },
+          {
+            "question": "Ella soll die Fische jeden Tag füttern.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Aber die Fische brauchen jeden Tag ein bisschen Futter"
+          },
+          {
+            "question": "Die Sängerinnen und Sänger bekommen die Schals vom Chor.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die roten Schals müsst ihr nicht selbst kaufen. Die bekommt jeder von uns"
+          },
+          {
+            "question": "Frau Steinmetz muss am Montag unbedingt selbst zu Hause sein.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Wenn Sie da nicht zu Hause sein können, ist das kein Problem."
+          },
+          {
+            "question": "Der Fleck auf dem Anzug ist ganz verschwunden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Leider haben wir den Fleck am rechten Ärmel nicht ganz entfernen können."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The driving instructor says: \"Bringen Sie bitte Ihren Personalausweis mit, sonst darf der Prüfer Sie nicht prüfen.\" So the statement is right.",
+          "de": "Der Fahrlehrer sagt: „Bringen Sie bitte Ihren Personalausweis mit, sonst darf der Prüfer Sie nicht prüfen.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "After a fever a child must stay at home for a whole day without fever: \"Morgen kann Zoe also auf keinen Fall kommen.\" So the statement is wrong.",
+          "de": "Nach Fieber muss ein Kind einen ganzen Tag ohne Fieber zu Hause bleiben: „Morgen kann Zoe also auf keinen Fall kommen.“ Die Aussage ist falsch."
+        },
+        {
+          "en": "The plants only need water twice a week, \"Aber die Fische brauchen jeden Tag ein bisschen Futter\". So the statement is right.",
+          "de": "Die Blumen braucht Ella nur zweimal pro Woche zu gießen, „Aber die Fische brauchen jeden Tag ein bisschen Futter“. Die Aussage ist richtig."
+        },
+        {
+          "en": "The choir leader says: \"Die roten Schals müsst ihr nicht selbst kaufen. Die bekommt jeder von uns\". So the statement is right.",
+          "de": "Die Chorleiterin sagt: „Die roten Schals müsst ihr nicht selbst kaufen. Die bekommt jeder von uns.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "\"Wenn Sie da nicht zu Hause sein können, ist das kein Problem.\" She can leave her key with her neighbour. So the statement is wrong.",
+          "de": "Frau Quast sagt: „Wenn Sie da nicht zu Hause sein können, ist das kein Problem.“ Sie kann den Schlüssel bei der Nachbarin abgeben. Die Aussage ist falsch."
+        },
+        {
+          "en": "\"Leider haben wir den Fleck am rechten Ärmel nicht ganz entfernen können.\" A small mark is still there. So the statement is wrong.",
+          "de": "Der Mitarbeiter sagt: „Leider haben wir den Fleck am rechten Ärmel nicht ganz entfernen können.“ Ein kleiner Rand ist noch da. Die Aussage ist falsch."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Frau Wiegand f] Guten Morgen, Sie sind bestimmt Herr Castillo. Ich bin Gisela Wiegand, ich koordiniere hier bei der Tafel die Ehrenamtlichen. Schön, dass Sie da sind.\n[Herr Castillo m] Guten Morgen, Frau Wiegand. Ja, wir haben letzte Woche telefoniert.\n[Frau Wiegand f] Genau. Wie sind Sie eigentlich auf uns gekommen? Über unsere Internetseite oder über den Aushang im Supermarkt?\n[Herr Castillo m] Weder noch. Die Internetseite habe ich mir erst später angesehen. Meine Kollegin Doris hilft hier schon seit Jahren, und sie hat mir so viel davon erzählt, dass ich es auch probieren wollte.\n[Frau Wiegand f] Ach, Doris! Die ist eine unserer besten Leute. Wie viel Zeit haben Sie denn?\n[Herr Castillo m] Ich arbeite seit Januar nur noch vier Tage in der Woche. Mittwochs bin ich also immer frei, den ganzen Tag. An den anderen Tagen arbeite ich bis abends, und am Wochenende geht es leider nicht, da besuche ich meine Mutter.\n[Frau Wiegand f] Mittwoch passt sehr gut. Da kommen morgens die Lebensmittel von den Supermärkten, und nachmittags ist die Ausgabe an die Kunden.\n[Herr Castillo m] Und was würde ich machen?\n[Frau Wiegand f] Am Anfang würde ich Sie gern beim Sortieren einsetzen. Wir prüfen alles, was ankommt: Obst, Gemüse, Brot, Joghurt. Was nicht mehr gut ist, kommt weg.\n[Herr Castillo m] Ich hätte gedacht, dass ich mit dem Auto die Lebensmittel abhole. Ich habe nämlich einen Führerschein.\n[Frau Wiegand f] Fahrer haben wir im Moment genug. Und an die Ausgabe stellen wir neue Leute erst nach ein paar Wochen, wenn sie die Abläufe kennen.\n[Herr Castillo m] Verstehe. Wer darf eigentlich bei Ihnen einkaufen?\n[Frau Wiegand f] Man braucht einen Kundenausweis. Den bekommt, wer nur sehr wenig Geld hat, zum Beispiel eine kleine Rente. Die Kunden zahlen pro Einkauf zwei Euro, egal wie viel sie mitnehmen.\n[Herr Castillo m] Und was muss ich vorher noch erledigen? Brauche ich ein Attest vom Arzt? Oder einen Vertrag?\n[Frau Wiegand f] Zum Arzt müssen Sie nicht, und einen Vertrag gibt es bei uns nicht, Sie sind ja ehrenamtlich hier. Aber Sie müssen an einer kurzen Hygieneschulung teilnehmen. Die macht Herr Lorenz, einmal im Monat. Die nächste ist am zwölften.\n[Herr Castillo m] Gut. Und was ziehe ich am besten an?\n[Frau Wiegand f] Bequeme Schuhe, Sie stehen ja viele Stunden. Eine Schürze und Handschuhe bekommen Sie von uns. Aber im Lager ist es kühl, bringen Sie sich unbedingt eine warme Jacke mit.\n[Herr Castillo m] Darf ich noch etwas fragen? Wird hier eigentlich auch gekocht? Ich bin nämlich gelernter Koch und arbeite in einer Kantine.\n[Frau Wiegand f] Oh, das ist ja interessant! Bisher nicht. Aber ab dem Sommer planen wir einmal im Monat ein Mittagessen für Seniorinnen und Senioren. Dafür könnten wir Sie später sehr gut brauchen. Die Schulungen für neue Helfer macht ja weiter Herr Lorenz, aber in der Küche fehlt uns jemand.\n[Herr Castillo m] Das mache ich sehr gern! Und wie geht es jetzt weiter?\n[Frau Wiegand f] Kommen Sie am ersten Mittwoch nach der Schulung um acht Uhr an den Hintereingang. Ich selbst bin mittwochs leider nie hier, und Herr Lorenz kommt nur für die Schulungen. Aber Doris ist da, sie zeigt Ihnen alles.\n[Herr Castillo m] Prima, dann freue ich mich. Vielen Dank, Frau Wiegand!",
+        "questions": [
+          {
+            "question": "Wie hat Herr Castillo von der Tafel erfahren?",
+            "options": [
+              "über die Internetseite",
+              "durch eine Kollegin",
+              "durch einen Aushang im Supermarkt"
+            ],
+            "correctIndex": 1,
+            "evidence": "Meine Kollegin Doris hilft hier schon seit Jahren"
+          },
+          {
+            "question": "Wann hat Herr Castillo Zeit zum Helfen?",
+            "options": [
+              "jeden Mittwoch",
+              "am Wochenende",
+              "an jedem Abend"
+            ],
+            "correctIndex": 0,
+            "evidence": "Mittwochs bin ich also immer frei, den ganzen Tag."
+          },
+          {
+            "question": "Was macht Herr Castillo am Anfang?",
+            "options": [
+              "Er holt mit dem Auto Lebensmittel ab.",
+              "Er gibt die Lebensmittel an die Kunden aus.",
+              "Er sortiert die Lebensmittel."
+            ],
+            "correctIndex": 2,
+            "evidence": "Am Anfang würde ich Sie gern beim Sortieren einsetzen."
+          },
+          {
+            "question": "Was zahlen die Kunden der Tafel?",
+            "options": [
+              "nichts",
+              "zwei Euro für jeden Einkauf",
+              "einen Betrag je nach Menge"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Kunden zahlen pro Einkauf zwei Euro, egal wie viel sie mitnehmen."
+          },
+          {
+            "question": "Was muss Herr Castillo vor seinem ersten Tag machen?",
+            "options": [
+              "an einer Hygieneschulung teilnehmen",
+              "zum Arzt gehen",
+              "einen Vertrag unterschreiben"
+            ],
+            "correctIndex": 0,
+            "evidence": "Aber Sie müssen an einer kurzen Hygieneschulung teilnehmen."
+          },
+          {
+            "question": "Was soll Herr Castillo selbst mitbringen?",
+            "options": [
+              "eine Schürze",
+              "Handschuhe",
+              "eine warme Jacke"
+            ],
+            "correctIndex": 2,
+            "evidence": "bringen Sie sich unbedingt eine warme Jacke mit"
+          },
+          {
+            "question": "Wofür möchte Frau Wiegand Herrn Castillo später gern einsetzen?",
+            "options": [
+              "für ein Mittagessen für ältere Menschen",
+              "für die Schulungen der neuen Helfer",
+              "als Fahrer"
+            ],
+            "correctIndex": 0,
+            "evidence": "Dafür könnten wir Sie später sehr gut brauchen."
+          },
+          {
+            "question": "Wer zeigt Herrn Castillo am ersten Tag alles?",
+            "options": [
+              "Frau Wiegand",
+              "Herr Lorenz",
+              "Doris"
+            ],
+            "correctIndex": 2,
+            "evidence": "Aber Doris ist da, sie zeigt Ihnen alles."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Asked about the website or the notice in the supermarket, he says \"Weder noch\": \"Meine Kollegin Doris hilft hier schon seit Jahren\". So b is right.",
+          "de": "Auf die Frage nach Internetseite oder Aushang sagt er „Weder noch“: „Meine Kollegin Doris hilft hier schon seit Jahren …“. Richtig ist b."
+        },
+        {
+          "en": "\"Mittwochs bin ich also immer frei, den ganzen Tag.\" On other days he works until the evening, and at weekends he visits his mother. So a is right.",
+          "de": "Er sagt: „Mittwochs bin ich also immer frei, den ganzen Tag.“ An den anderen Tagen arbeitet er bis abends, und am Wochenende besucht er seine Mutter. Richtig ist a."
+        },
+        {
+          "en": "\"Am Anfang würde ich Sie gern beim Sortieren einsetzen.\" There are enough drivers, and new people only work at the counter after a few weeks. So c is right.",
+          "de": "Frau Wiegand sagt: „Am Anfang würde ich Sie gern beim Sortieren einsetzen.“ Fahrer gibt es genug, und an die Ausgabe kommen neue Leute erst nach ein paar Wochen. Richtig ist c."
+        },
+        {
+          "en": "\"Die Kunden zahlen pro Einkauf zwei Euro, egal wie viel sie mitnehmen.\" So b is right.",
+          "de": "Im Gespräch heißt es: „Die Kunden zahlen pro Einkauf zwei Euro, egal wie viel sie mitnehmen.“ Richtig ist b."
+        },
+        {
+          "en": "He need not see a doctor and there is no contract: \"Aber Sie müssen an einer kurzen Hygieneschulung teilnehmen.\" So a is right.",
+          "de": "Zum Arzt muss er nicht, und einen Vertrag gibt es nicht: „Aber Sie müssen an einer kurzen Hygieneschulung teilnehmen.“ Richtig ist a."
+        },
+        {
+          "en": "\"Eine Schürze und Handschuhe bekommen Sie von uns. Aber im Lager ist es kühl, bringen Sie sich unbedingt eine warme Jacke mit.\" So c is right.",
+          "de": "Frau Wiegand sagt: „Eine Schürze und Handschuhe bekommen Sie von uns. Aber im Lager ist es kühl, bringen Sie sich unbedingt eine warme Jacke mit.“ Richtig ist c."
+        },
+        {
+          "en": "From summer there will be a monthly lunch for seniors: \"Dafür könnten wir Sie später sehr gut brauchen.\" Herr Lorenz keeps doing the training, and there are enough drivers. So a is right.",
+          "de": "Ab dem Sommer gibt es ein Mittagessen für Senioren: „Dafür könnten wir Sie später sehr gut brauchen.“ Die Schulungen macht weiter Herr Lorenz, und Fahrer gibt es genug. Richtig ist a."
+        },
+        {
+          "en": "Frau Wiegand is never there on Wednesdays and Herr Lorenz only comes for the training: \"Aber Doris ist da, sie zeigt Ihnen alles.\" So c is right.",
+          "de": "Frau Wiegand ist mittwochs nie da, und Herr Lorenz kommt nur für die Schulungen: „Aber Doris ist da, sie zeigt Ihnen alles.“ Richtig ist c."
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie haben im Gemeindeblatt gelesen, dass der Fotoclub „Lichtblick“ neue Mitglieder sucht. Sie fotografieren gern und möchten mehr darüber wissen. Schreiben Sie dem Fotoclub eine E-Mail.",
+            "leitpunkte": [
+              "Warum Sie sich für den Fotoclub interessieren",
+              "Was Sie schon fotografiert haben und mit welcher Kamera",
+              "Fragen zu Treffen und Kosten",
+              "Bitte, einmal unverbindlich bei einem Treffen dabei zu sein"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 80,
+              "max": 120
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four points: why the club interests you (e.g. you want to learn more and meet people), what you already photograph and with which camera (e.g. nature with your phone), questions about when the club meets and what membership costs, and a request to join one meeting without obligation.",
+          "de": "Behandeln Sie alle vier Punkte: warum Sie der Club interessiert (z. B. Sie möchten mehr lernen und Leute kennenlernen), was Sie schon fotografieren und womit (z. B. Natur mit dem Handy), Fragen zu den Treffen und zu den Kosten der Mitgliedschaft und die Bitte, einmal unverbindlich bei einem Treffen dabei zu sein."
+        },
+        {
+          "en": "You do not know the person who reads the e-mail: use \"Sie\", start with \"Sehr geehrte Damen und Herren,\" and end with \"Mit freundlichen Grüßen\" and your full name. Link the points with \"weil\", \"außerdem\" and \"deshalb\".",
+          "de": "Sie kennen die Person nicht, die die E-Mail liest: Schreiben Sie „Sie“, beginnen Sie mit „Sehr geehrte Damen und Herren,“ und enden Sie mit „Mit freundlichen Grüßen“ und Ihrem vollen Namen. Verbinden Sie die Punkte mit „weil“, „außerdem“ und „deshalb“."
+        },
+        {
+          "en": "Ask politely with indirect questions (\"Ich würde gern wissen, wann Sie sich treffen und wie hoch der Beitrag ist.\") and the Konjunktiv II (\"Wäre es möglich, dass ich einmal zu einem Treffen komme?\").",
+          "de": "Fragen Sie höflich mit indirekten Fragen („Ich würde gern wissen, wann Sie sich treffen und wie hoch der Beitrag ist.“) und mit dem Konjunktiv II („Wäre es möglich, dass ich einmal zu einem Treffen komme?“)."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Stellen Sie das Thema auf Ihrer Karte in etwa drei Minuten vor und gehen Sie dabei auf jeden Punkt ein. Danach beantworten Sie zwei Fragen Ihres Partners.",
+        "materials": [
+          {
+            "title": "Themenkarte: Musik im Alltag – welche Rolle spielt sie in Ihrem Leben?",
+            "points": [
+              "Ihre eigenen Erfahrungen mit dem Thema „Musik“",
+              "Wie ist das in Ihrem Heimatland?",
+              "Vor- und Nachteile",
+              "Ihre Meinung"
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1. Stellen Sie jetzt bitte in etwa drei Minuten das Thema auf Ihrer Karte vor: „Musik im Alltag – welche Rolle spielt sie in Ihrem Leben?“ Sprechen Sie bitte über alle Punkte. Danach stellt Ihnen Ihr Partner zwei Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Darius",
+          "gender": "m",
+          "profile": "Darius ist 29, arbeitet als Grundschullehrer in Bremen und spielt am Wochenende Gitarre in einer kleinen Band. Während der Präsentation hört er zu und sagt höchstens kurz „Mhm“ oder „Interessant“. Danach stellt er zwei Fragen, eine nach der anderen: „Hörst du Musik lieber allein mit Kopfhörern, oder gehst du gern auf Konzerte?“ und „Sollten alle Kinder in der Schule ein Instrument lernen?“ Er duzt dich."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Structure your talk and announce each step: „Ich möchte über … sprechen.“, „Zuerst erzähle ich, was ich selbst höre …“, „Ein Nachteil ist, dass …“, „Zum Schluss sage ich meine Meinung.“ Link your ideas with weil, deshalb and trotzdem.",
+          "de": "Gliedere deinen Vortrag und kündige jeden Schritt an: „Ich möchte über … sprechen.“, „Zuerst erzähle ich, was ich selbst höre …“, „Ein Nachteil ist, dass …“, „Zum Schluss sage ich meine Meinung.“ Verbinde deine Gedanken mit weil, deshalb und trotzdem."
+        },
+        {
+          "en": "Cover all four points (when and what music you listen to or play, the role of music in your home country, e.g. at festivals, advantages and disadvantages, e.g. relaxation versus noise or distraction, your opinion), then answer Darius’s questions about headphones versus concerts and about instruments at school.",
+          "de": "Sprich über alle vier Punkte (wann und welche Musik du hörst oder spielst, welche Rolle Musik in deinem Heimatland spielt, z. B. bei Festen, Vor- und Nachteile, z. B. Entspannung gegen Lärm oder Ablenkung, deine Meinung) und beantworte dann Darius’ Fragen zu Kopfhörern oder Konzerten und zu Instrumenten in der Schule."
+        },
+        {
+          "en": "Talk about your experience in the Perfekt („Als Kind habe ich … gelernt“), use comparatives („Live-Musik finde ich schöner als …“) and keep the verb at the end in weil- and wenn-clauses.",
+          "de": "Erzähl von deinen Erfahrungen im Perfekt („Als Kind habe ich … gelernt“), benutze Komparative („Live-Musik finde ich schöner als …“) und stell das Verb in weil- und wenn-Sätzen ans Ende."
+        },
+        {
+          "en": "Speak freely from the points on the card, not from a script; pause briefly between the points and stress the key words.",
+          "de": "Sprich frei nach den Punkten auf der Karte, nicht nach einem Skript; mach zwischen den Punkten kurze Pausen und betone die wichtigen Wörter."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Unterhalten Sie sich mit Ihrer Partnerin über die Frage auf dem Aufgabenblatt. Sagen Sie Ihre Meinung mit Gründen und reagieren Sie auf das, was Ihre Partnerin sagt.",
+        "materials": [
+          {
+            "title": "Frage: Sollen alle jungen Menschen nach der Schule ein soziales Jahr machen?",
+            "points": [
+              "Erfahrungen für das Leben und den Beruf",
+              "Hilfe in Pflegeheimen, Kitas und Vereinen",
+              "ein Jahr später studieren oder Geld verdienen",
+              "Pflicht oder freiwillig?",
+              "Ihre Erfahrungen"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2, der Diskussion. Die Frage lautet: „Sollen alle jungen Menschen nach der Schule ein soziales Jahr machen?“ Diskutieren Sie bitte mit Ihrer Partnerin. Begründen Sie Ihre Meinung und reagieren Sie auf ihre Argumente. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Ingrid",
+          "gender": "f",
+          "profile": "Ingrid ist 56, leitet eine Bäckerei-Filiale und hat einen Sohn, der gerade Abitur gemacht hat. Sie ist dagegen, dass ein soziales Jahr Pflicht wird: Junge Leute sollen selbst entscheiden, und ihr Sohn möchte so schnell wie möglich eine Ausbildung anfangen. Sie gibt aber zu, dass in Pflegeheimen und Kitas dringend Hilfe gebraucht wird und dass man in so einem Jahr viel lernt. Sie hört zu, sagt, wenn ein Argument sie überzeugt, und fragt nach („Und wer bezahlt die jungen Leute in diesem Jahr?“). Sie duzt dich."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Give your opinion with a reason and react to your partner: „Ich finde, dass …, weil …“, „Du hast recht, dass … Trotzdem …“, „Das sehe ich anders.“, „Was meinst du dazu?“.",
+          "de": "Sag deine Meinung mit einem Grund und reagiere auf deine Partnerin: „Ich finde, dass …, weil …“, „Du hast recht, dass … Trotzdem …“, „Das sehe ich anders.“, „Was meinst du dazu?“."
+        },
+        {
+          "en": "State whether a social year should be compulsory, voluntary or not needed, with at least two reasons from the sheet or your experience, respond directly to Ingrid’s points about free choice and her son’s training, and say at the end where you agree, for example a voluntary year with better pay as a compromise.",
+          "de": "Sag, ob ein soziales Jahr Pflicht, freiwillig oder unnötig sein soll, mit mindestens zwei Gründen vom Blatt oder aus deiner Erfahrung, geh direkt auf Ingrids Punkte zur freien Entscheidung und zur Ausbildung ihres Sohnes ein und sag am Ende, wo ihr einig seid, zum Beispiel ein freiwilliges Jahr mit besserer Bezahlung als Kompromiss."
+        },
+        {
+          "en": "Use dass- and weil-clauses with the verb at the end, the Konjunktiv II for ideas („Es wäre gut, wenn …“, „Man sollte …“) and obwohl for contrasts.",
+          "de": "Benutze dass- und weil-Sätze mit dem Verb am Ende, den Konjunktiv II für Ideen („Es wäre gut, wenn …“, „Man sollte …“) und obwohl für Gegensätze."
+        },
+        {
+          "en": "Stress the word that carries your argument and speak fluently, without long pauses, so the discussion keeps moving.",
+          "de": "Betone das Wort, das dein Argument trägt, und sprich flüssig, ohne lange Pausen, damit die Diskussion in Gang bleibt."
+        }
+      ]
+    }
+  }
+}
