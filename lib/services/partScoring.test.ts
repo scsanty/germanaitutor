@@ -38,6 +38,21 @@ describe('scoreObjective', () => {
   });
 });
 
+// Final review I1: exam parts grade typed form gaps loosely.
+describe('scoreObjective on a form (typed cloze)', () => {
+  it('accepts case, trailing punctuation and umlaut spellings, and still rejects a wrong answer', () => {
+    const set = {
+      taskType: 'cloze',
+      content: { text: '{{1}} {{2}} {{3}} {{4}}', gaps: [{ mode: 'typed', answer: 'Spanien' }, { mode: 'typed', answer: 'ja' }, { mode: 'typed', answer: 'Am Rathausplatz' }, { mode: 'typed', answer: 'Müller' }] },
+      explanations: ['', '', '', ''],
+    } as unknown as TeilSetContent;
+    const p = { ...part('lesen-1'), points: 4 };
+    const scored = scoreObjective(set, p, { type: 'cloze', values: ['spanien', 'Ja.', 'AM RATHAUSPLATZ.', 'Mueller'] });
+    expect(scored).toMatchObject({ score: 4, maxScore: 4 });
+    expect(scoreObjective(set, p, { type: 'cloze', values: ['Spanie', 'nein', 'Am Bahnhof', 'Miller'] })).toMatchObject({ score: 0 });
+  });
+});
+
 describe('empty grades', () => {
   it('puts every criterion of a spoken rubric at its lowest grade, like an empty letter', () => {
     const rubric = part('sprechen-3').rubric!;

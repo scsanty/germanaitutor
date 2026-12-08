@@ -28,7 +28,8 @@ export function parsePartAnswer(set: TeilSetContent, raw: unknown): TaskAnswer |
 // A letter or spoken part has no per-item review (gradeTask throws for them): its grade is stored instead (B4).
 export function reviewOf(set: TeilSetContent, answer: TaskAnswer): { review: ItemReview[]; right: number } {
   if (set.taskType === 'letter' || set.taskType === 'spoken') return { review: [], right: 0 };
-  const { itemResults } = gradeTask(set.taskType, set.content, answer);
+  // Final review I1: an exam form gap ignores case, trailing punctuation, spacing and umlaut spellings.
+  const { itemResults } = gradeTask(set.taskType, set.content, answer, { looseTyped: true });
   const correct = correctTexts(set.taskType, set.content);
   const given = answerTexts(set.taskType, set.content, answer);
   const review = itemResults.map((right, index) => ({ index, answerText: given[index], right, correct: correct[index], explanation: set.explanations[index] }));

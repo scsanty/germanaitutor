@@ -78,14 +78,15 @@ describe('task types', () => {
     expect(gradeTask('passage_questions', passage, { type: 'passage_questions', selected: [1, null] }).itemResults).toEqual([true, false]);
     expect(gradeTask('matching', matching, { type: 'matching', selected: [2, 0, null] }).itemResults).toEqual([true, true, true]);
     expect(gradeTask('cloze', cloze, { type: 'cloze', values: ['  bin   gewesen ', 0, 1] }).itemResults).toEqual([true, true, true]);
-    expect(gradeTask('cloze', cloze, { type: 'cloze', values: ['bin gewesn', 0, 1] }).itemResults).toEqual([false, true, true]);
+    expect(gradeTask('cloze', cloze, { type: 'cloze', values: ['Bin gewesen', 0, 1] }).itemResults).toEqual([false, true, true]);
     expect(gradeTask('cloze', cloze, { type: 'cloze', values: [null, 5, 1] }).itemResults).toEqual([false, false, true]);
     const repeated: ClozeContent = { ...cloze, gaps: [cloze.gaps[0], { mode: 'bank', answer: 1 }, { mode: 'bank', answer: 1 }] };
     expect(gradeTask('cloze', repeated, { type: 'cloze', values: ['war', 1, 1] }).itemResults).toEqual([true, true, true]);
   });
 
-  // Final review I1: form gaps ignore case, trailing punctuation, spacing and umlaut spelling.
-  it('grades typed gaps loosely: case, trailing punctuation, spacing and ä/ö/ü/ß spellings', () => {
+  // Final review I1: exam form gaps ignore case, trailing punctuation, spacing and umlaut spelling; curriculum
+  // cloze (the default) stays strict.
+  it('grades typed gaps loosely when asked (exam parts): case, trailing punctuation, spacing and ä/ö/ü/ß spellings', () => {
     const form: ClozeContent = {
       text: '{{1}} {{2}} {{3}} {{4}} {{5}} {{6}}',
       gaps: [
@@ -97,7 +98,8 @@ describe('task types', () => {
         { mode: 'typed', answer: 'Straße' },
       ],
     };
-    const grade = (values: string[]) => gradeTask('cloze', form, { type: 'cloze', values }).itemResults;
+    const grade = (values: string[]) => gradeTask('cloze', form, { type: 'cloze', values }, { looseTyped: true }).itemResults;
+    expect(gradeTask('cloze', form, { type: 'cloze', values: ['spanien', 'Ja.', '14.03.1991', 'am Rathausplatz', 'Rueckentraining', 'Straße'] }).itemResults).toEqual([false, false, true, true, false, true]);
     expect(grade(['spanien', 'Ja.', '14.03.1991.', 'Am  Rathausplatz.', 'Rueckentraining', 'STRASSE!'])).toEqual([true, true, true, true, true, true]);
     expect(grade(['Italien', 'nein', '14.03.1992', 'am Bahnhof', 'Rücken', 'Strase'])).toEqual([false, false, false, false, false, false]);
     expect(grade(['.', '', ' ', '!', '', ''])).toEqual([false, false, false, false, false, false]);
