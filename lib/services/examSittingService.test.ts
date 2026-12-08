@@ -551,7 +551,9 @@ describe('oral grading past the clip lifetime', () => {
     expect((await s.service.start('telc', 'B1', 'oral')).status).toBe('preparing');
   });
 
-  it('a letter whose grading keeps failing ends at 48 h too', async () => {
+  // Final review I3: the 48 h bound is for spoken parts only (their clips expire). A letter's text is kept, so
+  // it retries hourly and is never scored 0 because the AI was unavailable.
+  it('a letter whose grading keeps failing stays grading past 48 h, retries hourly, then grades', async () => {
     const s = setup({ letterFails: true });
     const view = await s.service.start('telc', 'B1', 'written');
     const run = await s.service.openPart(view.id, 'schreiben');
@@ -560,6 +562,34 @@ describe('oral grading past the clip lifetime', () => {
     await s.flush();
     s.advance(48 * 3600 + 1);
     await s.service.retryGrading();
-    expect(s.sitting(view.id)).toMatchObject({ status: 'failed', score: 0 });
+    expect(s.sitting(view.id)).toMatchObject({ status: 'grading', score: null });
+    expect(s.attempt(run.attemptId).finished_at).toBeNull();
+    s.advance(60 * MIN);
+    s.state.letterFails = false;
+    await s.service.retryGrading();
+    expect(s.attempt(run.attemptId).score).toBeGreaterThan(0);
+    expect(s.sitting(view.id).status).not.toBe('grading');
+    expect(s.notify.info).not.toHaveBeenCalledWith('exam_grading_failed', 'Exam graded late', expect.anything());
+  });
+});
+
+// Final review Minor 1: the level clearing and the certificate run before the notifications, and a notifier that
+// throws or hangs cannot skip them.
+describe('passing with a broken notifier', () => {
+  it('clears the level and issues the certificate even when the notifier throws', async () => {
+    const s = setup();
+    s.notify.resolve.mockImplementation(async () => {
+      throw new Error('smtp down');
+    });
+    const view = await s.service.start('telc', 'B1', 'written');
+    for (const p of view.parts) {
+      const run = await s.service.openPart(view.id, p.partId);
+      await s.service.submitPart(view.id, run.attemptId, p.partId === 'schreiben' ? letter() : rightAnswers(p.partId));
+    }
+    await s.flush();
+    expect(s.sitting(view.id).status).toBe('passed');
+    expect(s.onPassed).toHaveBeenCalledWith(expect.objectContaining({ id: 'telc-b1' }));
+    expect(s.issueIfEligible).toHaveBeenCalledWith('telc', 'B1');
+    expect(s.onPassed.mock.invocationCallOrder[0]).toBeLessThan(s.notify.resolve.mock.invocationCallOrder[0]);
   });
 });

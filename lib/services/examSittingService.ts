@@ -25,7 +25,7 @@ import { createCertificateService } from './certificateService';
 import { createErrorLogService, type TopMistakeItem } from './errorLogService';
 import { createExamContentService } from './examContentService';
 import { createNotificationService, type NotificationService } from './notificationService';
-import { emptyLetterGrade, gradeLetterPart, parsePartAnswer, scoreObjective } from './partScoring';
+import { gradeLetterPart, parsePartAnswer, scoreObjective } from './partScoring';
 import { PracticeError } from './practiceError';
 import { createSpeechClipService } from './speechClipService';
 import { createProfileService } from './profileService';
@@ -653,9 +653,9 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   }
 
   // A part's score, 'pending' while another grader holds it, or 'failed' when its AI grading failed.
-  // Fix round 1: grading always ends. Spoken parts grade from the clips that still exist (the sweep holds them for
-  // EXAM_CLIP_HOLD_HOURS while the sitting grades); past that bound (`givingUp`) a part whose grading still fails
-  // scores 0 instead of failing again.
+  // Fix round 1: oral grading always ends. Spoken parts grade from the clips that still exist (the sweep holds them
+  // for EXAM_CLIP_HOLD_HOURS while the sitting grades); past that bound (`givingUp`) a spoken part whose grading
+  // still fails scores 0 instead of failing again. Letters never give up (final review I3).
   async function gradePart(format: ExamFormat, attemptId: number, givingUp: boolean): Promise<number | 'pending' | 'failed'> {
     const attempt = requireAttempt(db, attemptId);
     if (attempt.finished_at) return attempt.score ?? 0;
@@ -693,13 +693,10 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       ).run(round2(grade.points), part.points, clock().toISOString(), JSON.stringify(answer), JSON.stringify(grade), attemptId);
       return requireAttempt(db, attemptId).score ?? 0;
     } catch (err) {
+      // Final review I3: a letter's text is kept, so it is never given up on: it retries hourly (the admin is
+      // alerted after the 5th failure) and is never scored 0 because the AI was unavailable.
       console.error(`Grading exam letter ${attemptId} failed:`, err);
-      if (!givingUp || !part.rubric) return 'failed';
-      const zero = emptyLetterGrade(part.rubric, NOT_GRADED);
-      db.prepare(
-        'UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = 0, finished_at = ?, answers = ?, result = ?, grading_started_at = NULL WHERE id = ? AND finished_at IS NULL'
-      ).run(round2(zero.points), part.points, clock().toISOString(), JSON.stringify(answer), JSON.stringify(zero), attemptId);
-      return requireAttempt(db, attemptId).score ?? 0;
+      return 'failed';
     } finally {
       unlock();
     }
@@ -727,23 +724,8 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       .prepare("UPDATE exam_sittings SET status = ?, score = ?, max_score = ?, parts = ?, next_grading_at = NULL WHERE id = ? AND status = 'grading'")
       .run(result.passed ? 'passed' : 'failed', result.score, result.maxScore, JSON.stringify(parts), id).changes;
     if (written === 0) return;
-    await notify().resolve(`exam_grading:${id}`);
-    if (givingUp) {
-      await notify().info(
-        'exam_grading_failed',
-        'Exam graded late',
-        `Exam sitting ${id} (${row.format_id}, ${row.block} block) was graded more than ${EXAM_CLIP_HOLD_HOURS} h after it ended: expired recordings and parts that could not be graded scored 0. Result: ${result.score} of ${result.maxScore}.`
-      );
-    }
-    // S10 + spec retention: the recordings and transcripts go once the block is graded.
-    const clips = createSpeechClipService(db, { provider: deps.spoken?.provider, dir: deps.spoken?.clipsDir, now: clock });
-    for (const p of parts.filter((x) => x.attemptId && partDef(format, x.partId).taskType === 'spoken')) {
-      try {
-        clips.deleteScope(`teil:${p.attemptId}`);
-      } catch (err) {
-        console.error('Deleting exam recordings failed:', err);
-      }
-    }
+    // Final review Minor 1: the level clearing and the certificate come first, so a slow or throwing notifier can
+    // neither delay nor skip them.
     if (result.passed) {
       try {
         onPassed(format);
@@ -755,6 +737,32 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
         await certificates().issueIfEligible(format.track, format.level);
       } catch (err) {
         console.error('Issuing the certificate failed:', err);
+      }
+    }
+    // S10 + spec retention: the recordings and transcripts go once the block is graded.
+    const clips = createSpeechClipService(db, { provider: deps.spoken?.provider, dir: deps.spoken?.clipsDir, now: clock });
+    const spokenParts = parts.filter((x) => x.attemptId && partDef(format, x.partId).taskType === 'spoken');
+    for (const p of spokenParts) {
+      try {
+        clips.deleteScope(`teil:${p.attemptId}`);
+      } catch (err) {
+        console.error('Deleting exam recordings failed:', err);
+      }
+    }
+    try {
+      await notify().resolve(`exam_grading:${id}`);
+    } catch (err) {
+      console.error('Resolving the exam grading alert failed:', err);
+    }
+    if (givingUp && spokenParts.length > 0) {
+      try {
+        await notify().info(
+          'exam_grading_failed',
+          'Exam graded late',
+          `Exam sitting ${id} (${row.format_id}, ${row.block} block) was graded more than ${EXAM_CLIP_HOLD_HOURS} h after it ended: expired recordings and speaking parts that could not be graded scored 0. Result: ${result.score} of ${result.maxScore}.`
+        );
+      } catch (err) {
+        console.error('Telling the admin about a late exam grade failed:', err);
       }
     }
   }
