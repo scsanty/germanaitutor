@@ -427,7 +427,12 @@ describe('BlockResult', () => {
 
   it('invites a pass in another track to the NaDoch! exam, but not a NaDoch! pass', () => {
     const s = failed();
-    const pass = { ...s, status: 'passed' as const, result: { ...s.result!, passed: true, retryAt: null, focus: undefined } };
+    const pass = { ...s, status: 'passed' as const, nadochOpen: true, result: { ...s.result!, passed: true, retryAt: null, focus: undefined } };
+    // Final review Minor 5: no invitation while the NaDoch! exam is still locked (the level isn't cleared yet).
+    const locked = renderWithIntl(<BlockResult sitting={{ ...pass, nadochOpen: false }} onBack={vi.fn()} />);
+    expect(screen.getByText('Passed')).toBeInTheDocument();
+    expect(screen.queryByText(/certificate and badge/)).not.toBeInTheDocument();
+    locked.unmount();
     const view = renderWithIntl(<BlockResult sitting={pass} onBack={vi.fn()} />);
     expect(screen.getByText('Passed')).toBeInTheDocument();
     expect(screen.getByText('Take the NaDoch! exam at this level for your certificate and badge')).toBeInTheDocument();

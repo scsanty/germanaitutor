@@ -139,6 +139,9 @@ export interface SittingView {
   sheets?: { partId: string; view: TaskView }[];
   // Once graded; retryAt is the end of the cooldown of a failed block.
   result?: SittingResult;
+  // A passed block in another track: whether that level's NaDoch! exam is open (not locked, not yet passed), so
+  // the results page invites to it only then (final review Minor 5).
+  nadochOpen?: boolean;
 }
 
 export interface PartRun {
@@ -269,6 +272,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
           })
         : undefined;
     const retryAt = row.status === 'failed' && row.finished_at ? cooldownEndsAt(row.finished_at, EXAM_COOLDOWN_HOURS) : null;
+    const nadoch = row.status === 'passed' && format.track !== 'generic' ? loadExamNode(db, 'generic', format.level, clock()).status : null;
     return {
       id: row.id,
       examId: row.exam_id,
@@ -285,6 +289,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       parts,
       ...(sheets ? { sheets } : {}),
       ...(graded ? { result: sittingResult(row, format, parts, retryAt) } : {}),
+      ...(nadoch ? { nadochOpen: nadoch !== 'locked' && nadoch !== 'passed' } : {}),
     };
   }
 

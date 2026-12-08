@@ -75,7 +75,7 @@ export function BlockResult({ sitting, onBack }: { sitting: SittingView; onBack:
 
       {reviewed.length > 0 && <Feedback parts={reviewed} />}
       {!result.passed && <FocusPoints result={result} />}
-      {result.passed && sitting.track !== 'generic' && <NadochInvitation level={sitting.level} />}
+      {result.passed && sitting.track !== 'generic' && sitting.nadochOpen && <NadochInvitation level={sitting.level} />}
 
       <Button variant="outline" className="min-h-11 self-start" onClick={onBack}>
         {t('backToExam')}

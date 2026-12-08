@@ -359,14 +359,16 @@ describe('level clearing (B1)', () => {
   it('a block pass that completes the exam clears the level and unlocks the next one in all tracks', async () => {
     const s = setup({ realOnPassed: true });
     passLevelExam(s.db, 'telc', 'B1', ['oral']);
-    expect(await passWritten(s)).toMatchObject({ status: 'passed' });
+    // Final review Minor 5: the level is cleared, so the NaDoch! exam is open and the result page invites to it.
+    expect(await passWritten(s)).toMatchObject({ status: 'passed', nadochOpen: true });
     expect(s.db.prepare('SELECT track, level FROM level_clearances').all()).toEqual([{ track: 'telc', level: 'B1' }]);
     expect(level(s)).toEqual({ l: 'B2', n: 'B2' });
   });
 
   it('a written pass alone, with the oral block not passed, does not clear the level', async () => {
     const s = setup({ realOnPassed: true });
-    expect(await passWritten(s)).toMatchObject({ status: 'passed' });
+    // The NaDoch! exam stays locked, so there is no invitation yet.
+    expect(await passWritten(s)).toMatchObject({ status: 'passed', nadochOpen: false });
     expect(s.db.prepare('SELECT COUNT(*) AS n FROM level_clearances').get()).toEqual({ n: 0 });
     expect(level(s)).toEqual({ l: 'A1', n: null });
   });
