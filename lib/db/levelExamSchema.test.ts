@@ -122,6 +122,18 @@ describe('level exam migration from an older database', () => {
     expect(() => addAttempt(db, 'quiz')).toThrow(/CHECK/);
   });
 
+  // Final review Minor 3: a deleted top row's id is never reused (its stale `teil:<id>` clips would be inherited).
+  it('keeps the AUTOINCREMENT high-water mark, so a deleted top id is not reused, even when run again', () => {
+    const db = oldDb();
+    db.prepare("INSERT INTO teil_attempts (id, format_id, part_id, kind, started_at) VALUES (20, 'telc-b1', 'sprechen-1', 'practice', 'd')").run();
+    db.prepare('DELETE FROM teil_attempts WHERE id = 20').run();
+    runMigrations(db);
+    expect(Number(addAttempt(db, 'exam').lastInsertRowid)).toBe(21);
+    runMigrations(db);
+    expect(Number(addAttempt(db, 'exam').lastInsertRowid)).toBe(22);
+    expect(db.prepare("SELECT name, seq FROM sqlite_sequence WHERE name LIKE 'teil_attempts%'").all()).toEqual([{ name: 'teil_attempts', seq: 22 }]);
+  });
+
   it('adds teil_sets.exam_id, keeping the sets, and creates the exam tables', () => {
     const db = oldDb();
     runMigrations(db);

@@ -735,7 +735,8 @@ function createTablesIfMissing(db: Database.Database): void {
 
 // Level exams (S3): an exam's parts are teil_attempts rows of kind 'exam', so the kind CHECK is rebuilt once
 // (create-copy-drop-rename). The column list comes from the old table, so later-added columns (answers,
-// grading_started_at, result) are copied too, and ids are kept: speech scopes `teil:<id>` stay valid.
+// grading_started_at, result) are copied too, and ids are kept: speech scopes `teil:<id>` stay valid. The
+// AUTOINCREMENT high-water mark (sqlite_sequence) is carried over too.
 // Runs after migrateTeilAttemptColumns, with foreign keys OFF (see runMigrations).
 function migrateTeilAttemptKindCheck(db: Database.Database): void {
   const row = db.prepare("SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'teil_attempts'").get() as { sql: string } | undefined;
@@ -756,6 +757,11 @@ function migrateTeilAttemptKindCheck(db: Database.Database): void {
       grading_started_at TEXT, result TEXT
     );
     INSERT INTO teil_attempts_new (${columns}) SELECT ${columns} FROM teil_attempts;
+    -- Final review Minor 3: carry the AUTOINCREMENT high-water mark over, so a deleted top id is never reused.
+    INSERT INTO sqlite_sequence (name, seq) SELECT 'teil_attempts_new', 0
+      WHERE NOT EXISTS (SELECT 1 FROM sqlite_sequence WHERE name = 'teil_attempts_new');
+    UPDATE sqlite_sequence SET seq = MAX(seq, COALESCE((SELECT seq FROM sqlite_sequence WHERE name = 'teil_attempts'), 0))
+      WHERE name = 'teil_attempts_new';
     DROP TABLE teil_attempts;
     ALTER TABLE teil_attempts_new RENAME TO teil_attempts;
   `);
