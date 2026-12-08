@@ -5,7 +5,7 @@ import { delayedResponse, type FakeResponse } from '@/test/delayedResponse';
 import { axe, expectNoViolations } from '@/test/axe';
 import { ShellProvider } from '@/components/shell/ShellContext';
 import type { SittingView } from '@/lib/services/examSittingService';
-import { at, cooldownState, LESEN_RUN, node, oral, SCHREIBEN_RUN, spokenRun, T0, written } from './testFixtures';
+import { at, cooldownState, LESEN, LESEN_RUN, node, oral, SCHREIBEN_RUN, spokenRun, T0, written } from './testFixtures';
 
 const { pushMock } = vi.hoisted(() => ({ pushMock: vi.fn() }));
 vi.mock('next/navigation', () => ({ useRouter: () => ({ push: pushMock, refresh: vi.fn() }) }));
@@ -15,6 +15,7 @@ import de from '@/messages/de.json';
 import { ExamOverview } from './ExamOverview';
 import { LevelExamPage } from './LevelExamPage';
 import { BlockResult } from './BlockResult';
+import { WrittenPart } from './WrittenPart';
 
 type Handler = (body: unknown) => Promise<FakeResponse>;
 // Routes `METHOD url` to a handler; anything else is a 404. Returns the mock to inspect the calls.
@@ -279,6 +280,28 @@ describe('the written sitting', () => {
     page();
     expect(await screen.findByText('Your results are being prepared')).toBeInTheDocument();
     expect(screen.queryByText('Continue the exam')).not.toBeInTheDocument();
+  });
+});
+
+// Final review Minor 4: a hidden listening part stops playing when the learner moves to another part.
+describe('WrittenPart', () => {
+  it('pauses its listening player when it becomes inactive', async () => {
+    const paused = vi.spyOn(HTMLMediaElement.prototype, 'pause').mockImplementation(function (this: HTMLMediaElement) {
+      this.dispatchEvent(new Event('pause'));
+    });
+    vi.spyOn(HTMLMediaElement.prototype, 'paused', 'get').mockReturnValue(false);
+    const run = {
+      ...LESEN_RUN,
+      partId: 'hoeren-1',
+      part: { ...LESEN, id: 'hoeren-1', taskType: 'audio_questions' as const, replays: 2 },
+      set: { id: 'h', view: { audio: { hash: 'abc', available: true }, questions: [{ question: 'Wo?', options: ['Köln', 'Bonn'] }] } },
+    };
+    const value = { type: 'audio_questions' as const, selected: [null] };
+    const view = (active: boolean) => <WrittenPart run={run} value={value} onChange={() => {}} active={active} disabled={false} />;
+    const { rerender } = renderWithIntl(view(true));
+    expect(paused).not.toHaveBeenCalled();
+    rerender(view(false));
+    expect(paused).toHaveBeenCalled();
   });
 });
 
