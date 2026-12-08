@@ -107,6 +107,17 @@ describe('teilSetService', () => {
     expect(service.upload('telc-b1', 'lesen-1', [{ id: STARTER_ID, set: STARTER_SET }])).toEqual({ count: 1 });
   });
 
+  // Task 9: an exam set id (<formatId>__<exam>__<part>) in practice would make a later exam load throw.
+  it("refuses ids in an exam's set id range, for any format and part", () => {
+    const { db, service } = setup();
+    for (const id of ['telc-b1__x2__lesen-1', 'telc-b1__x2__lesen-2', 'telc-b1__gabc123__hoeren-1', 'goethe-b1__x1__lesen-1']) {
+      expect(() => service.upload('telc-b1', 'lesen-1', [{ id, set: STARTER_SET }])).toThrow(new RegExp(`${id}: ids shaped like an exam set`));
+    }
+    expect(db.prepare("SELECT COUNT(*) AS n FROM teil_sets WHERE id LIKE '%__x2__%'").get()).toEqual({ n: 0 });
+    // Ordinary ids that only look similar are fine.
+    expect(service.upload('telc-b1', 'lesen-1', [{ id: 'telc-b1__x2__extra', set: STARTER_SET }, { id: 'telc-b1__lesen-1__pabc', set: STARTER_SET }])).toEqual({ count: 2 });
+  });
+
   // Review Focus 5
   it('rejects an upload whose set has the wrong task type, naming it, and changes nothing', () => {
     const { db, service } = setup();

@@ -68,14 +68,15 @@ export function parseTaskAnswer(type: SetTaskType, raw: unknown, content: TaskCo
   }
 }
 
-export function gradeTask(type: SetTaskType, content: TaskContent, answer: TaskAnswer): { itemResults: boolean[] } {
+// `looseTyped`: exam parts grade typed cloze gaps loosely (final review I1); curriculum exercises stay strict.
+export function gradeTask(type: SetTaskType, content: TaskContent, answer: TaskAnswer, opts: { looseTyped?: boolean } = {}): { itemResults: boolean[] } {
   switch (type) {
     case 'passage_questions':
       return pq.gradePassageQuestions(content as pq.PassageQuestionsContent, answer as pq.PassageQuestionsAnswer);
     case 'matching':
       return mt.gradeMatching(content as mt.MatchingContent, answer as mt.MatchingAnswer);
     case 'cloze':
-      return cz.gradeCloze(content as cz.ClozeContent, answer as cz.ClozeAnswer);
+      return cz.gradeCloze(content as cz.ClozeContent, answer as cz.ClozeAnswer, opts);
     case 'audio_questions':
       return aq.gradeAudioQuestions(content as aq.AudioQuestionsContent, answer as aq.AudioQuestionsAnswer);
     case 'letter':

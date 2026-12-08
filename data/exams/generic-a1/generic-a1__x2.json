@@ -1,0 +1,422 @@
+{
+  "examId": "generic-a1__x2",
+  "formatId": "generic-a1",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Liebe Mieterinnen und Mieter, ab Oktober haben wir im Hof eine neue braune Tonne. Sie ist für Bio-Müll: Reste von Obst und Gemüse. Plastik und Papier kommen bitte nicht in diese Tonne. Die Müllabfuhr kommt jeden Dienstag. Haben Sie Fragen? Dann rufen Sie mich an. Ihr Hausmeister Herr Brückner",
+          "Hallo! Ich habe heute Morgen im Bus Linie 12 einen Schlüssel gefunden. Am Schlüssel hängt ein kleines rotes Herz. Ist das Ihr Schlüssel? Dann schreiben Sie mir bitte eine E-Mail: m.krueger@example.de. Ab Montag ist der Schlüssel im Fundbüro im Rathaus. Viele Grüße, Malte Krüger",
+          "Computer und Handy – das ist nicht schwer! Die Volkshochschule hat einen neuen Kurs für Menschen ab 60 Jahren. Sie lernen E-Mails schreiben und Fotos schicken. Der Kurs ist jeden Donnerstag von 10 bis 11:30 Uhr und kostet 40 Euro. Computer haben wir für Sie. Bitte melden Sie sich bis zum 20. September an.",
+          "Hallo Can, mein Bruder kann am Sonntag nicht mit ins Stadion kommen. Jetzt habe ich eine Karte für das Fußballspiel zu viel. Hast du Lust? Das Spiel beginnt um 15:30 Uhr. Wir können zusammen mit der Straßenbahn fahren. Du musst nichts bezahlen, ich lade dich ein! Schreib mir bitte bis morgen. Tobias",
+          "Wir suchen einen Babysitter für unsere zwei Kinder. Mia ist vier Jahre alt und Ben ist sieben. Haben Sie am Montag und am Mittwoch von 15 bis 19 Uhr Zeit? Sie holen die Kinder vom Kindergarten und von der Schule ab und spielen mit ihnen. Wir bezahlen 12 Euro pro Stunde. Schreiben Sie uns bitte: familie.sommer@example.de. Familie Sommer"
+        ],
+        "targets": [
+          "Eine Karte für ein Fußballspiel ist frei",
+          "Neue Tonne für Bio-Müll",
+          "Neue Buslinie in der Stadt",
+          "Computerkurs für ältere Menschen",
+          "Computerkurs für Kinder",
+          "Schlüssel gefunden",
+          "Familie sucht Babysitter"
+        ],
+        "answers": [
+          1,
+          5,
+          3,
+          0,
+          6
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1 is a notice from the caretaker: \"ab Oktober haben wir im Hof eine neue braune Tonne. Sie ist für Bio-Müll\". So the heading is b.",
+          "de": "Der Hausmeister schreibt: „ab Oktober haben wir im Hof eine neue braune Tonne. Sie ist für Bio-Müll“. Das passt zu b."
+        },
+        {
+          "en": "Text 2: Malte Krüger found a key on the bus: \"Ich habe heute Morgen im Bus Linie 12 einen Schlüssel gefunden.\" The bus line is not new, so c is wrong. The heading is f.",
+          "de": "Malte Krüger schreibt: „Ich habe heute Morgen im Bus Linie 12 einen Schlüssel gefunden.“ Die Buslinie ist nicht neu, c passt nicht. Richtig ist f."
+        },
+        {
+          "en": "Text 3: the computer course is for older people, not for children: \"einen neuen Kurs für Menschen ab 60 Jahren\". So e is wrong and the heading is d.",
+          "de": "Der Kurs ist „für Menschen ab 60 Jahren“, also für ältere Menschen und nicht für Kinder. e passt nicht. Richtig ist d."
+        },
+        {
+          "en": "Text 4: Tobias has a spare football ticket: \"Jetzt habe ich eine Karte für das Fußballspiel zu viel.\" So the heading is a.",
+          "de": "Tobias schreibt: „Jetzt habe ich eine Karte für das Fußballspiel zu viel.“ Das passt zu a."
+        },
+        {
+          "en": "Text 5: the Sommer family is looking for a babysitter: \"Wir suchen einen Babysitter für unsere zwei Kinder.\" So the heading is g.",
+          "de": "Familie Sommer schreibt: „Wir suchen einen Babysitter für unsere zwei Kinder.“ Das passt zu g."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Liebe Maria,\n\nviele Grüße von der Ostsee! Ich bin seit Sonntag mit meiner Schwester Anna hier. Wir wohnen in einer kleinen Ferienwohnung. Sie ist nur zwei Minuten vom Strand entfernt.\n\nDas Wetter ist leider nicht so gut. Es ist windig und nur 19 Grad warm. Schwimmen gehen wir nicht, das Wasser ist zu kalt. Aber wir machen jeden Tag einen langen Spaziergang am Strand.\n\nAm Dienstag haben wir Minigolf gespielt. Anna hat gewonnen, ich habe verloren. Danach haben wir ein Eis gegessen.\n\nDas Essen hier ist super. Ich esse jeden Tag Fisch. Aber Anna mag keinen Fisch. Sie isst lieber Pizza.\n\nAm Samstag fahren wir mit dem Zug nach Hause. Um 20 Uhr bin ich wieder in Köln. Kannst du mich am Sonntag besuchen? Ich habe ein kleines Geschenk für dich!\n\nLiebe Grüße\nSara",
+        "questions": [
+          {
+            "question": "Sara ist an der Ostsee mit …",
+            "options": [
+              "ihrer Freundin.",
+              "ihren Eltern.",
+              "ihrer Schwester."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was machen Sara und Anna jeden Tag?",
+            "options": [
+              "Sie gehen schwimmen.",
+              "Sie gehen am Strand spazieren.",
+              "Sie spielen Volleyball."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wer hat beim Minigolf gewonnen?",
+            "options": [
+              "Anna.",
+              "Sara.",
+              "Maria."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Anna isst gern …",
+            "options": [
+              "Fisch.",
+              "Pizza.",
+              "Kuchen."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wann fährt Sara nach Hause?",
+            "options": [
+              "am Sonntag",
+              "am Dienstag",
+              "am Samstag"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Sara writes: \"Ich bin seit Sonntag mit meiner Schwester Anna hier.\"",
+          "de": "Sara schreibt: „Ich bin seit Sonntag mit meiner Schwester Anna hier.“"
+        },
+        {
+          "en": "\"Aber wir machen jeden Tag einen langen Spaziergang am Strand.\" They do not swim: \"Schwimmen gehen wir nicht, das Wasser ist zu kalt.\"",
+          "de": "„Aber wir machen jeden Tag einen langen Spaziergang am Strand.“ Schwimmen gehen sie nicht: „das Wasser ist zu kalt.“"
+        },
+        {
+          "en": "\"Anna hat gewonnen, ich habe verloren.\" Sara lost, and Maria is not there.",
+          "de": "„Anna hat gewonnen, ich habe verloren.“ Sara hat verloren, Maria ist nicht dabei."
+        },
+        {
+          "en": "\"Aber Anna mag keinen Fisch. Sie isst lieber Pizza.\" Sara is the one who eats fish.",
+          "de": "„Aber Anna mag keinen Fisch. Sie isst lieber Pizza.“ Fisch isst Sara."
+        },
+        {
+          "en": "\"Am Samstag fahren wir mit dem Zug nach Hause.\" Sunday is the day Maria can visit her.",
+          "de": "„Am Samstag fahren wir mit dem Zug nach Hause.“ Am Sonntag soll Maria Sara besuchen."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Mitarbeiterin f] Guten Tag. Brauchen Sie eine Tüte?\n[Mann m] Nein, danke. Ich habe eine Tasche dabei.\n[Mitarbeiterin f] Gut. Das macht elf Euro vierzig. Zahlen Sie bar oder mit Karte?\n[Mann m] Mit Karte, bitte. Hier.\n[Mitarbeiterin f] Danke. Einen schönen Tag noch!\n[Ansage f] Text 2.\n[Frau f] Guten Abend. Zwei Karten für den Film um acht, bitte.\n[Mitarbeiter m] Um acht ist leider schon alles voll. Aber um Viertel nach zehn haben wir noch Plätze.\n[Frau f] Das ist spät, aber okay. Dann zwei Karten für Viertel nach zehn.\n[Mitarbeiter m] Gern. Das macht einundzwanzig Euro.\n[Ansage f] Text 3.\n[Mitarbeiterin f] So, was machen wir heute mit Ihren Haaren?\n[Frau f] Bitte nur ein bisschen schneiden. Meine Haare sollen lang bleiben.\n[Mitarbeiterin f] Gut. Möchten Sie die Haare auch waschen?\n[Frau f] Ja, gern.\n[Ansage f] Text 4.\n[Mann m] Entschuldigung, wo ist hier eine Apotheke?\n[Frau f] Gehen Sie hier geradeaus und dann die erste Straße links. Die Apotheke ist neben der Bank.\n[Mann m] Ist das weit?\n[Frau f] Nein, nur drei Minuten.\n[Ansage f] Text 5.\n[Mann m] Holst du mich morgen früh ab? Wir fahren doch zusammen ins Büro.\n[Frau f] Tut mir leid, das geht morgen nicht. Mein Auto ist kaputt, es ist in der Werkstatt. Ich fahre morgen mit dem Bus.\n[Mann m] Ach so. Dann nehme ich auch den Bus.",
+        "questions": [
+          {
+            "question": "Der Mann bezahlt mit Karte.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Mit Karte, bitte."
+          },
+          {
+            "question": "Die Frau kauft Karten für den Film um acht Uhr.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Um acht ist leider schon alles voll."
+          },
+          {
+            "question": "Die Frau möchte sehr kurze Haare.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Meine Haare sollen lang bleiben."
+          },
+          {
+            "question": "Die Apotheke ist neben einer Bank.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Apotheke ist neben der Bank."
+          },
+          {
+            "question": "Die Frau fährt morgen mit dem Auto ins Büro.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Mein Auto ist kaputt, es ist in der Werkstatt. Ich fahre morgen mit dem Bus."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The cashier asks \"Zahlen Sie bar oder mit Karte?\" and the man answers: \"Mit Karte, bitte.\" So the statement is true.",
+          "de": "Die Kassiererin fragt: „Zahlen Sie bar oder mit Karte?“ Der Mann sagt: „Mit Karte, bitte.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "The eight o'clock film is full: \"Um acht ist leider schon alles voll.\" She buys tickets for quarter past ten. So the statement is false.",
+          "de": "Der Mann an der Kasse sagt: „Um acht ist leider schon alles voll.“ Sie kauft Karten für Viertel nach zehn. Die Aussage ist falsch."
+        },
+        {
+          "en": "The woman says: \"Bitte nur ein bisschen schneiden. Meine Haare sollen lang bleiben.\" She does not want very short hair. So the statement is false.",
+          "de": "Die Frau sagt: „Bitte nur ein bisschen schneiden. Meine Haare sollen lang bleiben.“ Sie möchte keine sehr kurzen Haare. Die Aussage ist falsch."
+        },
+        {
+          "en": "The woman explains the way: \"Die Apotheke ist neben der Bank.\" So the statement is true.",
+          "de": "Die Frau sagt: „Die Apotheke ist neben der Bank.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "Her car is at the garage: \"Mein Auto ist kaputt, es ist in der Werkstatt. Ich fahre morgen mit dem Bus.\" So the statement is false.",
+          "de": "Die Frau sagt: „Mein Auto ist kaputt, es ist in der Werkstatt. Ich fahre morgen mit dem Bus.“ Die Aussage ist falsch."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Mitarbeiterin f] Guten Tag! Willkommen im Fitnessstudio. Kann ich Ihnen helfen?\n[Mann m] Guten Tag. Ja, ich möchte hier gern trainieren. Was kostet das im Monat?\n[Mitarbeiterin f] Neunundzwanzig Euro im Monat. Aber Sie können zuerst ein Probetraining machen. Das kostet nichts.\n[Mann m] Ein Probetraining? Gut, das mache ich zuerst. Und wann ist das Studio offen?\n[Mitarbeiterin f] Von Montag bis Samstag von sechs bis zweiundzwanzig Uhr. Am Sonntag sind wir von zehn bis sechzehn Uhr da.\n[Mann m] Prima. Gibt es auch Kurse?\n[Mitarbeiterin f] Ja, wir haben Zumba, Boxen und einen Rückenkurs.\n[Mann m] Ich sitze den ganzen Tag am Schreibtisch und habe oft Rückenschmerzen. Ich mache den Rückenkurs. Wann ist der Kurs?\n[Mitarbeiterin f] Der Rückenkurs ist jeden Montag um neunzehn Uhr dreißig, also am Abend.\n[Mann m] Das passt gut. Was muss ich zum ersten Training mitbringen? Brauchen Sie ein Foto von mir?\n[Mitarbeiterin f] Nein, ein Foto brauchen wir nicht, das Foto machen wir hier. Bringen Sie bitte nur ein Handtuch und Sportschuhe mit.\n[Mann m] Okay, vielen Dank. Dann bis Montag!",
+        "questions": [
+          {
+            "question": "Was macht der Mann zuerst?",
+            "options": [
+              "Er bezahlt 29 Euro.",
+              "Er macht ein Probetraining.",
+              "Er kauft Sportschuhe."
+            ],
+            "correctIndex": 1,
+            "evidence": "Gut, das mache ich zuerst."
+          },
+          {
+            "question": "Wann ist das Studio am Sonntag offen?",
+            "options": [
+              "von 6 bis 22 Uhr",
+              "gar nicht",
+              "von 10 bis 16 Uhr"
+            ],
+            "correctIndex": 2,
+            "evidence": "Am Sonntag sind wir von zehn bis sechzehn Uhr da."
+          },
+          {
+            "question": "Welchen Kurs macht der Mann?",
+            "options": [
+              "einen Zumbakurs",
+              "einen Boxkurs",
+              "einen Rückenkurs"
+            ],
+            "correctIndex": 2,
+            "evidence": "Ich mache den Rückenkurs."
+          },
+          {
+            "question": "Wann ist der Kurs?",
+            "options": [
+              "am Montagabend",
+              "am Montagmorgen",
+              "am Sonntagabend"
+            ],
+            "correctIndex": 0,
+            "evidence": "Der Rückenkurs ist jeden Montag um neunzehn Uhr dreißig, also am Abend."
+          },
+          {
+            "question": "Was muss der Mann zum ersten Training mitbringen?",
+            "options": [
+              "ein Foto",
+              "ein Handtuch",
+              "seinen Ausweis"
+            ],
+            "correctIndex": 1,
+            "evidence": "Bringen Sie bitte nur ein Handtuch und Sportschuhe mit."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The woman offers a free trial session, and the man says: \"Ein Probetraining? Gut, das mache ich zuerst.\"",
+          "de": "Die Frau sagt: „Aber Sie können zuerst ein Probetraining machen. Das kostet nichts.“ Der Mann sagt: „Gut, das mache ich zuerst.“"
+        },
+        {
+          "en": "\"Am Sonntag sind wir von zehn bis sechzehn Uhr da.\" 6 to 22 is Monday to Saturday.",
+          "de": "„Am Sonntag sind wir von zehn bis sechzehn Uhr da.“ Von 6 bis 22 Uhr ist das Studio von Montag bis Samstag offen."
+        },
+        {
+          "en": "He often has back pain and says: \"Ich mache den Rückenkurs.\"",
+          "de": "Er hat oft Rückenschmerzen und sagt: „Ich mache den Rückenkurs.“"
+        },
+        {
+          "en": "\"Der Rückenkurs ist jeden Montag um neunzehn Uhr dreißig, also am Abend.\"",
+          "de": "„Der Rückenkurs ist jeden Montag um neunzehn Uhr dreißig, also am Abend.“"
+        },
+        {
+          "en": "\"Nein, ein Foto brauchen wir nicht … Bringen Sie bitte nur ein Handtuch und Sportschuhe mit.\"",
+          "de": "„Nein, ein Foto brauchen wir nicht … Bringen Sie bitte nur ein Handtuch und Sportschuhe mit.“"
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie machen am Sonntag mit ein paar Freunden ein Picknick am See. Ihre Freundin Carla kommt auch. Aber am Sonntag soll es regnen. Schreiben Sie Carla eine Nachricht.",
+            "leitpunkte": [
+              "Warum gibt es am Sonntag kein Picknick?",
+              "Wann machen Sie das Picknick jetzt?",
+              "Frage: Hat Carla dann Zeit?"
+            ],
+            "register": "informal",
+            "wordTarget": {
+              "min": 24,
+              "max": 36
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all three points: why the picnic is not on Sunday (\"Am Sonntag regnet es.\"), the new date (\"Wir machen das Picknick am nächsten Samstag.\") and a question to Carla: \"Hast du dann Zeit?\"",
+          "de": "Behandeln Sie alle drei Punkte: warum das Picknick nicht am Sonntag ist („Am Sonntag regnet es.“), den neuen Termin („Wir machen das Picknick am nächsten Samstag.“) und eine Frage an Carla: „Hast du dann Zeit?“"
+        },
+        {
+          "en": "Carla is a friend: start with \"Liebe Carla,\" or \"Hallo Carla,\" and end with \"Liebe Grüße\" or \"Bis bald\" and your name. Use du, and join sentences with \"und\" or \"aber\".",
+          "de": "Carla ist eine Freundin: Beginnen Sie mit „Liebe Carla,“ oder „Hallo Carla,“ und enden Sie mit „Liebe Grüße“ oder „Bis bald“ und Ihrem Namen. Schreiben Sie du und verbinden Sie die Sätze mit „und“ oder „aber“."
+        },
+        {
+          "en": "Put the verb in second place (\"Am Sonntag regnet es.\", \"Am nächsten Samstag machen wir das Picknick.\") and use the right du-forms in your question (\"Hast du dann Zeit?\", \"Kannst du am Samstag?\").",
+          "de": "Stellen Sie das Verb auf Position 2 („Am Sonntag regnet es.“, „Am nächsten Samstag machen wir das Picknick.“) und benutzen Sie in der Frage die richtigen du-Formen („Hast du dann Zeit?“, „Kannst du am Samstag?“)."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie möchten in einem Chor singen. Heute ist Ihre erste Probe. Vor der Probe stellen Sie sich vor. Erzählen Sie etwas über sich. Danach stellt Ihnen die Chorleiterin zwei Fragen.",
+        "materials": [
+          {
+            "title": "Erzählen Sie über sich",
+            "points": [
+              "Name?",
+              "Alter?",
+              "Woher?",
+              "Wohnort?",
+              "Sprachen?",
+              "Hobbys?"
+            ]
+          },
+          {
+            "title": "Danach",
+            "points": [
+              "Beantworten Sie die Fragen von Frau Wagner."
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1. Heute ist Ihre erste Probe im Chor. Bitte stellen Sie sich vor. Die Stichwörter auf dem Blatt helfen Ihnen. Danach stellt Ihnen Frau Wagner zwei Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Frau Wagner",
+          "gender": "f",
+          "profile": "Frau Wagner ist 54 und leitet den Chor. Sie ist herzlich und freundlich, siezt alle und spricht langsam und einfach. Nach der Vorstellung sagt sie kurz „Schön, dass Sie da sind!“ und fragt dann, eine Frage nach der anderen: „Welche Musik hören Sie gern?“ und „Wann singen Sie zu Hause?“"
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Use short, complete sentences about yourself and link them with und, aber and dann: „Ich spreche Arabisch und Englisch, und jetzt lerne ich Deutsch.“",
+          "de": "Sprechen Sie in kurzen, vollständigen Sätzen über sich und verbinden Sie sie mit und, aber und dann: „Ich spreche Arabisch und Englisch, und jetzt lerne ich Deutsch.“"
+        },
+        {
+          "en": "Say something about each key word (name, age, country, town, languages, hobbies), then answer Frau Wagner’s two questions about the music you like and when you sing at home, each with a full sentence.",
+          "de": "Sagen Sie etwas zu jedem Stichwort (Name, Alter, Herkunft, Wohnort, Sprachen, Hobbys) und beantworten Sie dann die zwei Fragen von Frau Wagner zu Ihrer Lieblingsmusik und zum Singen zu Hause mit je einem ganzen Satz."
+        },
+        {
+          "en": "Put the verb in second place and use the right forms: „Ich bin … Jahre alt“, „Ich spreche …“, „Ich höre gern Popmusik“, „Am Abend singe ich in der Küche.“",
+          "de": "Stellen Sie das Verb an die zweite Stelle und benutzen Sie die richtigen Formen: „Ich bin … Jahre alt“, „Ich spreche …“, „Ich höre gern Popmusik“, „Am Abend singe ich in der Küche.“"
+        },
+        {
+          "en": "Speak slowly and clearly, say numbers and the names of languages carefully („dreiunddreißig“, „Französisch“) and let your voice go down at the end of each sentence.",
+          "de": "Sprechen Sie langsam und deutlich, sagen Sie Zahlen und Namen von Sprachen sorgfältig („dreiunddreißig“, „Französisch“) und lassen Sie die Stimme am Ende jedes Satzes nach unten gehen."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie und Ihre Freundin möchten zusammen Sport machen, einmal pro Woche. Planen Sie zusammen: Welchen Sport machen Sie? An welchem Tag? Um wie viel Uhr? Wo machen Sie den Sport? Machen Sie Vorschläge und einigen Sie sich.",
+        "materials": [
+          {
+            "title": "Zusammen Sport machen",
+            "points": [
+              "Welcher Sport?",
+              "Welcher Tag?",
+              "Um wie viel Uhr?",
+              "Wo?"
+            ]
+          },
+          {
+            "title": "Ihre Notizen",
+            "points": [
+              "Sie spielen gern Badminton.",
+              "Samstagvormittag: Arbeit",
+              "Am Donnerstag haben Sie Deutschkurs."
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2. Sie möchten mit Ihrer Freundin einmal pro Woche zusammen Sport machen. Planen Sie bitte zusammen. Die Punkte auf dem Blatt helfen Ihnen. Machen Sie Vorschläge und einigen Sie sich. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Hanna",
+          "gender": "f",
+          "profile": "Hanna ist 27 und deine Freundin. Sie möchte gern joggen, weil das nichts kostet. Sie möchte am Samstag um acht Uhr am Morgen im Stadtpark laufen. Am Dienstagabend und am Donnerstagabend hat sie auch Zeit, ab neunzehn Uhr. Badminton findet sie okay, aber die Sporthalle ist weit weg und sie fährt dann mit dem Auto. Sie duzt dich, spricht einfach und freundlich und ist offen für andere Ideen."
+        },
+        "turns": 5
+      },
+      "explanations": [
+        {
+          "en": "Use simple phrases for planning: „Was machen wir …?“, „Ich spiele gern …“, „Hast du am Dienstag Zeit?“, „Am Samstag kann ich nicht.“, „Okay, machen wir das!“",
+          "de": "Benutzen Sie einfache Redemittel zum Planen: „Was machen wir …?“, „Ich spiele gern …“, „Hast du am Dienstag Zeit?“, „Am Samstag kann ich nicht.“, „Okay, machen wir das!“"
+        },
+        {
+          "en": "Make your own suggestions for the sport, the day, the time and the place, react to Hanna’s ideas (jogging in the park, Saturday at eight) and agree on all four points at the end.",
+          "de": "Machen Sie eigene Vorschläge zu Sport, Tag, Uhrzeit und Ort, reagieren Sie auf Hannas Ideen (Joggen im Stadtpark, Samstag um acht Uhr) und einigen Sie sich am Ende auf alle vier Punkte."
+        },
+        {
+          "en": "Use am for days and um for times („am Dienstag um sieben“), put the verb first in yes/no questions („Spielst du gern Badminton?“) and use the modal verbs können and möchten correctly.",
+          "de": "Benutzen Sie am für Tage und um für Uhrzeiten („am Dienstag um sieben“), stellen Sie das Verb in Ja/Nein-Fragen an den Anfang („Spielst du gern Badminton?“) und benutzen Sie die Modalverben können und möchten richtig."
+        },
+        {
+          "en": "Let your voice go up at the end of a question and say days and times clearly, so your partner understands them the first time.",
+          "de": "Lassen Sie die Stimme am Ende einer Frage nach oben gehen und sagen Sie Tage und Uhrzeiten deutlich, damit Ihre Partnerin sie gleich beim ersten Mal versteht."
+        }
+      ]
+    }
+  }
+}

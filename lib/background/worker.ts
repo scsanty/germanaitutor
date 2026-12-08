@@ -1,5 +1,6 @@
 import type Database from 'better-sqlite3';
 import { createAudioService } from '../services/audioService';
+import { createExamSittingService } from '../services/examSittingService';
 import { createSpeechClipService } from '../services/speechClipService';
 import { createNotificationService } from '../services/notificationService';
 import { getSpeechProvider, getSpeechUrl } from '../speech/speechProvider';
@@ -32,7 +33,7 @@ export function createTick(name: string, run: () => Promise<void>): () => Promis
   };
 }
 
-// Spec: renders queued audio every 5 s, checks the speech service every 60 s (speech_down raise and
+// Spec: renders queued audio every 5 s (and closes and grades level exam sittings), checks the speech service every 60 s (speech_down raise and
 // resolve) and runs the daily content check. Once per process.
 // S19: a sweep at start queues listening content that has no job yet and files that went missing.
 export function startBackgroundWorker(getDb: () => Database.Database): void {
@@ -60,10 +61,18 @@ export function startBackgroundWorker(getDb: () => Database.Database): void {
     const ok = await runHealthCheck(getSpeechProvider(db), createNotificationService(db), url);
     sharedSpeechAvailability().record(url, ok); // S7: requests reuse what the health tick saw
   });
+  // Level exams (I8): sittings past their deadline (written, oral preparation, the 2 h oral expiry) are closed even
+  // when nobody reads them, and grading sittings whose retry is due are graded again (S7).
+  const exams = createTick('exams', async () => {
+    const sittings = createExamSittingService(getDb());
+    sittings.closeDueSittings();
+    await sittings.retryGrading();
+  });
   const content = createTick('content', async () => {
     await runContentCheck(getDb());
   });
   setInterval(() => void jobs(), JOB_TICK_MS).unref();
+  setInterval(() => void exams(), JOB_TICK_MS).unref();
   setInterval(() => void health(), HEALTH_TICK_MS).unref();
   setInterval(() => void content(), CONTENT_TICK_MS).unref();
 }

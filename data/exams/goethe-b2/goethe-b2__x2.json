@@ -1,0 +1,965 @@
+{
+  "examId": "goethe-b2__x2",
+  "formatId": "goethe-b2",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Wer erwähnt, dass eine Einrichtung im Ort dank der neuen Familien nicht geschlossen werden musste?",
+          "Wer befürchtet, dass die Bewegung aufs Land mehr Autoverkehr verursacht?",
+          "Wer hatte am Anfang technische Schwierigkeiten bei der Arbeit?",
+          "Wer stellt fest, dass ihm oder ihr das kulturelle Angebot der Großstadt weniger fehlt als erwartet?",
+          "Wer freut sich darüber, dass ein Geschäft wieder geöffnet hat?",
+          "Wer schlägt vor, vorhandene Gebäude zu nutzen, statt neue Wohngebiete zu bauen?",
+          "Wer ärgert sich über Beschwerden über typische Geräusche des Landlebens?",
+          "Wer beklagt, dass sich Einheimische das Wohnen im Ort kaum noch leisten können?",
+          "Wer meint, dass ein Umzug aufs Land nur für bestimmte Berufsgruppen infrage kommt?"
+        ],
+        "targets": [
+          "Annika, 37: Vor zwei Jahren sind wir mit unseren beiden Kindern aus Hamburg in ein Dorf in der Uckermark gezogen. Ich bin Grafikdesignerin und arbeite fast nur von zu Hause aus. Die ersten Monate waren allerdings eine Geduldsprobe: Die Internetverbindung war so langsam, dass ich große Dateien nachts hochladen musste und manche Videokonferenz einfach abgebrochen ist. Erst seit im letzten Sommer das Glasfaserkabel verlegt wurde, kann ich normal arbeiten. Was ich nicht erwartet hätte: Theater und Konzerte vermisse ich viel weniger, als ich gedacht hatte. Stattdessen sitzen wir abends mit den Nachbarn im Garten. Anstrengend finde ich nur, dass die Kinder jeden Morgen vierzig Minuten mit dem Schulbus fahren.",
+          "Reinhold, 63: Ich bin seit elf Jahren ehrenamtlicher Bürgermeister von Kleinwerder, und lange Zeit haben wir nur Abschiede erlebt. Vor drei Jahren stand unsere Grundschule kurz vor dem Aus, weil es zu wenige Kinder gab. Heute haben wir wieder zwei erste Klassen, und das verdanken wir fast nur den Familien, die aus der Stadt hergezogen sind. Ich will also nicht undankbar klingen. Aber manche Neubürger haben offenbar ein romantisches Bild vom Dorf. Sie kommen wegen der Natur und beschweren sich dann bei mir, weil die Kirchenglocken am Sonntag läuten oder der Hahn des Nachbarn um fünf Uhr kräht. Da kann ich nur den Kopf schütteln: Das gehört nun einmal dazu.",
+          "Nesrin, 29: Als Stadtplanerin beobachte ich den Trend mit gemischten Gefühlen. Natürlich ist es gut, wenn Dörfer wieder Einwohner gewinnen. Aber man darf nicht vergessen, dass so ein Umzug vor allem für Menschen möglich ist, die am Computer arbeiten. Eine Krankenpflegerin oder ein Lokführer kann nicht von der Terrasse aus arbeiten. Außerdem gibt es auf dem Land selten einen guten Nahverkehr, sodass jede Familie bald zwei Autos braucht – für den Einkauf, den Arzt, die Freizeit der Kinder. Viele Gemeinden weisen jetzt am Ortsrand neue Baugebiete aus. Dabei stehen in den alten Ortskernen zahlreiche Häuser leer, die man sanieren könnte. Das wäre für die Umwelt viel besser.",
+          "Margot, 74: Ich habe mein ganzes Leben in diesem Ort verbracht und finde es schön, dass wieder junge Leute durch die Straßen gehen. Seit letztem Frühjahr hat sogar die Bäckerei wieder geöffnet, die zehn Jahre lang leer stand – für mich ist das jeden Morgen eine kleine Freude. Es gibt aber auch eine Kehrseite. Die Grundstückspreise haben sich in wenigen Jahren fast verdoppelt. Mein Enkel arbeitet als Schreiner hier in der Gegend und würde gern bleiben, aber ein Haus kann er sich nicht leisten, und eine bezahlbare Mietwohnung findet er auch nicht. Wenn das so weitergeht, müssen ausgerechnet die jungen Leute, die hier aufgewachsen sind, in die Stadt ziehen."
+        ],
+        "answers": [
+          1,
+          2,
+          0,
+          0,
+          3,
+          2,
+          1,
+          3,
+          2
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Reinhold (b): „Vor drei Jahren stand unsere Grundschule kurz vor dem Aus“; today there are two first classes again, thanks „fast nur den Familien, die aus der Stadt hergezogen sind“.",
+          "de": "Reinhold (b): „Vor drei Jahren stand unsere Grundschule kurz vor dem Aus“. Heute gibt es wieder zwei erste Klassen, dank der Familien aus der Stadt."
+        },
+        {
+          "en": "Nesrin (c): there is rarely good public transport in the country, „sodass jede Familie bald zwei Autos braucht“.",
+          "de": "Nesrin (c): Auf dem Land gibt es selten guten Nahverkehr, „sodass jede Familie bald zwei Autos braucht“."
+        },
+        {
+          "en": "Annika (a): at first the internet was so slow „dass ich große Dateien nachts hochladen musste und manche Videokonferenz einfach abgebrochen ist“.",
+          "de": "Annika (a): Am Anfang war das Internet so langsam, dass sie Dateien nachts hochladen musste und Videokonferenzen abgebrochen sind."
+        },
+        {
+          "en": "Annika (a): „Theater und Konzerte vermisse ich viel weniger, als ich gedacht hatte.“",
+          "de": "Annika (a) vermisst Theater und Konzerte „viel weniger, als ich gedacht hatte“."
+        },
+        {
+          "en": "Margot (d): „Seit letztem Frühjahr hat sogar die Bäckerei wieder geöffnet“ – for her it is „jeden Morgen eine kleine Freude“.",
+          "de": "Margot (d): Die Bäckerei hat wieder geöffnet, und das ist für sie „jeden Morgen eine kleine Freude“."
+        },
+        {
+          "en": "Nesrin (c): many houses in the old village centres are empty „die man sanieren könnte“ instead of new building areas on the edge of the village.",
+          "de": "Nesrin (c): Statt neuer Baugebiete am Ortsrand sollte man die leer stehenden Häuser in den Ortskernen sanieren."
+        },
+        {
+          "en": "Reinhold (b): newcomers complain „weil die Kirchenglocken am Sonntag läuten oder der Hahn des Nachbarn um fünf Uhr kräht“ – he can only shake his head.",
+          "de": "Reinhold (b): Neubürger beschweren sich über Kirchenglocken und den krähenden Hahn. Er kann darüber „nur den Kopf schütteln“."
+        },
+        {
+          "en": "Margot (d): land prices have almost doubled; her grandson, a local carpenter, „kann sich [ein Haus] nicht leisten“ and finds no affordable flat either.",
+          "de": "Margot (d): Die Grundstückspreise haben sich fast verdoppelt. Ihr Enkel kann sich kein Haus leisten und findet keine bezahlbare Wohnung."
+        },
+        {
+          "en": "Nesrin (c): such a move is possible mainly „für Menschen, die am Computer arbeiten“; a nurse or a train driver cannot work from the terrace.",
+          "de": "Nesrin (c): Der Umzug ist vor allem für Menschen möglich, „die am Computer arbeiten“; eine Krankenpflegerin oder ein Lokführer kann das nicht."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Tomaten zum Ausleihen\n\nIn der Stadtbibliothek von Lindenau kann man seit einem Jahr nicht nur Bücher ausleihen. Gleich neben den Kriminalromanen steht ein alter Karteikasten aus Holz, in dem statt Karteikarten kleine Papiertüten stecken. {{1}} Die Sorten tragen fantasievolle Namen wie „Ochsenherz“ oder „Blauhilde“, und wer möchte, nimmt sich ein paar Tütchen mit nach Hause – kostenlos und ohne Bibliotheksausweis.\n\nDas Prinzip ist einfach: Man sät die Samen im eigenen Garten oder auf dem Balkon aus und lässt am Ende der Saison einige Pflanzen stehen, bis sie selbst Samen bilden. {{2}} So wächst der Bestand von Jahr zu Jahr, ohne dass die Bibliothek etwas dazukaufen muss.\n\nHinter der Idee steckt allerdings mehr als Sparsamkeit. Im Handel werden heute vor allem wenige Sorten angeboten, die hohe Erträge bringen und lange Transporte gut überstehen. {{3}} Saatgutbibliotheken wollen diese Vielfalt bewahren, denn Pflanzen, die sich über Generationen an ein bestimmtes Klima angepasst haben, kommen oft besser mit Trockenheit oder Schädlingen zurecht.\n\nDie Bibliothekarin Henrike Saalfeld, die das Projekt ins Leben gerufen hat, hatte anfangs Zweifel, ob das Angebot überhaupt angenommen würde. {{4}} Inzwischen bietet die Bibliothek zusätzlich Abendkurse an, in denen erfahrene Hobbygärtnerinnen und -gärtner zeigen, wie man Samen richtig erntet, trocknet und lagert.\n\nGanz ohne Probleme läuft es allerdings nicht. {{5}} Saalfeld sieht das gelassen: Gärtnern lerne man nicht in einer Saison, und wer im ersten Jahr scheitere, sei trotzdem willkommen. Schwieriger ist eine andere Frage. Bei manchen Gemüsearten kreuzen sich verschiedene Sorten, wenn sie im selben Beet nebeneinander wachsen. {{6}} Deshalb steht auf jedem Tütchen inzwischen auch der Name der Person, die die Samen gesammelt hat – damit man bei Überraschungen nachfragen kann.",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 6
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 7
+          },
+          {
+            "mode": "bank",
+            "answer": 3
+          }
+        ],
+        "bank": [
+          "Doch schon im ersten Frühjahr war der Kasten nach wenigen Wochen fast leer.",
+          "Deshalb kostet jedes Tütchen seit diesem Jahr einen kleinen Betrag.",
+          "Darin befinden sich Samen von Tomaten, Bohnen, Kürbissen und Sonnenblumen, sorgfältig beschriftet und nach Gemüsearten sortiert.",
+          "Dann wächst aus den zurückgegebenen Samen unter Umständen etwas ganz anderes, als auf der Tüte steht.",
+          "Einen Teil davon bringt man im Herbst in die Bibliothek zurück, damit andere sie im nächsten Jahr ausleihen können.",
+          "Gekaufte Samen keimen nämlich grundsätzlich schlechter als selbst geerntete.",
+          "Viele alte Sorten, die früher in jedem Bauerngarten wuchsen, sind dagegen fast verschwunden.",
+          "Längst nicht alle, die im Frühjahr Samen mitnehmen, bringen im Herbst auch welche zurück."
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Sentence c fits gap 1: „Darin“ refers to the paper bags in the card box, and the seeds it names are what the next sentence calls „Die Sorten“ with names like „Ochsenherz“.",
+          "de": "Satz c passt in Lücke 1: „Darin“ bezieht sich auf die Papiertüten im Karteikasten. Die genannten Samen sind „die Sorten“ im nächsten Satz."
+        },
+        {
+          "en": "Sentence e fits gap 2: „Einen Teil davon“ refers to the seeds the plants have formed; returning them in autumn is why „der Bestand von Jahr zu Jahr“ grows.",
+          "de": "Satz e passt in Lücke 2: „Einen Teil davon“ meint die neuen Samen. Weil man sie zurückbringt, „wächst der Bestand von Jahr zu Jahr“."
+        },
+        {
+          "en": "Sentence g fits gap 3: shops sell only a few high-yield varieties, whereas many old varieties „sind dagegen fast verschwunden“; the next sentence wants to preserve „diese Vielfalt“. Sentence f has no link to „diese Vielfalt“.",
+          "de": "Satz g passt in Lücke 3: Im Handel gibt es nur wenige Sorten, alte Sorten sind „fast verschwunden“. Danach geht es darum, „diese Vielfalt“ zu bewahren. Satz f passt nicht dazu."
+        },
+        {
+          "en": "Sentence a fits gap 4: Saalfeld had doubts whether people would use the offer – „Doch“ the box was almost empty after a few weeks.",
+          "de": "Satz a passt in Lücke 4: Frau Saalfeld hatte Zweifel. „Doch“ der Kasten war nach wenigen Wochen fast leer – das Angebot wurde also angenommen."
+        },
+        {
+          "en": "Sentence h fits gap 5: it names the problem (many people do not return seeds), and Saalfeld's calm reaction about those who „im ersten Jahr scheitere“ follows. Sentence b contradicts „kostenlos“ and has no reason for „Deshalb“.",
+          "de": "Satz h passt in Lücke 5: Er nennt das Problem: Viele bringen keine Samen zurück. Darauf reagiert Saalfeld gelassen. Satz b widerspricht „kostenlos“."
+        },
+        {
+          "en": "Sentence d fits gap 6: when varieties cross in the same bed, the returned seeds may produce something different – „Deshalb“ each bag carries the collector's name.",
+          "de": "Satz d passt in Lücke 6: Wenn sich Sorten kreuzen, wächst vielleicht etwas anderes. „Deshalb“ steht der Name des Sammlers auf der Tüte."
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Licht aus, Film ab – wie ein Dorf sein Kino rettete\n\nAls das „Lichtspielhaus Sonnenberg“ in Hohenfels vor vier Jahren seine letzte Vorstellung zeigte, saßen gerade noch elf Zuschauer im Saal. Geschlossen wurde es aber nicht wegen der wenigen Besucher, sondern weil die Brauerei, der das Gebäude gehörte, den Pachtvertrag nach fünfzig Jahren nicht verlängerte. Sie wollte das Haus an einen Investor verkaufen, der dort Ferienwohnungen plante.\n\nDass es anders kam, liegt an Ruth und Konstantin Haberland. Das Ehepaar war erst kurz zuvor aus Stuttgart in den Ort gezogen – sie ist Tontechnikerin, er Grundschullehrer. „Wir sind eines Abends am verschlossenen Kino vorbeigelaufen und haben durch die staubigen Fenster die alten roten Sessel gesehen“, erzählt Ruth Haberland. „Da war uns klar: Das darf nicht verschwinden.“ Kaufen konnten die beiden das Haus allerdings nicht. Stattdessen gründeten sie eine Genossenschaft und suchten Menschen, die Anteile zu je 250 Euro erwarben. Innerhalb von fünf Monaten kamen über 600 Mitglieder zusammen, darunter viele, die als Kinder hier ihre ersten Filme gesehen hatten.\n\nDer Umbau dauerte länger als geplant. Das Dach war undicht, und der alte Projektor musste durch ein digitales Gerät ersetzt werden, weil die Filmverleihe kaum noch Filmrollen verschicken. Die Hälfte der Kosten übernahm eine Stiftung für Kultur im ländlichen Raum; den Rest – vor allem unzählige Arbeitsstunden – leisteten Freiwillige. „Ein Elektriker im Ruhestand hat drei Monate lang fast jeden Tag hier verbracht“, sagt Konstantin Haberland. Die roten Sessel blieben übrigens, sie wurden nur neu bezogen.\n\nHeute zeigt das Kino an fünf Abenden pro Woche Filme. Große Erfolge laufen hier allerdings meist erst einige Wochen nach dem Start, denn in den ersten Wochen sind neue Filme für kleine Häuser sehr teuer. „Anfangs hatten wir Sorge, dass die Leute deshalb lieber in die Stadt fahren“, sagt Ruth Haberland. „Aber unser Publikum kommt nicht nur wegen der Filme. Viele kommen, weil sie hier ihre Nachbarn treffen.“ Nach jeder Vorstellung bleibt das kleine Foyer geöffnet, und oft wird bei einem Glas Apfelsaft aus der Region noch lange über den Film diskutiert.\n\nBesonders stolz ist das Paar auf ein Angebot, das eher zufällig entstanden ist. Weil der Saal vormittags leer stand, fragte Konstantin Haberland seine Kolleginnen an der Grundschule, ob sie nicht einmal mit ihren Klassen kommen wollten. Daraus ist eine feste Reihe geworden: Einmal im Monat sehen Schulklassen aus der ganzen Umgebung einen Film und sprechen danach mit einer Medienpädagogin darüber. Außerdem gibt es jeden Mittwochnachmittag eine Vorstellung für Seniorinnen und Senioren, bei der Kaffee und Kuchen im Eintrittspreis enthalten sind.\n\nWirtschaftlich steht das Kino inzwischen auf eigenen Beinen, reich wird damit allerdings niemand. Die Haberlands bekommen für ihre Arbeit kein Gehalt; bezahlt werden nur ein Filmvorführer und eine Kassiererin. Was übrig bleibt, wird für größere Reparaturen zurückgelegt. Für die Zukunft wünscht sich Ruth Haberland vor allem eines: jüngere Mitglieder, die irgendwann die Leitung übernehmen. „Wir wollen nicht, dass alles an uns beiden hängt“, sagt sie. „Ein Kino, das von so wenigen Menschen abhängt, ist immer in Gefahr.“",
+        "questions": [
+          {
+            "question": "Warum wurde das Kino vor vier Jahren geschlossen?",
+            "options": [
+              "Der Betreiber wollte in den Ruhestand gehen.",
+              "Der Eigentümer des Gebäudes verlängerte den Pachtvertrag nicht.",
+              "Es kamen nicht mehr genug Zuschauer."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wie haben die Haberlands das Kino finanziert?",
+            "options": [
+              "mit dem Geld vieler Bürgerinnen und Bürger",
+              "mit ihren eigenen Ersparnissen",
+              "mit einem Kredit der Gemeinde"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Warum wurde beim Umbau ein neuer Projektor gekauft?",
+            "options": [
+              "Filme werden kaum noch auf Filmrollen geliefert.",
+              "Der alte Projektor wurde durch das undichte Dach beschädigt.",
+              "Die Stiftung hat es verlangt."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was sagt Ruth Haberland über das Publikum?",
+            "options": [
+              "Es möchte vor allem die neuesten Filme sehen.",
+              "Es fährt für große Filme inzwischen lieber in die Stadt.",
+              "Vielen ist die Begegnung mit anderen Menschen wichtig."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Wie ist das Angebot für Schulklassen entstanden?",
+            "options": [
+              "Der Saal wurde am Vormittag nicht genutzt.",
+              "Eine Medienpädagogin hatte die Idee dazu.",
+              "Die Schulen der Umgebung hatten danach gefragt."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was wünscht sich Ruth Haberland für die Zukunft?",
+            "options": [
+              "dass das Kino mehr Gewinn macht",
+              "dass jüngere Leute später die Verantwortung übernehmen",
+              "dass die Gemeinde die Kosten für das Personal trägt"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "It closed „nicht wegen der wenigen Besucher, sondern weil die Brauerei, der das Gebäude gehörte, den Pachtvertrag nach fünfzig Jahren nicht verlängerte“. Retirement is not mentioned.",
+          "de": "Das Kino schloss, „weil die Brauerei, der das Gebäude gehörte, den Pachtvertrag nach fünfzig Jahren nicht verlängerte“, ausdrücklich „nicht wegen der wenigen Besucher“."
+        },
+        {
+          "en": "They could not buy the house themselves; they founded a cooperative, and over 600 people bought „Anteile zu je 250 Euro“.",
+          "de": "Sie konnten das Haus nicht kaufen. Sie gründeten eine Genossenschaft, und über 600 Menschen kauften „Anteile zu je 250 Euro“."
+        },
+        {
+          "en": "The old projector was replaced „weil die Filmverleihe kaum noch Filmrollen verschicken“. The leaking roof and the foundation are mentioned, but not as the reason.",
+          "de": "Der Projektor wurde ersetzt, „weil die Filmverleihe kaum noch Filmrollen verschicken“. Das Dach und die Stiftung sind nicht der Grund."
+        },
+        {
+          "en": "„Aber unser Publikum kommt nicht nur wegen der Filme. Viele kommen, weil sie hier ihre Nachbarn treffen.“ The fear that people go to town did not come true.",
+          "de": "„Viele kommen, weil sie hier ihre Nachbarn treffen.“ Die Sorge, dass die Leute in die Stadt fahren, hat sich nicht bestätigt."
+        },
+        {
+          "en": "„Weil der Saal vormittags leer stand, fragte Konstantin Haberland seine Kolleginnen …“ The media educator only joins the discussions later.",
+          "de": "„Weil der Saal vormittags leer stand“, fragte Konstantin Haberland die Kolleginnen. Die Medienpädagogin spricht nur nach dem Film mit den Klassen."
+        },
+        {
+          "en": "She wants „jüngere Mitglieder, die irgendwann die Leitung übernehmen“, so that the cinema does not depend on the two of them alone.",
+          "de": "Sie wünscht sich „jüngere Mitglieder, die irgendwann die Leitung übernehmen“, damit nicht alles an den beiden hängt."
+        }
+      ]
+    },
+    "lesen-4": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Nicht die Kinder sind das Problem",
+          "Wer nie dabei sein darf, lernt es nicht",
+          "Endlich wieder ein Gespräch in Ruhe",
+          "Eine Nische, kein Massenmarkt",
+          "Ein Konzept, das sich wirtschaftlich lohnt",
+          "Als Familie nicht willkommen"
+        ],
+        "targets": [
+          "Mein Mann und ich sind beide über siebzig, und er trägt seit einigen Jahren ein Hörgerät. In vielen Lokalen ist es inzwischen so laut, dass er von unserer Unterhaltung kaum etwas mitbekommt und irgendwann nur noch schweigend dasitzt. In dem Weinlokal, das keine Kinder mehr bedient, können wir uns endlich wieder unterhalten, ohne zu schreien. Deshalb gehen wir gern dorthin. (Hannelore H., Rentnerin, Regensburg)",
+          "Vor drei Jahren haben wir beschlossen, unser Hotel an der Ostsee nur noch für Gäste ab sechzehn Jahren zu öffnen. Viele haben uns für verrückt erklärt. Heute sind unsere Zimmer auch außerhalb der Schulferien fast immer ausgebucht, und die Gäste bleiben im Durchschnitt länger als früher. Rein betriebswirtschaftlich war es die beste Entscheidung, die wir je getroffen haben. (Jan-Ole K., Hotelier, Usedom)",
+          "Ich arbeite seit fünfzehn Jahren als Kellnerin und habe nichts gegen Kinder. Ärgerlich wird es erst, wenn Eltern ihr Handy in der Hand haben und gar nicht merken, dass ihr Kind zwischen den Tischen herumrennt, während ich mit heißen Tellern vorbeikomme. Das ist schlicht gefährlich. Die Kleinen können nichts dafür; die Verantwortung liegt bei den Erwachsenen. (Jovana D., Kellnerin, Köln)",
+          "Neulich wollten wir mit unserer kleinen Tochter im Kinderwagen in einem Café in der Altstadt einen Kuchen essen. An der Tür hat uns die Bedienung höflich, aber deutlich erklärt, dass Kinder hier leider nicht erwünscht seien. Ich bin mir an diesem Nachmittag vorgekommen wie ein Störfaktor. Seitdem prüfen wir vorher im Internet, wohin wir überhaupt noch gehen dürfen. (Svenja M., Mutter, Bamberg)",
+          "Als Grundschullehrer frage ich mich: Wo sollen Kinder eigentlich lernen, wie man sich in einem Restaurant verhält, wenn sie gar nicht mehr hineindürfen? Ruhig sitzen, mit Messer und Gabel essen, höflich bestellen – das alles lernt man nur, indem man es immer wieder ausprobiert. Wer Kinder ausschließt, darf sich später nicht beschweren, dass junge Erwachsene keine Manieren haben. (Benedikt R., Lehrer, Marburg)",
+          "Über Hotels nur für Erwachsene wird viel berichtet, aber man sollte die Zahlen kennen. In Deutschland macht dieses Angebot nur etwa zwei Prozent aller Hotels aus, und der Markt für Familienurlaub ist um ein Vielfaches größer. Ich gehe deshalb nicht davon aus, dass sich solche Häuser stark ausbreiten werden. Es wird immer nur eine kleine Gruppe von Gästen ansprechen. (Dr. Petra L., Tourismusforscherin, Lüneburg)",
+          "Ich führe ein Gasthaus auf dem Land und will niemanden wegschicken. Deshalb haben wir den Gastraum geteilt: Auf der einen Seite gibt es eine Spielecke und Tische für Familien, auf der anderen Seite sitzen Gäste, die lieber unter sich sind. Jeder sucht sich beim Hereinkommen selbst aus, wo er Platz nimmt. Bisher hat sich darüber noch niemand beschwert. (Ludwig P., Wirt, Allgäu)"
+        ],
+        "answers": [
+          2,
+          4,
+          0,
+          5,
+          1,
+          3
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Jovana D. (c) has nothing against children; „Die Kleinen können nichts dafür; die Verantwortung liegt bei den Erwachsenen.“",
+          "de": "Jovana D. (c) hat nichts gegen Kinder: „Die Kleinen können nichts dafür; die Verantwortung liegt bei den Erwachsenen.“"
+        },
+        {
+          "en": "Benedikt R. (e) asks where children should learn how to behave in a restaurant „wenn sie gar nicht mehr hineindürfen“; one only learns it by trying it again and again.",
+          "de": "Benedikt R. (e) fragt, wo Kinder gutes Benehmen lernen sollen, „wenn sie gar nicht mehr hineindürfen“. Man lernt es nur durch Ausprobieren."
+        },
+        {
+          "en": "Hannelore H. (a): her husband wears a hearing aid; in the wine bar without children „können wir uns endlich wieder unterhalten, ohne zu schreien“.",
+          "de": "Hannelore H. (a): Im Weinlokal ohne Kinder „können wir uns endlich wieder unterhalten, ohne zu schreien“."
+        },
+        {
+          "en": "Dr. Petra L. (f): only about two percent of hotels, the family market is far bigger, so it „wird immer nur eine kleine Gruppe von Gästen ansprechen“. Statement g (the divided dining room) matches no heading.",
+          "de": "Dr. Petra L. (f): Nur etwa zwei Prozent der Hotels, der Familienmarkt ist viel größer – es spricht „immer nur eine kleine Gruppe“ an. Äußerung g (geteilter Gastraum) passt zu keiner Überschrift."
+        },
+        {
+          "en": "Jan-Ole K. (b): since the hotel accepts only guests over sixteen, it is almost always booked out; „Rein betriebswirtschaftlich war es die beste Entscheidung“.",
+          "de": "Jan-Ole K. (b): Das Hotel ist seitdem fast immer ausgebucht. „Rein betriebswirtschaftlich war es die beste Entscheidung.“"
+        },
+        {
+          "en": "Svenja M. (d) was told at a café door that children „hier leider nicht erwünscht seien“ and felt „wie ein Störfaktor“.",
+          "de": "Svenja M. (d) wurde an der Tür eines Cafés gesagt, dass Kinder „nicht erwünscht“ seien. Sie fühlte sich „wie ein Störfaktor“."
+        }
+      ]
+    },
+    "lesen-5": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "(1) Das Klettern mit Seil ist nur Personen gestattet, die das Sichern ihrer Kletterpartnerin oder ihres Kletterpartners sicher beherrschen. (2) Als Beleg gilt ein gültiger Kletterschein eines anerkannten Bergsportverbandes oder ein kurzer praktischer Test, der vor dem ersten Besuch gemeinsam mit einem Mitarbeiter der Halle abgelegt wird. (3) Das Hallenpersonal ist berechtigt, die Sicherungstechnik jederzeit zu überprüfen und Personen, die grobe Fehler machen, für den Rest des Tages vom Klettern mit Seil auszuschließen.",
+          "(1) Kletterschuhe, Klettergurte und Sicherungsgeräte können während der Öffnungszeiten an der Theke gegen eine Gebühr entliehen werden. (2) Für jedes entliehene Teil ist ein Pfand von zwanzig Euro oder ein amtlicher Lichtbildausweis zu hinterlegen, der bei Rückgabe zurückgegeben wird. (3) Mängel an den entliehenen Gegenständen sind unverzüglich dem Personal zu melden; die Gegenstände dürfen das Hallengebäude nicht verlassen.",
+          "(1) Kinder unter vierzehn Jahren dürfen die Kletterhalle nur in Begleitung einer volljährigen Person betreten, die während des gesamten Aufenthalts die Aufsicht übernimmt. (2) Jugendliche ab vierzehn Jahren dürfen ohne Begleitung klettern, sofern eine schriftliche Einverständniserklärung der Erziehungsberechtigten vorliegt. (3) Die Erklärung ist beim ersten Besuch an der Theke abzugeben und gilt bis zur Vollendung des achtzehnten Lebensjahres."
+        ],
+        "targets": [
+          "Regeln für Minderjährige",
+          "Parken vor der Halle",
+          "Nachweis der Sicherungskenntnisse",
+          "Haftung bei Unfällen",
+          "Ausleihe von Ausrüstung",
+          "Kurse und Trainerstunden",
+          "Verhalten im Boulderbereich"
+        ],
+        "answers": [
+          2,
+          4,
+          0
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Paragraph 1 says who may climb with a rope and how to prove it: „ein gültiger Kletterschein … oder ein kurzer praktischer Test“. So heading c fits. Courses (f) are not mentioned.",
+          "de": "Paragraph 1 regelt, wer mit Seil klettern darf und wie man seine Kenntnisse belegt: „ein gültiger Kletterschein … oder ein kurzer praktischer Test“. Überschrift c passt; von Kursen (f) ist nicht die Rede."
+        },
+        {
+          "en": "Paragraph 2 covers shoes, harnesses and belay devices that „können … gegen eine Gebühr entliehen werden“, plus the deposit. Heading e fits; it is not about accidents (d).",
+          "de": "Paragraph 2 behandelt Schuhe, Gurte und Sicherungsgeräte, die man „gegen eine Gebühr entleihen“ kann, und das Pfand. Überschrift e passt; um Unfälle (d) geht es nicht."
+        },
+        {
+          "en": "Paragraph 3 sets rules for children under fourteen and teenagers who need „eine schriftliche Einverständniserklärung der Erziehungsberechtigten“. Heading a fits.",
+          "de": "Paragraph 3 enthält Regeln für Kinder unter vierzehn und für Jugendliche, die „eine schriftliche Einverständniserklärung der Erziehungsberechtigten“ brauchen. Überschrift a passt."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Frau Brandauer f] Hallo Herr Weidinger, hier ist Ulrike Brandauer vom Kammerchor Sankt Josef. Ich rufe wegen unseres Adventskonzerts am Sonntag an. Leider ist unsere Solistin krank geworden, deshalb ändern wir das Programm ein wenig: Das Stück von Bach lassen wir weg, dafür singen wir zwei Volkslieder, die Sie schon aus dem Frühjahr kennen.\n[Frau Brandauer f] Damit das trotzdem gut klappt, treffen wir uns am Samstag um zehn Uhr zu einer zusätzlichen Probe in der Kirche, damit wir uns an den Klang gewöhnen.\n[Frau Brandauer f] Und noch etwas: Bitte bringen Sie am Sonntag Ihre schwarze Notenmappe mit. Die Kleidung bleibt wie besprochen, also dunkle Hose und weißes Hemd. Rufen Sie mich bitte kurz zurück, ob Sie am Samstag dabei sein können.\n[Ansage f] Text 2.\n[Reporter m] Im Stadtwald von Gerolzhofen ist in der vergangenen Woche ein Wolf gesichtet worden. Eine Spaziergängerin hat das Tier am frühen Morgen auf einem Waldweg fotografiert, und Fachleute des Landesamts für Umwelt haben inzwischen bestätigt, dass es sich tatsächlich um einen Wolf handelt.\n[Reporter m] Wahrscheinlich ist es ein junges Tier, das auf der Suche nach einem eigenen Revier nur durch die Gegend zieht. Gefährlich ist der Wolf nach Einschätzung der Fachleute nicht, denn er meidet Menschen normalerweise.\n[Reporter m] Trotzdem bittet die Stadt alle Hundebesitzer, ihre Hunde im Wald vorerst an der Leine zu führen. Wer den Wolf sieht, soll Abstand halten, ihn auf keinen Fall füttern und die Beobachtung dem Forstamt melden.\n[Ansage f] Text 3.\n[Durchsage m] Liebe Kundinnen und Kunden, eine Information aus unserer Holzabteilung: Wegen einer Wartung der Säge können wir heute ab sechzehn Uhr keine Platten mehr zuschneiden. Bereits angenommene Aufträge werden selbstverständlich noch fertiggestellt.\n[Durchsage m] Wer sein Holz heute nach sechzehn Uhr kauft, kann es an der Information abgeben und morgen ab neun Uhr zugeschnitten abholen. Als kleine Entschuldigung ist der Zuschnitt dann kostenlos, normalerweise berechnen wir dafür fünfzig Cent pro Schnitt.\n[Durchsage m] Übrigens: In unserer Gartenabteilung bekommen Sie diese Woche alle Blumenzwiebeln zum halben Preis. Vielen Dank für Ihr Verständnis.\n[Ansage f] Text 4.\n[Reporter m] Und jetzt unser Rechtstipp. Wer aus einer Mietwohnung auszieht, wartet oft lange auf seine Kaution. Viele glauben, der Vermieter müsse das Geld sofort nach der Schlüsselübergabe zurückzahlen. Das stimmt so aber nicht.\n[Reporter m] Der Vermieter darf sich mit der Abrechnung in der Regel bis zu sechs Monate Zeit lassen, um zu prüfen, ob noch Schäden oder Nebenkosten offen sind. Ist die Nebenkostenabrechnung dann noch nicht fertig, darf er einen angemessenen Teil der Kaution sogar noch länger behalten.\n[Reporter m] Unser Rat: Machen Sie beim Auszug zusammen mit dem Vermieter einen Rundgang und halten Sie den Zustand der Wohnung in einem Protokoll fest, das beide unterschreiben. Fotos mit Datum sind zusätzlich hilfreich. So vermeiden Sie später Streit über angebliche Schäden.\n[Ansage f] Text 5.\n[Frau Okafor f] Hallo Frau Lindner, hier ist Grace Okafor, Ihre Fotografin für die Hochzeit am Samstag. Ich habe mir gerade die Wettervorhersage angesehen, und es sieht leider nach Dauerregen aus. Die Fotos im Schlosspark, die wir für vierzehn Uhr geplant hatten, können wir also wahrscheinlich vergessen.\n[Frau Okafor f] Ich habe aber schon mit dem Restaurant gesprochen: Wir dürfen vor dem Essen den Wintergarten benutzen, der hat große Glasfenster und wunderbares Licht. Dafür müssten wir allerdings eine halbe Stunde früher anfangen, also schon um halb zwei.\n[Frau Okafor f] Falls Sie trotzdem lieber nach draußen wollen, bringe ich durchsichtige Regenschirme mit, das sieht auf Fotos oft sehr schön aus. Melden Sie sich bitte bis morgen Abend, welche Variante Ihnen lieber ist.",
+        "questions": [
+          {
+            "question": "Ein Stück aus dem geplanten Konzertprogramm wird nicht gesungen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Das Stück von Bach lassen wir weg"
+          },
+          {
+            "question": "Worum bittet Frau Brandauer Herrn Weidinger?",
+            "options": [
+              "die Noten für die Volkslieder neu zu kopieren",
+              "sie wegen der Probe zurückzurufen",
+              "am Sonntag ein schwarzes Hemd zu tragen"
+            ],
+            "correctIndex": 1,
+            "evidence": "Rufen Sie mich bitte kurz zurück, ob Sie am Samstag dabei sein können."
+          },
+          {
+            "question": "Ein Förster hat den Wolf fotografiert.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Eine Spaziergängerin hat das Tier am frühen Morgen auf einem Waldweg fotografiert"
+          },
+          {
+            "question": "Worum bittet die Stadt Hundebesitzer?",
+            "options": [
+              "ihre Hunde nicht frei laufen zu lassen",
+              "den Stadtwald vorerst nicht zu betreten",
+              "Beobachtungen der Polizei zu melden"
+            ],
+            "correctIndex": 0,
+            "evidence": "ihre Hunde im Wald vorerst an der Leine zu führen"
+          },
+          {
+            "question": "Aufträge, die schon angenommen wurden, werden heute nicht mehr bearbeitet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Bereits angenommene Aufträge werden selbstverständlich noch fertiggestellt."
+          },
+          {
+            "question": "Was gilt für Holz, das heute nach sechzehn Uhr gekauft wird?",
+            "options": [
+              "Es wird am nächsten Tag zugeschnitten.",
+              "Es wird kostenlos nach Hause geliefert.",
+              "Es kann nur ungeschnitten mitgenommen werden."
+            ],
+            "correctIndex": 0,
+            "evidence": "morgen ab neun Uhr zugeschnitten abholen"
+          },
+          {
+            "question": "Unter bestimmten Umständen erhält man einen Teil des Geldes erst nach mehr als einem halben Jahr.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "darf er einen angemessenen Teil der Kaution sogar noch länger behalten"
+          },
+          {
+            "question": "Was empfiehlt der Sprecher beim Auszug?",
+            "options": [
+              "die Wohnung neu streichen zu lassen",
+              "den Schlüssel per Einschreiben zu schicken",
+              "den Zustand der Wohnung gemeinsam schriftlich festzuhalten"
+            ],
+            "correctIndex": 2,
+            "evidence": "halten Sie den Zustand der Wohnung in einem Protokoll fest"
+          },
+          {
+            "question": "Die Fotografin hat für den Fall von schlechtem Wetter schon etwas mit dem Restaurant vereinbart.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ich habe aber schon mit dem Restaurant gesprochen"
+          },
+          {
+            "question": "Was bietet Frau Okafor für Fotos im Freien an?",
+            "options": [
+              "einen Ersatztermin am Sonntag",
+              "durchsichtige Regenschirme",
+              "ein Zelt im Schlosspark"
+            ],
+            "correctIndex": 1,
+            "evidence": "bringe ich durchsichtige Regenschirme mit"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The choir director says: „Das Stück von Bach lassen wir weg“ – one planned piece is dropped.",
+          "de": "Die Chorleiterin sagt: „Das Stück von Bach lassen wir weg.“ Ein geplantes Stück fällt also weg."
+        },
+        {
+          "en": "She asks him: „Rufen Sie mich bitte kurz zurück, ob Sie am Samstag dabei sein können.“ The shirt must be white, and nothing is said about copying music.",
+          "de": "Sie bittet: „Rufen Sie mich bitte kurz zurück, ob Sie am Samstag dabei sein können.“ Das Hemd soll weiß sein, und von Kopien der Noten ist keine Rede."
+        },
+        {
+          "en": "„Eine Spaziergängerin hat das Tier … fotografiert“ – a walker, not a forester, took the photo.",
+          "de": "„Eine Spaziergängerin hat das Tier … fotografiert“, nicht ein Förster."
+        },
+        {
+          "en": "Dog owners should keep „ihre Hunde im Wald vorerst an der Leine“. Sightings go to the Forstamt, not the police, and nobody is told to stay out of the forest.",
+          "de": "Hundebesitzer sollen „ihre Hunde im Wald vorerst an der Leine“ führen. Beobachtungen meldet man dem Forstamt, nicht der Polizei."
+        },
+        {
+          "en": "„Bereits angenommene Aufträge werden selbstverständlich noch fertiggestellt.“ So the statement is false.",
+          "de": "„Bereits angenommene Aufträge werden selbstverständlich noch fertiggestellt.“ Die Aussage ist also falsch."
+        },
+        {
+          "en": "Customers can leave the wood at the information desk and „morgen ab neun Uhr zugeschnitten abholen“. Delivery is not mentioned.",
+          "de": "Man kann das Holz an der Information abgeben und „morgen ab neun Uhr zugeschnitten abholen“. Von einer Lieferung ist keine Rede."
+        },
+        {
+          "en": "The landlord normally has up to six months, but if the service-charge statement is not ready „darf er einen angemessenen Teil der Kaution sogar noch länger behalten“.",
+          "de": "Normalerweise hat der Vermieter bis zu sechs Monate Zeit. Fehlt die Nebenkostenabrechnung, „darf er einen angemessenen Teil der Kaution sogar noch länger behalten“."
+        },
+        {
+          "en": "He advises a joint walk-through: „halten Sie den Zustand der Wohnung in einem Protokoll fest, das beide unterschreiben“.",
+          "de": "Er rät zu einem gemeinsamen Rundgang: „halten Sie den Zustand der Wohnung in einem Protokoll fest, das beide unterschreiben“."
+        },
+        {
+          "en": "„Ich habe aber schon mit dem Restaurant gesprochen: Wir dürfen … den Wintergarten benutzen.“",
+          "de": "„Ich habe aber schon mit dem Restaurant gesprochen“ – sie dürfen den Wintergarten benutzen."
+        },
+        {
+          "en": "If the couple still want to go outside, „bringe ich durchsichtige Regenschirme mit“. A new date or a tent is not mentioned.",
+          "de": "Wenn das Paar trotzdem nach draußen will, „bringe ich durchsichtige Regenschirme mit“. Ein Ersatztermin oder ein Zelt wird nicht erwähnt."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderator m] Willkommen bei Handwerk mit Zukunft. Mein Gast heute arbeitet in einem Beruf, den viele für ausgestorben halten: Franziska Achterberg ist Hufschmiedin. Frau Achterberg, wie sind Sie dazu gekommen?\n[Frau Achterberg f] Durch einen Zufall. Ich habe nach der Schule Tiermedizin studiert und war schon im vierten Semester. Bei einem Praktikum in einer Pferdeklinik habe ich dann einem Hufschmied zugeschaut, der fast jeden Tag kam, und gemerkt: Was er macht, interessiert mich viel mehr als alles, was im Hörsaal passiert. Also habe ich das Studium abgebrochen und bei ihm eine Lehre angefangen.\n[Moderator m] Was genau macht eine Hufschmiedin denn?\n[Frau Achterberg f] Ein Pferdehuf wächst ständig nach, ähnlich wie unsere Fingernägel. Alle sechs bis acht Wochen muss er gekürzt werden, und wenn das Pferd Eisen trägt, nehme ich die alten ab und passe neue an. Das Wichtigste ist aber gar nicht das Schmieden, sondern das Hinschauen. Bevor ich etwas anfasse, beobachte ich, wie das Pferd läuft. Daran erkenne ich oft schon, wo es Probleme hat.\n[Moderator m] Ist das nicht gefährlich? Ein Pferd wiegt ja mehrere hundert Kilo.\n[Frau Achterberg f] Gefährlich wird es vor allem dann, wenn die Besitzer das Pferd nicht vorbereitet haben. Ein junges Pferd, das nie gelernt hat, ruhig ein Bein zu geben, kann einen schon mal treten. Deshalb arbeite ich bei solchen Tieren nur, wenn vorher mit ihnen geübt wurde. In zwölf Jahren habe ich mir übrigens erst einmal eine Rippe gebrochen, und das war ausgerechnet bei einem uralten, sehr braven Pony, das sich vor einem Traktor erschreckt hat.\n[Moderator m] Sie sind als Frau in diesem Beruf noch eine Ausnahme. Merken Sie das?\n[Frau Achterberg f] Bei den Kunden kaum noch. Am Anfang haben manche ältere Reiter gefragt, ob nicht lieber der Chef kommen könne. Aber heute ist in den Berufsschulklassen fast die Hälfte weiblich. Wirklich schwierig ist etwas anderes: Viele Ställe haben keinen ebenen, trockenen Platz, an dem man vernünftig arbeiten kann. Dann stehe ich im Winter stundenlang im Matsch, und das geht auf den Rücken.\n[Moderator m] Sie fahren ja zu den Pferden hin. Wie sieht so ein Arbeitstag aus?\n[Frau Achterberg f] Ich habe einen umgebauten Transporter mit einem kleinen Gasofen und einem Amboss. Damit fahre ich am Tag zu vier bis fünf Ställen, manchmal sechzig Kilometer weit. Das Fahren kostet viel Zeit, die mir keiner bezahlt. Wenn ich in einem Stall zehn Pferde mache, spare ich mir neun Fahrten. Deshalb versuche ich, Termine in einer Gegend zu bündeln, und biete Ställen mit vielen Pferden einen günstigeren Preis an.\n[Moderator m] Zum Schluss: Würden Sie den Beruf weiterempfehlen?\n[Frau Achterberg f] Ja, aber nicht jedem. Man muss körperlich fit sein und darf keine Angst vor Dreck haben. Vor allem aber muss man mit Menschen umgehen können, nicht nur mit Pferden. Ich erkläre den Besitzern oft eine halbe Stunde lang, was ich gemacht habe und warum. Wer lieber allein vor sich hin arbeitet, wird in diesem Beruf nicht glücklich.\n[Moderator m] Frau Achterberg, vielen Dank für das Gespräch.",
+        "questions": [
+          {
+            "question": "Wie hat Frau Achterberg ihren Beruf entdeckt?",
+            "options": [
+              "Ihr Vater hat als Hufschmied gearbeitet.",
+              "Sie hat einem Hufschmied bei der Arbeit zugesehen.",
+              "Sie hat schon als Kind auf einem Reiterhof geholfen."
+            ],
+            "correctIndex": 1,
+            "evidence": "Bei einem Praktikum in einer Pferdeklinik habe ich dann einem Hufschmied zugeschaut"
+          },
+          {
+            "question": "Was ist für Frau Achterberg bei ihrer Arbeit am wichtigsten?",
+            "options": [
+              "die Eisen schnell anzupassen",
+              "den Huf regelmäßig zu kürzen",
+              "das Pferd genau zu beobachten"
+            ],
+            "correctIndex": 2,
+            "evidence": "Das Wichtigste ist aber gar nicht das Schmieden, sondern das Hinschauen."
+          },
+          {
+            "question": "Wann ist die Arbeit laut Frau Achterberg besonders gefährlich?",
+            "options": [
+              "bei sehr alten Pferden",
+              "wenn ein Pferd nicht daran gewöhnt ist, die Hufe zu geben",
+              "wenn in der Nähe Maschinen arbeiten"
+            ],
+            "correctIndex": 1,
+            "evidence": "Gefährlich wird es vor allem dann, wenn die Besitzer das Pferd nicht vorbereitet haben."
+          },
+          {
+            "question": "Was macht Frau Achterberg die Arbeit heute schwer?",
+            "options": [
+              "Vorurteile älterer Kunden gegenüber Frauen",
+              "schlechte Arbeitsplätze in vielen Ställen",
+              "die Konkurrenz durch männliche Kollegen"
+            ],
+            "correctIndex": 1,
+            "evidence": "Viele Ställe haben keinen ebenen, trockenen Platz"
+          },
+          {
+            "question": "Warum macht Frau Achterberg manchen Ställen einen günstigeren Preis?",
+            "options": [
+              "Sie verliert so weniger unbezahlte Zeit auf der Straße.",
+              "Sie möchte Kunden von anderen Schmieden gewinnen.",
+              "Sie kann dort mit jungen Pferden üben."
+            ],
+            "correctIndex": 0,
+            "evidence": "Das Fahren kostet viel Zeit, die mir keiner bezahlt."
+          },
+          {
+            "question": "Was ist laut Frau Achterberg eine wichtige Voraussetzung für den Beruf?",
+            "options": [
+              "gut mit Menschen umgehen zu können",
+              "ein abgeschlossenes Studium",
+              "eigene Erfahrung im Reitsport"
+            ],
+            "correctIndex": 0,
+            "evidence": "Vor allem aber muss man mit Menschen umgehen können"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "During an internship at a horse clinic she watched a farrier: „Bei einem Praktikum in einer Pferdeklinik habe ich dann einem Hufschmied zugeschaut.“ Her father and a riding stable are not mentioned.",
+          "de": "Bei einem Praktikum in einer Pferdeklinik hat sie „einem Hufschmied zugeschaut“. Von ihrem Vater oder einem Reiterhof ist keine Rede."
+        },
+        {
+          "en": "„Das Wichtigste ist aber gar nicht das Schmieden, sondern das Hinschauen“ – she first watches how the horse walks.",
+          "de": "„Das Wichtigste ist … das Hinschauen“: Sie beobachtet zuerst, wie das Pferd läuft."
+        },
+        {
+          "en": "It is dangerous „wenn die Besitzer das Pferd nicht vorbereitet haben“, for example a young horse that never learned to give a leg. The old pony was an exception („ausgerechnet“).",
+          "de": "Gefährlich wird es, „wenn die Besitzer das Pferd nicht vorbereitet haben“, zum Beispiel bei einem jungen Pferd, das nie gelernt hat, ein Bein zu geben. Das alte Pony war eine Ausnahme."
+        },
+        {
+          "en": "Customers hardly notice her gender any more; what is really difficult: „Viele Ställe haben keinen ebenen, trockenen Platz“, so she stands in the mud.",
+          "de": "Bei den Kunden spielt ihr Geschlecht kaum noch eine Rolle. Schwierig ist: „Viele Ställe haben keinen ebenen, trockenen Platz.“"
+        },
+        {
+          "en": "„Das Fahren kostet viel Zeit, die mir keiner bezahlt. Wenn ich in einem Stall zehn Pferde mache, spare ich mir neun Fahrten. Deshalb“ she groups appointments and gives big stables a lower price.",
+          "de": "„Das Fahren kostet viel Zeit, die mir keiner bezahlt.“ Deshalb bündelt sie Termine und gibt großen Ställen einen günstigeren Preis."
+        },
+        {
+          "en": "„Vor allem aber muss man mit Menschen umgehen können, nicht nur mit Pferden.“ She dropped her own studies, so a degree is not required.",
+          "de": "„Vor allem aber muss man mit Menschen umgehen können.“ Sie selbst hat ihr Studium abgebrochen; ein Abschluss ist also keine Voraussetzung."
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderatorin f] Guten Abend und willkommen bei Familienrat. Heute geht es um eine Frage, die in vielen Familien für Streit sorgt: Sollen Kinder Geld bekommen, wenn sie im Haushalt helfen? Bei mir im Studio sind Jakob Brodersen, Vater von drei Kindern zwischen acht und vierzehn, und die Erziehungswissenschaftlerin Doktor Cornelia Hagedorn. Frau Hagedorn, was halten Sie davon?\n[Frau Hagedorn f] Ehrlich gesagt nicht viel. Den Tisch decken, die Wäsche aufhängen, den Müll hinausbringen, das sind Aufgaben, die zum Zusammenleben gehören. Wenn man Kinder dafür bezahlt, lernen sie, dass man nur hilft, wenn eine Belohnung winkt. Das halte ich für den falschen Weg.\n[Moderatorin f] Herr Brodersen, bei Ihnen läuft das anders.\n[Herr Brodersen m] Ja. Bei uns hängt am Kühlschrank eine Liste. Für jede erledigte Aufgabe gibt es einen festen Betrag, zum Beispiel fünfzig Cent fürs Ausräumen der Spülmaschine oder zwei Euro fürs Rasenmähen. Ein kleines Grundtaschengeld bekommen die Kinder außerdem, ganz ohne Bedingungen.\n[Moderatorin f] Das kenne ich übrigens von zu Hause. Meine Großmutter hat mir für jeden Eimer Unkraut, den ich aus ihrem Gemüsebeet gezogen hatte, eine Mark gegeben. Ich fand das damals großartig.\n[Frau Hagedorn f] Bei Großeltern ist das etwas anderes, das ist eher ein Spiel. Problematisch wird es, wenn Eltern das Geld als Druckmittel einsetzen. In meinen Elternkursen höre ich immer wieder, dass das Taschengeld gekürzt wird, weil das Zeugnis schlecht war. Davon rate ich dringend ab. Taschengeld soll Kindern zeigen, wie man mit Geld umgeht, und hat mit Schulnoten nichts zu tun.\n[Moderatorin f] Herr Brodersen, haben Sie denn den Eindruck, dass Ihre Kinder inzwischen nur noch für Geld helfen?\n[Herr Brodersen m] Am Anfang war das so, das gebe ich zu. Inzwischen sehe ich vor allem einen Vorteil: Die Kinder verstehen, dass Geld mit Arbeit zu tun hat. Mein Sohn hat sich von seinem Verdienst Kopfhörer für neunzig Euro gekauft, die nach drei Wochen kaputt waren. Daraus hat er mehr gelernt als aus jedem Vortrag von mir.\n[Moderatorin f] Ich frage mich allerdings, was passiert, wenn ein Kind eines Tages sagt: Ich brauche diese Woche kein Geld, also mache ich auch nichts.\n[Herr Brodersen m] Das kommt tatsächlich vor. Dann gilt bei uns: Das eigene Zimmer muss trotzdem aufgeräumt sein, das steht gar nicht auf der Liste.\n[Frau Hagedorn f] Genau da sehe ich den Widerspruch. Am Ende landet man doch wieder bei Regeln, die ohne Bezahlung gelten. Mein Vorschlag wäre ein festes Taschengeld, das zum Alter passt, und Mithilfe als Selbstverständlichkeit. Wer etwas Größeres leisten will, etwa den Keller entrümpeln, kann gern etwas dazuverdienen, aber das sollte die Ausnahme bleiben.\n[Moderatorin f] Vielen Dank Ihnen beiden für das Gespräch.",
+        "questions": [
+          {
+            "question": "Hält es für falsch, Kinder für alltägliche Aufgaben im Haushalt zu bezahlen.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Herr Brodersen",
+              "Gast 2: Frau Hagedorn"
+            ],
+            "correctIndex": 2,
+            "evidence": "Das halte ich für den falschen Weg."
+          },
+          {
+            "question": "Hat für einzelne Arbeiten im Haushalt genaue Preise festgelegt.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Herr Brodersen",
+              "Gast 2: Frau Hagedorn"
+            ],
+            "correctIndex": 1,
+            "evidence": "Für jede erledigte Aufgabe gibt es einen festen Betrag"
+          },
+          {
+            "question": "Lehnt es ab, Kindern wegen schlechter Zeugnisse weniger Geld zu geben.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Herr Brodersen",
+              "Gast 2: Frau Hagedorn"
+            ],
+            "correctIndex": 2,
+            "evidence": "hat mit Schulnoten nichts zu tun"
+          },
+          {
+            "question": "Will wissen, ob die Kinder eines Gastes nur noch für Geld helfen.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Herr Brodersen",
+              "Gast 2: Frau Hagedorn"
+            ],
+            "correctIndex": 0,
+            "evidence": "haben Sie denn den Eindruck, dass Ihre Kinder inzwischen nur noch für Geld helfen?"
+          },
+          {
+            "question": "Erzählt, dass ein Kind mit selbst verdientem Geld einen Fehlkauf gemacht hat.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Herr Brodersen",
+              "Gast 2: Frau Hagedorn"
+            ],
+            "correctIndex": 1,
+            "evidence": "die nach drei Wochen kaputt waren"
+          },
+          {
+            "question": "Fragt sich, was geschieht, wenn ein Kind auf das Geld verzichten will.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Herr Brodersen",
+              "Gast 2: Frau Hagedorn"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ich brauche diese Woche kein Geld, also mache ich auch nichts."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Ms Hagedorn says children who are paid learn to help only for a reward: „Das halte ich für den falschen Weg.“",
+          "de": "Frau Hagedorn meint, bezahlte Kinder helfen nur für eine Belohnung: „Das halte ich für den falschen Weg.“"
+        },
+        {
+          "en": "Mr Brodersen has a list on the fridge: „Für jede erledigte Aufgabe gibt es einen festen Betrag“, e.g. fifty cents for emptying the dishwasher.",
+          "de": "Herr Brodersen hat eine Liste: „Für jede erledigte Aufgabe gibt es einen festen Betrag“, zum Beispiel fünfzig Cent für die Spülmaschine."
+        },
+        {
+          "en": "Ms Hagedorn advises strongly against cutting pocket money because of a bad report: it „hat mit Schulnoten nichts zu tun“.",
+          "de": "Frau Hagedorn rät davon ab, das Taschengeld wegen eines schlechten Zeugnisses zu kürzen: Es „hat mit Schulnoten nichts zu tun“."
+        },
+        {
+          "en": "The presenter asks Mr Brodersen: „haben Sie denn den Eindruck, dass Ihre Kinder inzwischen nur noch für Geld helfen?“",
+          "de": "Die Moderatorin fragt Herrn Brodersen: „haben Sie denn den Eindruck, dass Ihre Kinder inzwischen nur noch für Geld helfen?“"
+        },
+        {
+          "en": "Mr Brodersen's son bought headphones for ninety euros „die nach drei Wochen kaputt waren“.",
+          "de": "Der Sohn von Herrn Brodersen kaufte Kopfhörer für neunzig Euro, „die nach drei Wochen kaputt waren“."
+        },
+        {
+          "en": "The presenter wonders what happens if a child says: „Ich brauche diese Woche kein Geld, also mache ich auch nichts.“",
+          "de": "Die Moderatorin fragt, was passiert, wenn ein Kind sagt: „Ich brauche diese Woche kein Geld, also mache ich auch nichts.“"
+        }
+      ]
+    },
+    "hoeren-4": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Moderatorin f] Guten Abend, meine Damen und Herren, und herzlich willkommen in der Volkshochschule Rheinau. Unsere Reihe Lernen ein Leben lang setzt heute Doktor Konrad Ruprecht fort. Er ist Lernpsychologe an der Pädagogischen Hochschule und beschäftigt sich seit Jahren mit einer Frage, die viele Eltern bewegt: Brauchen wir die Handschrift überhaupt noch?\n[Herr Ruprecht m] Vielen Dank. Ich beginne mit einem Geständnis: Meine eigene Handschrift ist so schlecht, dass meine Kinder meine Einkaufszettel nicht lesen können. Auf dieses Thema bin ich also nicht gekommen, weil ich besonders schön schreibe. Vor einigen Jahren ist mir aufgefallen, dass diejenigen Studierenden, die in meiner Vorlesung am Laptop mitschrieben, in der Prüfung oft schlechter abschnitten als die mit Papier und Stift.\n[Herr Ruprecht m] Dieser Eindruck hat uns zu einer Studie veranlasst. Zweihundert Studierende haben denselben Vortrag gehört, die eine Hälfte hat am Laptop mitgeschrieben, die andere mit der Hand. Eine Woche später haben wir alle befragt. Bei reinen Faktenfragen gab es kaum Unterschiede. Wenn es aber darum ging, Zusammenhänge zu erklären, waren die Handschreiber deutlich besser.\n[Herr Ruprecht m] Woran liegt das? Wer am Laptop tippt, schafft es, fast jedes Wort mitzuschreiben. Mit der Hand geht das nicht, dafür ist man zu langsam. Man muss also schon während des Zuhörens entscheiden, was wichtig ist, und es in eigenen Worten zusammenfassen. Genau diese Verarbeitung fördert das Verständnis. Die Langsamkeit, die wir der Handschrift vorwerfen, ist in Wahrheit ihr großer Vorteil.\n[Herr Ruprecht m] Nun werde ich oft gefragt, ob Kinder dann überhaupt noch die verbundene Schreibschrift lernen sollen. Hier muss ich manche von Ihnen enttäuschen: Für das Lernen ist es nach unseren Daten ziemlich egal, ob Kinder verbunden schreiben oder in Druckbuchstaben. Entscheidend ist, dass sie flüssig und ohne Anstrengung schreiben können. Wer über jeden Buchstaben nachdenken muss, hat keinen Kopf mehr für den Inhalt.\n[Herr Ruprecht m] Leider beobachten Lehrkräfte genau hier ein Problem. In einer Umfrage unter Grundschullehrkräften in unserem Bundesland gaben zwei Drittel an, dass immer mehr Kinder beim Schulanfang einen Stift nicht richtig halten können. Das liegt nicht an den Bildschirmen allein. Viele Kinder malen, basteln und kneten im Kindergartenalter einfach weniger als früher, und dadurch fehlt der Hand die Übung.\n[Herr Ruprecht m] Heißt das nun, wir sollten Laptops aus den Hörsälen und Tablets aus den Schulen verbannen? Nein, davon halte ich nichts. Digitale Geräte sind hervorragend, wenn es darum geht, Texte zu überarbeiten, Informationen zu suchen oder gemeinsam an einem Dokument zu arbeiten. Mein Rat lautet: Nutzen Sie jedes Werkzeug für das, was es gut kann. Notizen in einer Besprechung oder Vokabeln für den Spanischkurs? Mit der Hand. Den Bericht, den drei Kollegen bearbeiten sollen? Am Computer.\n[Herr Ruprecht m] Eine interessante Zwischenlösung sind übrigens Tablets mit einem digitalen Stift. In einem zweiten Versuch lagen die Ergebnisse damit fast genauso hoch wie beim Schreiben auf Papier, allerdings nur, wenn die automatische Umwandlung in Computerschrift ausgeschaltet war. Sobald die Teilnehmenden sahen, wie ihre Notizen sofort in ordentliche Druckbuchstaben verwandelt wurden, schrieben sie schneller und ungenauer.\n[Herr Ruprecht m] Zum Schluss habe ich eine kleine Aufgabe für Sie. Schreiben Sie in den nächsten zwei Wochen jeden Abend drei Sätze mit der Hand in ein Heft, und zwar darüber, was Sie an diesem Tag gelernt haben. Bringen Sie das Heft zu unserem nächsten Termin mit, dann sprechen wir über Ihre Erfahrungen. Vielen Dank für Ihre Aufmerksamkeit.",
+        "questions": [
+          {
+            "question": "Wie ist Herr Ruprecht auf sein Forschungsthema gekommen?",
+            "options": [
+              "durch eine Beobachtung bei seinen Studierenden",
+              "durch die unleserliche Schrift seiner Kinder",
+              "durch eine Anfrage der Volkshochschule"
+            ],
+            "correctIndex": 0,
+            "evidence": "Vor einigen Jahren ist mir aufgefallen, dass diejenigen Studierenden"
+          },
+          {
+            "question": "Was hat die Studie gezeigt?",
+            "options": [
+              "Wer am Laptop schrieb, konnte sich mehr Fakten merken.",
+              "Wer mit der Hand schrieb, konnte Zusammenhänge besser erklären.",
+              "Beide Gruppen schnitten insgesamt gleich gut ab."
+            ],
+            "correctIndex": 1,
+            "evidence": "waren die Handschreiber deutlich besser"
+          },
+          {
+            "question": "Warum fördert das Schreiben mit der Hand das Verständnis?",
+            "options": [
+              "Man merkt sich das Schriftbild der Wörter.",
+              "Man muss das Gehörte auswählen und zusammenfassen.",
+              "Man wird dabei weniger von Nachrichten abgelenkt."
+            ],
+            "correctIndex": 1,
+            "evidence": "Man muss also schon während des Zuhörens entscheiden, was wichtig ist"
+          },
+          {
+            "question": "Was sagt Herr Ruprecht über die verbundene Schreibschrift?",
+            "options": [
+              "Kinder sollten sie unbedingt weiter lernen.",
+              "Sie ist schwerer zu lesen als Druckschrift.",
+              "Sie bringt für das Lernen keinen besonderen Vorteil."
+            ],
+            "correctIndex": 2,
+            "evidence": "Für das Lernen ist es nach unseren Daten ziemlich egal"
+          },
+          {
+            "question": "Was berichten viele Grundschullehrkräfte?",
+            "options": [
+              "Viele Kinder können zu Schulbeginn einen Stift nicht richtig halten.",
+              "Die Kinder schreiben lieber auf dem Tablet als auf Papier.",
+              "Kinder mit viel Bildschirmzeit schreiben schlechter als andere."
+            ],
+            "correctIndex": 0,
+            "evidence": "dass immer mehr Kinder beim Schulanfang einen Stift nicht richtig halten können"
+          },
+          {
+            "question": "Was hält Herr Ruprecht von einem Verbot digitaler Geräte in Schulen und Hochschulen?",
+            "options": [
+              "Er hält es für die beste Lösung.",
+              "Er möchte es zuerst an einer Schule ausprobieren.",
+              "Er ist dagegen."
+            ],
+            "correctIndex": 2,
+            "evidence": "Nein, davon halte ich nichts."
+          },
+          {
+            "question": "Wann waren Tablets mit Stift fast so gut wie Papier?",
+            "options": [
+              "wenn die Teilnehmenden besonders schnell schrieben",
+              "wenn die Notizen anschließend ausgedruckt wurden",
+              "wenn die Schrift nicht automatisch umgewandelt wurde"
+            ],
+            "correctIndex": 2,
+            "evidence": "wenn die automatische Umwandlung in Computerschrift ausgeschaltet war"
+          },
+          {
+            "question": "Worum bittet Herr Ruprecht die Zuhörerinnen und Zuhörer?",
+            "options": [
+              "seine Handschrift zu bewerten",
+              "eine Zeit lang täglich etwas mit der Hand aufzuschreiben",
+              "an einer weiteren Studie teilzunehmen"
+            ],
+            "correctIndex": 1,
+            "evidence": "Schreiben Sie in den nächsten zwei Wochen jeden Abend drei Sätze mit der Hand in ein Heft"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "He noticed that students who took notes on a laptop „in der Prüfung oft schlechter abschnitten“. His children only appear in a joke about his own bad handwriting.",
+          "de": "Ihm ist aufgefallen, dass Studierende mit Laptop „in der Prüfung oft schlechter abschnitten“. Seine Kinder erwähnt er nur, weil sie seine eigene Schrift nicht lesen können."
+        },
+        {
+          "en": "For facts there were „kaum Unterschiede“, but when explaining connections „waren die Handschreiber deutlich besser“.",
+          "de": "Bei Faktenfragen gab es „kaum Unterschiede“, bei Zusammenhängen „waren die Handschreiber deutlich besser“."
+        },
+        {
+          "en": "Because you are slower, you must decide „was wichtig ist, und es in eigenen Worten zusammenfassen“. Distraction is not mentioned.",
+          "de": "Weil man langsamer ist, muss man entscheiden, „was wichtig ist“, und es „in eigenen Worten zusammenfassen“. Von Ablenkung ist nicht die Rede."
+        },
+        {
+          "en": "„Für das Lernen ist es nach unseren Daten ziemlich egal, ob Kinder verbunden schreiben oder in Druckbuchstaben.“ What matters is fluent writing.",
+          "de": "„Für das Lernen ist es … ziemlich egal, ob Kinder verbunden schreiben oder in Druckbuchstaben.“ Wichtig ist nur, flüssig zu schreiben."
+        },
+        {
+          "en": "Two thirds of the teachers said „dass immer mehr Kinder beim Schulanfang einen Stift nicht richtig halten können“. He adds that screens alone are not the cause.",
+          "de": "Zwei Drittel der Lehrkräfte sagen, „dass immer mehr Kinder beim Schulanfang einen Stift nicht richtig halten können“. Bildschirme allein sind nicht der Grund."
+        },
+        {
+          "en": "Asked whether laptops and tablets should be banned: „Nein, davon halte ich nichts.“ Each tool should be used for what it does well.",
+          "de": "Zum Verbot sagt er: „Nein, davon halte ich nichts.“ Jedes Werkzeug soll für das genutzt werden, was es gut kann."
+        },
+        {
+          "en": "Tablet results were almost as good „nur, wenn die automatische Umwandlung in Computerschrift ausgeschaltet war“. With conversion, people wrote faster and less carefully.",
+          "de": "Die Ergebnisse waren fast gleich gut, „nur, wenn die automatische Umwandlung in Computerschrift ausgeschaltet war“."
+        },
+        {
+          "en": "„Schreiben Sie in den nächsten zwei Wochen jeden Abend drei Sätze mit der Hand in ein Heft.“",
+          "de": "Er bittet: „Schreiben Sie in den nächsten zwei Wochen jeden Abend drei Sätze mit der Hand in ein Heft.“"
+        }
+      ]
+    },
+    "schreiben-1": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie lesen in einem Online-Forum zum Thema Arbeitswelt folgende Meldung:\n\n„Der Versicherungskonzern Nordhafen erlaubt seinen 3.500 Beschäftigten ab Januar, bis zu sechs Wochen im Jahr aus dem Ausland zu arbeiten, zum Beispiel aus einer Ferienwohnung in Spanien. Das Unternehmen hofft, so als Arbeitgeber attraktiver zu werden. Der Betriebsrat begrüßt die Freiheit, warnt aber, dass Teams auseinanderfallen könnten und Beschäftigte in Laboren, Werkstätten oder im Kundenservice vor Ort nicht davon profitieren.“\n\nSchreiben Sie einen Beitrag für das Forum.",
+            "leitpunkte": [
+              "Ihre Meinung zum Arbeiten aus dem Ausland",
+              "Gründe für Ihre Meinung",
+              "Folgen für die Zusammenarbeit im Team",
+              "Möglichkeiten, Beschäftigte ohne Bürotätigkeit fair zu behandeln"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 150,
+              "max": 200
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Say clearly whether you think working from abroad for several weeks is a good idea, give concrete reasons (flexibility and attractiveness on one side, reachability, time zones or data protection on the other), describe what it means for teamwork, and suggest how staff who cannot work remotely could be treated fairly. Only a text that misses the situation or hardly touches the Leitpunkte gets an E here and scores 0 overall; a missing or thin point only costs points.",
+          "de": "Sagen Sie klar, ob Sie mehrere Wochen Arbeit aus dem Ausland für sinnvoll halten, nennen Sie konkrete Gründe (Flexibilität und ein attraktiver Arbeitgeber auf der einen Seite, Erreichbarkeit, Zeitverschiebung oder Datenschutz auf der anderen), beschreiben Sie die Folgen für die Teamarbeit und schlagen Sie vor, wie man Beschäftigte, die nicht von unterwegs arbeiten können, fair behandeln könnte. Nur ein Text, der die Situation verfehlt oder die Leitpunkte kaum berührt, bekommt hier ein E und erhält insgesamt 0 Punkte; ein fehlender oder knapper Punkt kostet nur Punkte."
+        },
+        {
+          "en": "Refer to the news in your first sentence, give each point its own paragraph in a sensible order and finish with a short conclusion. Link your ideas with varied connectors such as zwar … aber, einerseits … andererseits, darüber hinaus or folglich.",
+          "de": "Beziehen Sie sich im ersten Satz auf die Meldung, behandeln Sie jeden Punkt in einem eigenen Absatz in einer sinnvollen Reihenfolge und schließen Sie mit einem kurzen Fazit. Verknüpfen Sie Ihre Gedanken mit abwechslungsreichen Konnektoren wie zwar … aber, einerseits … andererseits, darüber hinaus oder folglich."
+        },
+        {
+          "en": "Use precise vocabulary for the topic, for example Arbeitgeber, Beschäftigte, ortsunabhängig arbeiten, Erreichbarkeit, Zusammenhalt, Ausgleich, Gerechtigkeit. Vary the way you express your opinion (Ich bin davon überzeugt, dass …, Aus meiner Sicht …, Ich halte es für problematisch, …).",
+          "de": "Verwenden Sie genauen Wortschatz zum Thema, zum Beispiel Arbeitgeber, Beschäftigte, ortsunabhängig arbeiten, Erreichbarkeit, Zusammenhalt, Ausgleich, Gerechtigkeit. Variieren Sie Ihre Meinungsäußerungen (Ich bin davon überzeugt, dass …, Aus meiner Sicht …, Ich halte es für problematisch, …)."
+        },
+        {
+          "en": "Show B2 structures: subordinate clauses with obwohl, damit and solange, relative clauses (Beschäftigte, die im Labor arbeiten, …), Konjunktiv II for proposals (Man könnte zum Beispiel …) and the passive (Ein Ausgleich müsste geschaffen werden). Check verb position and adjective endings before you finish.",
+          "de": "Zeigen Sie B2-Strukturen: Nebensätze mit obwohl, damit und solange, Relativsätze (Beschäftigte, die im Labor arbeiten, …), Konjunktiv II für Vorschläge (Man könnte zum Beispiel …) und das Passiv (Ein Ausgleich müsste geschaffen werden). Prüfen Sie am Ende Verbstellung und Adjektivendungen."
+        }
+      ]
+    },
+    "schreiben-2": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie arbeiten in der Projektleitung einer Firma, die Messestände plant und aufbaut. Ein wichtiger Kunde, die Firma Seeberg Küchentechnik, hat sich bei Ihrem Abteilungsleiter, Herrn Petrović, beschwert: Der Stand, den Ihr Team auf der Möbelmesse aufgebaut hat, war erst zwei Stunden nach Messebeginn fertig. Herr Petrović bittet Sie um eine Stellungnahme. Schreiben Sie Herrn Petrović eine Nachricht.",
+            "leitpunkte": [
+              "Bedauern über die Verspätung",
+              "Gründe für die Verzögerung aus Ihrer Sicht",
+              "Was man dem Kunden als Entschädigung anbieten könnte",
+              "Vorschlag, wie sich so etwas künftig vermeiden lässt"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 100,
+              "max": 150
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four points: express regret about the delay, explain from your point of view what caused it (e.g. a late delivery or missing staff), suggest a concrete gesture for the customer, and propose a measure that prevents a repeat. Only a text that misses the situation or hardly touches the Leitpunkte gets an E here and scores 0 overall; a missing or thin point only costs points.",
+          "de": "Behandeln Sie alle vier Punkte: Drücken Sie Ihr Bedauern über die Verspätung aus, erklären Sie aus Ihrer Sicht, wie es dazu kam (zum Beispiel eine verspätete Lieferung oder fehlendes Personal), schlagen Sie eine konkrete Geste für den Kunden vor und nennen Sie eine Maßnahme, damit so etwas nicht wieder passiert. Nur ein Text, der die Situation verfehlt oder die Leitpunkte kaum berührt, bekommt hier ein E und erhält insgesamt 0 Punkte; ein fehlender oder knapper Punkt kostet nur Punkte."
+        },
+        {
+          "en": "Begin with Sehr geehrter Herr Petrović, and end with Mit freundlichen Grüßen and your name. Give each point its own short paragraph and link them with connectors such as zunächst, außerdem, deshalb, damit and in Zukunft.",
+          "de": "Beginnen Sie mit Sehr geehrter Herr Petrović, und enden Sie mit Mit freundlichen Grüßen und Ihrem Namen. Behandeln Sie jeden Punkt in einem eigenen kurzen Absatz und verbinden Sie sie mit Konnektoren wie zunächst, außerdem, deshalb, damit und in Zukunft."
+        },
+        {
+          "en": "Use precise work vocabulary, for example Aufbau, Lieferverzögerung, Zeitplan, Kunde, Preisnachlass, Ablauf, Puffer einplanen. Stay factual and polite: explain without blaming individual colleagues.",
+          "de": "Verwenden Sie genauen Wortschatz aus dem Berufsleben, zum Beispiel Aufbau, Lieferverzögerung, Zeitplan, Kunde, Preisnachlass, Ablauf, Puffer einplanen. Bleiben Sie sachlich und höflich: Erklären Sie, ohne einzelnen Kollegen die Schuld zu geben."
+        },
+        {
+          "en": "Use the past tenses correctly for what happened (Die Lieferung kam erst um …, Wir hatten … eingeplant), Konjunktiv II for suggestions (Wir könnten dem Kunden … anbieten, Es wäre sinnvoll, …) and subordinate clauses with weil, da and damit. Check verb position and case endings.",
+          "de": "Verwenden Sie die Vergangenheitsformen korrekt für das, was passiert ist (Die Lieferung kam erst um …, Wir hatten … eingeplant), den Konjunktiv II für Vorschläge (Wir könnten dem Kunden … anbieten, Es wäre sinnvoll, …) und Nebensätze mit weil, da und damit. Prüfen Sie Verbstellung und Kasusendungen."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Wählen Sie eines der beiden Themen und halten Sie einen Vortrag von etwa vier Minuten mit Einleitung, Hauptteil und Schluss. Danach stellt Ihnen Ihr Partner / Ihre Partnerin Fragen.",
+        "materials": [
+          {
+            "title": "Thema 1: Urlaub in der Nähe statt Fernreise?",
+            "points": [
+              "Beschreiben Sie verschiedene Arten, Urlaub in der eigenen Region zu machen.",
+              "Erläutern Sie eine davon genauer.",
+              "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+              "Gehen Sie auch auf die Situation in Ihrem Heimatland ein."
+            ]
+          },
+          {
+            "title": "Thema 2: Selbst kochen – eine Fähigkeit, die verloren geht?",
+            "points": [
+              "Beschreiben Sie verschiedene Möglichkeiten, sich im Alltag zu ernähren, ohne selbst zu kochen.",
+              "Erläutern Sie eine davon genauer.",
+              "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+              "Gehen Sie auch auf die Situation in Ihrem Heimatland ein."
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1, dem Vortrag. Sie haben eines der beiden Themen gewählt. Nennen Sie bitte zuerst Ihr Thema und halten Sie dann einen Vortrag von etwa vier Minuten. Achten Sie auf Einleitung, Hauptteil und Schluss. Anschließend stellt Ihnen Ihr Partner Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Yusuf",
+          "gender": "m",
+          "profile": "Yusuf ist 41, arbeitet als Busfahrer bei den Stadtwerken in Emden und hat eine Tochter im Grundschulalter. Seit die Flugpreise gestiegen sind, verbringt die Familie ihre Ferien meistens mit dem Fahrrad an der Nordseeküste. Gekocht wird bei ihm fast jeden Abend frisch, weil seine Mutter es ihm früh beigebracht hat. Er hört aufmerksam zu und stellt danach ein bis zwei gezielte Fragen, zum Beispiel nach einem konkreten Erlebnis oder nach einer Empfehlung."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Name your topic, then cover all four points: describe several options, explain one of them in more detail, weigh up the advantages and disadvantages, include your home country, and end with a conclusion before answering Yusuf's questions.",
+          "de": "Nenne dein Thema und geh dann auf alle vier Punkte ein: mehrere Möglichkeiten beschreiben, eine genauer erläutern, Vor- und Nachteile abwägen, dein Heimatland einbeziehen, und schließ mit einem Fazit, bevor du Yusufs Fragen beantwortest."
+        },
+        {
+          "en": "Give your talk a clear introduction, main part and conclusion and signal each transition: „Ich möchte heute über … sprechen.“, „Ein weiterer Aspekt ist …“, „Abschließend lässt sich sagen …“.",
+          "de": "Gib deinem Vortrag eine klare Einleitung, einen Hauptteil und einen Schluss und mach jeden Übergang deutlich: „Ich möchte heute über … sprechen.“, „Ein weiterer Aspekt ist …“, „Abschließend lässt sich sagen …“."
+        },
+        {
+          "en": "Use precise words for your topic instead of general ones (for travel e.g. Anreise, Unterkunft, Ausflugsziel, klimafreundlich; for food e.g. Fertiggericht, Lieferdienst, Kantine, Zutaten) and vary your phrases for evaluating: „Ein großer Vorteil besteht darin, dass …“, „Man darf aber nicht übersehen, dass …“.",
+          "de": "Benutze genaue Wörter zu deinem Thema statt allgemeiner (beim Reisen z. B. Anreise, Unterkunft, Ausflugsziel, klimafreundlich; beim Essen z. B. Fertiggericht, Lieferdienst, Kantine, Zutaten) und variiere deine Redemittel zum Bewerten: „Ein großer Vorteil besteht darin, dass …“, „Man darf aber nicht übersehen, dass …“."
+        },
+        {
+          "en": "Use a range of structures correctly: relative clauses, the passive („In meinem Heimatland wird … oft …“), comparisons (je … desto) and connectors such as nicht nur … sondern auch, trotzdem and stattdessen.",
+          "de": "Benutze verschiedene Strukturen korrekt: Relativsätze, das Passiv („In meinem Heimatland wird … oft …“), Vergleiche (je … desto) und Konnektoren wie nicht nur … sondern auch, trotzdem und stattdessen."
+        },
+        {
+          "en": "Speak freely for about four minutes at an even pace; stress the key words of each point and pause briefly between the parts of your talk.",
+          "de": "Sprich etwa vier Minuten frei und in gleichmäßigem Tempo; betone die Schlüsselwörter jedes Punktes und mach zwischen den Teilen deines Vortrags kurze Pausen."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie diskutieren mit Ihrem Partner / Ihrer Partnerin über die Frage: „Sollten Werbeplakate auf öffentlichen Straßen und Plätzen verboten werden?“ Begründen Sie Ihre Meinung und gehen Sie auf die Argumente Ihres Partners / Ihrer Partnerin ein.",
+        "materials": [
+          {
+            "title": "Diskussion: Städte ohne Plakatwerbung?",
+            "points": [
+              "Ein ruhigeres, schöneres Stadtbild",
+              "Einnahmen der Städte aus der Werbung",
+              "Werbung, die sich an Kinder richtet",
+              "Informationen über Konzerte, Theater und Vereine"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2. Sie diskutieren jetzt über die Frage: „Sollten Werbeplakate auf öffentlichen Straßen und Plätzen verboten werden?“ Die Stichpunkte auf dem Blatt helfen Ihnen. Begründen Sie Ihre Meinung und reagieren Sie auf die Argumente Ihrer Partnerin. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Ingrid",
+          "gender": "f",
+          "profile": "Ingrid ist 57 und leitet ein kleines Stadtteiltheater in Erlangen. Sie ist gegen ein vollständiges Verbot: Ihr Theater macht seine Aufführungen vor allem mit Plakaten bekannt, und sie weiß, dass die Stadt mit den Werbeflächen Geld für Bushaltestellen verdient. Große Bildschirme mit wechselnder Werbung findet sie allerdings auch störend. Sie argumentiert ruhig und sachlich, hört genau zu und wäre bereit, einem Kompromiss wie einem Verbot nur für kommerzielle Werbung oder nur in der Nähe von Schulen zuzustimmen."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Take a clear position on banning billboards, support it with reasons and examples, discuss the points on the sheet (cityscape, city income, advertising aimed at children, cultural information), respond to Ingrid's objections and work towards a result.",
+          "de": "Bezieh klar Stellung zu einem Verbot von Werbeplakaten, begründe sie mit Argumenten und Beispielen, sprich über die Punkte auf dem Blatt (Stadtbild, Einnahmen der Stadt, Werbung für Kinder, Informationen über Kultur), geh auf Ingrids Einwände ein und arbeite auf ein Ergebnis hin."
+        },
+        {
+          "en": "Take up your partner's arguments explicitly („Da hast du einen wichtigen Punkt angesprochen, aber …“, „Das sehe ich etwas anders, weil …“) and steer towards a result: „Wie wäre es, wenn wir uns darauf einigen, dass …?“",
+          "de": "Greif die Argumente deiner Partnerin ausdrücklich auf („Da hast du einen wichtigen Punkt angesprochen, aber …“, „Das sehe ich etwas anders, weil …“) und steuere auf ein Ergebnis zu: „Wie wäre es, wenn wir uns darauf einigen, dass …?“"
+        },
+        {
+          "en": "Use varied phrases for agreeing, disagreeing and weighing up, and the key vocabulary of the topic (Werbefläche, Stadtbild, Einnahmen, Konsum, Kulturveranstaltung) rather than repeating „gut“ and „schlecht“.",
+          "de": "Benutze abwechslungsreiche Redemittel für Zustimmung, Widerspruch und Abwägen und den wichtigen Wortschatz des Themas (Werbefläche, Stadtbild, Einnahmen, Konsum, Kulturveranstaltung), statt „gut“ und „schlecht“ zu wiederholen."
+        },
+        {
+          "en": "Use the Konjunktiv II for hypotheses („Wenn es keine Plakate mehr gäbe, würde …“), two-part connectors (zwar … aber, sowohl … als auch) and correct word order in subordinate clauses.",
+          "de": "Benutze den Konjunktiv II für Hypothesen („Wenn es keine Plakate mehr gäbe, würde …“), zweiteilige Konnektoren (zwar … aber, sowohl … als auch) und die richtige Wortstellung in Nebensätzen."
+        },
+        {
+          "en": "Stress the words that carry your argument and use intonation to show contrast and to signal that you are taking up your partner's point.",
+          "de": "Betone die Wörter, die dein Argument tragen, und zeig mit der Intonation Gegensätze und dass du den Punkt deiner Partnerin aufgreifst."
+        }
+      ]
+    }
+  }
+}

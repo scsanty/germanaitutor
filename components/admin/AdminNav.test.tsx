@@ -20,6 +20,7 @@ describe('AdminNav', () => {
     expect(await screen.findByRole('link', { name: 'Notifications 3 unread' })).toHaveAttribute('href', '/admin/notifications');
     expect(screen.getByRole('option', { name: 'Notifications (3 unread)' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Settings' })).toHaveAttribute('href', '/admin/settings');
+    expect(screen.getByRole('link', { name: 'Exams' })).toHaveAttribute('href', '/admin/exams');
     expect(fetchMock).toHaveBeenCalledWith('/api/admin/notifications/count');
 
     act(() => {

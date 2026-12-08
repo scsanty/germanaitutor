@@ -82,4 +82,29 @@ describe('errorLogService', () => {
       INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('one', 'm1'), ('two', 'm2'), ('early', 'm1');`);
     expect(createErrorLogService(db).lessonFor('comparison', 'generic', 'B1')?.id).toBe('early');
   });
+  it('counts only the mistakes since a given time (S13), and maps them to lesson links or drill topics', () => {
+    const db = createDbClient(':memory:');
+    db.exec(`INSERT INTO milestones (id, track, level, title, title_de, difficulty_rank) VALUES ('m', 'telc', 'B1', 'M', 'M', 1);
+      INSERT INTO lessons (id, track, source_level, skill, title, title_de) VALUES ('b1-adj', 'telc', 'B1', 'grammar', 'Adjective endings after articles', 'Adjektivdeklination');
+      INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('b1-adj', 'm');`);
+    let now = new Date('2026-09-30T09:00:00Z');
+    const log = createErrorLogService(db, { now: () => now });
+    log.record('lesson', [{ category: 'genitive', wrong: 'wegen dem Regen', right: 'wegen des Regens' }]);
+    now = new Date('2026-09-30T10:30:00Z');
+    log.record('teil', [
+      { category: 'adjective_endings', wrong: 'ein gute Idee', right: 'eine gute Idee' },
+      { category: 'perfect_auxiliary', wrong: 'habe gegangen', right: 'bin gegangen' },
+      { category: 'adjective_endings', wrong: 'mit gute Freunden', right: 'mit guten Freunden' },
+    ]);
+    const since = new Date('2026-09-30T10:00:00Z');
+    expect(log.topMistakes(5, since).map((m) => [m.category.id, m.count])).toEqual([
+      ['adjective_endings', 2],
+      ['perfect_auxiliary', 1],
+    ]);
+    const items = log.topMistakeItems({ since, track: 'telc', level: 'B1', language: 'de' });
+    expect(items[0]).toMatchObject({ categoryId: 'adjective_endings', count: 2, lesson: { id: 'b1-adj', title: 'Adjektivdeklination' }, drillTopic: null });
+    expect(items[1]).toMatchObject({ categoryId: 'perfect_auxiliary', lesson: null, drillTopic: expect.any(String) });
+    // Without `since`, the last 30 days (the Dashboard card).
+    expect(log.topMistakeItems({ track: 'telc', level: 'B1', language: 'en' }).map((i) => i.categoryId)).toContain('genitive');
+  });
 });

@@ -1,6 +1,8 @@
 import type Database from 'better-sqlite3';
 import { TAXONOMY, keywordMatches, normalizeCategory, type ErrorCategory } from '../errors/taxonomy';
 import { trimSnippet } from '../errors/snippets';
+import type { ContentLanguage, LocalizedText } from '../i18n/localizedText';
+import { createContentText } from './contentText';
 
 // Spec: Error Log. Cross-module record of mistakes (lessons, Teil, Freestyle, later Speaking).
 export type ErrorSource = 'lesson' | 'teil' | 'freestyle_chat' | 'freestyle_writing' | 'speaking';
@@ -15,6 +17,18 @@ export interface TopMistake {
   category: ErrorCategory;
   count: number;
   example: { wrong: string; right: string };
+}
+
+// A top mistake as the Dashboard card and the exam focus points show it (S13): a grammar lesson of the given
+// track and level, else a grammar-drill topic for the Freestyle link.
+export interface TopMistakeItem {
+  categoryId: string;
+  label: LocalizedText;
+  count: number;
+  example: { wrong: string; right: string };
+  lesson: { id: string; title: string } | null;
+  // Set only when no lesson matches the level: a grammar-drill topic for the Freestyle link.
+  drillTopic: string | null;
 }
 
 export interface ErrorLogDeps {
@@ -38,8 +52,9 @@ export function createErrorLogService(db: Database.Database, deps: ErrorLogDeps 
     })();
   }
 
-  function topMistakes(limit = 5): TopMistake[] {
-    const since = new Date(now().getTime() - WINDOW_MS).toISOString();
+  // The last 30 days, or (S13) everything since `from`, such as an exam sitting's start.
+  function topMistakes(limit = 5, from?: Date): TopMistake[] {
+    const since = (from ?? new Date(now().getTime() - WINDOW_MS)).toISOString();
     const rows = db
       .prepare(
         `SELECT category, COUNT(*) AS n FROM error_log WHERE created_at >= ?
@@ -94,7 +109,29 @@ export function createErrorLogService(db: Database.Database, deps: ErrorLogDeps 
     return bestLesson(categoryId, null);
   }
 
-  return { record, topMistakes, lessonFor, anyLessonFor };
+  function topMistakeItems(opts: { since?: Date; track: string; level: string; language: ContentLanguage; limit?: number }): TopMistakeItem[] {
+    const text = createContentText(db);
+    return topMistakes(opts.limit ?? 5, opts.since).map((m) => {
+      const lesson = lessonFor(m.category.id, opts.track, opts.level);
+      // A grammar lesson title from anywhere (the drill lists lesson titles), else the German label as a free topic.
+      const drillTopic = lesson
+        ? null
+        : (() => {
+            const any = anyLessonFor(m.category.id);
+            return any ? text.lessonTitle(any.id, opts.language) : m.category.label.de;
+          })();
+      return {
+        categoryId: m.category.id,
+        label: m.category.label,
+        count: m.count,
+        example: m.example,
+        drillTopic,
+        lesson: lesson ? { id: lesson.id, title: text.lessonTitle(lesson.id, opts.language) } : null,
+      };
+    });
+  }
+
+  return { record, topMistakes, topMistakeItems, lessonFor, anyLessonFor };
 }
 
 export type ErrorLogService = ReturnType<typeof createErrorLogService>;

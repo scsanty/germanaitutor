@@ -6,7 +6,7 @@
   "sources": [],
   "blocks": [
     { "id": "written", "title": { "en": "Written exam", "de": "Schriftliche Prüfung" }, "minutes": 87, "partIds": ["lesen-1", "lesen-2", "hoeren-1", "hoeren-2", "schreiben"], "passRatio": 0.6 },
-    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 11, "partIds": ["sprechen-1", "sprechen-2"], "passRatio": 0.6 }
+    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 11, "partIds": ["sprechen-1", "sprechen-2"], "passRatio": 0.6, "prepMinutes": 15 }
   ],
   "parts": [
     { "id": "lesen-1", "skill": "reading", "title": { "en": "Reading Part 1", "de": "Lesen Teil 1" }, "taskType": "matching", "items": 7, "points": 20, "minutes": 15, "instructions": "Lesen Sie die Texte 1–7 und die Überschriften. Das sind Texte (ca. 80–120 Wörter). Welche Überschrift passt zu welchem Text? Sie können jede Überschrift nur einmal verwenden. Zwei Überschriften passen nicht." },

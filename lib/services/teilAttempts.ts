@@ -9,7 +9,7 @@ export interface AttemptRow {
   format_id: string;
   part_id: string;
   set_id: string | null;
-  kind: 'practice' | 'mock';
+  kind: 'practice' | 'mock' | 'exam';
   mock_id: string | null;
   score: number | null;
   max_score: number | null;

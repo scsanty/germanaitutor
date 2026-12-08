@@ -1,0 +1,752 @@
+{
+  "examId": "goethe-a1__x1",
+  "formatId": "goethe-a1",
+  "version": "3",
+  "parts": {
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Mann m] Entschuldigung, fährt die Straßenbahn Linie drei zum Zoo?\n[Frau f] Nein, die Drei fährt zum Hauptbahnhof.\n[Mann m] Und die Acht?\n[Frau f] Die Acht auch nicht. Zum Zoo fahren Sie mit der Sieben. Die Haltestelle ist da vorne.\n[Ansage f] Text 2.\n[Frau f] Entschuldigung, was kostet diese Tasche?\n[Verkäufer m] Die rote Tasche? Die kostet neunundzwanzig Euro.\n[Frau f] Und die schwarze?\n[Verkäufer m] Die schwarze ist größer. Sie kostet fünfunddreißig Euro.\n[Frau f] Die schwarze ist schön. Die nehme ich.\n[Ansage f] Text 3.\n[Mann m] Kommt die neue Kollegin aus Polen?\n[Frau f] Nein. Sie spricht sehr gut Polnisch, ihr Mann ist aus Warschau. Aber sie kommt aus Rumänien.\n[Mann m] Und wohnt sie schon lange in Deutschland?\n[Frau f] Nein, erst seit drei Monaten.\n[Ansage f] Text 4.\n[Mann m] Schatz, wo ist meine Brille? Liegt sie auf dem Tisch?\n[Frau f] Nein, da ist sie nicht. Und in deiner Tasche ist sie auch nicht, da habe ich schon gesucht.\n[Frau f] Ah, hier ist sie! Im Bad, neben dem Spiegel.\n[Mann m] Danke, Schatz!\n[Ansage f] Text 5.\n[Mann m] Fährst du heute mit dem Fahrrad zur Arbeit?\n[Frau f] Nein, es regnet zu stark. Und das Auto hat heute mein Mann.\n[Frau f] Ich nehme den Bus. Er fährt um Viertel nach sieben.\n[Ansage f] Text 6.\n[Frau f] Anna, wann ist eure Hochzeit? Im Juni?\n[Anna f] Nein, im Juni haben wir keinen Raum für das Fest gefunden. Und im Juli sind wir im Urlaub.\n[Anna f] Wir heiraten im September.\n[Frau f] Oh, schön! Im September ist das Wetter oft noch gut.",
+        "questions": [
+          {
+            "question": "Mit welcher Linie fährt der Mann zum Zoo?",
+            "options": [
+              "mit der Drei",
+              "mit der Sieben",
+              "mit der Acht"
+            ],
+            "correctIndex": 1,
+            "evidence": "Zum Zoo fahren Sie mit der Sieben."
+          },
+          {
+            "question": "Wie viel bezahlt die Frau für die Tasche?",
+            "options": [
+              "25 Euro",
+              "29 Euro",
+              "35 Euro"
+            ],
+            "correctIndex": 2,
+            "evidence": "Sie kostet fünfunddreißig Euro."
+          },
+          {
+            "question": "Woher kommt die neue Kollegin?",
+            "options": [
+              "aus Rumänien",
+              "aus Polen",
+              "aus Ungarn"
+            ],
+            "correctIndex": 0,
+            "evidence": "Aber sie kommt aus Rumänien."
+          },
+          {
+            "question": "Wo ist die Brille?",
+            "options": [
+              "auf dem Tisch",
+              "im Bad",
+              "in der Tasche"
+            ],
+            "correctIndex": 1,
+            "evidence": "Im Bad, neben dem Spiegel."
+          },
+          {
+            "question": "Wie fährt die Frau heute zur Arbeit?",
+            "options": [
+              "mit dem Bus",
+              "mit dem Fahrrad",
+              "mit dem Auto"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ich nehme den Bus."
+          },
+          {
+            "question": "Wann heiratet Anna?",
+            "options": [
+              "im Juni",
+              "im Juli",
+              "im September"
+            ],
+            "correctIndex": 2,
+            "evidence": "Wir heiraten im September."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Line 3 goes to the main station and line 8 does not go there either: \"Zum Zoo fahren Sie mit der Sieben.\"",
+          "de": "Die Drei fährt zum Hauptbahnhof, die Acht auch nicht zum Zoo: „Zum Zoo fahren Sie mit der Sieben.“"
+        },
+        {
+          "en": "The red bag costs 29 euros, but she takes the black one: \"Sie kostet fünfunddreißig Euro.\" … \"Die schwarze ist schön. Die nehme ich.\"",
+          "de": "Die rote Tasche kostet 29 Euro, aber die Frau nimmt die schwarze: „Sie kostet fünfunddreißig Euro.“ … „Die nehme ich.“"
+        },
+        {
+          "en": "She speaks Polish and her husband is from Warsaw, but: \"Aber sie kommt aus Rumänien.\"",
+          "de": "Sie spricht Polnisch und ihr Mann ist aus Warschau, aber: „Aber sie kommt aus Rumänien.“"
+        },
+        {
+          "en": "The glasses are not on the table and not in his bag: \"Im Bad, neben dem Spiegel.\"",
+          "de": "Die Brille ist nicht auf dem Tisch und nicht in der Tasche: „Im Bad, neben dem Spiegel.“"
+        },
+        {
+          "en": "It is raining too hard for the bike and her husband has the car: \"Ich nehme den Bus.\"",
+          "de": "Es regnet zu stark für das Fahrrad, und ihr Mann hat das Auto: „Ich nehme den Bus.“"
+        },
+        {
+          "en": "Not in June (no room for the party) and not in July (holiday): \"Wir heiraten im September.\"",
+          "de": "Nicht im Juni (kein Raum für das Fest) und nicht im Juli (Urlaub): „Wir heiraten im September.“"
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter station\n[Ansage f] Text 1.\n[Sprecher m] Achtung, eine Gleisänderung: Der Regionalexpress nach Hamburg, Abfahrt vierzehn Uhr fünfundzwanzig, fährt heute nicht von Gleis sieben.\n[Sprecher m] Der Zug fährt heute von Gleis neun ab. Wir bitten um Entschuldigung.\n[Ansage f] Text 2.\n[Sprecherin f] Liebe Kundinnen und Kunden, der kleine Max, fünf Jahre alt, sucht seine Mama.\n[Sprecherin f] Frau Schneider, bitte kommen Sie zur Kasse im Erdgeschoss. Max wartet dort auf Sie.\n[Ansage f] Text 3.\n[Sprecher m] Eine Information für alle Fahrgäste: Am Wochenende fährt die U-Bahn-Linie zwei nicht zwischen Marktplatz und Universität.\n[Sprecher m] Bitte nehmen Sie den Bus. Er fährt alle zehn Minuten.\n[Ansage f] Text 4.\n[Sprecherin f] Liebe Gäste, unser Film beginnt in fünf Minuten.\n[Sprecherin f] Bitte machen Sie jetzt Ihre Handys aus. Vielen Dank und viel Spaß!",
+        "questions": [
+          {
+            "question": "Der Zug nach Hamburg fährt heute von Gleis sieben.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Der Zug fährt heute von Gleis neun ab."
+          },
+          {
+            "question": "Frau Schneider soll ins Erdgeschoss kommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Frau Schneider, bitte kommen Sie zur Kasse im Erdgeschoss."
+          },
+          {
+            "question": "Am Wochenende fährt die U-Bahn wie immer bis zur Universität.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Am Wochenende fährt die U-Bahn-Linie zwei nicht zwischen Marktplatz und Universität."
+          },
+          {
+            "question": "Die Gäste sollen das Telefon ausschalten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Bitte machen Sie jetzt Ihre Handys aus."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The train does not leave from platform 7 today: \"Der Zug fährt heute von Gleis neun ab.\"",
+          "de": "Der Zug fährt heute nicht von Gleis sieben: „Der Zug fährt heute von Gleis neun ab.“"
+        },
+        {
+          "en": "Max waits at the till on the ground floor: \"Frau Schneider, bitte kommen Sie zur Kasse im Erdgeschoss.\"",
+          "de": "Max wartet an der Kasse im Erdgeschoss: „Frau Schneider, bitte kommen Sie zur Kasse im Erdgeschoss.“"
+        },
+        {
+          "en": "At the weekend the underground does not run between Marktplatz and the university; there is a bus instead: \"Am Wochenende fährt die U-Bahn-Linie zwei nicht zwischen Marktplatz und Universität.\"",
+          "de": "Am Wochenende fährt die U-Bahn nicht bis zur Universität, man nimmt den Bus: „Am Wochenende fährt die U-Bahn-Linie zwei nicht zwischen Marktplatz und Universität.“"
+        },
+        {
+          "en": "The guests must switch off their phones: \"Bitte machen Sie jetzt Ihre Handys aus.\"",
+          "de": "Die Gäste sollen die Handys ausmachen: „Bitte machen Sie jetzt Ihre Handys aus.“"
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Mitarbeiter m] Guten Tag, Frau Haddad, hier ist die Autowerkstatt Brandt. Ihr Auto ist fertig. Wir haben auch das Licht repariert.\n[Mitarbeiter m] Darum kostet die Reparatur jetzt nicht hundertvierzig, sondern zweihundertvierzig Euro. Sie können das Auto heute bis achtzehn Uhr abholen.\n[Ansage f] Text 2.\n[Ben m] Hallo Mira, hier ist Ben. Wir wollen doch morgen zusammen joggen. Aber im Park ist morgen ein Stadtfest, da können wir nicht laufen.\n[Ben m] Treffen wir uns am Fluss, an der Brücke? Die Zeit bleibt gleich, um neun Uhr. Bis morgen!\n[Ansage f] Text 3.\n[Mitarbeiterin f] Guten Tag, Herr Costa, hier ist der Fußballverein Blau-Weiß. Ihr Sohn Pedro möchte bei uns spielen. Montags und mittwochs trainieren bei uns die Großen.\n[Mitarbeiterin f] Das Training für Kinder ist dienstags und donnerstags, von fünf bis sechs Uhr. Am Samstag gibt es manchmal Spiele. Auf Wiederhören!\n[Ansage f] Text 4.\n[Mitarbeiter m] Guten Tag, Frau Weiß, hier ist der Paketdienst Blitz. Wir waren heute um zehn Uhr bei Ihnen, aber Sie waren nicht zu Hause. Ihre Nachbarin war auch nicht da.\n[Mitarbeiter m] Ihr Paket ist jetzt im Kiosk in der Bahnhofstraße. Sie können es dort ab morgen abholen. Sie brauchen Ihren Ausweis.\n[Ansage f] Text 5.\n[Frau f] Hallo Herr Nowak, hier ist Frau Busch, Ihre Vermieterin. Am Samstag kommen die Maler und machen das Treppenhaus neu.\n[Frau f] Bitte nehmen Sie bis Freitag Ihre Schuhe und den Schuhschrank aus dem Treppenhaus. Helfen müssen Sie nicht. Danke!",
+        "questions": [
+          {
+            "question": "Was muss Frau Haddad für die Reparatur bezahlen?",
+            "options": [
+              "140 Euro",
+              "240 Euro",
+              "420 Euro"
+            ],
+            "correctIndex": 1,
+            "evidence": "Darum kostet die Reparatur jetzt nicht hundertvierzig, sondern zweihundertvierzig Euro."
+          },
+          {
+            "question": "Wo möchte Ben Mira treffen?",
+            "options": [
+              "im Park",
+              "am Bahnhof",
+              "an der Brücke"
+            ],
+            "correctIndex": 2,
+            "evidence": "Treffen wir uns am Fluss, an der Brücke?"
+          },
+          {
+            "question": "Wann ist das Training für Pedro?",
+            "options": [
+              "dienstags und donnerstags",
+              "montags und mittwochs",
+              "nur am Samstag"
+            ],
+            "correctIndex": 0,
+            "evidence": "Das Training für Kinder ist dienstags und donnerstags, von fünf bis sechs Uhr."
+          },
+          {
+            "question": "Wo ist das Paket jetzt?",
+            "options": [
+              "bei der Nachbarin",
+              "auf der Post",
+              "im Kiosk"
+            ],
+            "correctIndex": 2,
+            "evidence": "Ihr Paket ist jetzt im Kiosk in der Bahnhofstraße."
+          },
+          {
+            "question": "Was soll Herr Nowak machen?",
+            "options": [
+              "das Treppenhaus malen",
+              "seine Schuhe aus dem Treppenhaus nehmen",
+              "am Samstag zu Hause bleiben"
+            ],
+            "correctIndex": 1,
+            "evidence": "Bitte nehmen Sie bis Freitag Ihre Schuhe und den Schuhschrank aus dem Treppenhaus."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "They also repaired the lights, so the price is higher: \"Darum kostet die Reparatur jetzt nicht hundertvierzig, sondern zweihundertvierzig Euro.\"",
+          "de": "Die Werkstatt hat auch das Licht repariert: „Darum kostet die Reparatur jetzt nicht hundertvierzig, sondern zweihundertvierzig Euro.“"
+        },
+        {
+          "en": "They can't run in the park because of a street festival: \"Treffen wir uns am Fluss, an der Brücke?\"",
+          "de": "Im Park ist ein Stadtfest: „Treffen wir uns am Fluss, an der Brücke?“"
+        },
+        {
+          "en": "Monday and Wednesday are for the adults; Saturday is only for matches: \"Das Training für Kinder ist dienstags und donnerstags.\"",
+          "de": "Montags und mittwochs trainieren die Großen, am Samstag gibt es nur manchmal Spiele: „Das Training für Kinder ist dienstags und donnerstags.“"
+        },
+        {
+          "en": "The neighbour was not at home either: \"Ihr Paket ist jetzt im Kiosk in der Bahnhofstraße.\"",
+          "de": "Die Nachbarin war auch nicht da: „Ihr Paket ist jetzt im Kiosk in der Bahnhofstraße.“"
+        },
+        {
+          "en": "The painters do the work and he does not have to help: \"Bitte nehmen Sie bis Freitag Ihre Schuhe und den Schuhschrank aus dem Treppenhaus.\"",
+          "de": "Die Maler machen die Arbeit, Herr Nowak muss nicht helfen: „Bitte nehmen Sie bis Freitag Ihre Schuhe und den Schuhschrank aus dem Treppenhaus.“"
+        }
+      ]
+    },
+    "lesen-1": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Text 1\n\nLiebe Ines,\nich habe endlich eine neue Wohnung! Am Samstag ziehe ich um. Kannst du mir helfen? Wir fangen um 9 Uhr an. Kannst du um 9 Uhr da sein? Die neue Wohnung ist in der Bergstraße 14, im dritten Stock. Leider gibt es im Haus keinen Aufzug. Am Mittag bestelle ich Pizza für alle.\nViele Grüße\nSven\n\nText 2\n\nLiebe Nachbarinnen und Nachbarn,\nunsere Tochter Mila wird am Sonntag 18 Jahre alt. Wir feiern im Garten hinter dem Haus. Es wird vielleicht ein bisschen laut, das tut uns leid. Um 23 Uhr ist die Party zu Ende. Sie sind herzlich eingeladen: Kommen Sie gern ab 16 Uhr zu Kaffee und Kuchen!\nFamilie Hartmann, 1. Stock",
+        "questions": [
+          {
+            "question": "Sven zieht am Sonntag um.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Ines soll um 9 Uhr kommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Im Haus von Svens neuer Wohnung gibt es einen Aufzug.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Die Party ist im Garten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Die Nachbarn können am Nachmittag zur Feier kommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Sven moves on Saturday, not Sunday: \"Am Samstag ziehe ich um.\"",
+          "de": "Sven schreibt: „Am Samstag ziehe ich um.“ Er zieht nicht am Sonntag um. Das ist falsch."
+        },
+        {
+          "en": "Sven asks: \"Kannst du um 9 Uhr da sein?\"",
+          "de": "Sven fragt: „Kannst du um 9 Uhr da sein?“ Das ist richtig."
+        },
+        {
+          "en": "There is no lift: \"Leider gibt es im Haus keinen Aufzug.\"",
+          "de": "Sven schreibt: „Leider gibt es im Haus keinen Aufzug.“ Das ist falsch."
+        },
+        {
+          "en": "The family writes: \"Wir feiern im Garten hinter dem Haus.\"",
+          "de": "Familie Hartmann schreibt: „Wir feiern im Garten hinter dem Haus.“ Das ist richtig."
+        },
+        {
+          "en": "The neighbours are invited from 4 p.m.: \"Kommen Sie gern ab 16 Uhr zu Kaffee und Kuchen!\"",
+          "de": "Die Nachbarn sind eingeladen: „Kommen Sie gern ab 16 Uhr zu Kaffee und Kuchen!“ 16 Uhr ist am Nachmittag. Das ist richtig."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "1a) www.schwimmschule-delfin.de\nSchwimmschule Delfin: Schwimmkurse für Kinder von 4 bis 10 Jahren. Kleine Gruppen, nette Lehrer.\n\n1b) www.hallenbad-nord.de\nHallenbad Nord: Schwimmen lernen – auch mit 30, 50 oder 70! Kurse für Erwachsene jeden Mittwochabend.\n\n2a) www.fahrrad-speiche.de\nFahrradwerkstatt Speiche: Ihr Rad ist kaputt? Wir reparieren es schnell und billig.\n\n2b) www.radreisen-weit.de\nRadreisen Weit: Eine Woche mit dem Fahrrad an der Donau – mit Hotel und Frühstück.\n\n3a) www.wohnungsboerse-mitte.de\nWohnungsbörse Mitte: Wohnungen zur Miete, von 1 bis 4 Zimmern. Jeden Tag neue Angebote.\n\n3b) www.immobilien-krause.de\nImmobilien Krause: Häuser und Wohnungen zu kaufen – in der Stadt und auf dem Land.\n\n4a) www.sprachschule-wort.de\nSprachschule Wort: Deutschkurse von A1 bis C1. 12 Wochen, 380 Euro.\n\n4b) www.sprachcafe-weststadt.de\nSprachcafé im Stadtteilzentrum: Jeden Donnerstag sprechen Deutsche und Menschen aus anderen Ländern zusammen. Eintritt frei!\n\n5a) www.konditorei-suess.de\nKonditorei Süß: Torten für Hochzeit und Geburtstag. Bitte bestellen Sie zwei Tage vorher.\n\n5b) www.cafe-eck.de\nCafé Eck: Kaffee und Kuchen in unserem gemütlichen Café. Reservieren Sie einen Tisch!",
+        "questions": [
+          {
+            "question": "Sie sind 40 Jahre alt und möchten schwimmen lernen.",
+            "options": [
+              "a) www.schwimmschule-delfin.de",
+              "b) www.hallenbad-nord.de"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Ihr Fahrrad fährt nicht mehr. Sie brauchen schnell Hilfe.",
+            "options": [
+              "a) www.fahrrad-speiche.de",
+              "b) www.radreisen-weit.de"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Sie suchen eine Wohnung mit zwei Zimmern. Sie möchten sie mieten, nicht kaufen.",
+            "options": [
+              "a) www.wohnungsboerse-mitte.de",
+              "b) www.immobilien-krause.de"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Sie möchten mit Deutschen sprechen. Ein Kurs ist Ihnen zu teuer.",
+            "options": [
+              "a) www.sprachschule-wort.de",
+              "b) www.sprachcafe-weststadt.de"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Ihr Sohn hat nächste Woche Geburtstag. Sie möchten eine große Torte bestellen.",
+            "options": [
+              "a) www.konditorei-suess.de",
+              "b) www.cafe-eck.de"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Delfin only teaches children aged 4 to 10. Hallenbad Nord has \"Kurse für Erwachsene\".",
+          "de": "Die Schwimmschule Delfin hat nur Kurse „für Kinder von 4 bis 10 Jahren“. Das Hallenbad Nord hat „Kurse für Erwachsene“. Die Lösung ist b."
+        },
+        {
+          "en": "The bike is broken. Speiche writes: \"Wir reparieren es schnell und billig.\" Radreisen Weit sells bike holidays.",
+          "de": "Das Fahrrad ist kaputt. Speiche schreibt: „Wir reparieren es schnell und billig.“ Radreisen Weit macht Reisen. Die Lösung ist a."
+        },
+        {
+          "en": "You want to rent: the Wohnungsbörse has \"Wohnungen zur Miete, von 1 bis 4 Zimmern\". Krause sells houses and flats (\"zu kaufen\").",
+          "de": "Sie möchten mieten: Die Wohnungsbörse hat „Wohnungen zur Miete, von 1 bis 4 Zimmern“. Krause hat Wohnungen „zu kaufen“. Die Lösung ist a."
+        },
+        {
+          "en": "The course costs 380 euros. In the Sprachcafé Germans and people from other countries talk together, and it is free: \"Eintritt frei!\"",
+          "de": "Der Kurs kostet 380 Euro. Im Sprachcafé sprechen Deutsche und Menschen aus anderen Ländern zusammen: „Eintritt frei!“ Die Lösung ist b."
+        },
+        {
+          "en": "Konditorei Süß makes \"Torten für Hochzeit und Geburtstag\" to order. Café Eck only serves cake in the café.",
+          "de": "Die Konditorei Süß macht „Torten für Hochzeit und Geburtstag“, man bestellt sie vorher. Im Café Eck isst man Kuchen im Café. Die Lösung ist a."
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "1 – An einer Arztpraxis\nPraxis Dr. Huber\nWir machen Urlaub: vom 2. bis 16. August.\nIn dieser Zeit gehen Sie bitte zu Dr. Kühn, Lindenstraße 8.\n\n2 – Auf einem Spielplatz\nSpielplatz für Kinder bis 12 Jahre\nRauchen und Glasflaschen verboten!\n\n3 – An der Post\nPakete abholen: Schalter 3\nBriefmarken gibt es auch am Automaten vor dem Eingang – 24 Stunden am Tag.\n\n4 – Am Hallenbad\nFreitag von 18 bis 21 Uhr:\nSchwimmen nur für Frauen\n\n5 – An einem Blumenladen\nHeute wegen Krankheit geschlossen.\nAb morgen sind wir wieder von 8 bis 18 Uhr für Sie da.",
+        "questions": [
+          {
+            "question": "Am 10. August ist die Praxis von Dr. Huber geöffnet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Ein Kind mit 10 Jahren darf hier spielen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Sie können hier auch in der Nacht Briefmarken kaufen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Am Freitag um 19 Uhr können Männer hier schwimmen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Sie können morgen um 9 Uhr Blumen kaufen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The practice is on holiday \"vom 2. bis 16. August\". The 10th of August is in this time, so it is closed.",
+          "de": "Die Praxis macht Urlaub „vom 2. bis 16. August“. Der 10. August ist in dieser Zeit. Die Praxis ist geschlossen. Das ist falsch."
+        },
+        {
+          "en": "The playground is \"für Kinder bis 12 Jahre\". A ten-year-old may play there.",
+          "de": "Der Spielplatz ist „für Kinder bis 12 Jahre“. Ein Kind mit 10 Jahren darf dort spielen. Das ist richtig."
+        },
+        {
+          "en": "There is a stamp machine outside, open \"24 Stunden am Tag\", so also at night.",
+          "de": "Es gibt einen Automaten für Briefmarken vor dem Eingang, „24 Stunden am Tag“ – also auch in der Nacht. Das ist richtig."
+        },
+        {
+          "en": "On Friday from 6 to 9 p.m. swimming is \"nur für Frauen\". At 7 p.m. men cannot swim.",
+          "de": "Am Freitag von 18 bis 21 Uhr ist das Schwimmen „nur für Frauen“. Um 19 Uhr können Männer nicht schwimmen. Das ist falsch."
+        },
+        {
+          "en": "The shop is closed today, but: \"Ab morgen sind wir wieder von 8 bis 18 Uhr für Sie da.\" 9 a.m. is in this time.",
+          "de": "Heute ist der Laden geschlossen, aber: „Ab morgen sind wir wieder von 8 bis 18 Uhr für Sie da.“ 9 Uhr ist in dieser Zeit. Das ist richtig."
+        }
+      ]
+    },
+    "schreiben-1": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Ihre Freundin Ana Ferreira kommt aus Portugal. Sie möchte im Mai mit ihrem Sohn Rui eine Busreise nach Dresden machen. Rui ist neun Jahre alt. Ana und Rui möchten zusammen in einem Zimmer schlafen, sie brauchen also ein Doppelzimmer. Der Bus fährt am Bahnhof und am Rathausplatz ab. Ana wohnt am Rathausplatz und steigt dort ein. Am Samstagabend gibt es für die Reisegruppe ein Abendessen auf einem Schiff. Ana und Rui möchten gern mitessen. Sie helfen Ana und füllen das Formular aus.\n\nReisebüro Kaiser – Anmeldung Busreise nach Dresden (12. bis 14. Mai)\n\nFamilienname: Ferreira\nVorname: Ana\nAbendessen auf dem Schiff (ja oder nein?): {{1}}\nMitreisende Person (Vorname): {{2}}\nAlter der mitreisenden Person: {{3}}\nZimmer (Einzelzimmer oder Doppelzimmer?): {{4}}\nEinstieg (Bahnhof oder Rathausplatz?): {{5}}",
+        "gaps": [
+          {
+            "mode": "typed",
+            "answer": "ja",
+            "variants": [
+              "Ja",
+              "JA",
+              "ja, gern",
+              "Ja, gern",
+              "ja, bitte",
+              "Ja, bitte",
+              "ja gern",
+              "Ja gern"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "Rui",
+            "variants": [
+              "rui",
+              "RUI",
+              "Rui Ferreira",
+              "rui ferreira",
+              "Rui ferreira"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "9",
+            "variants": [
+              "neun",
+              "Neun",
+              "9 Jahre",
+              "neun Jahre",
+              "Neun Jahre",
+              "9 Jahre alt",
+              "neun Jahre alt",
+              "Neun Jahre alt",
+              "9 jahre",
+              "neun jahre"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "Doppelzimmer",
+            "variants": [
+              "doppelzimmer",
+              "Doppelzimmer.",
+              "ein Doppelzimmer",
+              "Ein Doppelzimmer",
+              "ein doppelzimmer",
+              "Ein doppelzimmer",
+              "DZ",
+              "ein DZ"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "Rathausplatz",
+            "variants": [
+              "rathausplatz",
+              "am Rathausplatz",
+              "Am Rathausplatz",
+              "am rathausplatz",
+              "Am rathausplatz",
+              "Rathausplatz.",
+              "der Rathausplatz",
+              "Der Rathausplatz"
+            ]
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "They want to join the dinner: \"Ana und Rui möchten gern mitessen.\"",
+          "de": "Sie möchten beim Abendessen dabei sein: „Ana und Rui möchten gern mitessen.“"
+        },
+        {
+          "en": "Ana travels with her son: \"mit ihrem Sohn Rui\". His first name is Rui.",
+          "de": "Ana reist „mit ihrem Sohn Rui“. Sein Vorname ist Rui."
+        },
+        {
+          "en": "The text says: \"Rui ist neun Jahre alt.\" Write 9 or neun.",
+          "de": "Im Text steht: „Rui ist neun Jahre alt.“ Schreiben Sie 9 oder neun."
+        },
+        {
+          "en": "They want one room together: \"sie brauchen also ein Doppelzimmer\".",
+          "de": "Sie möchten zusammen in einem Zimmer schlafen: „sie brauchen also ein Doppelzimmer“."
+        },
+        {
+          "en": "Ana gets on at the Rathausplatz: \"Ana wohnt am Rathausplatz und steigt dort ein.\"",
+          "de": "Ana steigt am Rathausplatz ein: „Ana wohnt am Rathausplatz und steigt dort ein.“"
+        }
+      ]
+    },
+    "schreiben-2": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie möchten im Sommer mit Ihrer Familie Urlaub in Garmisch machen. Sie brauchen ein Zimmer. Schreiben Sie dem Hotel Bergblick eine E-Mail.",
+            "leitpunkte": [
+              "Wann kommen Sie und wie lange bleiben Sie?",
+              "Wie viele Personen sind Sie?",
+              "Fragen Sie: Gibt es am Hotel Parkplätze?"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 24,
+              "max": 36
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Give the arrival date and the number of nights, e.g. \"Wir kommen am 3. August und bleiben vier Nächte.\"",
+          "de": "Nennen Sie den Tag der Ankunft und die Zahl der Nächte, z. B. „Wir kommen am 3. August und bleiben vier Nächte.“"
+        },
+        {
+          "en": "Say how many people come, e.g. \"Wir sind zwei Erwachsene und zwei Kinder.\"",
+          "de": "Sagen Sie, wie viele Personen kommen, z. B. „Wir sind zwei Erwachsene und zwei Kinder.“"
+        },
+        {
+          "en": "Ask a real question about parking, e.g. \"Gibt es am Hotel Parkplätze? Wir kommen mit dem Auto.\"",
+          "de": "Stellen Sie eine Frage zum Parken, z. B. „Gibt es am Hotel Parkplätze? Wir kommen mit dem Auto.“"
+        },
+        {
+          "en": "Write to a hotel in the Sie-form: start with \"Sehr geehrte Damen und Herren,\" and end with \"Mit freundlichen Grüßen\". Join sentences with \"und\" or \"aber\".",
+          "de": "Schreiben Sie an ein Hotel in der Sie-Form: Beginnen Sie mit „Sehr geehrte Damen und Herren,“ und enden Sie mit „Mit freundlichen Grüßen“. Verbinden Sie die Sätze mit „und“ oder „aber“."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie möchten im Sportverein einen Tenniskurs machen. Der Trainer schreibt die Daten der neuen Mitglieder auf. Stellen Sie sich vor. Danach buchstabieren Sie den Namen Ihrer Straße und nennen Ihre Postleitzahl.",
+        "materials": [
+          {
+            "title": "Stellen Sie sich vor",
+            "points": [
+              "Name?",
+              "Alter?",
+              "Land?",
+              "Wohnort?",
+              "Sprachen?",
+              "Beruf?",
+              "Hobby?"
+            ]
+          },
+          {
+            "title": "Danach",
+            "points": [
+              "Buchstabieren Sie den Namen Ihrer Straße.",
+              "Nennen Sie Ihre Postleitzahl."
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1. Sie melden sich für einen Tenniskurs an. Bitte stellen Sie sich vor: Name, Alter, Land, Wohnort, Sprachen, Beruf und Hobby. Danach buchstabieren Sie bitte Ihre Straße und sagen Ihre Postleitzahl. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Herr Brandl",
+          "gender": "m",
+          "profile": "Herr Brandl ist 52 und Tennistrainer im Sportverein Grün-Weiß. Er füllt die Anmeldung aus, ist locker und freundlich und spricht langsam. Fehlt ein Stichwort, fragt er kurz nach („Und was machen Sie beruflich?“, „Spielen Sie schon lange Tennis?“). Am Ende fragt er: „Wie schreibt man Ihre Straße?“ und „Wie ist Ihre Postleitzahl?“"
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Say something about all seven key words, then spell the name of your street letter by letter and say your postcode digit by digit or as a number.",
+          "de": "Sag etwas zu allen sieben Stichwörtern, buchstabiere dann den Namen deiner Straße Buchstabe für Buchstabe und nenne deine Postleitzahl."
+        },
+        {
+          "en": "Go through the key words in order and link your sentences with und, aber and dann: „Ich bin Ingenieurin, aber am Wochenende spiele ich gern Tennis.“",
+          "de": "Geh die Stichwörter der Reihe nach durch und verbinde deine Sätze mit und, aber und dann: „Ich bin Ingenieurin, aber am Wochenende spiele ich gern Tennis.“"
+        },
+        {
+          "en": "Learn the words you need about yourself, including one or two hobbies („Ich spiele gern Tennis und ich lese viel.“) and your languages.",
+          "de": "Lerne die Wörter, die du über dich brauchst, auch ein oder zwei Hobbys („Ich spiele gern Tennis und ich lese viel.“) und deine Sprachen."
+        },
+        {
+          "en": "Put the verb in second place: „Ich wohne in …“, „Ich spreche …“, „Meine Postleitzahl ist …“.",
+          "de": "Stell das Verb an die zweite Stelle: „Ich wohne in …“, „Ich spreche …“, „Meine Postleitzahl ist …“."
+        },
+        {
+          "en": "Practise the letters that sound alike (B/P, D/T, E/I) and ß („Eszett“) for spelling, and say the five digits of the postcode clearly.",
+          "de": "Übe beim Buchstabieren die Buchstaben, die ähnlich klingen (B/P, D/T, E/I), und das ß („Eszett“), und sprich die fünf Ziffern der Postleitzahl deutlich."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie und Ihr Partner / Ihre Partnerin haben Themen-Karten zum Thema „Essen und Trinken“. Auf jeder Karte steht ein Wort. Stellen Sie mit jedem Wort eine Frage und antworten Sie auf die Fragen Ihres Partners / Ihrer Partnerin.",
+        "materials": [
+          {
+            "title": "Themen-Karten „Essen und Trinken“ – Ihre Karten",
+            "points": [
+              "Obst",
+              "Restaurant",
+              "Kochen"
+            ]
+          },
+          {
+            "title": "Die Karten Ihres Partners / Ihrer Partnerin",
+            "points": [
+              "Kaffee",
+              "Supermarkt",
+              "Kuchen"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2. Unser Thema ist „Essen und Trinken“. Ziehen Sie eine Karte und fragen Sie Ihren Partner etwas zu dem Wort auf der Karte. Ihr Partner antwortet. Dann stellt Ihr Partner Ihnen eine Frage. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Diego",
+          "gender": "m",
+          "profile": "Diego ist 28, kommt aus Mexiko und arbeitet als Mechaniker in einer Autowerkstatt. Er isst jeden Tag Bananen und Äpfel, geht nur am Wochenende ins Restaurant und kocht abends gern scharfe Gerichte aus Mexiko. Er antwortet in kurzen, einfachen Sätzen und stellt zu seinen Karten Kaffee, Supermarkt und Kuchen je eine Frage."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Ask one question about each of your cards (Obst, Restaurant, Kochen) that fits the topic „Essen und Trinken“, and answer each of Diego’s questions about Kaffee, Supermarkt and Kuchen with a full sentence.",
+          "de": "Stell zu jeder deiner Karten (Obst, Restaurant, Kochen) eine Frage, die zum Thema „Essen und Trinken“ passt, und beantworte jede Frage von Diego zu Kaffee, Supermarkt und Kuchen mit einem ganzen Satz."
+        },
+        {
+          "en": "Listen to Diego’s answer and react briefly („Ah, interessant!“, „Ich auch.“) before you answer his question and take the next card.",
+          "de": "Hör Diegos Antwort zu und reagiere kurz („Ah, interessant!“, „Ich auch.“), bevor du seine Frage beantwortest und die nächste Karte nimmst."
+        },
+        {
+          "en": "Use the card word in your question and add words from the topic: „Welches Obst isst du gern?“, „Was kochst du am Wochenende?“",
+          "de": "Benutze das Wort von der Karte in deiner Frage und ergänze Wörter zum Thema: „Welches Obst isst du gern?“, „Was kochst du am Wochenende?“"
+        },
+        {
+          "en": "Start questions with a W-word or the verb („Gehst du oft ins Restaurant?“) and put the verb in second place in your answers („Ich trinke morgens Tee.“).",
+          "de": "Beginne Fragen mit einem W-Wort oder mit dem Verb („Gehst du oft ins Restaurant?“) und stell in deinen Antworten das Verb an die zweite Stelle („Ich trinke morgens Tee.“)."
+        },
+        {
+          "en": "Let your voice rise at the end of a yes/no question and fall at the end of a W-question and of your answers.",
+          "de": "Lass die Stimme am Ende einer Ja/Nein-Frage steigen und am Ende einer W-Frage und deiner Antworten fallen."
+        }
+      ]
+    },
+    "sprechen-3": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Im Deutschkurs sitzt Ihr Partner / Ihre Partnerin neben Ihnen. Auf jeder Karte ist ein Bild. Bitten Sie mit jeder Karte um etwas und antworten Sie, wenn Ihr Partner / Ihre Partnerin Sie um etwas bittet.",
+        "materials": [
+          {
+            "title": "Ihre Bildkarten",
+            "points": [
+              "Bild: ein Kugelschreiber",
+              "Bild: ein Wörterbuch",
+              "Bild: ein Fenster"
+            ]
+          },
+          {
+            "title": "Die Bildkarten Ihres Partners / Ihrer Partnerin",
+            "points": [
+              "Bild: ein Heft",
+              "Bild: eine Lampe",
+              "Bild: ein Radiergummi"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 3. Sie sind im Deutschkurs und sitzen nebeneinander. Auf Ihren Karten sind Bilder. Bitten Sie Ihre Partnerin mit Ihrer Karte um etwas. Ihre Partnerin reagiert. Dann bittet Ihre Partnerin Sie um etwas. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Nadia",
+          "gender": "f",
+          "profile": "Nadia ist 22, kommt aus Marokko und ist neu im Deutschkurs. Einen Kugelschreiber gibt sie gern, ein Wörterbuch hat sie heute nicht dabei, aber sie hat eine App auf dem Handy, und das Fenster macht sie gern auf. Ihre Bitten an Sie: kurz Ihr Heft ansehen, die Lampe anmachen, den Radiergummi leihen. Sie spricht langsam, freundlich und in kurzen Sätzen."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Make a polite request for each of your pictures (pen, dictionary, window) that fits the classroom, and react to each of Nadia’s requests (exercise book, lamp, rubber) with yes or with a polite reason why not.",
+          "de": "Formuliere zu jedem deiner Bilder (Kugelschreiber, Wörterbuch, Fenster) eine höfliche Bitte, die in den Deutschkurs passt, und reagiere auf jede Bitte von Nadia (Heft, Lampe, Radiergummi) mit Ja oder mit einem höflichen Grund, warum nicht."
+        },
+        {
+          "en": "Make your request, wait for Nadia’s answer, then react clearly to her request („Klar, hier bitte.“ or „Tut mir leid, …“) before you take the next card.",
+          "de": "Formuliere deine Bitte, warte auf Nadias Antwort und reagiere dann klar auf ihre Bitte („Klar, hier bitte.“ oder „Tut mir leid, …“), bevor du die nächste Karte nimmst."
+        },
+        {
+          "en": "Name the thing with its article and use a fitting verb: „den Kugelschreiber leihen“, „das Fenster aufmachen“, „die Lampe anmachen“.",
+          "de": "Nenne den Gegenstand mit Artikel und benutze ein passendes Verb: „den Kugelschreiber leihen“, „das Fenster aufmachen“, „die Lampe anmachen“."
+        },
+        {
+          "en": "Use „Kannst du bitte …?“ with the infinitive at the end („Kannst du bitte das Fenster aufmachen?“) or „Hast du …?“ / „Gib mir bitte …“.",
+          "de": "Benutze „Kannst du bitte …?“ mit dem Infinitiv am Ende („Kannst du bitte das Fenster aufmachen?“) oder „Hast du …?“ / „Gib mir bitte …“."
+        },
+        {
+          "en": "Speak in a friendly tone and stress the important word: „Kannst du bitte das FENSTER aufmachen?“",
+          "de": "Sprich in einem freundlichen Ton und betone das wichtige Wort: „Kannst du bitte das FENSTER aufmachen?“"
+        }
+      ]
+    }
+  }
+}

@@ -28,7 +28,14 @@ export type ErrorCode =
   | 'letter_grading'
   | 'speech_unavailable'
   | 'audio_too_long'
-  | 'spoken_grading';
+  | 'spoken_grading'
+  | 'exam_generation_failed'
+  | 'exam_locked'
+  | 'exam_cooldown'
+  | 'exam_passed'
+  | 'exam_in_progress'
+  | 'exam_deadline_passed'
+  | 'certificate_failed';
 
 export type ErrorParams = Record<string, string>;
 

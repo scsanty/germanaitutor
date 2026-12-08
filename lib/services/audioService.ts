@@ -250,7 +250,8 @@ export function createAudioService(db: Database.Database, deps: AudioServiceDeps
         content: string;
       }[]),
     ];
-    for (const row of db.prepare("SELECT content FROM teil_sets WHERE status NOT IN ('reserved','rejected')").all() as { content: string }[]) {
+    // Level exams B6: reserved exam sets are swept too, so their audio is ready for the formal exam.
+    for (const row of db.prepare("SELECT content FROM teil_sets WHERE status <> 'rejected'").all() as { content: string }[]) {
       try {
         const set = JSON.parse(row.content) as { taskType?: string; content?: unknown };
         if (set.taskType === 'audio_questions') contents.push({ type: set.taskType, content: JSON.stringify(set.content) });

@@ -1,0 +1,444 @@
+{
+  "examId": "generic-a2__x2",
+  "formatId": "generic-a2",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Liebe Anwohnerinnen und Anwohner der Gartenstraße, am Dienstag, dem 9. Juni, reparieren wir eine alte Wasserleitung. Deshalb kommt von 9 bis 15 Uhr in allen Häusern kein Wasser aus dem Hahn. Bitte stellen Sie sich vorher ein paar Flaschen Wasser zum Trinken und Kochen bereit. Wenn danach das Wasser zuerst etwas braun ist, lassen Sie es einfach zwei Minuten laufen. Vielen Dank für Ihr Verständnis! Ihre Stadtwerke",
+          "Im Rosenpark liegen überall Flaschen, Papier und Plastiktüten. Das wollen wir ändern! Am Samstag, dem 27. September, treffen wir uns um 10 Uhr am großen Brunnen und sammeln zwei Stunden lang gemeinsam den Müll ein. Handschuhe, Säcke und Zangen bekommen Sie von uns. Jede Hand hilft, auch Kinder sind herzlich willkommen. Danach gibt es für alle Helferinnen und Helfer eine warme Suppe. Bürgerverein Rosenviertel",
+          "Sie sind über 18 und können nicht schwimmen? Damit sind Sie nicht allein! Viele Erwachsene haben es als Kind nie gelernt und schämen sich heute. Das müssen Sie nicht. In unserem Kurs im Hallenbad Nord sind Sie nur mit anderen Erwachsenen zusammen, und das Wasser ist am Anfang nicht tief. Der Kurs hat zehn Termine, immer donnerstags von 20 bis 21 Uhr. Anmeldung an der Kasse.",
+          "Der Juni war in diesem Jahr der wärmste Juni seit über hundert Jahren. Das sagen Wetterexpertinnen und Wetterexperten. An vielen Orten war es mehr als 35 Grad heiß, und es hat fast nicht geregnet. Für die Bauern ist das ein großes Problem, denn auf den Feldern ist alles sehr trocken. Die Experten glauben, dass solche Sommer in Zukunft öfter kommen.",
+          "Hast du Probleme mit Mathe? Ich bin Student an der Technischen Hochschule und gebe Nachhilfe für Schülerinnen und Schüler von Klasse 5 bis 10. Ich erkläre alles ruhig und so oft, bis du es verstehst. Wir können bei dir zu Hause oder in der Stadtbücherei lernen. Eine Stunde kostet 18 Euro. Schreib mir einfach eine E-Mail: mathe-hilfe@example.de. Viele Grüße, Konstantin",
+          "Kunst und Geschichte für alle: Ab Oktober kostet der Eintritt ins Stadtmuseum an jedem ersten Sonntag im Monat nichts. An diesen Tagen gibt es um 11 und um 15 Uhr auch kostenlose Führungen durch die Ausstellung „Unsere Stadt vor 200 Jahren“. An allen anderen Tagen bezahlen Erwachsene wie bisher 7 Euro, Kinder unter 14 Jahren kommen immer gratis ins Museum."
+        ],
+        "targets": [
+          "So warm wie noch nie",
+          "Hallenbad schließt für immer",
+          "Zusammen den Park sauber machen",
+          "Hilfe bei Problemen mit Zahlen",
+          "Museum sucht neue Mitarbeiter",
+          "Ein paar Stunden ohne Wasser",
+          "Einmal im Monat gratis ins Museum",
+          "Auch als Erwachsener schwimmen lernen"
+        ],
+        "answers": [
+          5,
+          2,
+          7,
+          0,
+          3,
+          6
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1: the water company repairs a pipe, so \"kommt von 9 bis 15 Uhr in allen Häusern kein Wasser aus dem Hahn\". So the heading is f.",
+          "de": "Die Stadtwerke reparieren eine Leitung, deshalb „kommt von 9 bis 15 Uhr in allen Häusern kein Wasser aus dem Hahn“. Das passt zu f."
+        },
+        {
+          "en": "Text 2: people meet in the Rosenpark and \"sammeln zwei Stunden lang gemeinsam den Müll ein\". So the heading is c.",
+          "de": "Die Leute treffen sich im Rosenpark und „sammeln zwei Stunden lang gemeinsam den Müll ein“. Das passt zu c."
+        },
+        {
+          "en": "Text 3 is a swimming course for adults who cannot swim: \"Sie sind über 18 und können nicht schwimmen?\" The pool is open, not closing (b is wrong). The heading is h.",
+          "de": "Der Kurs ist für Erwachsene, die nicht schwimmen können: „Sie sind über 18 und können nicht schwimmen?“ Das Hallenbad schließt nicht, b passt also nicht. Richtig ist h."
+        },
+        {
+          "en": "Text 4: \"Der Juni war in diesem Jahr der wärmste Juni seit über hundert Jahren.\" So the heading is a.",
+          "de": "Im Text steht: „Der Juni war in diesem Jahr der wärmste Juni seit über hundert Jahren.“ Das passt zu a."
+        },
+        {
+          "en": "Text 5: a student offers maths tutoring: \"Hast du Probleme mit Mathe? … ich gebe Nachhilfe\". Maths is about numbers, so the heading is d.",
+          "de": "Ein Student bietet Nachhilfe an: „Hast du Probleme mit Mathe? … ich gebe Nachhilfe“. Mathe ist Arbeit mit Zahlen. Das passt zu d."
+        },
+        {
+          "en": "Text 6: \"Ab Oktober kostet der Eintritt ins Stadtmuseum an jedem ersten Sonntag im Monat nichts.\" The museum is not looking for staff (e is wrong). The heading is g.",
+          "de": "„Ab Oktober kostet der Eintritt ins Stadtmuseum an jedem ersten Sonntag im Monat nichts.“ Das Museum sucht keine Mitarbeiter, e passt nicht. Richtig ist g."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Eine Oma zum Ausleihen\n\nJeden Mittwoch um halb drei klingelt es bei Familie Schäfer. Paul (6) und Ida (4) rennen zur Tür, denn sie wissen genau, wer kommt: Renate Kühn. Die beiden nennen sie „Oma Renate“, aber eigentlich ist sie nicht mit ihnen verwandt.\n\nFrau Kühn ist 68 Jahre alt und war früher Krankenschwester. Ihre eigenen Enkel wohnen in Kanada. „Ich sehe sie nur einmal im Jahr, und das war mir zu wenig“, erzählt sie. Vor zwei Jahren hat sie in der Zeitung etwas über den Großelterndienst vom Seniorenbüro gelesen. Dort hat sie sich gemeldet, und das Büro hat ihr Familie Schäfer vorgestellt.\n\nDie Eltern von Paul und Ida arbeiten beide, und ihre Großeltern wohnen weit weg in Österreich. „Für uns ist Renate ein großes Glück“, sagt Mutter Katja Schäfer. Geld bekommt Frau Kühn für ihre Hilfe nicht. „Das will ich auch nicht“, sagt sie. „Ich bekomme etwas viel Schöneres: Zeit mit den Kindern.“\n\nAm Mittwochnachmittag holt sie zuerst Ida aus dem Kindergarten ab. Danach gehen die drei auf den Spielplatz oder in den Wald. Wenn es regnet, backen sie zusammen Waffeln. Paul liest ihr dann oft aus seinem ersten Lesebuch vor, und Frau Kühn hört geduldig zu.\n\nIm Moment hat das Seniorenbüro ein Problem: 35 Familien warten auf eine Leih-Oma oder einen Leih-Opa, aber es gibt zu wenige ältere Menschen, die mitmachen. Frau Kühn möchte das ändern. Im November erzählt sie deshalb im Seniorentreff von ihren Erfahrungen. „Vielleicht haben danach ein paar Leute Lust, es auch zu probieren“, hofft sie.",
+        "questions": [
+          {
+            "question": "Wer ist Renate Kühn?",
+            "options": [
+              "die Großmutter von Paul und Ida",
+              "die Erzieherin von Ida",
+              "eine Frau, die den Kindern ihre Zeit schenkt"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Warum hat Frau Kühn beim Großelterndienst mitgemacht?",
+            "options": [
+              "Sie sieht ihre eigenen Enkel nur selten.",
+              "Sie braucht nach der Arbeit mehr Geld.",
+              "Familie Schäfer hat sie in der Zeitung gesucht."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was bekommt Frau Kühn für ihre Hilfe?",
+            "options": [
+              "einen kleinen Lohn",
+              "kein Geld",
+              "jede Woche ein Essen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was machen Frau Kühn und die Kinder, wenn das Wetter schlecht ist?",
+            "options": [
+              "Sie backen Waffeln.",
+              "Sie gehen in den Wald.",
+              "Sie besuchen den Kindergarten."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was ist im Moment das Problem beim Seniorenbüro?",
+            "options": [
+              "Es gibt zu wenige Familien.",
+              "Das Büro hat im November geschlossen.",
+              "Es machen nicht genug ältere Menschen mit."
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The children call her \"Oma Renate\", \"aber eigentlich ist sie nicht mit ihnen verwandt\". She is a former nurse who spends every Wednesday afternoon with them for free.",
+          "de": "Die Kinder sagen „Oma Renate“, „aber eigentlich ist sie nicht mit ihnen verwandt“. Sie war Krankenschwester und verbringt jeden Mittwochnachmittag ohne Geld Zeit mit den Kindern."
+        },
+        {
+          "en": "Her grandchildren live in Canada: \"Ich sehe sie nur einmal im Jahr, und das war mir zu wenig.\" She read about the service in the newspaper herself.",
+          "de": "Ihre Enkel wohnen in Kanada: „Ich sehe sie nur einmal im Jahr, und das war mir zu wenig.“ In der Zeitung hat sie selbst über den Dienst gelesen."
+        },
+        {
+          "en": "\"Geld bekommt Frau Kühn für ihre Hilfe nicht.\" What she gets instead is \"Zeit mit den Kindern\".",
+          "de": "„Geld bekommt Frau Kühn für ihre Hilfe nicht.“ Sie bekommt stattdessen „Zeit mit den Kindern“."
+        },
+        {
+          "en": "\"Wenn es regnet, backen sie zusammen Waffeln.\" They go to the forest on other days.",
+          "de": "„Wenn es regnet, backen sie zusammen Waffeln.“ In den Wald gehen sie an anderen Tagen."
+        },
+        {
+          "en": "\"35 Familien warten auf eine Leih-Oma oder einen Leih-Opa, aber es gibt zu wenige ältere Menschen, die mitmachen.\" There are enough families; older helpers are missing.",
+          "de": "„35 Familien warten auf eine Leih-Oma oder einen Leih-Opa, aber es gibt zu wenige ältere Menschen, die mitmachen.“ Familien gibt es genug, es fehlen ältere Helfer."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Mann m] Ach, so ein Mist! Der Drucker hier im Büro druckt schon wieder nicht. Ich brauche die Liste aber gleich für die Besprechung.\n[Frau f] Der Drucker hier im zweiten Stock ist seit gestern kaputt. Geh doch nach oben in den dritten Stock. Der Drucker dort funktioniert.\n[Mann m] Okay, danke! Dann schicke ich die Liste jetzt dorthin.\n[Ansage f] Text 2.\n[Mädchen f] Mama, darf ich am Freitag bei Sophie schlafen? Ihre Mutter hat schon Ja gesagt.\n[Frau f] Am Freitag geht es leider nicht. Da hat Opa Geburtstag, und wir fahren alle zu ihm.\n[Frau f] Aber am Samstag darfst du gern bei Sophie übernachten.\n[Mädchen f] Okay, dann frage ich Sophie, ob Samstag auch geht.\n[Ansage f] Text 3.\n[Frau f] Gehen wir morgen früh wieder zusammen joggen? Um sieben am Fluss?\n[Mann m] Joggen geht leider nicht, mein Knie tut seit Sonntag weh. Der Arzt sagt, ich soll zwei Wochen nicht laufen.\n[Mann m] Aber Fahrrad fahren darf ich. Wollen wir morgen lieber eine Runde mit dem Rad machen?\n[Frau f] Gute Idee, das machen wir.\n[Ansage f] Text 4.\n[Frau f] Oh nein, wir haben keine Milch mehr! Ich brauche sie aber für den Kuchen.\n[Mann m] Der Supermarkt hat leider schon zu. Es ist ja schon nach zehn.\n[Mann m] Aber die Tankstelle an der Ecke ist noch offen. Ich gehe schnell hin und kaufe dort eine Flasche Milch.\n[Ansage f] Text 5.\n[Junge m] Opa, dein neues Handy ist fertig. Du kannst jetzt telefonieren und Fotos machen.\n[Mann m] Danke, Max. Aber die Buchstaben auf dem Bildschirm sind so klein. Ohne Brille kann ich fast nichts lesen.\n[Junge m] Kein Problem, das kann ich ändern. So, jetzt ist die Schrift viel größer.",
+        "questions": [
+          {
+            "question": "Der Mann soll im dritten Stock drucken.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Geh doch nach oben in den dritten Stock. Der Drucker dort funktioniert."
+          },
+          {
+            "question": "Das Mädchen darf am Freitag bei ihrer Freundin übernachten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Am Freitag geht es leider nicht."
+          },
+          {
+            "question": "Die beiden gehen morgen zusammen laufen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Joggen geht leider nicht, mein Knie tut seit Sonntag weh."
+          },
+          {
+            "question": "Der Mann kauft die Milch an der Tankstelle.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ich gehe schnell hin und kaufe dort eine Flasche Milch."
+          },
+          {
+            "question": "Der Großvater konnte die Buchstaben auf dem Handy zuerst schlecht lesen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ohne Brille kann ich fast nichts lesen."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The printer on the second floor is broken. The woman says: \"Geh doch nach oben in den dritten Stock. Der Drucker dort funktioniert.\" So the statement is true.",
+          "de": "Der Drucker im zweiten Stock ist kaputt. Die Frau sagt: „Geh doch nach oben in den dritten Stock. Der Drucker dort funktioniert.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "The mother says: \"Am Freitag geht es leider nicht.\" It is grandpa's birthday. Only Saturday is allowed, so the statement is false.",
+          "de": "Die Mutter sagt: „Am Freitag geht es leider nicht.“ Da hat Opa Geburtstag. Nur am Samstag darf sie bei Sophie schlafen. Die Aussage ist falsch."
+        },
+        {
+          "en": "The man cannot run: \"Joggen geht leider nicht, mein Knie tut seit Sonntag weh.\" They go cycling instead, so the statement is false.",
+          "de": "Der Mann kann nicht laufen: „Joggen geht leider nicht, mein Knie tut seit Sonntag weh.“ Sie fahren stattdessen Fahrrad. Die Aussage ist falsch."
+        },
+        {
+          "en": "The supermarket is closed, but: \"Die Tankstelle an der Ecke ist noch offen. Ich gehe schnell hin und kaufe dort eine Flasche Milch.\" So the statement is true.",
+          "de": "Der Supermarkt ist zu, aber: „Die Tankstelle an der Ecke ist noch offen. Ich gehe schnell hin und kaufe dort eine Flasche Milch.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "Grandpa says: \"Die Buchstaben auf dem Bildschirm sind so klein. Ohne Brille kann ich fast nichts lesen.\" So the statement is true.",
+          "de": "Der Opa sagt: „Die Buchstaben auf dem Bildschirm sind so klein. Ohne Brille kann ich fast nichts lesen.“ Die Aussage ist richtig."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Jakob m] Hallo Elif! Du siehst so glücklich aus. Was ist los?\n[Elif f] Hallo Jakob! Stell dir vor, ich habe gestern meinen Führerschein bekommen!\n[Jakob m] Toll, herzlichen Glückwunsch! Hat es gleich beim ersten Mal geklappt?\n[Elif f] Nein, leider nicht. Die Theorieprüfung war kein Problem, aber die praktische Prüfung habe ich zweimal gemacht. Beim zweiten Mal hat es endlich geklappt.\n[Jakob m] Und was ist beim ersten Mal passiert? Bist du zu schnell gefahren?\n[Elif f] Nein, ich bin sogar sehr langsam gefahren. Einparken war auch kein Problem. Aber ich war so nervös, dass ich ein Stoppschild übersehen habe. Dann war die Prüfung natürlich vorbei.\n[Jakob m] Oh je! Und wie hast du für die Theorie gelernt? Mit dem dicken Buch von der Fahrschule?\n[Elif f] Nein, das Buch fand ich langweilig. Ich habe jeden Abend mit einer App auf dem Handy geübt. Mein Bruder wollte mir helfen, aber er hatte nie Zeit.\n[Jakob m] Ich habe gehört, der Führerschein ist heute sehr teuer. Über dreitausend Euro, stimmt das?\n[Elif f] Ganz so viel war es bei mir nicht. Ich habe zweitausendachthundert Euro bezahlt. Die zweite Prüfung hat natürlich auch extra Geld gekostet.\n[Jakob m] Das ist trotzdem viel Geld. Kaufst du dir jetzt ein Auto?\n[Elif f] Ein eigenes Auto ist für mich noch zu teuer. Aber meine Mutter leiht mir am Wochenende ihr Auto.\n[Jakob m] Super! Wollen wir dann am Sonntag zusammen an den See fahren?\n[Elif f] Gern, aber nicht diesen Sonntag. Da fahre ich zuerst zu meiner Oma aufs Land. Sie wartet schon so lange darauf, dass ich sie mit dem Auto besuche.\n[Jakob m] Verstehe. Dann fahren wir eben am Sonntag danach an den See.",
+        "questions": [
+          {
+            "question": "Wie oft hat Elif die praktische Prüfung gemacht?",
+            "options": [
+              "zweimal",
+              "einmal",
+              "dreimal"
+            ],
+            "correctIndex": 0,
+            "evidence": "aber die praktische Prüfung habe ich zweimal gemacht"
+          },
+          {
+            "question": "Warum hat es beim ersten Mal nicht geklappt?",
+            "options": [
+              "Sie ist zu schnell gefahren.",
+              "Sie hat nicht gut eingeparkt.",
+              "Sie hat ein Verkehrszeichen nicht gesehen."
+            ],
+            "correctIndex": 2,
+            "evidence": "Aber ich war so nervös, dass ich ein Stoppschild übersehen habe."
+          },
+          {
+            "question": "Wie hat Elif für die Theorie gelernt?",
+            "options": [
+              "mit dem Buch von der Fahrschule",
+              "mit ihrem Bruder",
+              "mit ihrem Handy"
+            ],
+            "correctIndex": 2,
+            "evidence": "Ich habe jeden Abend mit einer App auf dem Handy geübt."
+          },
+          {
+            "question": "Wie viel hat Elif für den Führerschein bezahlt?",
+            "options": [
+              "1800 Euro",
+              "2800 Euro",
+              "über 3000 Euro"
+            ],
+            "correctIndex": 1,
+            "evidence": "Ich habe zweitausendachthundert Euro bezahlt."
+          },
+          {
+            "question": "Mit welchem Auto fährt Elif jetzt?",
+            "options": [
+              "mit dem Auto von ihrer Mutter",
+              "mit ihrem eigenen Auto",
+              "mit einem Auto von der Fahrschule"
+            ],
+            "correctIndex": 0,
+            "evidence": "Aber meine Mutter leiht mir am Wochenende ihr Auto."
+          },
+          {
+            "question": "Was macht Elif an diesem Sonntag?",
+            "options": [
+              "Sie fährt mit Jakob an den See.",
+              "Sie besucht ihre Großmutter.",
+              "Sie bleibt zu Hause und lernt."
+            ],
+            "correctIndex": 1,
+            "evidence": "Da fahre ich zuerst zu meiner Oma aufs Land."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Elif says: \"Die praktische Prüfung habe ich zweimal gemacht. Beim zweiten Mal hat es endlich geklappt.\"",
+          "de": "Elif sagt: „Die praktische Prüfung habe ich zweimal gemacht. Beim zweiten Mal hat es endlich geklappt.“"
+        },
+        {
+          "en": "She drove slowly and parking was fine, but: \"ich war so nervös, dass ich ein Stoppschild übersehen habe.\" A stop sign is a traffic sign, and \"übersehen\" means not seeing it.",
+          "de": "Sie ist langsam gefahren, und das Einparken war kein Problem. Aber: „Ich war so nervös, dass ich ein Stoppschild übersehen habe.“ Ein Stoppschild ist ein Verkehrszeichen, „übersehen“ heißt: nicht sehen."
+        },
+        {
+          "en": "She found the book boring: \"Ich habe jeden Abend mit einer App auf dem Handy geübt.\" Her brother never had time.",
+          "de": "Das Buch fand sie langweilig: „Ich habe jeden Abend mit einer App auf dem Handy geübt.“ Ihr Bruder hatte nie Zeit."
+        },
+        {
+          "en": "Jakob guesses over 3000 euros, but Elif says: \"Ganz so viel war es bei mir nicht. Ich habe zweitausendachthundert Euro bezahlt.\"",
+          "de": "Jakob denkt, es kostet über 3000 Euro, aber Elif sagt: „Ganz so viel war es bei mir nicht. Ich habe zweitausendachthundert Euro bezahlt.“"
+        },
+        {
+          "en": "\"Ein eigenes Auto ist für mich noch zu teuer. Aber meine Mutter leiht mir am Wochenende ihr Auto.\"",
+          "de": "„Ein eigenes Auto ist für mich noch zu teuer. Aber meine Mutter leiht mir am Wochenende ihr Auto.“"
+        },
+        {
+          "en": "The lake is not this Sunday: \"Da fahre ich zuerst zu meiner Oma aufs Land.\" Oma means grandmother. They go to the lake the Sunday after.",
+          "de": "An den See fahren sie nicht an diesem Sonntag: „Da fahre ich zuerst zu meiner Oma aufs Land.“ Erst am Sonntag danach fahren sie an den See."
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Ihre Tochter Mila ist krank und kann ein paar Tage nicht in die Schule gehen. Ihr Klassenlehrer heißt Herr Seidel. Am Donnerstag ist auch der Elternabend. Schreiben Sie Herrn Seidel eine E-Mail.",
+            "leitpunkte": [
+              "Was Mila hat",
+              "Wie lange sie wahrscheinlich fehlt",
+              "Frage nach den Hausaufgaben",
+              "Absage für den Elternabend mit Grund"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 40,
+              "max": 60
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four points: what is wrong with Mila (e.g. a fever and a bad cough), how long she will probably be away (e.g. \"bis Freitag\"), ask how she can get the homework (e.g. from a classmate or by e-mail), and say you cannot come to the parents' evening and why (e.g. you have to stay with Mila).",
+          "de": "Behandeln Sie alle vier Punkte: Was Mila hat (z. B. Fieber und starken Husten), wie lange sie wahrscheinlich fehlt (z. B. „bis Freitag“), wie sie die Hausaufgaben bekommt (z. B. von einer Mitschülerin oder per E-Mail), und dass Sie nicht zum Elternabend kommen können, mit Grund (z. B. Sie müssen bei Mila bleiben)."
+        },
+        {
+          "en": "Herr Seidel is the teacher, so write politely in the Sie form: start with \"Sehr geehrter Herr Seidel,\" and end with \"Mit freundlichen Grüßen\" and your full name. Join sentences with \"deshalb\", \"aber\" or \"weil\".",
+          "de": "Herr Seidel ist der Lehrer, schreiben Sie also höflich mit „Sie“: Beginnen Sie mit „Sehr geehrter Herr Seidel,“ und enden Sie mit „Mit freundlichen Grüßen“ und Ihrem vollen Namen. Verbinden Sie die Sätze mit „deshalb“, „aber“ oder „weil“."
+        },
+        {
+          "en": "Use the Perfekt for what happened (\"Sie hat seit gestern Fieber und war beim Arzt.\"), a polite question such as \"Können Sie mir bitte sagen, welche Hausaufgaben Mila machen soll?\" and \"leider\" for the cancellation (\"Leider kann ich am Donnerstag nicht kommen.\").",
+          "de": "Benutzen Sie das Perfekt für Vergangenes („Sie hat seit gestern Fieber und war beim Arzt.“), eine höfliche Frage wie „Können Sie mir bitte sagen, welche Hausaufgaben Mila machen soll?“ und „leider“ für die Absage („Leider kann ich am Donnerstag nicht kommen.“)."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Ihr Kind geht seit zwei Wochen in einen neuen Kindergarten. Heute ist der erste Elternabend, und alle Eltern stellen sich vor. Erzählen Sie etwas über sich. Danach stellt Ihnen die Erzieherin zwei Fragen.",
+        "materials": [
+          {
+            "title": "Erzählen Sie über sich",
+            "points": [
+              "Name und Herkunft",
+              "Wohnort und Wohnung",
+              "Familie und Kinder",
+              "Arbeit oder Kurs",
+              "Sprachen zu Hause",
+              "Freizeit mit der Familie"
+            ]
+          },
+          {
+            "title": "Danach",
+            "points": [
+              "Beantworten Sie die Fragen von Frau Nowak."
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1. Sie sind beim ersten Elternabend im Kindergarten von Ihrem Kind. Die Erzieherin, Frau Nowak, bittet alle Eltern, sich vorzustellen. Bitte erzählen Sie etwas über sich. Die Punkte auf dem Blatt helfen Ihnen. Danach stellt Ihnen Frau Nowak zwei Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Frau Nowak",
+          "gender": "f",
+          "profile": "Frau Nowak ist 45 und arbeitet seit fünfzehn Jahren als Erzieherin in der Gruppe „Sonnenkäfer“. Sie ist warm und geduldig, siezt alle Eltern und spricht langsam und deutlich. Nach der Vorstellung sagt sie „Vielen Dank, schön, Sie kennenzulernen!“ und fragt dann, eine Frage nach der anderen: „Was spielt Ihr Kind zu Hause am liebsten?“ und „Im Juni haben wir unser Sommerfest. Können Sie uns dabei helfen, zum Beispiel mit einem Kuchen oder beim Aufbauen?“"
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Say more than single facts: add a reason or a detail („Wir sprechen zu Hause Arabisch, aber meine Tochter spricht mit ihrem Bruder schon Deutsch.“) and link your sentences with und, aber, denn and weil.",
+          "de": "Sagen Sie mehr als einzelne Fakten: Ergänzen Sie einen Grund oder ein Detail („Wir sprechen zu Hause Arabisch, aber meine Tochter spricht mit ihrem Bruder schon Deutsch.“) und verbinden Sie Ihre Sätze mit und, aber, denn und weil."
+        },
+        {
+          "en": "Talk about all six points, including the languages you speak at home and what you do with your family in your free time, then answer Frau Nowak: describe what your child likes to play, and say how you can help at the summer party (or why you cannot).",
+          "de": "Sprechen Sie über alle sechs Punkte, auch über die Sprachen zu Hause und Ihre Freizeit mit der Familie, und antworten Sie dann Frau Nowak: Beschreiben Sie, was Ihr Kind gern spielt, und sagen Sie, wie Sie beim Sommerfest helfen können (oder warum nicht)."
+        },
+        {
+          "en": "Use possessive articles correctly („mein Sohn“, „meine Tochter“, „unsere Kinder“), seit with the present tense („Wir wohnen seit drei Jahren in …“) and können with the infinitive at the end („Ich kann einen Kuchen backen.“).",
+          "de": "Benutzen Sie die Possessivartikel richtig („mein Sohn“, „meine Tochter“, „unsere Kinder“), seit mit dem Präsens („Wir wohnen seit drei Jahren in …“) und können mit dem Infinitiv am Ende („Ich kann einen Kuchen backen.“)."
+        },
+        {
+          "en": "Speak calmly and clearly, say your name and your children's names slowly, and stress the important words („Mein Sohn heißt …“).",
+          "de": "Sprechen Sie ruhig und deutlich, sagen Sie Ihren Namen und die Namen Ihrer Kinder langsam, und betonen Sie die wichtigen Wörter („Mein Sohn heißt …“)."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie und Ihre Mitbewohnerin möchten am Wochenende das Wohnzimmer von Ihrer Wohnung neu streichen. Planen Sie zusammen. Machen Sie Vorschläge, reagieren Sie auf die Vorschläge Ihrer Partnerin und einigen Sie sich.",
+        "materials": [
+          {
+            "title": "Wohnzimmer streichen",
+            "points": [
+              "Welcher Tag, welche Uhrzeit?",
+              "Welche Farbe?",
+              "Farbe und Pinsel: wo kaufen, wie hinbringen?",
+              "Wer hilft noch?",
+              "Möbel: wohin?"
+            ]
+          },
+          {
+            "title": "Ihre Notizen",
+            "points": [
+              "Sie mögen keine dunklen Farben.",
+              "Ihr Auto ist bis Montag in der Werkstatt."
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2. Sie und Ihre Mitbewohnerin möchten am Wochenende das Wohnzimmer neu streichen. Planen Sie bitte zusammen. Die Punkte auf dem Blatt helfen Ihnen. Machen Sie Vorschläge und einigen Sie sich am Ende. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Ronja",
+          "gender": "f",
+          "profile": "Ronja ist 26, studiert Sozialarbeit und wohnt seit einem Jahr mit dir zusammen. Sie möchte am Samstag schon um acht Uhr anfangen, denn am Sonntag besucht sie ihre Eltern. Sie findet ein dunkles Blau sehr schön. Sie möchte die Farbe im Baumarkt kaufen, hat aber kein Auto. Ihr Freund Malik kann am Samstag ab Mittag helfen. Die Möbel möchte sie in die Mitte vom Zimmer stellen und mit alten Bettlaken zudecken. Sie duzt dich, ist praktisch und macht gern Kompromisse."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Make suggestions and react to your partner’s: „Wie wäre es mit …?“, „Lass uns doch …“, „Das finde ich gut.“, „Dunkelblau gefällt mir leider nicht, aber …“, and sum up at the end: „Also, wir …“.",
+          "de": "Machen Sie Vorschläge und reagieren Sie auf die Ihrer Partnerin: „Wie wäre es mit …?“, „Lass uns doch …“, „Das finde ich gut.“, „Dunkelblau gefällt mir leider nicht, aber …“, und fassen Sie am Ende zusammen: „Also, wir …“."
+        },
+        {
+          "en": "Make your own suggestions for each point (day and time, colour, buying and transporting the paint, helpers, furniture), react to Ronja’s ideas (Saturday at eight, dark blue, Malik from midday) with your dislike of dark colours and your car being in the garage, and agree on a complete plan.",
+          "de": "Machen Sie zu jedem Punkt eigene Vorschläge (Tag und Uhrzeit, Farbe, Farbe kaufen und transportieren, Helfer, Möbel), reagieren Sie auf Ronjas Ideen (Samstag um acht, Dunkelblau, Malik ab Mittag) mit Ihrer Meinung zu dunklen Farben und Ihrem Auto in der Werkstatt, und einigen Sie sich auf einen vollständigen Plan."
+        },
+        {
+          "en": "Use adjective endings after the indefinite article („ein helles Gelb“, „eine schöne Farbe“), the verb in second position after time words („Am Samstag fangen wir …“) and the accusative after wohin-questions („in die Mitte“, „auf den Balkon“).",
+          "de": "Benutzen Sie Adjektivendungen nach dem unbestimmten Artikel („ein helles Gelb“, „eine schöne Farbe“), das Verb auf Position 2 nach Zeitangaben („Am Samstag fangen wir …“) und den Akkusativ bei Wohin-Fragen („in die Mitte“, „auf den Balkon“)."
+        },
+        {
+          "en": "Let your voice go up at the end of yes/no questions and say colours, days and times clearly, so your partner understands your plan the first time.",
+          "de": "Lassen Sie die Stimme am Ende von Ja/Nein-Fragen nach oben gehen und sagen Sie Farben, Tage und Uhrzeiten deutlich, damit Ihre Partnerin Ihren Plan gleich beim ersten Mal versteht."
+        }
+      ]
+    }
+  }
+}

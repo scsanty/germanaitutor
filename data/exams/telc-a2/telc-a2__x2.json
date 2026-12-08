@@ -1,0 +1,763 @@
+{
+  "examId": "telc-a2__x2",
+  "formatId": "telc-a2",
+  "version": "1",
+  "parts": {
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Mitarbeiterin f] Guten Tag, Frau Szabo, hier ist die Stadtbibliothek. Die drei Bücher für Ihren Kochkurs sind da.\n[Mitarbeiterin f] Sie liegen ab heute, Dienstag, an der Ausleihe für Sie bereit. Wir halten sie bis Donnerstag für Sie zurück.\n[Mitarbeiterin f] Am Samstag haben wir zwar auch geöffnet, aber dann bekommen andere Leser die Bücher. Auf Wiederhören!\n[Ansage f] Text 2.\n[Anrufer m] Hallo, hier ist Mehmet. Ich habe seit gestern ein neues Handy und auch eine neue Nummer.\n[Anrufer m] Die alte Nummer mit null eins fünf sieben funktioniert nicht mehr. Schreib dir bitte die neue auf:\n[Anrufer m] null eins sieben drei, vier sechs, zwei acht, neun eins fünf. Ich wiederhole: null eins sieben drei, vier sechs, zwei acht, neun eins fünf. Tschüs!\n[Ansage f] Text 3.\n[Lehrerin f] Guten Abend, Herr Okafor, hier ist Frau Köhler, die Klassenlehrerin von Lena.\n[Lehrerin f] Am Donnerstag um neunzehn Uhr ist Elternabend. Über das Schulfest haben wir ja schon im Mai gesprochen.\n[Lehrerin f] Diesmal geht es um die Klassenfahrt nach Hamburg im Oktober. Die Zeugnisse sind erst im Januar ein Thema. Bis Donnerstag!\n[Ansage f] Text 4.\n[Anrufer m] Hallo, hier ist Dominik. Es geht um das Rockkonzert am Freitag. Ich muss leider arbeiten und kann nicht mitkommen.\n[Anrufer m] Meine Karte will ich aber nicht wegwerfen. Mein Bruder hat keine Zeit, und meine Freundin mag keine Rockmusik.\n[Anrufer m] Deshalb geht mein Kollege Jan mit dir. Er ist sehr nett und wartet um halb acht am Eingang. Viel Spaß!\n[Ansage f] Text 5.\n[Mitarbeiterin f] Guten Tag, hier ist die Praxis Doktor Haas. Am Mittwoch um halb acht nehmen wir Ihnen Blut ab.\n[Mitarbeiterin f] Bitte frühstücken Sie an diesem Morgen nicht. Ein Glas Wasser ist kein Problem.\n[Mitarbeiterin f] Ihre Tabletten nehmen Sie bitte erst nach dem Termin, und auch Kaffee trinken Sie bitte erst danach. Auf Wiederhören!",
+        "questions": [
+          {
+            "question": "Stadtbibliothek – Bücher abholen bis:",
+            "options": [
+              "Dienstag",
+              "Samstag",
+              "Donnerstag"
+            ],
+            "correctIndex": 2,
+            "evidence": "Wir halten sie bis Donnerstag für Sie zurück."
+          },
+          {
+            "question": "Mehmet – neue Handynummer:",
+            "options": [
+              "0173 46 28 915",
+              "0173 46 82 915",
+              "0157 46 28 915"
+            ],
+            "correctIndex": 0,
+            "evidence": "null eins sieben drei, vier sechs, zwei acht, neun eins fünf"
+          },
+          {
+            "question": "Elternabend am Donnerstag – Thema:",
+            "options": [
+              "das Schulfest",
+              "die Klassenfahrt",
+              "die Zeugnisse"
+            ],
+            "correctIndex": 1,
+            "evidence": "Diesmal geht es um die Klassenfahrt nach Hamburg im Oktober."
+          },
+          {
+            "question": "Konzert am Freitag – Sie gehen hin mit:",
+            "options": [
+              "Dominiks Bruder",
+              "Dominiks Freundin",
+              "Dominiks Kollegen"
+            ],
+            "correctIndex": 2,
+            "evidence": "Deshalb geht mein Kollege Jan mit dir."
+          },
+          {
+            "question": "Praxis Dr. Haas – vor dem Termin am Mittwoch:",
+            "options": [
+              "nichts essen",
+              "die Tabletten nehmen",
+              "Kaffee trinken"
+            ],
+            "correctIndex": 0,
+            "evidence": "Bitte frühstücken Sie an diesem Morgen nicht."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The books are ready from Tuesday and kept \"bis Donnerstag\": \"Wir halten sie bis Donnerstag für Sie zurück.\" On Saturday other readers get them.",
+          "de": "Die Bücher liegen ab Dienstag bereit, und die Bibliothek hält sie „bis Donnerstag“ zurück. Am Samstag bekommen andere Leser die Bücher."
+        },
+        {
+          "en": "Mehmet says the new number twice: \"null eins sieben drei, vier sechs, zwei acht, neun eins fünf\", so 0173 46 28 915. The number with 0157 is the old one.",
+          "de": "Mehmet sagt die neue Nummer zweimal: „null eins sieben drei, vier sechs, zwei acht, neun eins fünf“, also 0173 46 28 915. Die Nummer mit 0157 ist die alte."
+        },
+        {
+          "en": "The school festival was the topic in May, school reports come in January. This time: \"Diesmal geht es um die Klassenfahrt nach Hamburg im Oktober.\"",
+          "de": "Über das Schulfest hat man schon im Mai gesprochen, die Zeugnisse sind erst im Januar ein Thema. Diesmal gilt: „Diesmal geht es um die Klassenfahrt nach Hamburg im Oktober.“"
+        },
+        {
+          "en": "His brother has no time and his girlfriend does not like rock music. \"Deshalb geht mein Kollege Jan mit dir.\"",
+          "de": "Der Bruder hat keine Zeit, und die Freundin mag keine Rockmusik. „Deshalb geht mein Kollege Jan mit dir.“"
+        },
+        {
+          "en": "\"Bitte frühstücken Sie an diesem Morgen nicht.\" The tablets and coffee come only after the appointment.",
+          "de": "„Bitte frühstücken Sie an diesem Morgen nicht.“ Die Tabletten und den Kaffee soll man erst nach dem Termin nehmen."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Reporter m] Und jetzt die Verkehrsmeldungen. Auf der A fünf zwischen Darmstadt und Frankfurt gibt es einen Unfall mit drei Autos.\n[Reporter m] Dort ist der Stau schon acht Kilometer lang. Die Polizei bittet alle Autofahrer, langsam zu fahren.\n[Reporter m] Die Bauarbeiten bei Weiterstadt sind übrigens seit gestern fertig. Dort ist die Autobahn wieder frei.\n[Ansage f] Text 2.\n[Moderatorin f] Das Rote Kreuz sucht wieder Blutspender. Am Dienstag können Sie von fünfzehn bis neunzehn Uhr Blut spenden.\n[Moderatorin f] Diesmal nicht im Krankenhaus und auch nicht in der Grundschule, sondern im Rathaus, im großen Saal im ersten Stock.\n[Moderatorin f] Bitte bringen Sie Ihren Personalausweis mit. Nach der Spende gibt es für alle ein kleines Essen.\n[Ansage f] Text 3.\n[Moderator m] Das Kindertheater „Die kleine Hexe“ im Stadttheater ist ein großer Erfolg. Für Samstag gibt es leider keine Karten mehr.\n[Moderator m] Aber für alle Familien gibt es eine gute Nachricht: Am Sonntag um elf Uhr spielen die Schauspieler das Stück noch einmal.\n[Moderator m] Karten für diese zusätzliche Vorstellung gibt es ab morgen an der Theaterkasse. Sie kosten für Kinder fünf Euro.\n[Ansage f] Text 4.\n[Reporterin f] Eine Information für alle Fahrgäste: Morgen streiken die Busfahrerinnen und Busfahrer in der ganzen Stadt.\n[Reporterin f] Den ganzen Tag fährt deshalb kein einziger Bus. Die U-Bahnen fahren aber ganz normal, alle fünf Minuten.\n[Reporterin f] Auch die Regionalzüge fahren nach Fahrplan. Am Donnerstag fahren dann auch die Busse wieder.\n[Ansage f] Text 5.\n[Moderatorin f] Am Sonntag ist wieder der Stadtlauf. Kinder laufen zwei Kilometer, Erwachsene zehn Kilometer. Start ist um zehn Uhr am Marktplatz.\n[Moderatorin f] Anmelden können Sie sich noch bis Freitag im Internet. Am Sonntag selbst können Sie sich nicht mehr anmelden.\n[Moderatorin f] Und am Donnerstag um achtzehn Uhr gibt es im Stadtpark noch ein kostenloses Lauftraining für alle.",
+        "questions": [
+          {
+            "question": "Was ist auf der A5 passiert?",
+            "options": [
+              "Es gibt Bauarbeiten.",
+              "Es gibt einen Unfall.",
+              "Es gibt einen Sturm."
+            ],
+            "correctIndex": 1,
+            "evidence": "Auf der A fünf zwischen Darmstadt und Frankfurt gibt es einen Unfall mit drei Autos."
+          },
+          {
+            "question": "Wo kann man am Dienstag Blut spenden?",
+            "options": [
+              "im Rathaus",
+              "im Krankenhaus",
+              "in der Grundschule"
+            ],
+            "correctIndex": 0,
+            "evidence": "Diesmal nicht im Krankenhaus und auch nicht in der Grundschule, sondern im Rathaus"
+          },
+          {
+            "question": "Was gibt es am Sonntag im Stadttheater?",
+            "options": [
+              "Karten für Samstag",
+              "Kinderkarten für einen Euro",
+              "noch eine Vorstellung"
+            ],
+            "correctIndex": 2,
+            "evidence": "Am Sonntag um elf Uhr spielen die Schauspieler das Stück noch einmal."
+          },
+          {
+            "question": "Was fährt morgen nicht?",
+            "options": [
+              "die Busse",
+              "die U-Bahnen",
+              "die Regionalzüge"
+            ],
+            "correctIndex": 0,
+            "evidence": "Den ganzen Tag fährt deshalb kein einziger Bus."
+          },
+          {
+            "question": "Bis wann kann man sich für den Stadtlauf anmelden?",
+            "options": [
+              "bis Donnerstag",
+              "bis Freitag",
+              "bis Sonntag"
+            ],
+            "correctIndex": 1,
+            "evidence": "Anmelden können Sie sich noch bis Freitag im Internet."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "\"Auf der A5 … gibt es einen Unfall mit drei Autos.\" The roadworks near Weiterstadt finished yesterday.",
+          "de": "„Auf der A5 … gibt es einen Unfall mit drei Autos.“ Die Bauarbeiten bei Weiterstadt sind seit gestern fertig."
+        },
+        {
+          "en": "\"Diesmal nicht im Krankenhaus und auch nicht in der Grundschule, sondern im Rathaus\".",
+          "de": "„Diesmal nicht im Krankenhaus und auch nicht in der Grundschule, sondern im Rathaus“."
+        },
+        {
+          "en": "Saturday is sold out. \"Am Sonntag um elf Uhr spielen die Schauspieler das Stück noch einmal.\" Children's tickets cost five euros.",
+          "de": "Für Samstag gibt es keine Karten mehr. „Am Sonntag um elf Uhr spielen die Schauspieler das Stück noch einmal.“ Karten für Kinder kosten fünf Euro."
+        },
+        {
+          "en": "The bus drivers are on strike: \"Den ganzen Tag fährt deshalb kein einziger Bus.\" Underground and regional trains run normally.",
+          "de": "Die Busfahrer streiken: „Den ganzen Tag fährt deshalb kein einziger Bus.“ U-Bahnen und Regionalzüge fahren normal."
+        },
+        {
+          "en": "\"Anmelden können Sie sich noch bis Freitag im Internet.\" On Sunday you can no longer register; Thursday is the free training.",
+          "de": "„Anmelden können Sie sich noch bis Freitag im Internet.“ Am Sonntag geht es nicht mehr, und am Donnerstag ist das Lauftraining."
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Elif f] Tomás! Das ist ja eine Überraschung! Wir haben uns seit dem Deutschkurs nicht mehr gesehen.\n[Tomás m] Hallo Elif! Ja, das ist jetzt schon ein Jahr her. Hast du noch Kontakt zu den anderen aus dem Kurs?\n[Elif f] Zu ein paar Leuten, ja. Irina zum Beispiel. Sie hat ja früher in einem Hotel an der Rezeption gearbeitet.\n[Elif f] Aber jetzt arbeitet sie im Krankenhaus, als Pflegehelferin. Die Arbeit ist schwer, aber sie gefällt ihr sehr.\n[Tomás m] Toll! Und Ahmed? Er wollte doch immer ein eigenes Restaurant aufmachen.\n[Elif f] Das ist immer noch sein Traum, aber dafür hat er im Moment kein Geld. Jetzt macht er erst einmal eine Ausbildung als Koch.\n[Tomás m] Das passt zu ihm. Er hat ja immer Kuchen in den Kurs mitgebracht. Und weißt du etwas von Frau Santos?\n[Elif f] Ja, sie wohnt nicht mehr hier. Ihr Mann hat eine neue Stelle in Hamburg gefunden, und die ganze Familie ist im Sommer dorthin gezogen.\n[Tomás m] Schade, sie war immer so lustig. Und Pedro? Er wollte doch an der Uni studieren.\n[Elif f] Ja, aber das hat nicht geklappt. Sein Zeugnis aus Brasilien ist hier nicht anerkannt. Jetzt macht er erst einmal einen B-eins-Kurs an der Volkshochschule.\n[Tomás m] Und Herr Nguyen? Er hatte doch so viel Angst vor der Führerscheinprüfung.\n[Elif f] Die hat er aber geschafft! Und jetzt fährt er sogar jeden Tag einen Stadtbus, er arbeitet als Busfahrer bei den Verkehrsbetrieben.\n[Tomás m] Wahnsinn! Und du, Elif? Was machst du?\n[Elif f] Ich bin im Moment zu Hause bei meinem Baby. Und du? Studierst du jetzt?\n[Tomás m] Ja, ich studiere Informatik an der Universität. Komm, wir trinken einen Kaffee, dann erzähle ich dir alles.",
+        "questions": [
+          {
+            "question": "Was macht Irina jetzt?",
+            "options": [
+              "a) als Busfahrer arbeiten",
+              "b) eine Ausbildung als Koch machen",
+              "c) im Krankenhaus arbeiten",
+              "d) einen B1-Kurs machen",
+              "e) in einem Hotel arbeiten",
+              "f) ein Restaurant aufmachen",
+              "g) zu Hause beim Baby bleiben",
+              "h) in eine andere Stadt ziehen",
+              "i) an der Universität studieren"
+            ],
+            "correctIndex": 2,
+            "evidence": "Aber jetzt arbeitet sie im Krankenhaus, als Pflegehelferin."
+          },
+          {
+            "question": "Was macht Ahmed jetzt?",
+            "options": [
+              "a) als Busfahrer arbeiten",
+              "b) eine Ausbildung als Koch machen",
+              "c) im Krankenhaus arbeiten",
+              "d) einen B1-Kurs machen",
+              "e) in einem Hotel arbeiten",
+              "f) ein Restaurant aufmachen",
+              "g) zu Hause beim Baby bleiben",
+              "h) in eine andere Stadt ziehen",
+              "i) an der Universität studieren"
+            ],
+            "correctIndex": 1,
+            "evidence": "Jetzt macht er erst einmal eine Ausbildung als Koch."
+          },
+          {
+            "question": "Was hat Frau Santos gemacht?",
+            "options": [
+              "a) als Busfahrer arbeiten",
+              "b) eine Ausbildung als Koch machen",
+              "c) im Krankenhaus arbeiten",
+              "d) einen B1-Kurs machen",
+              "e) in einem Hotel arbeiten",
+              "f) ein Restaurant aufmachen",
+              "g) zu Hause beim Baby bleiben",
+              "h) in eine andere Stadt ziehen",
+              "i) an der Universität studieren"
+            ],
+            "correctIndex": 7,
+            "evidence": "die ganze Familie ist im Sommer dorthin gezogen"
+          },
+          {
+            "question": "Was macht Pedro jetzt?",
+            "options": [
+              "a) als Busfahrer arbeiten",
+              "b) eine Ausbildung als Koch machen",
+              "c) im Krankenhaus arbeiten",
+              "d) einen B1-Kurs machen",
+              "e) in einem Hotel arbeiten",
+              "f) ein Restaurant aufmachen",
+              "g) zu Hause beim Baby bleiben",
+              "h) in eine andere Stadt ziehen",
+              "i) an der Universität studieren"
+            ],
+            "correctIndex": 3,
+            "evidence": "Jetzt macht er erst einmal einen B-eins-Kurs an der Volkshochschule."
+          },
+          {
+            "question": "Was macht Herr Nguyen jetzt?",
+            "options": [
+              "a) als Busfahrer arbeiten",
+              "b) eine Ausbildung als Koch machen",
+              "c) im Krankenhaus arbeiten",
+              "d) einen B1-Kurs machen",
+              "e) in einem Hotel arbeiten",
+              "f) ein Restaurant aufmachen",
+              "g) zu Hause beim Baby bleiben",
+              "h) in eine andere Stadt ziehen",
+              "i) an der Universität studieren"
+            ],
+            "correctIndex": 0,
+            "evidence": "er arbeitet als Busfahrer bei den Verkehrsbetrieben"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Irina used to work at a hotel reception (e), but now: \"Aber jetzt arbeitet sie im Krankenhaus, als Pflegehelferin.\"",
+          "de": "Irina hat früher im Hotel gearbeitet (e), aber jetzt gilt: „Aber jetzt arbeitet sie im Krankenhaus, als Pflegehelferin.“"
+        },
+        {
+          "en": "His own restaurant (f) is still only a dream: he has no money for it. \"Jetzt macht er erst einmal eine Ausbildung als Koch.\"",
+          "de": "Ein eigenes Restaurant (f) ist nur sein Traum, dafür hat er kein Geld. „Jetzt macht er erst einmal eine Ausbildung als Koch.“"
+        },
+        {
+          "en": "Her husband found a job in Hamburg, and \"die ganze Familie ist im Sommer dorthin gezogen\". She moved to another city.",
+          "de": "Ihr Mann hat eine Stelle in Hamburg gefunden, und „die ganze Familie ist im Sommer dorthin gezogen“. Sie ist also in eine andere Stadt gezogen."
+        },
+        {
+          "en": "Studying at university (i) did not work out because his certificate is not recognised. \"Jetzt macht er erst einmal einen B-eins-Kurs an der Volkshochschule.\" University is Tomás's plan.",
+          "de": "Das Studium (i) hat nicht geklappt, sein Zeugnis ist nicht anerkannt. „Jetzt macht er erst einmal einen B-eins-Kurs an der Volkshochschule.“ An der Uni studiert Tomás."
+        },
+        {
+          "en": "He passed his driving test, and now \"er arbeitet als Busfahrer bei den Verkehrsbetrieben\". Staying at home with the baby is Elif's situation.",
+          "de": "Er hat den Führerschein geschafft, und jetzt gilt: „er arbeitet als Busfahrer bei den Verkehrsbetrieben“. Zu Hause beim Baby ist Elif."
+        }
+      ]
+    },
+    "lesen-1": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Sportzentrum am Kanal – Wegweiser\n\n3. Stock: Restaurant „Sportlertreff“ mit Dachterrasse · Tagungsraum · Kegelbahn\n\n2. Stock: Kursräume: Pilates, Zumba, Kinderturnen (3 bis 6 Jahre) · Tischtennis · Kletterhalle\n\n1. Stock: Fitnessstudio · Trainerbüro (Trainingspläne, kostenloses Probetraining) · Sportgeschäft (Schuhe, Bälle, Schläger)\n\nErdgeschoss: Eingang und Kasse · Information · Mitgliederservice (Verträge, Kündigungen, Adressänderungen) · Fahrradständer\n\nUntergeschoss: Hallenbad · Sauna · Solarium · Umkleiden und Duschen",
+        "questions": [
+          {
+            "question": "Sie ziehen in eine andere Stadt und möchten deshalb Ihren Vertrag im Sportzentrum beenden.",
+            "options": [
+              "Erdgeschoss",
+              "1. Stock",
+              "anderer Stock"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Ihr Sohn ist vier Jahre alt und soll sich mehr bewegen. Sie suchen einen Kurs für ihn.",
+            "options": [
+              "1. Stock",
+              "3. Stock",
+              "anderer Stock"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Sie brauchen neue Sportschuhe.",
+            "options": [
+              "2. Stock",
+              "1. Stock",
+              "anderer Stock"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Es ist ein schöner Sommerabend. Sie möchten nach dem Training mit Freunden draußen etwas essen.",
+            "options": [
+              "3. Stock",
+              "Erdgeschoss",
+              "anderer Stock"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Sie waren schwimmen. Jetzt möchten Sie duschen und sich wieder anziehen.",
+            "options": [
+              "Erdgeschoss",
+              "2. Stock",
+              "anderer Stock"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Ending a contract is a cancellation: \"Erdgeschoss: … Mitgliederservice (Verträge, Kündigungen, Adressänderungen)\".",
+          "de": "Einen Vertrag beenden heißt kündigen: „Erdgeschoss: … Mitgliederservice (Verträge, Kündigungen, Adressänderungen)“."
+        },
+        {
+          "en": "The course for small children is on the 2nd floor: \"Kinderturnen (3 bis 6 Jahre)\". The 2nd floor is not a or b, so the answer is c.",
+          "de": "Den Kurs für kleine Kinder gibt es im 2. Stock: „Kinderturnen (3 bis 6 Jahre)“. Der 2. Stock steht nicht bei a oder b, also ist c richtig."
+        },
+        {
+          "en": "Sports shoes are sold in the sports shop on the 1st floor: \"Sportgeschäft (Schuhe, Bälle, Schläger)\".",
+          "de": "Sportschuhe gibt es im Sportgeschäft im 1. Stock: „Sportgeschäft (Schuhe, Bälle, Schläger)“."
+        },
+        {
+          "en": "Eating outside: \"3. Stock: Restaurant „Sportlertreff“ mit Dachterrasse\". There is no food on the ground floor.",
+          "de": "Draußen essen kann man auf der Dachterrasse: „3. Stock: Restaurant „Sportlertreff“ mit Dachterrasse“. Im Erdgeschoss gibt es kein Essen."
+        },
+        {
+          "en": "Changing rooms and showers are in the basement next to the pool: \"Untergeschoss: … Umkleiden und Duschen\". The basement is not a or b, so the answer is c.",
+          "de": "Umkleiden und Duschen sind im Untergeschoss beim Hallenbad. Das Untergeschoss steht nicht bei a oder b, also ist c richtig."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Die Mitfahrbank: ohne Auto in die Stadt\n\nIn Kleinroda gibt es keinen Supermarkt und keinen Arzt. Der Bus nach Bad Wiesbach fährt nur zweimal am Tag, am Wochenende fährt er gar nicht. Für viele ältere Menschen im Dorf ist das ein großes Problem. Seit dem letzten Frühling gibt es deshalb eine einfache Lösung: die Mitfahrbank.\n\nDie Bank steht an der Dorfstraße, direkt neben der Kirche. Sie ist gelb, so kann man sie gut sehen. Wer in die Stadt möchte, setzt sich auf die Bank und klappt ein kleines Schild hoch. Darauf steht „Bad Wiesbach“. Autofahrer, die in diese Richtung fahren, halten an und nehmen die Person mit. Geld bekommen die Fahrer dafür nicht.\n\nDie Idee hatte Erika Lehmann. Sie ist 72 Jahre alt und hat nie einen Führerschein gemacht. „Früher hat mich mein Nachbar immer zum Einkaufen mitgenommen. Aber dann ist er zu seiner Tochter nach Köln gezogen“, erzählt sie. Zusammen mit dem Bürgermeister hat sie die Bank gebaut und im Dorf Werbung gemacht.\n\nAm Anfang mussten die Leute oft lange warten. Heute kommt meistens schon nach zehn Minuten ein Auto. Und nicht nur Rentner sitzen auf der Bank: Auch Schüler fahren am Nachmittag so in die Stadt, zum Beispiel zum Sport. Bald soll es auch in Bad Wiesbach eine Mitfahrbank geben – für den Weg zurück ins Dorf.",
+        "questions": [
+          {
+            "question": "Der Bus nach Bad Wiesbach fährt jeden Tag.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Auf dem Schild an der Bank steht der Name der Stadt.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Wer mitfährt, gibt dem Fahrer ein bisschen Geld.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Erika Lehmanns Nachbar nimmt sie heute noch oft zum Einkaufen mit.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Auch junge Leute benutzen die Mitfahrbank.",
+            "options": [
+              "richtig",
+              "falsch"
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "False. The bus runs only twice a day, and \"am Wochenende fährt er gar nicht\".",
+          "de": "Falsch. Der Bus fährt nur zweimal am Tag, und „am Wochenende fährt er gar nicht“."
+        },
+        {
+          "en": "True. On the sign: \"Darauf steht „Bad Wiesbach“.\" Bad Wiesbach is the town people want to go to.",
+          "de": "Richtig. „Darauf steht „Bad Wiesbach““. Bad Wiesbach ist die Stadt, in die die Leute fahren möchten."
+        },
+        {
+          "en": "False. \"Geld bekommen die Fahrer dafür nicht.\"",
+          "de": "Falsch. „Geld bekommen die Fahrer dafür nicht.“"
+        },
+        {
+          "en": "False. Her neighbour used to take her, \"Aber dann ist er zu seiner Tochter nach Köln gezogen\".",
+          "de": "Falsch. Früher hat der Nachbar sie mitgenommen, „Aber dann ist er zu seiner Tochter nach Köln gezogen“."
+        },
+        {
+          "en": "True. \"Auch Schüler fahren am Nachmittag so in die Stadt\".",
+          "de": "Richtig. „Auch Schüler fahren am Nachmittag so in die Stadt“."
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Sie kommen um 23 Uhr nach Hause. Ihre Schlüssel sind weg, und Sie können nicht in Ihre Wohnung.",
+          "Sie haben ein neues Auto gekauft. Ihr altes Auto möchten Sie jetzt verkaufen.",
+          "Sie möchten am Sonntagvormittag mit Ihrer Familie in einem Café frühstücken.",
+          "Ihre Schwester heiratet im Juni. Sie suchen jemanden, der auf der Feier Fotos macht.",
+          "Sie bekommen ein neues Sofa. Das alte ist noch gut, aber Sie haben keinen Platz mehr dafür. Jemand soll es bei Ihnen abholen."
+        ],
+        "targets": [
+          "Bäckerei-Café Kornblume: Frisches Frühstück mit Brötchen, Eiern und Kaffee – montags bis samstags von 6 bis 11 Uhr. Sonntags geschlossen.",
+          "Schlüsseldienst Schnell: Tür zu, Schlüssel verloren? Wir kommen in 30 Minuten – Tag und Nacht, auch am Wochenende. Tel. 0800 551 551.",
+          "Autovermietung Mobil: Kleinwagen und Transporter ab 39 Euro pro Tag. Am Wochenende günstiger. Bahnhofstraße 12.",
+          "Fotografin Mara Stein: Ich fotografiere Ihre Hochzeit, Taufe oder Familienfeier – drinnen und draußen. Rufen Sie an, ich berate Sie gern.",
+          "Möbelhaus Wohnidee: Großer Sofa-Verkauf! Alle Sofas und Sessel 30 Prozent billiger. Lieferung in die Wohnung kostenlos.",
+          "Café am Schlosspark: Jeden Sonntag von 10 bis 14 Uhr großes Frühstücksbuffet. Kinder bis 6 Jahre essen kostenlos.",
+          "Foto Lindner: Passfotos und Bewerbungsfotos sofort zum Mitnehmen. Ohne Termin, im Geschäft am Marktplatz.",
+          "Möbelbörse „Zweite Chance“: Sie brauchen Ihre Möbel nicht mehr? Wir holen gut erhaltene Möbel kostenlos bei Ihnen ab und geben sie an Familien mit wenig Geld weiter."
+        ],
+        "answers": [
+          1,
+          null,
+          5,
+          3,
+          7
+        ],
+        "allowNone": true
+      },
+      "explanations": [
+        {
+          "en": "Ad b: the locksmith helps when the key is lost and comes \"Tag und Nacht\".",
+          "de": "Anzeige b: Der Schlüsseldienst hilft, wenn der Schlüssel weg ist, und kommt „Tag und Nacht“."
+        },
+        {
+          "en": "No ad fits (x). Ad c only rents cars (\"Autovermietung\"); nobody buys cars.",
+          "de": "Keine Anzeige passt (x). Anzeige c vermietet nur Autos („Autovermietung“), niemand kauft Autos."
+        },
+        {
+          "en": "Ad f: \"Jeden Sonntag von 10 bis 14 Uhr großes Frühstücksbuffet\". The bakery café in ad a is closed on Sundays.",
+          "de": "Anzeige f: „Jeden Sonntag von 10 bis 14 Uhr großes Frühstücksbuffet“. Das Bäckerei-Café in Anzeige a ist sonntags geschlossen."
+        },
+        {
+          "en": "Ad d: the photographer takes pictures at weddings: \"Ich fotografiere Ihre Hochzeit\". Ad g only makes passport photos in the shop.",
+          "de": "Anzeige d: Die Fotografin macht Fotos auf Hochzeiten: „Ich fotografiere Ihre Hochzeit“. Anzeige g macht nur Passfotos im Geschäft."
+        },
+        {
+          "en": "Ad h: \"Wir holen gut erhaltene Möbel kostenlos bei Ihnen ab\". Ad e sells new sofas and delivers them, but does not collect old ones.",
+          "de": "Anzeige h: „Wir holen gut erhaltene Möbel kostenlos bei Ihnen ab“. Anzeige e verkauft neue Sofas und liefert sie, holt aber keine alten Sofas ab."
+        }
+      ]
+    },
+    "schreiben-1": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Ihr Freund Ricardo Alves schreibt Ihnen eine E-Mail.\n\nHallo,\n\nim Mai besuchen meine Frau und ich dich endlich! Wir möchten in der Pension Bergblick bei dir in der Nähe übernachten. Die Internetseite gibt es leider nur auf Deutsch. Kannst du bitte das Formular für mich ausfüllen? Wir kommen am Freitag, dem 15. Mai, an und bleiben drei Nächte. Wir brauchen nur ein Zimmer für uns zwei. Unser Zug kommt um 17 Uhr an, dann sind wir ungefähr um 18 Uhr in der Pension. Meine Frau isst kein Fleisch, bitte schreib das auch dazu. Meine Handynummer ist 0151 22 33 44 55.\n\nVielen Dank!\nRicardo\n\nPension Bergblick – Zimmerreservierung\n\nName: Alves\nVorname: Ricardo\nAnreise am: {{1}}\nAnzahl der Nächte: {{2}}\nPersonen: 2\nZimmer (Einzelzimmer / Doppelzimmer): {{3}}\nAnkunft ca. um: {{4}}\nTelefon: 0151 22 33 44 55\nBesondere Wünsche: {{5}}",
+        "gaps": [
+          {
+            "mode": "typed",
+            "answer": "15.05.",
+            "variants": [
+              "15.5.",
+              "15.05",
+              "15.5",
+              "15. Mai",
+              "15 Mai",
+              "Freitag, 15. Mai",
+              "Freitag, den 15. Mai",
+              "Freitag, 15.05.",
+              "Freitag, 15.5.",
+              "am 15. Mai",
+              "15. 05.",
+              "15. 5."
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "3",
+            "variants": [
+              "drei",
+              "Drei",
+              "3 Nächte",
+              "drei Nächte",
+              "Drei Nächte"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "Doppelzimmer",
+            "variants": [
+              "doppelzimmer",
+              "ein Doppelzimmer",
+              "Ein Doppelzimmer",
+              "DZ"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "18 Uhr",
+            "variants": [
+              "18.00 Uhr",
+              "18:00 Uhr",
+              "18.00",
+              "18:00",
+              "18",
+              "um 18 Uhr",
+              "18 Uhr abends",
+              "6 Uhr abends",
+              "sechs Uhr abends"
+            ]
+          },
+          {
+            "mode": "typed",
+            "answer": "vegetarisch",
+            "variants": [
+              "Vegetarisch",
+              "kein Fleisch",
+              "Kein Fleisch",
+              "vegetarisches Essen",
+              "Vegetarisches Essen",
+              "vegetarisches Frühstück",
+              "Vegetarisches Frühstück",
+              "Frau isst kein Fleisch",
+              "Meine Frau isst kein Fleisch",
+              "meine Frau isst kein Fleisch",
+              "Essen ohne Fleisch",
+              "ohne Fleisch",
+              "Ohne Fleisch"
+            ]
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Ricardo writes: \"Wir kommen am Freitag, dem 15. Mai, an\". Write the date, e.g. 15.05.",
+          "de": "Ricardo schreibt: „Wir kommen am Freitag, dem 15. Mai, an“. Schreiben Sie das Datum, z. B. 15.05."
+        },
+        {
+          "en": "They \"bleiben drei Nächte\", so write 3.",
+          "de": "Sie „bleiben drei Nächte“. Schreiben Sie 3."
+        },
+        {
+          "en": "Two people want one room together: \"nur ein Zimmer für uns zwei\". That is a double room.",
+          "de": "Zwei Personen möchten ein Zimmer zusammen: „nur ein Zimmer für uns zwei“. Das ist ein Doppelzimmer."
+        },
+        {
+          "en": "The train arrives at 17:00, but they reach the guest house \"ungefähr um 18 Uhr\".",
+          "de": "Der Zug kommt um 17 Uhr an, aber in der Pension sind sie „ungefähr um 18 Uhr“."
+        },
+        {
+          "en": "\"Meine Frau isst kein Fleisch\": write vegetarisch or kein Fleisch.",
+          "de": "„Meine Frau isst kein Fleisch“: Schreiben Sie vegetarisch oder kein Fleisch."
+        }
+      ]
+    },
+    "schreiben-2": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "In Ihrer Wohnung funktioniert die Heizung nicht, und es ist sehr kalt. Schreiben Sie eine E-Mail an Ihren Vermieter, Herrn Schulte. Wählen Sie drei der vier Punkte aus.",
+            "leitpunkte": [
+              "Problem",
+              "Seit wann?",
+              "Kleine Kinder",
+              "Termin für den Handwerker"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 32,
+              "max": 48
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Your first chosen point in one or two full sentences. For \"Problem\", for example: \"Die Heizung im Wohnzimmer und im Bad ist kalt.\"",
+          "de": "Ihr erster gewählter Punkt in ein bis zwei ganzen Sätzen. Zu „Problem“ zum Beispiel: „Die Heizung im Wohnzimmer und im Bad ist kalt.“"
+        },
+        {
+          "en": "Your second chosen point. For \"Seit wann?\", give a concrete time, e.g. \"Seit Montag funktioniert sie nicht mehr.\"",
+          "de": "Ihr zweiter gewählter Punkt. Zu „Seit wann?“ nennen Sie eine konkrete Zeit, z. B. „Seit Montag funktioniert sie nicht mehr.“"
+        },
+        {
+          "en": "Your third chosen point. For \"Kleine Kinder\" or \"Termin für den Handwerker\", e.g. \"Wir haben ein Baby, deshalb ist das sehr schlimm.\" or \"Der Handwerker kann am Donnerstag ab 15 Uhr kommen.\" You may leave out one of the four points.",
+          "de": "Ihr dritter gewählter Punkt. Zu „Kleine Kinder“ oder „Termin für den Handwerker“ zum Beispiel: „Wir haben ein Baby, deshalb ist das sehr schlimm.“ oder „Der Handwerker kann am Donnerstag ab 15 Uhr kommen.“ Einen der vier Punkte dürfen Sie weglassen."
+        },
+        {
+          "en": "Herr Schulte is your landlord, so write formally: start with \"Sehr geehrter Herr Schulte,\" use Sie, and end with \"Mit freundlichen Grüßen\" and your name. Join sentences with \"und\", \"aber\", \"denn\" or \"dann\".",
+          "de": "Herr Schulte ist Ihr Vermieter, also schreiben Sie formell: Beginnen Sie mit „Sehr geehrter Herr Schulte,“, benutzen Sie Sie und enden Sie mit „Mit freundlichen Grüßen“ und Ihrem Namen. Verbinden Sie die Sätze mit „und“, „aber“, „denn“ oder „dann“."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie lernen Ihren Partner / Ihre Partnerin in der Prüfung kennen. Stellen Sie sich vor. Die Stichworte helfen Ihnen. Danach stellt Ihr Partner Ihnen zwei Zusatzfragen. Beantworten Sie die Fragen.",
+        "materials": [
+          {
+            "title": "Stichworte",
+            "points": [
+              "Name",
+              "Alter",
+              "Herkunft",
+              "Wohnort",
+              "Familie",
+              "Beruf / Arbeit",
+              "Sprachen",
+              "Hobbys"
+            ]
+          },
+          {
+            "title": "Zusatzfragen Ihres Partners",
+            "points": [
+              "Was haben Sie am letzten Wochenende gemacht?",
+              "Wie ist das Wetter in Ihrem Heimatland?"
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1. Bitte stellen Sie sich zuerst Ihrem Partner vor. Die Stichworte auf dem Aufgabenblatt helfen Ihnen dabei. Danach stellt Ihr Partner Ihnen noch zwei Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Ahmad",
+          "gender": "m",
+          "profile": "Ahmad ist 34, kommt aus Afghanistan und macht in Nürnberg eine Ausbildung als Elektriker. Er hört geduldig zu und stellt nach der Vorstellung genau zwei Zusatzfragen: „Was hast du am letzten Wochenende gemacht?“ und „Wie ist das Wetter in deinem Heimatland?“. Er spricht ruhig und deutlich."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Use simple, varied phrases for each key word and link them: „Ich heiße …, und ich bin … Jahre alt“, „Ich spreche … und ein bisschen Deutsch“, „Am Wochenende … ich gern …“.",
+          "de": "Benutze einfache, abwechslungsreiche Wendungen zu jedem Stichwort und verbinde sie: „Ich heiße …, und ich bin … Jahre alt“, „Ich spreche … und ein bisschen Deutsch“, „Am Wochenende … ich gern …“."
+        },
+        {
+          "en": "Cover all eight key words, then answer both extra questions with a detail: say what you did last weekend (where, with whom) and describe the weather in your country in summer and winter.",
+          "de": "Sprich über alle acht Stichworte und beantworte dann beide Zusatzfragen mit einem Detail: Sag, was du am letzten Wochenende gemacht hast (wo, mit wem), und beschreib das Wetter in deinem Land im Sommer und im Winter."
+        },
+        {
+          "en": "Use the perfect tense for last weekend („Ich habe meine Freunde besucht“, „Ich bin ins Kino gegangen“) and es + weather verb for the climate („Im Sommer ist es sehr heiß, im Winter schneit es“).",
+          "de": "Benutze das Perfekt für das letzte Wochenende („Ich habe meine Freunde besucht“, „Ich bin ins Kino gegangen“) und es mit Wetterverb für das Klima („Im Sommer ist es sehr heiß, im Winter schneit es“)."
+        },
+        {
+          "en": "Speak calmly and clearly, and stress the key information such as your name, your age and your country.",
+          "de": "Sprich ruhig und deutlich und betone die wichtigen Informationen wie deinen Namen, dein Alter und dein Land."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie und Ihr Partner / Ihre Partnerin unterhalten sich über das Thema „Einkaufen“. Jeder hat drei Karten. Stellen Sie zu jeder Karte eine Frage und beantworten Sie die Fragen Ihres Partners / Ihrer Partnerin.",
+        "materials": [
+          {
+            "title": "Thema: Einkaufen – Ihre drei Karten",
+            "points": [
+              "Supermarkt",
+              "Kleidung",
+              "Internet"
+            ]
+          },
+          {
+            "title": "Die Karten Ihres Partners / Ihrer Partnerin",
+            "points": [
+              "Wochenmarkt",
+              "Lieblingsgeschäft",
+              "Sonderangebote"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen jetzt zu Teil 2. Das Thema ist „Einkaufen“. Sie haben drei Karten. Stellen Sie Ihrer Partnerin zu jeder Karte eine Frage. Ihre Partnerin antwortet und stellt Ihnen dann auch ihre Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Lucía",
+          "gender": "f",
+          "profile": "Lucía ist 27, kommt aus Kolumbien und arbeitet als Erzieherin in einer Kita in Köln. Sie kauft meistens am Samstag im Supermarkt ein, Kleidung kauft sie lieber im Geschäft als im Internet, weil sie alles anprobieren möchte. Bücher bestellt sie aber oft online. Sie fragt zu Wochenmarkt, Lieblingsgeschäft und Sonderangeboten."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Use words from the topic of shopping (Angebot, Preis, Kasse, bestellen, anprobieren) and simple reasons: „…, denn …“, „…, weil …“.",
+          "de": "Benutze Wörter zum Thema Einkaufen (Angebot, Preis, Kasse, bestellen, anprobieren) und einfache Gründe: „…, denn …“, „…, weil …“."
+        },
+        {
+          "en": "Ask one question for each card (supermarket, clothes, internet), e.g. „Wann gehst du in den Supermarkt?“, and answer Lucía’s three questions with a reason or an example.",
+          "de": "Stell zu jeder Karte (Supermarkt, Kleidung, Internet) eine Frage, z. B. „Wann gehst du in den Supermarkt?“, und beantworte Lucías drei Fragen mit einem Grund oder einem Beispiel."
+        },
+        {
+          "en": "Watch the case after prepositions of place: „Ich kaufe im Supermarkt ein“ (wo? dative), „Ich gehe in den Supermarkt“ (wohin? accusative).",
+          "de": "Achte auf den Kasus nach Wechselpräpositionen: „Ich kaufe im Supermarkt ein“ (wo? Dativ), „Ich gehe in den Supermarkt“ (wohin? Akkusativ)."
+        },
+        {
+          "en": "Let your voice go up at the end of yes/no questions („Kaufst du oft im Internet?“) and down at the end of W-questions and statements.",
+          "de": "Lass die Stimme am Ende von Ja/Nein-Fragen nach oben gehen („Kaufst du oft im Internet?“) und am Ende von W-Fragen und Aussagesätzen nach unten."
+        }
+      ]
+    },
+    "sprechen-3": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Ein Freund aus Ihrem Deutschkurs liegt im Krankenhaus. Sie möchten ihn am Donnerstag zusammen mit Ihrem Partner / Ihrer Partnerin besuchen. Finden Sie einen Termin.",
+        "materials": [
+          {
+            "title": "Ihr Terminkalender: Donnerstag",
+            "points": [
+              "8:00–12:30 Arbeit im Büro",
+              "13:00 auf dem Markt einkaufen",
+              "14:00–15:30 frei",
+              "16:00–17:00 Fahrstunde",
+              "17:30–18:30 frei",
+              "ab 19:00 Volleyballtraining",
+              "Krankenhaus: Besuchszeit 14–20 Uhr"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 3. Ein Freund aus Ihrem Deutschkurs ist im Krankenhaus, und Sie möchten ihn am Donnerstag zusammen besuchen. Sie haben beide einen Terminkalender. Finden Sie zusammen eine Zeit und überlegen Sie, was Sie mitbringen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Swetlana",
+          "gender": "f",
+          "profile": "Swetlana ist 36 und lernt mit Ihnen im Deutschkurs. Ihr Donnerstag: von 7 bis 13 Uhr arbeitet sie in einer Kantine, von 13:30 bis 15 Uhr hat sie einen Termin beim Augenarzt, von 15:30 bis 17 Uhr hilft sie ihrem Sohn bei den Hausaufgaben, von 17 bis 19 Uhr ist sie frei. Sie möchte gern Obst und eine Zeitschrift für den Freund mitbringen."
+        },
+        "turns": 5
+      },
+      "explanations": [
+        {
+          "en": "Use phrases for suggesting and reacting: „Kannst du am Nachmittag?“, „Wie wäre es um …?“, „Um drei geht es bei mir leider nicht, da …“, „Super, dann treffen wir uns …“.",
+          "de": "Benutze Redemittel zum Vorschlagen und Reagieren: „Kannst du am Nachmittag?“, „Wie wäre es um …?“, „Um drei geht es bei mir leider nicht, da …“, „Super, dann treffen wir uns …“."
+        },
+        {
+          "en": "Suggest times from your calendar within the visiting hours, explain why other times do not work, react to Swetlana’s times and agree at the end on one time (from 17:30 to 18:30) and on what you bring.",
+          "de": "Schlag Zeiten aus deinem Kalender in der Besuchszeit vor, erkläre, warum andere Zeiten nicht gehen, reagiere auf Swetlanas Zeiten und einigt euch am Ende auf eine Zeit (von 17:30 bis 18:30 Uhr) und darauf, was ihr mitbringt."
+        },
+        {
+          "en": "Use separable verbs correctly („Ich kaufe auf dem Markt ein“, „Wir bringen Obst mit“) and the dative after mit and bei („mit dem Bus“, „beim Augenarzt“).",
+          "de": "Benutze trennbare Verben richtig („Ich kaufe auf dem Markt ein“, „Wir bringen Obst mit“) und den Dativ nach mit und bei („mit dem Bus“, „beim Augenarzt“)."
+        },
+        {
+          "en": "Say times slowly and clearly („um halb sechs“, „um Viertel nach fünf“) so that the meeting time is not misunderstood.",
+          "de": "Sprich Uhrzeiten langsam und deutlich („um halb sechs“, „um Viertel nach fünf“), damit es bei der Uhrzeit kein Missverständnis gibt."
+        }
+      ]
+    }
+  }
+}

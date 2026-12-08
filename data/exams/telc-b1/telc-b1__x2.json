@@ -1,0 +1,942 @@
+{
+  "examId": "telc-b1__x2",
+  "formatId": "telc-b1",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Wie schreibt man eine Nachricht mit dem Smartphone? Wie macht man ein Foto und schickt es an die Enkel? Am Goethe-Gymnasium in Fulda können Seniorinnen und Senioren das jetzt lernen. Jeden Mittwochnachmittag erklären Schülerinnen und Schüler der zehnten Klasse älteren Menschen, wie ihr Handy funktioniert. Die Teilnahme ist kostenlos. „Die Jugendlichen sind sehr geduldig“, sagt die 78-jährige Hildegard Brenner. „Ich frage manchmal dreimal dasselbe, und niemand lacht.“",
+          "Ein Loch in der Straße, eine kaputte Laterne oder Müll im Park: Wer in Rosenheim so etwas sieht, muss jetzt nicht mehr beim Rathaus anrufen. Mit dem neuen „Mängelmelder“ auf der Internetseite der Stadt kann man das Problem in zwei Minuten melden. Man macht ein Foto, markiert den Ort auf einer Karte und schickt die Meldung ab. Die Stadt verspricht, sich innerhalb von drei Tagen um jede Meldung zu kümmern.",
+          "Brennt es irgendwo im Dorf, sind sie in wenigen Minuten da – und das, ohne Geld dafür zu bekommen. Die Freiwillige Feuerwehr in Ebersbach hat aber ein Problem: Es gibt immer weniger Mitglieder. Viele junge Leute arbeiten in der Stadt und haben keine Zeit. Die Feuerwehr bittet deshalb alle Frauen und Männer zwischen 18 und 50 Jahren, mitzumachen. Die Ausbildung dauert etwa ein Jahr und findet an Abenden und Wochenenden statt.",
+          "Jeden Tag werfen die Menschen in Oldenburg Tausende Kaffeebecher weg. Damit soll jetzt Schluss sein: Ab dem ersten Juni bekommen Kunden in allen Bäckereien und Cafés der Stadt ihren Kaffee zum Mitnehmen in einem Mehrwegbecher. Man bezahlt einen Euro Pfand und gibt den Becher später in einem beliebigen Geschäft zurück. Dort wird er gespült und wieder benutzt. Wer seinen eigenen Becher mitbringt, bekommt zehn Cent Rabatt.",
+          "Großes Glück im Tierpark Hellabrunn: In der Nacht zum Sonntag hat die Elefantenkuh Panang ein gesundes Junges zur Welt gebracht. Das kleine Weibchen wiegt etwa hundert Kilo und trinkt schon fleißig bei seiner Mutter. Einen Namen hat es noch nicht. Bis Ende des Monats können die Besucherinnen und Besucher auf der Internetseite des Tierparks Vorschläge machen. Im Elefantenhaus kann man Mutter und Kind schon ab nächster Woche sehen."
+        ],
+        "targets": [
+          "Tierpark im Winter geschlossen",
+          "Schäden in der Stadt einfach online melden",
+          "Senioren geben Computerkurse für Schüler",
+          "Besucher dürfen einen Namen für den Nachwuchs vorschlagen",
+          "Feuerwehr bekommt ein neues Fahrzeug",
+          "Jugendliche erklären Älteren das Handy",
+          "Bäckereien öffnen jetzt auch am Sonntag",
+          "Kaffee zum Mitnehmen ohne Müll",
+          "Neue Straßenlampen für die Innenstadt",
+          "Ehrenamtliche Helfer für Notfälle gesucht"
+        ],
+        "answers": [
+          5,
+          1,
+          9,
+          7,
+          3
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1: tenth-grade pupils explain to older people \"wie ihr Handy funktioniert\": headline f. Headline c is the wrong way round: the pupils teach the seniors, not the other way.",
+          "de": "Text 1: Schüler der zehnten Klasse erklären älteren Menschen, „wie ihr Handy funktioniert“: Überschrift f. Überschrift c ist umgekehrt: Die Schüler unterrichten die Senioren, nicht andersherum."
+        },
+        {
+          "en": "Text 2: with the \"Mängelmelder\" on the city's website you can report a hole in the road or a broken lamp in two minutes: headline b. Headline i is wrong: broken lamps are reported, the city does not put up new ones.",
+          "de": "Text 2: Mit dem „Mängelmelder“ auf der Internetseite der Stadt kann man ein Loch in der Straße oder eine kaputte Laterne in zwei Minuten melden: Überschrift b. Überschrift i ist falsch: Man meldet kaputte Laternen, von neuen Lampen ist keine Rede."
+        },
+        {
+          "en": "Text 3: the volunteer fire brigade comes when there is a fire, \"ohne Geld dafür zu bekommen\", and asks people to join: headline j. Headline e is wrong: the text says nothing about a new vehicle.",
+          "de": "Text 3: Die Freiwillige Feuerwehr kommt bei Bränden, „ohne Geld dafür zu bekommen“, und bittet um neue Mitglieder: Überschrift j. Überschrift e ist falsch: Von einem neuen Fahrzeug steht nichts im Text."
+        },
+        {
+          "en": "Text 4: coffee to go comes in a reusable cup that is washed and used again, so fewer cups are thrown away: headline h. Headline g is wrong: the text does not talk about opening hours.",
+          "de": "Text 4: Den Kaffee zum Mitnehmen gibt es im Mehrwegbecher, der gespült und wieder benutzt wird; so landen weniger Becher im Müll: Überschrift h. Überschrift g ist falsch: Über Öffnungszeiten steht nichts im Text."
+        },
+        {
+          "en": "Text 5: the baby elephant has no name yet, and visitors \"können … Vorschläge machen\": headline d. Headline a is wrong: you can see mother and baby from next week.",
+          "de": "Text 5: Das Elefantenjunge hat noch keinen Namen, und die Besucher „können … Vorschläge machen“: Überschrift d. Überschrift a ist falsch: Mutter und Kind kann man schon ab nächster Woche sehen."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Ein Jahr ohne Auto\n\nIm Flur der Familie Lorenz in Münster stehen keine Autoschlüssel mehr, dafür vier Fahrradhelme. Vor einem Jahr hat die Familie ihr Auto abgegeben, und seitdem fahren Claudia und Andreas Lorenz und ihre Kinder Mia (9) und Paul (12) fast alle Wege mit dem Rad, dem Bus oder zu Fuß.\n\nEigentlich war das gar nicht geplant. „Unser alter Kombi ist im letzten Winter nicht mehr angesprungen“, erzählt Andreas Lorenz. „Die Werkstatt wollte über zweitausend Euro für die Reparatur haben. Das war uns zu viel für ein so altes Auto.“ Statt ein neues Auto zu kaufen, wollte die Familie ein Experiment machen: ein Jahr lang ganz ohne eigenes Auto. „Um die Umwelt ging es uns am Anfang ehrlich gesagt nicht“, gibt Andreas zu. „Das kam erst später dazu.“\n\nFür die großen Einkäufe hat die Familie ein gebrauchtes Lastenrad gekauft. Darin passen sechs Getränkekisten oder die Einkäufe für eine ganze Woche. Zur Arbeit fährt Andreas mit dem Bus, Claudia nimmt das Fahrrad. Und wenn die Familie die Großeltern im Sauerland besuchen will, leiht sie sich ein Auto beim Carsharing. „Das brauchen wir etwa zweimal im Monat“, sagt Claudia.\n\nNicht alle in der Familie waren sofort begeistert. „Am Anfang war ich richtig sauer“, erzählt Paul. Sein Fußballtraining ist am anderen Ende der Stadt, und früher hat ihn seine Mutter mit dem Auto hingebracht. Heute fährt er die sechs Kilometer allein mit dem Rad. „Jetzt finde ich es gut. Ich bin schneller als die anderen, die im Stau stehen.“\n\nSchwierig bleibt es manchmal für Claudia, die als Krankenschwester arbeitet. „Mein Spätdienst endet um halb elf, und dann fährt kein Bus mehr in unseren Stadtteil“, sagt sie. Im Sommer fährt sie dann mit dem Rad nach Hause, aber im Winter ist ihr der Weg im Dunkeln zu unangenehm. Oft nimmt eine Kollegin sie im Auto mit.\n\nNach einem Jahr hat die Familie nachgerechnet: Ohne Versicherung, Steuer, Benzin und Reparaturen hat sie über dreitausend Euro gespart, auch wenn man das Carsharing mitrechnet. Ein neues Auto wollen die Lorenz’ deshalb nicht mehr kaufen. „Wir bleiben dabei“, sagt Claudia. „Das Experiment ist für uns jetzt ganz normaler Alltag.“",
+        "questions": [
+          {
+            "question": "Warum hat die Familie Lorenz kein Auto mehr?",
+            "options": [
+              "Sie wollte von Anfang an etwas für die Umwelt tun.",
+              "Die Reparatur des alten Autos war ihr zu teuer.",
+              "Ein neues Auto passte nicht in ihre Garage."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wie besucht die Familie die Großeltern?",
+            "options": [
+              "Sie fährt mit dem Zug ins Sauerland.",
+              "Sie fährt mit dem Lastenrad.",
+              "Sie leiht sich ein Auto."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Wie fand Paul das Leben ohne Auto am Anfang?",
+            "options": [
+              "Er war wütend.",
+              "Er fand es spannend.",
+              "Es war ihm egal."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was ist für Claudia manchmal ein Problem?",
+            "options": [
+              "Die Einkäufe mit dem Lastenrad.",
+              "Die Fahrten mit den Kindern zum Arzt.",
+              "Der Heimweg nach dem Spätdienst."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was plant die Familie für die Zukunft?",
+            "options": [
+              "Sie möchte bald ein kleineres Auto kaufen.",
+              "Sie möchte weiter ohne eigenes Auto leben.",
+              "Sie möchte das Lastenrad wieder verkaufen."
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The workshop wanted \"über zweitausend Euro für die Reparatur\", and \"Das war uns zu viel\". The environment was not the reason at first: \"Um die Umwelt ging es uns am Anfang ehrlich gesagt nicht.\"",
+          "de": "Die Werkstatt wollte „über zweitausend Euro für die Reparatur“, und „Das war uns zu viel“. Die Umwelt war am Anfang nicht der Grund: „Um die Umwelt ging es uns am Anfang ehrlich gesagt nicht.“"
+        },
+        {
+          "en": "To visit the grandparents in the Sauerland the family \"leiht sich ein Auto beim Carsharing\".",
+          "de": "Wenn die Familie die Großeltern im Sauerland besuchen will, „leiht sie sich ein Auto beim Carsharing“."
+        },
+        {
+          "en": "Paul says: \"Am Anfang war ich richtig sauer\" – he was angry.",
+          "de": "Paul sagt: „Am Anfang war ich richtig sauer“ – er war also wütend."
+        },
+        {
+          "en": "Claudia's late shift ends at half past ten, \"und dann fährt kein Bus mehr in unseren Stadtteil\", so getting home is difficult.",
+          "de": "Claudias Spätdienst endet um halb elf, „und dann fährt kein Bus mehr in unseren Stadtteil“; der Heimweg ist also schwierig."
+        },
+        {
+          "en": "The family does not want to buy a new car: \"Wir bleiben dabei.\"",
+          "de": "Ein neues Auto wollen die Lorenz’ nicht mehr kaufen: „Wir bleiben dabei.“"
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Sie möchten lernen, wie man Hosen kürzt und Kleider selbst ändert. Sie haben nur am Wochenende Zeit.",
+          "Ihre Freundin bekommt im Frühling ein Baby. Sie und ihr Mann möchten sich zusammen auf die Geburt vorbereiten.",
+          "Sie ziehen in eine Wohnung ohne Küche und möchten nicht viel Geld ausgeben. Eine gebrauchte Küche wäre ideal.",
+          "Ihre Nichte ist zwölf Jahre alt und möchte in den Herbstferien programmieren lernen.",
+          "Ihr Kollege raucht seit zwanzig Jahren. Jetzt möchte er endlich aufhören und sucht dabei Unterstützung.",
+          "Ihre Tochter macht nächstes Jahr Abitur. Danach möchte sie ein Jahr im Ausland in einer Familie leben und auf die Kinder aufpassen.",
+          "Sie haben bei der Arbeit viel Stress und möchten lernen, sich zu entspannen. Sie haben nur nach 18 Uhr Zeit.",
+          "Ihr Vater wird 60. Sie möchten ihm ein besonderes Erlebnis schenken, an das er sich lange erinnert.",
+          "Ein Bekannter aus Brasilien möchte sich in Deutschland bewerben. Dafür braucht er eine deutsche Übersetzung seiner Zeugnisse.",
+          "Sie haben zu Weihnachten 25 Verwandte zu sich nach Hause eingeladen. Sie möchten aber nicht selbst kochen."
+        ],
+        "targets": [
+          "Küchenstudio Lange: Ihre neue Traumküche nach Maß! Kostenlose Planung bei Ihnen zu Hause, Lieferung und Einbau inklusive. Jetzt 15 % Rabatt auf alle Ausstellungsküchen.",
+          "Rauchfrei in sechs Wochen: Unser Gruppenkurs hilft Ihnen, mit dem Rauchen aufzuhören. Mit Tipps gegen Stress und Gewichtszunahme. Für Mitglieder der Krankenkasse kostenlos. Anmeldung unter Tel. 4471 20.",
+          "Ballonfahrten Allgäu: Erleben Sie die Alpen von oben! Eine Fahrt dauert etwa eine Stunde, danach gibt es ein Glas Sekt und eine Urkunde. Geschenkgutscheine erhalten Sie auch online.",
+          "Nähwerkstatt Faden & Co.: Nähen lernen für Anfänger – Kleidung ändern, Hosen kürzen, Reißverschlüsse einnähen. Kurse samstags und sonntags, Nähmaschinen sind vorhanden.",
+          "Programmieren für Erwachsene: In acht Abenden lernen Sie die Grundlagen einer Programmiersprache. Für Teilnehmende ab 18 Jahren, Kursbeginn im Oktober, Volkshochschule Raum 104.",
+          "Hebammenpraxis Am Rosengarten: Geburtsvorbereitung für Paare – an sechs Abenden lernen werdende Mütter und Väter zusammen alles Wichtige. Die Krankenkasse bezahlt den Kurs für die Mutter.",
+          "Partyservice Tafelfreuden: Wir kochen für Ihre Feier zu Hause – ab 10 Personen. Warme und kalte Buffets, auch an Feiertagen. Lieferung mit Geschirr und Besteck.",
+          "Verkaufe Einbauküche, vier Jahre alt, weiß, mit Herd, Kühlschrank und Spülmaschine. Sehr guter Zustand. Nur 650 Euro, Abbau und Abholung durch den Käufer. Tel. 0170 5583126.",
+          "Änderungsschneiderei Yıldız: Wir kürzen Ihre Hosen, ändern Kleider und nähen Knöpfe an – schnell und günstig. Mo–Fr 9–18 Uhr, Sa 9–13 Uhr.",
+          "Ruhe finden nach Feierabend: Entspannungskurs mit Atemübungen und Meditation. Dienstags und donnerstags von 19 bis 20.30 Uhr im Gesundheitszentrum Mitte.",
+          "Übersetzungsbüro Lingua Plus: Beglaubigte Übersetzungen von Zeugnissen, Urkunden und Verträgen aus über 30 Sprachen, darunter Portugiesisch und Spanisch. Schnell und zuverlässig.",
+          "Ein Jahr im Ausland: Wir vermitteln junge Leute nach der Schule als Au-pair in Gastfamilien in Europa, Amerika und Australien. Kostenlose Beratung jeden Montag."
+        ],
+        "answers": [
+          3,
+          5,
+          7,
+          null,
+          1,
+          11,
+          9,
+          2,
+          10,
+          6
+        ],
+        "allowNone": true
+      },
+      "explanations": [
+        {
+          "en": "Ad d: the sewing workshop teaches beginners to alter clothes and shorten trousers, with courses on Saturdays and Sundays. Ad i only alters the clothes for you; you do not learn anything.",
+          "de": "Anzeige d: Die Nähwerkstatt bringt Anfängern bei, Kleidung zu ändern und Hosen zu kürzen, mit Kursen samstags und sonntags. Anzeige i ändert die Kleidung nur für Sie; dort lernt man nichts."
+        },
+        {
+          "en": "Ad f: \"Geburtsvorbereitung für Paare\" – expectant mothers and fathers learn together.",
+          "de": "Anzeige f: „Geburtsvorbereitung für Paare“ – werdende Mütter und Väter lernen zusammen."
+        },
+        {
+          "en": "Ad h: a used fitted kitchen for only 650 euros. Ad a sells new made-to-measure kitchens.",
+          "de": "Anzeige h: eine gebrauchte Einbauküche für nur 650 Euro. Anzeige a verkauft neue Küchen nach Maß."
+        },
+        {
+          "en": "No ad fits (x): the programming course in e is only \"für Teilnehmende ab 18 Jahren\", and the niece is twelve.",
+          "de": "Keine Anzeige passt (x): Der Programmierkurs in e ist nur „für Teilnehmende ab 18 Jahren“, die Nichte ist aber zwölf."
+        },
+        {
+          "en": "Ad b: a group course that helps you \"mit dem Rauchen aufzuhören\".",
+          "de": "Anzeige b: ein Gruppenkurs, der hilft, „mit dem Rauchen aufzuhören“."
+        },
+        {
+          "en": "Ad l: the agency places young people after school as au pairs with host families abroad.",
+          "de": "Anzeige l: Die Agentur vermittelt junge Leute nach der Schule als Au-pair in Gastfamilien im Ausland."
+        },
+        {
+          "en": "Ad j: a relaxation course with breathing exercises and meditation, from 19:00 to 20:30 – after six o'clock.",
+          "de": "Anzeige j: ein Entspannungskurs mit Atemübungen und Meditation von 19 bis 20.30 Uhr – also nach 18 Uhr."
+        },
+        {
+          "en": "Ad c: a balloon ride over the Alps is a special experience, and there are gift vouchers.",
+          "de": "Anzeige c: Eine Ballonfahrt über die Alpen ist ein besonderes Erlebnis, und es gibt Geschenkgutscheine."
+        },
+        {
+          "en": "Ad k: certified translations of certificates (\"Zeugnisse\") from over 30 languages, including Portuguese.",
+          "de": "Anzeige k: beglaubigte Übersetzungen von Zeugnissen aus über 30 Sprachen, auch aus dem Portugiesischen."
+        },
+        {
+          "en": "Ad g: the party service cooks for parties at home from 10 people, also on public holidays.",
+          "de": "Anzeige g: Der Partyservice kocht für Feiern zu Hause ab 10 Personen, auch an Feiertagen."
+        }
+      ]
+    },
+    "sprachbausteine-1": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Liebe Kerstin,\n\nvielen Dank für deine Karte aus Wien! Ich habe mich sehr {{1}} gefreut.\n\nBei mir gibt es auch Neuigkeiten: Seit September singe ich in einem Chor. Eine Kollegin hat mich einfach mitgenommen, und jetzt gehe ich jede Woche hin. Es macht mir großen Spaß, {{2}} ich eigentlich gar nicht gut singen kann. Wir proben jeden Dienstagabend {{3}} Gemeindehaus. Unser Chorleiter, {{4}} Frau übrigens auch mitsingt, ist sehr geduldig mit uns Anfängern.\n\nAm 14. Dezember geben wir unser erstes Konzert in der Marienkirche. Ich würde mich sehr freuen, {{5}} du kommen könntest. Danach gehen wir alle zusammen essen, und du kannst natürlich gern mitkommen.\n\nIch habe aber auch eine Bitte: Beim Konzert müssen alle schwarze Kleidung tragen. Eine schwarze Hose habe ich, aber kein schwarzes Hemd. Könntest du mir vielleicht {{6}} von deinem Bruder leihen? Ich {{7}} es dir natürlich gleich nach dem Konzert zurück.\n\nÜbrigens hast du geschrieben, dass du einen Spanischkurs anfangen möchtest. Meine Mutter kommt ja aus Kolumbien, und ich helfe dir gern {{8}} Lernen.\n\nWir haben uns jetzt schon {{9}} vier Monaten nicht mehr gesehen. Ich hoffe, das ändert sich jetzt! Grüß bitte auch deine Eltern von {{10}}.\n\nLiebe Grüße\nDein Ali",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "davon",
+              "darüber",
+              "dafür"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "deshalb",
+              "damit",
+              "obwohl"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "im",
+              "in",
+              "ins"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "deren",
+              "dessen",
+              "dem"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "als",
+              "ob",
+              "wenn"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "eins",
+              "einen",
+              "eine"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "gibst",
+              "gebe",
+              "gegeben"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "zum",
+              "mit",
+              "beim"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "seit",
+              "vor",
+              "für"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "mich",
+              "meiner",
+              "mir"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "\"sich über etwas freuen\" (to be pleased about something you have received): \"darüber\". \"davon\" and \"dafür\" do not go with \"sich freuen\" here.",
+          "de": "„sich über etwas freuen“ (über etwas, das man bekommen hat): „darüber“. „davon“ und „dafür“ passen hier nicht zu „sich freuen“."
+        },
+        {
+          "en": "A contrast with the verb at the end: it is fun although he cannot sing well – \"obwohl\". \"deshalb\" would need the verb in second position, and \"damit\" (purpose) makes no sense.",
+          "de": "Ein Gegensatz mit dem Verb am Ende: Es macht Spaß, obwohl er nicht gut singen kann – „obwohl“. Nach „deshalb“ stünde das Verb an zweiter Stelle, und „damit“ (Ziel) ergibt keinen Sinn."
+        },
+        {
+          "en": "Where? \"in + dative\": in dem Gemeindehaus = \"im Gemeindehaus\". \"in\" alone lacks the article, \"ins\" is accusative (where to?).",
+          "de": "Wo? „in + Dativ“: in dem Gemeindehaus = „im Gemeindehaus“. Bei „in“ fehlt der Artikel, „ins“ ist Akkusativ (wohin?)."
+        },
+        {
+          "en": "The wife belongs to the (masculine) Chorleiter, so the possessive relative pronoun is \"dessen\". \"deren\" refers to a feminine or plural noun.",
+          "de": "Die Frau gehört zum Chorleiter (maskulin), deshalb heißt das Relativpronomen „dessen“. „deren“ bezieht sich auf ein feminines Nomen oder den Plural."
+        },
+        {
+          "en": "\"Ich würde mich freuen, wenn …\" names a possible event: if you could come.",
+          "de": "„Ich würde mich freuen, wenn …“ nennt etwas Mögliches: wenn du kommen könntest."
+        },
+        {
+          "en": "\"ein Hemd\" is neuter, so the pronoun in the accusative is \"eins\" (eines). \"einen\" is masculine, \"eine\" feminine.",
+          "de": "„ein Hemd“ ist neutral, deshalb heißt das Pronomen im Akkusativ „eins“ (eines). „einen“ ist maskulin, „eine“ feminin."
+        },
+        {
+          "en": "The subject is \"ich\", so the verb is \"gebe\" (zurückgeben).",
+          "de": "Das Subjekt ist „ich“, also heißt das Verb „gebe“ (zurückgeben)."
+        },
+        {
+          "en": "\"jemandem bei etwas helfen\": bei dem Lernen = \"beim Lernen\".",
+          "de": "„jemandem bei etwas helfen“: bei dem Lernen = „beim Lernen“."
+        },
+        {
+          "en": "A period that started in the past and goes on until now: \"seit vier Monaten\" (dative). \"vor\" names a point in the past and does not fit \"jetzt schon … nicht mehr gesehen\"; \"für\" would need the accusative (\"für vier Monate\").",
+          "de": "Ein Zeitraum, der in der Vergangenheit begonnen hat und bis jetzt dauert: „seit vier Monaten“ (Dativ). „vor“ nennt einen Zeitpunkt in der Vergangenheit und passt nicht zu „jetzt schon … nicht mehr gesehen“; nach „für“ stünde der Akkusativ („für vier Monate“)."
+        },
+        {
+          "en": "\"von\" always takes the dative: \"von mir\".",
+          "de": "„von“ steht immer mit dem Dativ: „von mir“."
+        }
+      ]
+    },
+    "sprachbausteine-2": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Liebe Kolleginnen und Kollegen,\n\nviele von Ihnen sitzen den ganzen Tag am Schreibtisch und haben abends Rückenschmerzen. Deshalb organisiert die Geschäftsleitung am Donnerstag, dem 8. Mai, einen Gesundheitstag {{1}} alle Mitarbeiterinnen und Mitarbeiter. Das Programm beginnt um 9 Uhr in der Kantine und dauert {{2}} 15 Uhr.\n\nEine Physiotherapeutin zeigt Ihnen einfache Übungen, {{3}} Sie auch im Büro machen können. Außerdem können Sie kostenlos Ihren Blutdruck messen lassen. Wer {{4}} für gesunde Ernährung interessiert, kann um 12 Uhr an einem kurzen Kochkurs teilnehmen. Dort lernen Sie, wie man gesund kocht, {{5}} man nach der Arbeit nur wenig Zeit hat.\n\nDie Plätze im Kochkurs sind begrenzt. Bitte melden Sie sich deshalb {{6}} Frau Krüger aus der Personalabteilung an.\n\nSie dürfen Ihre Arbeit für die Angebote unterbrechen. Bitte sprechen Sie aber vorher mit Ihrer Abteilungsleitung, {{7}} die Arbeit in Ihrer Abteilung auch während Ihrer Abwesenheit gut weiterlaufen kann. Die Teilnahme zählt als Arbeitszeit. Sie müssen also {{8}} Urlaub nehmen noch die Stunden später nacharbeiten.\n\nWir hoffen, {{9}} viele von Ihnen mitmachen. Bei Fragen wenden Sie sich bitte {{10}} den Betriebsrat.\n\nMit freundlichen Grüßen\nIhre Geschäftsleitung",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 8
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 7
+          },
+          {
+            "mode": "bank",
+            "answer": 10
+          },
+          {
+            "mode": "bank",
+            "answer": 13
+          },
+          {
+            "mode": "bank",
+            "answer": 1
+          },
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 12
+          },
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          }
+        ],
+        "bank": [
+          "an",
+          "bei",
+          "bis",
+          "damit",
+          "dass",
+          "denen",
+          "deshalb",
+          "die",
+          "für",
+          "seit",
+          "sich",
+          "trotz",
+          "weder",
+          "wenn",
+          "zwischen"
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The health day is organised for all employees: \"für alle Mitarbeiterinnen und Mitarbeiter\".",
+          "de": "Der Gesundheitstag ist für alle Beschäftigten: „für alle Mitarbeiterinnen und Mitarbeiter“."
+        },
+        {
+          "en": "\"dauert bis 15 Uhr\": \"bis\" names the end of the programme.",
+          "de": "„dauert bis 15 Uhr“: „bis“ nennt das Ende des Programms."
+        },
+        {
+          "en": "\"Übungen, die Sie … machen können\": a relative clause in the plural accusative needs \"die\". \"denen\" is dative.",
+          "de": "„Übungen, die Sie … machen können“: Ein Relativsatz im Plural, Akkusativ, braucht „die“. „denen“ ist Dativ."
+        },
+        {
+          "en": "\"sich für etwas interessieren\" needs the reflexive pronoun: \"Wer sich für … interessiert\".",
+          "de": "„sich für etwas interessieren“ braucht das Reflexivpronomen: „Wer sich für … interessiert“."
+        },
+        {
+          "en": "\"wenn\" introduces the situation: how to cook healthily when you have little time after work.",
+          "de": "„wenn“ nennt die Situation: wie man gesund kocht, wenn man nach der Arbeit wenig Zeit hat."
+        },
+        {
+          "en": "\"sich bei jemandem anmelden\" (to register with someone) uses \"bei\".",
+          "de": "„sich bei jemandem anmelden“ verwendet die Präposition „bei“."
+        },
+        {
+          "en": "\"damit\" introduces a purpose: talk to your manager beforehand so that the work in your department can go on while you are away.",
+          "de": "„damit“ nennt ein Ziel: Sprechen Sie vorher mit der Abteilungsleitung, damit die Arbeit in Ihrer Abteilung auch während Ihrer Abwesenheit gut weiterlaufen kann."
+        },
+        {
+          "en": "\"weder … noch\" (neither … nor) is a fixed pair: you need neither take holiday nor make up the hours.",
+          "de": "„weder … noch“ gehört zusammen: Man muss weder Urlaub nehmen noch die Stunden nacharbeiten."
+        },
+        {
+          "en": "\"Wir hoffen, dass …\": the clause says what they hope.",
+          "de": "„Wir hoffen, dass …“: Der Nebensatz sagt, was sie hoffen."
+        },
+        {
+          "en": "\"sich an jemanden wenden\" (to contact someone) uses \"an\" with the accusative.",
+          "de": "„sich an jemanden wenden“ verwendet „an“ mit dem Akkusativ."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Moderator m] Ab Freitag ist es wieder so weit: Der Weihnachtsmarkt auf dem Domplatz öffnet seine Türen.\n[Moderator m] Neu in diesem Jahr ist eine Eisbahn direkt neben dem großen Weihnachtsbaum.\n[Moderator m] Erwachsene zahlen für eine Stunde Schlittschuhlaufen vier Euro. Für Kinder bis vierzehn Jahre ist die Eisbahn kostenlos.\n[Moderator m] Schlittschuhe kann man direkt an der Eisbahn ausleihen.\n[Ansage f] Text 2.\n[Reporterin f] Eine wichtige Information für alle, die regelmäßig über die Nordbrücke fahren.\n[Reporterin f] Weil die Brücke repariert werden muss, dürfen ab Montag keine Lastwagen mehr darüberfahren.\n[Reporterin f] Autos, Busse und Fahrräder dürfen die Brücke weiter benutzen, aber nur mit höchstens dreißig Kilometern pro Stunde.\n[Reporterin f] Die Arbeiten dauern voraussichtlich bis zum Sommer.\n[Ansage f] Text 3.\n[Moderator m] Die Grippesaison beginnt, und die Ärzte raten zur Impfung.\n[Moderator m] Aber nicht nur ältere Menschen über sechzig sollten sich impfen lassen, sondern auch Schwangere und alle, die im Krankenhaus oder in der Pflege arbeiten.\n[Moderator m] Die Impfung bekommen Sie bei Ihrem Hausarzt, und in vielen Städten auch in der Apotheke.\n[Moderator m] Die Kosten übernimmt die Krankenkasse.\n[Ansage f] Text 4.\n[Reporter m] Am Sonntag ist wieder Stadtlauf! Rund dreitausend Läuferinnen und Läufer werden erwartet.\n[Reporter m] Es gibt eine Strecke über fünf und eine über zehn Kilometer. Start ist um zehn Uhr am Rathaus.\n[Reporter m] Wer sich noch nicht angemeldet hat, kann das am Sonntag selbst noch tun, und zwar bis neun Uhr direkt am Startplatz.\n[Reporter m] Bitte beachten Sie: Die Innenstadt ist am Vormittag für Autos gesperrt.\n[Ansage f] Text 5.\n[Reporterin f] Sie wissen noch nicht, welchen Beruf Sie lernen möchten? Dann kommen Sie am Samstag zur Ausbildungsmesse in die Messehalle.\n[Reporterin f] Über achtzig Firmen aus der Region stellen ihre Ausbildungsberufe vor.\n[Reporterin f] Bringen Sie auch Ihre Bewerbungsmappe mit: Am Stand der Arbeitsagentur sehen Fachleute sie sich kostenlos an und geben Ihnen Tipps.\n[Reporterin f] Der Eintritt ist frei.",
+        "questions": [
+          {
+            "question": "Kinder müssen für die Eisbahn nichts bezahlen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Für Kinder bis vierzehn Jahre ist die Eisbahn kostenlos."
+          },
+          {
+            "question": "Ab Montag dürfen keine Autos mehr über die Nordbrücke fahren.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Autos, Busse und Fahrräder dürfen die Brücke weiter benutzen"
+          },
+          {
+            "question": "Die Ärzte empfehlen die Grippeimpfung nur für ältere Menschen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Aber nicht nur ältere Menschen über sechzig sollten sich impfen lassen, sondern auch Schwangere und alle, die im Krankenhaus oder in der Pflege arbeiten."
+          },
+          {
+            "question": "Man kann sich noch am Tag des Stadtlaufs anmelden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "kann das am Sonntag selbst noch tun, und zwar bis neun Uhr direkt am Startplatz"
+          },
+          {
+            "question": "Auf der Messe kann man seine Bewerbungsunterlagen prüfen lassen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Am Stand der Arbeitsagentur sehen Fachleute sie sich kostenlos an und geben Ihnen Tipps."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Children up to fourteen skate for free: \"Für Kinder bis vierzehn Jahre ist die Eisbahn kostenlos.\"",
+          "de": "Kinder bis vierzehn Jahre laufen kostenlos: „Für Kinder bis vierzehn Jahre ist die Eisbahn kostenlos.“"
+        },
+        {
+          "en": "False: only lorries are banned. \"Autos, Busse und Fahrräder dürfen die Brücke weiter benutzen\", at no more than thirty kilometres an hour.",
+          "de": "Falsch: Nur Lastwagen dürfen nicht mehr fahren. „Autos, Busse und Fahrräder dürfen die Brücke weiter benutzen“, mit höchstens dreißig Kilometern pro Stunde."
+        },
+        {
+          "en": "False: \"nicht nur ältere Menschen\" – pregnant women and people who work in hospitals or care should also be vaccinated.",
+          "de": "Falsch: „nicht nur ältere Menschen“ – auch Schwangere und alle, die im Krankenhaus oder in der Pflege arbeiten, sollen sich impfen lassen."
+        },
+        {
+          "en": "You can still register on Sunday itself, until nine o'clock at the start.",
+          "de": "Man kann sich am Sonntag selbst noch anmelden, bis neun Uhr direkt am Startplatz."
+        },
+        {
+          "en": "Experts at the job agency's stand look at your application folder for free and give tips.",
+          "de": "Fachleute am Stand der Arbeitsagentur sehen sich die Bewerbungsmappe kostenlos an und geben Tipps."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderator m] Guten Morgen und herzlich willkommen zu Arbeitsplatz Natur. Heute ist Monika Steiner bei uns zu Gast. Frau Steiner, Sie führen eine Berghütte in den Allgäuer Alpen, auf fast zweitausend Metern Höhe.\n[Frau Steiner f] Guten Morgen! Ja, die Hütte heißt Lärchenhütte, und ich führe sie jetzt seit sechs Jahren.\n[Moderator m] Wie kommt man zu so einem Beruf?\n[Frau Steiner f] Bei mir war das ganz einfach. Meine Eltern hatten die Hütte schon, als ich ein kleines Mädchen war. Ich habe jeden Sommer meiner Kindheit dort oben verbracht.\n[Frau Steiner f] Als meine Eltern zu alt dafür wurden, habe ich die Hütte übernommen.\n[Moderator m] Ist die Hütte das ganze Jahr offen?\n[Frau Steiner f] Nein, nur von Mitte Juni bis Ende September. Im Winter liegt dort oben viel zu viel Schnee, dann ist die Hütte geschlossen.\n[Moderator m] Wie kommen denn die Lebensmittel auf den Berg? Mit dem Auto geht es ja nicht.\n[Frau Steiner f] Einmal pro Woche bringt eine kleine Materialseilbahn die Lebensmittel nach oben.\n[Frau Steiner f] Ein Hubschrauber kommt nur einmal am Anfang der Saison, mit den schweren Sachen wie Gasflaschen und Getränken.\n[Moderator m] Machen Sie die ganze Arbeit allein?\n[Frau Steiner f] Zum Glück nicht. Ich habe vier Mitarbeiter, meistens Studentinnen und Studenten, die im Sommer Geld verdienen wollen.\n[Moderator m] Gibt es auf der Hütte eigentlich Strom?\n[Frau Steiner f] Ja, wir haben Solarzellen auf dem Dach. Damit haben wir Strom für das Licht und für die Küche. Einen Föhn kann man bei uns aber nicht benutzen.\n[Moderator m] Kann man bei Ihnen einfach vorbeikommen und übernachten?\n[Frau Steiner f] Zum Essen kann jeder vorbeikommen. Aber wer bei uns übernachten möchte, muss vorher reservieren, denn wir haben nur vierzig Betten.\n[Moderator m] Und wie ist es mit dem Duschen?\n[Frau Steiner f] Eine warme Dusche kostet bei uns drei Euro, weil wir das Wasser mit Gas warm machen. Die meisten Gäste finden das in Ordnung.\n[Moderator m] Gibt es auch Dinge, die Sie ärgern?\n[Frau Steiner f] Ja, manchmal schon. Es kommen immer wieder Leute in Turnschuhen und ohne Regenjacke. Das Wetter in den Bergen ändert sich sehr schnell, das ist gefährlich.\n[Moderator m] Haben Sie im Sommer überhaupt freie Tage?\n[Frau Steiner f] Fast nie. Und wenn ich doch einen freien Tag habe, dann fahre ich nicht ins Tal. Dann steige ich lieber auf einen Gipfel in der Nähe.\n[Moderator m] Wie lange wollen Sie das noch machen?\n[Frau Steiner f] Solange meine Knie mitmachen! Ich möchte die Hütte noch mindestens zehn Jahre führen. Abgeben will ich sie noch lange nicht.\n[Moderator m] Frau Steiner, vielen Dank und eine schöne Saison!",
+        "questions": [
+          {
+            "question": "Frau Steiner hat schon als Kind viel Zeit auf der Hütte verbracht.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ich habe jeden Sommer meiner Kindheit dort oben verbracht."
+          },
+          {
+            "question": "Die Hütte ist das ganze Jahr geöffnet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Nein, nur von Mitte Juni bis Ende September."
+          },
+          {
+            "question": "Die Lebensmittel kommen jede Woche mit dem Hubschrauber.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Einmal pro Woche bringt eine kleine Materialseilbahn die Lebensmittel nach oben."
+          },
+          {
+            "question": "Frau Steiner bekommt bei der Arbeit Hilfe.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ich habe vier Mitarbeiter"
+          },
+          {
+            "question": "Auf der Hütte gibt es keinen Strom.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Damit haben wir Strom für das Licht und für die Küche."
+          },
+          {
+            "question": "Für eine Übernachtung muss man vorher reservieren.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "wer bei uns übernachten möchte, muss vorher reservieren"
+          },
+          {
+            "question": "Die Gäste können kostenlos warm duschen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Eine warme Dusche kostet bei uns drei Euro"
+          },
+          {
+            "question": "Frau Steiner ärgert sich über Wanderer mit falscher Kleidung.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Es kommen immer wieder Leute in Turnschuhen und ohne Regenjacke."
+          },
+          {
+            "question": "An freien Tagen bleibt Frau Steiner in den Bergen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "dann fahre ich nicht ins Tal. Dann steige ich lieber auf einen Gipfel in der Nähe."
+          },
+          {
+            "question": "Frau Steiner möchte die Hütte bald abgeben.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Abgeben will ich sie noch lange nicht."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Her parents already ran the hut, and she spent \"jeden Sommer meiner Kindheit dort oben\".",
+          "de": "Ihre Eltern hatten die Hütte schon, und sie hat „jeden Sommer meiner Kindheit dort oben“ verbracht."
+        },
+        {
+          "en": "False: the hut is only open from mid-June to the end of September; in winter it is closed.",
+          "de": "Falsch: Die Hütte ist nur von Mitte Juni bis Ende September offen; im Winter ist sie geschlossen."
+        },
+        {
+          "en": "False: a small goods cable car brings the food once a week. The helicopter comes only once, at the start of the season.",
+          "de": "Falsch: Eine kleine Materialseilbahn bringt die Lebensmittel einmal pro Woche. Der Hubschrauber kommt nur einmal am Anfang der Saison."
+        },
+        {
+          "en": "She does not work alone: she has four staff, mostly students.",
+          "de": "Sie arbeitet nicht allein: Sie hat vier Mitarbeiter, meistens Studenten."
+        },
+        {
+          "en": "False: solar panels give electricity for the light and the kitchen; only a hairdryer cannot be used.",
+          "de": "Falsch: Solarzellen liefern Strom für das Licht und die Küche; nur einen Föhn kann man nicht benutzen."
+        },
+        {
+          "en": "Anyone who wants to stay the night must book in advance, because there are only forty beds.",
+          "de": "Wer übernachten möchte, muss vorher reservieren, denn es gibt nur vierzig Betten."
+        },
+        {
+          "en": "False: a warm shower costs three euros, because the water is heated with gas.",
+          "de": "Falsch: Eine warme Dusche kostet drei Euro, weil das Wasser mit Gas warm gemacht wird."
+        },
+        {
+          "en": "It annoys her when people come in trainers and without a rain jacket.",
+          "de": "Es ärgert sie, wenn Leute in Turnschuhen und ohne Regenjacke kommen."
+        },
+        {
+          "en": "On a free day she does not go down to the valley but climbs a nearby peak.",
+          "de": "An einem freien Tag fährt sie nicht ins Tal, sondern steigt auf einen Gipfel in der Nähe."
+        },
+        {
+          "en": "False: she wants to run the hut for at least ten more years – \"Abgeben will ich sie noch lange nicht.\"",
+          "de": "Falsch: Sie möchte die Hütte noch mindestens zehn Jahre führen – „Abgeben will ich sie noch lange nicht.“"
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter phone\n[Ansage f] Text 1.\n[Herr Kessler m] Guten Tag, Frau Ivanova, hier ist Kessler vom Optikgeschäft Klarblick. Ihre neue Brille für die Arbeit ist fertig, Sie können sie ab heute abholen.\n[Herr Kessler m] Bei der Sonnenbrille dauert es leider noch eine Woche, weil die Gläser noch nicht geliefert wurden. Wir rufen Sie an, sobald sie da ist.\n[Ansage f] Text 2.\n[Jan m] Hallo Nina, hier ist Jan. Ich fliege morgen für zwei Wochen nach Portugal. Könntest du in der Zeit meine Pflanzen gießen?\n[Jan m] Es reicht, wenn du zweimal pro Woche gießt, am besten am Montag und am Donnerstag. Den Schlüssel werfe ich dir heute Abend in den Briefkasten. Danke dir!\n[Ansage f] Text 3.\n[Frau Hoffmann f] Guten Tag, Herr Okafor, hier ist Hoffmann aus dem Sekretariat der Lindenschule. Ihre Tochter Lea hat Fieber und kann nicht mehr am Unterricht teilnehmen.\n[Frau Hoffmann f] Bitte holen Sie sie so bald wie möglich ab. Lea wartet bei uns im Sekretariat, sie liegt hier auf dem Sofa.\n[Ansage f] Text 4.\n[Ansage f] Sie sind verbunden mit dem Fundbüro der Stadtwerke. Gegenstände, die in Bussen und Straßenbahnen gefunden werden, sind ab dem zweiten Tag bei uns.\n[Ansage f] Wir heben alle Fundsachen ein halbes Jahr lang für Sie auf. Was danach niemand abgeholt hat, wird versteigert. Bitte bringen Sie zum Abholen Ihren Ausweis mit.\n[Ansage f] Text 5.\n[Frau Rossi f] Guten Tag, Frau Petrović, hier ist Rossi vom Restaurant Olivenbaum. Sie haben für Samstag einen Tisch für acht Personen reserviert.\n[Frau Rossi f] Auf der Terrasse ist leider kein Platz mehr, Sie sitzen deshalb im Wintergarten. Bitte bestätigen Sie die Reservierung bis Freitag um zwölf Uhr. Sonst müssen wir den Tisch an andere Gäste geben.",
+        "questions": [
+          {
+            "question": "Frau Ivanova kann jetzt beide Brillen abholen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Bei der Sonnenbrille dauert es leider noch eine Woche"
+          },
+          {
+            "question": "Nina soll die Pflanzen zweimal pro Woche gießen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Es reicht, wenn du zweimal pro Woche gießt"
+          },
+          {
+            "question": "Lea wartet in ihrem Klassenzimmer.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Lea wartet bei uns im Sekretariat"
+          },
+          {
+            "question": "Gefundene Sachen bleiben sechs Monate im Fundbüro.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Wir heben alle Fundsachen ein halbes Jahr lang für Sie auf."
+          },
+          {
+            "question": "Frau Petrović muss die Reservierung noch bestätigen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Bitte bestätigen Sie die Reservierung bis Freitag um zwölf Uhr."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "False: only the glasses for work are ready. The sunglasses take another week, because the lenses have not arrived.",
+          "de": "Falsch: Nur die Brille für die Arbeit ist fertig. Die Sonnenbrille dauert noch eine Woche, weil die Gläser noch nicht geliefert wurden."
+        },
+        {
+          "en": "Jan says it is enough to water twice a week, on Monday and Thursday.",
+          "de": "Jan sagt, es reicht, zweimal pro Woche zu gießen, am Montag und am Donnerstag."
+        },
+        {
+          "en": "False: Lea is waiting in the school office (\"im Sekretariat\"), lying on the sofa.",
+          "de": "Falsch: Lea wartet im Sekretariat und liegt dort auf dem Sofa."
+        },
+        {
+          "en": "The office keeps everything it finds \"ein halbes Jahr lang\" – six months; after that it is auctioned.",
+          "de": "Das Fundbüro hebt alle Fundsachen „ein halbes Jahr lang“ auf – also sechs Monate; danach werden sie versteigert."
+        },
+        {
+          "en": "The restaurant asks her to confirm the booking by Friday at twelve; otherwise the table goes to other guests.",
+          "de": "Das Restaurant bittet sie, die Reservierung bis Freitag um zwölf Uhr zu bestätigen; sonst bekommen andere Gäste den Tisch."
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Ihre Freundin Jana möchte im Herbst zwei Wochen Urlaub in Ihrem Heimatland machen. Sie war noch nie dort und hat Ihnen geschrieben, weil sie Tipps braucht. Antworten Sie ihr mit einem persönlichen Brief.",
+            "leitpunkte": [
+              "Wie Sie Janas Reiseplan finden",
+              "Welche Orte sie unbedingt besuchen sollte und warum",
+              "Welches Essen sie probieren sollte",
+              "Was sie beachten muss (zum Beispiel Wetter, Kleidung, Verkehr)"
+            ],
+            "register": "informal",
+            "wordTarget": {
+              "min": 120,
+              "max": 180
+            }
+          },
+          {
+            "situation": "Ihr Sohn (11) möchte in den Sommerferien am einwöchigen Fußballcamp des Sportvereins „TSV Grünwald“ teilnehmen. Sie haben die Anzeige im Vereinsheft gelesen, aber Sie haben noch Fragen. Schreiben Sie einen Brief an den Sportverein.",
+            "leitpunkte": [
+              "Grund Ihres Schreibens",
+              "Ihr Sohn hat eine Allergie: was beim Essen wichtig ist",
+              "Frage nach den Kosten und einer Ermäßigung für Geschwister",
+              "Bitte, Ihren Sohn am letzten Tag früher abholen zu dürfen"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 120,
+              "max": 180
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four Leitpunkte with a few sentences each: for Jana, react to her travel plan, recommend places with reasons, name dishes she should try and warn her about weather, clothes or traffic; for the club, say why you are writing, explain your son's allergy and what he must not eat, ask about the price and a discount for siblings, and ask to collect him early on the last day. Only a letter that hardly deals with the task gets a D, and then the whole letter scores 0.",
+          "de": "Behandeln Sie alle vier Leitpunkte mit jeweils einigen Sätzen: Reagieren Sie auf Janas Reiseplan, empfehlen Sie Orte mit Begründung, nennen Sie Gerichte, die sie probieren sollte, und geben Sie Hinweise zu Wetter, Kleidung oder Verkehr; nennen Sie dem Sportverein den Grund Ihres Schreibens, erklären Sie die Allergie Ihres Sohnes und was er nicht essen darf, fragen Sie nach dem Preis und einer Ermäßigung für Geschwister und bitten Sie darum, ihn am letzten Tag früher abholen zu dürfen. Ein D gibt es nur, wenn der Brief die Aufgabe kaum oder gar nicht bearbeitet; dann zählt der ganze Brief 0 Punkte."
+        },
+        {
+          "en": "Write one paragraph per Leitpunkt and link them with connectors such as weil, deshalb, außerdem and zum Schluss. Jana gets „Liebe Jana“, du and „Liebe Grüße“; the club gets „Sehr geehrte Damen und Herren“, Sie and „Mit freundlichen Grüßen“, with polite questions.",
+          "de": "Schreiben Sie zu jedem Leitpunkt einen Absatz und verbinden Sie die Absätze mit Konnektoren wie weil, deshalb, außerdem und zum Schluss. Jana bekommt „Liebe Jana“, du und „Liebe Grüße“; der Sportverein bekommt „Sehr geehrte Damen und Herren“, Sie und „Mit freundlichen Grüßen“ und höfliche Fragen."
+        },
+        {
+          "en": "Use indirect questions with the verb at the end („Ich möchte wissen, ob es eine Ermäßigung gibt“), the imperative or sollte for tips („Probier unbedingt …“, „Du solltest … mitnehmen“) and the Konjunktiv II for polite requests („Wäre es möglich, dass …?“).",
+          "de": "Benutzen Sie indirekte Fragen mit dem Verb am Ende („Ich möchte wissen, ob es eine Ermäßigung gibt“), den Imperativ oder sollte für Tipps („Probier unbedingt …“, „Du solltest … mitnehmen“) und den Konjunktiv II für höfliche Bitten („Wäre es möglich, dass …?“)."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie und Ihr Partner / Ihre Partnerin kennen sich noch nicht. Unterhalten Sie sich und lernen Sie sich kennen. Stellen Sie Fragen und erzählen Sie auch von sich.",
+        "materials": [
+          {
+            "title": "Kontaktaufnahme – mögliche Themen",
+            "points": [
+              "Name",
+              "Herkunft",
+              "Wohnort",
+              "Familie",
+              "Beruf / Ausbildung",
+              "Sprachen",
+              "Freizeit / Hobbys",
+              "Sport: Was machen Sie gern?",
+              "Feste und Feiertage in Ihrem Heimatland"
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag und willkommen zur mündlichen Prüfung. Im ersten Teil sollen Sie sich gegenseitig kennenlernen. Stellen Sie sich bitte Fragen und erzählen Sie auch etwas von sich. Auf Ihrem Blatt finden Sie einige Themen. Sie können anfangen.",
+        "partner": {
+          "name": "Priya",
+          "gender": "f",
+          "profile": "Priya ist 35 und kommt aus Pune in Indien. Sie lebt seit zwei Jahren mit ihrem Mann in Stuttgart. In Indien war sie Apothekerin; damit ihr Abschluss in Deutschland anerkannt wird, braucht sie das B1-Zertifikat und später noch eine Fachprüfung. Sie spielt zweimal pro Woche Badminton im Verein und feiert jedes Jahr mit Freunden Diwali, das Lichterfest. Sie ist offen und neugierig und fragt gern nach Festen in anderen Ländern."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Link your sentences instead of listing facts: „Ich spiele gern …, weil …“, „In meinem Land feiern wir …, und dann …“. React with „Wie interessant!“ or „Das kenne ich auch.“",
+          "de": "Verbinde deine Sätze, statt nur Fakten aufzuzählen: „Ich spiele gern …, weil …“, „In meinem Land feiern wir …, und dann …“. Reagiere mit „Wie interessant!“ oder „Das kenne ich auch.“"
+        },
+        {
+          "en": "Talk about yourself and ask Priya about several topics from the sheet, for example her job, her sport and the festivals she celebrates; a real exchange, not a monologue, gets the points.",
+          "de": "Erzähl von dir und frag Priya nach mehreren Themen vom Blatt, zum Beispiel nach ihrem Beruf, ihrem Sport und den Festen, die sie feiert; Punkte gibt es für ein echtes Gespräch, nicht für einen Monolog."
+        },
+        {
+          "en": "Use the perfect for past events („Ich habe früher Handball gespielt“) and put the verb at the end after weil, dass and wenn.",
+          "de": "Benutze das Perfekt für Vergangenes („Ich habe früher Handball gespielt“) und stell das Verb nach weil, dass und wenn ans Ende."
+        },
+        {
+          "en": "Speak at a calm pace and say names of places and festivals clearly, so Priya can follow you easily.",
+          "de": "Sprich ruhig und sag Namen von Orten und Festen deutlich, damit Priya dir gut folgen kann."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie haben in der Vorbereitungszeit einen kurzen Text zum Thema „Haustiere – ja oder nein?“ gelesen. Ihr Partner / Ihre Partnerin hat einen anderen Text zum selben Thema gelesen. Berichten Sie über Ihren Text, hören Sie den Bericht Ihres Partners / Ihrer Partnerin und sprechen Sie dann über Ihre eigenen Erfahrungen und Meinungen.",
+        "materials": [
+          {
+            "title": "Ihr Text: „Ein Hund für die ganze Familie“",
+            "points": [
+              "Familie Schulze aus Leipzig hat seit einem Jahr einen Hund, Bruno.",
+              "Gründe: Die Kinder (7 und 11) wollten schon lange ein Tier, und die Familie wollte mehr draußen sein.",
+              "Vorteile: Die Kinder lernen Verantwortung, und alle bewegen sich mehr.",
+              "Probleme: hohe Kosten beim Tierarzt, und im Urlaub braucht man jemanden, der auf Bruno aufpasst.",
+              "Tipp des Vaters: „Überlegen Sie vorher genau, wer jeden Tag mit dem Hund rausgeht.“"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen jetzt zum zweiten Teil. Sie haben beide einen kurzen Text zum Thema „Haustiere – ja oder nein?“ gelesen. Bitte erzählen Sie zuerst, was in Ihrem Text steht. Dann berichtet Ihr Partner über seinen Text. Danach sprechen Sie gemeinsam über das Thema und über Ihre eigenen Erfahrungen. Bitte fangen Sie an.",
+        "partner": {
+          "name": "Nikos",
+          "gender": "m",
+          "profile": "Nikos ist 44 und arbeitet als Friseur in Nürnberg. Sein Text heißt „Keine Tiere erlaubt“: Eine junge Frau in Hamburg möchte gern eine Katze haben, aber ihr Vermieter erlaubt keine Haustiere, und sie arbeitet oft bis spät abends; deshalb besucht sie am Wochenende ein Tierheim und hilft dort mit. Nikos selbst hatte als Kind in Griechenland viele Katzen, hat heute aber keine Zeit für ein Tier und ist ein bisschen allergisch gegen Hunde."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Introduce your text with „In meinem Text geht es um …“, report with „Die Familie meint, dass …“ and compare with „Anders als in deinem Text …“ or „Genauso wie …“.",
+          "de": "Leite deinen Text mit „In meinem Text geht es um …“ ein, berichte mit „Die Familie meint, dass …“ und vergleiche mit „Anders als in deinem Text …“ oder „Genauso wie …“."
+        },
+        {
+          "en": "Report the main points of your text (who, why, advantages, problems, the tip), give your own opinion with a reason and ask Nikos how he sees it; react to what he says about the woman who is not allowed a cat.",
+          "de": "Berichte die wichtigsten Punkte deines Textes (wer, warum, Vorteile, Probleme, der Tipp), sag deine eigene Meinung mit Begründung und frag Nikos, wie er es sieht; reagiere auf das, was er über die Frau erzählt, die keine Katze haben darf."
+        },
+        {
+          "en": "Use dass-clauses and modal verbs correctly: „Ich finde, dass Kinder ein Haustier haben sollten“, „Man muss jeden Tag mit dem Hund rausgehen“.",
+          "de": "Benutze dass-Sätze und Modalverben korrekt: „Ich finde, dass Kinder ein Haustier haben sollten“, „Man muss jeden Tag mit dem Hund rausgehen“."
+        },
+        {
+          "en": "Make your opinion audible: stress words like „Verantwortung“ or „teuer“, and let your voice go up for questions and down at the end of statements.",
+          "de": "Mach deine Meinung hörbar: Betone Wörter wie „Verantwortung“ oder „teuer“, geh bei Fragen mit der Stimme nach oben und am Ende von Aussagen nach unten."
+        }
+      ]
+    },
+    "sprechen-3": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Ihre gemeinsame Freundin Maria aus Spanien besucht Sie beide am nächsten Wochenende zum ersten Mal in Ihrer Stadt. Sie kommt am Samstagvormittag mit dem Zug an und fährt am Sonntagabend wieder ab. Planen Sie zusammen mit Ihrem Partner / Ihrer Partnerin das Programm für den Samstag.",
+        "materials": [
+          {
+            "title": "Besuch von Maria planen",
+            "points": [
+              "Wer holt Maria vom Bahnhof ab?",
+              "Was zeigen wir ihr am Vormittag?",
+              "Wo essen wir zu Mittag?",
+              "Was machen wir am Nachmittag?",
+              "Was machen wir, wenn es regnet?",
+              "Wer übernimmt welche Aufgabe?"
+            ]
+          }
+        ],
+        "examinerIntro": "Nun kommen wir zum dritten Teil. Ihre Freundin Maria besucht Sie am Wochenende zum ersten Mal. Planen Sie bitte gemeinsam, was Sie am Samstag mit ihr machen: wer sie abholt, was Sie ihr zeigen, wo Sie essen und was Sie bei schlechtem Wetter machen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Elif",
+          "gender": "f",
+          "profile": "Elif ist 30, arbeitet als Verkäuferin in einer Buchhandlung und kennt Maria aus einem Sprachkurs in Valencia. Sie arbeitet samstags bis dreizehn Uhr, kann Maria also nicht vom Bahnhof abholen. Sie findet Museen langweilig, geht aber gern auf Flohmärkte und kennt ein günstiges türkisches Restaurant in der Altstadt. Am Abend möchte sie gern zusammen kochen."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Use planning phrases such as „Wie wäre es, wenn …?“, „Ich schlage vor, dass …“ and „Gute Idee, aber …“, and give reasons with weil or denn.",
+          "de": "Benutze Redemittel zum Planen wie „Wie wäre es, wenn …?“, „Ich schlage vor, dass …“ und „Gute Idee, aber …“, und begründe mit weil oder denn."
+        },
+        {
+          "en": "Make your own suggestions for each point on the sheet, react to Elif's ideas (she works until one o'clock on Saturday and does not like museums), and agree on who does what before the end.",
+          "de": "Mach zu jedem Punkt auf dem Blatt eigene Vorschläge, reagiere auf Elifs Ideen (sie arbeitet samstags bis dreizehn Uhr und mag keine Museen) und einigt euch vor dem Ende, wer was macht."
+        },
+        {
+          "en": "Watch the word order after a time phrase at the start („Am Nachmittag könnten wir …“) and use the accusative and dative correctly („Ich hole sie vom Bahnhof ab“, „Wir zeigen ihr die Altstadt“).",
+          "de": "Achte auf die Wortstellung, wenn eine Zeitangabe vorne steht („Am Nachmittag könnten wir …“), und benutze Akkusativ und Dativ richtig („Ich hole sie vom Bahnhof ab“, „Wir zeigen ihr die Altstadt“)."
+        },
+        {
+          "en": "Speak clearly and not too fast, and pronounce separable verbs such as „abholen“ and „vorschlagen“ with the stress on the first part.",
+          "de": "Sprich deutlich und nicht zu schnell und betone trennbare Verben wie „abholen“ und „vorschlagen“ auf dem ersten Teil."
+        }
+      ]
+    }
+  }
+}

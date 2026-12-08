@@ -1,0 +1,490 @@
+{
+  "examId": "generic-b1__x1",
+  "formatId": "generic-b1",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Eine Bohrmaschine benutzt man im Durchschnitt nur wenige Minuten im Jahr – trotzdem kauft fast jeder Haushalt eine. Die Stadtbibliothek Kirchfeld hat deshalb ihr Angebot erweitert: Neben Büchern und Filmen kann man dort jetzt auch Werkzeug, eine Nähmaschine, ein Zelt oder einen Beamer ausleihen. Insgesamt stehen rund 80 Gegenstände zur Auswahl. Man braucht nur einen gültigen Bibliotheksausweis. Die Ausleihe ist kostenlos und dauert zwei Wochen, für manche Geräte muss man aber eine Kaution hinterlegen. „Viele Leute haben wenig Platz in der Wohnung und wollen nicht alles selbst besitzen“, sagt Bibliotheksleiterin Ulrike Morawetz. Wer ein gut erhaltenes Gerät spenden möchte, kann es an der Theke abgeben.",
+          "In der Bäckerei Feldmann in der Mühlgasse bleibt am Abend oft Brot übrig. Früher wurde es weggeworfen oder einem Bauern als Tierfutter gegeben. Seit März gibt es nun ein eigenes Regal für Brot und Brötchen vom Vortag. Dort kostet alles nur die Hälfte. „Das Brot ist genauso gesund wie frisches, es ist nur ein bisschen fester“, erklärt Bäckermeister Holger Feldmann. Die Idee kommt bei der Kundschaft gut an: Oft ist das Regal schon am Vormittag leer. Studierende und Familien mit wenig Geld kaufen dort besonders gern ein. Kuchen gibt es in dem Regal allerdings nicht, denn Sahne und Obst halten nicht lange genug.",
+          "Graue Stromkästen stehen in fast jeder Straße, und oft sind sie mit Schmierereien bedeckt. In Kirchfeld sieht das jetzt anders aus: Schülerinnen und Schüler der Realschule am Marktplatz haben in den letzten Monaten 25 Kästen bunt bemalt. Auf den Bildern sieht man Tiere, Blumen und alte Ansichten der Stadt. Die Motive haben die Jugendlichen im Kunstunterricht selbst entworfen. Die Farben hat der Energieversorger bezahlt, dem die Kästen gehören. „Seit die Bilder da sind, hat niemand mehr etwas auf die Kästen gesprüht“, freut sich Kunstlehrerin Anke Ortlepp. Im Frühling sollen noch einmal so viele Kästen folgen.",
+          "Ins Theater zu gehen ist für viele junge Menschen zu teuer. Das Stadttheater Rosenau möchte das ändern: Ab der neuen Spielzeit können alle unter 27 Jahren an der Abendkasse Restkarten für nur acht Euro kaufen. Das Angebot gilt für alle Vorstellungen, also auch für Oper und Ballett. Allerdings gibt es die günstigen Karten erst eine halbe Stunde vor Beginn und nur dann, wenn die Vorstellung noch nicht ausverkauft ist. An der Kasse muss man einen Ausweis zeigen. Reservieren kann man diese Karten nicht. „Wir möchten mehr junge Zuschauerinnen und Zuschauer gewinnen“, sagt Intendant Klaus Wehner.",
+          "Ob beim Bäcker, im Supermarkt oder im Restaurant: Immer mehr Menschen in Deutschland bezahlen mit Karte oder mit dem Handy. Das zeigt eine neue Umfrage. Vor zehn Jahren wurde noch fast jeder zweite Einkauf bar bezahlt, heute ist es nur noch etwa jeder dritte. Besonders junge Leute haben kaum noch Münzen und Scheine im Geldbeutel. Ältere Menschen zahlen dagegen weiterhin gern bar, weil sie so einen besseren Überblick über ihre Ausgaben haben. Ganz verschwinden wird das Bargeld aber wohl nicht: Neun von zehn Befragten möchten auch in Zukunft selbst entscheiden, wie sie bezahlen.",
+          "Hundebesitzer in Kirchfeld können sich freuen: Am Rand des Stadtparks hat die Stadt eine Hundewiese mit Zaun eröffnet. Auf der großen Fläche dürfen Hunde ohne Leine laufen, spielen und toben. Es gibt Bänke für die Besitzerinnen und Besitzer und einen Wasserhahn für die Tiere. Im übrigen Stadtpark dürfen Hunde weiterhin spazieren gehen, aber nur an der Leine. Die Stadt bittet außerdem darum, die Hinterlassenschaften der Tiere sofort aufzusammeln. Tüten dafür gibt es kostenlos am Eingang. Die Wiese ist täglich von sieben Uhr morgens bis zum Sonnenuntergang geöffnet.",
+          "Mit dem Rad statt mit dem Auto zur Arbeit: Bei der Firma Holzbau Riedl ist das seit diesem Frühjahr für viele Beschäftigte Alltag. Die Firma bietet allen Mitarbeiterinnen und Mitarbeitern ein Dienstfahrrad an, auf Wunsch auch ein E-Bike. Man sucht sich sein Rad selbst in einem Fachgeschäft aus. Die Firma mietet das Rad für drei Jahre, und die monatliche Rate wird direkt vom Lohn abgezogen. Das ist günstiger, als selbst ein Fahrrad zu kaufen. Das Rad darf man auch in der Freizeit und im Urlaub benutzen. Schon 40 von 120 Beschäftigten machen mit. „Wer Rad fährt, ist seltener krank“, sagt Chef Anton Riedl."
+        ],
+        "targets": [
+          "Mit dem Firmenrad zur Arbeit",
+          "Theater sucht junge Schauspieler",
+          "Immer seltener mit Bargeld bezahlt",
+          "Nicht nur Bücher in der Bibliothek",
+          "Hier dürfen Hunde frei laufen",
+          "Schüler malen graue Kästen bunt an",
+          "Hunde im Stadtpark bald verboten",
+          "Kurz vor der Vorstellung günstig ins Theater",
+          "Brot von gestern zum halben Preis"
+        ],
+        "answers": [
+          3,
+          8,
+          5,
+          7,
+          2,
+          4,
+          0
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1: the library now lends tools and devices, because many people \"wollen nicht alles selbst besitzen\". So the heading is d.",
+          "de": "Die Bibliothek verleiht jetzt Werkzeug und Geräte, denn viele Leute „wollen nicht alles selbst besitzen“. Das passt zu d."
+        },
+        {
+          "en": "Text 2: the bakery sells yesterday's bread and rolls cheaply: \"Seit März gibt es nun ein eigenes Regal für Brot und Brötchen vom Vortag. Dort kostet alles nur die Hälfte.\" So the heading is i.",
+          "de": "Im Text steht: „Seit März gibt es nun ein eigenes Regal für Brot und Brötchen vom Vortag. Dort kostet alles nur die Hälfte.“ Das passt zu i."
+        },
+        {
+          "en": "Text 3: pupils painted the grey electricity boxes: \"… haben in den letzten Monaten 25 Kästen bunt bemalt\". So the heading is f.",
+          "de": "Schülerinnen und Schüler haben die grauen Stromkästen bemalt: „… haben in den letzten Monaten 25 Kästen bunt bemalt.“ Das passt zu f."
+        },
+        {
+          "en": "Text 4: people under 27 get cheap tickets: \"Restkarten für nur acht Euro\", available \"erst eine halbe Stunde vor Beginn\". The theatre is looking for young audiences, not actors (b). So the heading is h.",
+          "de": "Junge Leute unter 27 bekommen „Restkarten für nur acht Euro“, und zwar „erst eine halbe Stunde vor Beginn“. Das Theater sucht junges Publikum, keine Schauspieler (b). Richtig ist h."
+        },
+        {
+          "en": "Text 5: fewer purchases are paid in cash: \"heute ist es nur noch etwa jeder dritte\". So the heading is c.",
+          "de": "Früher wurde fast jeder zweite Einkauf bar bezahlt, „heute ist es nur noch etwa jeder dritte“. Das passt zu c."
+        },
+        {
+          "en": "Text 6: on the new meadow \"dürfen Hunde ohne Leine laufen\". Dogs are not banned from the park (g): \"Im übrigen Stadtpark dürfen Hunde weiterhin spazieren gehen, aber nur an der Leine.\" So the heading is e.",
+          "de": "Auf der neuen Wiese „dürfen Hunde ohne Leine laufen“. Verboten sind Hunde im Park nicht (g): „Im übrigen Stadtpark dürfen Hunde weiterhin spazieren gehen, aber nur an der Leine.“ Richtig ist e."
+        },
+        {
+          "en": "Text 7: the company offers its staff bikes: \"Die Firma bietet allen Mitarbeiterinnen und Mitarbeitern ein Dienstfahrrad an\". So the heading is a.",
+          "de": "Im Text steht: „Die Firma bietet allen Mitarbeiterinnen und Mitarbeitern ein Dienstfahrrad an“. Das passt zu a."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Das Rätsel im Keller\n\nDie Tür fällt ins Schloss, und eine Stimme sagt: „Ihr habt sechzig Minuten.“ Vier Erwachsene stehen in einem dunklen Raum voller alter Koffer, Uhren und Landkarten. Sie müssen Zahlenschlösser öffnen und versteckte Hinweise finden, damit sie wieder hinauskommen. Was wie ein professioneller Escape-Room aussieht, liegt im Keller des Jugendhauses von Lindtal. Gebaut haben ihn Jugendliche zwischen 14 und 18 Jahren.\n\nDie Idee kam von den Jugendlichen selbst, nicht von der Stadt. Elias, 16, hatte mit seiner Klasse einen Escape-Room in der Großstadt besucht. „Das hat so viel Spaß gemacht, aber es war auch ziemlich teuer“, erzählt er. „Da dachte ich: Das können wir auch.“ Jugendhausleiter Jörn Brodersen gibt zu, dass er die Idee zuerst gar nicht gut fand. „Der Keller war voller Gerümpel, und ich dachte, nach zwei Wochen haben alle keine Lust mehr.“\n\nDa hat er sich geirrt. Fast ein Jahr lang haben zwölf Jugendliche jeden Freitagnachmittag im Keller gearbeitet. Sie haben aufgeräumt, die Wände gestrichen und alte Möbel vom Sperrmüll repariert. Eine Firma haben sie dafür nicht gebraucht, nur ein Elektriker hat am Ende die Leitungen geprüft. Das Geld für Farbe und Schlösser haben sie mit einem Kuchenverkauf verdient, von der Stadt haben sie nichts bekommen.\n\nAuch die Geschichte haben sie selbst geschrieben: Ein Erfinder ist verschwunden, und die Spieler müssen in seiner Werkstatt seinen Plan finden. Spielen dürfen Gruppen von drei bis sechs Personen ab zwölf Jahren. Jüngere Kinder dürfen nicht mitspielen, auch nicht mit ihren Eltern, denn manche Rätsel sind für sie zu schwer. Der Raum ist außerdem nicht nur für Besucher des Jugendhauses gedacht: Die meisten Gruppen sind Erwachsene, zum Beispiel Kollegen oder Familien.\n\nEine Gruppe zahlt 30 Euro. Lohn bekommen die Jugendlichen dafür nicht, und auch das Jugendhaus behält nichts. Das ganze Geld kommt in eine Kasse für eine gemeinsame Reise: Im Sommer wollen die zwölf für eine Woche nach Dänemark fahren.\n\nWährend des Spiels sitzen immer zwei Jugendliche im Nebenraum und beobachten die Gruppe über eine Kamera. Im Raum selbst ist niemand vom Team. Wenn eine Gruppe nicht weiterkommt, schicken sie über einen Lautsprecher einen Tipp. Die Lösung verraten sie aber nie, auch nicht, wenn die Zeit vorbei ist.\n\nInzwischen ist der Raum für Monate ausgebucht, und Jörn Brodersen ist begeistert. „Die viele Zeit hat sich gelohnt“, sagt er. „Die Jugendlichen haben gelernt, zu planen, mit Kunden zu telefonieren und Probleme gemeinsam zu lösen. Darauf bin ich stolz.“ Einen zweiten Raum wird es aber nicht geben, denn im Keller ist kein Platz mehr. Elias hat trotzdem schon eine neue Idee: Im nächsten Jahr soll im Raum eine ganz andere Geschichte spielen.",
+        "questions": [
+          {
+            "question": "Wer hatte die Idee für den Escape-Room?",
+            "options": [
+              "die Stadt Lindtal",
+              "die Jugendlichen selbst",
+              "der Leiter des Jugendhauses"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was erfährt man über den Bau des Raums?",
+            "options": [
+              "Eine Firma hat den Keller umgebaut.",
+              "Die Stadt hat das Material bezahlt.",
+              "Die Jugendlichen haben fast ein Jahr daran gearbeitet."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Wer darf im Escape-Room spielen?",
+            "options": [
+              "Gruppen von drei bis sechs Personen ab zwölf Jahren",
+              "nur Jugendliche, die ins Jugendhaus kommen",
+              "auch jüngere Kinder, wenn ihre Eltern dabei sind"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was passiert mit dem Geld der Gruppen?",
+            "options": [
+              "Die Jugendlichen bekommen es als Lohn.",
+              "Das Jugendhaus kauft davon neue Möbel.",
+              "Es wird für eine gemeinsame Reise gespart."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was machen die Jugendlichen während des Spiels?",
+            "options": [
+              "Sie spielen im Raum selbst eine Rolle.",
+              "Sie beobachten die Gruppe und helfen mit Tipps.",
+              "Sie verraten am Ende die Lösung."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wie sieht Jörn Brodersen das Projekt heute?",
+            "options": [
+              "Er ist stolz auf das, was die Jugendlichen gelernt haben.",
+              "Er möchte im Keller einen zweiten Raum bauen.",
+              "Er findet, dass das Projekt zu viel Zeit gekostet hat."
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "\"Die Idee kam von den Jugendlichen selbst, nicht von der Stadt.\" The youth-centre leader \"gibt zu, dass er die Idee zuerst gar nicht gut fand\". So b is right.",
+          "de": "Im Text steht: „Die Idee kam von den Jugendlichen selbst, nicht von der Stadt.“ Der Leiter „gibt zu, dass er die Idee zuerst gar nicht gut fand“. Richtig ist b."
+        },
+        {
+          "en": "\"Fast ein Jahr lang haben zwölf Jugendliche jeden Freitagnachmittag im Keller gearbeitet.\" \"Eine Firma haben sie dafür nicht gebraucht\", and \"von der Stadt haben sie nichts bekommen\". So c is right.",
+          "de": "Im Text steht: „Fast ein Jahr lang haben zwölf Jugendliche jeden Freitagnachmittag im Keller gearbeitet.“ „Eine Firma haben sie dafür nicht gebraucht“, und „von der Stadt haben sie nichts bekommen“. Richtig ist c."
+        },
+        {
+          "en": "\"Spielen dürfen Gruppen von drei bis sechs Personen ab zwölf Jahren.\" Younger children may not play, \"auch nicht mit ihren Eltern\", and the room is \"nicht nur für Besucher des Jugendhauses gedacht\". So a is right.",
+          "de": "Im Text steht: „Spielen dürfen Gruppen von drei bis sechs Personen ab zwölf Jahren.“ Jüngere Kinder dürfen nicht mitspielen, „auch nicht mit ihren Eltern“, und der Raum ist „nicht nur für Besucher des Jugendhauses gedacht“. Richtig ist a."
+        },
+        {
+          "en": "\"Lohn bekommen die Jugendlichen dafür nicht, und auch das Jugendhaus behält nichts. Das ganze Geld kommt in eine Kasse für eine gemeinsame Reise\". So c is right.",
+          "de": "Im Text steht: „Lohn bekommen die Jugendlichen dafür nicht, und auch das Jugendhaus behält nichts. Das ganze Geld kommt in eine Kasse für eine gemeinsame Reise.“ Richtig ist c."
+        },
+        {
+          "en": "Two teenagers \"beobachten die Gruppe über eine Kamera\" and send a tip when needed. \"Im Raum selbst ist niemand vom Team\", and \"Die Lösung verraten sie aber nie\". So b is right.",
+          "de": "Zwei Jugendliche „beobachten die Gruppe über eine Kamera“ und schicken bei Bedarf einen Tipp. „Im Raum selbst ist niemand vom Team“, und „Die Lösung verraten sie aber nie“. Richtig ist b."
+        },
+        {
+          "en": "\"Die viele Zeit hat sich gelohnt … Darauf bin ich stolz.\" There will be no second room: \"Einen zweiten Raum wird es aber nicht geben\". So a is right.",
+          "de": "Brodersen sagt: „Die viele Zeit hat sich gelohnt … Darauf bin ich stolz.“ Einen zweiten Raum gibt es nicht: „Einen zweiten Raum wird es aber nicht geben.“ Richtig ist a."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Mitarbeiterin f] So, Herr Szabo, Sie möchten sich also in Ihrer neuen Wohnung anmelden. Haben Sie Ihren Pass dabei und die Bestätigung von Ihrem Vermieter?\n[Mann m] Den Pass ja. Die Bestätigung habe ich leider auf dem Küchentisch liegen lassen. Geht es heute vielleicht auch ohne?\n[Mitarbeiterin f] Ohne die Bestätigung kann ich Sie leider nicht anmelden. Aber kommen Sie einfach morgen Vormittag mit dem Formular wieder. Sie brauchen dafür keinen neuen Termin, melden Sie sich direkt bei mir an Schalter vier.\n[Ansage f] Text 2.\n[Frau f] Guten Tag, ich wollte mein Fahrrad abholen. Ich hatte es am Montag wegen der Bremsen gebracht. Der Name ist Lindqvist.\n[Mitarbeiter m] Ah ja, das blaue Damenrad. Die Bremsen sind repariert, die funktionieren wieder einwandfrei. Beim Licht vorne ist aber leider ein Kabel kaputt.\n[Mitarbeiter m] Das Ersatzteil kommt erst am Freitag. Sie können das Rad heute trotzdem mitnehmen, fahren Sie dann aber bitte nicht im Dunkeln. Am Freitag bauen wir das Teil in zehn Minuten ein.\n[Ansage f] Text 3.\n[Mann m] Hast du schon eine Idee, was wir Frau Kaminski zum Abschied schenken? Ich dachte an einen Gutschein für ein schönes Restaurant.\n[Frau f] Hm, ein Gutschein ist so unpersönlich. Sie hat doch so gern mit uns allen zusammengearbeitet. Was hältst du von einem Fotobuch mit Bildern vom ganzen Team und ein paar persönlichen Worten von jedem?\n[Mann m] Das ist viel schöner, du hast recht. Dann lassen wir das mit dem Gutschein und machen das Fotobuch. Ich sammle bis Mittwoch die Fotos.\n[Ansage f] Text 4.\n[Mann m] Guten Tag, ich habe seit gestern starke Halsschmerzen und kann kaum schlucken. Haben Sie etwas dagegen?\n[Mitarbeiterin f] Ich gebe Ihnen diese Tabletten hier. Nehmen Sie bitte dreimal am Tag eine, und zwar immer nach dem Essen, sonst bekommen Sie leicht Bauchschmerzen.\n[Mitarbeiterin f] Und trinken Sie viel warmen Tee. Wenn es in drei Tagen nicht besser ist, gehen Sie bitte zum Arzt.\n[Ansage f] Text 5.\n[Frau f] Ach, Herr Brandauer, gut, dass ich Sie treffe! Haben Sie den Zettel unten an der Haustür gesehen? Am Samstag werden im Hof die alten Bäume geschnitten.\n[Mann m] Nein, den habe ich nicht gelesen. Ist das ein Problem für uns?\n[Frau f] Nur für die Autos. Von acht bis vierzehn Uhr darf im Hof niemand parken, weil Äste herunterfallen können. Am besten stellen Sie Ihr Auto schon am Freitagabend auf die Straße.\n[Mann m] Danke, dass Sie es mir sagen! Dann mache ich das gleich am Freitag nach der Arbeit.\n[Ansage f] Text 6.\n[Frau f] Guten Tag, ich möchte dieses Paket nach Irland schicken. Es ist ein Geschenk für meine Schwester.\n[Mitarbeiterin f] Gern. Das Paket wiegt sechs Kilo. Mit dem Schiff kostet es zweiundzwanzig Euro, aber es braucht ungefähr fünf Wochen. Mit dem Flugzeug ist es in einer Woche da, das kostet einundvierzig Euro.\n[Frau f] Fünf Wochen sind zu lang, meine Schwester hat schon in zehn Tagen Geburtstag. Dann nehme ich das Flugzeug, auch wenn es mehr kostet.",
+        "questions": [
+          {
+            "question": "Herr Szabo kann am nächsten Tag ohne Termin wiederkommen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Sie brauchen dafür keinen neuen Termin"
+          },
+          {
+            "question": "Am Fahrrad von Frau Lindqvist ist schon alles repariert.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Das Ersatzteil kommt erst am Freitag."
+          },
+          {
+            "question": "Die beiden Kollegen schenken Frau Kaminski einen Gutschein.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Dann lassen wir das mit dem Gutschein und machen das Fotobuch."
+          },
+          {
+            "question": "Der Mann soll die Tabletten erst nehmen, wenn er etwas gegessen hat.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "und zwar immer nach dem Essen"
+          },
+          {
+            "question": "Herr Brandauer darf am Samstagvormittag nicht im Hof parken.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Von acht bis vierzehn Uhr darf im Hof niemand parken"
+          },
+          {
+            "question": "Die Frau schickt das Paket mit dem Schiff.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Dann nehme ich das Flugzeug, auch wenn es mehr kostet."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The clerk says he can come back tomorrow morning with the form: \"Sie brauchen dafür keinen neuen Termin\". So the statement is right.",
+          "de": "Die Mitarbeiterin sagt, er soll morgen Vormittag mit dem Formular wiederkommen: „Sie brauchen dafür keinen neuen Termin“. Die Aussage ist richtig."
+        },
+        {
+          "en": "Only the brakes are repaired. The front light still has a broken cable: \"Das Ersatzteil kommt erst am Freitag.\" So the statement is wrong.",
+          "de": "Nur die Bremsen sind repariert. Am Licht ist noch ein Kabel kaputt: „Das Ersatzteil kommt erst am Freitag.“ Die Aussage ist falsch."
+        },
+        {
+          "en": "The man first suggests a voucher, but then agrees: \"Dann lassen wir das mit dem Gutschein und machen das Fotobuch.\" So the statement is wrong.",
+          "de": "Der Mann schlägt zuerst einen Gutschein vor, sagt dann aber: „Dann lassen wir das mit dem Gutschein und machen das Fotobuch.“ Die Aussage ist falsch."
+        },
+        {
+          "en": "The pharmacist says to take one tablet three times a day, \"und zwar immer nach dem Essen\". So the statement is right.",
+          "de": "Die Apothekerin sagt, er soll dreimal am Tag eine Tablette nehmen, „und zwar immer nach dem Essen“. Die Aussage ist richtig."
+        },
+        {
+          "en": "The neighbour says the trees in the courtyard are being cut on Saturday: \"Von acht bis vierzehn Uhr darf im Hof niemand parken\". So the statement is right.",
+          "de": "Die Nachbarin sagt, dass am Samstag im Hof die Bäume geschnitten werden: „Von acht bis vierzehn Uhr darf im Hof niemand parken.“ Die Aussage ist richtig."
+        },
+        {
+          "en": "By ship the parcel takes about five weeks, but her sister's birthday is in ten days: \"Dann nehme ich das Flugzeug, auch wenn es mehr kostet.\" So the statement is wrong.",
+          "de": "Mit dem Schiff dauert es ungefähr fünf Wochen, aber die Schwester hat schon in zehn Tagen Geburtstag: „Dann nehme ich das Flugzeug, auch wenn es mehr kostet.“ Die Aussage ist falsch."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Herr Pohlmann m] Guten Tag, Sie müssen Frau Adeyemi sein. Ich bin Pohlmann, der Vorsitzende vom Gartenverein. Schön, dass Sie den Weg gefunden haben.\n[Frau Adeyemi f] Guten Tag, Herr Pohlmann. Ja, ich bin mit dem Fahrrad gekommen, das ging ganz schnell.\n[Herr Pohlmann m] Darf ich fragen, warum Sie sich für einen Garten interessieren? Wir haben sehr viele Anfragen.\n[Frau Adeyemi f] Wir wohnen im vierten Stock ohne Balkon. Und meine Kinder glauben, dass Karotten im Supermarkt wachsen. Sie sollen endlich mal sehen, wo das Gemüse herkommt. Verkaufen wollen wir nichts, das Gemüse ist nur für uns.\n[Herr Pohlmann m] Das ist ein guter Grund. So, hier ist es, Garten Nummer siebzehn. Frau Gerlach hat ihn dreißig Jahre lang gepflegt. Sie hat selbst gekündigt, denn mit ihren Knien schafft sie die Arbeit leider nicht mehr.\n[Frau Adeyemi f] Oh, das tut mir leid für sie.\n[Herr Pohlmann m] Sie wohnt aber gleich gegenüber und kommt bestimmt mal vorbei. Sie gibt gern Tipps.\n[Frau Adeyemi f] Und die Hütte da hinten, gehört die zum Garten?\n[Herr Pohlmann m] Ja. Die Hütte und die Obstbäume gehören aber Frau Gerlach. Die kaufen Sie ihr ab, sie möchte dafür dreihundert Euro.\n[Frau Adeyemi f] Muss man an der Hütte viel machen?\n[Herr Pohlmann m] Nein, das Dach ist erst zwei Jahre alt, und gestrichen hat sie letzten Sommer auch. Da können Sie einfach einziehen, sozusagen.\n[Frau Adeyemi f] Und was kostet der Garten selbst?\n[Herr Pohlmann m] Pacht, Wasser und Mitgliedsbeitrag sind zusammen ungefähr zweihundertfünfzig Euro im Jahr. Dazu kommt am Anfang einmal eine Aufnahmegebühr von fünfzig Euro.\n[Frau Adeyemi f] Das ist weniger, als ich gedacht habe. Gibt es denn viele Regeln?\n[Herr Pohlmann m] Ein paar. Die wichtigste: Mindestens ein Drittel der Fläche muss für Obst und Gemüse sein. Nur Rasen und Blumen, das geht bei uns nicht. Auf dem Rest dürfen Sie aber gern Blumen pflanzen.\n[Frau Adeyemi f] Das ist kein Problem, wir wollen ja gerade Gemüse anbauen.\n[Herr Pohlmann m] Dann noch etwas zum Grillen: Grillen dürfen Sie im Garten gern, aber ein offenes Feuer ist bei uns verboten.\n[Frau Adeyemi f] Und dürfen wir im Sommer für die Kinder ein kleines Schwimmbecken aufstellen?\n[Herr Pohlmann m] Das geht leider nicht. Schwimmbecken sind im Verein nicht erlaubt, die brauchen zu viel Wasser.\n[Frau Adeyemi f] Darf man hier eigentlich jederzeit Rasen mähen? Meine Kinder sind ja nur am Wochenende frei.\n[Herr Pohlmann m] Von Montag bis Samstag ja, nur nicht in der Mittagsruhe von eins bis drei. Aber am Sonntag ist es ganz verboten, da möchten alle ihre Ruhe haben.\n[Frau Adeyemi f] Gut zu wissen. Und wann könnten wir anfangen? Am liebsten sofort!\n[Herr Pohlmann m] Das verstehe ich. Aber Frau Gerlach räumt bis Ende März noch ihre Sachen aus der Hütte. Den Vertrag schicke ich Ihnen diese Woche. Wenn Sie ihn unterschrieben haben, bekommen Sie den Schlüssel, und ab dem ersten April gehört der Garten Ihnen.\n[Frau Adeyemi f] Wunderbar. Dann freuen wir uns auf den Frühling!",
+        "questions": [
+          {
+            "question": "Warum möchte Frau Adeyemi einen Garten haben?",
+            "options": [
+              "Ihr Balkon ist zu klein für Gemüse.",
+              "Ihre Kinder sollen lernen, wo Gemüse herkommt.",
+              "Sie möchte Gemüse auf dem Markt verkaufen."
+            ],
+            "correctIndex": 1,
+            "evidence": "Sie sollen endlich mal sehen, wo das Gemüse herkommt."
+          },
+          {
+            "question": "Warum ist der Garten frei?",
+            "options": [
+              "Die frühere Pächterin ist in eine andere Stadt gezogen.",
+              "Der Verein hat der früheren Pächterin gekündigt.",
+              "Die frühere Pächterin kann die Arbeit nicht mehr machen."
+            ],
+            "correctIndex": 2,
+            "evidence": "denn mit ihren Knien schafft sie die Arbeit leider nicht mehr"
+          },
+          {
+            "question": "Was erfährt Frau Adeyemi über die Hütte?",
+            "options": [
+              "Sie gehört dem Verein.",
+              "Sie braucht ein neues Dach.",
+              "Sie muss sie Frau Gerlach abkaufen."
+            ],
+            "correctIndex": 2,
+            "evidence": "Die kaufen Sie ihr ab, sie möchte dafür dreihundert Euro."
+          },
+          {
+            "question": "Wie viel kostet der Garten jedes Jahr?",
+            "options": [
+              "ungefähr zweihundertfünfzig Euro",
+              "dreihundert Euro",
+              "fünfzig Euro"
+            ],
+            "correctIndex": 0,
+            "evidence": "Pacht, Wasser und Mitgliedsbeitrag sind zusammen ungefähr zweihundertfünfzig Euro im Jahr."
+          },
+          {
+            "question": "Was ist die wichtigste Regel für den Garten?",
+            "options": [
+              "Man darf dort nur Blumen und Rasen haben.",
+              "Auf einem Teil der Fläche muss Obst und Gemüse wachsen.",
+              "Man darf dort keine Blumen pflanzen."
+            ],
+            "correctIndex": 1,
+            "evidence": "Mindestens ein Drittel der Fläche muss für Obst und Gemüse sein."
+          },
+          {
+            "question": "Was darf man im Garten machen?",
+            "options": [
+              "grillen",
+              "ein offenes Feuer machen",
+              "ein Schwimmbecken aufstellen"
+            ],
+            "correctIndex": 0,
+            "evidence": "Grillen dürfen Sie im Garten gern"
+          },
+          {
+            "question": "Wann darf man im Garten keinen Rasen mähen?",
+            "options": [
+              "am Samstagvormittag",
+              "am Montagabend",
+              "am Sonntag"
+            ],
+            "correctIndex": 2,
+            "evidence": "Aber am Sonntag ist es ganz verboten"
+          },
+          {
+            "question": "Ab wann kann die Familie den Garten nutzen?",
+            "options": [
+              "ab dem ersten April",
+              "sofort nach dem Gespräch",
+              "ab Ende Mai"
+            ],
+            "correctIndex": 0,
+            "evidence": "und ab dem ersten April gehört der Garten Ihnen"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Her children think carrots grow in the supermarket: \"Sie sollen endlich mal sehen, wo das Gemüse herkommt.\" So b is right. She has no balcony at all (\"ohne Balkon\") and does not want to sell anything (\"Verkaufen wollen wir nichts\").",
+          "de": "Ihre Kinder glauben, dass Karotten im Supermarkt wachsen. Sie sagt: „Sie sollen endlich mal sehen, wo das Gemüse herkommt.“ Richtig ist b. Einen Balkon hat sie gar nicht („ohne Balkon“), und verkaufen will sie nichts („Verkaufen wollen wir nichts“)."
+        },
+        {
+          "en": "Frau Gerlach has bad knees: \"denn mit ihren Knien schafft sie die Arbeit leider nicht mehr\". The club did not end her lease, she gave notice herself: \"Sie hat selbst gekündigt\". She did not move away: \"Sie wohnt aber gleich gegenüber\". So c is right.",
+          "de": "Frau Gerlach hat Probleme mit den Knien: „… denn mit ihren Knien schafft sie die Arbeit leider nicht mehr.“ Der Verein hat ihr nicht gekündigt: „Sie hat selbst gekündigt.“ Weggezogen ist sie nicht: „Sie wohnt aber gleich gegenüber.“ Richtig ist c."
+        },
+        {
+          "en": "\"Die Hütte und die Obstbäume gehören aber Frau Gerlach.\" She wants to sell it: \"Die kaufen Sie ihr ab, sie möchte dafür dreihundert Euro.\" The roof is only two years old. So c is right.",
+          "de": "Herr Pohlmann sagt: „Die Hütte und die Obstbäume gehören aber Frau Gerlach.“ Und: „Die kaufen Sie ihr ab, sie möchte dafür dreihundert Euro.“ Das Dach ist erst zwei Jahre alt. Richtig ist c."
+        },
+        {
+          "en": "\"Pacht, Wasser und Mitgliedsbeitrag sind zusammen ungefähr zweihundertfünfzig Euro im Jahr.\" 300 euros is the price of the hut, and 50 euros is a one-off joining fee. So a is right.",
+          "de": "„Pacht, Wasser und Mitgliedsbeitrag sind zusammen ungefähr zweihundertfünfzig Euro im Jahr.“ Dreihundert Euro kostet die Hütte, und fünfzig Euro zahlt man nur einmal am Anfang. Richtig ist a."
+        },
+        {
+          "en": "\"Mindestens ein Drittel der Fläche muss für Obst und Gemüse sein. Nur Rasen und Blumen, das geht bei uns nicht.\" Flowers are allowed on the rest: \"Auf dem Rest dürfen Sie aber gern Blumen pflanzen.\" So b is right.",
+          "de": "Herr Pohlmann sagt: „Mindestens ein Drittel der Fläche muss für Obst und Gemüse sein. Nur Rasen und Blumen, das geht bei uns nicht.“ Und: „Auf dem Rest dürfen Sie aber gern Blumen pflanzen.“ Richtig ist b."
+        },
+        {
+          "en": "\"Grillen dürfen Sie im Garten gern, aber ein offenes Feuer ist bei uns verboten.\" A pool is not allowed either: \"Schwimmbecken sind im Verein nicht erlaubt\". So a is right.",
+          "de": "Herr Pohlmann sagt: „Grillen dürfen Sie im Garten gern, aber ein offenes Feuer ist bei uns verboten.“ Und: „Schwimmbecken sind im Verein nicht erlaubt.“ Richtig ist a."
+        },
+        {
+          "en": "Mowing is allowed Monday to Saturday except from one to three: \"Aber am Sonntag ist es ganz verboten\". So c is right.",
+          "de": "Von Montag bis Samstag darf man mähen, nur nicht von eins bis drei: „Aber am Sonntag ist es ganz verboten.“ Richtig ist c."
+        },
+        {
+          "en": "Frau Gerlach is still clearing the hut until the end of March: \"und ab dem ersten April gehört der Garten Ihnen\". So a is right.",
+          "de": "Frau Gerlach räumt die Hütte noch bis Ende März aus: „… und ab dem ersten April gehört der Garten Ihnen.“ Richtig ist a."
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie besuchen am Abend einen Deutschkurs bei Herrn Ostermann. Sie haben eine neue Stelle gefunden und arbeiten in den nächsten drei Wochen in der Spätschicht. Deshalb können Sie nicht zum Kurs kommen. Schreiben Sie Herrn Ostermann eine E-Mail.",
+            "leitpunkte": [
+              "Warum Sie nicht kommen können und wie lange",
+              "Bitte um die Materialien und Hausaufgaben",
+              "Frage, ob Sie den Test am Kursende trotzdem machen können",
+              "Wann Sie wieder im Kurs sind"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 80,
+              "max": 120
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four points: you have a new job and work late shifts for three weeks, you ask for the materials and homework (e.g. by e-mail), you ask whether you can still take the test at the end of the course, and you say when you will be back (give a date).",
+          "de": "Behandeln Sie alle vier Punkte: Sie haben eine neue Stelle und arbeiten drei Wochen in der Spätschicht, Sie bitten um die Materialien und Hausaufgaben (z. B. per E-Mail), Sie fragen, ob Sie den Test am Kursende trotzdem machen können, und Sie sagen, wann Sie wieder kommen (mit Datum)."
+        },
+        {
+          "en": "Herr Ostermann is your teacher: use \"Sie\", start with \"Lieber Herr Ostermann,\" or \"Sehr geehrter Herr Ostermann,\" and end with \"Viele Grüße\" or \"Mit freundlichen Grüßen\" and your name. Link the points with \"leider\", \"deshalb\", \"außerdem\" and \"trotzdem\".",
+          "de": "Herr Ostermann ist Ihr Kursleiter: Schreiben Sie „Sie“, beginnen Sie mit „Lieber Herr Ostermann,“ oder „Sehr geehrter Herr Ostermann,“ und enden Sie mit „Viele Grüße“ oder „Mit freundlichen Grüßen“ und Ihrem Namen. Verbinden Sie die Punkte mit „leider“, „deshalb“, „außerdem“ und „trotzdem“."
+        },
+        {
+          "en": "Make polite requests with the Konjunktiv II (\"Könnten Sie mir bitte die Arbeitsblätter schicken?\") and indirect questions with \"ob\" and the verb at the end (\"Ich möchte fragen, ob ich den Test trotzdem machen kann.\").",
+          "de": "Formulieren Sie höfliche Bitten mit dem Konjunktiv II („Könnten Sie mir bitte die Arbeitsblätter schicken?“) und indirekte Fragen mit „ob“ und dem Verb am Ende („Ich möchte fragen, ob ich den Test trotzdem machen kann.“)."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Halten Sie eine kurze Präsentation von etwa drei Minuten über das Thema auf Ihrer Karte und sprechen Sie zu jedem Punkt. Anschließend beantworten Sie die Fragen Ihrer Partnerin.",
+        "materials": [
+          {
+            "title": "Themenkarte: Neue Freunde finden – im Verein, bei der Arbeit oder im Internet?",
+            "points": [
+              "Ihre eigenen Erfahrungen mit dem Thema „Neue Freunde finden“",
+              "Wie ist das in Ihrem Heimatland?",
+              "Vor- und Nachteile",
+              "Ihre Meinung"
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1. Bitte sprechen Sie jetzt etwa drei Minuten über das Thema auf Ihrer Karte: „Neue Freunde finden – im Verein, bei der Arbeit oder im Internet?“ Gehen Sie bitte auf alle Punkte ein. Danach stellt Ihnen Ihre Partnerin Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Mirela",
+          "gender": "f",
+          "profile": "Mirela ist 33, arbeitet als Physiotherapeutin in einer Praxis in Rostock und ist vor zwei Jahren wegen ihrer Stelle dorthin gezogen. Ihre ersten Freundinnen hat sie in einem Kletterkurs gefunden. Während der Präsentation hört sie aufmerksam zu und sagt höchstens kurz „Mhm“ oder „Ach so“. Danach stellt sie zwei Fragen, eine nach der anderen: „Kann man im Internet echte Freunde finden?“ und „Was machst du, wenn eine gute Freundin oder ein guter Freund in eine andere Stadt zieht?“ Sie duzt dich."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Structure your talk and say what comes next: „Zuerst erzähle ich von mir, dann …“, „Ein Vorteil ist, dass …“, „Meiner Meinung nach …“, „Zum Schluss …“. Link your ideas with weil, deshalb and trotzdem.",
+          "de": "Gliedere deinen Vortrag und sag, was als Nächstes kommt: „Zuerst erzähle ich von mir, dann …“, „Ein Vorteil ist, dass …“, „Meiner Meinung nach …“, „Zum Schluss …“. Verbinde deine Gedanken mit weil, deshalb und trotzdem."
+        },
+        {
+          "en": "Talk about all four points (how you have found friends, e.g. at work, in a club or online, how people make friends in your home country, advantages and disadvantages of the different ways, your opinion), then answer Mirela’s questions about online friendships and about friends who move away.",
+          "de": "Sprich über alle vier Punkte (wie du Freunde gefunden hast, z. B. bei der Arbeit, im Verein oder im Internet, wie man in deinem Heimatland Freunde findet, Vor- und Nachteile der verschiedenen Wege, deine Meinung) und beantworte dann Mirelas Fragen zu Freundschaften im Internet und zu Freunden, die wegziehen."
+        },
+        {
+          "en": "Tell your own experience in the Perfekt, compare with your home country („In … ist das anders als hier, weil …“) and check the verb position in weil-, dass- and wenn-clauses.",
+          "de": "Erzähl deine eigenen Erfahrungen im Perfekt, vergleiche mit deinem Heimatland („In … ist das anders als hier, weil …“) und achte auf die Verbstellung in weil-, dass- und wenn-Sätzen."
+        },
+        {
+          "en": "Speak freely from the points on the card, not from a script; pause briefly between the points and stress the key words.",
+          "de": "Sprich frei nach den Punkten auf der Karte, nicht nach einem Skript; mach zwischen den Punkten kurze Pausen und betone die wichtigen Wörter."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sprechen Sie mit Ihrem Partner über die Frage auf dem Aufgabenblatt. Sagen Sie, was Sie denken, und begründen Sie Ihre Meinung. Gehen Sie auch auf das ein, was Ihr Partner sagt.",
+        "materials": [
+          {
+            "title": "Frage: Sollen Jugendliche schon mit 16 Jahren wählen dürfen?",
+            "points": [
+              "Interesse an Politik",
+              "Wissen aus der Schule",
+              "Entscheidungen für die Zukunft junger Menschen",
+              "Einfluss von Eltern und Freunden",
+              "Ihre Erfahrungen"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2, der Diskussion. Die Frage lautet: „Sollen Jugendliche schon mit 16 Jahren wählen dürfen?“ Diskutieren Sie bitte mit Ihrem Partner. Begründen Sie Ihre Meinung und reagieren Sie auf seine Argumente. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Stefan",
+          "gender": "m",
+          "profile": "Stefan ist 48, arbeitet seit zwanzig Jahren als Verkäufer in einem Möbelhaus und hat zwei Kinder im Teenageralter. Er ist dagegen, dass man schon mit 16 wählen darf: Seine Kinder interessieren sich kaum für Politik, und viele Jugendliche machen einfach, was Eltern oder Freunde sagen. Er gibt aber zu, dass Entscheidungen über Schule, Umwelt und Zukunft vor allem junge Menschen betreffen. Er hört zu, gibt zu, wenn ein Argument gut ist, und fragt nach („Und woher sollen Sechzehnjährige wissen, welche Partei was will?“). Er duzt dich."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Give your opinion with a reason and react to your partner: „Ich bin dafür, weil …“, „Du sagst, dass … Das verstehe ich, aber …“, „Da hast du recht.“, „Ich sehe das anders, denn …“.",
+          "de": "Sag deine Meinung mit einem Grund und reagiere auf deinen Partner: „Ich bin dafür, weil …“, „Du sagst, dass … Das verstehe ich, aber …“, „Da hast du recht.“, „Ich sehe das anders, denn …“."
+        },
+        {
+          "en": "State your opinion on voting at 16 with at least two reasons from the sheet or your experience, respond directly to Stefan’s points about his children's interest and the influence of parents, and say at the end where you agree or disagree, for example more politics lessons at school as a compromise.",
+          "de": "Sag deine Meinung zum Wählen ab 16 mit mindestens zwei Gründen vom Blatt oder aus deiner Erfahrung, geh direkt auf Stefans Punkte zum Interesse seiner Kinder und zum Einfluss der Eltern ein und sag am Ende, wo ihr einig oder uneinig seid, zum Beispiel mehr Politik im Unterricht als Kompromiss."
+        },
+        {
+          "en": "Use dass- and weil-clauses with the verb at the end, the Konjunktiv II for suggestions („Man könnte …“, „Es wäre besser, wenn …“) and correct comparatives (früher, besser informiert als).",
+          "de": "Benutze dass- und weil-Sätze mit dem Verb am Ende, den Konjunktiv II für Vorschläge („Man könnte …“, „Es wäre besser, wenn …“) und korrekte Komparative (früher, besser informiert als)."
+        },
+        {
+          "en": "Stress the word that carries your argument and speak fluently, without long pauses, so the discussion keeps moving.",
+          "de": "Betone das Wort, das dein Argument trägt, und sprich flüssig, ohne lange Pausen, damit die Diskussion in Gang bleibt."
+        }
+      ]
+    }
+  }
+}

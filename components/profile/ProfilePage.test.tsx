@@ -32,6 +32,7 @@ function stubProfileRoutes(profilePatch: Record<string, unknown> = {}, adminAuth
   const routes: Record<string, any> = {
     'GET /api/profile': { ok: true, json: async () => ({ ...PROFILE, ...profilePatch }) },
     'GET /api/providers': { ok: true, json: async () => [] },
+    'GET /api/level-exam/history': { ok: true, json: async () => ({ sittings: [], certificates: [] }) },
     'GET /api/admin/auth': { ok: true, json: async () => ({ passwordSet: true, ...adminAuth }) },
     'POST /api/providers': { ok: true, json: async () => ({ id: 7 }) },
     'GET /api/providers/7/models': { ok: true, json: async () => [{ id: 'model-a', label: 'Model A' }] },
@@ -118,5 +119,69 @@ describe('ProfilePage', () => {
         body: JSON.stringify({ displayName: 'Santy' }),
       })
     );
+  });
+});
+
+describe('ProfilePage exam history', () => {
+  const history = {
+    sittings: [
+      { id: 7, track: 'generic', level: 'A2', block: 'oral', status: 'passed', date: '2026-10-05', score: 18, maxScore: 24 },
+      { id: 5, track: 'telc', level: 'B1', block: 'written', status: 'failed', date: '2026-10-01', score: 40, maxScore: 100 },
+    ],
+    certificates: [{ id: 'c-1', level: 'A2', holderName: 'Anna', issuedAt: '2026-10-05T10:00:00.000Z', writtenPercent: 80, oralPercent: 75 }],
+    issuable: [],
+  };
+
+  it('lists the sittings with their result links, and the certificates', async () => {
+    stubProfileRoutes({}, undefined, { 'GET /api/level-exam/history': { ok: true, json: async () => history } });
+    renderWithIntl(<ProfilePage />);
+    expect(await screen.findByText('2026-10-05: NaDoch! A2, Oral exam')).toBeInTheDocument();
+    expect(screen.getByText('18 of 24 points')).toBeInTheDocument();
+    expect(screen.getByText('Passed')).toBeInTheDocument();
+    expect(screen.getByText('Not passed')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'View the result of NaDoch! A2, Oral exam, 2026-10-05' })).toHaveAttribute('href', '/exam/generic/A2?sitting=7');
+    expect(screen.getByRole('link', { name: 'View the result of TELC B1, Written exam, 2026-10-01' })).toHaveAttribute('href', '/exam/telc/B1?sitting=5');
+    expect(screen.getByRole('link', { name: 'Download the A2 certificate as a PDF' })).toHaveAttribute('href', '/api/certificates/c-1/pdf');
+    expect(screen.getByRole('link', { name: 'Open the A2 badge' })).toHaveAttribute('href', '/badges/verify/c-1');
+    // Final review Minor 2: the baked PNG badge (spec §Scope) is a download.
+    expect(screen.getByRole('link', { name: 'Download the A2 badge as a PNG image' })).toHaveAttribute('href', '/badges/credentials/c-1.png');
+  });
+
+  it('says so when there are no exams, and when the history cannot load', async () => {
+    stubProfileRoutes({}, undefined, { 'GET /api/level-exam/history': { ok: true, json: async () => ({ sittings: [], certificates: [] }) } });
+    const { unmount } = renderWithIntl(<ProfilePage />);
+    expect(await screen.findByText("You haven't taken a level exam yet.")).toBeInTheDocument();
+    unmount();
+    stubProfileRoutes({}, undefined, { 'GET /api/level-exam/history': { ok: false, json: async () => ({}) } });
+    renderWithIntl(<ProfilePage />);
+    expect(await screen.findByText('Could not load your exam history.')).toBeInTheDocument();
+  });
+
+  it('regenerates a certificate, and asks for a name when it was issued to "NaDoch! learner" (Review Focus 4)', async () => {
+    const unnamed = { ...history, certificates: [{ ...history.certificates[0], holderName: 'NaDoch! learner' }] };
+    const fetchMock = stubProfileRoutes({}, undefined, {
+      'GET /api/level-exam/history': { ok: true, json: async () => unnamed },
+      'POST /api/certificates/c-1/regenerate': { ok: true, json: async () => ({ id: 'c-1', level: 'A2', holderName: 'Anna' }) },
+    });
+    renderWithIntl(<ProfilePage />);
+    expect(await screen.findByText('Issued to NaDoch! learner')).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Set your name' })).toHaveAttribute('href', '#profile-name');
+    expect(document.getElementById('profile-name')).toHaveAccessibleName('Your name');
+    fireEvent.click(screen.getByRole('button', { name: 'Regenerate the A2 certificate with your current name' }));
+    expect(await screen.findByText('The A2 certificate is up to date.')).toBeInTheDocument();
+    expect(fetchMock).toHaveBeenCalledWith('/api/certificates/c-1/regenerate', { method: 'POST' });
+    expect(fetchMock.mock.calls.filter(([url]) => url === '/api/level-exam/history')).toHaveLength(2);
+  });
+
+  it('offers to issue a missing certificate, and shows why it failed', async () => {
+    const fetchMock = stubProfileRoutes({}, undefined, {
+      'GET /api/level-exam/history': { ok: true, json: async () => ({ ...history, certificates: [], issuable: ['B1'] }) },
+      'POST /api/certificates': { ok: false, json: async () => ({ error: 'x', code: 'certificate_failed' }) },
+    });
+    renderWithIntl(<ProfilePage />);
+    expect(await screen.findByText("You passed the NaDoch! B1 exam, but its certificate hasn't been issued yet.")).toBeInTheDocument();
+    fireEvent.click(screen.getByRole('button', { name: 'Issue the B1 certificate' }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('The certificate could not be issued right now. Please try again later.');
+    expect(fetchMock).toHaveBeenCalledWith('/api/certificates', expect.objectContaining({ method: 'POST', body: JSON.stringify({ level: 'B1' }) }));
   });
 });

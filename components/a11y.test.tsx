@@ -15,7 +15,11 @@ import { LessonPage } from './tutoring/LessonPage';
 import { ExerciseCard } from './tutoring/ExerciseCard';
 import { SettingsPage } from './settings/SettingsPage';
 import { ProfilePage } from './profile/ProfilePage';
+import { CertificateList } from './profile/CertificateList';
 import { TestOutPage } from './tutoring/TestOutPage';
+import { LevelExamPage } from './levelExam/LevelExamPage';
+import { ShellProvider } from './shell/ShellContext';
+import { LESEN_RUN, node, oral, written } from './levelExam/testFixtures';
 
 const PROFILE = {
   displayName: '',
@@ -97,6 +101,14 @@ describe('accessibility', () => {
               ],
             },
           ],
+          exam: {
+            status: 'cooldown',
+            retryAt: '2026-09-30T10:00:00.000Z',
+            blocks: [
+              { block: 'written', passed: true, retryAt: null },
+              { block: 'oral', passed: false, retryAt: '2026-09-30T10:00:00.000Z' },
+            ],
+          },
         })
       )
     );
@@ -160,6 +172,13 @@ describe('accessibility', () => {
     expectNoViolations(await axe(container));
   });
 
+  it('the certificate list has no axe violations', async () => {
+    const cert = { id: 'c-1', level: 'A2' as const, holderName: 'NaDoch! learner', issuedAt: '2026-10-05T10:00:00.000Z', writtenPercent: 80, oralPercent: 75 };
+    const { container } = renderWithIntl(<CertificateList certificates={[cert]} issuable={['B1']} onChanged={() => {}} />);
+    await screen.findByRole('button', { name: 'Issue the B1 certificate' });
+    expectNoViolations(await axe(container));
+  });
+
   it('the test-out intro has no axe violations', async () => {
     vi.stubGlobal(
       'fetch',
@@ -168,5 +187,33 @@ describe('accessibility', () => {
     const { container } = renderWithIntl(<TestOutPage milestoneId="m2" />);
     await screen.findByRole('heading', { name: 'Test out: Later' });
     expectNoViolations(await axe(container));
+  });
+
+  it('the level exam overview, written sitting and oral preparation have no axe violations', async () => {
+    const routes: Record<string, unknown> = {
+      'GET /api/level-exam/telc/B1': node(),
+      'GET /api/level-exam/sittings/11': written(),
+      'POST /api/level-exam/sittings/11/part': LESEN_RUN,
+      'GET /api/level-exam/sittings/12': oral(),
+    };
+    vi.stubGlobal('fetch', vi.fn((url: string, init?: RequestInit) => delayedResponse(routes[`${init?.method ?? 'GET'} ${url}`] ?? {})));
+    const shell = (sittingId?: number) => (
+      <ShellProvider>
+        <LevelExamPage track="telc" level="B1" sittingId={sittingId} />
+      </ShellProvider>
+    );
+    const overview = renderWithIntl(shell());
+    await screen.findByRole('heading', { name: 'Rules' });
+    expectNoViolations(await axe(overview.container));
+    overview.unmount();
+
+    const sitting = renderWithIntl(shell(11));
+    await screen.findByRole('radio', { name: 'Anna' });
+    expectNoViolations(await axe(sitting.container));
+    sitting.unmount();
+
+    const prep = renderWithIntl(shell(12));
+    await screen.findByRole('textbox', { name: 'Your notes' });
+    expectNoViolations(await axe(prep.container));
   });
 });

@@ -1,0 +1,965 @@
+{
+  "examId": "goethe-b2__x1",
+  "formatId": "goethe-b2",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Wer berichtet, dass sich für eine bestimmte Aufgabe seit Langem niemand findet?",
+          "Wer meint, dass auch Unternehmen einen Beitrag leisten sollten?",
+          "Wer ist überzeugt, dass ein Ehrenamt auch beruflich Vorteile bringt?",
+          "Wer hat eine Tätigkeit aufgegeben, weil neben der Hochschule keine Zeit mehr dafür blieb?",
+          "Wer fordert, dass der Staat ehrenamtliches Engagement stärker belohnt?",
+          "Wer erwähnt, dass Ehrenamtliche kostenlos weitergebildet werden?",
+          "Wer hatte anfangs körperliche Beschwerden bei seiner Tätigkeit?",
+          "Wer hilft inzwischen lieber bei einzelnen Aktionen als dauerhaft?",
+          "Wer hat eine Aufgabe übernommen, weil andere ihn oder sie darum gebeten haben?"
+        ],
+        "targets": [
+          "Brigitte, 58: Seit zwanzig Jahren bin ich Vorsitzende unseres Turnvereins, und noch nie war es so schwer, Leute für den Vorstand zu gewinnen. Unser Kassenwart hat schon vor drei Jahren angekündigt, dass er aufhören möchte, aber bis heute hat sich kein Nachfolger gemeldet. Ich verstehe das sogar: Wer heute die Kasse eines Vereins führt, muss sich mit Steuerrecht und Datenschutz auskennen, und davor haben viele Angst. Wir versuchen deshalb, große Ämter in kleinere Aufgaben zu zerlegen, die man in ein paar Stunden im Monat schafft. Außerdem übernimmt der Verein für alle, die bei uns mitarbeiten, die Gebühren für Lehrgänge, zum Beispiel für den Trainerschein. Trotzdem fürchte ich, dass manche Vereine in den nächsten Jahren schließen müssen.",
+          "Kevin, 24: Ich habe vier Jahre lang ehrenamtlich die C-Jugend in meinem Handballverein trainiert, und das hat mir großen Spaß gemacht. Als ich dann mein Lehramtsstudium angefangen habe, ging es einfach nicht mehr: Die Seminare lagen genau zu den Trainingszeiten, und in der Prüfungsphase hatte ich kaum Zeit für etwas anderes. Schweren Herzens habe ich das Training abgegeben; zum Glück hat eine Mutter aus der Mannschaft die Gruppe übernommen. Heute suche ich mir über eine App gezielt Einsätze, die zu meinem Kalender passen: mal ein Stadtteilfest, mal eine Müllsammelaktion am Fluss. Ich möchte gern helfen, aber ich will mich nicht für Jahre an feste Termine binden. Den Vereinen würde ich raten, solche kurzen Einsätze viel stärker anzubieten.",
+          "Horst, 71: Nach meiner Pensionierung habe ich in der Zeitung eine Anzeige der Tafel gelesen und mich gemeldet. Seitdem sortiere ich dreimal pro Woche Lebensmittel. Am Anfang hatte ich nach jeder Schicht Rückenschmerzen, weil wir die schweren Kisten von Hand schleppen mussten. Inzwischen hat der Verein zwei Hubwagen angeschafft, und es geht viel besser. Was mich allerdings ärgert: Von uns Rentnern wird stillschweigend erwartet, dass wir die Lücken füllen, und ein Dankeschön gibt es selten. Ich finde, das Land sollte endlich eine Ehrenamtskarte einführen, mit der man zum Beispiel günstiger Bus fahren oder ins Schwimmbad gehen kann. Andere Bundesländer haben das längst.",
+          "Selin, 39: Ich leite die Personalabteilung eines Logistikunternehmens, und bei uns bekommt jede Mitarbeiterin und jeder Mitarbeiter zwei bezahlte Tage im Jahr für ein Ehrenamt. Ich bin der Meinung, dass Firmen hier eine Verantwortung haben, denn sie profitieren ja auch von einer funktionierenden Gesellschaft. Bei Bewerbungsgesprächen achte ich übrigens genau darauf, ob jemand sich engagiert: Wer eine Jugendgruppe leitet oder ein Fest organisiert, hat meistens gelernt, Verantwortung zu übernehmen und im Team zu arbeiten. Das hilft im Job enorm. Ich selbst trainiere die Fußballmannschaft meiner Tochter. Dazu bin ich gekommen, weil mich andere Eltern am Spielfeldrand angesprochen haben, ob ich nicht einspringen könnte."
+        ],
+        "answers": [
+          0,
+          3,
+          3,
+          1,
+          2,
+          0,
+          2,
+          1,
+          3
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Brigitte (a): the treasurer wants to stop, „aber bis heute hat sich kein Nachfolger gemeldet“ – for three years.",
+          "de": "Brigitte (a): Der Kassenwart will seit drei Jahren aufhören, „aber bis heute hat sich kein Nachfolger gemeldet“."
+        },
+        {
+          "en": "Selin (d): „Ich bin der Meinung, dass Firmen hier eine Verantwortung haben“; her company gives two paid days a year.",
+          "de": "Selin (d): „Ich bin der Meinung, dass Firmen hier eine Verantwortung haben“. Ihre Firma gibt zwei bezahlte Tage im Jahr."
+        },
+        {
+          "en": "Selin (d): people who volunteer have learned to take responsibility and work in a team – „Das hilft im Job enorm.“",
+          "de": "Selin (d): Wer sich engagiert, hat Verantwortung und Teamarbeit gelernt – „Das hilft im Job enorm.“"
+        },
+        {
+          "en": "Kevin (b) gave up coaching when he started university: „Die Seminare lagen genau zu den Trainingszeiten“.",
+          "de": "Kevin (b) hat das Training abgegeben: „Die Seminare lagen genau zu den Trainingszeiten.“"
+        },
+        {
+          "en": "Horst (c): „das Land sollte endlich eine Ehrenamtskarte einführen, mit der man zum Beispiel günstiger Bus fahren … kann“ – a reward from the state.",
+          "de": "Horst (c) fordert: „das Land sollte endlich eine Ehrenamtskarte einführen“. Das wäre eine Belohnung durch den Staat."
+        },
+        {
+          "en": "Brigitte (a): „übernimmt der Verein für alle, die bei uns mitarbeiten, die Gebühren für Lehrgänge“.",
+          "de": "Brigitte (a): „übernimmt der Verein … die Gebühren für Lehrgänge, zum Beispiel für den Trainerschein“."
+        },
+        {
+          "en": "Horst (c): „Am Anfang hatte ich nach jeder Schicht Rückenschmerzen, weil wir die schweren Kisten von Hand schleppen mussten.“",
+          "de": "Horst (c): „Am Anfang hatte ich nach jeder Schicht Rückenschmerzen“, weil die Kisten von Hand geschleppt wurden."
+        },
+        {
+          "en": "Kevin (b) now picks single events via an app: „ich will mich nicht für Jahre an feste Termine binden“.",
+          "de": "Kevin (b) sucht sich einzelne Einsätze aus: „ich will mich nicht für Jahre an feste Termine binden“."
+        },
+        {
+          "en": "Selin (d) became a coach because „mich andere Eltern am Spielfeldrand angesprochen haben“. Horst answered a newspaper ad, Kevin uses an app.",
+          "de": "Selin (d) wurde Trainerin, weil „mich andere Eltern am Spielfeldrand angesprochen haben“. Horst kam über eine Zeitungsanzeige, Kevin über eine App."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Honig vom Hochhausdach\n\nAuf dem Dach eines Bürogebäudes mitten in der Innenstadt summt es. Zwischen Lüftungsanlagen und Solarzellen stehen sechs bunte Holzkästen, in denen jeweils mehrere zehntausend Bienen leben. {{1}} Die Stadtimkerei, also das Halten von Bienen in der Stadt, hat sich in den vergangenen fünfzehn Jahren von einer Randerscheinung zu einem regelrechten Trend entwickelt.\n\nDass Bienen ausgerechnet zwischen Beton und Glas gut zurechtkommen, überrascht viele. Doch auf dem Land finden die Insekten heute oft weniger Nahrung, als man denkt: Große Felder mit nur einer Pflanzenart blühen wenige Wochen lang, danach ist das Angebot erschöpft. {{2}} „Meine Bienen finden von März bis Oktober immer etwas Blühendes“, sagt Wendt.\n\nAllerdings sehen nicht alle den Boom positiv. Naturschützer weisen darauf hin, dass Honigbienen mit Wildbienen um dieselben Blüten konkurrieren. {{3}} Wo auf engem Raum zu viele Bienenvölker stehen, können seltene Arten deshalb verdrängt werden.\n\nWendt nimmt diese Kritik ernst. {{4}} Auf dem Dach hat er neben den Bienenkästen eine Wiese mit heimischen Wildblumen angelegt und mehrere Nisthilfen für Wildbienen aufgehängt.\n\nWer selbst mit dem Imkern beginnen möchte, sollte nicht einfach einen Bienenkasten auf den Balkon stellen. {{5}} Außerdem müssen neue Völker beim Veterinäramt angemeldet werden, damit sich Krankheiten nicht unbemerkt ausbreiten.\n\nDer Honig vom Bürodach ist übrigens schnell verkauft: Die Kolleginnen und Kollegen bestellen ihn schon im Frühjahr vor. {{6}} Untersuchungen haben jedoch gezeigt, dass Stadthonig in der Regel nicht stärker belastet ist als Honig vom Land.",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 5
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 7
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 6
+          }
+        ],
+        "bank": [
+          "Er hält deshalb bewusst nur wenige Völker und versucht, selbst für mehr Nahrung zu sorgen.",
+          "Seitdem dürfen in der Innenstadt keine neuen Bienenvölker mehr aufgestellt werden.",
+          "In der Stadt dagegen blühen in Parks, auf Balkonen und an Straßenrändern über das ganze Jahr verteilt unterschiedliche Pflanzen.",
+          "Fachleute empfehlen, zuerst einen Kurs bei einem Imkerverein zu besuchen und ein Jahr lang einen erfahrenen Imker zu begleiten.",
+          "Die meisten Stadtimker verkaufen ihren Honig deshalb ausschließlich auf Wochenmärkten.",
+          "Gepflegt werden sie von Tobias Wendt, der eigentlich als Steuerberater im dritten Stock arbeitet.",
+          "Manche fragen sich allerdings, ob man Honig aus der Stadt wegen der Abgase überhaupt essen kann.",
+          "Anders als die Honigbiene sind viele Wildbienenarten auf ganz bestimmte Pflanzen angewiesen und können nicht einfach ausweichen."
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Sentence f fits gap 1: „Gepflegt werden sie“ refers back to the bees in the boxes and introduces Tobias Wendt, who is later quoted simply as „Wendt“.",
+          "de": "Satz f passt in Lücke 1: „sie“ bezieht sich auf die Bienen in den Kästen, und Tobias Wendt wird hier vorgestellt. Später heißt es nur noch „sagt Wendt“."
+        },
+        {
+          "en": "Sentence c fits gap 2: „In der Stadt dagegen“ contrasts with the fields in the country that only bloom for a few weeks, and leads to „von März bis Oktober immer etwas Blühendes“.",
+          "de": "Satz c passt in Lücke 2: „In der Stadt dagegen“ ist der Gegensatz zu den Feldern auf dem Land, die nur wenige Wochen blühen. Danach folgt „von März bis Oktober immer etwas Blühendes“."
+        },
+        {
+          "en": "Sentence h fits gap 3: wild bees depend on particular plants and cannot switch – „deshalb“ in the next sentence explains why rare species can be pushed out.",
+          "de": "Satz h passt in Lücke 3: Wildbienen sind auf bestimmte Pflanzen angewiesen. Das „deshalb“ im nächsten Satz erklärt, warum seltene Arten verdrängt werden können."
+        },
+        {
+          "en": "Sentence a fits gap 4: Wendt takes the criticism seriously, so he keeps only a few colonies; the next sentence shows how he provides more food (meadow, nesting aids).",
+          "de": "Satz a passt in Lücke 4: Wendt nimmt die Kritik ernst und hält nur wenige Völker. Der nächste Satz zeigt, wie er „für mehr Nahrung“ sorgt: Wiese und Nisthilfen."
+        },
+        {
+          "en": "Sentence d fits gap 5: instead of just putting a box on the balcony, experts recommend a course first; „Außerdem“ then adds the registration duty.",
+          "de": "Satz d passt in Lücke 5: Statt einfach einen Kasten aufzustellen, soll man zuerst einen Kurs machen. „Außerdem“ ergänzt dann die Pflicht zur Anmeldung."
+        },
+        {
+          "en": "Sentence g fits gap 6: the worry about exhaust fumes is answered by „Untersuchungen haben jedoch gezeigt, dass Stadthonig … nicht stärker belastet ist“. Sentences b and e fit nowhere: there is no ban, and the honey is sold to colleagues.",
+          "de": "Satz g passt in Lücke 6: Auf die Sorge wegen der Abgase antwortet „Untersuchungen haben jedoch gezeigt, dass Stadthonig … nicht stärker belastet ist“. Die Sätze b und e passen nicht: Es gibt kein Verbot, und der Honig geht an die Kollegen."
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Morgen ist auch noch ein Tag – warum wir Dinge aufschieben\n\nDie Steuererklärung liegt seit Wochen auf dem Schreibtisch, die Hausarbeit muss in drei Tagen abgegeben werden – und statt anzufangen, räumt man die Küche auf oder sieht sich noch schnell ein paar Videos an. Fachleute nennen dieses Verhalten Prokrastination. Fast jeder kennt es, doch bei etwa jedem siebten Erwachsenen ist es nach Schätzungen von Psychologen so stark ausgeprägt, dass es Beruf, Studium oder Gesundheit ernsthaft gefährdet.\n\nLange galt Aufschieben als Zeichen von Faulheit oder schlechter Organisation. Die Psychologin Dr. Hanna Lorenz, die an einer Universität eine Beratungsstelle für Studierende leitet, widerspricht: „Wer prokrastiniert, ist meistens nicht faul. Die Betroffenen wollen die Aufgabe ja erledigen und quälen sich mit schlechtem Gewissen.“ Der eigentliche Grund liege woanders: Aufschieben sei vor allem eine Strategie, unangenehmen Gefühlen aus dem Weg zu gehen. Wer eine Aufgabe als langweilig, schwierig oder bedrohlich erlebt, verschafft sich durch das Ausweichen kurzfristig Erleichterung – und genau diese Erleichterung sorgt dafür, dass man es beim nächsten Mal wieder tut.\n\nBesonders häufig betroffen sind nach ihrer Erfahrung Menschen mit sehr hohen Ansprüchen an sich selbst. „Wer glaubt, dass eine Arbeit perfekt sein muss, fängt lieber gar nicht erst an, als ein mittelmäßiges Ergebnis zu riskieren“, erklärt Lorenz. Paradoxerweise führe gerade das zu schlechteren Ergebnissen, weil am Ende die Zeit fehle.\n\nAuch die Umgebung spielt eine Rolle. Ständig eintreffende Nachrichten auf dem Smartphone machen es leicht, einer unangenehmen Aufgabe auszuweichen. In einem Experiment ihrer Arbeitsgruppe sollten Studierende einen schwierigen Fachtext zusammenfassen. Die Hälfte musste das Handy vorher in einem anderen Raum abgeben. Diese Gruppe begann im Durchschnitt zwölf Minuten früher mit der Arbeit – obwohl vorher fast alle Teilnehmenden angegeben hatten, sich von ihrem Handy nicht ablenken zu lassen.\n\nWas hilft also? Lorenz rät davon ab, sich mit langen To-do-Listen oder strengen Vorsätzen unter Druck zu setzen. Wirksamer sei es, den Einstieg so klein wie möglich zu machen: „Nehmen Sie sich nicht vor, die Hausarbeit zu schreiben, sondern nur, die Datei zu öffnen und die Überschrift einzutippen.“ Wer einmal angefangen habe, mache meist von allein weiter. Hilfreich sei außerdem, mit sich selbst freundlicher umzugehen: In Studien drückten sich Menschen, die sich ein früheres Aufschieben verziehen hatten, bei der nächsten Aufgabe seltener als jene, die sich Vorwürfe machten.\n\nProfessionelle Hilfe empfiehlt Lorenz, wenn das Aufschieben über Monate anhält, zu Schlafproblemen führt oder man deshalb schon Prüfungen oder Fristen im Job verpasst hat. Viele Hochschulen bieten dafür inzwischen kostenlose Gruppenkurse an. Die Nachfrage ist allerdings groß: In Lorenz’ Beratungsstelle wartet man derzeit rund zwei Monate auf einen Platz.",
+        "questions": [
+          {
+            "question": "Was erfährt man am Anfang des Textes?",
+            "options": [
+              "Die meisten Menschen schieben nur Aufgaben für die Schule oder das Studium auf.",
+              "Bei manchen Menschen hat das Aufschieben ernste Folgen.",
+              "Fast jeder Erwachsene leidet stark unter dem Aufschieben."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wie erklärt Dr. Lorenz das Aufschieben?",
+            "options": [
+              "Die Betroffenen haben kein Interesse an ihren Aufgaben.",
+              "Die Betroffenen können ihre Zeit nicht richtig planen.",
+              "Die Betroffenen wollen unangenehme Gefühle vermeiden."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was sagt Dr. Lorenz über Menschen mit hohen Ansprüchen an sich selbst?",
+            "options": [
+              "Sie arbeiten unter Zeitdruck besonders gut.",
+              "Sie erzielen am Ende meist besonders gute Ergebnisse.",
+              "Sie beginnen oft gar nicht erst, weil sie ein schwaches Ergebnis fürchten."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was zeigte das Experiment?",
+            "options": [
+              "Ohne Handy fingen die Studierenden früher mit der Aufgabe an.",
+              "Die Studierenden mit Handy schrieben bessere Zusammenfassungen.",
+              "Die meisten Studierenden gaben vorher zu, dass ihr Handy sie ablenkt."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Welchen Rat gibt Dr. Lorenz?",
+            "options": [
+              "Man sollte jeden Morgen eine genaue Liste aller Aufgaben schreiben.",
+              "Man sollte mit einem möglichst kleinen ersten Schritt beginnen.",
+              "Man sollte sich Vorwürfe machen, wenn man etwas aufgeschoben hat."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was erfährt man über die Angebote der Hochschulen?",
+            "options": [
+              "Es gibt dort Gruppenkurse, für die man nichts bezahlen muss.",
+              "Man bekommt in der Beratungsstelle sofort einen Platz.",
+              "Die Kurse sind nur für Menschen mit Schlafproblemen gedacht."
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "For about one adult in seven it is so strong „dass es Beruf, Studium oder Gesundheit ernsthaft gefährdet“. The text says almost everyone knows it, not that everyone suffers strongly, and it mentions tax returns too.",
+          "de": "Bei etwa jedem siebten Erwachsenen ist es so stark, „dass es Beruf, Studium oder Gesundheit ernsthaft gefährdet“. Fast jeder kennt es, aber nicht jeder leidet stark darunter; auch die Steuererklärung wird genannt."
+        },
+        {
+          "en": "„Aufschieben sei vor allem eine Strategie, unangenehmen Gefühlen aus dem Weg zu gehen.“ She rejects laziness and bad organisation as the cause.",
+          "de": "„Aufschieben sei vor allem eine Strategie, unangenehmen Gefühlen aus dem Weg zu gehen.“ Faulheit und schlechte Organisation weist sie als Grund zurück."
+        },
+        {
+          "en": "„Wer glaubt, dass eine Arbeit perfekt sein muss, fängt lieber gar nicht erst an, als ein mittelmäßiges Ergebnis zu riskieren.“ This leads to worse, not better, results.",
+          "de": "„Wer glaubt, dass eine Arbeit perfekt sein muss, fängt lieber gar nicht erst an, als ein mittelmäßiges Ergebnis zu riskieren.“ Das führt zu schlechteren, nicht besseren Ergebnissen."
+        },
+        {
+          "en": "The group without phones „begann im Durchschnitt zwölf Minuten früher mit der Arbeit“. Beforehand almost all had claimed their phone did not distract them.",
+          "de": "Die Gruppe ohne Handy „begann im Durchschnitt zwölf Minuten früher mit der Arbeit“. Vorher hatten fast alle gesagt, das Handy lenke sie nicht ab."
+        },
+        {
+          "en": "„Wirksamer sei es, den Einstieg so klein wie möglich zu machen“ – e.g. just open the file. She advises against long to-do lists and recommends being kind to oneself rather than self-reproach.",
+          "de": "„Wirksamer sei es, den Einstieg so klein wie möglich zu machen“, zum Beispiel nur die Datei öffnen. Von langen To-do-Listen rät sie ab, und statt Vorwürfen empfiehlt sie Freundlichkeit mit sich selbst."
+        },
+        {
+          "en": "„Viele Hochschulen bieten dafür inzwischen kostenlose Gruppenkurse an.“ There is a waiting time of about two months, and sleep problems are only one reason to seek help.",
+          "de": "„Viele Hochschulen bieten dafür inzwischen kostenlose Gruppenkurse an.“ Man wartet etwa zwei Monate, und Schlafprobleme sind nur einer von mehreren Gründen für Hilfe."
+        }
+      ]
+    },
+    "lesen-4": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Nicht für jeden leicht zu bedienen",
+          "Ideal für den kleinen Einkauf zwischendurch",
+          "Bei Alkohol geht es nicht ohne Mitarbeiter",
+          "Arbeitsplätze verschwinden leise",
+          "Höhere Verluste, mehr Kontrollen",
+          "Das Gespräch an der Kasse fehlt"
+        ],
+        "targets": [
+          "Seit unser Markt vor zwei Jahren vier Selbstbedienungskassen aufgestellt hat, sind zwei Kolleginnen in Rente gegangen, und ihre Stellen wurden einfach nicht neu besetzt. Entlassen wurde niemand, das stimmt. Aber wenn das so weitergeht, gibt es in zehn Jahren nur noch halb so viele Kassiererinnen wie heute. (Renate F., Kassiererin, Kassel)",
+          "Ich gehe meistens abends nach der Uni noch schnell einkaufen, oft nur für eine Packung Nudeln und ein Getränk. Früher stand ich damit hinter Leuten mit vollen Wagen und habe eine Viertelstunde gewartet. Heute scanne ich meine zwei Sachen selbst und bin sofort wieder draußen. Für mich ist das eine echte Erleichterung. (Jannik S., Student, Greifswald)",
+          "Samstags machen wir mit den Kindern den Wocheneinkauf, und die beiden bestehen darauf, alles selbst zu scannen. Bei einem vollen Wagen dauert das natürlich deutlich länger als an der normalen Kasse. Aber die Kinder haben Spaß, und sie lernen nebenbei, was die Dinge kosten. (Aylin K., Mutter von zwei Kindern, Bochum)",
+          "Als Filialleiter muss ich ehrlich sein: Seit wir die neuen Kassen haben, fehlt am Monatsende mehr Ware als früher. Nicht jeder, der etwas nicht scannt, tut das absichtlich, aber die Verluste sind deutlich gestiegen. Wir haben deshalb Kameras über den Geräten angebracht, und bei jedem zehnten Einkauf prüft eine Mitarbeiterin stichprobenartig den Inhalt der Tasche. (Bernd O., Filialleiter, Leipzig)",
+          "Ich habe es ein paarmal versucht, aber ich komme mit diesen Geräten einfach nicht zurecht. Das Obst muss man selbst wiegen und auf dem Bildschirm suchen, die Schrift ist winzig, und ständig erscheint eine Meldung, die ich nicht verstehe. Inzwischen stelle ich mich wieder an die einzige Kasse, an der noch ein Mensch sitzt, auch wenn die Schlange dort lang ist. (Elfriede M., Rentnerin, Würzburg)",
+          "Ich lebe allein und arbeite von zu Hause aus. An manchen Tagen war das kurze Gespräch mit der Kassiererin über das Wetter oder die neuen Erdbeeren der einzige persönliche Kontakt, den ich hatte. Das klingt vielleicht übertrieben, aber genau diese kleinen Begegnungen vermisse ich, seit ich nur noch vor einem Bildschirm stehe. (Matthias W., Übersetzer, Bremen)",
+          "Theoretisch ist das System praktisch, aber am Freitagabend sieht es anders aus. Sobald ich eine Flasche Wein oder einen Kasten Bier scanne, bleibt das Gerät stehen, und ich muss warten, bis jemand vom Personal kommt und mein Alter bestätigt. Das dauert oft länger als an der normalen Kasse. (Kerstin D., Grafikerin, Mainz)"
+        ],
+        "answers": [
+          4,
+          1,
+          6,
+          0,
+          3,
+          5
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Elfriede M. (e) cannot cope with the machines: weighing fruit herself, tiny print, messages she does not understand.",
+          "de": "Elfriede M. (e) kommt mit den Geräten „nicht zurecht“: Obst selbst wiegen, winzige Schrift, unverständliche Meldungen."
+        },
+        {
+          "en": "Jannik S. (b) often buys only two items after university and is now „sofort wieder draußen“. Aylin K. (c) does a big weekly shop, which takes longer.",
+          "de": "Jannik S. (b) kauft oft nur zwei Sachen und ist jetzt „sofort wieder draußen“. Aylin K. (c) macht dagegen einen großen Wocheneinkauf, der länger dauert."
+        },
+        {
+          "en": "Kerstin D. (g): when she scans wine or beer she must wait „bis jemand vom Personal kommt und mein Alter bestätigt“.",
+          "de": "Kerstin D. (g): Bei Wein oder Bier muss sie warten, „bis jemand vom Personal kommt und mein Alter bestätigt“."
+        },
+        {
+          "en": "Renate F. (a): nobody was dismissed, but the posts of two retired colleagues „wurden einfach nicht neu besetzt“.",
+          "de": "Renate F. (a): Niemand wurde entlassen, aber die Stellen von zwei Kolleginnen „wurden einfach nicht neu besetzt“."
+        },
+        {
+          "en": "Bernd O. (d): more goods go missing, „die Verluste sind deutlich gestiegen“, so they installed cameras and random bag checks.",
+          "de": "Bernd O. (d): „die Verluste sind deutlich gestiegen“, deshalb gibt es Kameras und Stichproben bei jedem zehnten Einkauf."
+        },
+        {
+          "en": "Matthias W. (f) misses the short chat with the cashier, sometimes „der einzige persönliche Kontakt, den ich hatte“. Aylin K. (c) fits no heading.",
+          "de": "Matthias W. (f) vermisst das kurze Gespräch mit der Kassiererin, manchmal „der einzige persönliche Kontakt“. Aylin K. (c) passt zu keiner Überschrift."
+        }
+      ]
+    },
+    "lesen-5": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "(1) Jedes Mitglied verpflichtet sich, pro Gartenjahr mindestens zwölf Stunden Gemeinschaftsarbeit zu leisten, etwa beim Mähen der Wege, beim Kompostieren oder bei der Pflege der Obstbäume. (2) Die Termine für die gemeinsamen Arbeitseinsätze werden im Februar auf der Mitgliederversammlung festgelegt und am Schwarzen Brett im Geräteschuppen ausgehängt. (3) Wer die Stunden bis zum 31. Oktober nicht erbracht hat, zahlt für jede fehlende Stunde einen Ausgleichsbetrag von zehn Euro.",
+          "(1) Im gesamten Garten ist der Einsatz chemischer Pflanzenschutz- und Unkrautvernichtungsmittel untersagt. (2) Zur Düngung dürfen ausschließlich Kompost aus der gemeinschaftlichen Anlage sowie organische Dünger verwendet werden, die beim Vorstand erhältlich sind. (3) Bei starkem Schädlingsbefall berät die Gartenfachgruppe über geeignete biologische Gegenmaßnahmen.",
+          "(1) Die Beete werden für jeweils ein Gartenjahr vergeben, das am 1. März beginnt. Ein Anspruch auf dasselbe Beet im Folgejahr besteht nicht. (2) Bewerbungen um ein Beet sind bis zum 15. Januar schriftlich beim Vorstand einzureichen; übersteigt die Zahl der Bewerbungen die Zahl der freien Beete, entscheidet das Los. (3) Mitglieder, die ihr Beet in der laufenden Saison nicht bewirtschaften, können es nach einer schriftlichen Mahnung verlieren."
+        ],
+        "targets": [
+          "Wasserverbrauch und Regentonnen",
+          "Mitgliedsbeitrag und Kaution",
+          "Nutzung der Gartengeräte",
+          "Vergabe der Beete",
+          "Veranstaltungen und Feste",
+          "Pflichtstunden für die Gemeinschaft",
+          "Umweltschutz beim Gärtnern"
+        ],
+        "answers": [
+          5,
+          6,
+          3
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "The paragraph sets out the twelve hours of shared work each member owes per year, when the work dates are fixed, and the payment for missing hours – compulsory hours for the community. The fee is only a compensation, so it is not about the membership fee.",
+          "de": "Der Paragraph regelt die zwölf Stunden Gemeinschaftsarbeit pro Jahr, die Termine dafür und den Ausgleich für fehlende Stunden. Das sind Pflichtstunden für die Gemeinschaft; um den Mitgliedsbeitrag geht es nicht."
+        },
+        {
+          "en": "It bans chemical pesticides and weed killers, allows only compost and organic fertiliser and asks for biological measures against pests – environmental protection in gardening.",
+          "de": "Chemische Mittel sind verboten, es gibt nur Kompost und organischen Dünger, und gegen Schädlinge helfen biologische Maßnahmen. Es geht um Umweltschutz beim Gärtnern."
+        },
+        {
+          "en": "It explains how beds are given out: for one year, applications by 15 January, a draw if there are too many, and losing the bed if it is not used.",
+          "de": "Es geht darum, wie die Beete vergeben werden: für ein Jahr, Bewerbung bis zum 15. Januar, bei zu vielen Bewerbungen entscheidet das Los."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage f] Text 1.\n[Herr Dietrich m] Guten Tag, Frau Ansari, hier spricht Dietrich von der Hausverwaltung Kranich. Ich rufe an, weil in Ihrem Haus in der Lindenallee nächste Woche alle Rauchmelder überprüft werden.\n[Herr Dietrich m] Der Techniker kommt am Dienstag zwischen zehn und vierzehn Uhr. Er muss dafür in jede Wohnung, auch in Ihre.\n[Herr Dietrich m] Falls Sie zu dieser Zeit nicht zu Hause sind, können Sie den Schlüssel bei Ihrer Nachbarin oder bei uns im Büro abgeben. Einen zweiten Termin kann ich Ihnen leider nicht anbieten, weil die Firma nur an diesem einen Tag kommt.\n[Herr Dietrich m] Rufen Sie mich bitte kurz an, wenn Sie den Schlüssel bei uns abgeben möchten. Vielen Dank und auf Wiederhören.\n[Ansage f] Text 2.\n[Reporterin f] Im Tierpark Ostheide ist vor drei Wochen ein kleines Nashorn zur Welt gekommen, das erste seit über zwanzig Jahren. Mutter und Jungtier sind wohlauf, allerdings bleiben sie vorerst im Stall.\n[Reporterin f] Die Besucherinnen und Besucher können die beiden zunächst nur über eine Kamera auf einem großen Bildschirm am Eingang sehen.\n[Reporterin f] Einen Namen hat das kleine Weibchen noch nicht. Der Tierpark bittet deshalb alle Kinder bis zwölf Jahre, Vorschläge einzuschicken. Wichtig ist: Der Name soll mit demselben Buchstaben beginnen wie der Name der Mutter, Kira.\n[Reporterin f] Aus allen Einsendungen wählen die Tierpflegerinnen drei Namen aus, über die dann im Internet abgestimmt wird. Das Kind mit dem siegreichen Vorschlag darf mit seiner Familie bei der ersten Fütterung im Außengehege dabei sein.\n[Ansage f] Text 3.\n[Durchsage m] Sehr geehrtes Publikum, wir bitten um Ihre Aufmerksamkeit. Die heutige Vorstellung von Kabale und Liebe beginnt mit etwa zwanzig Minuten Verspätung.\n[Durchsage m] Grund ist eine technische Störung an der Drehbühne, die unsere Techniker gerade beheben. Die Vorstellung findet aber auf jeden Fall statt.\n[Durchsage m] Damit der Abend nicht zu spät endet, entfällt heute die Pause. Das Stück wird trotzdem vollständig gespielt.\n[Durchsage m] Die Bar im Foyer bleibt bis zum Beginn für Sie geöffnet. Wir bitten um Ihr Verständnis.\n[Ansage f] Text 4.\n[Lena f] Hallo Tarek, hier ist Lena. Es geht um unsere Kanutour am Wochenende. Ich habe gerade mit dem Bootsverleih telefoniert.\n[Lena f] Weil es seit Wochen kaum geregnet hat, ist der Wasserstand im Fluss so niedrig, dass sie im Moment gar keine Kanus verleihen. Schade, ich hatte mich echt gefreut.\n[Lena f] Aber ich hab eine Idee: Wir könnten stattdessen mit den Rädern am Fluss entlangfahren und trotzdem in der Jugendherberge übernachten. Die Zimmer haben wir ja schon bezahlt, die behalten wir auf jeden Fall.\n[Lena f] Die Anzahlung für die Boote bekommen wir komplett zurück, das hat mir der Verleih versprochen. Kannst du die anderen fragen, ob sie bei der Radtour dabei sind? Ich hab ihre Nummern nicht. Ruf mich an!\n[Ansage f] Text 5.\n[Moderator m] Und nun unser Verbrauchertipp. Viele melden sich im Januar im Fitnessstudio an und merken im März, dass sie kaum noch hingehen. Wer dann kündigen will, erlebt oft eine Überraschung, denn die meisten Verträge laufen mindestens ein Jahr.\n[Moderator m] Nach dieser ersten Laufzeit verlängert sich ein Vertrag aber nicht mehr automatisch um ein ganzes Jahr. Dann kann man jederzeit mit einer Frist von einem Monat kündigen.\n[Moderator m] Ein Umzug allein ist übrigens kein Grund für eine sofortige Kündigung, wenn das Studio auch in der neuen Stadt eine Filiale hat.\n[Moderator m] Anders bei Krankheit: Wer dauerhaft keinen Sport treiben darf, kann mit einem ärztlichen Attest vorzeitig kündigen. Und ganz wichtig: Kündigen Sie schriftlich und lassen Sie sich den Eingang bestätigen.",
+        "questions": [
+          {
+            "question": "Der Techniker muss auch Frau Ansaris Wohnung betreten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Er muss dafür in jede Wohnung, auch in Ihre."
+          },
+          {
+            "question": "Was kann Frau Ansari tun, wenn sie am Dienstag nicht zu Hause ist?",
+            "options": [
+              "den Schlüssel im Büro der Hausverwaltung abgeben",
+              "mit der Firma einen zweiten Termin vereinbaren",
+              "den Techniker für den Abend bestellen"
+            ],
+            "correctIndex": 0,
+            "evidence": "können Sie den Schlüssel bei Ihrer Nachbarin oder bei uns im Büro abgeben"
+          },
+          {
+            "question": "Die Besucher können das junge Nashorn schon im Außengehege beobachten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "allerdings bleiben sie vorerst im Stall"
+          },
+          {
+            "question": "Was gilt für die Namensvorschläge?",
+            "options": [
+              "Auch Erwachsene dürfen Vorschläge schicken.",
+              "Die Tierpflegerinnen entscheiden allein über den Namen.",
+              "Der Name muss mit einem bestimmten Buchstaben anfangen."
+            ],
+            "correctIndex": 2,
+            "evidence": "Der Name soll mit demselben Buchstaben beginnen wie der Name der Mutter"
+          },
+          {
+            "question": "Die Vorstellung fällt heute wegen eines technischen Problems aus.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Vorstellung findet aber auf jeden Fall statt."
+          },
+          {
+            "question": "Was erfahren die Zuschauer über den Ablauf des Abends?",
+            "options": [
+              "Es gibt keine Pause.",
+              "Die Bar im Foyer bleibt geschlossen.",
+              "Das Stück wird gekürzt."
+            ],
+            "correctIndex": 0,
+            "evidence": "entfällt heute die Pause"
+          },
+          {
+            "question": "Die Kanutour kann nicht stattfinden, weil der Fluss zu wenig Wasser hat.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "ist der Wasserstand im Fluss so niedrig"
+          },
+          {
+            "question": "Worum bittet Lena Tarek?",
+            "options": [
+              "die Zimmer in der Jugendherberge abzusagen",
+              "die anderen wegen der Radtour zu fragen",
+              "beim Bootsverleih anzurufen"
+            ],
+            "correctIndex": 1,
+            "evidence": "Kannst du die anderen fragen, ob sie bei der Radtour dabei sind?"
+          },
+          {
+            "question": "Nach einem Umzug kann man den Vertrag immer sofort kündigen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Ein Umzug allein ist übrigens kein Grund für eine sofortige Kündigung"
+          },
+          {
+            "question": "Was braucht man, um wegen Krankheit vorzeitig zu kündigen?",
+            "options": [
+              "eine Bestätigung des Fitnessstudios",
+              "einen Vertrag mit einer anderen Filiale",
+              "eine Bescheinigung vom Arzt"
+            ],
+            "correctIndex": 2,
+            "evidence": "mit einem ärztlichen Attest vorzeitig kündigen"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "True. „Er muss dafür in jede Wohnung, auch in Ihre.“",
+          "de": "Richtig. „Er muss dafür in jede Wohnung, auch in Ihre.“"
+        },
+        {
+          "en": "If she is not at home, she can leave the key with her neighbour or at the office: „können Sie den Schlüssel bei Ihrer Nachbarin oder bei uns im Büro abgeben“. A second date is not possible: „Einen zweiten Termin kann ich Ihnen leider nicht anbieten“.",
+          "de": "Wenn sie nicht zu Hause ist, „können Sie den Schlüssel bei Ihrer Nachbarin oder bei uns im Büro abgeben“. Einen anderen Termin gibt es nicht: „Einen zweiten Termin kann ich Ihnen leider nicht anbieten“."
+        },
+        {
+          "en": "False. Mother and baby „bleiben … vorerst im Stall“; visitors only see them on a screen at the entrance.",
+          "de": "Falsch. Mutter und Jungtier „bleiben … vorerst im Stall“. Man sieht sie nur auf einem Bildschirm am Eingang."
+        },
+        {
+          "en": "The name must begin with the same letter as the mother's name, Kira. Only children up to twelve may take part, and the final name is chosen by an online vote.",
+          "de": "Der Name soll mit demselben Buchstaben beginnen wie „Kira“. Nur Kinder bis zwölf dürfen mitmachen, und am Ende wird im Internet abgestimmt."
+        },
+        {
+          "en": "False. It starts about twenty minutes late, but „Die Vorstellung findet aber auf jeden Fall statt.“",
+          "de": "Falsch. Sie beginnt etwa zwanzig Minuten später, aber „Die Vorstellung findet aber auf jeden Fall statt.“"
+        },
+        {
+          "en": "„Damit der Abend nicht zu spät endet, entfällt heute die Pause.“ The bar stays open until the start, and the play is performed in full.",
+          "de": "„Damit der Abend nicht zu spät endet, entfällt heute die Pause.“ Die Bar bleibt bis zum Beginn offen, und das Stück wird vollständig gespielt."
+        },
+        {
+          "en": "True. Because of little rain „ist der Wasserstand im Fluss so niedrig, dass sie im Moment gar keine Kanus verleihen“.",
+          "de": "Richtig. Es hat kaum geregnet, deshalb „ist der Wasserstand im Fluss so niedrig“, dass es keine Kanus gibt."
+        },
+        {
+          "en": "„Kannst du die anderen fragen, ob sie bei der Radtour dabei sind?“ The rooms are kept, and Lena has already called the boat hire.",
+          "de": "„Kannst du die anderen fragen, ob sie bei der Radtour dabei sind?“ Die Zimmer behalten sie, und beim Verleih hat Lena schon angerufen."
+        },
+        {
+          "en": "False. „Ein Umzug allein ist übrigens kein Grund für eine sofortige Kündigung“ if the gym has a branch in the new town.",
+          "de": "Falsch. „Ein Umzug allein ist übrigens kein Grund für eine sofortige Kündigung“, wenn es in der neuen Stadt eine Filiale gibt."
+        },
+        {
+          "en": "„Wer dauerhaft keinen Sport treiben darf, kann mit einem ärztlichen Attest vorzeitig kündigen.“ The confirmation of receipt is advice for every cancellation.",
+          "de": "„Wer dauerhaft keinen Sport treiben darf, kann mit einem ärztlichen Attest vorzeitig kündigen.“ Die Eingangsbestätigung ist ein Tipp für jede Kündigung."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderator m] Willkommen bei Hinter den Kulissen. Wenn wir im Kino Schritte im Schnee oder ein knisterndes Feuer hören, dann stammen diese Geräusche oft gar nicht vom Drehort, sondern von Menschen wie meinem heutigen Gast. Judith Halbach ist Geräuschemacherin. Frau Halbach, wie sind Sie zu diesem Beruf gekommen?\n[Frau Halbach f] Über Umwege. Ich habe ursprünglich Schlagzeug studiert und wollte Musikerin werden. Eine Ausbildung zur Geräuschemacherin habe ich nie gemacht.\n[Frau Halbach f] Nebenbei habe ich in einem Tonstudio gejobbt, und eines Tages durfte ich einspringen, weil der Geräuschemacher krank war. Ich musste für einen Krimi eine Tür quietschen lassen und Schritte auf einer Holztreppe machen. Danach wusste ich: Das ist es.\n[Moderator m] Warum nimmt man die Geräusche nicht einfach beim Dreh mit auf?\n[Frau Halbach f] Am Set geht es vor allem um die Stimmen der Schauspieler. Die Mikrofone sind auf die Gesichter gerichtet, alles andere wäre zu leise oder würde stören.\n[Frau Halbach f] Außerdem werden viele Filme in andere Sprachen übersetzt. Dabei wird die Originalsprache entfernt, und mit ihr würden auch alle Geräusche verschwinden. Deshalb braucht man eine eigene Tonspur nur mit Geräuschen.\n[Moderator m] Womit arbeiten Sie denn? Sicher nicht immer mit dem echten Gegenstand.\n[Frau Halbach f] Die Zuschauer wären überrascht, wie selten das echte Ding gut klingt. Für ein Feuer zerknülle ich Folie, Schritte im Schnee mache ich mit einem Säckchen Kartoffelstärke, das ich in der Hand zusammendrücke.\n[Frau Halbach f] Und ein Pferd im Galopp mache ich immer noch mit zwei halben Kokosnüssen, wie vor hundert Jahren. Ich habe es einmal mit echten Hufeisen probiert, aber das klang im Film einfach falsch.\n[Moderator m] Wie sieht ein typischer Arbeitstag aus?\n[Frau Halbach f] Ich stehe im Studio vor einer großen Leinwand, auf der der Film läuft, und mache die Geräusche genau passend zum Bild. Für einen Spielfilm brauche ich etwa drei Wochen.\n[Frau Halbach f] Am anstrengendsten sind übrigens nicht Explosionen oder Verfolgungsjagden, sondern ganz leise Szenen. Wenn sich zwei Menschen in einem stillen Raum unterhalten, hört man jedes Rascheln der Kleidung. Das muss alles stimmen, sonst wirkt die Szene künstlich.\n[Moderator m] Es gibt doch inzwischen riesige Geräuscharchive im Computer. Wird Ihr Beruf bald überflüssig?\n[Frau Halbach f] Das fragen mich viele. Für Fernsehserien mit kleinem Budget wird tatsächlich immer mehr aus Archiven genommen.\n[Frau Halbach f] Aber ein Archivgeräusch passt nie genau zu dieser einen Bewegung, zu diesem Schuh, zu diesem Boden. Gute Regisseurinnen und Regisseure hören das. Ich habe deshalb eher mehr Aufträge als früher, vor allem von großen Streamingdiensten.\n[Moderator m] Was raten Sie jungen Leuten, die diesen Beruf ergreifen wollen?\n[Frau Halbach f] Ein Praktikum in einem Tonstudio und viel Geduld. Wichtiger als jede Technik ist ein gutes Gefühl für Rhythmus, deshalb kommen viele von uns aus der Musik.\n[Frau Halbach f] Und man darf sich nicht zu schade sein, stundenlang auf dem Boden zu knien und mit Kies zu rascheln.\n[Moderator m] Frau Halbach, vielen Dank für diesen Blick hinter die Kulissen.",
+        "questions": [
+          {
+            "question": "Wie ist Frau Halbach zu ihrem Beruf gekommen?",
+            "options": [
+              "Sie hat ihn an einer Filmhochschule gelernt.",
+              "Ein befreundeter Musiker hat ihr den Beruf empfohlen.",
+              "Sie hat in einem Studio einen kranken Kollegen vertreten."
+            ],
+            "correctIndex": 2,
+            "evidence": "weil der Geräuschemacher krank war"
+          },
+          {
+            "question": "Warum braucht man laut Frau Halbach eine eigene Tonspur für Geräusche?",
+            "options": [
+              "Weil bei der Übersetzung eines Films sonst auch die Geräusche fehlen würden.",
+              "Weil Geräusche am Drehort grundsätzlich nicht erlaubt sind.",
+              "Weil die Schauspieler beim Dreh zu leise sprechen."
+            ],
+            "correctIndex": 0,
+            "evidence": "und mit ihr würden auch alle Geräusche verschwinden"
+          },
+          {
+            "question": "Was sagt Frau Halbach über ihre Materialien?",
+            "options": [
+              "Echte Gegenstände klingen oft weniger überzeugend.",
+              "Für Schnee benutzt sie echtes Eis.",
+              "Sie arbeitet nur noch mit modernen Materialien."
+            ],
+            "correctIndex": 0,
+            "evidence": "wie selten das echte Ding gut klingt"
+          },
+          {
+            "question": "Was ist für Frau Halbach bei der Arbeit am anstrengendsten?",
+            "options": [
+              "Szenen mit Explosionen",
+              "ruhige Szenen, in denen man kleine Geräusche hört",
+              "Szenen mit vielen Menschen"
+            ],
+            "correctIndex": 1,
+            "evidence": "sondern ganz leise Szenen"
+          },
+          {
+            "question": "Wie sieht Frau Halbach die Zukunft ihres Berufs?",
+            "options": [
+              "Sie fürchtet, dass Computer sie bald ersetzen.",
+              "Sie glaubt, dass vor allem Serien mit kleinem Budget sie brauchen werden.",
+              "Sie bekommt zurzeit sogar mehr Aufträge als früher."
+            ],
+            "correctIndex": 2,
+            "evidence": "Ich habe deshalb eher mehr Aufträge als früher"
+          },
+          {
+            "question": "Was ist laut Frau Halbach für diesen Beruf besonders wichtig?",
+            "options": [
+              "eine gute technische Ausbildung",
+              "ein gutes Gefühl für Rhythmus",
+              "Erfahrung als Schauspielerin"
+            ],
+            "correctIndex": 1,
+            "evidence": "Wichtiger als jede Technik ist ein gutes Gefühl für Rhythmus"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "She was working in a sound studio and could step in „weil der Geräuschemacher krank war“. She studied drums and never trained as a Foley artist.",
+          "de": "Sie jobbte in einem Tonstudio und durfte einspringen, „weil der Geräuschemacher krank war“. Sie hat Schlagzeug studiert und nie eine Ausbildung zur Geräuschemacherin gemacht."
+        },
+        {
+          "en": "When a film is dubbed, the original language is removed „und mit ihr würden auch alle Geräusche verschwinden“.",
+          "de": "Bei der Übersetzung wird die Originalsprache entfernt, „und mit ihr würden auch alle Geräusche verschwinden“."
+        },
+        {
+          "en": "„Die Zuschauer wären überrascht, wie selten das echte Ding gut klingt.“ For snow she uses potato starch, and for horses she still uses coconut halves.",
+          "de": "„Die Zuschauer wären überrascht, wie selten das echte Ding gut klingt.“ Für Schnee nimmt sie Kartoffelstärke, für Pferde immer noch Kokosnüsse."
+        },
+        {
+          "en": "„Am anstrengendsten sind … nicht Explosionen …, sondern ganz leise Szenen“, where every rustle of clothing can be heard.",
+          "de": "„Am anstrengendsten sind … nicht Explosionen …, sondern ganz leise Szenen“, in denen man jedes Rascheln hört."
+        },
+        {
+          "en": "„Ich habe deshalb eher mehr Aufträge als früher“, mostly from streaming services. Low-budget series in fact use more archive sounds.",
+          "de": "„Ich habe deshalb eher mehr Aufträge als früher“, vor allem von Streamingdiensten. Serien mit kleinem Budget nehmen dagegen mehr aus Archiven."
+        },
+        {
+          "en": "„Wichtiger als jede Technik ist ein gutes Gefühl für Rhythmus.“",
+          "de": "„Wichtiger als jede Technik ist ein gutes Gefühl für Rhythmus.“"
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderator m] Guten Morgen und willkommen bei Forum Bildung. Acht Uhr, erste Stunde, Mathematik: Für viele Jugendliche ist das eine Qual. Ich weiß, wovon ich spreche. Mein Sohn ist fünfzehn, und morgens bekomme ich ihn kaum aus dem Bett.\n[Moderator m] Sollte die Schule also später beginnen? Darüber spreche ich mit Doktor Ines Kessler, Schlafforscherin an der Universitätsklinik, und mit Bernd Albrecht, dem Leiter eines Gymnasiums. Frau Kessler, sind Jugendliche morgens einfach faul?\n[Frau Kessler f] Nein, mit Faulheit hat das nichts zu tun. In der Pubertät verschiebt sich die innere Uhr um bis zu zwei Stunden nach hinten. Jugendliche werden abends schlicht später müde.\n[Frau Kessler f] Wenn sie dann um sechs Uhr aufstehen müssen, ist das für ihren Körper ungefähr so, als müsste ein Erwachsener um vier Uhr aufstehen. Viele schlafen unter der Woche ein bis zwei Stunden zu wenig.\n[Moderator m] Herr Albrecht, Sie haben an Ihrer Schule etwas ausprobiert.\n[Herr Albrecht m] Ja, seit zwei Jahren gibt es bei uns in der Oberstufe ein Gleitzeitmodell. Die Schülerinnen und Schüler entscheiden selbst, ob sie um acht oder erst um neun Uhr kommen. Die erste Stunde ist eine freie Lernzeit.\n[Moderator m] Und nutzen die Jugendlichen das?\n[Herr Albrecht m] Etwa die Hälfte kommt regelmäßig später. Und die Lehrkräfte berichten mir, dass die Leute in der zweiten Stunde deutlich wacher sind als früher.\n[Frau Kessler f] Das deckt sich mit Studien aus anderen Ländern. Wo die Schule später beginnt, schlafen Jugendliche im Durchschnitt über eine halbe Stunde länger.\n[Frau Kessler f] Ich möchte aber auch an die Familien appellieren. Wer am Wochenende bis mittags schläft, stellt seine innere Uhr noch weiter nach hinten, und der Montag wird umso härter. Lieber auch am Samstag nicht später als neun Uhr aufstehen.\n[Moderator m] Eine Hörerin hat uns dazu geschrieben. Sie arbeitet als Krankenpflegerin und fängt um sechs Uhr an. Sie fragt: Wer bringt die Kinder zur Schule, wenn der Unterricht erst um neun beginnt?\n[Herr Albrecht m] Bei kleinen Kindern ist das ein berechtigter Einwand. Und für die ganze Schule wäre ein späterer Beginn bei uns ohnehin nicht möglich, weil die Schulbusse morgens zuerst die Grundschulen anfahren und erst danach zu uns kommen.\n[Herr Albrecht m] Den Fahrplan können wir als Schule nicht ändern. Deshalb gilt die Gleitzeit nur für die Älteren, die ohnehin selbstständig unterwegs sind.\n[Moderator m] Frau Kessler, Herr Albrecht, vielen Dank für das Gespräch.",
+        "questions": [
+          {
+            "question": "Hat zu Hause selbst Mühe, einen Jugendlichen morgens zu wecken.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Frau Kessler",
+              "Gast 2: Herr Albrecht"
+            ],
+            "correctIndex": 0,
+            "evidence": "morgens bekomme ich ihn kaum aus dem Bett"
+          },
+          {
+            "question": "Erklärt, dass Jugendliche aus biologischen Gründen abends später müde werden.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Frau Kessler",
+              "Gast 2: Herr Albrecht"
+            ],
+            "correctIndex": 1,
+            "evidence": "In der Pubertät verschiebt sich die innere Uhr"
+          },
+          {
+            "question": "Nennt, wie viel Schlaf Jugendlichen unter der Woche fehlt.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Frau Kessler",
+              "Gast 2: Herr Albrecht"
+            ],
+            "correctIndex": 1,
+            "evidence": "Viele schlafen unter der Woche ein bis zwei Stunden zu wenig."
+          },
+          {
+            "question": "Erzählt, dass Lehrkräfte die Schüler jetzt aufmerksamer erleben.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Frau Kessler",
+              "Gast 2: Herr Albrecht"
+            ],
+            "correctIndex": 2,
+            "evidence": "dass die Leute in der zweiten Stunde deutlich wacher sind als früher"
+          },
+          {
+            "question": "Gibt einen Einwand aus dem Publikum weiter.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Frau Kessler",
+              "Gast 2: Herr Albrecht"
+            ],
+            "correctIndex": 0,
+            "evidence": "Eine Hörerin hat uns dazu geschrieben."
+          },
+          {
+            "question": "Nennt einen organisatorischen Grund, warum nicht alle Klassen später anfangen können.",
+            "options": [
+              "Moderator/in",
+              "Gast 1: Frau Kessler",
+              "Gast 2: Herr Albrecht"
+            ],
+            "correctIndex": 2,
+            "evidence": "weil die Schulbusse morgens zuerst die Grundschulen anfahren"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The presenter talks about his fifteen-year-old son: „morgens bekomme ich ihn kaum aus dem Bett“.",
+          "de": "Der Moderator erzählt von seinem fünfzehnjährigen Sohn: „morgens bekomme ich ihn kaum aus dem Bett“."
+        },
+        {
+          "en": "Ms Kessler: „In der Pubertät verschiebt sich die innere Uhr um bis zu zwei Stunden nach hinten.“ This is biology, not laziness.",
+          "de": "Frau Kessler: „In der Pubertät verschiebt sich die innere Uhr um bis zu zwei Stunden nach hinten.“ Das ist Biologie, keine Faulheit."
+        },
+        {
+          "en": "Ms Kessler: „Viele schlafen unter der Woche ein bis zwei Stunden zu wenig.“",
+          "de": "Frau Kessler: „Viele schlafen unter der Woche ein bis zwei Stunden zu wenig.“"
+        },
+        {
+          "en": "Mr Albrecht: the teachers tell him „dass die Leute in der zweiten Stunde deutlich wacher sind als früher“.",
+          "de": "Herr Albrecht: Die Lehrkräfte berichten, „dass die Leute in der zweiten Stunde deutlich wacher sind als früher“."
+        },
+        {
+          "en": "The presenter reads out a listener's question: „Eine Hörerin hat uns dazu geschrieben.“ Mr Albrecht only answers it.",
+          "de": "Der Moderator gibt die Frage einer Hörerin weiter: „Eine Hörerin hat uns dazu geschrieben.“ Herr Albrecht antwortet nur darauf."
+        },
+        {
+          "en": "Mr Albrecht: a later start for the whole school is impossible „weil die Schulbusse morgens zuerst die Grundschulen anfahren“.",
+          "de": "Herr Albrecht: Ein späterer Beginn für alle geht nicht, „weil die Schulbusse morgens zuerst die Grundschulen anfahren“."
+        }
+      ]
+    },
+    "hoeren-4": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Moderator m] Liebe Gäste, herzlich willkommen im Umweltzentrum am See zu unserer Reihe Landschaft verstehen. Heute Abend spricht Doktor Wiebke Janssen von der Universität Oldenburg über eine Landschaft, die lange unterschätzt wurde: das Moor. Frau Janssen, bitte.\n[Frau Janssen f] Vielen Dank. Ich muss gestehen, als Kind fand ich Moore unheimlich. Meine Großmutter hat mir Geschichten von Irrlichtern erzählt, die Wanderer ins Moor locken, und ich hatte richtig Angst davor.\n[Frau Janssen f] Das änderte sich erst bei einer Exkursion im zweiten Semester meines Biologiestudiums. Wir standen in einem Hochmoor, überall Wollgras und Sonnentau, und ich war sofort fasziniert. Seitdem lässt mich das Thema nicht mehr los.\n[Frau Janssen f] Was ist eigentlich ein Moor? Ein Moor entsteht dort, wo der Boden dauerhaft nass ist. Abgestorbene Pflanzen werden nicht vollständig zersetzt, weil Sauerstoff fehlt. Aus ihren Resten bildet sich Torf, und zwar sehr langsam, etwa einen Millimeter pro Jahr.\n[Frau Janssen f] Für das Klima sind Moore enorm wichtig. Sie bedecken nur rund drei Prozent der Landfläche der Erde, speichern aber doppelt so viel Kohlenstoff wie alle Wälder zusammen. Sie nehmen ihn nur langsam auf, halten ihn dafür aber über Jahrtausende fest.\n[Frau Janssen f] Das Problem: In Deutschland wurden über neunzig Prozent der Moore entwässert, für die Landwirtschaft und für den Abbau von Torf. Sobald Luft an den Torf kommt, gibt ein trockenes Moor das gespeicherte Kohlendioxid wieder an die Luft ab.\n[Frau Janssen f] Die entwässerten Moore verursachen inzwischen etwa sieben Prozent aller Treibhausgase in Deutschland, mehr als der gesamte Flugverkehr innerhalb des Landes.\n[Frau Janssen f] Viele von Ihnen tragen übrigens unbewusst dazu bei. Die meisten Blumenerden im Baumarkt enthalten Torf. Achten Sie beim Kauf auf die Aufschrift torffrei. Kompost oder Holzfasern sind gute Alternativen, und Ihre Pflanzen merken keinen Unterschied.\n[Frau Janssen f] Die Lösung klingt einfach: Wir müssen die Moore wieder nass machen. Das stößt aber bei vielen Landwirten auf Widerstand, denn auf nassen Flächen kann man keinen Mais anbauen und keine schweren Maschinen einsetzen. Ich verstehe diese Sorgen gut, es geht um Existenzen.\n[Frau Janssen f] Es gibt allerdings Alternativen, nämlich Landwirtschaft auf nassen Böden. Man kann dort Schilf anbauen, das als Dämmstoff für Häuser verkauft wird, oder Wasserbüffel halten.\n[Frau Janssen f] In einem Pilotprojekt hier in der Region verdienen drei Betriebe damit inzwischen genauso viel wie früher mit Mais. Dazu kommen Fördergelder vom Land für die Umstellung.\n[Frau Janssen f] Alle Moore werden wir nicht retten können, das wäre unrealistisch. Trotzdem bin ich vorsichtig optimistisch, denn immer mehr Landwirte melden sich bei uns und wollen mitmachen. Vielen Dank für Ihre Aufmerksamkeit.",
+        "questions": [
+          {
+            "question": "Wie entstand Frau Janssens Interesse an Mooren?",
+            "options": [
+              "durch die Geschichten ihrer Großmutter",
+              "bei einer Exkursion während des Studiums",
+              "durch ein Buch über die Pflanzen im Moor"
+            ],
+            "correctIndex": 1,
+            "evidence": "Das änderte sich erst bei einer Exkursion im zweiten Semester"
+          },
+          {
+            "question": "Warum entsteht in einem Moor Torf?",
+            "options": [
+              "Weil dort besonders viele Pflanzen wachsen.",
+              "Weil der Boden im Sommer regelmäßig austrocknet.",
+              "Weil abgestorbene Pflanzen ohne Sauerstoff nicht ganz zersetzt werden."
+            ],
+            "correctIndex": 2,
+            "evidence": "Abgestorbene Pflanzen werden nicht vollständig zersetzt, weil Sauerstoff fehlt."
+          },
+          {
+            "question": "Was sagt Frau Janssen über Moore und Klima?",
+            "options": [
+              "Moore bedecken einen großen Teil der Landfläche.",
+              "Moore nehmen Kohlenstoff schneller auf als Wälder.",
+              "Moore speichern mehr Kohlenstoff als alle Wälder."
+            ],
+            "correctIndex": 2,
+            "evidence": "speichern aber doppelt so viel Kohlenstoff wie alle Wälder zusammen"
+          },
+          {
+            "question": "Was passiert, wenn ein Moor entwässert wird?",
+            "options": [
+              "Es setzt Kohlendioxid frei.",
+              "Es nimmt mehr Kohlendioxid auf.",
+              "Es wächst schneller."
+            ],
+            "correctIndex": 0,
+            "evidence": "gibt ein trockenes Moor das gespeicherte Kohlendioxid wieder an die Luft ab"
+          },
+          {
+            "question": "Was empfiehlt Frau Janssen den Zuhörern?",
+            "options": [
+              "beim Kauf von Blumenerde auf torffreie Produkte zu achten",
+              "im eigenen Garten ein kleines Moor anzulegen",
+              "gar keine Erde mehr im Baumarkt zu kaufen"
+            ],
+            "correctIndex": 0,
+            "evidence": "Achten Sie beim Kauf auf die Aufschrift torffrei."
+          },
+          {
+            "question": "Warum sind viele Landwirte gegen die Wiedervernässung?",
+            "options": [
+              "Sie bekommen dafür kein Geld vom Staat.",
+              "Sie könnten die Flächen nicht mehr wie bisher nutzen.",
+              "Sie halten nasse Flächen für gefährlich für ihre Tiere."
+            ],
+            "correctIndex": 1,
+            "evidence": "denn auf nassen Flächen kann man keinen Mais anbauen"
+          },
+          {
+            "question": "Was erfährt man über das Pilotprojekt?",
+            "options": [
+              "Die Betriebe bauen dort weiterhin Mais an.",
+              "Das Projekt bekommt keine Unterstützung vom Land.",
+              "Die Betriebe verdienen dort so viel wie vorher."
+            ],
+            "correctIndex": 2,
+            "evidence": "verdienen drei Betriebe damit inzwischen genauso viel wie früher mit Mais"
+          },
+          {
+            "question": "Wie schätzt Frau Janssen die Zukunft der Moore ein?",
+            "options": [
+              "Sie ist vorsichtig optimistisch.",
+              "Sie ist sicher, dass alle Moore gerettet werden.",
+              "Sie glaubt, dass es für die meisten Moore zu spät ist."
+            ],
+            "correctIndex": 0,
+            "evidence": "Trotzdem bin ich vorsichtig optimistisch"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Her grandmother's stories made her afraid. Her interest began „bei einer Exkursion im zweiten Semester meines Biologiestudiums“.",
+          "de": "Die Geschichten der Großmutter machten ihr Angst. Das Interesse begann „bei einer Exkursion im zweiten Semester meines Biologiestudiums“."
+        },
+        {
+          "en": "„Abgestorbene Pflanzen werden nicht vollständig zersetzt, weil Sauerstoff fehlt.“ Peat forms from their remains; the ground is permanently wet.",
+          "de": "„Abgestorbene Pflanzen werden nicht vollständig zersetzt, weil Sauerstoff fehlt.“ Aus den Resten wird Torf; der Boden ist dauerhaft nass."
+        },
+        {
+          "en": "They cover only about three per cent of the land but „speichern aber doppelt so viel Kohlenstoff wie alle Wälder zusammen“. They take it up only slowly.",
+          "de": "Sie bedecken nur etwa drei Prozent der Landfläche, „speichern aber doppelt so viel Kohlenstoff wie alle Wälder zusammen“. Sie nehmen ihn nur langsam auf."
+        },
+        {
+          "en": "Once air reaches the peat, „gibt ein trockenes Moor das gespeicherte Kohlendioxid wieder an die Luft ab“.",
+          "de": "Wenn Luft an den Torf kommt, „gibt ein trockenes Moor das gespeicherte Kohlendioxid wieder an die Luft ab“."
+        },
+        {
+          "en": "„Achten Sie beim Kauf auf die Aufschrift torffrei.“ She recommends compost or wood fibre instead, not giving up potting soil altogether.",
+          "de": "„Achten Sie beim Kauf auf die Aufschrift torffrei.“ Sie empfiehlt Kompost oder Holzfasern, nicht den völligen Verzicht auf Erde."
+        },
+        {
+          "en": "„auf nassen Flächen kann man keinen Mais anbauen und keine schweren Maschinen einsetzen“ – they could not farm the land as before. The state does pay subsidies.",
+          "de": "„auf nassen Flächen kann man keinen Mais anbauen und keine schweren Maschinen einsetzen“. Die bisherige Nutzung ginge nicht mehr. Fördergelder vom Land gibt es dagegen."
+        },
+        {
+          "en": "With reed and water buffalo „verdienen drei Betriebe damit inzwischen genauso viel wie früher mit Mais“, plus state funding.",
+          "de": "Mit Schilf und Wasserbüffeln „verdienen drei Betriebe damit inzwischen genauso viel wie früher mit Mais“, dazu kommen Fördergelder."
+        },
+        {
+          "en": "Saving all peatlands would be unrealistic, „Trotzdem bin ich vorsichtig optimistisch“, because more and more farmers want to join in.",
+          "de": "Alle Moore zu retten wäre unrealistisch. „Trotzdem bin ich vorsichtig optimistisch“, weil immer mehr Landwirte mitmachen wollen."
+        }
+      ]
+    },
+    "schreiben-1": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie lesen in einem Online-Forum zum Thema Feste und Traditionen folgende Meldung:\n\n„Die Stadt Wellheim verbietet ab diesem Jahr privates Feuerwerk an Silvester in der gesamten Innenstadt. Stattdessen soll es um Mitternacht eine zentrale Lichtshow am Flussufer geben. Die Stadt begründet das Verbot mit Verletzungen, Müll und Feinstaub sowie mit verängstigten Haus- und Wildtieren. Ein Verband der Feuerwerkshersteller kritisiert dagegen, dass den Bürgerinnen und Bürgern eine jahrhundertealte Tradition genommen werde.“\n\nSchreiben Sie einen Beitrag für das Forum.",
+            "leitpunkte": [
+              "Ihre Meinung zu einem Verbot von privatem Feuerwerk",
+              "Gründe für Ihre Meinung",
+              "Die Bedeutung von Traditionen bei Festen",
+              "Andere Möglichkeiten, den Jahreswechsel zu feiern"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 150,
+              "max": 200
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "State clearly whether you support the ban, back it up with concrete reasons (injuries, rubbish, fine dust and frightened animals on one side, joy and tradition on the other), say what traditions mean to you at celebrations, and describe other ways of seeing in the new year. Only a text that misses the situation or hardly touches the Leitpunkte gets an E here and scores 0 overall; a missing or thin point only costs points.",
+          "de": "Sagen Sie klar, ob Sie das Verbot unterstützen, und begründen Sie es mit konkreten Argumenten (Verletzungen, Müll, Feinstaub und ängstliche Tiere auf der einen Seite, Freude und Tradition auf der anderen), erklären Sie, welche Bedeutung Traditionen bei Festen für Sie haben, und beschreiben Sie andere Möglichkeiten, den Jahreswechsel zu feiern. Nur ein Text, der die Situation verfehlt oder die Leitpunkte kaum berührt, bekommt hier ein E und erhält insgesamt 0 Punkte; ein fehlender oder knapper Punkt kostet nur Punkte."
+        },
+        {
+          "en": "Start by referring to the news from Wellheim, then give each point its own paragraph in a sensible order and finish with a short conclusion. Link your ideas with varied connectors such as einerseits … andererseits, zwar … aber, darüber hinaus or folglich.",
+          "de": "Beziehen Sie sich am Anfang auf die Meldung aus Wellheim, behandeln Sie dann jeden Punkt in einem eigenen Absatz in einer sinnvollen Reihenfolge und schließen Sie mit einem kurzen Fazit. Verknüpfen Sie Ihre Gedanken mit abwechslungsreichen Konnektoren wie einerseits … andererseits, zwar … aber, darüber hinaus oder folglich."
+        },
+        {
+          "en": "Use precise vocabulary for the topic, for example Böller, Raketen, Verletzungsgefahr, Feinstaubbelastung, Brauchtum, Jahreswechsel, Lichtshow. Vary how you give your opinion (ich bin der Auffassung, dass …, aus meiner Sicht …, ich halte es für übertrieben, …).",
+          "de": "Verwenden Sie genauen Wortschatz zum Thema, zum Beispiel Böller, Raketen, Verletzungsgefahr, Feinstaubbelastung, Brauchtum, Jahreswechsel, Lichtshow. Variieren Sie Ihre Meinungsäußerungen (ich bin der Auffassung, dass …, aus meiner Sicht …, ich halte es für übertrieben, …)."
+        },
+        {
+          "en": "Show B2 structures: subordinate clauses with obwohl, da and solange, relative clauses (Tiere, die sich erschrecken, …), Konjunktiv II for alternatives (Man könnte …, Es wäre schön, wenn …) and the passive (Das Verbot wird damit begründet, dass …). Check verb position and endings before you finish.",
+          "de": "Zeigen Sie B2-Strukturen: Nebensätze mit obwohl, da und solange, Relativsätze (Tiere, die sich erschrecken, …), Konjunktiv II für Alternativen (Man könnte …, Es wäre schön, wenn …) und das Passiv (Das Verbot wird damit begründet, dass …). Prüfen Sie am Ende Verbstellung und Endungen."
+        }
+      ]
+    },
+    "schreiben-2": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Nächste Woche besucht eine Gruppe von Kolleginnen und Kollegen aus der Partnerfirma in Lyon Ihre Abteilung. Ihre Vorgesetzte, Frau Kraus, hat Sie gebeten, die Gäste am Mittwoch und Donnerstag zu betreuen. Sie haben an diesen Tagen aber bereits eine Weiterbildung, die Sie nicht verschieben können. Schreiben Sie Frau Kraus eine Nachricht.",
+            "leitpunkte": [
+              "Dank für das Vertrauen und Bedauern",
+              "Grund, warum Sie nicht können",
+              "Vorschlag, wer die Betreuung übernehmen könnte",
+              "Angebot, bei der Vorbereitung des Besuchs zu helfen"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 100,
+              "max": 150
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four points: thank her for trusting you with the task and say you are sorry, explain the training you cannot move, suggest a suitable colleague and why, and offer concrete help with the preparation (programme, restaurant booking, information folder). Only a text that misses the situation or hardly touches the Leitpunkte gets an E here and scores 0 overall; a missing or thin point only costs points.",
+          "de": "Behandeln Sie alle vier Punkte: Bedanken Sie sich für das Vertrauen und drücken Sie Ihr Bedauern aus, erklären Sie die Weiterbildung, die Sie nicht verschieben können, schlagen Sie eine passende Kollegin oder einen passenden Kollegen vor und begründen Sie das, und bieten Sie konkrete Hilfe bei der Vorbereitung an (Programm, Restaurant, Infomappe). Nur ein Text, der die Situation verfehlt oder die Leitpunkte kaum berührt, bekommt hier ein E und erhält insgesamt 0 Punkte; ein fehlender oder knapper Punkt kostet nur Punkte."
+        },
+        {
+          "en": "Begin with Sehr geehrte Frau Kraus, and end with Mit freundlichen Grüßen and your name. Give each point its own short paragraph and link them with connectors such as leider, da, stattdessen, außerdem.",
+          "de": "Beginnen Sie mit Sehr geehrte Frau Kraus, und enden Sie mit Mit freundlichen Grüßen und Ihrem Namen. Behandeln Sie jeden Punkt in einem eigenen kurzen Absatz und verbinden Sie sie mit Konnektoren wie leider, da, stattdessen, außerdem."
+        },
+        {
+          "en": "Use polite, work-appropriate vocabulary, for example Betreuung der Gäste, Weiterbildung, verbindlich angemeldet, Ansprechpartner, Besuchsprogramm, unterstützen. Keep the tone friendly but formal and avoid colloquial words.",
+          "de": "Verwenden Sie höflichen, berufstypischen Wortschatz, zum Beispiel Betreuung der Gäste, Weiterbildung, verbindlich angemeldet, Ansprechpartner, Besuchsprogramm, unterstützen. Bleiben Sie freundlich, aber formell, und vermeiden Sie umgangssprachliche Wörter."
+        },
+        {
+          "en": "Make polite suggestions and offers with Konjunktiv II (Frau Becker wäre sicher geeignet, Ich könnte gern …) and give reasons with da or weil. Use correct time expressions (am Mittwoch, bis Ende dieser Woche) and check your article and adjective endings.",
+          "de": "Formulieren Sie höfliche Vorschläge und Angebote mit dem Konjunktiv II (Frau Becker wäre sicher geeignet, Ich könnte gern …) und begründen Sie mit da oder weil. Verwenden Sie korrekte Zeitangaben (am Mittwoch, bis Ende dieser Woche) und prüfen Sie Artikel- und Adjektivendungen."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Wählen Sie eines der beiden Themen und halten Sie einen Vortrag von etwa vier Minuten mit Einleitung, Hauptteil und Schluss. Danach stellt Ihnen Ihr Partner / Ihre Partnerin Fragen.",
+        "materials": [
+          {
+            "title": "Thema 1: Lebensmittel online bestellen – die Zukunft des Einkaufens?",
+            "points": [
+              "Beschreiben Sie verschiedene Möglichkeiten, Lebensmittel im Internet zu bestellen.",
+              "Erläutern Sie eine davon genauer.",
+              "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+              "Gehen Sie auch auf die Situation in Ihrem Heimatland ein."
+            ]
+          },
+          {
+            "title": "Thema 2: Fremdsprachen lernen – mit einer App oder im Kurs?",
+            "points": [
+              "Beschreiben Sie verschiedene Wege, eine Fremdsprache zu lernen.",
+              "Erläutern Sie einen davon genauer.",
+              "Nennen Sie Vor- und Nachteile und bewerten Sie diese.",
+              "Gehen Sie auch auf die Situation in Ihrem Heimatland ein."
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1, dem Vortrag. Sie haben eines der beiden Themen gewählt. Nennen Sie bitte zuerst Ihr Thema und sprechen Sie dann etwa vier Minuten. Achten Sie auf Einleitung, Hauptteil und Schluss. Danach stellt Ihnen Ihr Partner Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Dominik",
+          "gender": "m",
+          "profile": "Dominik ist 38, arbeitet als Krankenpfleger im Schichtdienst in Leipzig und hat zwei kleine Kinder. Er bestellt seine Einkäufe seit einem Jahr meistens online und lernt nebenbei Spanisch mit einer App, weil er mit seiner Familie oft nach Andalusien reist. Er hört aufmerksam zu und stellt danach ein bis zwei konkrete Fragen, zum Beispiel nach einem eigenen Erlebnis oder danach, was der Sprecher / die Sprecherin selbst empfehlen würde."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Name your topic, then cover all four points: describe several ways (of ordering groceries or learning a language), explain one in more detail, weigh up the advantages and disadvantages, include your home country, and end with a conclusion before answering Dominik's questions.",
+          "de": "Nenne dein Thema und geh dann auf alle vier Punkte ein: mehrere Möglichkeiten beschreiben (Lebensmittel bestellen oder eine Sprache lernen), eine genauer erläutern, Vor- und Nachteile abwägen, dein Heimatland einbeziehen, und schließ mit einem Fazit, bevor du Dominiks Fragen beantwortest."
+        },
+        {
+          "en": "Give your talk a clear introduction, main part and conclusion and signal each transition: „Ich möchte heute über … sprechen.“, „Ein weiterer Aspekt ist …“, „Abschließend lässt sich sagen …“.",
+          "de": "Gib deinem Vortrag eine klare Einleitung, einen Hauptteil und einen Schluss und mach jeden Übergang deutlich: „Ich möchte heute über … sprechen.“, „Ein weiterer Aspekt ist …“, „Abschließend lässt sich sagen …“."
+        },
+        {
+          "en": "Use precise words for your topic, e.g. Lieferdienst, Liefergebühr, Abholstation, Frische or Lernfortschritt, Aussprache, Präsenzkurs, Motivation, and vary your phrases for weighing up: „Ein großer Vorteil besteht darin, dass …“, „Nicht zu unterschätzen ist …“.",
+          "de": "Benutze genaue Wörter zu deinem Thema, z. B. Lieferdienst, Liefergebühr, Abholstation, Frische oder Lernfortschritt, Aussprache, Präsenzkurs, Motivation, und variiere deine Redemittel zum Abwägen: „Ein großer Vorteil besteht darin, dass …“, „Nicht zu unterschätzen ist …“."
+        },
+        {
+          "en": "Use a range of structures correctly: the passive („Die Ware wird bis an die Haustür geliefert.“), relative clauses, infinitive clauses with um … zu and ohne … zu, and connectors such as während, sofern and trotzdem.",
+          "de": "Benutze verschiedene Strukturen korrekt: das Passiv („Die Ware wird bis an die Haustür geliefert.“), Relativsätze, Infinitivsätze mit um … zu und ohne … zu und Konnektoren wie während, sofern und trotzdem."
+        },
+        {
+          "en": "Speak freely for about four minutes at a steady pace; stress the key words and pause briefly between the parts of your talk.",
+          "de": "Sprich etwa vier Minuten frei und in ruhigem Tempo; betone die Schlüsselwörter und mach zwischen den Teilen deines Vortrags kurze Pausen."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie diskutieren mit Ihrem Partner / Ihrer Partnerin über die Frage: „Sollten Autofahrer eine Gebühr bezahlen, wenn sie in die Innenstadt fahren?“ Begründen Sie Ihre Meinung und gehen Sie auf die Argumente Ihres Partners / Ihrer Partnerin ein.",
+        "materials": [
+          {
+            "title": "Diskussion: Eintritt für Autos in die Innenstadt?",
+            "points": [
+              "Weniger Stau, Lärm und Abgase",
+              "Belastung für Pendler und den Einzelhandel",
+              "Einnahmen für Busse, Bahnen und Radwege",
+              "Gerechtigkeit für Menschen mit wenig Geld"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2. Sie diskutieren jetzt über die Frage: „Sollten Autofahrer eine Gebühr bezahlen, wenn sie in die Innenstadt fahren?“ Die Stichpunkte auf dem Blatt helfen Ihnen. Begründen Sie Ihre Meinung und reagieren Sie auf die Argumente Ihrer Partnerin. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Sabine",
+          "gender": "f",
+          "profile": "Sabine ist 52 und führt ein kleines Schuhgeschäft in der Altstadt. Sie ist gegen eine Gebühr: Sie fürchtet, dass Kundinnen und Kunden lieber in das Einkaufszentrum am Stadtrand oder ins Internet ausweichen, und denkt an Handwerker und Pflegedienste, die auf das Auto angewiesen sind. Sie argumentiert engagiert, aber fair, und wäre bereit, einem Kompromiss wie Ausnahmen für Lieferverkehr oder einer Gebühr nur zu Stoßzeiten zuzustimmen."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Take a clear position on a city-centre charge for cars, support it with reasons and examples, discuss the points on the sheet (traffic and pollution, commuters and shops, how the money is used, fairness), respond to Sabine's worries and work towards a result.",
+          "de": "Bezieh klar Stellung zu einer Gebühr für Autos in der Innenstadt, begründe sie mit Argumenten und Beispielen, sprich über die Punkte auf dem Blatt (Verkehr und Abgase, Pendler und Geschäfte, Verwendung der Einnahmen, Gerechtigkeit), geh auf Sabines Sorgen ein und arbeite auf ein Ergebnis hin."
+        },
+        {
+          "en": "Take up your partner's arguments explicitly („Ich verstehe Ihre Sorge um …, trotzdem …“, „Da bin ich anderer Meinung, denn …“) and steer towards a result: „Wäre es ein Kompromiss, wenn …?“",
+          "de": "Greif die Argumente deiner Partnerin ausdrücklich auf („Ich verstehe Ihre Sorge um …, trotzdem …“, „Da bin ich anderer Meinung, denn …“) und steuere auf ein Ergebnis zu: „Wäre es ein Kompromiss, wenn …?“"
+        },
+        {
+          "en": "Use varied phrases for agreeing, disagreeing and weighing up, and the key vocabulary of the topic (Innenstadtmaut, Pendlerverkehr, Lieferverkehr, Stoßzeiten, öffentlicher Nahverkehr) instead of repeating „gut“ and „schlecht“.",
+          "de": "Benutze abwechslungsreiche Redemittel für Zustimmung, Widerspruch und Abwägen und den wichtigen Wortschatz des Themas (Innenstadtmaut, Pendlerverkehr, Lieferverkehr, Stoßzeiten, öffentlicher Nahverkehr), statt „gut“ und „schlecht“ zu wiederholen."
+        },
+        {
+          "en": "Use the Konjunktiv II for hypotheses („Wenn die Einfahrt Geld kosten würde, …“), two-part connectors (je … desto, sowohl … als auch) and correct word order in subordinate clauses.",
+          "de": "Benutze den Konjunktiv II für Hypothesen („Wenn die Einfahrt Geld kosten würde, …“), zweiteilige Konnektoren (je … desto, sowohl … als auch) und die richtige Wortstellung in Nebensätzen."
+        },
+        {
+          "en": "Stress the words that carry your argument and use intonation to mark contrasts and to show that you are responding to your partner.",
+          "de": "Betone die Wörter, die dein Argument tragen, und zeig mit der Intonation Gegensätze und dass du auf deine Partnerin eingehst."
+        }
+      ]
+    }
+  }
+}

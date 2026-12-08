@@ -39,6 +39,24 @@ describe('formatProblems', () => {
       'block written: minutes 45 differ from its parts (30)',
     ]);
   });
+
+  // Level exams (B3): Goethe B1–C1 written blocks pass per skill module.
+  it('accepts passBy block or skill, and names anything else', () => {
+    for (const passBy of ['block', 'skill'] as const) expect(formatProblems({ ...base, blocks: [{ ...base.blocks[0], passBy }] })).toEqual([]);
+    expect(formatProblems({ ...base, blocks: [{ ...base.blocks[0], passBy: 'module' as never }] })).toEqual([
+      "block written: passBy must be 'block' or 'skill'",
+    ]);
+  });
+
+  // Level exams (S9): the oral block's preparation minutes; a written block has none.
+  it('requires prepMinutes (a whole number ≥ 0) on an oral block and refuses it on a written one', () => {
+    const oral = { ...base.blocks[0], id: 'oral' as const };
+    expect(formatProblems({ ...base, blocks: [{ ...oral, prepMinutes: 0 }] })).toEqual([]);
+    expect(formatProblems({ ...base, blocks: [{ ...oral, prepMinutes: 20 }] })).toEqual([]);
+    expect(formatProblems({ ...base, blocks: [oral] })).toEqual(['block oral: prepMinutes must be a whole number of at least 0']);
+    expect(formatProblems({ ...base, blocks: [{ ...oral, prepMinutes: -1 }] })).toEqual(['block oral: prepMinutes must be a whole number of at least 0']);
+    expect(formatProblems({ ...base, blocks: [{ ...base.blocks[0], prepMinutes: 5 }] })).toEqual(['block written: only the oral block has prepMinutes']);
+  });
 });
 
 describe('formatProblems for letter parts', () => {

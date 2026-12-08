@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { randomSuffix } from '../curriculum-admin/randomId';
 import { readFormat, type ExamFormat, type ExamPart } from '../exam/formats';
 import { buildTeilSetPrompt, parseTeilSetReply, teilSetProblems, type BundledSetFile, type TeilSetContent, type TeilSetRow, type TeilSetStatus } from '../exam/teilSets';
+import { isExamSetIdShape } from '../levelExam/examFiles';
 import { isSetTaskType, itemCount } from '../tasks/taskTypes';
 import { errorBodyFor, type ApiErrorBody, type ErrorCode } from '../tutoring/errorCodes';
 import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
@@ -289,6 +290,8 @@ export function createTeilSetService(db: Database.Database, deps: TeilSetDeps = 
       else if (existing?.status === 'reserved') problems.push(`${id}: reserved exam sets can't be replaced here`);
       // The …__sNN namespace belongs to bundled sets; only an existing bundled row of this part (an export round trip) may reuse one.
       else if (BUNDLED_ID.test(id) && !existing) problems.push(`${id}: ids ending in __s<number> are reserved for bundled sets`);
+      // Task 9: <formatId>__<exam>__<part> belongs to level exams; a practice row there would break a later exam load.
+      else if (isExamSetIdShape(id)) problems.push(`${id}: ids shaped like an exam set (<format>__<exam>__<part>) are reserved for level exams`);
       for (const p of teilSetProblems(entry.set, part)) problems.push(`${id}: ${p}`);
     }
     if (problems.length > 0) throw new TeilSetError(problems.join('; '), 'bad_request');

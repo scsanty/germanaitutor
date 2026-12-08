@@ -381,6 +381,18 @@ describe('audioService', () => {
     expect(notify.raise).not.toHaveBeenCalledWith('audio_failed', expect.anything(), expect.anything(), expect.anything());
   });
 
+  // Level exams B6: reserved exam sets are swept too (their audio plays in the formal exam); rejected sets are not.
+  it('sweeps reserved exam sets, but not rejected ones', () => {
+    const db = createDbClient(':memory:');
+    const service = createAudioService(db, { provider: fakeProvider(), notify: { raise: vi.fn(), resolve: vi.fn() } });
+    const insert = db.prepare("INSERT INTO teil_sets (id, format_id, part_id, status, content, created_at) VALUES (?, 'telc-b1', 'hoeren-1', ?, ?, '2026-12-02')");
+    const set = (transcript: string) => JSON.stringify({ taskType: 'audio_questions', content: { transcript, questions: [] }, explanations: [] });
+    insert.run('telc-b1__x1__hoeren-1', 'reserved', set(T));
+    insert.run('old', 'rejected', set('[Anrufer m] Hallo, hier ist Klaus.'));
+    expect(service.sweep()).toEqual({ queued: 1, requeued: 0, lostUploads: 0 });
+    expect((db.prepare('SELECT transcript FROM audio_jobs').all() as { transcript: string }[]).map((j) => j.transcript)).toEqual([T]);
+  });
+
   // Final review M1: the lost-upload notice used to stay open for good, so later losses added nothing.
   it('reports each sweep that finds lost uploads, and clears the notice once none are lost', async () => {
     const db = createDbClient(':memory:');

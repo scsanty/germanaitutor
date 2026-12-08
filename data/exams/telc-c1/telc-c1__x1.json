@@ -1,0 +1,1284 @@
+{
+  "examId": "telc-c1__x1",
+  "formatId": "telc-c1",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Der Weg im Kopf\n\nNoch vor zwanzig Jahren gehörte der Stadtplan ins Handschuhfach wie der Verbandskasten. Heute verlässt sich kaum jemand mehr auf Papier: Das Smartphone kennt die kürzeste Route, warnt vor Staus und kündigt rechtzeitig an, wann man abbiegen muss. {{1}} Neurowissenschaftler beobachten diese Entwicklung allerdings mit gemischten Gefühlen.\n\nDenn Orientierung ist keine angeborene Fähigkeit, die man einfach besitzt, sondern eine Leistung, die das Gehirn immer wieder trainieren muss. Eine zentrale Rolle spielt dabei der Hippocampus, eine Hirnregion, die neue Wege abspeichert und mit bekannten Orten verknüpft. {{2}} Die Fahrer, die für ihre Lizenz ein dichtes Netz aus Tausenden Straßen auswendig lernen müssen, wiesen nach dieser Ausbildung einen messbar vergrößerten Hippocampus auf.\n\nWer dagegen nur noch den Anweisungen einer Computerstimme folgt, beansprucht dieses Areal kaum. In Versuchen, bei denen Probanden virtuelle Stadtviertel durchqueren sollten, war die Aktivität im Hippocampus bei Navigation nach Routenanweisungen deutlich geringer als bei selbstständiger Wegsuche. {{3}} Viele Teilnehmende konnten hinterher nicht einmal sagen, an welchen Gebäuden sie vorbeigekommen waren.\n\nOb die dauerhafte Nutzung von Navigationsgeräten dem Orientierungssinn auf lange Sicht schadet, ist allerdings noch nicht abschließend geklärt. {{4}} Es könnte also ebenso gut sein, dass Menschen, die sich schlecht orientieren können, schlicht häufiger zum Navi greifen.\n\nFachleute raten deshalb nicht dazu, das Smartphone in der Tasche zu lassen, sondern es bewusster einzusetzen. Wer sich vor dem Losgehen die Route auf der Karte ansieht und einige markante Punkte einprägt, bleibt gedanklich beteiligt. {{5}} Manche Apps bieten inzwischen sogar einen Modus an, der nur noch die grobe Richtung anzeigt und die Einzelheiten dem Nutzer überlässt.\n\nEin gutes Training ist außerdem, gelegentlich ganz ohne technische Hilfe loszugehen – etwa in der eigenen Stadt, wo ein Irrweg kaum Folgen hat. {{6}} Wer sich auf solche kleinen Umwege einlässt, entdeckt nebenbei oft Ecken, an denen er jahrelang achtlos vorbeigelaufen ist.",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          },
+          {
+            "mode": "bank",
+            "answer": 7
+          },
+          {
+            "mode": "bank",
+            "answer": 3
+          }
+        ],
+        "bank": [
+          "Auch im Gedächtnis hinterließ der zurückgelegte Weg dann deutlich weniger Spuren.",
+          "Deshalb empfehlen Fachleute, auf Navigationsgeräte grundsätzlich zu verzichten.",
+          "Wie formbar dieser Bereich ist, zeigte eine viel zitierte Studie mit Londoner Taxifahrern.",
+          "Dass man sich dabei ab und zu verläuft, ist kein Scheitern, sondern Teil der Übung.",
+          "Bequemer war es nie, sich in einer fremden Umgebung zurechtzufinden.",
+          "Die meisten Studien belegen nämlich nur einen Zusammenhang, aber keine eindeutige Ursache.",
+          "Taxifahrer in anderen Städten müssen dagegen keine vergleichbare Prüfung ablegen.",
+          "Hilfreich ist es auch, die Kartenansicht nach Norden auszurichten, statt sie sich ständig mitdrehen zu lassen."
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Sentence e fits gap 1: after the list of everything the smartphone does, \"Bequemer war es nie\" sums up the convenience, and the next sentence contrasts it with \"allerdings mit gemischten Gefühlen\".",
+          "de": "Satz e passt in Lücke 1: Nach der Aufzählung, was das Smartphone alles kann, fasst „Bequemer war es nie“ den Komfort zusammen. Der nächste Satz setzt mit „allerdings mit gemischten Gefühlen“ einen Gegensatz."
+        },
+        {
+          "en": "Sentence c fits gap 2: \"dieser Bereich\" refers to the hippocampus, and the study it introduces explains the next sentence, where \"Die Fahrer\" can only mean the London taxi drivers.",
+          "de": "Satz c passt in Lücke 2: „dieser Bereich“ bezieht sich auf den Hippocampus. Der folgende Satz spricht von „Die Fahrer“ – gemeint sind die Londoner Taxifahrer aus der Studie. Satz g passt nicht, weil vor der Lücke noch keine Taxifahrer erwähnt werden."
+        },
+        {
+          "en": "Sentence a fits gap 3: it adds a second effect of following route instructions (\"Auch im Gedächtnis … weniger Spuren\"), which the next sentence illustrates: participants could not remember the buildings they passed.",
+          "de": "Satz a passt in Lücke 3: Er nennt eine zweite Folge der Routenanweisungen („Auch im Gedächtnis … weniger Spuren“). Der nächste Satz belegt das: Viele wussten nicht mehr, an welchen Gebäuden sie vorbeigekommen waren."
+        },
+        {
+          "en": "Sentence f fits gap 4: it explains why the question is \"noch nicht abschließend geklärt\" (only a correlation, no clear cause), and \"Es könnte also ebenso gut sein\" draws the conclusion that the cause may run the other way.",
+          "de": "Satz f passt in Lücke 4: Er begründet, warum die Frage „noch nicht abschließend geklärt“ ist – es gibt nur einen Zusammenhang. Daraus folgt „Es könnte also ebenso gut sein …“, dass die Ursache umgekehrt liegt."
+        },
+        {
+          "en": "Sentence h fits gap 5: \"Hilfreich ist es auch\" adds a second tip for using the phone more consciously, after looking at the map before setting off; \"sogar\" in the next sentence then adds the apps' own mode. Sentence b contradicts \"nicht dazu, das Smartphone in der Tasche zu lassen\".",
+          "de": "Satz h passt in Lücke 5: „Hilfreich ist es auch“ ergänzt einen zweiten Tipp für die bewusste Nutzung, und „sogar“ im nächsten Satz steigert das mit dem Modus der Apps. Satz b widerspricht der Aussage, man solle das Smartphone gerade nicht in der Tasche lassen."
+        },
+        {
+          "en": "Sentence d fits gap 6: \"dabei\" refers to walking without help, \"Teil der Übung\" picks up \"Training\", and the next sentence refers back to it with \"solche kleinen Umwege\".",
+          "de": "Satz d passt in Lücke 6: „dabei“ bezieht sich auf das Gehen ohne Hilfe, „Teil der Übung“ greift „Training“ auf, und der nächste Satz nimmt das Verlaufen mit „solche kleinen Umwege“ wieder auf."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Kann man sich selbst für das Amt melden, oder muss man abwarten, ob man vorgeschlagen wird?",
+          "Mit wie vielen Einsätzen pro Jahr muss man ungefähr rechnen?",
+          "Welche Folgen hat es, wenn man ohne triftigen Grund nicht zu einer Verhandlung erscheint?",
+          "Wer kommt für das Einkommen auf, das während der Sitzungstage ausfällt?",
+          "Welches Gewicht hat die Stimme der ehrenamtlichen Richter bei der Entscheidung über das Urteil?",
+          "Worüber müssen Schöffen auch nach dem Ende ihrer Amtszeit schweigen?"
+        ],
+        "targets": [
+          "Schöffinnen und Schöffen sind ehrenamtliche Richter, die gemeinsam mit Berufsrichtern über Strafsachen entscheiden. Bundesweit üben derzeit rund sechzigtausend Bürgerinnen und Bürger dieses Amt aus, die meisten an Amts- und Landgerichten. Die Idee dahinter ist alt: Die Rechtsprechung soll nicht allein in den Händen von Juristen liegen, sondern auch die Lebenserfahrung und das Gerechtigkeitsempfinden der Bevölkerung einbeziehen. Dabei sind Schöffen keineswegs bloße Zuhörer. Bei der Beratung über Schuld und Strafe hat ihre Stimme genau dasselbe Gewicht wie die eines Berufsrichters, und für eine Verurteilung ist eine Zweidrittelmehrheit nötig – gegen beide Schöffen kann also niemand verurteilt werden.",
+          "Gewählt werden die Schöffen für fünf Jahre. Voraussetzung ist die deutsche Staatsangehörigkeit; außerdem muss man zu Beginn der Amtszeit mindestens fünfundzwanzig und darf höchstens neunundsechzig Jahre alt sein. Die Gemeinden stellen zunächst Vorschlagslisten auf, aus denen ein Ausschuss beim Amtsgericht die Schöffen wählt. Auf diese Listen gelangt man allerdings nicht nur durch Zufall oder auf Vorschlag von Parteien und Vereinen: Wer Interesse hat, kann sich bei seiner Gemeinde auch ausdrücklich selbst bewerben. Viele Kommunen rufen sogar öffentlich dazu auf, weil sich in manchen Regionen nicht genügend Freiwillige finden.",
+          "Wer gewählt worden ist, kann das Amt nicht ohne Weiteres ablehnen. Das Gesetz nennt nur wenige Gründe, aus denen man sich befreien lassen kann, etwa wenn man als Ärztin oder Pfleger arbeitet, ein Abgeordnetenmandat hat oder bereits acht Jahre lang Schöffe war. Auch eine besondere Belastung durch die Pflege von Angehörigen kann anerkannt werden. Wer dagegen einfach nicht zu einem Sitzungstag erscheint, ohne sich rechtzeitig und mit einem triftigen Grund zu entschuldigen, muss mit einem Ordnungsgeld rechnen und außerdem die Kosten tragen, die durch die Verschiebung der Verhandlung entstehen.",
+          "Viele Interessierte fragen sich, ob sich das Ehrenamt mit dem Beruf vereinbaren lässt. Arbeitgeber sind gesetzlich verpflichtet, ihre Beschäftigten für die Sitzungstage freizustellen, und dürfen sie wegen des Amtes weder benachteiligen noch kündigen. Ob der Arbeitgeber in dieser Zeit den Lohn weiterzahlt, ist nicht einheitlich geregelt. Wird er nicht gezahlt, ersetzt das Gericht den Verdienstausfall bis zu einem gesetzlich festgelegten Höchstbetrag. Darüber hinaus erhalten Schöffen eine Entschädigung für die aufgewendete Zeit, und ihre Fahrtkosten werden erstattet. Wer selbstständig ist, kann ebenfalls einen Ausgleich für entgangene Einnahmen geltend machen.",
+          "Der zeitliche Aufwand ist überschaubar: In der Regel wird man zu etwa zwölf Sitzungstagen im Jahr geladen, wobei sich einzelne Verfahren über mehrere Tage erstrecken können. Eine juristische Vorbildung ist nicht erforderlich, wohl aber die Bereitschaft, sich auf schwierige Fälle einzulassen. Schöffenverbände und manche Gerichte bieten Einführungsveranstaltungen an, in denen der Ablauf eines Strafprozesses erklärt wird. Wichtig zu wissen ist außerdem: Was im Beratungszimmer gesprochen wird und wie die einzelnen Richter abgestimmt haben, unterliegt dem Beratungsgeheimnis – und zwar zeitlich unbegrenzt, also auch dann noch, wenn die Amtszeit längst vorbei ist."
+        ],
+        "answers": [
+          1,
+          4,
+          2,
+          3,
+          0,
+          4
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Paragraph b: \"Wer Interesse hat, kann sich bei seiner Gemeinde auch ausdrücklich selbst bewerben.\"",
+          "de": "Absatz b: „Wer Interesse hat, kann sich bei seiner Gemeinde auch ausdrücklich selbst bewerben.“"
+        },
+        {
+          "en": "Paragraph e: \"In der Regel wird man zu etwa zwölf Sitzungstagen im Jahr geladen\".",
+          "de": "Absatz e: „In der Regel wird man zu etwa zwölf Sitzungstagen im Jahr geladen“."
+        },
+        {
+          "en": "Paragraph c: anyone who simply does not turn up without a valid excuse \"muss mit einem Ordnungsgeld rechnen\" and pays the costs of the postponed hearing.",
+          "de": "Absatz c: Wer ohne triftigen Grund fehlt, „muss mit einem Ordnungsgeld rechnen“ und trägt die Kosten der verschobenen Verhandlung."
+        },
+        {
+          "en": "Paragraph d: if the employer does not keep paying, \"ersetzt das Gericht den Verdienstausfall bis zu einem gesetzlich festgelegten Höchstbetrag\".",
+          "de": "Absatz d: Zahlt der Arbeitgeber den Lohn nicht weiter, „ersetzt das Gericht den Verdienstausfall bis zu einem gesetzlich festgelegten Höchstbetrag“."
+        },
+        {
+          "en": "Paragraph a: \"hat ihre Stimme genau dasselbe Gewicht wie die eines Berufsrichters\".",
+          "de": "Absatz a: „hat ihre Stimme genau dasselbe Gewicht wie die eines Berufsrichters“."
+        },
+        {
+          "en": "Paragraph e: what is said in the deliberation room and how the judges voted falls under the Beratungsgeheimnis, \"auch dann noch, wenn die Amtszeit längst vorbei ist\".",
+          "de": "Absatz e: Die Beratung und die Abstimmung unterliegen dem Beratungsgeheimnis, „auch dann noch, wenn die Amtszeit längst vorbei ist“."
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Ein altes Korn für heiße Sommer\n\nWer im August an den Feldern von Jens Halbig im Süden Brandenburgs vorbeifährt, sieht zunächst nichts Ungewöhnliches: hüfthohe Halme, die sich im trockenen Wind wiegen. Erst auf den zweiten Blick fallen die buschigen, nach unten hängenden Rispen auf. Halbig baut Hirse an – ein Getreide, das in Mitteleuropa über Jahrtausende zu den Grundnahrungsmitteln gehörte und dann fast vollständig von den Äckern verschwand. „Meine Großmutter kannte noch Hirsebrei“, erzählt der 46-Jährige, „meine Eltern schon nicht mehr.“\n\nDass die Hirse verdrängt wurde, hatte vor allem mit der Kartoffel zu tun, die sich im 18. Jahrhundert durchsetzte und auf derselben Fläche deutlich mehr Kalorien lieferte. Später kamen Weizen und Mais hinzu, die sich besser maschinell verarbeiten ließen. Heute stammt der allergrößte Teil der in Deutschland verkauften Hirse aus China, der Ukraine oder den USA.\n\nAuf die Idee, es mit dem fast vergessenen Getreide zu versuchen, kam Halbig eher zufällig. Nach drei Dürresommern in Folge waren seine Weizenerträge um fast ein Drittel eingebrochen, und auf den sandigen Böden der Region hielt sich das wenige Regenwasser kaum. Von seinen Nachbarn hatte keiner je an Hirse gedacht; erst auf einer landwirtschaftlichen Fachtagung hörte er einen Vortrag über Kulturpflanzen, die mit Trockenheit gut zurechtkommen. „Die Hirse braucht nur etwa halb so viel Wasser wie Weizen und hat eine kurze Wachstumszeit von rund hundert Tagen“, sagt er. „Man kann sie also noch nach den Spätfrösten im Mai säen.“\n\nLeicht war der Anfang trotzdem nicht. Im ersten Jahr wucherte Unkraut zwischen den jungen Pflanzen, die sich in den ersten Wochen nur langsam entwickeln. Hinzu kam ein ganz praktisches Problem: Hirse muss nach der Ernte geschält werden, und eine passende Schälmühle gab es im Umkreis von zweihundert Kilometern nicht. Halbig tat sich deshalb mit vier anderen Betrieben zusammen; gemeinsam kauften sie eine gebrauchte Anlage aus Österreich, die heute in einer alten Scheune auf seinem Hof steht.\n\nInzwischen wächst die Hirse auf rund sechzig seiner insgesamt dreihundertfünfzig Hektar. Verkauft wird sie über Bioläden, einige Bäckereien in Berlin und einen eigenen Onlineshop. Die Nachfrage sei gestiegen, sagt Halbig, auch weil Hirse kein Gluten enthält und damit für Menschen mit Zöliakie geeignet ist. Reich werde er damit allerdings nicht: Der Preis, den er erzielt, liegt zwar über dem für Weizen, doch die Kosten für Reinigung, Schälen und Vermarktung fressen einen großen Teil davon wieder auf.\n\nWissenschaftlich begleitet wird das Projekt von der Agrarwissenschaftlerin Miriam Okafor, die an einer Hochschule in Eberswalde zu klimaangepassten Kulturpflanzen forscht. Sie warnt vor überzogenen Erwartungen. „Hirse ist kein Wundermittel“, sagt sie. „Sie wird den Weizen nicht ersetzen, aber sie kann helfen, das Risiko auf mehrere Kulturen zu verteilen.“ Ein Betrieb, der nur auf eine Getreideart setze, könne in einem extremen Jahr fast die ganze Ernte verlieren; wer dagegen verschiedene Pflanzen anbaue, die zu unterschiedlichen Zeiten Wasser brauchen, sei besser abgesichert. Bislang fehle es allerdings an Sorten, die speziell für hiesige Bedingungen gezüchtet wurden; das meiste Saatgut stamme aus Osteuropa.\n\nFür Halbig selbst ist die Hirse längst mehr als eine wirtschaftliche Absicherung. Einmal im Monat lädt er Schulklassen auf den Hof ein, die beim Dreschen zusehen und anschließend einen Brei probieren dürfen – zubereitet nach dem Rezept seiner Großmutter. „Die meisten Kinder halten Hirse für Vogelfutter“, sagt er und lacht. „Wenn sie wieder fahren, wissen sie, dass ihre Ururgroßeltern davon gelebt haben.“",
+        "questions": [
+          {
+            "question": "Schon Halbigs Eltern kannten keinen Hirsebrei mehr.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "In Deutschland wird Hirse heute vor allem in Süddeutschland angebaut.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Halbig hat von einem Nachbarn erfahren, dass Hirse mit Trockenheit gut zurechtkommt.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Hirse kommt mit deutlich weniger Wasser aus als Weizen.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Halbig hat die Schälanlage allein angeschafft.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Für den Kauf der Schälanlage musste ein Kredit aufgenommen werden.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Hirse wächst inzwischen auf dem größten Teil von Halbigs Ackerfläche.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Hirse ist auch für Menschen geeignet, die kein Gluten vertragen.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Halbig will die Anbaufläche für Hirse in den nächsten Jahren verdoppeln.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Miriam Okafor rechnet damit, dass Hirse den Weizen künftig ersetzen wird.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Die Schulklassen probieren auf dem Hof ein Gericht nach einem Rezept aus Halbigs Familie.",
+            "options": [
+              "richtig",
+              "falsch",
+              "nicht im Text"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Welche Überschrift trifft die Aussage des Textes am besten?",
+            "options": [
+              "Die Rückkehr des Weizens: Wie Brandenburgs Bauern der Dürre trotzen",
+              "Hirse als Exportschlager: Brandenburg beliefert die Welt",
+              "Ein vergessenes Getreide kehrt zurück: Hirseanbau als Antwort auf trockene Sommer"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Richtig: \"Meine Großmutter kannte noch Hirsebrei … meine Eltern schon nicht mehr.\"",
+          "de": "Richtig: „Meine Großmutter kannte noch Hirsebrei … meine Eltern schon nicht mehr.“"
+        },
+        {
+          "en": "Not in the text: it only says that most millet sold in Germany comes from China, Ukraine or the USA. Nothing is said about where in Germany millet is grown.",
+          "de": "Nicht im Text: Es heißt nur, dass die meiste in Deutschland verkaufte Hirse aus China, der Ukraine oder den USA kommt. Wo in Deutschland Hirse angebaut wird, steht nicht im Text."
+        },
+        {
+          "en": "Falsch: \"Von seinen Nachbarn hatte keiner je an Hirse gedacht\"; he heard about it only at a Fachtagung.",
+          "de": "Falsch: „Von seinen Nachbarn hatte keiner je an Hirse gedacht“; davon hörte er erst auf einer Fachtagung."
+        },
+        {
+          "en": "Richtig: \"Die Hirse braucht nur etwa halb so viel Wasser wie Weizen\".",
+          "de": "Richtig: „Die Hirse braucht nur etwa halb so viel Wasser wie Weizen“."
+        },
+        {
+          "en": "Falsch: \"Halbig tat sich deshalb mit vier anderen Betrieben zusammen; gemeinsam kauften sie eine gebrauchte Anlage\".",
+          "de": "Falsch: Er „tat sich … mit vier anderen Betrieben zusammen; gemeinsam kauften sie eine gebrauchte Anlage“."
+        },
+        {
+          "en": "Not in the text: the text says the five farms bought a used machine together, but not how they paid for it.",
+          "de": "Nicht im Text: Die fünf Betriebe kauften die Anlage gemeinsam, aber wie sie sie bezahlt haben, wird nicht gesagt."
+        },
+        {
+          "en": "Falsch: millet grows on \"rund sechzig seiner insgesamt dreihundertfünfzig Hektar\", which is a small part.",
+          "de": "Falsch: Hirse wächst auf „rund sechzig seiner insgesamt dreihundertfünfzig Hektar“, also auf einem kleinen Teil."
+        },
+        {
+          "en": "Richtig: \"weil Hirse kein Gluten enthält und damit für Menschen mit Zöliakie geeignet ist\".",
+          "de": "Richtig: „weil Hirse kein Gluten enthält und damit für Menschen mit Zöliakie geeignet ist“."
+        },
+        {
+          "en": "Not in the text: the current area is given (sixty hectares), but no plans for the coming years are mentioned.",
+          "de": "Nicht im Text: Die heutige Fläche wird genannt (sechzig Hektar), Pläne für die nächsten Jahre aber nicht."
+        },
+        {
+          "en": "Falsch: she says \"Sie wird den Weizen nicht ersetzen\".",
+          "de": "Falsch: Sie sagt: „Sie wird den Weizen nicht ersetzen“."
+        },
+        {
+          "en": "Richtig: the pupils try a porridge \"zubereitet nach dem Rezept seiner Großmutter\".",
+          "de": "Richtig: Die Kinder probieren einen Brei, „zubereitet nach dem Rezept seiner Großmutter“."
+        },
+        {
+          "en": "c: the text is about an almost forgotten grain returning to the fields because it copes with drought. Wheat is what failed (a), and millet is mostly imported, not exported (b).",
+          "de": "c: Der Text handelt davon, wie ein fast vergessenes Getreide wegen seiner Trockenheitstoleranz zurückkehrt. Der Weizen ist gerade das Problem (a), und Hirse wird importiert, nicht exportiert (b)."
+        }
+      ]
+    },
+    "sprachbausteine": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Kurz die Augen schließen – ein Plädoyer für das Nickerchen\n\nIn vielen Ländern Südeuropas gehört die Siesta seit jeher {{1}} Alltag. In Deutschland hingegen galt, wer sich nach dem Mittagessen hinlegte, lange als bequem {{2}} gar faul. Doch das Bild wandelt sich: Immer mehr Unternehmen richten Ruheräume ein, {{3}} Beschäftigte für eine Viertelstunde ruhen können. Den Anstoß {{4}} haben vor allem Erkenntnisse der Schlafforschung gegeben.\n\nStudien zeigen, dass die Konzentration bei den meisten Menschen am frühen Nachmittag spürbar nachlässt – {{5}} unabhängig davon, was und wie viel sie gegessen haben. Dieses sogenannte Mittagstief hängt {{6}} unserer inneren Uhr zusammen und lässt sich daher kaum vermeiden. Ein kurzer Schlaf von zehn bis zwanzig Minuten kann dagegen {{7}} Wunder wirken: Wer ihn sich gönnt, reagiert danach schneller, macht weniger Fehler und ist ausgeglichener. Entscheidend ist allerdings die Dauer. Wer länger als eine halbe Stunde schläft, {{8}} leicht in den Tiefschlaf und wacht oft benommener auf als zuvor. Fachleute sprechen in diesem Zusammenhang {{9}} der sogenannten Schlafträgheit.\n\n{{10}} manche Firmen das Nickerchen ausdrücklich fördern, tun sich andere noch schwer damit. Sie befürchten, dass ein schlafender Mitarbeiter bei Kunden einen schlechten Eindruck {{11}} könnte. Andere wiederum {{12}} die Sorge, das Angebot könnte ausgenutzt werden. Erfahrungen aus der Praxis zeigen jedoch, dass solche Befürchtungen meist {{13}} sind. Wo es Ruheräume gibt, werden sie in der Regel verantwortungsvoll genutzt, {{14}} viele Firmen die Nutzung ohnehin auf zwanzig Minuten begrenzen. Hinzu kommt, dass ausgeruhte Mitarbeiter seltener krank werden, {{15}} sich die Investition für die Unternehmen oft schon nach kurzer Zeit auszahlt.\n\nWer im Büro keine Möglichkeit {{16}} Ruhen hat, kann sich mit kleinen Tricks behelfen. Schon zehn Minuten mit geschlossenen Augen, etwa im Auto oder auf einer Parkbank, {{17}} dem Gehirn eine Pause. Wichtig ist nur, sich einen Wecker zu stellen, {{18}} aus dem kurzen Nickerchen kein ausgedehnter Schlaf wird. Ein Geheimtipp unter Schlafforschern ist der sogenannte Kaffeeschlaf: Man trinkt {{19}} dem Hinlegen eine Tasse Kaffee. Da das Koffein erst nach etwa zwanzig Minuten wirkt, setzt seine Wirkung genau dann ein, {{20}} man wieder aufwacht.\n\nOb sich das Nickerchen am Arbeitsplatz {{21}} durchsetzt, hängt letztlich weniger von der Wissenschaft ab als von der Unternehmenskultur. Solange Pausen als Zeichen mangelnder Leistungsbereitschaft gelten, {{22}} sich wohl kaum jemand trauen, im Büro die Augen zu schließen.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "im",
+              "zum",
+              "zur",
+              "beim"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "denn",
+              "sondern",
+              "aber",
+              "oder"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "in denen",
+              "in dem",
+              "in die",
+              "in deren"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "dazu",
+              "darauf",
+              "damit",
+              "davon"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "weitgehende",
+              "weitgehender",
+              "weitgehend",
+              "weitgehendes"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "von",
+              "mit",
+              "an",
+              "bei"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "wahres",
+              "wahrer",
+              "wahren",
+              "wahre"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "gleiten",
+              "geglitten",
+              "gleitet",
+              "glitt"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "von",
+              "über",
+              "an",
+              "mit"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Sobald",
+              "Während",
+              "Bevor",
+              "Damit"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "verlassen",
+              "überlassen",
+              "entlassen",
+              "hinterlassen"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "sprechen",
+              "äußern",
+              "erzählen",
+              "sagen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "unbegründete",
+              "unbegründeten",
+              "unbegründet",
+              "unbegründeter"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "zumal",
+              "falls",
+              "sobald",
+              "bevor"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "damit",
+              "weil",
+              "obwohl",
+              "sodass"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "beim",
+              "am",
+              "zum",
+              "zur"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "verschafft",
+              "verschaffen",
+              "verschaffe",
+              "verschaffend"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "damit",
+              "weil",
+              "ob",
+              "obwohl"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nach",
+              "bei",
+              "vor",
+              "seit"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "als",
+              "wann",
+              "ob",
+              "wenn"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "tatsächlich",
+              "tatsächliche",
+              "Tatsache",
+              "tatsächlichen"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "werden",
+              "würden",
+              "wird",
+              "hat"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "\"zu etwas gehören\" (to be part of something): zu + dem = zum, because Alltag is masculine. \"zur\" is feminine, and \"im\"/\"beim\" do not combine with gehören in this sense.",
+          "de": "Es heißt „zu etwas gehören“: zu + dem = „zum Alltag“ (der Alltag). „zur“ wäre feminin, „im“ und „beim“ passen nicht zu „gehören“."
+        },
+        {
+          "en": "\"bequem oder gar faul\": \"oder gar\" adds a stronger alternative. \"sondern\" needs a negation before it, and \"aber\"/\"denn\" make no sense here.",
+          "de": "„bequem oder gar faul“: Mit „oder gar“ wird gesteigert. „sondern“ braucht eine Verneinung davor, „aber“ und „denn“ ergeben keinen Sinn."
+        },
+        {
+          "en": "\"Ruheräume\" is plural and \"ruhen\" describes a place, not a direction, so the dative plural relative pronoun is needed: \"in denen\". \"in die\" is accusative, \"in dem\" singular, and \"in deren\" would need a noun after it.",
+          "de": "„Ruheräume“ steht im Plural, und „ruhen“ verlangt den Ort (Dativ): „in denen“. „in die“ ist Akkusativ, „in dem“ Singular, „in deren“ bräuchte ein Nomen."
+        },
+        {
+          "en": "\"den Anstoß zu etwas geben\" (to trigger something) takes zu, so the pronominal adverb is \"dazu\".",
+          "de": "Es heißt „den Anstoß zu etwas geben“, daher „dazu“."
+        },
+        {
+          "en": "\"weitgehend\" modifies the adjective \"unabhängig\" as an adverb, so it has no ending.",
+          "de": "„weitgehend“ bestimmt hier das Adjektiv „unabhängig“ näher. Als Adverb hat es keine Endung."
+        },
+        {
+          "en": "\"mit etwas zusammenhängen\" (to be connected with something): only \"mit\" is possible.",
+          "de": "Es heißt „mit etwas zusammenhängen“, also „mit“."
+        },
+        {
+          "en": "\"wahre Wunder wirken\" is a fixed phrase; \"Wunder\" is plural accusative without an article, so the adjective ends in -e.",
+          "de": "„wahre Wunder wirken“ ist eine feste Wendung. „Wunder“ steht im Akkusativ Plural ohne Artikel, also „wahre“."
+        },
+        {
+          "en": "The subject is \"wer\" (third person singular) and the text is in the present tense: \"gleitet\". \"glitt\" is the past tense, \"gleiten\" plural/infinitive, \"geglitten\" a participle without an auxiliary.",
+          "de": "Das Subjekt „wer“ verlangt die 3. Person Singular Präsens: „gleitet“. „glitt“ ist Präteritum, „gleiten“ Plural oder Infinitiv, „geglitten“ ein Partizip ohne Hilfsverb."
+        },
+        {
+          "en": "\"von etwas sprechen\" (to call it, to speak of) takes the dative \"der Schlafträgheit\". \"über\" would need the accusative (die), and \"an\"/\"mit\" make no sense.",
+          "de": "„von etwas sprechen“ mit Dativ: „von der Schlafträgheit“. „über“ verlangt hier den Akkusativ (die), „an“ und „mit“ ergeben keinen Sinn."
+        },
+        {
+          "en": "\"Während\" contrasts two groups of companies: some promote naps, others struggle. \"Sobald\", \"Bevor\" and \"Damit\" make no sense here.",
+          "de": "„Während“ stellt zwei Gruppen gegenüber: Manche Firmen fördern das Nickerchen, andere tun sich schwer. „Sobald“, „Bevor“ und „Damit“ ergeben keinen Sinn."
+        },
+        {
+          "en": "\"einen Eindruck hinterlassen\" (to leave an impression) is the fixed collocation.",
+          "de": "Die feste Verbindung lautet „einen Eindruck hinterlassen“."
+        },
+        {
+          "en": "\"eine Sorge äußern\" (to voice a concern). \"sprechen\", \"sagen\" and \"erzählen\" cannot take \"die Sorge\" as an object.",
+          "de": "Es heißt „eine Sorge äußern“. „sprechen“, „sagen“ und „erzählen“ verbinden sich nicht mit „die Sorge“ als Objekt."
+        },
+        {
+          "en": "After \"sind\" the adjective is predicative and has no ending: \"unbegründet\".",
+          "de": "Nach „sind“ steht das Adjektiv prädikativ und ohne Endung: „unbegründet“."
+        },
+        {
+          "en": "\"zumal\" adds an extra reason (all the more since many firms limit use to twenty minutes). \"falls\", \"sobald\" and \"bevor\" do not give a reason.",
+          "de": "„zumal“ nennt einen zusätzlichen Grund: Die Nutzung ist ohnehin begrenzt. „falls“, „sobald“ und „bevor“ passen nicht."
+        },
+        {
+          "en": "\"sodass\" gives the consequence: fewer sick days, so the investment pays off. \"damit\" would express a purpose, \"weil\" reverses cause and effect, and \"obwohl\" is illogical.",
+          "de": "„sodass“ nennt die Folge: weniger Krankheitstage, also lohnt sich die Investition. „damit“ wäre ein Zweck, „weil“ dreht Ursache und Wirkung um, „obwohl“ ist unlogisch."
+        },
+        {
+          "en": "\"die Möglichkeit zu etwas\": zu + dem (das Ruhen) = \"zum\".",
+          "de": "Es heißt „die Möglichkeit zu etwas“: zu + dem Ruhen = „zum Ruhen“."
+        },
+        {
+          "en": "The subject is \"zehn Minuten\" (plural), so the verb is \"verschaffen\".",
+          "de": "Das Subjekt „zehn Minuten“ steht im Plural, also „verschaffen“."
+        },
+        {
+          "en": "\"damit\" expresses the purpose of setting an alarm: so that the nap does not become a long sleep. \"weil\", \"ob\" and \"obwohl\" make no sense.",
+          "de": "„damit“ nennt den Zweck des Weckers: Das Nickerchen soll kein langer Schlaf werden. „weil“, „ob“ und „obwohl“ passen nicht."
+        },
+        {
+          "en": "The coffee is drunk \"vor dem Hinlegen\": the caffeine starts working twenty minutes later, just as you wake up. Drinking it after lying down makes no sense.",
+          "de": "Man trinkt den Kaffee „vor dem Hinlegen“, damit das Koffein beim Aufwachen wirkt. „nach dem Hinlegen“ ergibt keinen Sinn."
+        },
+        {
+          "en": "\"genau dann, wenn\" for a present or repeated event. \"als\" is for a single past event, \"wann\" introduces questions, and \"ob\" means whether.",
+          "de": "„genau dann, wenn“ bei Gegenwart oder Wiederholung. „als“ gilt für ein einmaliges Ereignis in der Vergangenheit, „wann“ für Fragen, „ob“ für indirekte Ja/Nein-Fragen."
+        },
+        {
+          "en": "\"tatsächlich\" is an adverb here (actually), so it has no ending; the noun \"Tatsache\" does not fit the sentence.",
+          "de": "„tatsächlich“ ist hier Adverb und hat keine Endung. Das Nomen „Tatsache“ passt nicht in den Satz."
+        },
+        {
+          "en": "\"jemand\" is singular, and the future \"wird sich … trauen\" needs \"wird\". \"werden\" and \"würden\" are plural, and \"hat\" would need the participle \"getraut\".",
+          "de": "„jemand“ ist Singular, und das Futur „wird sich … trauen“ verlangt „wird“. „werden“ und „würden“ sind Plural, „hat“ bräuchte das Partizip „getraut“."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Sprecherin f] Bei uns zu Hause ist der Nachmittag oft gelaufen, sobald das Hausaufgabenheft auf dem Tisch liegt.\n[Sprecherin f] Mein Sohn will raus, ich will, dass er fertig wird, und am Ende schreien wir uns beide an.\n[Sprecherin f] Und ich kenne kaum eine Familie in unserer Klasse, bei der das anders läuft.\n[Ansage f] Text 2.\n[Sprecher m] Ich sehe das anders als viele Eltern heute.\n[Sprecher m] Wer in der Grundschule nie gelernt hat, sich allein an eine Aufgabe zu setzen und sie ohne Hilfe zu Ende zu bringen, der hat es später auf dem Gymnasium oder in der Ausbildung schwer.\n[Sprecher m] Genau diese Selbstständigkeit üben die Kinder bei den Hausaufgaben.\n[Ansage f] Text 3.\n[Befragte f] Ich unterrichte an einer Grundschule in einem Viertel, in dem viele Familien zu Hause kein Deutsch sprechen.\n[Befragte f] Manche meiner Schüler haben niemanden, der ihnen helfen kann, andere bekommen Nachhilfe und eine Mutter, die jede Aufgabe kontrolliert.\n[Befragte f] Mit jeder Hausaufgabe wird der Abstand zwischen diesen Kindern ein Stück größer.\n[Ansage f] Text 4.\n[Befragter m] Ich habe mich beruflich lange mit Bildungsstudien beschäftigt.\n[Befragter m] Bei älteren Schülern gibt es durchaus einen gewissen Nutzen, das will ich gar nicht bestreiten.\n[Befragter m] Aber für die ersten vier Schuljahre konnte bisher keine seriöse Untersuchung zeigen, dass Kinder durch Hausaufgaben tatsächlich mehr lernen.\n[Ansage f] Text 5.\n[Sprecherin f] Wenn ich sehe, wie voll die Tage meiner Tochter sind: Unterricht bis zum frühen Nachmittag, danach Musikschule, dann Schwimmen.\n[Sprecherin f] Was fehlt, ist einfach Zeit, in der sie draußen herumtoben und sich ihre Spiele selbst ausdenken kann.\n[Sprecherin f] Das ist für die Entwicklung mindestens genauso wichtig wie Rechnen und Schreiben.\n[Ansage f] Text 6.\n[Sprecher m] Ich leite eine Grundschule, und wir haben die klassischen Hausaufgaben vor drei Jahren abgeschafft.\n[Sprecher m] Stattdessen gibt es jeden Tag eine Übungsstunde im Stundenplan, in der die Kinder mit einer Lehrkraft im Raum arbeiten.\n[Sprecher m] Die Leistungen sind seitdem nicht schlechter geworden, und die Kinder kommen deutlich entspannter nach Hause.\n[Ansage f] Text 7.\n[Befragte f] Ich arbeite Vollzeit und sehe meinen Sohn unter der Woche eigentlich erst abends.\n[Befragte f] Das Hausaufgabenheft ist für mich so etwas wie ein Fenster in den Unterricht.\n[Befragte f] Wenn das wegfällt, habe ich keine Ahnung mehr, ob die Klasse gerade das Einmaleins übt oder Aufsätze schreibt.\n[Ansage f] Text 8.\n[Befragter m] Abschaffen halte ich für übertrieben.\n[Befragter m] Das Problem ist doch, dass oft einfach zwei Seiten aus dem Arbeitsheft aufgegeben werden, immer nach demselben Muster.\n[Befragter m] Eine kleine Aufgabe für eine Viertelstunde, bei der man etwas beobachten oder die Großeltern befragen soll, das fände ich viel sinnvoller.",
+        "questions": [
+          {
+            "question": "Person 1: Welche Aussage passt?",
+            "options": [
+              "a) Hausaufgaben vergrößern die Unterschiede zwischen Kindern aus verschiedenen Elternhäusern.",
+              "b) Ohne Hausaufgaben wüssten berufstätige Eltern kaum noch, was im Unterricht gerade behandelt wird.",
+              "c) Die Person hat an ihrer Schule gute Erfahrungen mit Übungszeiten im Unterricht gemacht.",
+              "d) Kinder brauchen am Nachmittag Zeit für freies Spielen und Bewegung.",
+              "e) Durch Hausaufgaben lernen Kinder, selbstständig zu arbeiten.",
+              "f) Statt sie abzuschaffen, sollte man die Hausaufgaben kürzer und abwechslungsreicher gestalten.",
+              "g) Für die Grundschule ist ein Lernerfolg durch Hausaufgaben wissenschaftlich nicht belegt.",
+              "h) Hausaufgaben sorgen in vielen Familien regelmäßig für Streit.",
+              "i) Lehrkräfte sollten Hausaufgaben häufiger benoten.",
+              "j) Kinder sollten ihre Hausaufgaben lieber am Computer als im Heft erledigen."
+            ],
+            "correctIndex": 7,
+            "evidence": "am Ende schreien wir uns beide an"
+          },
+          {
+            "question": "Person 2: Welche Aussage passt?",
+            "options": [
+              "a) Hausaufgaben vergrößern die Unterschiede zwischen Kindern aus verschiedenen Elternhäusern.",
+              "b) Ohne Hausaufgaben wüssten berufstätige Eltern kaum noch, was im Unterricht gerade behandelt wird.",
+              "c) Die Person hat an ihrer Schule gute Erfahrungen mit Übungszeiten im Unterricht gemacht.",
+              "d) Kinder brauchen am Nachmittag Zeit für freies Spielen und Bewegung.",
+              "e) Durch Hausaufgaben lernen Kinder, selbstständig zu arbeiten.",
+              "f) Statt sie abzuschaffen, sollte man die Hausaufgaben kürzer und abwechslungsreicher gestalten.",
+              "g) Für die Grundschule ist ein Lernerfolg durch Hausaufgaben wissenschaftlich nicht belegt.",
+              "h) Hausaufgaben sorgen in vielen Familien regelmäßig für Streit.",
+              "i) Lehrkräfte sollten Hausaufgaben häufiger benoten.",
+              "j) Kinder sollten ihre Hausaufgaben lieber am Computer als im Heft erledigen."
+            ],
+            "correctIndex": 4,
+            "evidence": "Genau diese Selbstständigkeit üben die Kinder bei den Hausaufgaben."
+          },
+          {
+            "question": "Person 3: Welche Aussage passt?",
+            "options": [
+              "a) Hausaufgaben vergrößern die Unterschiede zwischen Kindern aus verschiedenen Elternhäusern.",
+              "b) Ohne Hausaufgaben wüssten berufstätige Eltern kaum noch, was im Unterricht gerade behandelt wird.",
+              "c) Die Person hat an ihrer Schule gute Erfahrungen mit Übungszeiten im Unterricht gemacht.",
+              "d) Kinder brauchen am Nachmittag Zeit für freies Spielen und Bewegung.",
+              "e) Durch Hausaufgaben lernen Kinder, selbstständig zu arbeiten.",
+              "f) Statt sie abzuschaffen, sollte man die Hausaufgaben kürzer und abwechslungsreicher gestalten.",
+              "g) Für die Grundschule ist ein Lernerfolg durch Hausaufgaben wissenschaftlich nicht belegt.",
+              "h) Hausaufgaben sorgen in vielen Familien regelmäßig für Streit.",
+              "i) Lehrkräfte sollten Hausaufgaben häufiger benoten.",
+              "j) Kinder sollten ihre Hausaufgaben lieber am Computer als im Heft erledigen."
+            ],
+            "correctIndex": 0,
+            "evidence": "Mit jeder Hausaufgabe wird der Abstand zwischen diesen Kindern ein Stück größer."
+          },
+          {
+            "question": "Person 4: Welche Aussage passt?",
+            "options": [
+              "a) Hausaufgaben vergrößern die Unterschiede zwischen Kindern aus verschiedenen Elternhäusern.",
+              "b) Ohne Hausaufgaben wüssten berufstätige Eltern kaum noch, was im Unterricht gerade behandelt wird.",
+              "c) Die Person hat an ihrer Schule gute Erfahrungen mit Übungszeiten im Unterricht gemacht.",
+              "d) Kinder brauchen am Nachmittag Zeit für freies Spielen und Bewegung.",
+              "e) Durch Hausaufgaben lernen Kinder, selbstständig zu arbeiten.",
+              "f) Statt sie abzuschaffen, sollte man die Hausaufgaben kürzer und abwechslungsreicher gestalten.",
+              "g) Für die Grundschule ist ein Lernerfolg durch Hausaufgaben wissenschaftlich nicht belegt.",
+              "h) Hausaufgaben sorgen in vielen Familien regelmäßig für Streit.",
+              "i) Lehrkräfte sollten Hausaufgaben häufiger benoten.",
+              "j) Kinder sollten ihre Hausaufgaben lieber am Computer als im Heft erledigen."
+            ],
+            "correctIndex": 6,
+            "evidence": "konnte bisher keine seriöse Untersuchung zeigen"
+          },
+          {
+            "question": "Person 5: Welche Aussage passt?",
+            "options": [
+              "a) Hausaufgaben vergrößern die Unterschiede zwischen Kindern aus verschiedenen Elternhäusern.",
+              "b) Ohne Hausaufgaben wüssten berufstätige Eltern kaum noch, was im Unterricht gerade behandelt wird.",
+              "c) Die Person hat an ihrer Schule gute Erfahrungen mit Übungszeiten im Unterricht gemacht.",
+              "d) Kinder brauchen am Nachmittag Zeit für freies Spielen und Bewegung.",
+              "e) Durch Hausaufgaben lernen Kinder, selbstständig zu arbeiten.",
+              "f) Statt sie abzuschaffen, sollte man die Hausaufgaben kürzer und abwechslungsreicher gestalten.",
+              "g) Für die Grundschule ist ein Lernerfolg durch Hausaufgaben wissenschaftlich nicht belegt.",
+              "h) Hausaufgaben sorgen in vielen Familien regelmäßig für Streit.",
+              "i) Lehrkräfte sollten Hausaufgaben häufiger benoten.",
+              "j) Kinder sollten ihre Hausaufgaben lieber am Computer als im Heft erledigen."
+            ],
+            "correctIndex": 3,
+            "evidence": "draußen herumtoben und sich ihre Spiele selbst ausdenken kann"
+          },
+          {
+            "question": "Person 6: Welche Aussage passt?",
+            "options": [
+              "a) Hausaufgaben vergrößern die Unterschiede zwischen Kindern aus verschiedenen Elternhäusern.",
+              "b) Ohne Hausaufgaben wüssten berufstätige Eltern kaum noch, was im Unterricht gerade behandelt wird.",
+              "c) Die Person hat an ihrer Schule gute Erfahrungen mit Übungszeiten im Unterricht gemacht.",
+              "d) Kinder brauchen am Nachmittag Zeit für freies Spielen und Bewegung.",
+              "e) Durch Hausaufgaben lernen Kinder, selbstständig zu arbeiten.",
+              "f) Statt sie abzuschaffen, sollte man die Hausaufgaben kürzer und abwechslungsreicher gestalten.",
+              "g) Für die Grundschule ist ein Lernerfolg durch Hausaufgaben wissenschaftlich nicht belegt.",
+              "h) Hausaufgaben sorgen in vielen Familien regelmäßig für Streit.",
+              "i) Lehrkräfte sollten Hausaufgaben häufiger benoten.",
+              "j) Kinder sollten ihre Hausaufgaben lieber am Computer als im Heft erledigen."
+            ],
+            "correctIndex": 2,
+            "evidence": "Die Leistungen sind seitdem nicht schlechter geworden"
+          },
+          {
+            "question": "Person 7: Welche Aussage passt?",
+            "options": [
+              "a) Hausaufgaben vergrößern die Unterschiede zwischen Kindern aus verschiedenen Elternhäusern.",
+              "b) Ohne Hausaufgaben wüssten berufstätige Eltern kaum noch, was im Unterricht gerade behandelt wird.",
+              "c) Die Person hat an ihrer Schule gute Erfahrungen mit Übungszeiten im Unterricht gemacht.",
+              "d) Kinder brauchen am Nachmittag Zeit für freies Spielen und Bewegung.",
+              "e) Durch Hausaufgaben lernen Kinder, selbstständig zu arbeiten.",
+              "f) Statt sie abzuschaffen, sollte man die Hausaufgaben kürzer und abwechslungsreicher gestalten.",
+              "g) Für die Grundschule ist ein Lernerfolg durch Hausaufgaben wissenschaftlich nicht belegt.",
+              "h) Hausaufgaben sorgen in vielen Familien regelmäßig für Streit.",
+              "i) Lehrkräfte sollten Hausaufgaben häufiger benoten.",
+              "j) Kinder sollten ihre Hausaufgaben lieber am Computer als im Heft erledigen."
+            ],
+            "correctIndex": 1,
+            "evidence": "so etwas wie ein Fenster in den Unterricht"
+          },
+          {
+            "question": "Person 8: Welche Aussage passt?",
+            "options": [
+              "a) Hausaufgaben vergrößern die Unterschiede zwischen Kindern aus verschiedenen Elternhäusern.",
+              "b) Ohne Hausaufgaben wüssten berufstätige Eltern kaum noch, was im Unterricht gerade behandelt wird.",
+              "c) Die Person hat an ihrer Schule gute Erfahrungen mit Übungszeiten im Unterricht gemacht.",
+              "d) Kinder brauchen am Nachmittag Zeit für freies Spielen und Bewegung.",
+              "e) Durch Hausaufgaben lernen Kinder, selbstständig zu arbeiten.",
+              "f) Statt sie abzuschaffen, sollte man die Hausaufgaben kürzer und abwechslungsreicher gestalten.",
+              "g) Für die Grundschule ist ein Lernerfolg durch Hausaufgaben wissenschaftlich nicht belegt.",
+              "h) Hausaufgaben sorgen in vielen Familien regelmäßig für Streit.",
+              "i) Lehrkräfte sollten Hausaufgaben häufiger benoten.",
+              "j) Kinder sollten ihre Hausaufgaben lieber am Computer als im Heft erledigen."
+            ],
+            "correctIndex": 5,
+            "evidence": "Abschaffen halte ich für übertrieben."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Person 1 describes homework time ending with mother and son shouting at each other, and says hardly any family in the class is different: statement h.",
+          "de": "Person 1 erzählt, dass die Hausaufgaben zu Hause regelmäßig im Geschrei enden („am Ende schreien wir uns beide an“), und das sei in fast allen Familien so. Das entspricht Aussage h."
+        },
+        {
+          "en": "Person 2 says children learn to sit down to a task alone and finish it without help: \"Genau diese Selbstständigkeit üben die Kinder bei den Hausaufgaben.\" Statement e.",
+          "de": "Person 2 meint, Kinder lernten durch Hausaufgaben, allein und ohne Hilfe zu arbeiten: „Genau diese Selbstständigkeit üben die Kinder bei den Hausaufgaben.“ Das entspricht Aussage e."
+        },
+        {
+          "en": "Person 3, a teacher, contrasts children with no help at home and children with tutoring: \"Mit jeder Hausaufgabe wird der Abstand zwischen diesen Kindern ein Stück größer.\" Statement a.",
+          "de": "Person 3 vergleicht Kinder ohne Hilfe zu Hause mit Kindern, die Nachhilfe bekommen: „Mit jeder Hausaufgabe wird der Abstand zwischen diesen Kindern ein Stück größer.“ Das entspricht Aussage a."
+        },
+        {
+          "en": "Person 4 says that for the first four school years no serious study has shown that homework helps children learn more: statement g.",
+          "de": "Person 4 sagt, für die ersten vier Schuljahre „konnte bisher keine seriöse Untersuchung zeigen“, dass Hausaufgaben mehr Lernerfolg bringen. Das entspricht Aussage g."
+        },
+        {
+          "en": "Person 5 misses time in which her daughter can run around outside and invent her own games: statement d.",
+          "de": "Person 5 vermisst Zeit, in der ihre Tochter „draußen herumtoben und sich ihre Spiele selbst ausdenken kann“. Das entspricht Aussage d."
+        },
+        {
+          "en": "Person 6, a head teacher, replaced homework with a daily practice lesson: results have not got worse and the children are more relaxed. Statement c.",
+          "de": "Person 6 hat als Schulleiter die Hausaufgaben durch eine tägliche Übungsstunde ersetzt: „Die Leistungen sind seitdem nicht schlechter geworden“. Das entspricht Aussage c."
+        },
+        {
+          "en": "Person 7 works full time and sees the homework book as \"ein Fenster in den Unterricht\"; without it she would not know what the class is doing. Statement b.",
+          "de": "Person 7 arbeitet Vollzeit; das Hausaufgabenheft ist für sie „so etwas wie ein Fenster in den Unterricht“. Ohne es wüsste sie nicht, was die Klasse gerade macht. Das entspricht Aussage b."
+        },
+        {
+          "en": "Person 8 thinks abolishing homework goes too far, but wants short, varied tasks instead of two pages from the workbook: statement f.",
+          "de": "Person 8 hält das Abschaffen für übertrieben, wünscht sich aber kurze, abwechslungsreiche Aufgaben statt immer zwei Seiten aus dem Arbeitsheft. Das entspricht Aussage f."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderator m] Guten Abend und willkommen bei „Werkstattgespräch“, der Sendung über Menschen und ihr Handwerk. Mein Gast heute arbeitet in einem Beruf, den es in ganz Deutschland nur in wenigen Hundert Betrieben gibt.\n[Moderator m] Ricarda Voss ist Orgelbauerin und führt seit acht Jahren eine kleine Werkstatt in der Oberlausitz. Frau Voss, wie wird man eigentlich Orgelbauerin?\n[Frau Voss f] Bei mir war das ein ziemlicher Umweg. Ich habe nach dem Abitur zunächst Musikwissenschaft studiert, weil ich dachte, ich würde einmal in einem Archiv oder einem Musikverlag arbeiten.\n[Frau Voss f] Im dritten Semester hatten wir eine Exkursion zu einer Orgel, die gerade restauriert wurde, und ich stand den ganzen Nachmittag in dieser Werkstatt und konnte mich nicht losreißen. Ein Jahr später habe ich das Studium abgebrochen und eine Lehre angefangen.\n[Moderator m] Was hat Sie an der Werkstatt so fasziniert?\n[Frau Voss f] Die Vielseitigkeit. Ein Orgelbauer ist Tischler, Metallbearbeiter, Elektriker und Akustiker in einer Person. Man arbeitet mit Holz, mit einer Legierung aus Zinn und Blei für die Pfeifen und mit Leder für die Blasebälge. Und am Ende muss das alles nicht nur funktionieren, sondern auch schön klingen.\n[Moderator m] Baut Ihre Werkstatt auch neue Orgeln?\n[Frau Voss f] Das ist die Ausnahme. Neue Instrumente machen bei uns vielleicht ein Zehntel der Arbeit aus. Der weitaus größte Teil sind Restaurierungen und die regelmäßige Wartung, also das Stimmen und kleinere Reparaturen. In Sachsen stehen so viele historische Orgeln, dass wir damit mehr als ausgelastet sind.\n[Moderator m] Was ist bei einer Restaurierung die größte Herausforderung?\n[Frau Voss f] Die Entscheidung, was man überhaupt verändern darf. Viele Orgeln sind im Lauf der Jahrhunderte mehrfach umgebaut worden, meistens nach dem Geschmack der jeweiligen Zeit.\n[Frau Voss f] Dann muss man gemeinsam mit der Denkmalpflege klären, welchen Zustand man eigentlich wiederherstellen will: den ursprünglichen oder den, den die Gemeinde seit hundert Jahren kennt. Darüber wird manchmal monatelang diskutiert. Material und Werkzeug sind dagegen selten das Problem.\n[Moderator m] Und wer bezahlt so etwas? Eine Restaurierung ist sicher nicht billig.\n[Frau Voss f] Nein, bei einer mittelgroßen Dorforgel reden wir schnell über einen sechsstelligen Betrag. Die Kirchengemeinden können das fast nie allein stemmen.\n[Frau Voss f] Ein Teil kommt meistens von Stiftungen und vom Denkmalschutz, und erstaunlich viel sammeln die Menschen vor Ort selbst, mit Benefizkonzerten, Kuchenbasaren oder Patenschaften für einzelne Pfeifen.\n[Moderator m] Patenschaften für Pfeifen, wie funktioniert das?\n[Frau Voss f] Man übernimmt für einen bestimmten Betrag die Kosten einer Pfeife und bekommt dafür eine Urkunde. Die kleinsten Pfeifen sind nicht länger als ein Bleistift, die größten über fünf Meter hoch, und für jede kann man Pate werden.\n[Frau Voss f] Viele Leute verschenken so eine Patenschaft zur Taufe oder zur Hochzeit. Ich finde das schön, weil dann eine Familie über Generationen mit dem Instrument verbunden ist.\n[Moderator m] Wie sieht es mit dem Nachwuchs aus? Finden Sie Auszubildende?\n[Frau Voss f] Interesse gibt es durchaus, gerade von jungen Leuten, die etwas mit den Händen machen wollen und trotzdem Musik lieben.\n[Frau Voss f] Das Problem ist eher, dass es bundesweit nur eine einzige Berufsschule für unseren Beruf gibt. Die Lehrlinge müssen also mehrmals im Jahr für einige Wochen ans andere Ende des Landes fahren, und das schreckt manche ab.\n[Moderator m] Sie sind eine der wenigen Frauen, die eine Orgelbauwerkstatt leiten. Spielt das eine Rolle?\n[Frau Voss f] Bei der Arbeit selbst nicht. Am Anfang haben mich manche Pfarrer am Telefon gefragt, ob sie nicht lieber mit dem Chef sprechen könnten, aber das passiert heute kaum noch.\n[Frau Voss f] Was mich viel mehr beschäftigt, ist die körperliche Seite. Man kriecht stundenlang in engen Gehäusen herum und steht auf Leitern in ungeheizten Kirchen. Im Winter arbeiten wir manchmal bei vier Grad.\n[Moderator m] Digitale Orgeln werden immer besser. Ist das eine Bedrohung für Ihr Handwerk?\n[Frau Voss f] Ich sehe das gelassen. In kleinen Gemeinden, die sich keine Pfeifenorgel leisten können, ist ein gutes Digitalinstrument besser als gar keine Musik.\n[Frau Voss f] Aber den Raumklang einer echten Orgel, bei der die Luft wirklich durch die Pfeifen strömt, kann kein Lautsprecher ersetzen. Und eine Pfeifenorgel hält bei guter Pflege dreihundert Jahre, ein Digitalinstrument vielleicht zwanzig.\n[Moderator m] Zum Schluss: Gibt es ein Projekt, auf das Sie sich besonders freuen?\n[Frau Voss f] Ja, im kommenden Frühjahr beginnen wir mit einer Orgel in einem kleinen Dorf bei Bautzen, die seit über fünfzig Jahren stumm ist. Die Gemeinde hat zehn Jahre lang dafür gesammelt.\n[Frau Voss f] Wenn dieses Instrument wieder erklingt, hören viele ältere Leute im Dorf diesen Klang zum ersten Mal seit ihrer Kindheit. Auf diesen Moment freue ich mich am meisten.\n[Moderator m] Frau Voss, vielen Dank für das Gespräch.",
+        "questions": [
+          {
+            "question": "Wie ist Frau Voss zum Orgelbau gekommen?",
+            "options": [
+              "Sie stammt aus einer Familie von Orgelbauern.",
+              "Ein Besuch in einer Restaurierungswerkstatt während des Studiums hat sie begeistert.",
+              "Sie hat als Organistin gearbeitet und wollte ihr Instrument besser verstehen."
+            ],
+            "correctIndex": 1,
+            "evidence": "ich stand den ganzen Nachmittag in dieser Werkstatt und konnte mich nicht losreißen"
+          },
+          {
+            "question": "Was gefällt Frau Voss besonders an ihrem Beruf?",
+            "options": [
+              "dass er viele verschiedene Handwerke vereint",
+              "dass man dabei viel auf Reisen ist",
+              "dass man überwiegend allein arbeitet"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ein Orgelbauer ist Tischler, Metallbearbeiter, Elektriker und Akustiker in einer Person."
+          },
+          {
+            "question": "Womit verbringt die Werkstatt die meiste Zeit?",
+            "options": [
+              "mit dem Bau neuer Orgeln",
+              "mit dem Verkauf gebrauchter Instrumente",
+              "mit der Restaurierung und Pflege vorhandener Orgeln"
+            ],
+            "correctIndex": 2,
+            "evidence": "Der weitaus größte Teil sind Restaurierungen und die regelmäßige Wartung"
+          },
+          {
+            "question": "Was ist laut Frau Voss bei Restaurierungen am schwierigsten?",
+            "options": [
+              "passende alte Materialien zu beschaffen",
+              "die Kosten genau zu berechnen",
+              "festzulegen, welcher historische Zustand wiederhergestellt werden soll"
+            ],
+            "correctIndex": 2,
+            "evidence": "welchen Zustand man eigentlich wiederherstellen will"
+          },
+          {
+            "question": "Wie werden Restaurierungen häufig mitfinanziert?",
+            "options": [
+              "durch Spenden und Aktionen der Menschen im Ort",
+              "durch Eintrittsgelder für Kirchenführungen",
+              "durch Kredite, die die Werkstatt vorstreckt"
+            ],
+            "correctIndex": 0,
+            "evidence": "erstaunlich viel sammeln die Menschen vor Ort selbst"
+          },
+          {
+            "question": "Was sagt Frau Voss über die Patenschaften für Pfeifen?",
+            "options": [
+              "Sie sind nur für große Pfeifen möglich.",
+              "Sie werden oft zu Familienfesten verschenkt.",
+              "Die Namen der Paten werden in die Pfeifen eingraviert."
+            ],
+            "correctIndex": 1,
+            "evidence": "Viele Leute verschenken so eine Patenschaft zur Taufe oder zur Hochzeit."
+          },
+          {
+            "question": "Was erschwert laut Frau Voss die Ausbildung?",
+            "options": [
+              "Es gibt nur eine einzige Berufsschule im ganzen Land.",
+              "Die Ausbildungsvergütung ist sehr niedrig.",
+              "Kaum junge Leute interessieren sich für den Beruf."
+            ],
+            "correctIndex": 0,
+            "evidence": "dass es bundesweit nur eine einzige Berufsschule für unseren Beruf gibt"
+          },
+          {
+            "question": "Was beschäftigt Frau Voss heute am meisten?",
+            "options": [
+              "Vorurteile von Kunden gegenüber Frauen",
+              "die Konkurrenz durch große Betriebe",
+              "die körperlichen Belastungen der Arbeit"
+            ],
+            "correctIndex": 2,
+            "evidence": "Was mich viel mehr beschäftigt, ist die körperliche Seite."
+          },
+          {
+            "question": "Wie beurteilt Frau Voss digitale Orgeln?",
+            "options": [
+              "Sie werden die Pfeifenorgel bald vollständig verdrängen.",
+              "Sie können in bestimmten Fällen eine sinnvolle Lösung sein.",
+              "Sie halten länger als Pfeifenorgeln."
+            ],
+            "correctIndex": 1,
+            "evidence": "ist ein gutes Digitalinstrument besser als gar keine Musik"
+          },
+          {
+            "question": "Worauf freut sich Frau Voss am meisten?",
+            "options": [
+              "auf das erste Erklingen einer lange stummen Orgel",
+              "auf den Bau ihrer ersten eigenen Orgel",
+              "auf eine Konzertreise mit restaurierten Instrumenten"
+            ],
+            "correctIndex": 0,
+            "evidence": "die seit über fünfzig Jahren stumm ist"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "During her musicology studies, an excursion to an organ being restored fascinated her so much that she could not tear herself away; a year later she started an apprenticeship.",
+          "de": "Bei einer Exkursion im Studium stand sie den ganzen Nachmittag in der Restaurierungswerkstatt „und konnte mich nicht losreißen“. Ein Jahr später begann sie die Lehre."
+        },
+        {
+          "en": "She names the variety: an organ builder is a joiner, metalworker, electrician and acoustician in one person.",
+          "de": "Sie nennt die Vielseitigkeit: „Ein Orgelbauer ist Tischler, Metallbearbeiter, Elektriker und Akustiker in einer Person.“"
+        },
+        {
+          "en": "New organs are only about a tenth of the work; by far the largest part is restoration and regular maintenance.",
+          "de": "Neue Orgeln sind nur etwa ein Zehntel der Arbeit. „Der weitaus größte Teil sind Restaurierungen und die regelmäßige Wartung“."
+        },
+        {
+          "en": "The hardest part is deciding with the monument authorities which state to restore, the original one or the one the parish has known for a hundred years. Material is rarely the problem.",
+          "de": "Am schwierigsten ist die Entscheidung, „welchen Zustand man eigentlich wiederherstellen will“. Material und Werkzeug sind dagegen selten das Problem."
+        },
+        {
+          "en": "Besides foundations and monument protection, \"erstaunlich viel sammeln die Menschen vor Ort selbst\", with benefit concerts, cake sales and pipe sponsorships.",
+          "de": "Neben Stiftungen und Denkmalschutz „sammeln die Menschen vor Ort selbst“ erstaunlich viel, etwa mit Benefizkonzerten und Patenschaften."
+        },
+        {
+          "en": "\"Viele Leute verschenken so eine Patenschaft zur Taufe oder zur Hochzeit.\" Sponsorship is possible for every pipe, so a is wrong; engraving is not mentioned.",
+          "de": "„Viele Leute verschenken so eine Patenschaft zur Taufe oder zur Hochzeit.“ Pate werden kann man für jede Pfeife, a ist also falsch; von Gravuren ist keine Rede."
+        },
+        {
+          "en": "There is interest, but there is only one vocational school in the whole country, so apprentices travel far several times a year.",
+          "de": "Interesse gibt es, aber „bundesweit nur eine einzige Berufsschule“. Die Lehrlinge müssen deshalb mehrmals im Jahr weit fahren."
+        },
+        {
+          "en": "Prejudice was a problem at the start but hardly happens now; \"Was mich viel mehr beschäftigt, ist die körperliche Seite\": cramped organ cases, ladders and unheated churches.",
+          "de": "Vorurteile gab es am Anfang, heute kaum noch. „Was mich viel mehr beschäftigt, ist die körperliche Seite“: enge Gehäuse, Leitern, kalte Kirchen."
+        },
+        {
+          "en": "For small parishes that cannot afford a pipe organ, a good digital instrument is better than no music at all. But it lasts only about twenty years against three hundred.",
+          "de": "Für kleine Gemeinden ohne Geld für eine Pfeifenorgel „ist ein gutes Digitalinstrument besser als gar keine Musik“. Es hält aber nur etwa zwanzig statt dreihundert Jahre."
+        },
+        {
+          "en": "Next spring she will restore an organ near Bautzen that has been silent for over fifty years; she looks forward most to the moment it sounds again.",
+          "de": "Im Frühjahr restauriert sie eine Orgel bei Bautzen, „die seit über fünfzig Jahren stumm ist“. Auf den Moment, in dem sie wieder erklingt, freut sie sich am meisten."
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Moderatorin f] Liebe Gäste, herzlich willkommen zum dritten Abend unserer Reihe „Bauen für morgen“. Unser Referent ist Materialwissenschaftler und leitet an einer Universität in Hessen eine Arbeitsgruppe, die mit einem ungewöhnlichen Rohstoff experimentiert. Bitte begrüßen Sie mit mir Jonas Brettschneider.\n[Herr Brettschneider m] Vielen Dank. Auf meiner ersten Folie sehen Sie etwas, das die meisten von Ihnen schon einmal im Wald gesehen haben, ohne es zu bemerken. Wenn wir an Pilze denken, denken wir an Steinpilze oder Pfifferlinge. Das ist aber nur der Fruchtkörper. Der eigentliche Organismus ist das Myzel, das unterirdische Geflecht aus feinen Fäden, das sich über viele Meter durch den Boden ziehen kann. Und genau dieses Geflecht nutzen wir als Baustoff.\n[Herr Brettschneider m] Folie zwei zeigt, wie das funktioniert. Das Myzel braucht einen Nährboden, und dafür verwenden wir Hanfschäben, also die holzigen Reste, die bei der Verarbeitung von Hanf übrig bleiben. Diese Schäben werden mit Pilzsporen vermischt und in eine Form gefüllt.\n[Herr Brettschneider m] Dann passiert etwas Erstaunliches: Das Myzel frisst sich durch das Material und verklebt die einzelnen Teilchen miteinander. Nach ungefähr fünf Tagen hat es die Form vollständig durchwachsen, und wir haben einen festen Block, ganz ohne Leim oder Bindemittel.\n[Herr Brettschneider m] Auf Folie drei sehen Sie den nächsten Schritt. Der Block wird aus der Form genommen und anschließend im Ofen erhitzt. Das ist wichtig, denn dabei wird der Pilz abgetötet. Sonst würde er weiterwachsen, und niemand möchte eine Wand, aus der plötzlich Pilze sprießen.\n[Herr Brettschneider m] Das Ergebnis ist ein erstaunlich leichtes Material. Ein Myzelblock wiegt nur etwa ein Fünftel eines gleich großen Ziegelsteins. Das macht den Transport billiger und die Arbeit auf der Baustelle leichter.\n[Herr Brettschneider m] Kommen wir zu Folie vier, den Anwendungen. Für tragende Wände ist das Material nicht stabil genug, das muss man ehrlich sagen. Unser wichtigstes Produkt sind derzeit Akustikplatten, die in Büros und Klassenzimmern den Schall schlucken. Darin ist Myzel sogar besser als viele herkömmliche Schaumstoffe.\n[Herr Brettschneider m] Natürlich hat das Material auch Schwächen. Mit dem Brandschutz haben wir erstaunlich wenig Probleme, und der Preis ist inzwischen fast konkurrenzfähig. Die eigentliche Schwachstelle ist die Empfindlichkeit gegenüber Feuchtigkeit. Wird eine Platte dauerhaft nass, verliert sie ihre Festigkeit.\n[Herr Brettschneider m] Folie fünf zeigt, was uns am meisten überzeugt: das Ende des Lebenszyklus. Herkömmliche Dämm- und Schaumstoffe landen nach dem Abriss eines Gebäudes oft auf der Sondermülldeponie. Eine Myzelplatte dagegen kann man zerkleinern und kompostieren. In unseren Versuchen war sie nach etwa acht Wochen vollständig zu Erde geworden.\n[Herr Brettschneider m] Auf Folie sechs sehen Sie unser bisher größtes Projekt. Auf einer Landesgartenschau haben wir gemeinsam mit einem Architekturbüro einen Pavillon errichtet, dessen Innenwände vollständig aus Myzel bestehen. Den ganzen Sommer über haben ihn Zehntausende Menschen besucht, und die Wände haben gehalten.\n[Herr Brettschneider m] Damit komme ich zur letzten Folie. Unser nächstes Ziel ist die Zulassung als Baustoff für Innenwände, denn ohne diese Zulassung darf das Material in normalen Gebäuden nicht eingesetzt werden. Außenfassaden sind wegen der Feuchtigkeit noch Zukunftsmusik. Wir hoffen, dass wir das Prüfverfahren in zwei bis drei Jahren abschließen können.\n[Herr Brettschneider m] Ich danke Ihnen für Ihre Aufmerksamkeit und freue mich auf Ihre Fragen.",
+        "questions": [
+          {
+            "question": "Folie 1 – Myzel: das … eines Pilzes",
+            "options": [
+              "unterirdische Geflecht",
+              "essbare Fruchtkörper",
+              "Sporenpulver"
+            ],
+            "correctIndex": 0,
+            "evidence": "das unterirdische Geflecht aus feinen Fäden"
+          },
+          {
+            "question": "Folie 2 – Nährboden für das Myzel",
+            "options": [
+              "Sägespäne",
+              "Hanfschäben",
+              "Getreidestroh"
+            ],
+            "correctIndex": 1,
+            "evidence": "dafür verwenden wir Hanfschäben"
+          },
+          {
+            "question": "Folie 2 – Form vollständig durchwachsen nach …",
+            "options": [
+              "etwa zwei Tagen",
+              "etwa drei Wochen",
+              "etwa fünf Tagen"
+            ],
+            "correctIndex": 2,
+            "evidence": "Nach ungefähr fünf Tagen hat es die Form vollständig durchwachsen"
+          },
+          {
+            "question": "Folie 3 – Zweck des Erhitzens im Ofen",
+            "options": [
+              "den Pilz abtöten",
+              "den Block färben",
+              "den Block wasserdicht machen"
+            ],
+            "correctIndex": 0,
+            "evidence": "denn dabei wird der Pilz abgetötet"
+          },
+          {
+            "question": "Folie 3 – Gewicht im Vergleich zu einem gleich großen Ziegelstein",
+            "options": [
+              "etwa die Hälfte",
+              "etwa ein Zwanzigstel",
+              "etwa ein Fünftel"
+            ],
+            "correctIndex": 2,
+            "evidence": "wiegt nur etwa ein Fünftel eines gleich großen Ziegelsteins"
+          },
+          {
+            "question": "Folie 4 – derzeit wichtigstes Produkt",
+            "options": [
+              "Bauteile für tragende Wände",
+              "Akustikplatten",
+              "Dachziegel"
+            ],
+            "correctIndex": 1,
+            "evidence": "Unser wichtigstes Produkt sind derzeit Akustikplatten"
+          },
+          {
+            "question": "Folie 4 – größte Schwäche des Materials",
+            "options": [
+              "hoher Preis",
+              "geringer Brandschutz",
+              "Empfindlichkeit gegenüber Feuchtigkeit"
+            ],
+            "correctIndex": 2,
+            "evidence": "Die eigentliche Schwachstelle ist die Empfindlichkeit gegenüber Feuchtigkeit."
+          },
+          {
+            "question": "Folie 5 – vollständig kompostiert nach etwa …",
+            "options": [
+              "acht Wochen",
+              "acht Monaten",
+              "zwei Jahren"
+            ],
+            "correctIndex": 0,
+            "evidence": "nach etwa acht Wochen vollständig zu Erde geworden"
+          },
+          {
+            "question": "Folie 6 – bisher größtes Projekt",
+            "options": [
+              "ein Kindergarten",
+              "ein Pavillon auf einer Gartenschau",
+              "ein Bürogebäude"
+            ],
+            "correctIndex": 1,
+            "evidence": "einen Pavillon errichtet"
+          },
+          {
+            "question": "Folie 7 – nächstes Ziel: Zulassung als …",
+            "options": [
+              "Material für Außenfassaden",
+              "Verpackungsmaterial",
+              "Baustoff für Innenwände"
+            ],
+            "correctIndex": 2,
+            "evidence": "Unser nächstes Ziel ist die Zulassung als Baustoff für Innenwände"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The mycelium is \"das unterirdische Geflecht aus feinen Fäden\"; the edible part is only the fruiting body.",
+          "de": "Das Myzel ist „das unterirdische Geflecht aus feinen Fäden“. Der essbare Teil ist nur der Fruchtkörper."
+        },
+        {
+          "en": "As the growing medium the group uses hemp shives, the woody leftovers from processing hemp.",
+          "de": "Als Nährboden „verwenden wir Hanfschäben“, die holzigen Reste aus der Hanfverarbeitung."
+        },
+        {
+          "en": "\"Nach ungefähr fünf Tagen hat es die Form vollständig durchwachsen\".",
+          "de": "„Nach ungefähr fünf Tagen hat es die Form vollständig durchwachsen“."
+        },
+        {
+          "en": "The block is heated because this kills the fungus; otherwise it would keep growing.",
+          "de": "Der Block wird erhitzt, „denn dabei wird der Pilz abgetötet“. Sonst würde er weiterwachsen."
+        },
+        {
+          "en": "A mycelium block \"wiegt nur etwa ein Fünftel eines gleich großen Ziegelsteins\".",
+          "de": "Ein Myzelblock „wiegt nur etwa ein Fünftel eines gleich großen Ziegelsteins“."
+        },
+        {
+          "en": "Load-bearing walls are not possible; \"Unser wichtigstes Produkt sind derzeit Akustikplatten\".",
+          "de": "Für tragende Wände ist das Material zu schwach. „Unser wichtigstes Produkt sind derzeit Akustikplatten“."
+        },
+        {
+          "en": "Fire safety causes few problems and the price is nearly competitive; \"Die eigentliche Schwachstelle ist die Empfindlichkeit gegenüber Feuchtigkeit.\"",
+          "de": "Brandschutz und Preis sind kaum ein Problem. „Die eigentliche Schwachstelle ist die Empfindlichkeit gegenüber Feuchtigkeit.“"
+        },
+        {
+          "en": "In their tests the panel had \"nach etwa acht Wochen vollständig zu Erde geworden\".",
+          "de": "In den Versuchen war die Platte „nach etwa acht Wochen vollständig zu Erde geworden“."
+        },
+        {
+          "en": "At a state garden show the group built a pavilion whose interior walls are made entirely of mycelium.",
+          "de": "Auf einer Landesgartenschau hat die Gruppe „einen Pavillon errichtet“, dessen Innenwände ganz aus Myzel bestehen."
+        },
+        {
+          "en": "\"Unser nächstes Ziel ist die Zulassung als Baustoff für Innenwände\"; outside façades are still a long way off because of moisture.",
+          "de": "„Unser nächstes Ziel ist die Zulassung als Baustoff für Innenwände“. Außenfassaden sind wegen der Feuchtigkeit noch Zukunftsmusik."
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Thema: Klarnamenpflicht im Internet?\n\nBeleidigungen, Drohungen und gezielte Falschmeldungen in sozialen Netzwerken nehmen zu. Deshalb fordern manche Politikerinnen und Politiker, dass Plattformen ihre Nutzer nur noch unter ihrem echten Namen auftreten lassen dürfen. Wer weiß, dass er erkannt werden kann, so die Hoffnung, äußere sich respektvoller. Datenschützer und Bürgerrechtsorganisationen warnen dagegen, dass gerade Menschen, die sich kritisch äußern oder über persönliche Probleme sprechen, auf den Schutz der Anonymität angewiesen seien.\n\nSchreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt zu der Frage erarbeiten und argumentativ darlegen, ob eine Klarnamenpflicht für soziale Netzwerke eingeführt werden sollte.",
+            "leitpunkte": [
+              "Erwartete Auswirkungen auf den Umgangston und die Strafverfolgung",
+              "Risiken für Meinungsfreiheit, Datenschutz und schutzbedürftige Gruppen",
+              "Andere Möglichkeiten, gegen Hass im Netz vorzugehen",
+              "Ihre eigene, begründete Position"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 280,
+              "max": 420
+            }
+          },
+          {
+            "situation": "Thema: Ein gesetzliches Recht auf Homeoffice?\n\nSeit einigen Jahren arbeiten viele Beschäftigte zumindest an einzelnen Tagen von zu Hause aus. Gewerkschaften fordern nun, daraus einen gesetzlichen Anspruch zu machen: Wer eine Tätigkeit ausübt, die sich auch außerhalb des Büros erledigen lässt, soll ein Recht auf mobiles Arbeiten erhalten, das der Arbeitgeber nur aus betrieblichen Gründen ablehnen darf. Arbeitgeberverbände halten dagegen, dass Zusammenarbeit, Einarbeitung und Teamgeist unter zu viel Distanz litten und dass jeder Betrieb selbst entscheiden müsse, wie er sich organisiert.\n\nSchreiben Sie einen Text, in dem Sie Ihren eigenen Standpunkt zu der Frage erarbeiten und argumentativ darlegen, ob ein gesetzliches Recht auf Homeoffice eingeführt werden sollte.",
+            "leitpunkte": [
+              "Vorteile für Beschäftigte, Familien und Umwelt",
+              "Nachteile und Bedenken aus Sicht der Unternehmen und der Teams",
+              "Gerechtigkeit zwischen Berufen mit und ohne Möglichkeit zum Homeoffice",
+              "Ihre eigene, begründete Position"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 280,
+              "max": 420
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Work out a real position on whichever topic you choose: discuss the expected benefits (a more respectful tone and easier prosecution, or flexibility, less commuting and better work–family balance), give the objections their due (freedom of expression, data protection and vulnerable users, or teamwork, onboarding and employers' freedom to organise), deal with the third Leitpunkt concretely (other measures against online hate, or fairness towards jobs that cannot be done from home) and justify your own view at the end. If the task is missed or barely addressed (a D here), the whole text scores 0.",
+          "de": "Erarbeiten Sie zum gewählten Thema einen echten Standpunkt: Erörtern Sie die erhofften Vorteile (respektvollerer Umgangston und leichtere Strafverfolgung bzw. Flexibilität, weniger Pendeln und bessere Vereinbarkeit von Beruf und Familie), nehmen Sie die Einwände ernst (Meinungsfreiheit, Datenschutz und schutzbedürftige Nutzer bzw. Zusammenarbeit, Einarbeitung und unternehmerische Freiheit), behandeln Sie den dritten Leitpunkt konkret (andere Maßnahmen gegen Hass im Netz bzw. Gerechtigkeit gegenüber Berufen ohne Homeoffice) und begründen Sie am Schluss Ihre eigene Position. Wird das Thema verfehlt oder kaum bearbeitet (ein D hier), erhält der ganze Text 0 Punkte."
+        },
+        {
+          "en": "Give the text a clear structure: an introduction that sets out the debate, one paragraph each for the arguments for and against, a paragraph on the third Leitpunkt, and a conclusion with your position. Link the paragraphs with precise connectors (zwar … doch, demgegenüber, nicht zuletzt, infolgedessen, alles in allem) instead of repeating „und“ and „aber“.",
+          "de": "Gliedern Sie den Text klar: eine Einleitung, die die Debatte umreißt, je ein Absatz zu den Argumenten dafür und dagegen, ein Absatz zum dritten Leitpunkt und ein Schluss mit Ihrer Position. Verknüpfen Sie die Absätze mit präzisen Konnektoren (zwar … doch, demgegenüber, nicht zuletzt, infolgedessen, alles in allem), statt immer wieder „und“ und „aber“ zu verwenden."
+        },
+        {
+          "en": "Use precise, factual vocabulary for the topic, for example Anonymität, Meinungsfreiheit, Hassrede, Strafverfolgung, or mobiles Arbeiten, Rechtsanspruch, Präsenzkultur, Vereinbarkeit. Vary how you express opinions (aus meiner Sicht, es ist fraglich, ob …, ich gebe zu bedenken, dass …) and keep a neutral, objective style.",
+          "de": "Verwenden Sie präzisen, sachlichen Wortschatz zum Thema, zum Beispiel Anonymität, Meinungsfreiheit, Hassrede, Strafverfolgung oder mobiles Arbeiten, Rechtsanspruch, Präsenzkultur, Vereinbarkeit. Variieren Sie Ihre Meinungsäußerungen (aus meiner Sicht, es ist fraglich, ob …, ich gebe zu bedenken, dass …) und bleiben Sie durchgehend sachlich."
+        },
+        {
+          "en": "Show confident C1 structures: nominal style (die Einführung einer Klarnamenpflicht), passive with modal verbs (müsste gesetzlich geregelt werden), Konjunktiv II for hypotheses (Ein solcher Anspruch würde … bewirken) and correctly punctuated subordinate and infinitive clauses. Check comma placement and verb position before handing in.",
+          "de": "Zeigen Sie sichere C1-Strukturen: Nominalstil (die Einführung einer Klarnamenpflicht), Passiv mit Modalverben (müsste gesetzlich geregelt werden), Konjunktiv II für Hypothesen (Ein solcher Anspruch würde … bewirken) und korrekt mit Kommas abgetrennte Neben- und Infinitivsätze. Prüfen Sie vor der Abgabe Kommasetzung und Verbstellung."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie haben in der Vorbereitungszeit eines von zwei Themen ausgewählt und eine kurze Präsentation vorbereitet. Präsentieren Sie Ihr Thema etwa drei Minuten lang. Ihr Partner / Ihre Partnerin hört zu und stellt danach Fragen.",
+        "materials": [
+          {
+            "title": "Thema A: Lebenslanges Lernen – Chance oder Dauerdruck?",
+            "points": [
+              "Gründe, warum Weiterbildung im Berufsleben immer wichtiger wird",
+              "Formen des Lernens nach Schule und Ausbildung",
+              "Hindernisse, z. B. Zeit, Kosten, Familie, Alter",
+              "Situation in Ihrem Heimatland",
+              "Ihre persönliche Einschätzung und ein Fazit"
+            ]
+          },
+          {
+            "title": "Thema B: Einsamkeit – ein unterschätztes gesellschaftliches Problem?",
+            "points": [
+              "Wer von Einsamkeit besonders betroffen ist",
+              "Ursachen und Folgen für Gesundheit und Gesellschaft",
+              "Mögliche Gegenmaßnahmen von Staat, Kommunen und Nachbarschaft",
+              "Situation in Ihrem Heimatland",
+              "Ihre persönliche Einschätzung und ein Fazit"
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1A, der Präsentation. Sie haben eines der beiden Themen gewählt. Bitte nennen Sie zuerst Ihr Thema und präsentieren Sie es dann etwa drei Minuten lang. Denken Sie an eine Einleitung und einen Schluss. Ihr Partner hört zu und stellt Ihnen anschließend Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Yusuf",
+          "gender": "m",
+          "profile": "Yusuf ist 51 und arbeitet als Personalentwickler bei einer Versicherung in Stuttgart, wo er Weiterbildungen für die Belegschaft plant. In seiner Freizeit besucht er ehrenamtlich ältere Menschen, die allein leben. Er hört der Präsentation aufmerksam zu und stellt danach ein bis zwei präzise, kritische Anschlussfragen."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Signal your structure clearly („Zunächst möchte ich …, im Anschluss daran …“, „Damit wäre ich beim nächsten Punkt …“, „Zusammenfassend lässt sich sagen …“) and use precise topic vocabulary (Weiterbildungsbereitschaft, Qualifizierung; soziale Isolation, Vereinsamung) instead of general words.",
+          "de": "Mach deine Gliederung deutlich („Zunächst möchte ich …, im Anschluss daran …“, „Damit wäre ich beim nächsten Punkt …“, „Zusammenfassend lässt sich sagen …“) und benutze präzisen Themenwortschatz (Weiterbildungsbereitschaft, Qualifizierung; soziale Isolation, Vereinsamung) statt allgemeiner Wörter."
+        },
+        {
+          "en": "Name your topic, give a short introduction with an outline, work through all five guiding points with examples (including your home country) and end with a clear conclusion; then answer Yusuf's follow-up questions in detail.",
+          "de": "Nenne dein Thema, gib eine kurze Einleitung mit Gliederung, behandle alle fünf Leitpunkte mit Beispielen (auch zu deinem Heimatland) und schließ mit einem klaren Fazit; beantworte dann Yusufs Anschlussfragen ausführlich."
+        },
+        {
+          "en": "Use complex structures accurately: nominal style („die Bereitschaft zur Weiterbildung“), the passive with modal verbs, relative clauses with prepositions („Menschen, mit denen …“) and the genitive after angesichts, infolge and aufgrund.",
+          "de": "Benutze komplexe Strukturen korrekt: Nominalstil („die Bereitschaft zur Weiterbildung“), Passiv mit Modalverben, Relativsätze mit Präposition („Menschen, mit denen …“) und den Genitiv nach angesichts, infolge und aufgrund."
+        },
+        {
+          "en": "Present freely from notes, not from a script; vary pace and emphasis and pause briefly between sections so your structure can be heard.",
+          "de": "Präsentiere frei nach Stichpunkten, nicht vom Blatt; variiere Tempo und Betonung und mach zwischen den Abschnitten kurze Pausen, damit deine Gliederung hörbar wird."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Ihre Partnerin hat gerade eine Präsentation zum Thema „Teilen statt besitzen – die Sharing Economy“ gehalten. Sie haben sich dabei Notizen gemacht. Fassen Sie die Präsentation etwa zwei Minuten lang zusammen und stellen Sie mindestens eine Anschlussfrage.",
+        "materials": [
+          {
+            "title": "Ihre Notizen zur Präsentation „Teilen statt besitzen“",
+            "points": [
+              "Einstieg: Eine private Bohrmaschine wird im Durchschnitt nur wenige Minuten im ganzen Leben benutzt.",
+              "Formen: Carsharing, Leihräder und E-Roller, Werkzeugverleih unter Nachbarn, Kleidertausch, Ferienwohnungen über Plattformen.",
+              "Vorteile: weniger Ressourcenverbrauch, geringere Kosten für Einzelne, neue Kontakte in der Nachbarschaft.",
+              "Probleme: Ferienwohnungen verdrängen Mietwohnungen, E-Roller blockieren Gehwege, Plattformen verdienen mit, ohne Verantwortung zu übernehmen.",
+              "Fazit der Partnerin: Teilen ist sinnvoll, aber Städte müssen klare Regeln für kommerzielle Anbieter setzen."
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 1B. Ihre Partnerin hat gerade über das Thema „Teilen statt besitzen“ gesprochen. Fassen Sie bitte die wichtigsten Punkte ihrer Präsentation etwa zwei Minuten lang zusammen. Stellen Sie danach mindestens eine Anschlussfrage. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Leonie",
+          "gender": "f",
+          "profile": "Leonie ist 33 und arbeitet als Stadtplanerin in Bremen, wo sie Konzepte für Carsharing-Stellplätze und Leihradstationen entwickelt. Sie hat gerade die Präsentation gehalten, deren Inhalt in den Notizen steht. Sie beantwortet Anschlussfragen sachkundig und mit Beispielen aus ihrer Arbeit und korrigiert freundlich, wenn etwas falsch wiedergegeben wird."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Report with varied verbs („Du hast hervorgehoben / erläutert / zu bedenken gegeben, dass …“) and introduce your question with „Mich würde noch interessieren, …“ or „Ein Punkt ist mir nicht ganz klar geworden: …“.",
+          "de": "Gib die Aussagen mit abwechslungsreichen Verben wieder („Du hast hervorgehoben / erläutert / zu bedenken gegeben, dass …“) und leite deine Frage mit „Mich würde noch interessieren, …“ oder „Ein Punkt ist mir nicht ganz klar geworden: …“ ein."
+        },
+        {
+          "en": "Summarise all five parts of Leonie's talk (the drill example, the forms of sharing, the advantages, the problems and her conclusion) accurately and in your own words, then ask at least one follow-up question that goes beyond what she said.",
+          "de": "Fasse alle fünf Teile von Leonies Vortrag (das Beispiel der Bohrmaschine, die Formen des Teilens, die Vorteile, die Probleme und ihr Fazit) genau und mit eigenen Worten zusammen und stell dann mindestens eine Anschlussfrage, die über das Gesagte hinausgeht."
+        },
+        {
+          "en": "Keep the tenses consistent (Perfekt for what your partner said) and use dass-clauses or indirect speech correctly; an indirect question ends with the verb („…, wie Städte solche Regeln durchsetzen könnten“).",
+          "de": "Bleib bei den Zeiten konsequent (Perfekt für das, was deine Partnerin gesagt hat) und benutze dass-Sätze oder indirekte Rede korrekt; eine indirekte Frage endet mit dem Verb („…, wie Städte solche Regeln durchsetzen könnten“)."
+        },
+        {
+          "en": "Speak fluently and in your own rhythm; stress the key points so your partner hears what you consider most important.",
+          "de": "Sprich flüssig und in deinem eigenen Rhythmus; betone die Kernpunkte, damit deine Partnerin hört, was du für am wichtigsten hältst."
+        }
+      ]
+    },
+    "sprechen-3": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie diskutieren mit Ihrem Partner / Ihrer Partnerin über die Frage: „Sollte privates Silvesterfeuerwerk verboten werden?“ Tauschen Sie Argumente aus und gehen Sie auf die Argumente Ihres Partners / Ihrer Partnerin ein.",
+        "materials": [
+          {
+            "title": "Diskussionsthema: Ein Verbot für privates Feuerwerk?",
+            "points": [
+              "Verletzungen und Belastung von Rettungsdiensten und Krankenhäusern",
+              "Feinstaub, Müll und Stress für Haus- und Wildtiere",
+              "Tradition, Lebensfreude und persönliche Freiheit",
+              "Folgen für Händler und Hersteller",
+              "Alternativen: zentrale Feuerwerke, Lichtshows, Verbotszonen"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2, der Diskussion. Das Thema lautet: „Sollte privates Silvesterfeuerwerk verboten werden?“ Diskutieren Sie bitte etwa sechs Minuten mit Ihrem Partner darüber. Tauschen Sie Argumente aus und gehen Sie auf die Argumente Ihres Partners ein. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Tobias",
+          "gender": "m",
+          "profile": "Tobias ist 42 und führt in Nürnberg ein Geschäft für Schreibwaren und Partybedarf, in dem er jedes Jahr kurz vor Silvester auch Feuerwerk verkauft. Er ist gegen ein Verbot, weil er darin eine Bevormundung sieht und die Tradition für wichtig hält; Verbotszonen in Innenstädten hält er allerdings für vertretbar. Er argumentiert lebhaft, aber fair, und lässt sich von guten Argumenten auch teilweise überzeugen."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Use a wide range of discussion phrases: „Ich bin der festen Überzeugung, dass …“, „Da muss ich dir widersprechen …“, „Das mag für … gelten, aber …“, „Könnten wir uns vielleicht darauf einigen, dass …?“.",
+          "de": "Benutze vielfältige Redemittel zum Diskutieren: „Ich bin der festen Überzeugung, dass …“, „Da muss ich dir widersprechen …“, „Das mag für … gelten, aber …“, „Könnten wir uns vielleicht darauf einigen, dass …?“."
+        },
+        {
+          "en": "Take a clear position on a ban, support it with several arguments and examples (injuries, emergency services, pets, tradition), respond directly to Tobias's points about freedom and tradition, and work towards a nuanced conclusion, for example on no-firework zones.",
+          "de": "Bezieh klar Stellung zu einem Verbot, stütze deine Position mit mehreren Argumenten und Beispielen (Verletzungen, Rettungsdienste, Tiere, Tradition), geh direkt auf Tobias' Punkte zu Freiheit und Tradition ein und arbeite auf ein differenziertes Fazit hin, etwa zu Verbotszonen."
+        },
+        {
+          "en": "Use the Konjunktiv II for hypotheses („Wenn es ein Verbot gäbe, würden …“), the passive („Es sollte stärker kontrolliert werden“) and two-part connectors (zwar … aber, sowohl … als auch) with correct word order.",
+          "de": "Benutze den Konjunktiv II für Hypothesen („Wenn es ein Verbot gäbe, würden …“), das Passiv („Es sollte stärker kontrolliert werden“) und zweiteilige Konnektoren (zwar … aber, sowohl … als auch) mit korrekter Wortstellung."
+        },
+        {
+          "en": "Speak fluently and naturally; use intonation to mark contrasts and to show clearly when you are taking up your partner's argument.",
+          "de": "Sprich flüssig und natürlich; zeig mit der Intonation Gegensätze und mach hörbar, wenn du das Argument deines Partners aufgreifst."
+        }
+      ]
+    }
+  }
+}

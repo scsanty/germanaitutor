@@ -74,13 +74,33 @@ export function parseClozeAnswer(raw: unknown, c: ClozeContent): ClozeAnswer | n
   return ok ? { type: 'cloze', values: a.values as (string | number | null)[] } : null;
 }
 
+// Exam typed gaps (the Schreiben forms) are graded loosely (`loose`): case, trailing punctuation, spacing and the
+// ae/oe/ue/ss spellings never cost a point (final review I1). Curriculum cloze keeps the strict gradeFillBlank,
+// where case can be the thing being taught.
+const FOLD: Record<string, string> = { ä: 'ae', ö: 'oe', ü: 'ue', ß: 'ss' };
+function looseForm(text: string): string {
+  return text
+    .normalize('NFC')
+    .toLocaleLowerCase('de-DE')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/[.!?,;:]+$/, '')
+    .trim()
+    .replace(/[äöüß]/g, (ch) => FOLD[ch]);
+}
+function typedCorrect(g: { answer: string; variants?: string[] }, given: string, loose: boolean): boolean {
+  if (!loose) return gradeFillBlank({ textWithBlank: '___', correctAnswer: g.answer, acceptableVariants: g.variants }, given) === 'correct';
+  const v = looseForm(given);
+  return v !== '' && [g.answer, ...(g.variants ?? [])].some((a) => looseForm(a) === v);
+}
+
 // Each gap on its own: the same bank word may be right for two gaps (Review Focus 3).
-export function gradeCloze(c: ClozeContent, a: ClozeAnswer): { itemResults: boolean[] } {
+export function gradeCloze(c: ClozeContent, a: ClozeAnswer, opts: { looseTyped?: boolean } = {}): { itemResults: boolean[] } {
   return {
     itemResults: c.gaps.map((g, i) => {
       const v = a.values[i];
       if (v === null) return false;
-      if (g.mode === 'typed') return gradeFillBlank({ textWithBlank: '___', correctAnswer: g.answer, acceptableVariants: g.variants }, String(v)) === 'correct';
+      if (g.mode === 'typed') return typedCorrect(g, String(v), opts.looseTyped === true);
       return g.mode === 'select' ? v === g.correctIndex : v === g.answer;
     }),
   };

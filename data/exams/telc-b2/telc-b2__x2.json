@@ -1,0 +1,938 @@
+{
+  "examId": "telc-b2__x2",
+  "formatId": "telc-b2",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "In einer Supermarktfiliale in Hohenwalde geht es an Kasse drei seit März ausdrücklich langsamer zu. Dort dürfen sich Kundinnen und Kunden beim Bezahlen Zeit lassen und mit der Kassiererin ein paar Worte wechseln – über das Wetter, die Enkel oder das Rezept für das Sonntagsessen. Die Idee hatte eine Mitarbeiterin, der aufgefallen war, dass viele ältere Stammkunden allein leben und an manchen Tagen außer ihr kaum mit jemandem sprechen. Wer es eilig hat, stellt sich einfach an einer der anderen Kassen an. Die Filialleitung ist von dem Angebot überzeugt: Die langsame Kasse ist fast immer besetzt, und Beschwerden über längere Wartezeiten hat es bisher nicht gegeben.",
+          "Am Lessing-Gymnasium in Talbach beginnt der Unterricht für die Oberstufe seit einem Jahr nicht mehr um acht, sondern erst um neun Uhr. Die Schulleitung beruft sich auf Schlafforscher, nach denen sich die innere Uhr von Jugendlichen in der Pubertät nach hinten verschiebt: Sie werden abends später müde und sind am frühen Morgen kaum aufnahmefähig. Die erste Bilanz fällt positiv aus. Es kommen deutlich weniger Schülerinnen und Schüler zu spät, und viele Lehrkräfte berichten, dass in der ersten Stunde mehr mitgearbeitet wird. Ganz ohne Nachteile ist das Modell allerdings nicht: Der Nachmittagsunterricht dauert länger, und der Busverkehr musste neu geplant werden.",
+          "In fast jedem Haushalt liegen alte Handys, die niemand mehr benutzt. Der Landkreis Wiesenau hat deshalb im Herbst eine Sammelaktion gestartet: In Rathäusern, Schulen und Büchereien standen Boxen, in die man ausgediente Geräte werfen konnte. Denn in den Handys stecken wertvolle Rohstoffe wie Gold, Silber und Kupfer, die sich zurückgewinnen lassen. Damit niemand um seine Fotos und Nachrichten fürchten muss, werden alle Daten von einem zertifizierten Fachbetrieb gelöscht. Für jedes abgegebene Gerät spendet der Kreis außerdem einen Euro für die Aufforstung des Stadtwalds. Am Ende kamen mehr als 12.000 Handys zusammen – dreimal so viele, wie die Organisatoren erwartet hatten.",
+          "Die trockenen Sommer der letzten Jahre haben den jungen Bäumen an den Straßen von Kirchhain schwer zugesetzt. Die städtischen Gärtner schaffen es nicht, alle regelmäßig zu wässern. Nun bittet die Stadt die Bürgerinnen und Bürger um Hilfe: Wer eine Patenschaft für einen Baum vor seinem Haus übernimmt, bekommt kostenlos einen Bewässerungssack, der das Wasser langsam an die Wurzeln abgibt. Die Paten verpflichten sich, den Sack in heißen Wochen ein- bis zweimal zu füllen. Für das Schneiden der Bäume und für Schäden bleibt dagegen weiterhin die Stadt zuständig. Inzwischen haben sich über 900 Freiwillige gemeldet, viele von ihnen gemeinsam mit ihren Nachbarn.",
+          "Als der Wirt des „Goldenen Hirschen“ in Oberried im letzten Jahr in den Ruhestand ging, drohte dem Dorf ein großer Verlust: Die Gaststätte war der letzte Ort, an dem sich Vereine, Stammtische und Familienfeiern treffen konnten. Einen Nachfolger fand der Wirt nicht. Daraufhin gründeten rund 200 Einwohnerinnen und Einwohner eine Genossenschaft, kauften das Gebäude mit ihren Anteilen und renovierten es in vielen Arbeitsstunden selbst. Seit dem Frühjahr ist das Gasthaus wieder geöffnet. Eine angestellte Köchin kümmert sich um die Küche, beim Ausschank helfen Mitglieder ehrenamtlich. Gewinn soll das Gasthaus nicht machen, wichtig ist den Mitgliedern nur, dass es sich selbst trägt."
+        ],
+        "targets": [
+          "Schätze aus der Schublade",
+          "Supermärkte setzen auf Kassen ohne Personal",
+          "Schüler fordern mehr Mitsprache beim Stundenplan",
+          "Eine Kasse für Zeit und Gespräche",
+          "Gaststätten müssen früher schließen",
+          "Ein Dorf rettet seinen Treffpunkt",
+          "Stadt lässt kranke Bäume fällen",
+          "Ausgeschlafen in den Unterricht",
+          "Neue Handys bald nur mit austauschbarem Akku",
+          "Nachbarn greifen zur Gießkanne"
+        ],
+        "answers": [
+          3,
+          7,
+          0,
+          9,
+          5
+        ],
+        "allowNone": false
+      },
+      "explanations": [
+        {
+          "en": "Text 1: at till three customers may take their time and chat with the cashier, because many older regulars live alone: headline d. Headline b is wrong: the till is staffed – the cashier is the point of the idea.",
+          "de": "Text 1: An Kasse drei dürfen sich Kunden Zeit lassen und „mit der Kassiererin ein paar Worte wechseln“, weil viele ältere Stammkunden allein leben: Überschrift d. Überschrift b ist falsch: Die Kasse ist besetzt – gerade die Kassiererin ist der Sinn der Idee."
+        },
+        {
+          "en": "Text 2: lessons for the upper school now start at nine because teenagers are \"am frühen Morgen kaum aufnahmefähig\": headline h. Headline c is wrong: the idea came from the head of the school, not from students' demands.",
+          "de": "Text 2: Der Unterricht der Oberstufe beginnt jetzt um neun, weil Jugendliche „am frühen Morgen kaum aufnahmefähig“ sind: Überschrift h. Überschrift c ist falsch: Die Schulleitung hat das Modell eingeführt, von Forderungen der Schüler ist keine Rede."
+        },
+        {
+          "en": "Text 3: old phones lying unused at home contain \"wertvolle Rohstoffe wie Gold, Silber und Kupfer\": headline a (treasures from the drawer). Headline i is wrong: batteries are not mentioned.",
+          "de": "Text 3: In alten Handys, die zu Hause herumliegen, stecken „wertvolle Rohstoffe wie Gold, Silber und Kupfer“: Überschrift a. Überschrift i ist falsch: Von Akkus ist keine Rede."
+        },
+        {
+          "en": "Text 4: residents become tree sponsors and fill a watering bag for the tree in front of their house, often together with their neighbours: headline j. Headline g is wrong: the city wants to save the young trees, not cut them down.",
+          "de": "Text 4: Bürgerinnen und Bürger übernehmen eine Patenschaft und füllen den Bewässerungssack für den Baum vor ihrem Haus, oft „gemeinsam mit ihren Nachbarn“: Überschrift j. Überschrift g ist falsch: Die Stadt will die jungen Bäume retten, nicht fällen."
+        },
+        {
+          "en": "Text 5: the villagers bought the last inn, \"der letzte Ort, an dem sich Vereine, Stammtische und Familienfeiern treffen konnten\", through a cooperative: headline f. Headline e is wrong: opening hours are not mentioned.",
+          "de": "Text 5: Die Einwohner kaufen über eine Genossenschaft das Gasthaus, „der letzte Ort, an dem sich Vereine, Stammtische und Familienfeiern treffen konnten“: Überschrift f. Überschrift e ist falsch: Von Öffnungszeiten ist keine Rede."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Vom Bankschalter in den Führerstand\n\nWenn Markus Feldmann morgens um halb fünf seinen Regionalzug aus dem Depot fährt, schläft der größte Teil der Stadt noch. Vor drei Jahren hätte sich der 46-Jährige nicht vorstellen können, einmal einen Zug zu steuern. Damals saß er noch in einem Anzug am Schalter einer Bankfiliale in Kassel, wo er nach seiner Ausbildung fast zwanzig Jahre lang Kundinnen und Kunden beraten hatte.\n\nDie Wende kam, als die Bank ankündigte, seine Filiale zu schließen. Entlassen wurde Feldmann zwar nicht, doch man bot ihm nur eine Stelle in der telefonischen Kundenberatung an. „Den ganzen Tag mit Headset vor dem Bildschirm sitzen und Gespräche nach Zeitvorgabe führen – das wollte ich auf keinen Fall“, erzählt er. Zufällig sah er kurz darauf ein Plakat, mit dem ein regionales Eisenbahnunternehmen Quereinsteiger suchte. Er bewarb sich, bestand den Eignungstest und begann wenige Monate später mit der Umschulung.\n\nDie Ausbildung dauerte elf Monate. Das Unternehmen übernahm die Kosten vollständig und zahlte ihm von Anfang an ein Gehalt, wenn auch ein deutlich niedrigeres als in der Bank. Die Technik der Fahrzeuge, die viele für den schwierigsten Teil halten, machte Feldmann wenig Sorgen. „Viel mühsamer war es, die vielen Vorschriften und Signale auswendig zu lernen. Da sitzt man abends am Küchentisch wie ein Schüler vor der Prüfung.“ Die Fahrten im Simulator, bei denen Störungen und Notfälle geübt werden, hätten ihm dagegen sogar Spaß gemacht.\n\nFeldmann ist kein Einzelfall. Nach Angaben der Verkehrswissenschaftlerin Dr. Sabine Hollerbach fehlen in Deutschland mehrere tausend Lokführerinnen und Lokführer, und viele der heutigen Beschäftigten gehen in den nächsten Jahren in Rente. „Ohne Quereinsteiger ist dieser Mangel nicht zu bewältigen“, sagt sie. Allerdings beobachte sie auch, dass ein erheblicher Teil der Umschüler in den ersten zwei Jahren wieder aufhöre. „Viele unterschätzen, was Schichtdienst bedeutet: Arbeit am Wochenende, an Feiertagen und zu Uhrzeiten, zu denen andere schlafen.“\n\nAuch Feldmann kennt diese Seite des Berufs. Gemeinsame Wochenenden mit seiner Frau und den beiden Kindern sind seltener geworden, und an das frühe Aufstehen musste er sich erst gewöhnen. Trotzdem bereut er den Wechsel nicht. „Ich habe zum ersten Mal seit Jahren das Gefühl, etwas Sinnvolles zu tun“, sagt er. „Und wenn ich morgens die Sonne über den Feldern aufgehen sehe, möchte ich mit niemandem in einem Büro tauschen.“ Seinen früheren Kollegen in der Bank rät er, keine Angst vor einem Neuanfang zu haben – auch nicht mit Mitte vierzig.",
+        "questions": [
+          {
+            "question": "Warum hat Markus Feldmann seinen Beruf in der Bank aufgegeben?",
+            "options": [
+              "Er hatte seine Stelle verloren.",
+              "Er wollte mehr Geld verdienen.",
+              "Die neue Tätigkeit, die ihm angeboten wurde, gefiel ihm nicht."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Wie wurde die Umschulung finanziert?",
+            "options": [
+              "Das Eisenbahnunternehmen bezahlte die Ausbildung und ein Gehalt.",
+              "Feldmann musste einen Teil der Kosten selbst übernehmen.",
+              "Er bekam während der Ausbildung so viel wie früher in der Bank."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was fand Feldmann in der Ausbildung besonders anstrengend?",
+            "options": [
+              "Die Technik der Fahrzeuge zu verstehen.",
+              "Sich die zahlreichen Regeln und Signale einzuprägen.",
+              "Notfälle im Simulator zu üben."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was sagt Dr. Sabine Hollerbach über Quereinsteiger?",
+            "options": [
+              "Sie bleiben dem Beruf meist länger treu als junge Berufsanfänger.",
+              "Um den Mangel an Lokführern zu beheben, sind sie kaum nötig.",
+              "Viele geben den Beruf wegen der Arbeitszeiten schon nach kurzer Zeit wieder auf."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Wie beurteilt Feldmann seinen Wechsel heute?",
+            "options": [
+              "Er ist zufrieden, obwohl er auf manches verzichten muss.",
+              "Er überlegt, wieder in die Bank zurückzugehen.",
+              "Er findet, dass sich am Familienleben nichts geändert hat."
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "He was not dismissed (\"Entlassen wurde Feldmann zwar nicht\"); the bank only offered him a job in telephone customer service, and \"das wollte ich auf keinen Fall\".",
+          "de": "Er wurde nicht entlassen („Entlassen wurde Feldmann zwar nicht“); die Bank bot ihm nur eine Stelle in der telefonischen Kundenberatung an, und „das wollte ich auf keinen Fall“."
+        },
+        {
+          "en": "\"Das Unternehmen übernahm die Kosten vollständig und zahlte ihm von Anfang an ein Gehalt\" – but a clearly lower one than at the bank, so c is wrong.",
+          "de": "„Das Unternehmen übernahm die Kosten vollständig und zahlte ihm von Anfang an ein Gehalt“ – allerdings ein deutlich niedrigeres als in der Bank, also ist c falsch."
+        },
+        {
+          "en": "The technology worried him little; \"Viel mühsamer war es, die vielen Vorschriften und Signale auswendig zu lernen.\" The simulator was even fun.",
+          "de": "Die Technik machte ihm wenig Sorgen; „Viel mühsamer war es, die vielen Vorschriften und Signale auswendig zu lernen.“ Der Simulator machte ihm sogar Spaß."
+        },
+        {
+          "en": "She observes that \"ein erheblicher Teil der Umschüler in den ersten zwei Jahren wieder aufhöre\" because many underestimate shift work. Option b is wrong: \"Ohne Quereinsteiger ist dieser Mangel nicht zu bewältigen\"; nothing is said about how long they stay compared with young starters (a).",
+          "de": "Sie beobachtet, dass „ein erheblicher Teil der Umschüler in den ersten zwei Jahren wieder aufhöre“, weil viele den Schichtdienst unterschätzen. Antwort b ist falsch: „Ohne Quereinsteiger ist dieser Mangel nicht zu bewältigen“; über einen Vergleich mit jungen Berufsanfängern (a) sagt sie nichts."
+        },
+        {
+          "en": "Weekends with the family have become rarer, \"Trotzdem bereut er den Wechsel nicht.\"",
+          "de": "Gemeinsame Wochenenden mit der Familie sind seltener geworden, „Trotzdem bereut er den Wechsel nicht.“"
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Ihr Neffe ist siebzehn, liebt Tiere und möchte in den Sommerferien einige Wochen lang Geld verdienen.",
+          "Ein Freund ist gelernter Koch, möchte aber künftig weder abends noch am Wochenende arbeiten.",
+          "Sie studieren Informatik und suchen eine Stelle neben dem Studium, bei der Sie überwiegend von zu Hause aus arbeiten können.",
+          "Ihre Nachbarin ist Rentnerin, fährt sehr gern Auto und möchte sich damit ein paar Stunden pro Woche etwas dazuverdienen.",
+          "Ein Bekannter ist Fotograf und sucht eine feste Vollzeitstelle bei einer Zeitung oder Zeitschrift.",
+          "Ihre Schwester spricht fließend Spanisch und Deutsch und möchte gelegentlich zu Hause Texte übersetzen.",
+          "Ein Kollege möchte sich am Wochenende als Kellner etwas dazuverdienen, hat aber noch nie in der Gastronomie gearbeitet.",
+          "Ihre Freundin ist Erzieherin und sucht eine Teilzeitstelle, bei der sie nur vormittags arbeitet.",
+          "Eine junge Mutter aus Ihrem Haus möchte werktags abends arbeiten, wenn ihr Mann die Kinder betreut.",
+          "Ihr Sohn hat gerade Abitur gemacht und möchte vor dem Studium ein Jahr lang Menschen mit Behinderung unterstützen."
+        ],
+        "targets": [
+          "Restaurant Zur Linde sucht ab sofort einen Koch / eine Köchin für den Abendservice, Dienstag bis Sonntag von 17 bis 23 Uhr. Übertarifliche Bezahlung und ein junges, motiviertes Team warten auf Sie!",
+          "Kita Sonnenblume: Wir suchen eine staatlich anerkannte Erzieherin / einen Erzieher in Teilzeit (25 Stunden). Arbeitszeit montags bis freitags von 7.30 bis 12.30 Uhr. Wir freuen uns auf Ihre Bewerbung!",
+          "Feiern & Genießen Eventcatering: Für Hochzeiten und Firmenfeiern suchen wir Servicekräfte, die samstags und sonntags flexibel einsetzbar sind. Keine Erfahrung nötig – wir schulen Sie vor dem ersten Einsatz.",
+          "Pixelfabrik Software: Wir suchen Werkstudierende (m/w/d) aus Informatik oder Wirtschaftsinformatik für 15–20 Stunden pro Woche. Du arbeitest fast ausschließlich im Homeoffice und kommst nur einmal im Monat zum Teamtreffen.",
+          "Fotostudio Augenblick sucht eine Aushilfe für Passbilder und Bewerbungsfotos, samstags von 9 bis 14 Uhr. Ideal für Fotografinnen und Fotografen, die sich etwas dazuverdienen möchten.",
+          "Fahrdienst „Mobil im Alter“: Wir bringen Seniorinnen und Senioren zum Arzt oder zum Einkaufen und suchen dafür Fahrerinnen und Fahrer auf Minijob-Basis. Führerschein Klasse B genügt, Rentnerinnen und Rentner sind herzlich willkommen.",
+          "Lebenshilfe Werkstätten: Freiwilliges Soziales Jahr ab 1. September! Begleite Menschen mit Behinderung bei der Arbeit und in der Freizeit. Wir bieten Taschengeld, Seminare und ein herzliches Team.",
+          "Hort am Stadtpark sucht pädagogische Fachkraft für die Nachmittagsbetreuung von Grundschulkindern, Teilzeit, montags bis freitags von 12 bis 17 Uhr.",
+          "Reiterhof Sonnenwiese: Für Juli und August suchen wir Ferienhelferinnen und Ferienhelfer ab 16 Jahren für die Stallarbeit und die Versorgung unserer Pferde. Mindestens drei Wochen, gute Bezahlung.",
+          "Übersetzungsbüro Lingua Plus sucht freiberufliche Übersetzerinnen und Übersetzer für Spanisch–Deutsch. Sie bestimmen selbst, wie viele Aufträge Sie annehmen, und arbeiten bequem von zu Hause aus.",
+          "Gebäudereinigung Glanz & Co: Für die Reinigung von Büros suchen wir zuverlässige Mitarbeiterinnen und Mitarbeiter. Arbeitszeit montags bis freitags von 18 bis 21 Uhr, auch ohne Vorkenntnisse.",
+          "Betriebskantine der Stadtwerke: Wir suchen einen Koch / eine Köchin in Vollzeit. Arbeitszeit montags bis freitags von 6 bis 14.30 Uhr, keine Wochenend- und Feiertagsdienste."
+        ],
+        "answers": [
+          8,
+          11,
+          3,
+          5,
+          null,
+          9,
+          2,
+          1,
+          10,
+          6
+        ],
+        "allowNone": true
+      },
+      "explanations": [
+        {
+          "en": "Ad i: a riding stable looks for holiday helpers \"ab 16 Jahren\" in July and August to look after the horses.",
+          "de": "Anzeige i: Der Reiterhof sucht für Juli und August Ferienhelfer „ab 16 Jahren“ für die Versorgung der Pferde."
+        },
+        {
+          "en": "Ad l: the works canteen offers \"keine Wochenend- und Feiertagsdienste\" and ends at 14.30. Ad a is evening work.",
+          "de": "Anzeige l: Die Kantine bietet „keine Wochenend- und Feiertagsdienste“, Feierabend ist um 14.30 Uhr. Anzeige a ist Abendarbeit."
+        },
+        {
+          "en": "Ad d: a student job for computer science students, working \"fast ausschließlich im Homeoffice\".",
+          "de": "Anzeige d: eine Werkstudentenstelle für Informatik, man arbeitet „fast ausschließlich im Homeoffice“."
+        },
+        {
+          "en": "Ad f: a driving service on a mini-job basis; \"Rentnerinnen und Rentner sind herzlich willkommen\".",
+          "de": "Anzeige f: ein Fahrdienst auf Minijob-Basis; „Rentnerinnen und Rentner sind herzlich willkommen“."
+        },
+        {
+          "en": "No ad fits (x): the photo studio in e only offers a Saturday side job, not a permanent full-time post at a newspaper.",
+          "de": "Keine Anzeige passt (x): Das Fotostudio in e bietet nur eine Aushilfe am Samstag, keine feste Vollzeitstelle bei einer Zeitung."
+        },
+        {
+          "en": "Ad j: freelance Spanish–German translators who decide how many jobs they take and work \"von zu Hause aus\".",
+          "de": "Anzeige j: freiberufliche Übersetzer für Spanisch–Deutsch, die selbst bestimmen, wie viele Aufträge sie annehmen, und „von zu Hause aus“ arbeiten."
+        },
+        {
+          "en": "Ad c: waiting staff for weddings and company parties on Saturdays and Sundays; \"Keine Erfahrung nötig\".",
+          "de": "Anzeige c: Servicekräfte für Hochzeiten und Firmenfeiern samstags und sonntags; „Keine Erfahrung nötig“."
+        },
+        {
+          "en": "Ad b: the nursery job is part-time from 7.30 to 12.30. Ad h is in the afternoon.",
+          "de": "Anzeige b: Die Kita-Stelle ist Teilzeit von 7.30 bis 12.30 Uhr. Anzeige h ist am Nachmittag."
+        },
+        {
+          "en": "Ad k: office cleaning on weekdays from 6 to 9 pm, \"auch ohne Vorkenntnisse\". The catering in c is at weekends.",
+          "de": "Anzeige k: Büroreinigung montags bis freitags von 18 bis 21 Uhr, „auch ohne Vorkenntnisse“. Das Catering in c ist am Wochenende."
+        },
+        {
+          "en": "Ad g: a voluntary social year in which you accompany \"Menschen mit Behinderung\".",
+          "de": "Anzeige g: ein Freiwilliges Soziales Jahr, in dem man „Menschen mit Behinderung“ begleitet."
+        }
+      ]
+    },
+    "sprachbausteine-1": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Sehr geehrte Damen und Herren,\n\nhiermit möchte ich Ihnen den Diebstahl meines Fahrrads melden, {{1}} am vergangenen Wochenende aus dem Keller unseres Mehrfamilienhauses gestohlen wurde. Ich bin seit vier Jahren bei Ihnen hausratversichert; meine Versicherungsnummer lautet HV 2290417.\n\nAm Freitagabend habe ich das Fahrrad wie immer im Fahrradkeller abgestellt und mit einem Bügelschloss {{2}} einem Metallgeländer befestigt. Als ich es am Montagmorgen holen wollte, um damit zur Arbeit zu fahren, war es verschwunden. Die Kellertür war aufgebrochen, und {{3}} meinem Rad fehlten auch zwei Fahrräder von Nachbarn.\n\nNoch am selben Tag habe ich den Diebstahl bei der Polizei angezeigt. Eine Kopie der Anzeige {{4}} ich diesem Schreiben bei. Es handelt sich um ein schwarzes Trekkingrad der Marke Velora, {{5}} ich vor zwei Jahren für 1.150 Euro gekauft habe. Die Rechnung habe ich zum Glück aufbewahrt, {{6}} ich Ihnen den Kaufpreis problemlos nachweisen kann.\n\nIch bitte Sie, mir mitzuteilen, {{7}} Sie mir den vollen Kaufpreis erstatten oder nur den heutigen Wert des Fahrrads. Da ich täglich mit dem Rad zur Arbeit fahre, bin ich dringend {{8}} ein neues angewiesen. Sollten Sie weitere Unterlagen benötigen, {{9}} ich sie Ihnen gern umgehend zu.\n\nFür eine schnelle Bearbeitung wäre ich Ihnen sehr {{10}}.\n\nMit freundlichen Grüßen\nJonas Reuter",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "der",
+              "das",
+              "was"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "zu",
+              "bei",
+              "an"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "neben",
+              "wegen",
+              "gegenüber"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "nehme",
+              "lege",
+              "halte"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "den",
+              "dem",
+              "das"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "sodass",
+              "obwohl",
+              "bevor"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "als",
+              "damit",
+              "ob"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "an",
+              "auf",
+              "für"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "schicke",
+              "gebe",
+              "nehme"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "danke",
+              "bedankt",
+              "dankbar"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "A relative clause about \"Fahrrad\" (neuter, subject of \"gestohlen wurde\"): \"das\" (b). \"der\" is the wrong gender, and \"was\" cannot refer to a noun like this.",
+          "de": "Relativsatz zu „Fahrrad“ (neutral, Subjekt von „gestohlen wurde“): „das“ (b). „der“ hat das falsche Genus, „was“ kann sich nicht so auf ein Nomen beziehen."
+        },
+        {
+          "en": "\"etwas an etwas befestigen\": the lock fixes the bike to the railing, \"an einem Metallgeländer\" (c).",
+          "de": "„etwas an etwas befestigen“: Das Rad wird „an einem Metallgeländer“ befestigt (c)."
+        },
+        {
+          "en": "\"neben\" + dative means \"besides\": apart from his bike, two others were missing too (a). \"wegen\" and \"gegenüber\" make no sense here.",
+          "de": "„neben“ mit Dativ heißt „zusätzlich zu“: Außer seinem Rad fehlten auch zwei andere (a). „wegen“ und „gegenüber“ ergeben hier keinen Sinn."
+        },
+        {
+          "en": "The separable verb \"beilegen\": \"Eine Kopie … lege ich diesem Schreiben bei\" (b). \"beinehmen\" and \"beihalten\" do not exist.",
+          "de": "Das trennbare Verb „beilegen“: „Eine Kopie … lege ich diesem Schreiben bei“ (b). „beinehmen“ und „beihalten“ gibt es nicht."
+        },
+        {
+          "en": "A relative clause about \"Trekkingrad\" (neuter, accusative object of \"gekauft\"): \"das\" (c).",
+          "de": "Relativsatz zu „Trekkingrad“ (neutral, Akkusativobjekt von „gekauft“): „das“ (c)."
+        },
+        {
+          "en": "Keeping the invoice has a result: he can prove the price, \"sodass\" (a). \"obwohl\" and \"bevor\" do not fit the logic.",
+          "de": "Das Aufbewahren der Rechnung hat eine Folge: Er kann den Preis nachweisen, also „sodass“ (a). „obwohl“ und „bevor“ passen nicht zur Logik."
+        },
+        {
+          "en": "An indirect yes/no question with \"oder\" – full price or only today's value: \"ob\" (c).",
+          "de": "Eine indirekte Entscheidungsfrage mit „oder“ – voller Preis oder nur der heutige Wert: „ob“ (c)."
+        },
+        {
+          "en": "\"angewiesen sein auf\" + accusative means \"to depend on\" (b).",
+          "de": "„angewiesen sein auf“ mit Akkusativ (b)."
+        },
+        {
+          "en": "The separable verb \"zuschicken\": \"schicke ich sie Ihnen … zu\" (a). \"zugeben\" means to admit and \"zunehmen\" to gain weight.",
+          "de": "Das trennbare Verb „zuschicken“: „schicke ich sie Ihnen … zu“ (a). „zugeben“ heißt gestehen, „zunehmen“ schwerer werden."
+        },
+        {
+          "en": "\"Ich wäre Ihnen dankbar\" needs the adjective \"dankbar\" (c).",
+          "de": "„Ich wäre Ihnen dankbar“ braucht das Adjektiv „dankbar“ (c)."
+        }
+      ]
+    },
+    "sprachbausteine-2": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Zu Fuß statt mit dem Elterntaxi\n\nJeden Morgen kurz vor acht bietet sich vor vielen Grundschulen das gleiche Bild: Autos halten in zweiter Reihe, Türen werden aufgerissen, und dazwischen versuchen Kinder, die Straße zu überqueren. Immer mehr Eltern fahren ihre Kinder bis direkt vor das Schultor – und {{1}} meistens aus Sorge um deren Sicherheit. Paradoxerweise sorgen gerade diese sogenannten Elterntaxis dafür, {{2}} es vor den Schulen besonders gefährlich wird.\n\nViele Städte versuchen deshalb gegenzusteuern. In Hellbrunn zum Beispiel {{3}} die Straße vor mehreren Schulen morgens für eine halbe Stunde für Autos gesperrt. Eltern, die ihre Kinder trotzdem fahren wollen, können sie an sogenannten Elternhaltestellen absetzen, {{4}} einige hundert Meter von der Schule entfernt liegen. Den letzten Teil des Weges legen die Kinder zu Fuß zurück.\n\nVerkehrsexperten begrüßen solche Maßnahmen. Kinder, die selbstständig zur Schule gehen, lernen, Gefahren im Straßenverkehr {{5}} erkennen, und kommen wacher im Unterricht an. {{6}} kommt, dass sie auf dem Schulweg Freunde treffen und sich schon vor der ersten Stunde bewegen.\n\nManche Schulen organisieren inzwischen einen „Laufbus“. Dabei holt ein Erwachsener die Kinder an festen Treffpunkten ab und begleitet sie gemeinsam zur Schule, ähnlich {{7}} ein Bus an seinen Haltestellen. Die Eltern wechseln sich mit dieser Aufgabe ab.\n\nNicht alle sind begeistert. Berufstätige Eltern klagen, dass sie ohne das Auto nicht pünktlich zur Arbeit kämen, und auf dem Land ist der Schulweg oft so lang, dass er zu Fuß kaum zu schaffen ist. {{8}} fordern Kritiker, die Regeln nicht überall gleich streng anzuwenden. Die Schulen setzen ohnehin eher {{9}} Überzeugung als auf Verbote: In Aktionswochen sammeln die Kinder Punkte für jeden Tag, an dem sie zu Fuß, mit dem Rad oder mit dem Roller kommen. Und die Erfahrung zeigt: Wer einmal {{10}} hat, wie viel Spaß der gemeinsame Weg macht, will oft gar nicht mehr gefahren werden.",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 1
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 6
+          },
+          {
+            "mode": "bank",
+            "answer": 8
+          },
+          {
+            "mode": "bank",
+            "answer": 10
+          },
+          {
+            "mode": "bank",
+            "answer": 13
+          },
+          {
+            "mode": "bank",
+            "answer": 11
+          },
+          {
+            "mode": "bank",
+            "answer": 14
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          }
+        ],
+        "bank": [
+          "obwohl",
+          "dass",
+          "wird",
+          "trotz",
+          "zwar",
+          "erlebt",
+          "die",
+          "wenn",
+          "zu",
+          "gelaufen",
+          "hinzu",
+          "deshalb",
+          "worden",
+          "wie",
+          "auf"
+        ]
+      },
+      "explanations": [
+        {
+          "en": "\"und zwar\" (namely) introduces the explanation: they drive them, namely out of worry (e).",
+          "de": "„und zwar“ leitet eine Erläuterung ein: Sie fahren sie, und zwar meistens aus Sorge (e)."
+        },
+        {
+          "en": "\"dafür sorgen, dass …\" (b). \"wenn\" and \"obwohl\" cannot follow \"dafür sorgen\".",
+          "de": "„dafür sorgen, dass …“ (b). „wenn“ und „obwohl“ können nicht auf „dafür sorgen“ folgen."
+        },
+        {
+          "en": "Passive in the present: the road \"wird … gesperrt\" (c). \"worden\" needs a form of \"sein\".",
+          "de": "Passiv im Präsens: Die Straße „wird … gesperrt“ (c). „worden“ braucht eine Form von „sein“."
+        },
+        {
+          "en": "A relative clause about \"Elternhaltestellen\" (plural, subject): \"die\" (g).",
+          "de": "Relativsatz zu „Elternhaltestellen“ (Plural, Subjekt): „die“ (g)."
+        },
+        {
+          "en": "\"lernen, … zu erkennen\": the infinitive with \"zu\" (i).",
+          "de": "„lernen, … zu erkennen“: Infinitiv mit „zu“ (i)."
+        },
+        {
+          "en": "\"Hinzu kommt, dass …\" (on top of that) adds a further advantage (k).",
+          "de": "„Hinzu kommt, dass …“ schließt einen weiteren Vorteil an (k)."
+        },
+        {
+          "en": "\"ähnlich wie\" compares the walking bus with a real bus (n).",
+          "de": "„ähnlich wie“ vergleicht den Laufbus mit einem echten Bus (n)."
+        },
+        {
+          "en": "The problems of working parents and rural families lead to a consequence: \"Deshalb\" (l). \"trotz\" is a preposition and \"obwohl\" would send the verb to the end.",
+          "de": "Die Probleme von Berufstätigen und Familien auf dem Land führen zu einer Folge: „Deshalb“ (l). „trotz“ ist eine Präposition, und nach „obwohl“ stünde das Verb am Ende."
+        },
+        {
+          "en": "\"setzen auf\" + accusative: \"eher auf Überzeugung als auf Verbote\" (o).",
+          "de": "„setzen auf“ mit Akkusativ: „eher auf Überzeugung als auf Verbote“ (o)."
+        },
+        {
+          "en": "\"Wer einmal erlebt hat, wie …\" – whoever has once experienced it (f). \"gelaufen\" takes \"sein\", not \"haben\".",
+          "de": "„Wer einmal erlebt hat, wie …“ (f). „gelaufen“ bildet das Perfekt mit „sein“, nicht mit „haben“."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Ansage f] Text 1.\n[Sprecher m] In Neustadt am Kamp gilt ab Januar eine neue Regel für Kaffee zum Mitnehmen.\n[Sprecher m] Alle Cafés und Bäckereien müssen dann wiederverwendbare Becher anbieten, für die die Kunden einen Euro Pfand bezahlen.\n[Sprecher m] Zurückgeben kann man die Becher in jedem Geschäft, das an dem System teilnimmt.\n[Sprecher m] Wer trotzdem lieber einen Einwegbecher nimmt, darf das weiterhin tun, muss dafür aber zwanzig Cent mehr bezahlen.\n[Ansage f] Text 2.\n[Sprecherin f] Nach fast dreißig Jahren fahren auf der Strecke zwischen Birkenau und Talheim wieder Personenzüge.\n[Sprecherin f] Ab Sonntag verkehren die Züge montags bis freitags stündlich, am Wochenende alle zwei Stunden.\n[Sprecherin f] Für die neue Verbindung wurden vier Bahnhöfe modernisiert und zwei neue Haltepunkte gebaut.\n[Sprecherin f] In der ersten Woche ist die Fahrt für alle Fahrgäste kostenlos.\n[Ansage f] Text 3.\n[Sprecher m] Die Stadtbibliothek Rosenau öffnet ab dem ersten März auch sonntags.\n[Sprecher m] Zwischen elf und siebzehn Uhr können Besucherinnen und Besucher dann lesen, lernen, Medien ausleihen und zurückgeben.\n[Sprecher m] Das Lesecafé im Erdgeschoss bleibt sonntags allerdings geschlossen, weil sich dafür kein Pächter gefunden hat.\n[Sprecher m] Möglich wird die Sonntagsöffnung durch zwei zusätzliche Stellen, die der Stadtrat im Herbst bewilligt hat.\n[Ansage f] Text 4.\n[Sprecherin f] In der Innenstadt von Waldkirchen dürfen Elektroroller ab sofort nur noch auf markierten Flächen abgestellt werden.\n[Sprecherin f] Davon gibt es inzwischen rund sechzig, die meisten in der Nähe von Haltestellen.\n[Sprecherin f] Wer seinen Roller woanders parkt, kann die Fahrt in der App nicht beenden, und die Miete läuft weiter.\n[Sprecherin f] Die Stadt reagiert damit auf zahlreiche Beschwerden über Roller, die auf Gehwegen herumlagen.\n[Ansage f] Text 5.\n[Sprecher m] Und zum Sport: Die Basketballer aus Lindenberg haben sich nach sechs Niederlagen in Folge von ihrem Trainer getrennt.\n[Sprecher m] Der Verein bedankte sich für die dreijährige Zusammenarbeit.\n[Sprecher m] Bis ein Nachfolger gefunden ist, übernimmt Co-Trainer Felix Brandl die Mannschaft.\n[Sprecher m] Das nächste Heimspiel findet am Samstagabend statt.",
+        "questions": [
+          {
+            "question": "In Neustadt am Kamp darf man ab Januar keinen Kaffee mehr in Einwegbechern verkaufen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "darf das weiterhin tun, muss dafür aber zwanzig Cent mehr bezahlen"
+          },
+          {
+            "question": "In der ersten Woche müssen die Fahrgäste auf der neuen Strecke nichts bezahlen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "In der ersten Woche ist die Fahrt für alle Fahrgäste kostenlos."
+          },
+          {
+            "question": "Auch das Lesecafé der Bibliothek ist künftig am Sonntag geöffnet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Das Lesecafé im Erdgeschoss bleibt sonntags allerdings geschlossen"
+          },
+          {
+            "question": "Wer einen Roller außerhalb der markierten Flächen abstellt, muss weiter bezahlen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "und die Miete läuft weiter"
+          },
+          {
+            "question": "Der Verein hat bereits einen neuen Cheftrainer verpflichtet.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Bis ein Nachfolger gefunden ist"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "False: disposable cups are still allowed – whoever prefers one \"darf das weiterhin tun\", but pays twenty cents more.",
+          "de": "Falsch: Einwegbecher bleiben erlaubt – wer einen möchte, „darf das weiterhin tun“, zahlt aber zwanzig Cent mehr."
+        },
+        {
+          "en": "True: \"In der ersten Woche ist die Fahrt für alle Fahrgäste kostenlos.\"",
+          "de": "Richtig: „In der ersten Woche ist die Fahrt für alle Fahrgäste kostenlos.“"
+        },
+        {
+          "en": "False: the library opens on Sundays, but \"Das Lesecafé im Erdgeschoss bleibt sonntags allerdings geschlossen\".",
+          "de": "Falsch: Die Bibliothek öffnet sonntags, aber „Das Lesecafé im Erdgeschoss bleibt sonntags allerdings geschlossen“."
+        },
+        {
+          "en": "True: if you park elsewhere you cannot end the ride in the app, \"und die Miete läuft weiter\".",
+          "de": "Richtig: Wer woanders parkt, kann die Fahrt nicht beenden, „und die Miete läuft weiter“."
+        },
+        {
+          "en": "False: no new coach yet – \"Bis ein Nachfolger gefunden ist\", the assistant coach takes over.",
+          "de": "Falsch: Es gibt noch keinen neuen Trainer – „Bis ein Nachfolger gefunden ist“, übernimmt der Co-Trainer."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderatorin f] Herzlich willkommen zu unserer Sendung Handwerk heute. Bei mir im Studio ist Jonas Kessler, er ist Schornsteinfeger. Herr Kessler, viele Menschen sehen in Ihnen einen Glücksbringer. Werden Sie oft darauf angesprochen?\n[Herr Kessler m] Ständig, vor allem an Silvester. Manche Leute wollen unbedingt meine Jacke berühren, weil das Glück bringen soll. Ehrlich gesagt finde ich das ganz nett.\n[Moderatorin f] Wie sind Sie zu diesem Beruf gekommen?\n[Herr Kessler m] Mein Vater war schon Schornsteinfeger, und als Jugendlicher wollte ich auf keinen Fall dasselbe machen wie er. Ich habe nach dem Abitur zwei Semester Sport studiert. Erst als ich in den Semesterferien bei ihm ausgeholfen habe, habe ich gemerkt, wie abwechslungsreich die Arbeit ist.\n[Moderatorin f] Fegen Sie heute überhaupt noch Schornsteine?\n[Herr Kessler m] Schon, aber das Kehren ist nur noch ein kleiner Teil. Die meiste Zeit verbringe ich mit Messungen. Ich prüfe, ob Heizungen zu viele Abgase ausstoßen und ob sie sicher funktionieren. Außerdem berate ich Hausbesitzer, wie sie Energie sparen können.\n[Moderatorin f] Die Arbeit auf den Dächern stelle ich mir gefährlich vor.\n[Herr Kessler m] Wir sind immer mit Seil und Gurt gesichert. Und bei Glatteis oder starkem Sturm steige ich gar nicht erst aufs Dach, dann verschiebe ich den Termin. In zwanzig Jahren hatte ich nur einen einzigen Unfall, und der war auf einer Kellertreppe.\n[Moderatorin f] Freuen sich die Leute eigentlich, wenn Sie klingeln?\n[Herr Kessler m] Die meisten schon. Aber es gibt auch Kunden, die sich über die Rechnung ärgern, weil die Prüfung gesetzlich vorgeschrieben ist. Die sagen dann: Meine Heizung läuft doch, wozu soll ich das bezahlen? Dann erkläre ich ihnen, dass eine schlecht eingestellte Heizung giftiges Kohlenmonoxid bilden kann, das man weder sieht noch riecht.\n[Moderatorin f] Haben Sie so einen Fall schon erlebt?\n[Herr Kessler m] Ja, letzten Winter bei einer älteren Dame. Die Werte waren viel zu hoch, und ich musste die Heizung sofort stilllegen. Sie war zuerst ziemlich wütend, weil es draußen eiskalt war. Ein paar Wochen später hat sie mir dann eine Karte geschrieben und sich bedankt.\n[Moderatorin f] Immer mehr Menschen bauen Wärmepumpen ein. Die brauchen keinen Schornstein. Ist das ein Problem für Ihren Beruf?\n[Herr Kessler m] Der Beruf verändert sich dadurch stark, das stimmt. Trotzdem mache ich mir um meine Zukunft keine Sorgen, denn wir prüfen inzwischen auch Wärmepumpen und Lüftungsanlagen. Dafür mussten wir allerdings eine Menge dazulernen.\n[Moderatorin f] Und tragen Sie bei der Arbeit noch den berühmten Zylinder?\n[Herr Kessler m] Den Zylinder setze ich nur noch bei festlichen Anlässen auf, zum Beispiel wenn ich zu einer Hochzeit eingeladen werde. Die schwarze Kleidung tragen wir aber nach wie vor, weil man darauf den Ruß kaum sieht.\n[Moderatorin f] Finden Sie genug Nachwuchs?\n[Herr Kessler m] Es ist schwieriger geworden, weil viele junge Leute lieber im Büro arbeiten. In unserem Betrieb haben in diesem Sommer trotzdem zwei Auszubildende angefangen, darunter eine junge Frau.\n[Moderatorin f] Was gefällt Ihnen an Ihrer Arbeit am besten?\n[Herr Kessler m] Dass ich jeden Tag woanders bin und viele Menschen kennenlerne. Und ich kann meinen Tag weitgehend selbst einteilen. Niemand schaut mir ständig über die Schulter.\n[Moderatorin f] Gibt es auch etwas, das Sie nicht mögen?\n[Herr Kessler m] Das frühe Aufstehen. Wir fangen oft schon um sechs Uhr an, weil viele Kunden vor der Arbeit zu Hause sein wollen. Daran habe ich mich bis heute nicht gewöhnt.\n[Moderatorin f] Herr Kessler, vielen Dank für das Gespräch.",
+        "questions": [
+          {
+            "question": "Als junger Mann wollte Herr Kessler nicht den Beruf seines Vaters ergreifen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "als Jugendlicher wollte ich auf keinen Fall dasselbe machen wie er"
+          },
+          {
+            "question": "Das Reinigen von Schornsteinen nimmt heute den größten Teil seiner Arbeitszeit ein.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die meiste Zeit verbringe ich mit Messungen."
+          },
+          {
+            "question": "Bei gefährlichem Wetter arbeitet Herr Kessler nicht auf dem Dach.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "bei Glatteis oder starkem Sturm steige ich gar nicht erst aufs Dach"
+          },
+          {
+            "question": "Einige Kunden finden es ärgerlich, dass sie für die Kontrolle bezahlen müssen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "die sich über die Rechnung ärgern"
+          },
+          {
+            "question": "Die ältere Dame war sofort froh, dass Herr Kessler ihre Heizung abgeschaltet hat.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Sie war zuerst ziemlich wütend"
+          },
+          {
+            "question": "Herr Kessler fürchtet, dass es wegen der Wärmepumpen für ihn bald keine Arbeit mehr gibt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Trotzdem mache ich mir um meine Zukunft keine Sorgen"
+          },
+          {
+            "question": "Bei seiner täglichen Arbeit trägt Herr Kessler keinen Zylinder.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Den Zylinder setze ich nur noch bei festlichen Anlässen auf"
+          },
+          {
+            "question": "In diesem Jahr hat der Betrieb keine neuen Auszubildenden gefunden.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "haben in diesem Sommer trotzdem zwei Auszubildende angefangen"
+          },
+          {
+            "question": "Herr Kessler schätzt, dass er bei der Arbeit viel selbst bestimmen kann.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Und ich kann meinen Tag weitgehend selbst einteilen."
+          },
+          {
+            "question": "An den frühen Arbeitsbeginn hat sich Herr Kessler mit der Zeit gewöhnt.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "Daran habe ich mich bis heute nicht gewöhnt."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "True: \"als Jugendlicher wollte ich auf keinen Fall dasselbe machen wie er\" – he first studied sport.",
+          "de": "Richtig: „als Jugendlicher wollte ich auf keinen Fall dasselbe machen wie er“ – er hat zuerst Sport studiert."
+        },
+        {
+          "en": "False: sweeping is only a small part; \"Die meiste Zeit verbringe ich mit Messungen.\"",
+          "de": "Falsch: Das Kehren ist nur ein kleiner Teil; „Die meiste Zeit verbringe ich mit Messungen.“"
+        },
+        {
+          "en": "True: in icy conditions or strong storms he does not go up on the roof and postpones the appointment.",
+          "de": "Richtig: Bei Glatteis oder starkem Sturm steigt er nicht aufs Dach und verschiebt den Termin."
+        },
+        {
+          "en": "True: some customers are annoyed about the bill because the check is required by law.",
+          "de": "Richtig: Manche Kunden ärgern sich über die Rechnung, weil die Prüfung gesetzlich vorgeschrieben ist."
+        },
+        {
+          "en": "False: she was at first quite angry because it was freezing; she only thanked him weeks later.",
+          "de": "Falsch: Sie war „zuerst ziemlich wütend“, weil es eiskalt war; bedankt hat sie sich erst Wochen später."
+        },
+        {
+          "en": "False: he is not worried about his future, because chimney sweeps now also check heat pumps.",
+          "de": "Falsch: Er macht sich keine Sorgen, weil Schornsteinfeger inzwischen auch Wärmepumpen prüfen."
+        },
+        {
+          "en": "True: he only puts on the top hat for festive occasions such as weddings.",
+          "de": "Richtig: Den Zylinder setzt er nur noch bei festlichen Anlässen wie Hochzeiten auf."
+        },
+        {
+          "en": "False: two apprentices started this summer, one of them a young woman.",
+          "de": "Falsch: In diesem Sommer haben zwei Auszubildende angefangen, darunter eine junge Frau."
+        },
+        {
+          "en": "True: he can largely plan his own day, and nobody constantly looks over his shoulder.",
+          "de": "Richtig: Er kann seinen Tag weitgehend selbst einteilen, und niemand schaut ihm ständig über die Schulter."
+        },
+        {
+          "en": "False: \"Daran habe ich mich bis heute nicht gewöhnt.\"",
+          "de": "Falsch: „Daran habe ich mich bis heute nicht gewöhnt.“"
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter station\n[Ansage f] Text 1.\n[Sprecher m] Liebe Badegäste, wegen eines Schwimmwettkampfs ist das Sportbecken heute ab sechzehn Uhr für den öffentlichen Badebetrieb gesperrt.\n[Sprecher m] Das Nichtschwimmerbecken und die Sauna bleiben wie gewohnt bis einundzwanzig Uhr geöffnet.\n[Sprecher m] Wer heute nur zum Bahnenschwimmen gekommen ist, erhält an der Kasse einen Gutschein für einen weiteren Besuch.\n[Ansage f] Text 2.\n[Sprecherin f] Liebe Kundinnen und Kunden, wegen einer technischen Störung funktionieren die Kassenautomaten in unserem Parkhaus zurzeit nicht.\n[Sprecherin f] Bitte bezahlen Sie Ihr Parkticket an der Information im Erdgeschoss.\n[Sprecherin f] Wenn Sie heute für mindestens zwanzig Euro bei uns einkaufen, ist das Parken für Sie kostenlos. Zeigen Sie dazu einfach Ihren Kassenbon an der Information vor.\n[Ansage f] Text 3.\n[Durchsage m] Sehr geehrte Besucherinnen und Besucher der Gartenmesse, bitte beachten Sie:\n[Durchsage m] Der Pendelbus zum Hauptbahnhof fährt heute nicht am Haupteingang ab, sondern am Eingang Ost.\n[Durchsage m] Die Busse fahren alle fünfzehn Minuten, der letzte um neunzehn Uhr. Mit Ihrer Eintrittskarte ist die Fahrt kostenlos.\n[Ansage f] Text 4.\n[Moderatorin f] Und jetzt zur Verkehrslage: Auf der Bundesstraße zwischen Altdorf und Seeberg ist nach einem Unfall mit einem Lastwagen die Fahrbahn in beiden Richtungen gesperrt.\n[Moderatorin f] Die Polizei rechnet damit, dass die Sperrung bis zum späten Nachmittag dauert.\n[Moderatorin f] Eine Umleitung über Kirchheim ist ausgeschildert. Dort müssen Sie mit etwa zwanzig Minuten mehr Fahrzeit rechnen.\n[Ansage f] Text 5.\n[Sprecher m] Liebe Besucherinnen und Besucher, wegen der angekündigten Gewitter schließt der Botanische Garten heute bereits um siebzehn Uhr.\n[Sprecher m] Die Gewächshäuser sind schon ab sechzehn Uhr nicht mehr zugänglich.\n[Sprecher m] Wer heute eine Tageskarte gekauft hat, kann sie an der Kasse gegen eine Karte für einen anderen Tag seiner Wahl umtauschen.",
+        "questions": [
+          {
+            "question": "Wer heute nur im Sportbecken schwimmen wollte, bekommt einen Gutschein.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "erhält an der Kasse einen Gutschein für einen weiteren Besuch"
+          },
+          {
+            "question": "Die Parkgebühren kann man im Moment direkt im Parkhaus am Automaten bezahlen.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "funktionieren die Kassenautomaten in unserem Parkhaus zurzeit nicht"
+          },
+          {
+            "question": "Der Bus zum Bahnhof fährt heute am Haupteingang der Messe ab.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 1,
+            "evidence": "fährt heute nicht am Haupteingang ab, sondern am Eingang Ost"
+          },
+          {
+            "question": "Für die gesperrte Strecke gibt es eine beschilderte Ausweichroute.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Eine Umleitung über Kirchheim ist ausgeschildert."
+          },
+          {
+            "question": "Die Gewächshäuser schließen heute noch vor dem übrigen Garten.",
+            "options": [
+              "Richtig",
+              "Falsch"
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Gewächshäuser sind schon ab sechzehn Uhr nicht mehr zugänglich."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "True: the sports pool is closed from 4 pm, and whoever only came to swim lengths gets a voucher for another visit.",
+          "de": "Richtig: Das Sportbecken ist ab sechzehn Uhr gesperrt, und wer nur zum Bahnenschwimmen gekommen ist, „erhält an der Kasse einen Gutschein“."
+        },
+        {
+          "en": "False: the pay machines in the car park are not working; tickets must be paid at the information desk.",
+          "de": "Falsch: Die Kassenautomaten im Parkhaus „funktionieren … zurzeit nicht“; man bezahlt an der Information."
+        },
+        {
+          "en": "False: today the shuttle bus leaves \"nicht am Haupteingang …, sondern am Eingang Ost\".",
+          "de": "Falsch: Der Pendelbus fährt heute „nicht am Haupteingang ab, sondern am Eingang Ost“."
+        },
+        {
+          "en": "True: \"Eine Umleitung über Kirchheim ist ausgeschildert.\"",
+          "de": "Richtig: „Eine Umleitung über Kirchheim ist ausgeschildert.“"
+        },
+        {
+          "en": "True: the garden closes at 5 pm, but the greenhouses already at 4 pm.",
+          "de": "Richtig: Der Garten schließt um siebzehn Uhr, die Gewächshäuser sind aber „schon ab sechzehn Uhr nicht mehr zugänglich“."
+        }
+      ]
+    },
+    "schreiben": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie haben in der Lokalzeitung folgende Anzeige gelesen: „Werden Sie Gästeführerin oder Gästeführer! Das Touristenbüro Bad Steinbach bildet ab Februar neue Stadtführerinnen und Stadtführer aus. Der Kurs umfasst zwölf Abende und zwei Exkursionen am Samstag; danach führen Sie Besuchergruppen gegen Honorar durch unsere Altstadt. Fremdsprachenkenntnisse sind von Vorteil. Kontakt: Helga Brunner.“ Schreiben Sie Frau Brunner eine E-Mail.",
+            "leitpunkte": [
+              "Warum Sie sich für die Ausbildung interessieren",
+              "Was Sie bereits über die Stadt wissen oder welche Erfahrungen Sie mitbringen",
+              "Welche Sprachen Sie sprechen und wann Sie Führungen übernehmen könnten",
+              "Ihre Fragen zu Kursgebühr, Prüfung und Honorar"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 150,
+              "max": 200
+            }
+          },
+          {
+            "situation": "Sie haben auf einer Internetseite folgende Anzeige gelesen: „Der Obsthof Weißenbach sucht für die Apfelernte im September und Oktober Helferinnen und Helfer. Wir bieten ein Zimmer auf dem Hof, Verpflegung und einen fairen Stundenlohn. Ein Einsatz ist auch für einzelne Wochen möglich. Bitte melden Sie sich bei Andreas Lindner.“ Schreiben Sie Herrn Lindner eine E-Mail.",
+            "leitpunkte": [
+              "Warum Sie bei der Ernte helfen möchten",
+              "In welchem Zeitraum Sie Zeit haben",
+              "Ihre Erfahrungen mit körperlicher Arbeit oder Arbeit im Freien",
+              "Ihre Fragen zu Unterkunft und Arbeitszeiten"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 150,
+              "max": 200
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Develop all four Leitpunkte in detail and refer to the ad (the course of twelve evenings from February, the harvest in September and October with a room on the farm). For the guide training, link what you know about the town and your languages to your motivation and ask concrete questions; for the harvest, say why you want to help, name exact weeks and describe your physical or outdoor experience. Stay semi-formal throughout. Only an e-mail that misses the situation or hardly touches the Leitpunkte gets a D, and then the whole e-mail scores 0; a short or missing Leitpunkt costs points, but not everything.",
+          "de": "Führen Sie alle vier Leitpunkte ausführlich aus und beziehen Sie sich auf die Anzeige (der Kurs mit zwölf Abenden ab Februar, die Ernte im September und Oktober mit Zimmer auf dem Hof). Verbinden Sie bei der Gästeführer-Ausbildung Ihr Wissen über die Stadt und Ihre Sprachen mit Ihrer Motivation und stellen Sie konkrete Fragen; erklären Sie bei der Ernte, warum Sie helfen möchten, nennen Sie genaue Wochen und beschreiben Sie Ihre Erfahrung mit körperlicher Arbeit oder Arbeit im Freien. Bleiben Sie durchgehend halbformell. Ein D gibt es nur, wenn die E-Mail nicht zur Situation passt oder kaum einen Leitpunkt behandelt; dann zählt die ganze E-Mail 0 Punkte. Ein knapper oder fehlender Leitpunkt kostet Punkte, aber nicht alles."
+        },
+        {
+          "en": "Give each Leitpunkt its own paragraph in a sensible order and vary your connectors (darüber hinaus, allerdings, was … angeht, deshalb). Open with „Sehr geehrte Frau Brunner“ or „Sehr geehrter Herr Lindner“ and a sentence about the ad, and close with a request for a reply and „Mit freundlichen Grüßen“.",
+          "de": "Geben Sie jedem Leitpunkt einen eigenen Absatz in einer sinnvollen Reihenfolge und variieren Sie die Konnektoren (darüber hinaus, allerdings, was … angeht, deshalb). Beginnen Sie mit „Sehr geehrte Frau Brunner“ oder „Sehr geehrter Herr Lindner“ und einem Satz zur Anzeige, und schließen Sie mit der Bitte um Antwort und „Mit freundlichen Grüßen“."
+        },
+        {
+          "en": "Show B2 range: Konjunktiv II for polite questions (Könnten Sie mir mitteilen, …? Wäre es möglich, …?), indirect questions (ob am Ende des Kurses eine Prüfung stattfindet), relative clauses and the passive (Wird die Unterkunft gestellt?), while keeping errors rare.",
+          "de": "Zeigen Sie die Bandbreite des B2-Niveaus: Konjunktiv II für höfliche Fragen (Könnten Sie mir mitteilen, …? Wäre es möglich, …?), indirekte Fragen (ob am Ende des Kurses eine Prüfung stattfindet), Relativsätze und Passiv (Wird die Unterkunft gestellt?), und achten Sie darauf, dass Fehler selten bleiben."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie haben in der Vorbereitungszeit ein Thema vorbereitet: „Wie Sie eine Fremdsprache gelernt haben“. Sprechen Sie etwa zwei Minuten über Ihre Erfahrungen. Danach stellt Ihnen Ihr Partner / Ihre Partnerin Fragen.",
+        "materials": [
+          {
+            "title": "Thema: Wie Sie eine Fremdsprache gelernt haben",
+            "points": [
+              "Welche Sprache haben Sie gelernt, wann und warum?",
+              "Wie haben Sie gelernt – im Kurs, allein, im Land selbst?",
+              "Was ist Ihnen leichtgefallen, und was war besonders schwierig?",
+              "Ein lustiges oder peinliches Erlebnis mit dieser Sprache",
+              "Was würden Sie heute beim Lernen anders machen?"
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Im ersten Teil sprechen Sie über ein Thema, das Sie in der Vorbereitungszeit vorbereitet haben. Erzählen Sie bitte etwa zwei Minuten davon, wie Sie eine Fremdsprache gelernt haben. Ihr Partner hört zu und stellt Ihnen danach einige Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Henrik",
+          "gender": "m",
+          "profile": "Henrik ist 39 und arbeitet als Landschaftsarchitekt. Seit zwei Jahren lernt er Portugiesisch, weil die Familie seiner Frau in Brasilien lebt; er lernt vor allem mit einer App und einmal pro Woche online mit einer Lehrerin. Er hört aufmerksam zu und fragt danach nach Einzelheiten: wie man nach Rückschlägen motiviert bleibt, ob Apps einen Kurs ersetzen können, wie man den Mut findet, Fehler zu machen, und ob Filme oder Musik beim Lernen geholfen haben."
+        },
+        "turns": 5
+      },
+      "explanations": [
+        {
+          "en": "Structure your talk clearly („Ich möchte zuerst erzählen, warum …“, „Was mir am meisten geholfen hat, war …“, „Wenn ich noch einmal anfangen könnte, …“) and link your points with varied connectors such as anfangs, außerdem and trotzdem.",
+          "de": "Gliedere deinen Beitrag klar („Ich möchte zuerst erzählen, warum …“, „Was mir am meisten geholfen hat, war …“, „Wenn ich noch einmal anfangen könnte, …“) und verbinde deine Punkte mit abwechslungsreichen Konnektoren wie anfangs, außerdem und trotzdem."
+        },
+        {
+          "en": "Speak for about two minutes about all points on the sheet with concrete examples from your own learning, then answer Henrik's questions in detail – for example how you stayed motivated and whether an app could replace a course.",
+          "de": "Sprich etwa zwei Minuten über alle Punkte auf dem Blatt und bring konkrete Beispiele aus deinem eigenen Lernen; beantworte danach Henriks Fragen ausführlich – zum Beispiel, wie du motiviert geblieben bist und ob eine App einen Kurs ersetzen kann."
+        },
+        {
+          "en": "Use the past tenses correctly (Perfekt for telling, Präteritum for war, hatte and modal verbs: „Am Anfang musste ich …“) and the Konjunktiv II for the last point („Heute würde ich früher mit Muttersprachlern sprechen“).",
+          "de": "Benutze die Vergangenheitsformen richtig (Perfekt beim Erzählen, Präteritum bei war, hatte und den Modalverben: „Am Anfang musste ich …“) und den Konjunktiv II für den letzten Punkt („Heute würde ich früher mit Muttersprachlern sprechen“)."
+        },
+        {
+          "en": "Speak at a steady pace and stress the key words of each point, for example the name of the language or the funny moment, so that your partner can follow and ask questions.",
+          "de": "Sprich in gleichmäßigem Tempo und betone die Schlüsselwörter jedes Punktes, zum Beispiel den Namen der Sprache oder das lustige Erlebnis, damit dein Partner folgen und nachfragen kann."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie haben in der Vorbereitungszeit einen kurzen Zeitungsartikel gelesen. Geben Sie die Hauptaussagen wieder und diskutieren Sie mit Ihrem Partner / Ihrer Partnerin über das Thema. Begründen Sie Ihre Meinung und reagieren Sie auf seine / ihre Argumente.",
+        "materials": [
+          {
+            "title": "Zeitungsartikel: „Ein Pflichtjahr für alle jungen Menschen?“",
+            "points": [
+              "Politiker verschiedener Parteien schlagen vor, dass alle jungen Menschen nach der Schule ein Jahr lang einen verpflichtenden Dienst leisten – etwa in Pflegeheimen, Kitas, Sportvereinen oder beim Katastrophenschutz.",
+              "Befürworter: Der Dienst stärke den Zusammenhalt in der Gesellschaft, helfe gegen den Personalmangel und gebe Jugendlichen Zeit zur beruflichen Orientierung.",
+              "Kritiker: Eine Pflicht greife in die persönliche Freiheit ein; ungelernte Kräfte könnten Fachkräfte nicht ersetzen, und Ausbildung oder Studium beginne ein Jahr später.",
+              "Schon heute gibt es ein freiwilliges soziales Jahr, aber viele Bewerber finden keinen Platz, weil das Geld für mehr Stellen fehlt.",
+              "Fachleute schätzen die Kosten eines Pflichtjahres auf mehrere Milliarden Euro pro Jahr."
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zum zweiten Teil. Sie haben einen Artikel zu der Frage gelesen, ob alle jungen Menschen nach der Schule ein Pflichtjahr leisten sollen. Geben Sie bitte zuerst die Hauptaussagen des Artikels wieder. Diskutieren Sie dann mit Ihrer Partnerin darüber und begründen Sie Ihre Meinung. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Franziska",
+          "gender": "f",
+          "profile": "Franziska ist 52 und unterrichtet Biologie an einem Gymnasium. Ihre Tochter ist 18 und möchte direkt nach dem Abitur Medizin studieren. Franziska ist gegen eine Pflicht: Junge Menschen sollten selbst entscheiden, und in Pflegeheimen brauche man gut ausgebildete Fachkräfte statt Hilfskräfte, die nur ein Jahr bleiben. Sie findet aber, dass das freiwillige Jahr besser bezahlt und stärker gefördert werden sollte, und wäre bereit, über einen kürzeren Pflichtdienst von wenigen Monaten zu diskutieren."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Report neutrally and then argue: „Im Artikel geht es um …“, „Die Befürworter argumentieren, dass …“, „Ich bin da anderer Meinung, weil …“, „Das ist ein wichtiger Punkt, aber …“.",
+          "de": "Berichte zuerst neutral und argumentiere dann: „Im Artikel geht es um …“, „Die Befürworter argumentieren, dass …“, „Ich bin da anderer Meinung, weil …“, „Das ist ein wichtiger Punkt, aber …“."
+        },
+        {
+          "en": "Summarise the article's main points (the proposal, the arguments for and against, the existing voluntary year, the costs), state your own position with reasons and examples, and respond to Franziska's arguments about freedom of choice and trained staff – a compromise such as a shorter service is welcome.",
+          "de": "Fasse die Hauptaussagen des Artikels zusammen (der Vorschlag, die Argumente dafür und dagegen, das bestehende freiwillige Jahr, die Kosten), vertritt deine eigene Meinung mit Gründen und Beispielen und reagiere auf Franziskas Argumente zur Entscheidungsfreiheit und zu Fachkräften – ein Kompromiss wie ein kürzerer Dienst ist willkommen."
+        },
+        {
+          "en": "Use indirect speech to report („Befürworter meinen, der Dienst stärke den Zusammenhalt“) and the Konjunktiv II for hypotheses („Wenn es ein Pflichtjahr gäbe, würden viele …“).",
+          "de": "Benutze die indirekte Rede zum Berichten („Befürworter meinen, der Dienst stärke den Zusammenhalt“) und den Konjunktiv II für Annahmen („Wenn es ein Pflichtjahr gäbe, würden viele …“)."
+        },
+        {
+          "en": "Make the structure of your arguments audible: a short pause before „aber“ or „andererseits“, stress on the key words, and a falling tone at the end of your conclusion.",
+          "de": "Mach den Aufbau deiner Argumente hörbar: eine kurze Pause vor „aber“ oder „andererseits“, Betonung auf den Schlüsselwörtern und eine fallende Stimme am Ende deiner Schlussfolgerung."
+        }
+      ]
+    },
+    "sprechen-3": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Im Mai besucht eine Gruppe von acht Jugendlichen und zwei Betreuern aus der französischen Partnerstadt Ihrer Stadt für ein Wochenende Ihre Stadt. Sie und Ihr Partner / Ihre Partnerin engagieren sich im Partnerschaftsverein und sollen das Programm planen.",
+        "materials": [
+          {
+            "title": "Besuch aus der Partnerstadt planen",
+            "points": [
+              "Ankunft und Begrüßung",
+              "Unterkunft: Gastfamilien oder Jugendherberge?",
+              "Programm am Samstag",
+              "Essen",
+              "Abschiedsabend",
+              "Kosten und Helfer"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zum dritten Teil. Im Mai kommen Jugendliche aus der Partnerstadt zu Besuch, und Sie sollen gemeinsam das Programm für das Wochenende planen. Machen Sie Vorschläge, reagieren Sie auf die Ideen Ihres Partners und einigen Sie sich. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Malik",
+          "gender": "m",
+          "profile": "Malik ist 29 und arbeitet als Sozialarbeiter im Jugendzentrum. Er möchte die Gäste in Gastfamilien unterbringen, damit sie den Alltag kennenlernen, und schlägt für Samstag eine Stadtrallye vor, bei der deutsche und französische Jugendliche gemischte Teams bilden. Den Abschiedsabend würde er gern im Jugendzentrum mit Musik und einem Buffet feiern, zu dem jede Familie etwas mitbringt. Er macht sich Sorgen, dass das Geld des Vereins nicht für teure Eintritte reicht."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Use the language of planning and negotiating: „Was hältst du davon, wenn …?“, „Ich fände es besser, …“, „Das ist eine gute Idee, allerdings …“, „Dann machen wir es also so: …“.",
+          "de": "Benutze Redemittel zum Planen und Verhandeln: „Was hältst du davon, wenn …?“, „Ich fände es besser, …“, „Das ist eine gute Idee, allerdings …“, „Dann machen wir es also so: …“."
+        },
+        {
+          "en": "Bring your own ideas to every point on the sheet (arrival, accommodation, Saturday, food, farewell evening, costs and helpers), weigh Malik's suggestions – host families, the town rally, the buffet in the youth centre, his worries about money – and agree on who does what before the end.",
+          "de": "Bring zu jedem Punkt auf dem Blatt eigene Ideen ein (Ankunft, Unterkunft, Samstag, Essen, Abschiedsabend, Kosten und Helfer), wäge Maliks Vorschläge ab – Gastfamilien, die Stadtrallye, das Buffet im Jugendzentrum, seine Sorge ums Geld – und einigt euch vor dem Ende, wer was übernimmt."
+        },
+        {
+          "en": "Use the Konjunktiv II for suggestions („Wir könnten …“, „Es wäre gut, wenn …“), damit-clauses for purposes („…, damit sich die Jugendlichen kennenlernen“) and the correct case after prepositions („in der Jugendherberge“, „für unsere Gäste“).",
+          "de": "Benutze den Konjunktiv II für Vorschläge („Wir könnten …“, „Es wäre gut, wenn …“), damit-Sätze für Ziele („…, damit sich die Jugendlichen kennenlernen“) und den richtigen Kasus nach Präpositionen („in der Jugendherberge“, „für unsere Gäste“)."
+        },
+        {
+          "en": "Keep a lively, friendly tone; let your voice rise on suggestions and questions so that Malik feels invited to respond.",
+          "de": "Sprich lebendig und freundlich; lass die Stimme bei Vorschlägen und Fragen steigen, damit Malik sich eingeladen fühlt zu antworten."
+        }
+      ]
+    }
+  }
+}

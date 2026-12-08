@@ -84,6 +84,27 @@ describe('task types', () => {
     expect(gradeTask('cloze', repeated, { type: 'cloze', values: ['war', 1, 1] }).itemResults).toEqual([true, true, true]);
   });
 
+  // Final review I1: exam form gaps ignore case, trailing punctuation, spacing and umlaut spelling; curriculum
+  // cloze (the default) stays strict.
+  it('grades typed gaps loosely when asked (exam parts): case, trailing punctuation, spacing and ä/ö/ü/ß spellings', () => {
+    const form: ClozeContent = {
+      text: '{{1}} {{2}} {{3}} {{4}} {{5}} {{6}}',
+      gaps: [
+        { mode: 'typed', answer: 'Spanien' },
+        { mode: 'typed', answer: 'ja' },
+        { mode: 'typed', answer: '14.03.1991' },
+        { mode: 'typed', answer: 'am Rathausplatz' },
+        { mode: 'typed', answer: 'Rückentraining' },
+        { mode: 'typed', answer: 'Straße' },
+      ],
+    };
+    const grade = (values: string[]) => gradeTask('cloze', form, { type: 'cloze', values }, { looseTyped: true }).itemResults;
+    expect(gradeTask('cloze', form, { type: 'cloze', values: ['spanien', 'Ja.', '14.03.1991', 'am Rathausplatz', 'Rueckentraining', 'Straße'] }).itemResults).toEqual([false, false, true, true, false, true]);
+    expect(grade(['spanien', 'Ja.', '14.03.1991.', 'Am  Rathausplatz.', 'Rueckentraining', 'STRASSE!'])).toEqual([true, true, true, true, true, true]);
+    expect(grade(['Italien', 'nein', '14.03.1992', 'am Bahnhof', 'Rücken', 'Strase'])).toEqual([false, false, false, false, false, false]);
+    expect(grade(['.', '', ' ', '!', '', ''])).toEqual([false, false, false, false, false, false]);
+  });
+
   it('turns item results into a lesson grade: ≥ 80% correct, ≥ 50% almost', () => {
     expect(resultFromItems([true, true, true, true, false])).toBe('correct');
     expect(resultFromItems([true, true, true, false, false])).toBe('almost');

@@ -1,0 +1,1014 @@
+{
+  "examId": "goethe-c1__x2",
+  "formatId": "goethe-c1",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Die Melodie, die nicht gehen will\n\nFast jeder kennt das: Man hört morgens im Autoradio einen Schlager, und noch am Abend summt man ihn vor sich hin, obwohl man ihn nicht einmal mag. Im Alltag spricht man von einem Ohrwurm, Fachleute bezeichnen das Phänomen dagegen etwas umständlicher als „unwillkürliche musikalische Vorstellung“. Meist {{1}} es sich dabei nicht um ein ganzes Lied, sondern um einen kurzen Ausschnitt von wenigen Takten, der sich wie in einer Endlosschleife {{2}}.\n\nWarum setzen sich ausgerechnet bestimmte Melodien fest? Eine Forschungsgruppe hat dazu Tausende Menschen nach ihren hartnäckigsten Ohrwürmern gefragt und die genannten Lieder anschließend genau untersucht. Eine wichtige Rolle {{3}} dabei offenbar das Tempo: Die Ohrwürmer waren im Schnitt schneller als vergleichbare Lieder, die niemandem im Kopf geblieben waren. Außerdem folgte ihre Melodie meist einem einfachen, gut vorhersehbaren Verlauf, enthielt aber an einer Stelle einen ungewöhnlichen Sprung.\n\nWer einen Ohrwurm loswerden möchte, {{4}} raten Fachleute zu einem überraschenden Mittel: Kaugummi. Weil die Muskeln, die wir beim Kauen bewegen, auch beim lautlosen inneren Mitsingen {{5}} sind, stört das Kauen offenbar die Wiederholung im Kopf. Andere empfehlen, das Lied einfach einmal bis zum Ende anzuhören. Denn {{6}} einer verbreiteten Theorie bleiben gerade unvollständige Melodien hängen, weil das Gehirn bestrebt ist, Begonnenes zu Ende zu {{7}}.\n\n{{8}} man sie nun als lästig empfindet oder nicht: Ohrwürmer gelten in der Forschung nicht als Zeichen einer Störung, sondern als Nebenprodukt eines gesunden Gedächtnisses, das Gehörtes ständig sortiert und wiederholt.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "handelt",
+              "geht",
+              "kommt",
+              "stellt"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "erneuert",
+              "verdoppelt",
+              "wiederholt",
+              "ergänzt"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "macht",
+              "gibt",
+              "nimmt",
+              "spielt"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "der",
+              "dem",
+              "den",
+              "dessen"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "beteiligt",
+              "angewiesen",
+              "angesetzt",
+              "vorhanden"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "trotz",
+              "statt",
+              "seit",
+              "laut"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "legen",
+              "schließen",
+              "bringen",
+              "setzen"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Wenn",
+              "Ob",
+              "Dass",
+              "Weil"
+            ],
+            "correctIndex": 1
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Only „sich handeln um“ takes this frame: „Meist handelt es sich dabei nicht um ein ganzes Lied“. „es geht sich“, „es kommt sich“ and „es stellt sich … um“ are not possible.",
+          "de": "Nur „es handelt sich um“ passt in diesen Rahmen: „Meist handelt es sich dabei nicht um ein ganzes Lied“. „es geht sich“, „es kommt sich“ und „es stellt sich … um“ sind nicht möglich."
+        },
+        {
+          "en": "A passage that runs „wie in einer Endlosschleife“ repeats itself: „der sich … wiederholt“. „erneuert“, „verdoppelt“ and „ergänzt“ do not describe an endless loop.",
+          "de": "Ein Ausschnitt in einer Endlosschleife „wiederholt sich“. „sich erneuern“, „sich verdoppeln“ und „sich ergänzen“ beschreiben keine Endlosschleife."
+        },
+        {
+          "en": "The fixed expression is „eine Rolle spielen“: „Eine wichtige Rolle spielt dabei offenbar das Tempo“. The other verbs do not combine with „Rolle“ in this sense.",
+          "de": "Die feste Verbindung lautet „eine Rolle spielen“: „Eine wichtige Rolle spielt dabei offenbar das Tempo“. Die anderen Verben bilden mit „Rolle“ keinen passenden Ausdruck."
+        },
+        {
+          "en": "„raten“ takes the dative: „Wer einen Ohrwurm loswerden möchte, dem raten Fachleute …“. „der“, „den“ and „dessen“ are the wrong case.",
+          "de": "„raten“ verlangt den Dativ: „Wer einen Ohrwurm loswerden möchte, dem raten Fachleute …“. „der“, „den“ und „dessen“ stehen im falschen Kasus."
+        },
+        {
+          "en": "„an etwas beteiligt sein“ means to be involved: the chewing muscles are also involved in silent singing along. „angewiesen“ would need „auf“, and „angesetzt“ and „vorhanden“ do not express involvement in an activity.",
+          "de": "„beteiligt sein“ bedeutet „mitwirken“: Die Kaumuskeln wirken auch beim inneren Mitsingen mit. „angewiesen“ bräuchte „auf“, „angesetzt“ und „vorhanden“ drücken keine Beteiligung aus."
+        },
+        {
+          "en": "„laut“ + genitive/dative means according to: „laut einer verbreiteten Theorie“. „trotz“, „statt“ and „seit“ make no sense with a theory as the source of a claim.",
+          "de": "„laut“ bedeutet „nach Angabe von“: „laut einer verbreiteten Theorie“. „trotz“, „statt“ und „seit“ ergeben mit einer Theorie als Quelle keinen Sinn."
+        },
+        {
+          "en": "The expression is „etwas zu Ende bringen“ (to finish something): „Begonnenes zu Ende zu bringen“. „legen“, „schließen“ and „setzen“ do not form an idiomatic expression with „zu Ende“.",
+          "de": "Der Ausdruck lautet „etwas zu Ende bringen“: „Begonnenes zu Ende zu bringen“. „legen“, „schließen“ und „setzen“ bilden mit „zu Ende“ keinen idiomatischen Ausdruck."
+        },
+        {
+          "en": "„Ob … oder nicht“ introduces an open alternative: „Ob man sie nun als lästig empfindet oder nicht: …“. „Wenn“, „Dass“ and „Weil“ cannot be combined with „oder nicht“ in this way.",
+          "de": "„Ob … oder nicht“ leitet eine offene Alternative ein: „Ob man sie nun als lästig empfindet oder nicht: …“. „Wenn“, „Dass“ und „Weil“ passen nicht zu „oder nicht“."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Summen über den Dächern – warum der Imkerei-Boom nicht nur Freunde hat\n\nAuf dem Flachdach eines Bürogebäudes in der Frankfurter Innenstadt stehen sechs bunt bemalte Holzkisten. Jeden zweiten Donnerstag steigt Timo Wehrle mit Schleier und Rauchgerät die Feuertreppe hinauf, um nach seinen Völkern zu sehen. Der Versicherungskaufmann hat vor sieben Jahren in einem Volkshochschulkurs mit der Imkerei begonnen; den Honig verkauft er inzwischen an die Kantine im Erdgeschoss. „Meine Kolleginnen und Kollegen haben anfangs gedacht, ich sei verrückt geworden“, erzählt er. „Heute fragen sie, wann die nächste Ernte kommt.“\n\nWehrle ist einer von vielen. Die Zahl der Imkerinnen und Imker in Deutschland hat sich in den vergangenen fünfzehn Jahren fast verdoppelt, und der Zuwachs geht zu einem großen Teil auf Menschen in Städten zurück. Viele von ihnen wollen nach eigenen Angaben etwas gegen das Insektensterben tun. Genau hier setzt die Kritik der Biologin Ilka Brandhorst an. „Die Honigbiene ist nicht vom Aussterben bedroht“, sagt die Wildbienenforscherin. „Sie ist ein Nutztier, ähnlich wie das Huhn. Wer Bienenkästen aufstellt, um die Artenvielfalt zu retten, verwechselt Viehhaltung mit Naturschutz.“\n\nGefährdet seien dagegen viele der rund 580 Wildbienenarten, die in Deutschland vorkommen. Die meisten von ihnen leben allein, nisten in Sandböden oder hohlen Pflanzenstängeln und fliegen nur wenige hundert Meter weit. Ein Honigbienenvolk dagegen umfasst im Sommer Zehntausende Tiere, die im Umkreis von mehreren Kilometern Nektar und Pollen sammeln. Wo auf engem Raum viele Völker stehen, so Brandhorst, könne es für spezialisierte Wildbienen knapp werden, weil die Honigbienen ihnen die Blüten in der Nähe ihrer Nester streitig machten. Belege dafür gebe es inzwischen aus mehreren europäischen Großstädten, in denen die Zahl der Völker pro Quadratkilometer zeitweise so stark gestiegen sei, dass die Blüten in manchen Vierteln nicht mehr für alle Bestäuber ausreichten.\n\nBrandhorst betont allerdings, dass sie niemandem das Hobby verbieten wolle. Problematisch sei nicht die einzelne Bienenkiste, sondern die Dichte. Sie plädiert deshalb dafür, dass Städte erfassen, wo wie viele Völker stehen, und Neuanmeldungen in besonders dicht besetzten Vierteln an Bedingungen knüpfen. Bislang ist eine solche Übersicht kaum möglich: Zwar müssen Bienenvölker beim Veterinäramt gemeldet werden, doch ein erheblicher Teil der Hobbyimker ignoriert diese Pflicht nach Schätzung von Fachleuten.\n\nBeim Landesverband der Imker stößt die Kritik auf gemischte Reaktionen. Dessen Sprecher räumt ein, dass in einzelnen Stadtteilen zu viele Völker stehen könnten. Eine Obergrenze lehnt er aber ab: Wer Bienen halte, beschäftige sich zwangsläufig mit Blühpflanzen, Jahreszeiten und Pflanzenschutz und werde dadurch oft auch für die Belange der Wildbienen empfänglicher. Tatsächlich zeigt eine Befragung unter Stadtimkern, dass viele von ihnen nach einigen Jahren auch Nisthilfen für Wildbienen aufhängen oder ihren Balkon mit heimischen Stauden bepflanzen.\n\nFür Brandhorst ist das der eigentlich entscheidende Punkt. „Wenn jemand wirklich etwas für Insekten tun will, ist ein Quadratmeter ungemähte Wiese wertvoller als ein weiterer Bienenkasten“, sagt sie. Sie wünscht sich, dass Städte weniger Rasen und mehr Wildblumen pflanzen und dass Hausbesitzer offene Sandflächen und Totholz nicht als Unordnung betrachten.\n\nTimo Wehrle hat seine Konsequenzen schon gezogen. Ein siebtes Volk, wie ursprünglich geplant, wird es auf seinem Dach nicht geben. Stattdessen hat er die Geschäftsleitung überzeugt, den Rasen vor dem Haupteingang in eine Blumenwiese zu verwandeln. „Die wird nur zweimal im Jahr gemäht“, sagt er. „Den Hausmeister hat das anfangs Nerven gekostet. Inzwischen zeigt er Besuchern stolz, welche Bienen dort nisten.“",
+        "questions": [
+          {
+            "question": "Was erfährt man über Timo Wehrle?",
+            "options": [
+              "Er hat die Imkerei von einem Kollegen in seiner Firma gelernt.",
+              "Seine Kolleginnen und Kollegen standen seinem Hobby zunächst skeptisch gegenüber.",
+              "Er verkauft seinen Honig vor allem auf Wochenmärkten."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was kritisiert Ilka Brandhorst an der Begründung vieler neuer Imker?",
+            "options": [
+              "Sie halten die Bienenhaltung fälschlich für einen Beitrag zum Artenschutz.",
+              "Sie interessieren sich mehr für den Honig als für die Tiere.",
+              "Sie unterschätzen, wie viel Zeit die Imkerei kostet."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Warum kann es nach Ansicht von Brandhorst für Wildbienen knapp werden?",
+            "options": [
+              "Weil Honigbienen die Nester von Wildbienen zerstören.",
+              "Weil Wildbienen weitere Strecken fliegen müssen als Honigbienen.",
+              "Weil viele Honigbienenvölker auf engem Raum dieselben Blüten nutzen."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was schlägt Brandhorst vor?",
+            "options": [
+              "Städte sollen die Völker erfassen und in dicht besetzten Vierteln Bedingungen stellen.",
+              "Die Bienenhaltung in Innenstädten soll grundsätzlich verboten werden.",
+              "Hobbyimker sollen vor dem Kauf eines Volkes eine Prüfung ablegen."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Was sagt der Text über die Meldung von Bienenvölkern?",
+            "options": [
+              "Die Meldepflicht wurde erst vor Kurzem eingeführt.",
+              "Die Meldepflicht gilt nur für Berufsimker.",
+              "Viele Hobbyimker kommen ihrer Pflicht nicht nach."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Wie argumentiert der Sprecher des Landesverbands?",
+            "options": [
+              "Er bestreitet, dass es in Städten zu viele Völker geben kann.",
+              "Er meint, wer Bienen hält, werde oft auch aufmerksamer für Wildbienen.",
+              "Er hält eine Obergrenze für sinnvoll, aber für nicht durchsetzbar."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was hat Timo Wehrle inzwischen getan?",
+            "options": [
+              "Er verzichtet auf ein weiteres Volk und hat eine Blumenwiese angeregt.",
+              "Er hat seine Völker an einen weniger dicht besetzten Ort gebracht.",
+              "Er hat den Hausmeister überzeugt, selbst Bienen zu halten."
+            ],
+            "correctIndex": 0
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "„Meine Kolleginnen und Kollegen haben anfangs gedacht, ich sei verrückt geworden.“ He learned beekeeping in an adult-education course (Volkshochschulkurs) and sells the honey to the canteen.",
+          "de": "„Meine Kolleginnen und Kollegen haben anfangs gedacht, ich sei verrückt geworden.“ Gelernt hat er in einem Volkshochschulkurs, den Honig verkauft er an die Kantine."
+        },
+        {
+          "en": "„Wer Bienenkästen aufstellt, um die Artenvielfalt zu retten, verwechselt Viehhaltung mit Naturschutz.“ The honeybee is a farm animal and not endangered. Honey and time are not her criticism.",
+          "de": "„Wer Bienenkästen aufstellt, um die Artenvielfalt zu retten, verwechselt Viehhaltung mit Naturschutz.“ Die Honigbiene ist ein Nutztier und nicht bedroht. Honig und Zeitaufwand kritisiert sie nicht."
+        },
+        {
+          "en": "Where many colonies stand close together, honeybees compete with wild bees for „die Blüten in der Nähe ihrer Nester“. Wild bees fly „nur wenige hundert Meter“, honeybees several kilometres – the opposite of option b.",
+          "de": "Wo viele Völker eng beieinander stehen, machen die Honigbienen den Wildbienen „die Blüten in der Nähe ihrer Nester streitig“. Wildbienen fliegen „nur wenige hundert Meter“ – also nicht weiter als Honigbienen."
+        },
+        {
+          "en": "„Sie plädiert deshalb dafür, dass Städte erfassen, wo wie viele Völker stehen, und Neuanmeldungen in besonders dicht besetzten Vierteln an Bedingungen knüpfen.“ She explicitly does not want to ban the hobby.",
+          "de": "„Sie plädiert deshalb dafür, dass Städte erfassen, wo wie viele Völker stehen, und Neuanmeldungen … an Bedingungen knüpfen.“ Verbieten will sie das Hobby ausdrücklich nicht."
+        },
+        {
+          "en": "„ein erheblicher Teil der Hobbyimker ignoriert diese Pflicht nach Schätzung von Fachleuten“. When the duty was introduced and whom else it covers is not said.",
+          "de": "„ein erheblicher Teil der Hobbyimker ignoriert diese Pflicht“. Seit wann die Pflicht gilt, wird nicht gesagt; sie betrifft nicht nur Berufsimker."
+        },
+        {
+          "en": "Whoever keeps bees „werde dadurch oft auch für die Belange der Wildbienen empfänglicher“. He admits that some districts may have too many colonies and rejects an upper limit outright.",
+          "de": "Wer Bienen halte, „werde dadurch oft auch für die Belange der Wildbienen empfänglicher“. Er räumt ein, dass es in einzelnen Stadtteilen zu viele Völker geben könnte, und lehnt eine Obergrenze ab."
+        },
+        {
+          "en": "„Ein siebtes Volk … wird es auf seinem Dach nicht geben. Stattdessen hat er die Geschäftsleitung überzeugt, den Rasen … in eine Blumenwiese zu verwandeln.“ The caretaker only shows visitors the bees.",
+          "de": "„Ein siebtes Volk … wird es auf seinem Dach nicht geben. Stattdessen hat er die Geschäftsleitung überzeugt, den Rasen … in eine Blumenwiese zu verwandeln.“ Der Hausmeister zeigt nur Besuchern die Bienen."
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Danke allein reicht nicht\n\nAm Internationalen Tag des Ehrenamts ist das Lob jedes Jahr groß. Bürgermeisterinnen verleihen Urkunden, Ministerien verschicken Pressemitteilungen, und in den Lokalzeitungen lächeln Menschen, die seit Jahrzehnten eine Jugendmannschaft trainieren oder ältere Nachbarn zum Arzt begleiten. {{1}} Doch wer genauer hinsieht, entdeckt hinter den Feierstunden ein unbequemes Problem.\n\nUngefähr jeder dritte Erwachsene in Deutschland engagiert sich freiwillig. {{2}} Ohne die freiwilligen Feuerwehren gäbe es in vielen Dörfern keinen Brandschutz, ohne die Tafeln hätten manche Familien am Monatsende nichts im Kühlschrank, und ohne Lesepatinnen an Grundschulen blieben zahlreiche Kinder zurück.\n\nGenau darin liegt die Gefahr. {{3}} Was als freiwillige Ergänzung gedacht war, ist vielerorts zur stillen Voraussetzung geworden. Gemeinden streichen Stellen in der Jugendarbeit, weil der Sportverein die Kinder am Nachmittag ja ohnehin betreut. {{4}} Das Ehrenamt wird so zum Lückenfüller für Aufgaben, die eigentlich die Allgemeinheit tragen müsste.\n\nGleichzeitig wächst der Druck auf die Engagierten selbst. {{5}} Wer heute einen Verein führt, ist Buchhalter, Datenschutzbeauftragte und Antragsteller in einer Person, und das alles nach Feierabend. Kein Wunder, dass sich für Vorstandsämter immer seltener Freiwillige finden lassen. {{6}} Viele Menschen möchten heute lieber für ein überschaubares Projekt anpacken, als sich auf Jahre an ein Amt zu binden.\n\nWas also wäre zu tun? Zunächst sollte die Politik aufhören, das Ehrenamt als Sparmodell zu betrachten. {{7}} Zweitens brauchen Vereine spürbare Entlastung, etwa durch einfachere Formulare, kostenlose Beratung und Versicherungen, die nicht jeder Verein einzeln abschließen muss. Und schließlich verdienen Freiwillige mehr als eine Urkunde: Zeit, die der Arbeitgeber anrechnet, oder Vergünstigungen im Nahverkehr wären ein Anfang.\n\nDankesreden sind schön. {{8}}",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 9
+          },
+          {
+            "mode": "bank",
+            "answer": 7
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 5
+          },
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 6
+          },
+          {
+            "mode": "bank",
+            "answer": 1
+          }
+        ],
+        "bank": [
+          "Die Bereitschaft zu helfen ist dabei keineswegs gesunken; verändert hat sich vielmehr die Form des Engagements.",
+          "Noch schöner wäre es, wenn ihnen endlich Taten folgten.",
+          "Wo Ehrenamtliche zuverlässig einspringen, fühlt sich der Staat bald nicht mehr zuständig.",
+          "Die Vorschriften, die mit einem Ehrenamt verbunden sind, haben in den letzten Jahren erheblich zugenommen.",
+          "Studien zufolge sind Ehrenamtliche übrigens im Durchschnitt gesünder und zufriedener als Menschen ohne Engagement.",
+          "Und Sozialämter schicken Bedürftige zur Tafel, statt zu prüfen, ob die staatlichen Leistungen ausreichen.",
+          "Wo eine Aufgabe dauerhaft und verlässlich erfüllt werden muss, gehört sie in die Hände bezahlter Fachkräfte.",
+          "Ihr Einsatz ist längst so selbstverständlich, dass man seinen Wert erst bemerken würde, wenn er fehlte.",
+          "Die Zahl der eingetragenen Vereine ist in den vergangenen Jahrzehnten stetig gestiegen.",
+          "Gegen diese Anerkennung ist nichts einzuwenden – im Gegenteil."
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Sentence j fits gap 1: „diese Anerkennung“ refers to the certificates and press releases just described, and „im Gegenteil“ is then limited by „Doch wer genauer hinsieht …“.",
+          "de": "Satz j passt: „diese Anerkennung“ greift Urkunden und Pressemitteilungen auf, und das folgende „Doch wer genauer hinsieht …“ schränkt die Zustimmung ein."
+        },
+        {
+          "en": "Sentence h fits gap 2: „Ihr Einsatz“ refers to the volunteers, and „wenn er fehlte“ is illustrated by the following „Ohne die freiwilligen Feuerwehren gäbe es …“. Sentence e (health and satisfaction) does not lead to this list.",
+          "de": "Satz h passt: „Ihr Einsatz“ meint die Freiwilligen, und „wenn er fehlte“ wird mit „Ohne die freiwilligen Feuerwehren gäbe es …“ veranschaulicht. Satz e (Gesundheit, Zufriedenheit) führt nicht zu dieser Aufzählung."
+        },
+        {
+          "en": "Sentence c fits gap 3: it names „die Gefahr“ – the state withdraws where volunteers step in – and the next sentence restates it: the voluntary extra has become a silent requirement.",
+          "de": "Satz c passt: Er benennt „die Gefahr“ – der Staat zieht sich zurück, wo Freiwillige einspringen –, und der nächste Satz formuliert es neu: Die Ergänzung ist zur Voraussetzung geworden."
+        },
+        {
+          "en": "Sentence f fits gap 4: „Und Sozialämter …“ continues the example of the municipalities with a second authority that relies on volunteers (the food bank).",
+          "de": "Satz f passt: „Und Sozialämter …“ setzt das Beispiel der Gemeinden mit einer zweiten Behörde fort, die sich auf Freiwillige (die Tafel) verlässt."
+        },
+        {
+          "en": "Sentence d fits gap 5: it explains the growing pressure, and the next sentence shows it: a club chair is „Buchhalter, Datenschutzbeauftragte und Antragsteller in einer Person“.",
+          "de": "Satz d passt: Er erklärt den wachsenden Druck, den der nächste Satz zeigt: Wer einen Verein führt, ist „Buchhalter, Datenschutzbeauftragte und Antragsteller in einer Person“."
+        },
+        {
+          "en": "Sentence a fits gap 6: fewer people take on board posts, but not because they help less; the next sentence describes the new form – short projects instead of years in office. Sentence i (more clubs) does not connect to this.",
+          "de": "Satz a passt: Weniger Menschen übernehmen Vorstandsämter, aber nicht, weil sie weniger helfen; der nächste Satz beschreibt die neue Form – Projekte statt Ämter. Satz i (mehr Vereine) schließt hier nicht an."
+        },
+        {
+          "en": "Sentence g fits gap 7: it makes the first demand – stop treating volunteering as a way to save money – concrete: permanent tasks belong to paid staff. „Zweitens …“ follows.",
+          "de": "Satz g passt: Er konkretisiert die erste Forderung, das Ehrenamt nicht als Sparmodell zu sehen: Dauerhafte Aufgaben gehören zu bezahlten Fachkräften. Danach folgt „Zweitens …“."
+        },
+        {
+          "en": "Sentence b fits gap 8: „ihnen“ refers to the „Dankesreden“, and „Noch schöner“ builds on „sind schön“. Sentences e and i are not taken up anywhere in the text.",
+          "de": "Satz b passt: „ihnen“ bezieht sich auf die „Dankesreden“, „Noch schöner“ knüpft an „sind schön“ an. Die Sätze e und i werden im Text nirgends aufgegriffen."
+        }
+      ]
+    },
+    "lesen-4": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Von einer kürzeren Arbeitswoche profitieren Frauen und Männer nicht automatisch in gleichem Maße.",
+          "Die Ergebnisse bisheriger Modellversuche lassen sich nur eingeschränkt verallgemeinern.",
+          "Wer dieselbe Arbeit in weniger Tagen erledigen muss, riskiert gesundheitliche Schäden.",
+          "Die Viertagewoche sollte für alle Betriebe gesetzlich vorgeschrieben werden.",
+          "In manchen Branchen ist eine kürzere Arbeitszeit ohne zusätzliches Personal kaum umsetzbar.",
+          "Die meisten Beschäftigten nutzen den zusätzlichen freien Tag für eine bezahlte Nebentätigkeit.",
+          "Für die Erholung ist entscheidend, ob man in der freien Zeit wirklich abschalten kann."
+        ],
+        "targets": [
+          "a) Prof. Gesine Vollmer, Wirtschaftswissenschaftlerin\nDie Begeisterung für die Viertagewoche speist sich vor allem aus einer Reihe von Modellversuchen, in denen Produktivität und Zufriedenheit gleichzeitig gestiegen sein sollen. Ich halte diese Studien nicht für wertlos, warne aber davor, sie zu überschätzen. Teilgenommen haben fast ausschließlich Betriebe, die sich freiwillig gemeldet hatten, oft kleine Agenturen und Softwarefirmen mit motivierten Teams und viel Spielraum bei der Arbeitsorganisation. Dass es dort funktioniert, sagt wenig darüber, was in einem Krankenhaus, einer Bäckerei oder einem Paketzentrum geschieht. Wo Arbeit an Anwesenheit gebunden ist, lässt sich ein Tag weniger nicht einfach durch konzentrierteres Arbeiten ausgleichen; dort braucht man schlicht mehr Personal, und das fehlt schon heute. Ich plädiere deshalb dafür, die Arbeitszeit branchenweise zwischen den Tarifpartnern auszuhandeln, statt ein Modell für alle zu propagieren.",
+          "b) Dr. Konrad Pichler, Arbeitsmediziner\nAus medizinischer Sicht kommt es darauf an, wie die Viertagewoche gestaltet wird. Wird die Wochenarbeitszeit tatsächlich verkürzt, sehen wir in unseren Untersuchungen weniger Erschöpfungssymptome und einen besseren Schlaf. Problematisch ist dagegen das Modell, bei dem die gleiche Stundenzahl auf vier Tage verteilt wird. Zehnstündige Arbeitstage führen nachweislich zu mehr Fehlern und Unfällen, und bei Schichtarbeit verstärken sie die Belastung zusätzlich. Wer seine Leistung in kürzerer Zeit erbringen muss, arbeitet zudem häufig ohne Pausen durch, was auf Dauer zu Rückenleiden und Bluthochdruck beitragen kann. Ich möchte außerdem davor warnen, allein auf die Zahl der freien Tage zu schauen. Viele meiner Patientinnen und Patienten haben drei freie Tage und erholen sich trotzdem nicht, weil sie ständig erreichbar sind und gedanklich nie aus dem Büro herauskommen.",
+          "c) Dr. Leonie Fassbender, Familienforscherin\nIn der Debatte wird meist so getan, als bedeute ein zusätzlicher freier Tag für alle dasselbe. Unsere Befragungen zeigen ein anderes Bild. Männer nutzen den gewonnenen Tag häufiger für Sport, Hobbys oder Erholung, Frauen dagegen überdurchschnittlich oft für Einkäufe, Arzttermine der Kinder und die Pflege von Angehörigen. Ohne einen bewussten Blick auf die Arbeitsteilung zu Hause kann eine kürzere Arbeitswoche bestehende Ungleichheiten also sogar verfestigen. Andererseits sehe ich große Chancen: Wenn beide Elternteile reduzieren, entsteht Zeit, die bislang fast ausschließlich Müttern abverlangt wurde. Auffällig ist zudem, dass gerade jüngere Beschäftigte bei der Jobwahl inzwischen stärker auf Arbeitszeitmodelle achten als auf das Gehalt. Unternehmen, die flexible Modelle anbieten, haben es deshalb bei der Suche nach Nachwuchs leichter."
+        ],
+        "answers": [
+          2,
+          0,
+          1,
+          null,
+          0,
+          null,
+          1
+        ],
+        "allowNone": true
+      },
+      "explanations": [
+        {
+          "en": "Fassbender (c): men use the extra day more often for sport and rest, women for shopping and care; a shorter week „kann … bestehende Ungleichheiten also sogar verfestigen“.",
+          "de": "Fassbender (c): Männer nutzen den Tag eher für Sport und Erholung, Frauen für Einkäufe und Pflege; eine kürzere Woche „kann … bestehende Ungleichheiten also sogar verfestigen“."
+        },
+        {
+          "en": "Vollmer (a): the trials included almost only companies „die sich freiwillig gemeldet hatten“; that it works there „sagt wenig darüber, was in einem Krankenhaus … geschieht“.",
+          "de": "Vollmer (a): Teilgenommen haben fast nur Betriebe, „die sich freiwillig gemeldet hatten“; das „sagt wenig darüber, was in einem Krankenhaus … geschieht“."
+        },
+        {
+          "en": "Pichler (b): squeezing the same hours into four days leads to „mehr Fehlern und Unfällen“, and working without breaks can contribute to back problems and high blood pressure.",
+          "de": "Pichler (b): Die gleiche Stundenzahl an vier Tagen führt zu „mehr Fehlern und Unfällen“; Durcharbeiten ohne Pausen kann zu Rückenleiden und Bluthochdruck beitragen."
+        },
+        {
+          "en": "Nobody (0): no one calls for a law. Vollmer even wants working time negotiated per sector „statt ein Modell für alle zu propagieren“.",
+          "de": "Niemand (0): Keiner fordert ein Gesetz. Vollmer will die Arbeitszeit sogar branchenweise aushandeln, „statt ein Modell für alle zu propagieren“."
+        },
+        {
+          "en": "Vollmer (a): where work depends on presence, a lost day cannot be made up by working harder; „dort braucht man schlicht mehr Personal“.",
+          "de": "Vollmer (a): Wo Arbeit an Anwesenheit gebunden ist, „braucht man schlicht mehr Personal“."
+        },
+        {
+          "en": "Nobody (0): a paid side job is never mentioned. Fassbender names sport, hobbies, shopping, doctor's appointments and care.",
+          "de": "Niemand (0): Eine bezahlte Nebentätigkeit erwähnt keiner. Fassbender nennt Sport, Hobbys, Einkäufe, Arzttermine und Pflege."
+        },
+        {
+          "en": "Pichler (b): many patients have three days off and still do not recover „weil sie ständig erreichbar sind und gedanklich nie aus dem Büro herauskommen“.",
+          "de": "Pichler (b): Viele haben drei freie Tage und erholen sich nicht, „weil sie ständig erreichbar sind und gedanklich nie aus dem Büro herauskommen“."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Helene f] Herzlich willkommen bei „Eselsohr“, dem Podcast für alle, die beim Lesen gern Ecken in die Seiten knicken. Ich bin Helene Sturm.\n[Moritz m] Und ich bin Moritz Albrecht. Wir haben heute einen Roman über das Radio, ein Sachbuch über das, was unter unseren Straßen passiert, und einen Band mit Erzählungen dabei.\n[Helene f] Dann fange ich gleich mit dem Roman an: „Der Geräuschemacher“ von Ansgar Thieme. Hauptfigur ist Wilhelm Brosius, der in den fünfziger Jahren beim Rundfunk in Baden-Baden arbeitet und für Hörspiele die Geräusche erzeugt, also Pferdehufe mit Kokosnussschalen oder Regen mit getrockneten Erbsen.\n[Moritz m] Und genau da fängt mein Problem an. Thieme erklärt jedes Mikrofon, jeden Regler und jede Bandmaschine bis ins Kleinste. Nach hundert Seiten Studiotechnik war ich ehrlich gesagt erschöpft.\n[Helene f] Siehst du, und für mich sind gerade diese Einzelheiten das Beste am ganzen Buch. Ich hatte beim Lesen das Gefühl, selbst im Studio zu stehen.\n[Moritz m] Da kommen wir wohl nicht zusammen. Bei Brosius selbst allerdings schon, oder? Der bleibt mir bis zur letzten Seite fremd. Man erfährt, was er tut, aber nie, was ihn eigentlich antreibt. Eine so blasse Hauptfigur habe ich lange nicht erlebt.\n[Helene f] Da sind wir uns ausnahmsweise mal einig.\n[Moritz m] Gut, dann zu meinem Buch: „Was unter uns fließt“ von Birte Hollander. Hollander ist Wissenschaftsjournalistin und hat zwei Jahre lang Kanalarbeiter, Ingenieurinnen und Klärwerksleute in drei Städten begleitet. Es geht um Abwasser, um Rohre, die über hundert Jahre alt sind, und darum, was passiert, wenn bei Starkregen alles gleichzeitig in die Kanäle drängt.\n[Helene f] Das klingt erst einmal nicht gerade nach Bettlektüre.\n[Moritz m] Ist es aber, glaub mir. Hollander erzählt so lebendig, dass man das Buch kaum weglegen kann. Ein Wermutstropfen bleibt allerdings: Das Buch kommt praktisch ohne Bilder aus. Wenn sie beschreibt, wie ein Regenüberlaufbecken funktioniert, hätte ich mir dringend eine Zeichnung oder wenigstens ein Foto gewünscht.\n[Helene f] Ich habe es auf deine Empfehlung hin auch gelesen und muss gestehen: Seitdem werfe ich keine Feuchttücher mehr in die Toilette, und das Bratfett landet bei mir jetzt im Restmüll. Das Kapitel über verstopfte Rohre hat mich wirklich kuriert.\n[Moritz m] Dann hat sich das Buch ja schon gelohnt. Und das dritte?\n[Helene f] Das dritte ist „Was die Wände wissen“ von Lukas Remmel, vierzehn Erzählungen, die alle in derselben Altbauwohnung in Görlitz spielen, und zwar über ein ganzes Jahrhundert. Der Clou: Jede Geschichte wird von einem anderen Gegenstand erzählt. Mal spricht der Wasserkessel, mal das Fensterbrett, mal ein Kinderbett, das drei Familien überdauert hat.\n[Moritz m] Ich mochte vor allem die Erzählung des Schlüsselbretts, das jeden Abend zählt, wer nach Hause gekommen ist und wer nicht. Das ist unglaublich dicht erzählt.\n[Helene f] Und praktisch ist, dass die Geschichten nicht aufeinander aufbauen. Man kann mit jeder beliebigen anfangen und zwischendurch auch mal eine überspringen.\n[Moritz m] Ideal für kurze Lesepausen also. Das war’s für heute bei „Eselsohr“. Bis zum nächsten Mal!",
+        "questions": [
+          {
+            "question": "Jede Erzählung wird aus einer anderen Perspektive erzählt.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 2,
+            "evidence": "Jede Geschichte wird von einem anderen Gegenstand erzählt."
+          },
+          {
+            "question": "Der Rezensent vermisst Abbildungen, die den Inhalt veranschaulichen.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 1,
+            "evidence": "hätte ich mir dringend eine Zeichnung oder wenigstens ein Foto gewünscht"
+          },
+          {
+            "question": "Die Lektüre hat die Rezensentin dazu gebracht, im Alltag etwas anders zu machen.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 1,
+            "evidence": "Seitdem werfe ich keine Feuchttücher mehr in die Toilette"
+          },
+          {
+            "question": "Die beiden Rezensenten bewerten die vielen Fachdetails unterschiedlich.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 0,
+            "evidence": "für mich sind gerade diese Einzelheiten das Beste am ganzen Buch"
+          },
+          {
+            "question": "Man muss die Texte nicht in der gedruckten Reihenfolge lesen.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 2,
+            "evidence": "Man kann mit jeder beliebigen anfangen"
+          },
+          {
+            "question": "Die Hauptfigur wirkt auf den Rezensenten unscharf und wenig lebendig.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 0,
+            "evidence": "Eine so blasse Hauptfigur habe ich lange nicht erlebt."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "In Remmel's book „Jede Geschichte wird von einem anderen Gegenstand erzählt“ – the kettle, the windowsill, a child's bed.",
+          "de": "In Remmels Buch „wird jede Geschichte von einem anderen Gegenstand erzählt“ – vom Wasserkessel, vom Fensterbrett, von einem Kinderbett."
+        },
+        {
+          "en": "Moritz criticises that Hollander's book „kommt praktisch ohne Bilder aus“; he would have liked a drawing or at least a photo.",
+          "de": "Moritz bemängelt, dass Hollanders Buch „praktisch ohne Bilder“ auskommt; er hätte sich eine Zeichnung oder ein Foto gewünscht."
+        },
+        {
+          "en": "After reading Hollander's book Helene no longer throws wet wipes into the toilet and puts frying fat in the residual waste.",
+          "de": "Nach Hollanders Buch wirft Helene keine Feuchttücher mehr in die Toilette, und das Bratfett landet im Restmüll."
+        },
+        {
+          "en": "Moritz was „erschöpft“ after a hundred pages of studio technology in Thieme's novel, while Helene says „für mich sind gerade diese Einzelheiten das Beste am ganzen Buch“.",
+          "de": "Moritz war nach hundert Seiten Studiotechnik in Thiemes Roman „erschöpft“, Helene sagt: „für mich sind gerade diese Einzelheiten das Beste am ganzen Buch“."
+        },
+        {
+          "en": "Remmel's stories do not build on each other: „Man kann mit jeder beliebigen anfangen und zwischendurch auch mal eine überspringen.“",
+          "de": "Remmels Erzählungen bauen nicht aufeinander auf: „Man kann mit jeder beliebigen anfangen und zwischendurch auch mal eine überspringen.“"
+        },
+        {
+          "en": "Moritz says of Brosius: „Der bleibt mir bis zur letzten Seite fremd … Eine so blasse Hauptfigur habe ich lange nicht erlebt.“",
+          "de": "Moritz über Brosius: „Der bleibt mir bis zur letzten Seite fremd … Eine so blasse Hauptfigur habe ich lange nicht erlebt.“"
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderatorin f] Guten Tag und willkommen bei „Nahaufnahme“. Wer schon einmal im Naturkundemuseum vor einem Fuchs, einem Uhu oder einem Wildschwein gestanden hat, hat das Werk meines heutigen Gastes gesehen, vermutlich ohne es zu wissen. Jakob Strobel ist Präparator am Naturkundemuseum in Lauterbrück. Herr Strobel, willkommen.\n[Herr Strobel m] Danke schön, ich freue mich.\n[Moderatorin f] Was war denn das größte Tier, das Sie je auf dem Arbeitstisch hatten?\n[Herr Strobel m] Das größte Tier, das ich präpariert habe, war ein Elch; allein dafür habe ich ein halbes Jahr gebraucht. Er steht heute gleich hinter dem Eingang, und die meisten Besucher bleiben als Erstes vor ihm stehen.\n[Moderatorin f] Kann man diesen Beruf denn regulär lernen?\n[Herr Strobel m] Ja, es gibt eine dreijährige Ausbildung zum Präparator. Die wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten, man muss also meistens umziehen. Bei mir war das Bochum.\n[Moderatorin f] Viele Hörerinnen und Hörer fragen sich sicher: Woher kommen die Tiere?\n[Herr Strobel m] Das ist die häufigste Frage überhaupt, und ich beantworte sie gern ganz deutlich: Für uns wird kein einziges Tier getötet. Unsere Tiere stammen aus Zoos, wo sie an Altersschwäche oder an einer Krankheit gestorben sind, oder sie wurden tot gefunden, zum Beispiel nach einem Zusammenstoß mit einem Auto oder an einer Fensterscheibe.\n[Moderatorin f] Und wie gehen Sie dann vor?\n[Herr Strobel m] Bevor ich überhaupt ein Werkzeug in die Hand nehme, sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an. Wie hält ein Fuchs den Kopf, wenn er lauscht? Wie verlagert er sein Gewicht? Wenn die Haltung nicht stimmt, merken die Besucher sofort, dass etwas nicht passt, auch wenn sie nicht sagen können, was.\n[Moderatorin f] Und das Tier selbst?\n[Herr Strobel m] Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn. Den Körper darunter forme ich neu, heute meist aus Hartschaum. Die Augen sind übrigens immer aus Glas. Die echten Augen kann man nicht haltbar machen, die würden innerhalb kürzester Zeit zerfallen.\n[Moderatorin f] Das heißt, der Blick, der einen im Museum so lebendig anschaut, ist künstlich.\n[Herr Strobel m] Genau, und gerade deshalb ist er so schwierig. Wenn die Glasaugen ein paar Millimeter zu weit vorn sitzen, sieht selbst ein Reh plötzlich bedrohlich aus.\n[Moderatorin f] Arbeiten Sie nur für die Ausstellung?\n[Herr Strobel m] Nein, im Gegenteil. Der größte Teil unserer Arbeit landet gar nicht in den Schauräumen, sondern in der wissenschaftlichen Sammlung. Wir haben rund zweihunderttausend Objekte im Magazin, und Forschende aus ganz Europa nutzen sie, um zum Beispiel zu untersuchen, wie sich eine Art im Laufe von Jahrzehnten verändert hat.\n[Moderatorin f] Eine letzte Frage: Brauchen wir solche Tiere eigentlich noch, wo doch jeder Naturfilme in bester Qualität auf dem Handy anschauen kann?\n[Herr Strobel m] Ich bin überzeugt, dass ein Film das nicht ersetzen kann. Auf dem Bildschirm ist ein Elch so groß wie eine Katze. Wer aber im Museum vor ihm steht und zu ihm aufschauen muss, begreift etwas, das man nicht erklären kann. Das erleben wir bei Schulklassen jeden Tag.\n[Moderatorin f] Herr Strobel, vielen Dank für das Gespräch.",
+        "questions": [
+          {
+            "question": "Der Elch, den Herr Strobel präpariert hat, stammt aus Skandinavien.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 2,
+            "evidence": "Das größte Tier, das ich präpariert habe, war ein Elch"
+          },
+          {
+            "question": "Die Ausbildung zum Präparator wird an vielen Schulen in Deutschland angeboten.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten"
+          },
+          {
+            "question": "Das Museum bekommt mehr tote Tiere angeboten, als es bearbeiten kann.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 2,
+            "evidence": "Unsere Tiere stammen aus Zoos"
+          },
+          {
+            "question": "Keines der Tiere im Museum wurde eigens für das Museum getötet.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "Für uns wird kein einziges Tier getötet."
+          },
+          {
+            "question": "Herr Strobel beginnt mit der Arbeit am Tier, ohne sich vorher Vorlagen anzusehen.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an"
+          },
+          {
+            "question": "Vom Tier selbst wird im Wesentlichen nur die Haut verwendet.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn."
+          },
+          {
+            "question": "Die Glasaugen werden in der Werkstatt des Museums selbst hergestellt.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 2,
+            "evidence": "Die Augen sind übrigens immer aus Glas."
+          },
+          {
+            "question": "Die Sammlung im Magazin wird auch von Forschenden aus dem Ausland genutzt.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "Forschende aus ganz Europa nutzen sie"
+          },
+          {
+            "question": "Herr Strobel hält präparierte Tiere angesichts moderner Naturfilme für überflüssig.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "Ich bin überzeugt, dass ein Film das nicht ersetzen kann."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Nothing is said: he took half a year for the elk, which now stands behind the entrance, but where it came from is never mentioned.",
+          "de": "Dazu wird nichts gesagt: Für den Elch brauchte er ein halbes Jahr, und er steht hinter dem Eingang; woher er stammt, wird nicht erwähnt."
+        },
+        {
+          "en": "Stimmt nicht: the three-year training „wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten“.",
+          "de": "Stimmt nicht: Die dreijährige Ausbildung „wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten“."
+        },
+        {
+          "en": "Nothing is said: he explains where the animals come from (zoos, animals found dead), but not how many are offered or whether the museum can handle them all.",
+          "de": "Dazu wird nichts gesagt: Er erklärt, woher die Tiere kommen (Zoos, tot gefundene Tiere), aber nicht, wie viele angeboten werden."
+        },
+        {
+          "en": "Stimmt: „Für uns wird kein einziges Tier getötet.“ The animals died in zoos or were found dead.",
+          "de": "Stimmt: „Für uns wird kein einziges Tier getötet.“ Die Tiere sind im Zoo gestorben oder wurden tot gefunden."
+        },
+        {
+          "en": "Stimmt nicht: before he picks up a tool, „sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an“.",
+          "de": "Stimmt nicht: Bevor er ein Werkzeug in die Hand nimmt, „sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an“."
+        },
+        {
+          "en": "Stimmt: „Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn.“ The body underneath is formed anew from rigid foam.",
+          "de": "Stimmt: „Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn.“ Den Körper formt er neu aus Hartschaum."
+        },
+        {
+          "en": "Nothing is said: the eyes are always made of glass and must sit exactly right, but who makes them is never mentioned.",
+          "de": "Dazu wird nichts gesagt: Die Augen sind immer aus Glas und müssen genau sitzen; wer sie herstellt, wird nicht gesagt."
+        },
+        {
+          "en": "Stimmt: the museum has about two hundred thousand objects in its store, and „Forschende aus ganz Europa nutzen sie“.",
+          "de": "Stimmt: Im Magazin liegen rund zweihunderttausend Objekte, und „Forschende aus ganz Europa nutzen sie“."
+        },
+        {
+          "en": "Stimmt nicht: „Ich bin überzeugt, dass ein Film das nicht ersetzen kann.“ Standing in front of an elk teaches something a screen cannot.",
+          "de": "Stimmt nicht: „Ich bin überzeugt, dass ein Film das nicht ersetzen kann.“ Vor einem echten Elch begreift man etwas, das der Bildschirm nicht zeigt."
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage m] Abschnitt eins.\n[Frau Petersen f] Danke, dass Sie sich die Zeit nehmen. Sie wissen ja, dass wir im Februar in das neue Gebäude am Hafen umziehen. Die Räume sind wunderschön, aber wir haben dort nur achtzehn Arbeitsplätze, und wir sind sechsundzwanzig Leute. Wir müssen also klären, wie wir die Plätze verteilen.\n[Herr Yilmaz m] Mit anderen Worten: Wir werden uns Schreibtische teilen müssen. Dass wir uns verkleinern, verstehe ich, die Miete am Hafen ist kein Pappenstiel. Aber ich habe ein ganz praktisches Problem. Ich arbeite mit großformatigen Plänen und mit Modellen, an denen ich oft wochenlang baue. Die kann ich nicht jeden Abend in einen Rollcontainer packen und am nächsten Morgen an einem anderen Tisch wieder aufbauen.\n[Ansage m] Abschnitt zwei.\n[Merle f] Darf ich dazu etwas sagen? In dem Büro, in dem ich mein Praktikum gemacht habe, gab es auch keine festen Plätze. Theoretisch war jeder Tisch für alle da. Praktisch haben viele abends ihre Jacke oder einen Stapel Ordner liegen lassen, damit morgens niemand anderes den Platz nimmt. Wer später kam, saß dann in der Küche.\n[Frau Petersen f] Genau das möchte ich vermeiden. Deshalb mein Vorschlag: Wir führen ein Buchungssystem ein. Jeder reserviert seinen Platz spätestens am Vortag über das Intranet, und abends muss der Tisch leer sein.\n[Ansage m] Abschnitt drei.\n[Merle f] Das klingt gerecht, aber ich sehe einen Haken. Wir arbeiten ja zwei oder drei Tage pro Woche von zu Hause. Wer sich morgens kurzfristig entscheidet, doch ins Büro zu fahren, weil zum Beispiel zu Hause die Handwerker sind, findet dann keinen freien Platz mehr. Genau die Flexibilität, die uns versprochen wurde, wäre damit weg.\n[Herr Yilmaz m] Und meine Modelle stehen dann immer noch im Weg. Ich hätte eine andere Idee: Wir teilen die Fläche in Projektzonen auf. Jedes Team bekommt einen Bereich, in dem seine Pläne und Modelle liegen bleiben dürfen. Innerhalb der Zone ist es egal, wer an welchem Tisch sitzt, Hauptsache, das Team ist zusammen.\n[Frau Petersen f] Und wer zu keinem Projekt gehört, also die Buchhaltung oder ich?\n[Herr Yilmaz m] Für die gibt es ein paar feste Plätze in der Nähe des Empfangs. Das sind ja nur vier Personen.\n[Ansage m] Abschnitt vier.\n[Frau Petersen f] Gut. Ich schlage vor, dass wir die Projektzonen nach dem Umzug sechs Wochen lang ausprobieren. Danach setzen wir uns noch einmal zusammen und entscheiden, ob wir zusätzlich ein Buchungssystem brauchen.\n[Merle f] Einverstanden. Ich frage in der Zwischenzeit bei den anderen nach, wer an welchen Tagen ins Büro kommen will, damit wir wissen, ob die Plätze überhaupt reichen.\n[Frau Petersen f] Sehr gut. Und Herr Yilmaz, Sie kennen die neuen Räume am besten. Würden Sie einen Grundriss zeichnen, auf dem man sieht, wo welche Zone liegt?\n[Herr Yilmaz m] Mache ich gern. Bis Ende nächster Woche haben Sie ihn. Die Rollcontainer bestellen Sie dann aber bitte, Frau Petersen.\n[Frau Petersen f] Abgemacht.",
+        "questions": [
+          {
+            "question": "Warum findet das Gespräch statt?",
+            "options": [
+              "Das Büro hat einen großen neuen Auftrag bekommen.",
+              "Mehrere Mitarbeitende wollen dauerhaft von zu Hause arbeiten.",
+              "Im neuen Büro gibt es weniger Arbeitsplätze als Beschäftigte."
+            ],
+            "correctIndex": 2,
+            "evidence": "wir haben dort nur achtzehn Arbeitsplätze, und wir sind sechsundzwanzig Leute"
+          },
+          {
+            "question": "Was macht Herrn Yilmaz Sorgen?",
+            "options": [
+              "Er braucht für seine Arbeit Platz für Pläne und Modelle.",
+              "Er findet die Miete am Hafen zu hoch.",
+              "Er möchte nicht von seinem Team getrennt werden."
+            ],
+            "correctIndex": 0,
+            "evidence": "Ich arbeite mit großformatigen Plänen und mit Modellen"
+          },
+          {
+            "question": "Was hat Merle in ihrem Praktikum erlebt?",
+            "options": [
+              "Die freie Platzwahl hat dort ohne Probleme funktioniert.",
+              "Manche haben sich ihren Platz mit persönlichen Sachen gesichert.",
+              "Viele haben wegen der Platznot lieber zu Hause gearbeitet."
+            ],
+            "correctIndex": 1,
+            "evidence": "Praktisch haben viele abends ihre Jacke oder einen Stapel Ordner liegen lassen"
+          },
+          {
+            "question": "Was schlägt Frau Petersen vor?",
+            "options": [
+              "Wer länger im Büro ist, soll einen festen Platz bekommen.",
+              "Die Plätze sollen im Voraus über das Intranet gebucht werden.",
+              "Die Plätze sollen jede Woche neu verlost werden."
+            ],
+            "correctIndex": 1,
+            "evidence": "Jeder reserviert seinen Platz spätestens am Vortag über das Intranet"
+          },
+          {
+            "question": "Welchen Nachteil sieht Merle bei diesem Vorschlag?",
+            "options": [
+              "Wer sich kurzfristig für das Büro entscheidet, bekommt keinen Platz.",
+              "Das Buchen über das Intranet ist zu kompliziert.",
+              "Teams könnten nicht mehr nebeneinandersitzen."
+            ],
+            "correctIndex": 0,
+            "evidence": "findet dann keinen freien Platz mehr"
+          },
+          {
+            "question": "Was schlägt Herr Yilmaz vor?",
+            "options": [
+              "mehr Tage im Homeoffice für alle",
+              "zusätzliche Räume in einem anderen Gebäude",
+              "Bereiche, in denen ein Team seine Arbeitsmaterialien lassen darf"
+            ],
+            "correctIndex": 2,
+            "evidence": "Jedes Team bekommt einen Bereich, in dem seine Pläne und Modelle liegen bleiben dürfen."
+          },
+          {
+            "question": "Was wird am Ende vereinbart?",
+            "options": [
+              "Die Projektzonen werden zunächst für eine begrenzte Zeit getestet.",
+              "Zusätzlich zu den Zonen wird sofort ein Buchungssystem eingeführt.",
+              "Ein Buchungssystem wird endgültig abgelehnt."
+            ],
+            "correctIndex": 0,
+            "evidence": "dass wir die Projektzonen nach dem Umzug sechs Wochen lang ausprobieren"
+          },
+          {
+            "question": "Welche Aufgabe übernimmt Herr Yilmaz?",
+            "options": [
+              "Er bestellt die Rollcontainer.",
+              "Er fragt die Kolleginnen und Kollegen nach ihren Bürotagen.",
+              "Er erstellt einen Plan der neuen Räume mit den Zonen."
+            ],
+            "correctIndex": 2,
+            "evidence": "Würden Sie einen Grundriss zeichnen, auf dem man sieht, wo welche Zone liegt?"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Frau Petersen: in the new building there are „nur achtzehn Arbeitsplätze, und wir sind sechsundzwanzig Leute“. Working from home is mentioned later, but it is not the reason for the meeting.",
+          "de": "Frau Petersen: Im neuen Gebäude gibt es „nur achtzehn Arbeitsplätze, und wir sind sechsundzwanzig Leute“. Homeoffice kommt später vor, ist aber nicht der Anlass."
+        },
+        {
+          "en": "Yilmaz works with large plans and models he builds for weeks and cannot pack them away every evening. He accepts the rent („verstehe ich“).",
+          "de": "Yilmaz arbeitet mit großformatigen Plänen und Modellen, die er nicht jeden Abend wegpacken kann. Die Miete akzeptiert er („verstehe ich“)."
+        },
+        {
+          "en": "In Merle's internship office many left their jacket or a stack of files on the desk in the evening so that no one else would take the place.",
+          "de": "In Merles Praktikumsbüro ließen viele abends ihre Jacke oder Ordner liegen, damit niemand anderes den Platz nimmt."
+        },
+        {
+          "en": "Frau Petersen: „Jeder reserviert seinen Platz spätestens am Vortag über das Intranet, und abends muss der Tisch leer sein.“",
+          "de": "Frau Petersen: „Jeder reserviert seinen Platz spätestens am Vortag über das Intranet, und abends muss der Tisch leer sein.“"
+        },
+        {
+          "en": "Merle: whoever decides in the morning to come to the office after all „findet dann keinen freien Platz mehr“. She does not call the system complicated.",
+          "de": "Merle: Wer sich morgens kurzfristig für das Büro entscheidet, „findet dann keinen freien Platz mehr“. Kompliziert findet sie das System nicht."
+        },
+        {
+          "en": "Yilmaz: „Jedes Team bekommt einen Bereich, in dem seine Pläne und Modelle liegen bleiben dürfen.“",
+          "de": "Yilmaz: „Jedes Team bekommt einen Bereich, in dem seine Pläne und Modelle liegen bleiben dürfen.“"
+        },
+        {
+          "en": "The project zones will be tried for six weeks after the move; only then will they decide whether a booking system is needed as well.",
+          "de": "Die Projektzonen werden nach dem Umzug sechs Wochen lang ausprobiert; erst danach wird über ein zusätzliches Buchungssystem entschieden."
+        },
+        {
+          "en": "Yilmaz agrees to draw a floor plan showing the zones. Merle asks the colleagues about their office days, and Frau Petersen orders the mobile pedestals.",
+          "de": "Yilmaz zeichnet einen Grundriss mit den Zonen. Merle fragt die Kollegen nach ihren Bürotagen, Frau Petersen bestellt die Rollcontainer."
+        }
+      ]
+    },
+    "hoeren-4": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Moderator m] Meine Damen und Herren, ich begrüße Sie herzlich zur Herbstvorlesung der Volkshochschule. Unsere Referentin ist Professorin Dagmar Wiesehahn, Hydrologin an der Universität Kesselbrunn. Ihr Thema: Warum wir Flüssen ihre Kurven zurückgeben. Frau Wiesehahn, bitte.\n[Frau Wiesehahn f] Vielen Dank. Meine Damen und Herren, wenn Sie heute an einem großen Fluss in Deutschland spazieren gehen, sehen Sie meist ein gerades, ordentlich befestigtes Gewässer zwischen zwei Deichen. Das halten wir für normal. Tatsächlich ist es das Ergebnis einer gewaltigen Umgestaltung, die vor rund zweihundert Jahren begann.\n[Frau Wiesehahn f] Das bekannteste Beispiel ist der Oberrhein. Dort floss der Strom früher in zahllosen Armen durch eine breite Aue, und er verlegte sein Bett nach jedem Hochwasser ein Stück. Der Ingenieur Johann Gottfried Tulla ließ ihn ab dem Jahr achtzehnhundertsiebzehn in ein einziges, gerades Bett zwingen. Vielen ist nicht bewusst, worum es dabei eigentlich ging. Tulla ging es zunächst gar nicht um die Schifffahrt, die kam erst später dazu. Er wollte die Dörfer am Ufer vor den ständigen Überschwemmungen schützen, die immer wieder Häuser und Ernten zerstörten.\n[Frau Wiesehahn f] Kurzfristig war das ein Erfolg. Langfristig aber hatte die Begradigung Folgen, mit denen niemand gerechnet hatte. Ein gerader Fluss ist kürzer und fließt schneller. Das Wasser, das sich früher in der Aue verteilt hatte, schießt nun ohne Umwege flussabwärts. Die Folge: Die Hochwasserwellen weiter unten am Fluss wurden höher und gefährlicher. Das Problem wurde also nicht gelöst, sondern nur verschoben, und zwar zu den Nachbarn flussabwärts.\n[Frau Wiesehahn f] Hinzu kam ein zweiter Effekt. Weil das Wasser schneller fließt, gräbt es sich immer tiefer in sein Bett ein. An manchen Stellen liegt die Flusssohle heute mehrere Meter tiefer als vor der Begradigung. Mit dem Fluss sank auch das Grundwasser in der Umgebung, und alte Auwälder sind deshalb ausgetrocknet.\n[Frau Wiesehahn f] Seit einigen Jahrzehnten versucht man nun, einen Teil dieser Eingriffe rückgängig zu machen. Man spricht von Renaturierung. Ich möchte allerdings mit einem Missverständnis aufräumen: Renaturierung bedeutet nicht, einen Fluss exakt in den Zustand von achtzehnhundert zurückzuversetzen. Das ist weder möglich noch sinnvoll. Es geht darum, dem Fluss wieder Raum zu geben, damit er selbst Kiesbänke, Inseln und neue Arme bilden kann. Die Natur übernimmt dann einen großen Teil der Arbeit.\n[Frau Wiesehahn f] Technisch ist das heute kein Problem. Die größte Hürde ist eine ganz andere: der Boden. Um einem Fluss Raum zu geben, braucht man Flächen am Ufer, und die gehören meist vielen verschiedenen Eigentümern, oft Landwirten, die davon leben. Bis alle Flächen gekauft oder getauscht sind, vergehen nicht selten zehn Jahre und mehr.\n[Frau Wiesehahn f] Dass sich die Mühe lohnt, zeigt ein Projekt an der Wendel, einem kleinen Fluss, den wir seit Jahren wissenschaftlich begleiten. Dort wurden die Ufermauern auf etwa zwei Kilometern entfernt. Wir hatten vor allem mit mehr Fischen und Vögeln gerechnet, und die kamen auch. Überrascht hat uns aber etwas anderes: Das neue Ufer ist zu einem der beliebtesten Ausflugsziele der ganzen Gegend geworden. An warmen Wochenenden liegen dort Familien auf den Kiesbänken, wo früher niemand freiwillig hingegangen wäre.\n[Frau Wiesehahn f] Was folgt daraus? Ich bin nicht gegen Deiche, wir werden sie weiter brauchen, um Städte zu schützen. Aber ich plädiere dafür, beim Hochwasserschutz stärker auf Fläche statt allein auf Mauern zu setzen. Jeder Hektar Aue, den wir einem Fluss zurückgeben, nimmt bei der nächsten Flut Wasser auf, das sonst irgendwo flussabwärts in den Kellern stünde. Vielen Dank.",
+        "questions": [
+          {
+            "question": "Was war das ursprüngliche Ziel der Begradigung des Oberrheins?",
+            "options": [
+              "Der Fluss sollte für größere Schiffe befahrbar werden.",
+              "Man wollte Platz für neue Häfen schaffen.",
+              "Die Orte am Ufer sollten vor Überschwemmungen geschützt werden."
+            ],
+            "correctIndex": 2,
+            "evidence": "Er wollte die Dörfer am Ufer vor den ständigen Überschwemmungen schützen"
+          },
+          {
+            "question": "Welche Folge hatte die Begradigung für Orte weiter flussabwärts?",
+            "options": [
+              "Hochwasser wurden dort gefährlicher.",
+              "Der Fluss führte dort im Sommer kaum noch Wasser.",
+              "Die Schifffahrt dort wurde deutlich schwieriger."
+            ],
+            "correctIndex": 0,
+            "evidence": "Die Hochwasserwellen weiter unten am Fluss wurden höher und gefährlicher."
+          },
+          {
+            "question": "Warum sind alte Auwälder ausgetrocknet?",
+            "options": [
+              "Weil mit dem tieferen Flussbett auch das Grundwasser gesunken ist.",
+              "Weil die Wälder nicht mehr von Regen erreicht wurden.",
+              "Weil man ihr Wasser für die Landwirtschaft abgeleitet hat."
+            ],
+            "correctIndex": 0,
+            "evidence": "Mit dem Fluss sank auch das Grundwasser in der Umgebung"
+          },
+          {
+            "question": "Was versteht die Referentin unter Renaturierung?",
+            "options": [
+              "Man stellt den Zustand des Flusses von vor zweihundert Jahren exakt wieder her.",
+              "Man gibt dem Fluss Raum, damit er sich selbst verändern kann.",
+              "Man befestigt die Ufer mit natürlichen Materialien statt mit Beton."
+            ],
+            "correctIndex": 1,
+            "evidence": "Es geht darum, dem Fluss wieder Raum zu geben"
+          },
+          {
+            "question": "Was ist nach Ansicht der Referentin das größte Hindernis?",
+            "options": [
+              "Die nötige Technik ist noch nicht ausgereift.",
+              "Naturschutzverbände lehnen viele Projekte ab.",
+              "Die Flächen am Ufer gehören vielen verschiedenen Eigentümern."
+            ],
+            "correctIndex": 2,
+            "evidence": "die gehören meist vielen verschiedenen Eigentümern"
+          },
+          {
+            "question": "Was hat die Forschenden beim Projekt an der Wendel überrascht?",
+            "options": [
+              "Es kamen weniger Fische und Vögel als erwartet.",
+              "Der Fluss wurde zu einem beliebten Ausflugsziel.",
+              "Die Arbeiten dauerten länger als geplant."
+            ],
+            "correctIndex": 1,
+            "evidence": "Das neue Ufer ist zu einem der beliebtesten Ausflugsziele der ganzen Gegend geworden."
+          },
+          {
+            "question": "Was fordert die Referentin am Ende?",
+            "options": [
+              "Beim Hochwasserschutz soll man Flüssen mehr Fläche überlassen.",
+              "Die vorhandenen Deiche sollen nach und nach abgebaut werden.",
+              "Große Flüsse sollen nicht mehr für die Schifffahrt genutzt werden."
+            ],
+            "correctIndex": 0,
+            "evidence": "beim Hochwasserschutz stärker auf Fläche statt allein auf Mauern zu setzen"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "„Tulla ging es zunächst gar nicht um die Schifffahrt … Er wollte die Dörfer am Ufer vor den ständigen Überschwemmungen schützen.“",
+          "de": "„Tulla ging es zunächst gar nicht um die Schifffahrt … Er wollte die Dörfer am Ufer vor den ständigen Überschwemmungen schützen.“"
+        },
+        {
+          "en": "A straight river flows faster, so „Die Hochwasserwellen weiter unten am Fluss wurden höher und gefährlicher“ – the problem was shifted downstream.",
+          "de": "Ein gerader Fluss fließt schneller, deshalb wurden „die Hochwasserwellen weiter unten am Fluss … höher und gefährlicher“."
+        },
+        {
+          "en": "The faster water digs deeper into its bed; „Mit dem Fluss sank auch das Grundwasser in der Umgebung, und alte Auwälder sind deshalb ausgetrocknet.“",
+          "de": "Das Wasser gräbt sich tiefer ein; „Mit dem Fluss sank auch das Grundwasser …, und alte Auwälder sind deshalb ausgetrocknet.“"
+        },
+        {
+          "en": "Renaturation does not mean restoring the exact state of 1800 („weder möglich noch sinnvoll“); „Es geht darum, dem Fluss wieder Raum zu geben, damit er selbst Kiesbänke, Inseln und neue Arme bilden kann.“",
+          "de": "Renaturierung heißt nicht, den Zustand von 1800 exakt herzustellen; „Es geht darum, dem Fluss wieder Raum zu geben, damit er selbst Kiesbänke, Inseln und neue Arme bilden kann.“"
+        },
+        {
+          "en": "„Technisch ist das heute kein Problem. Die größte Hürde ist … der Boden“: the land belongs to many owners, often farmers.",
+          "de": "„Technisch ist das heute kein Problem. Die größte Hürde ist … der Boden“: Die Flächen gehören vielen Eigentümern, oft Landwirten."
+        },
+        {
+          "en": "They expected more fish and birds, which came; „Überrascht hat uns aber etwas anderes“: the new bank became one of the most popular destinations in the area.",
+          "de": "Mit Fischen und Vögeln hatte man gerechnet; „Überrascht hat uns aber etwas anderes“: Das Ufer wurde zu einem der beliebtesten Ausflugsziele."
+        },
+        {
+          "en": "She is not against dykes, but pleads „beim Hochwasserschutz stärker auf Fläche statt allein auf Mauern zu setzen“.",
+          "de": "Sie ist nicht gegen Deiche, plädiert aber dafür, „beim Hochwasserschutz stärker auf Fläche statt allein auf Mauern zu setzen“."
+        }
+      ]
+    },
+    "schreiben-1": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie lesen in einem Online-Forum zum Thema Stadt und Verkehr folgende Meldung:\n\n„Der Stadtrat von Hellwarden hat beschlossen, die gesamte Altstadt ab dem übernächsten Jahr für private Autos zu sperren. Nur Anwohnende, Lieferverkehr, Taxis und Menschen mit Behinderung dürfen weiterhin hineinfahren; die frei werdenden Parkplätze sollen zu Grünflächen, Radwegen und Sitzplätzen umgebaut werden. Der Einzelhandel warnt vor Umsatzeinbußen und einer Verödung der Innenstadt, Umweltverbände und viele Anwohnende begrüßen den Beschluss.“\n\nSchreiben Sie einen Diskussionsbeitrag für das Forum.",
+            "leitpunkte": [
+              "Gründe, warum Städte den Autoverkehr in Innenstädten einschränken",
+              "Folgen für Geschäfte, Beschäftigte und Besucher",
+              "Andere Möglichkeiten, Innenstädte lebenswerter zu machen",
+              "Ihre persönliche Meinung zu dem Beschluss"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 184,
+              "max": 276
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Develop all four points in depth: explain why cities restrict car traffic (noise, air quality, space, safety), discuss the consequences for shops, employees and visitors, present other ways of making city centres more liveable, and end with a reasoned personal opinion on the decision. Only a text that misses the situation or hardly touches the Leitpunkte gets an E here and scores 0 overall; a missing or thin point only costs points.",
+          "de": "Führen Sie alle vier Punkte differenziert aus: Erklären Sie, warum Städte den Autoverkehr einschränken (Lärm, Luftqualität, Platz, Sicherheit), erörtern Sie die Folgen für Geschäfte, Beschäftigte und Besucher, stellen Sie andere Wege zu lebenswerteren Innenstädten dar und schließen Sie mit einer begründeten eigenen Meinung zum Beschluss. Nur ein Text, der die Situation verfehlt oder die Leitpunkte kaum berührt, bekommt hier ein E und erhält insgesamt 0 Punkte; ein fehlender oder knapper Punkt kostet nur Punkte."
+        },
+        {
+          "en": "Build a clear line of argument: an opening that refers to the decision in Hellwarden, then reasons, consequences and alternatives, and a conclusion. Link your ideas with precise connectors and reference words (einerseits … andererseits, infolgedessen, wohingegen, nicht zuletzt deshalb).",
+          "de": "Bauen Sie eine klare Argumentation auf: eine Einleitung, die sich auf den Beschluss in Hellwarden bezieht, dann Gründe, Folgen und Alternativen, zum Schluss ein Fazit. Verknüpfen Sie Ihre Gedanken mit präzisen Konnektoren und Verweiswörtern (einerseits … andererseits, infolgedessen, wohingegen, nicht zuletzt deshalb)."
+        },
+        {
+          "en": "Use precise, idiomatic vocabulary, for example Aufenthaltsqualität, Verkehrsberuhigung, den Nahverkehr ausbauen, Umsatzeinbußen befürchten, die Innenstadt beleben, auf das Auto angewiesen sein. Avoid vague words such as Sache or gut where a more exact expression exists.",
+          "de": "Verwenden Sie präzisen, idiomatischen Wortschatz, zum Beispiel Aufenthaltsqualität, Verkehrsberuhigung, den Nahverkehr ausbauen, Umsatzeinbußen befürchten, die Innenstadt beleben, auf das Auto angewiesen sein. Vermeiden Sie vage Wörter wie Sache oder gut, wo es einen genaueren Ausdruck gibt."
+        },
+        {
+          "en": "Show confident C1 structures: nominal style (die Sperrung der Altstadt), passive with modal verbs (Ausnahmen müssten klar geregelt werden), Konjunktiv II for hypotheses and concessive clauses (so nachvollziehbar die Bedenken des Handels auch sind, …). Check comma placement in complex sentences.",
+          "de": "Zeigen Sie sichere C1-Strukturen: Nominalstil (die Sperrung der Altstadt), Passiv mit Modalverben (Ausnahmen müssten klar geregelt werden), Konjunktiv II für Hypothesen und Konzessivsätze (so nachvollziehbar die Bedenken des Handels auch sind, …). Prüfen Sie die Kommasetzung in komplexen Sätzen."
+        }
+      ]
+    },
+    "schreiben-2": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie wohnen seit einigen Jahren in einer Mietwohnung in einer größeren Wohnanlage. Die Hausverwaltung, vertreten durch Herrn Achterberg, hat allen Mietparteien mitgeteilt, dass der Innenhof im kommenden Sommer neu gestaltet werden soll: Geplant sind ein Spielplatz und mehr Grün, dafür sollen die überdachten Fahrradstellplätze entfallen. Herr Achterberg bittet um Rückmeldungen. Schreiben Sie Herrn Achterberg eine E-Mail.",
+            "leitpunkte": [
+              "Dank für die Information und Ihre Meinung zu den Plänen insgesamt",
+              "Bedenken wegen der wegfallenden Fahrradstellplätze",
+              "Ein Vorschlag, wie man beide Interessen berücksichtigen könnte",
+              "Bitte um eine Versammlung der Mietparteien vor der Entscheidung"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 96,
+              "max": 144
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four points fully: thank Herr Achterberg for the information and say what you think of the plans overall, explain your concerns about losing the covered bicycle spaces, make a concrete proposal that serves both interests (for example a smaller bicycle shelter at the edge of the courtyard), and ask for a tenants' meeting before a decision is taken. Only a text that misses the situation or hardly touches the Leitpunkte gets an E here and scores 0 overall; a missing or thin point only costs points.",
+          "de": "Behandeln Sie alle vier Punkte vollständig: Bedanken Sie sich für die Information und sagen Sie, was Sie insgesamt von den Plänen halten, erklären Sie Ihre Bedenken wegen der wegfallenden Fahrradstellplätze, machen Sie einen konkreten Vorschlag, der beide Interessen berücksichtigt (zum Beispiel ein kleinerer Unterstand am Rand des Hofes), und bitten Sie um eine Versammlung der Mietparteien vor der Entscheidung. Nur ein Text, der die Situation verfehlt oder die Leitpunkte kaum berührt, bekommt hier ein E und erhält insgesamt 0 Punkte; ein fehlender oder knapper Punkt kostet nur Punkte."
+        },
+        {
+          "en": "Use a fitting greeting (Sehr geehrter Herr Achterberg,) and closing (Mit freundlichen Grüßen). Keep the message compact and logical: thanks and overall view, concerns, proposal, request for a meeting, polite closing sentence. Link sentences with precise connectors (grundsätzlich, allerdings, zumal, damit).",
+          "de": "Verwenden Sie eine passende Anrede (Sehr geehrter Herr Achterberg,) und einen passenden Gruß (Mit freundlichen Grüßen). Halten Sie die Nachricht kompakt und logisch: Dank und Gesamteindruck, Bedenken, Vorschlag, Bitte um eine Versammlung, höflicher Schlusssatz. Verbinden Sie die Sätze mit präzisen Konnektoren (grundsätzlich, allerdings, zumal, damit)."
+        },
+        {
+          "en": "Choose a polished formal style, for example die Pläne grundsätzlich begrüßen, Bedenken anmelden, auf das Fahrrad angewiesen sein, einen Kompromiss anregen, die Mietparteien einbeziehen. Avoid sounding casual or making demands bluntly.",
+          "de": "Wählen Sie einen gepflegten formellen Stil, zum Beispiel die Pläne grundsätzlich begrüßen, Bedenken anmelden, auf das Fahrrad angewiesen sein, einen Kompromiss anregen, die Mietparteien einbeziehen. Klingen Sie weder salopp noch fordernd."
+        },
+        {
+          "en": "Use C1 structures for politeness: Konjunktiv II (Ich würde es begrüßen, wenn …; Wäre es denkbar, …), conditional clauses without wenn (Sollte eine Versammlung nicht möglich sein, …) and indirect questions. Check comma placement before dass, ob and infinitive clauses.",
+          "de": "Nutzen Sie C1-Strukturen für Höflichkeit: Konjunktiv II (Ich würde es begrüßen, wenn …; Wäre es denkbar, …), Konditionalsätze ohne wenn (Sollte eine Versammlung nicht möglich sein, …) und indirekte Fragen. Prüfen Sie die Kommasetzung vor dass, ob und Infinitivsätzen."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Wählen Sie eines der beiden Themen und halten Sie einen Vortrag von etwa drei bis vier Minuten. Gehen Sie dabei auf alle vier Punkte ein. Danach stellt Ihnen Ihr Partner / Ihre Partnerin etwa zwei Minuten lang Fragen.",
+        "materials": [
+          {
+            "title": "Thema 1: Massentourismus – Fluch oder Segen für beliebte Reiseziele?",
+            "points": [
+              "Beschreiben Sie, welche Folgen der Massentourismus für beliebte Orte haben kann.",
+              "Stellen Sie dar, welche Rolle der Tourismus in Ihrem Herkunftsland spielt.",
+              "Erörtern Sie Vor- und Nachteile von Maßnahmen wie Eintrittsgebühren oder Besucherobergrenzen.",
+              "Nehmen Sie begründet Stellung und ziehen Sie ein Fazit."
+            ]
+          },
+          {
+            "title": "Thema 2: Gebraucht statt neu – mehr als ein Trend?",
+            "points": [
+              "Beschreiben Sie, warum immer mehr Menschen Kleidung und Gegenstände gebraucht kaufen.",
+              "Stellen Sie dar, wie man in Ihrem Herkunftsland zu Gebrauchtem steht.",
+              "Erörtern Sie Vor- und Nachteile des Handels mit gebrauchten Waren.",
+              "Nehmen Sie begründet Stellung und ziehen Sie ein Fazit."
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1, dem Vortrag. Sagen Sie bitte zuerst, welches Thema Sie gewählt haben, und sprechen Sie dann etwa drei bis vier Minuten darüber. Bitte gehen Sie auf alle vier Punkte ein. Anschließend stellt Ihnen Ihre Partnerin einige Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Beatrix Lorenzen",
+          "gender": "f",
+          "profile": "Beatrix Lorenzen ist 46 und arbeitet im Kulturamt einer Hafenstadt an der Ostsee, in der im Sommer täglich Kreuzfahrtschiffe anlegen; außerdem kauft sie ihre Kleidung seit Jahren fast nur auf Flohmärkten. Sie hört dem Vortrag aufmerksam zu und stellt danach zwei präzise, auch kritische Fragen, die eine Begründung oder ein konkretes Beispiel verlangen."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Name your topic and deal with all four points in depth: describe the phenomenon, present the situation in your country of origin, weigh up advantages and disadvantages, take a reasoned stance with a conclusion, and answer Frau Lorenzen’s questions in detail.",
+          "de": "Nenne dein Thema und behandle alle vier Punkte gründlich: das Phänomen beschreiben, die Situation in deinem Herkunftsland darstellen, Vor- und Nachteile erörtern, begründet Stellung nehmen und ein Fazit ziehen, und beantworte Frau Lorenzens Fragen ausführlich."
+        },
+        {
+          "en": "Announce your structure at the start, link the four points with clear transitions („Im Folgenden möchte ich …“, „Wendet man sich nun …“) and close with a conclusion that refers back to your introduction.",
+          "de": "Kündige am Anfang deine Gliederung an, verbinde die vier Punkte mit klaren Übergängen („Im Folgenden möchte ich …“, „Wendet man sich nun …“) und schließ mit einem Fazit, das an deine Einleitung anknüpft."
+        },
+        {
+          "en": "Use a wide, precise vocabulary for the topic (e.g. Einheimische verdrängen, Einnahmen erzielen, Besucherströme lenken, Ressourcen schonen, Wegwerfmentalität, Wiederverkaufswert) and avoid repeating the same words.",
+          "de": "Benutze einen breiten, genauen Wortschatz zum Thema (z. B. Einheimische verdrängen, Einnahmen erzielen, Besucherströme lenken, Ressourcen schonen, Wegwerfmentalität, Wiederverkaufswert) und vermeide Wiederholungen."
+        },
+        {
+          "en": "Use complex structures accurately: participle phrases, the passive with modal verbs, Konjunktiv II for hypotheses and concessive clauses (wenngleich …, so … auch).",
+          "de": "Benutze komplexe Strukturen korrekt: Partizipialkonstruktionen, das Passiv mit Modalverben, den Konjunktiv II für Hypothesen und Konzessivsätze (wenngleich …, so … auch)."
+        },
+        {
+          "en": "Present freely for about three to four minutes from notes; vary pace and emphasis and use pauses to make your structure audible.",
+          "de": "Präsentiere etwa drei bis vier Minuten frei nach Stichpunkten; variiere Tempo und Betonung und mach deine Gliederung durch Pausen hörbar."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie diskutieren mit Ihrem Partner / Ihrer Partnerin über die Frage: „Sollte ein soziales Pflichtjahr für alle jungen Menschen eingeführt werden?“ Gehen Sie auf die vier Stichpunkte ein, tauschen Sie Argumente aus und kommen Sie zu einer Einigung oder Zusammenfassung.",
+        "materials": [
+          {
+            "title": "Diskussion: Soziales Pflichtjahr für alle?",
+            "points": [
+              "Personalmangel in Pflege, Rettungsdienst und Katastrophenschutz",
+              "Persönliche Freiheit und Zeitverlust für Ausbildung und Studium",
+              "Zusammenhalt zwischen sozialen Gruppen und Generationen",
+              "Alternativen: attraktivere Freiwilligendienste, bessere Bezahlung"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2, der Diskussion. Die Frage lautet: „Sollte ein soziales Pflichtjahr für alle jungen Menschen eingeführt werden?“ Bitte diskutieren Sie mit Ihrem Partner darüber, gehen Sie auf die vier Stichpunkte ein und kommen Sie am Ende zu einer Einigung oder einer Zusammenfassung. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Jonas",
+          "gender": "m",
+          "profile": "Jonas ist 23 und studiert Maschinenbau in Darmstadt. Nach dem Abitur hat er freiwillig ein Jahr beim Rettungsdienst gearbeitet und fand das sehr wertvoll. Eine Pflicht lehnt er trotzdem ab: Ein Dienst, den man gegen seinen Willen leistet, helfe niemandem, und junge Menschen hätten in der Pandemie schon genug zurückgesteckt. Er schlägt vor, Freiwilligendienste besser zu bezahlen und bei Studienplätzen anzurechnen."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Develop a clear, nuanced position on a compulsory social year, address all four points (staff shortages, personal freedom and lost time, social cohesion, alternatives), engage with Jonas’s view and end with an agreement or a precise summary.",
+          "de": "Entwickle eine klare, differenzierte Position zum sozialen Pflichtjahr, behandle alle vier Punkte (Personalmangel, persönliche Freiheit und Zeitverlust, Zusammenhalt, Alternativen), setz dich mit Jonas’ Sicht auseinander und schließ mit einer Einigung oder einer genauen Zusammenfassung."
+        },
+        {
+          "en": "Respond precisely to what your partner says, pick up his arguments („Du hast eben deine Zeit beim Rettungsdienst erwähnt …“), ask for clarification where useful and finish with an agreement or a summary of where you still differ.",
+          "de": "Reagiere genau auf das, was dein Partner sagt, greif seine Argumente auf („Du hast eben deine Zeit beim Rettungsdienst erwähnt …“), frag nach, wo es sinnvoll ist, und schließ mit einer Einigung oder einer Zusammenfassung der verbleibenden Unterschiede."
+        },
+        {
+          "en": "Use a broad range of discussion phrases: „Ich sehe das etwas anders, denn …“, „Da ist sicher etwas dran, trotzdem …“, „Lass mich kurz einhaken: …“, „Worauf wir uns einigen können, ist …“.",
+          "de": "Benutze eine große Bandbreite an Redemitteln zum Diskutieren: „Ich sehe das etwas anders, denn …“, „Da ist sicher etwas dran, trotzdem …“, „Lass mich kurz einhaken: …“, „Worauf wir uns einigen können, ist …“."
+        },
+        {
+          "en": "Use the Konjunktiv II for hypotheses and concessions („Selbst wenn der Dienst freiwillig bliebe, …“), complex connectors (insofern, zumal, wenngleich) and correct word order in subordinate clauses.",
+          "de": "Benutze den Konjunktiv II für Hypothesen und Einräumungen („Selbst wenn der Dienst freiwillig bliebe, …“), komplexe Konnektoren (insofern, zumal, wenngleich) und die richtige Wortstellung im Nebensatz."
+        },
+        {
+          "en": "Speak fluently and spontaneously; use intonation to mark contrast and concession and to make your main argument stand out.",
+          "de": "Sprich flüssig und spontan; zeig mit der Intonation Gegensätze und Einräumungen und hebe dein Hauptargument hervor."
+        }
+      ]
+    }
+  }
+}

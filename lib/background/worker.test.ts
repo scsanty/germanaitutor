@@ -58,8 +58,10 @@ describe('background worker', () => {
       current = createDbClient(':memory:');
       setSetting(current, 'speech_url', 'http://127.0.0.1:9');
       await vi.advanceTimersByTimeAsync(JOB_TICK_MS);
-      expect(getDb).toHaveBeenCalledTimes(2);
+      // The audio and the exam ticks each resolve it.
+      expect(getDb).toHaveBeenCalledTimes(3);
       expect(getDb.mock.results[1].value).toBe(current);
+      expect(getDb.mock.results[2].value).toBe(current);
     } finally {
       delete process.env.GAIT_DATA_DIR;
       rmSync(dir, { recursive: true, force: true });
@@ -97,6 +99,29 @@ describe('background worker', () => {
       expect(db.prepare("SELECT COUNT(*) AS n FROM admin_notifications WHERE kind = 'audio_failed'").get()).toEqual({ n: 0 });
     } finally {
       transport.mockRestore();
+      vi.unstubAllGlobals();
+      delete process.env.GAIT_DATA_DIR;
+      rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
+  // Level exams (I8): a sitting nobody reads is still closed at its deadline and graded by the worker.
+  it('closes an exam sitting past its deadline and grades it on the job tick', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'gait-worker-'));
+    process.env.GAIT_DATA_DIR = dir;
+    vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval'] });
+    vi.stubGlobal('fetch', vi.fn(async () => { throw new TypeError('fetch failed'); }));
+    try {
+      const db = createDbClient(':memory:');
+      setSetting(db, 'speech_url', 'http://127.0.0.1:9');
+      db.prepare("INSERT INTO exams (id, format_id, kind, review_status, created_at) VALUES ('telc-b1__x1', 'telc-b1', 'reserved', 'approved', '2026-09-01T00:00:00.000Z')").run();
+      const parts = JSON.stringify([{ partId: 'sprechen-1', attemptId: null, submitted: false, score: null, maxScore: 15 }]);
+      const past = new Date(Date.now() - 60_000).toISOString();
+      db.prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at, deadline_at, parts) VALUES ('telc-b1__x1', 'telc-b1', 'oral', 'in_progress', ?, ?, ?)").run(past, past, parts);
+      startBackgroundWorker(() => db);
+      await vi.advanceTimersByTimeAsync(JOB_TICK_MS);
+      await vi.waitFor(() => expect(db.prepare('SELECT status, finished_at FROM exam_sittings').get()).toEqual({ status: 'failed', finished_at: past }));
+    } finally {
       vi.unstubAllGlobals();
       delete process.env.GAIT_DATA_DIR;
       rmSync(dir, { recursive: true, force: true });

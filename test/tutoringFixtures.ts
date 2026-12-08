@@ -1,5 +1,7 @@
 import type Database from 'better-sqlite3';
 import type { GradeResult } from '@/lib/tutoring/grading';
+import type { CefrLevel, Track } from '@/lib/types';
+import { formatId } from '@/lib/exam/formats';
 
 /**
  * Generic A1 has two visible lessons (a1-greet, then a1-sein, which builds on a1-greet).
@@ -116,4 +118,27 @@ export async function listeningHash(variant = 'Berlin'): Promise<string> {
   const parsed = parseTranscript(listeningContent(variant).transcript);
   if ('error' in parsed) throw new Error(parsed.error);
   return audioHash(parsed);
+}
+
+/**
+ * Level exams (B1): records a passed sitting per block for the track+level's format, so lessons plus this
+ * clear the level. The exam row satisfies the sittings' FK; it is 'rejected' so chooseExam never picks it
+ * for a real sitting in tests that also load bundled exams.
+ */
+export function passLevelExam(
+  db: Database.Database,
+  track: Track,
+  level: CefrLevel,
+  blocks: ('written' | 'oral')[] = ['written', 'oral'],
+  at = '2026-09-24T10:00:00.000Z'
+): void {
+  const format = formatId(track, level);
+  const examId = `${format}__fixture`;
+  db.prepare(
+    "INSERT OR IGNORE INTO exams (id, format_id, kind, review_status, created_at) VALUES (?, ?, 'reserved', 'rejected', ?)"
+  ).run(examId, format, at);
+  const sit = db.prepare(
+    "INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at, finished_at, score, max_score) VALUES (?, ?, ?, 'passed', ?, ?, 80, 100)"
+  );
+  for (const block of blocks) sit.run(examId, format, block, at, at);
 }

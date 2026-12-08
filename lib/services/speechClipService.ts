@@ -2,7 +2,7 @@ import type Database from 'better-sqlite3';
 import { randomUUID } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { CLIP_MAX_AGE_HOURS, extensionFor, isValidScope, sniffExtension, speechTmpDir } from '../speech/clips';
+import { CLIP_MAX_AGE_HOURS, EXAM_CLIP_HOLD_HOURS, extensionFor, isValidScope, sniffExtension, speechTmpDir } from '../speech/clips';
 import { getSpeechProvider, isUnreachableError, SpeechServiceError, type SpeechProvider, type TranscribedWord, type WhisperModel } from '../speech/speechProvider';
 import { errorBodyFor, type ApiErrorBody, type ErrorCode } from '../tutoring/errorCodes';
 import { readFormat } from '../exam/formats';
@@ -190,8 +190,16 @@ export function createSpeechClipService(db: Database.Database, deps: SpeechClipD
     // Clips older than `hours` go, and so do files in the folder that no row owns (left by a crash).
     cleanupOlderThan(hours = CLIP_MAX_AGE_HOURS): number {
       const cutoff = new Date(now().getTime() - hours * 3600_000);
-      const old = db.prepare('SELECT id, file FROM speech_clips WHERE created_at < ?').all(cutoff.toISOString()) as { id: string; file: string | null }[];
-      db.prepare('DELETE FROM speech_clips WHERE created_at < ?').run(cutoff.toISOString());
+      // The parts of exam sittings still grading, whose block ended within EXAM_CLIP_HOLD_HOURS, keep their clips.
+      const held = `scope IN (
+        SELECT 'teil:' || json_extract(p.value, '$.attemptId') FROM exam_sittings s, json_each(s.parts) p
+        WHERE s.status = 'grading' AND s.finished_at >= ? AND json_extract(p.value, '$.attemptId') IS NOT NULL)`;
+      const holdFrom = new Date(now().getTime() - EXAM_CLIP_HOLD_HOURS * 3600_000).toISOString();
+      const old = db.prepare(`SELECT id, file FROM speech_clips WHERE created_at < ? AND NOT ${held}`).all(cutoff.toISOString(), holdFrom) as {
+        id: string;
+        file: string | null;
+      }[];
+      db.prepare(`DELETE FROM speech_clips WHERE created_at < ? AND NOT ${held}`).run(cutoff.toISOString(), holdFrom);
       for (const row of old) removeFile(row.file);
       if (existsSync(dir())) {
         const owned = new Set((db.prepare('SELECT file FROM speech_clips WHERE file IS NOT NULL').all() as { file: string }[]).map((r) => r.file));

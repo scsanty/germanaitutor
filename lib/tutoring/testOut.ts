@@ -61,6 +61,7 @@ export function scoreTestOut(results: GradeResult[]): { score: number; maxScore:
   return { score, maxScore, passed: maxScore > 0 && score / maxScore >= TESTOUT_PASS_RATIO };
 }
 
-export function cooldownEndsAt(finishedAt: string): string {
-  return new Date(new Date(finishedAt).getTime() + TESTOUT_COOLDOWN_HOURS * 3_600_000).toISOString();
+// Also the level exam's per-block retry wait (lib/levelExam/rules.ts).
+export function cooldownEndsAt(finishedAt: string, hours: number = TESTOUT_COOLDOWN_HOURS): string {
+  return new Date(new Date(finishedAt).getTime() + hours * 3_600_000).toISOString();
 }

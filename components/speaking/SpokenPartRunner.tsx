@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useId, useRef, useState } from 'react';
+import { useEffect, useId, useRef, useState, type ReactNode } from 'react';
 import { useTranslations } from 'next-intl';
 import { FocusLayout } from '@/components/focus/FocusLayout';
 import { RunnerHeader } from '@/components/exam/RunnerHeader';
@@ -19,20 +19,32 @@ type Phase = 'idle' | 'sending' | 'grading';
 // mid-way examiner line comes back as the partner's after its own turn.
 const mergeTurns = (known: SpokenTurnView[], next: SpokenTurnView[]) => next.map((turn, i) => (known[i]?.clipId === turn.clipId ? known[i] : turn));
 
+const PRACTICE_ENDPOINTS = { turn: '/api/exam-practice/spoken/turn', finish: '/api/exam-practice/spoken/finish' };
+
 // Spec: the spoken Teil. The task sheet, the conversation (partner and examiner lines play as they arrive),
 // tap-to-talk on the student's turn, Finish after the first turn, and the part's minutes as a soft timer.
+// The level exam (S10, Task 5) posts to its own endpoints (whose finish body is the exam's, not a PracticeResult),
+// keeps the clips for its grading, ends the part when its time is up (`hardStop`), and shows the notes (`aside`).
 export function SpokenPartRunner({
   run,
   onFinished,
   onExit,
   progress = null,
   clockOffsetMs = 0,
+  endpoints = PRACTICE_ENDPOINTS,
+  keepClips = false,
+  hardStop = false,
+  aside,
 }: {
   run: PracticeRun;
   onFinished: (result: PracticeResult) => void;
   onExit?: () => void;
   progress?: { current: number; total: number } | null;
   clockOffsetMs?: number;
+  endpoints?: { turn: string; finish: string };
+  keepClips?: boolean;
+  hardStop?: boolean;
+  aside?: ReactNode;
 }) {
   const t = useTranslations('speaking');
   const tExam = useTranslations('exam');
@@ -55,7 +67,7 @@ export function SpokenPartRunner({
   const conversationId = useId();
   const { secondsLeft, overtime } = useCountdown(run.startedAt, run.minutes, clockOffsetMs);
   // Leaving mid-conversation deletes the recordings; a finished one keeps them for its result screen.
-  useScopeCleanup(scope, () => finished.current);
+  useScopeCleanup(scope, () => keepClips || finished.current);
 
   const studentTurns = turns.filter((x) => x.speaker === 'student').length;
 
@@ -87,7 +99,7 @@ export function SpokenPartRunner({
     setState('closing');
     setError(null);
     try {
-      const res = await fetch('/api/exam-practice/spoken/finish', {
+      const res = await fetch(endpoints.finish, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ attemptId: run.attemptId }),
@@ -116,7 +128,7 @@ export function SpokenPartRunner({
     setError(null);
     let closing = false;
     try {
-      const res = await fetch('/api/exam-practice/spoken/turn', {
+      const res = await fetch(endpoints.turn, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ attemptId: run.attemptId, clipId }),
@@ -142,6 +154,15 @@ export function SpokenPartRunner({
     // S19: once the examiner has closed, the conversation is graded.
     if (closing) await finish();
   }
+
+  // The exam enforces the part's time: at zero the conversation is finished as it stands (an empty one scores 0).
+  const stopped = useRef(false);
+  useEffect(() => {
+    // A turn still being sent finishes first; then this runs once (a failed finish leaves the Finish button).
+    if (!hardStop || !overtime || stopped.current || finished.current || phase !== 'idle') return;
+    stopped.current = true;
+    void finish();
+  }, [hardStop, overtime, phase]);
 
   const status = phase === 'sending' ? t('answering', { name: set.partner.name }) : phase === 'grading' ? t('grading') : state === 'closing' ? t('closing') : '';
 
@@ -173,6 +194,7 @@ export function SpokenPartRunner({
             ))}
           </div>
           <p className="text-sm text-text-muted">{t('partner', { name: set.partner.name })}</p>
+          {aside}
         </section>
 
         <section aria-labelledby={conversationId} className="flex flex-col gap-3 lg:min-h-0 lg:overflow-y-auto lg:pr-2">
@@ -186,7 +208,7 @@ export function SpokenPartRunner({
       </div>
 
       <div className="sticky bottom-0 z-[5] mt-4 flex flex-col items-center gap-3 bg-background pt-3 pb-2">
-        {overtime && (
+        {overtime && !hardStop && (
           <p role="status" className="w-full rounded-xl border border-danger/50 bg-danger/10 px-4 py-2 text-sm">
             {tExam('overtimeNotice')}
           </p>
@@ -210,7 +232,7 @@ export function SpokenPartRunner({
             <MicButton scope={scope} disabled={phase !== 'idle'} onTranscript={(r) => void sendTurn(r.clipId, r.text)} />
           </>
         )}
-        <Button size="lg" className="min-h-11 w-full lg:ml-auto lg:w-auto" onClick={() => void finish()} disabled={studentTurns === 0 || phase !== 'idle'}>
+        <Button size="lg" className="min-h-11 w-full lg:ml-auto lg:w-auto" onClick={() => void finish()} disabled={(studentTurns === 0 && !hardStop) || phase !== 'idle'}>
           {phase === 'grading' ? t('grading') : t('finish')}
         </Button>
       </div>

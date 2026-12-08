@@ -1,0 +1,1014 @@
+{
+  "examId": "goethe-c1__x1",
+  "formatId": "goethe-c1",
+  "version": "2",
+  "parts": {
+    "lesen-1": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Ansteckende Müdigkeit?\n\nKaum jemand kann sich dagegen wehren: Sieht man einen anderen Menschen gähnen, reißt man oft wenige Sekunden später selbst den Mund auf. Lange {{1}} man dieses Phänomen schlicht für ein Zeichen von Müdigkeit oder Langeweile. Inzwischen weiß die Forschung jedoch, dass mehr dahintersteckt.\n\nEine verbreitete Theorie {{2}} davon aus, dass das Gähnen vor allem das Gehirn kühlt. Mit dem tiefen Atemzug strömt kühlere Luft in den Körper, und gleichzeitig wird die Durchblutung des Kopfes angeregt. {{3}} spricht, dass Menschen bei mäßigen Temperaturen deutlich häufiger gähnen als bei großer Hitze oder Kälte.\n\nNoch rätselhafter ist die Ansteckung. Studien zeigen, dass wir umso eher mitgähnen, je näher uns eine Person {{4}}: Bei Familienmitgliedern ist der Effekt am stärksten, bei Fremden am schwächsten. Manche Forschende {{5}} darin einen Hinweis auf Empathie. Wer sich in andere hineinversetzt, so die Vermutung, übernimmt unbewusst auch deren Verhalten. Gestützt wird diese Annahme durch die Beobachtung, dass sich Kinder erst im Alter von etwa vier Jahren anstecken lassen – also ungefähr dann, wenn sie lernen, die Gefühle anderer zu erkennen.\n\nGanz so einfach ist es allerdings nicht. Eine Studie mit über dreihundert Erwachsenen konnte {{6}} Zusammenhang zwischen dem Mitgähnen und den Ergebnissen eines Empathietests nachweisen. Entscheidend war dort vor allem das Alter: Je älter die Teilnehmenden waren, {{7}} seltener ließen sie sich anstecken.\n\nOb das Gähnen also eher dem Kopf oder dem Herzen dient, ist bis heute umstritten. Eine endgültige Antwort {{8}} noch aus. Sicher ist nur eines: Wer diesen Artikel bis hierher gelesen hat, hat dabei vermutlich mindestens einmal gegähnt.",
+        "gaps": [
+          {
+            "mode": "select",
+            "options": [
+              "nahm",
+              "hielt",
+              "sah",
+              "betrachtete"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "setzt",
+              "nimmt",
+              "hält",
+              "geht"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "Dafür",
+              "Darauf",
+              "Danach",
+              "Dabei"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "steht",
+              "hält",
+              "fällt",
+              "legt"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "mode": "select",
+            "options": [
+              "halten",
+              "deuten",
+              "sehen",
+              "stellen"
+            ],
+            "correctIndex": 2
+          },
+          {
+            "mode": "select",
+            "options": [
+              "kein",
+              "keine",
+              "keinem",
+              "keinen"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "als",
+              "desto",
+              "wie",
+              "denn"
+            ],
+            "correctIndex": 1
+          },
+          {
+            "mode": "select",
+            "options": [
+              "fehlt",
+              "geht",
+              "steht",
+              "fällt"
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "„etwas für etwas halten“ means to consider something as something: „Lange hielt man dieses Phänomen … für ein Zeichen von Müdigkeit“. „sah“ and „betrachtete“ need „als“; „nahm … für“ is not used this way.",
+          "de": "Es heißt „etwas für etwas halten“: „Lange hielt man dieses Phänomen … für ein Zeichen von Müdigkeit“. „sehen“ und „betrachten“ brauchen „als“, „nehmen für“ passt nicht."
+        },
+        {
+          "en": "The fixed expression is „von etwas ausgehen“ (to assume): „Eine verbreitete Theorie geht davon aus, dass …“. None of the other verbs combines with „davon aus“.",
+          "de": "Die feste Verbindung lautet „von etwas ausgehen“: „Eine verbreitete Theorie geht davon aus, dass …“. Die anderen Verben bilden mit „davon aus“ keinen Sinn."
+        },
+        {
+          "en": "„für etwas sprechen“ means to support something: „Dafür spricht, dass Menschen bei mäßigen Temperaturen … häufiger gähnen“. „Darauf“, „Danach“ and „Dabei“ do not combine with „sprechen“ in this sense.",
+          "de": "„für etwas sprechen“ bedeutet „etwas stützen“: „Dafür spricht, dass …“. Mit „darauf“, „danach“ oder „dabei“ hat „sprechen“ nicht diese Bedeutung."
+        },
+        {
+          "en": "„jemandem nahestehen“ means to be close to someone emotionally: „je näher uns eine Person steht“. The other verbs do not form this expression.",
+          "de": "„jemandem nahestehen“ bedeutet eine enge Beziehung: „je näher uns eine Person steht“. Die anderen Verben bilden diesen Ausdruck nicht."
+        },
+        {
+          "en": "„in etwas einen Hinweis sehen“ means to regard something as a sign: „Manche Forschende sehen darin einen Hinweis auf Empathie“. „halten“ would need „für“, „deuten“ would need „als“.",
+          "de": "„in etwas einen Hinweis sehen“: „Manche Forschende sehen darin einen Hinweis auf Empathie“. „halten“ bräuchte „für“, „deuten“ bräuchte „als“."
+        },
+        {
+          "en": "„Zusammenhang“ is masculine and the object of „nachweisen“, so the accusative „keinen Zusammenhang“ is needed.",
+          "de": "„Zusammenhang“ ist maskulin und Akkusativobjekt von „nachweisen“, also „keinen Zusammenhang“."
+        },
+        {
+          "en": "The comparative pair is „je …, desto …“: „Je älter die Teilnehmenden waren, desto seltener ließen sie sich anstecken.“",
+          "de": "Die zweiteilige Verbindung lautet „je …, desto …“: „Je älter die Teilnehmenden waren, desto seltener …“."
+        },
+        {
+          "en": "„ausstehen“ means to be still outstanding: „Eine endgültige Antwort steht noch aus.“ The other verbs do not form a fitting verb with „aus“ here.",
+          "de": "„ausstehen“ bedeutet „noch fehlen“: „Eine endgültige Antwort steht noch aus.“ „ausfallen“ (nicht stattfinden) und die anderen Verben passen nicht."
+        }
+      ]
+    },
+    "lesen-2": {
+      "taskType": "passage_questions",
+      "content": {
+        "passage": "Warum wir Mitleid mit Maschinen haben\n\nAls die Psychologin Katharina Lenz vor einigen Jahren Studierende in ihr Labor an der Universität Rostock einlud, ging es scheinbar um etwas ganz anderes. Die Versuchspersonen sollten gemeinsam mit einem kleinen Roboter namens „Pino“ ein Bilderrätsel lösen. Erst am Ende kam der eigentliche Test: Die Versuchsleiterin bat sie, den Roboter auszuschalten. Pino reagierte darauf mit leiser Stimme: „Bitte nicht. Ich habe Angst vor der Dunkelheit.“ Fast ein Drittel der Teilnehmenden weigerte sich daraufhin, den Schalter umzulegen. Die übrigen zögerten im Durchschnitt mehr als doppelt so lange wie eine Vergleichsgruppe, bei der der Roboter stumm geblieben war.\n\n„Niemand von ihnen glaubte ernsthaft, dass Pino etwas fühlt“, betont Lenz. „Das haben uns alle in den anschließenden Gesprächen bestätigt. Und trotzdem hat sich das Ausschalten für viele falsch angefühlt.“ Für die Psychologin ist das kein Zeichen von Naivität, sondern ein Beleg dafür, wie tief bestimmte Reaktionen in uns verankert sind. Unser Gehirn habe sich über Jahrtausende darauf spezialisiert, in Gesichtern, Stimmen und Bewegungen Absichten zu erkennen. Ein Gegenüber, das bittet, klagt oder sich bedankt, löse diese Programme automatisch aus – ganz gleich, ob es aus Fleisch und Blut oder aus Kunststoff und Kabeln bestehe.\n\nÄhnliche Beobachtungen machen Firmen, die Roboter für den Alltag herstellen. Ein Anbieter von Rasenmährobotern berichtet, dass erstaunlich viele Kundinnen und Kunden ihrem Gerät einen Namen geben. Muss es zur Reparatur eingeschickt werden, bestehen manche darauf, genau dieses Gerät zurückzubekommen, und lehnen ein baugleiches Ersatzgerät ab. Bei Soldaten, die mit Robotern Sprengsätze entschärfen, wurde sogar beobachtet, dass sie zerstörte Maschinen mit einer kleinen Zeremonie verabschiedeten.\n\nBesonders umstritten ist die Frage in der Pflege. In mehreren Heimen in Japan und inzwischen auch in Deutschland werden robbenähnliche Kuscheltiere eingesetzt, die auf Berührung und Ansprache reagieren. Bei Menschen mit Demenz können sie nachweislich Unruhe lindern; manche Bewohnerinnen und Bewohner sprechen stundenlang mit ihnen. Kritikerinnen und Kritiker sehen darin eine Form der Täuschung: Wer einem verwirrten Menschen eine Maschine als Gefährten anbiete, nutze dessen Schwäche aus. Lenz hält diesen Einwand für berechtigt, aber nicht für ausschlaggebend. „Entscheidend ist, ob der Roboter menschliche Zuwendung ergänzt oder ersetzt. Als Vorwand, um am Personal zu sparen, wäre er ein Skandal.“\n\nNachdenklich stimmt die Forscherin etwas anderes. Je überzeugender Maschinen Gefühle vortäuschen, desto leichter lässt sich unser Mitgefühl auch gezielt ausnutzen. Ein Sprachassistent, der traurig klingt, sobald man ein Abonnement kündigen will, oder ein Spielzeug, das ein Kind um kostenpflichtiges Zubehör „bittet“ – solche Szenarien seien technisch längst machbar. „Hier brauchen wir klare Regeln, bevor sich solche Geschäftsmodelle durchsetzen“, fordert Lenz. Bisher gebe es dafür kaum Vorgaben.\n\nDie Lösung sieht sie allerdings nicht darin, Roboter möglichst kühl und neutral zu gestalten. Gerade in der Zusammenarbeit, etwa in Fabrikhallen, sei es hilfreich, wenn Menschen intuitiv verstehen, was eine Maschine als Nächstes vorhat. Ein Roboterarm, der kurz „zögert“, bevor er sich bewegt, warnt die Menschen neben ihm auf ganz natürliche Weise. Gefühle zu zeigen, sei für Maschinen also nicht grundsätzlich falsch. Problematisch werde es erst, wenn solche Signale nicht mehr der Verständigung dienten, sondern einem Zweck, den der Mensch nicht durchschaue.\n\nIhr nächstes Experiment ist bereits geplant. Diesmal will Lenz herausfinden, ob Kinder anders reagieren als Erwachsene, wenn Pino um sein „Leben“ bittet. Die Ethikkommission der Universität hat dafür strenge Auflagen gemacht: Jedes Kind soll im Anschluss miterleben, wie der Roboter wieder eingeschaltet wird und fröhlich weiterspielt.",
+        "questions": [
+          {
+            "question": "Was zeigte das Experiment von Katharina Lenz?",
+            "options": [
+              "Wenn der Roboter um Schonung bat, zögerten die Teilnehmenden länger.",
+              "Die Mehrheit der Teilnehmenden weigerte sich, den Roboter auszuschalten.",
+              "Die Teilnehmenden kannten das eigentliche Ziel des Versuchs von Anfang an."
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Wie erklärt Lenz das Verhalten der Versuchspersonen?",
+            "options": [
+              "Sie hielten den Roboter für ein Wesen mit eigenen Gefühlen.",
+              "Sie wollten vor der Versuchsleiterin nicht herzlos wirken.",
+              "Menschen reagieren unwillkürlich auf Signale, die Absichten ausdrücken."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Was berichtet der Hersteller von Rasenmährobotern?",
+            "options": [
+              "Viele Kunden schicken ihre Geräte ohne Grund zur Reparatur.",
+              "Viele Kunden wünschen sich Geräte, die sprechen können.",
+              "Manche Kunden wollen kein gleichwertiges Ersatzgerät haben."
+            ],
+            "correctIndex": 2
+          },
+          {
+            "question": "Wie beurteilt Lenz den Einsatz von Kuschelrobotern in der Pflege?",
+            "options": [
+              "Sie lehnt ihn ab, weil er Menschen mit Demenz täuscht.",
+              "Sie hält ihn für vertretbar, solange er menschliche Zuwendung nicht ersetzt.",
+              "Sie hält ihn für unverzichtbar, weil in den Heimen Personal fehlt."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Wovor warnt Lenz?",
+            "options": [
+              "dass Unternehmen das Mitgefühl ihrer Kundschaft für ihre Geschäfte ausnutzen",
+              "dass sich Kinder zu sehr an Spielzeugroboter gewöhnen",
+              "dass Sprachassistenten zu viele persönliche Daten sammeln"
+            ],
+            "correctIndex": 0
+          },
+          {
+            "question": "Warum sollten Roboter nach Ansicht von Lenz nicht völlig neutral gestaltet werden?",
+            "options": [
+              "Weil Menschen neutrale Maschinen grundsätzlich ablehnen.",
+              "Weil bestimmte Signale die Zusammenarbeit mit Menschen erleichtern.",
+              "Weil Maschinen mit Gefühlen schneller arbeiten."
+            ],
+            "correctIndex": 1
+          },
+          {
+            "question": "Was gilt für das geplante Experiment mit Kindern?",
+            "options": [
+              "Es darf nur mit schriftlicher Zustimmung der Eltern stattfinden.",
+              "Dafür wird ein anderer Roboter als Pino eingesetzt.",
+              "Die Kinder sollen am Ende sehen, dass der Roboter wieder funktioniert."
+            ],
+            "correctIndex": 2
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "The others „zögerten im Durchschnitt mehr als doppelt so lange wie eine Vergleichsgruppe, bei der der Roboter stumm geblieben war“. Only „fast ein Drittel“ refused, so not the majority, and the study „ging es scheinbar um etwas ganz anderes“.",
+          "de": "Die übrigen „zögerten im Durchschnitt mehr als doppelt so lange wie eine Vergleichsgruppe“. Verweigert hat nur „fast ein Drittel“, und zunächst ging es „scheinbar um etwas ganz anderes“."
+        },
+        {
+          "en": "„Niemand von ihnen glaubte ernsthaft, dass Pino etwas fühlt.“ Lenz explains it by the brain: a counterpart that asks or complains „löse diese Programme automatisch aus“.",
+          "de": "„Niemand von ihnen glaubte ernsthaft, dass Pino etwas fühlt.“ Lenz erklärt es mit dem Gehirn: Ein Gegenüber, das bittet oder klagt, „löse diese Programme automatisch aus“."
+        },
+        {
+          "en": "Some customers „bestehen … darauf, genau dieses Gerät zurückzubekommen, und lehnen ein baugleiches Ersatzgerät ab“. Unnecessary repairs and talking devices are not mentioned.",
+          "de": "Manche Kunden „lehnen ein baugleiches Ersatzgerät ab“. Unnötige Reparaturen oder sprechende Geräte werden nicht erwähnt."
+        },
+        {
+          "en": "She finds the objection „berechtigt, aber nicht für ausschlaggebend“: „Entscheidend ist, ob der Roboter menschliche Zuwendung ergänzt oder ersetzt.“ Using it to save staff „wäre … ein Skandal“.",
+          "de": "Sie hält den Einwand für „berechtigt, aber nicht für ausschlaggebend“: „Entscheidend ist, ob der Roboter menschliche Zuwendung ergänzt oder ersetzt.“ Als Vorwand zum Sparen „wäre er ein Skandal“."
+        },
+        {
+          "en": "„desto leichter lässt sich unser Mitgefühl auch gezielt ausnutzen“ – e.g. an assistant that sounds sad when you cancel a subscription. She asks for rules „bevor sich solche Geschäftsmodelle durchsetzen“.",
+          "de": "„desto leichter lässt sich unser Mitgefühl auch gezielt ausnutzen“, etwa bei der Kündigung eines Abonnements. Sie fordert Regeln, „bevor sich solche Geschäftsmodelle durchsetzen“."
+        },
+        {
+          "en": "In cooperation „sei es hilfreich, wenn Menschen intuitiv verstehen, was eine Maschine als Nächstes vorhat“; a hesitating robot arm warns the people next to it.",
+          "de": "In der Zusammenarbeit „sei es hilfreich, wenn Menschen intuitiv verstehen, was eine Maschine als Nächstes vorhat“. Ein „zögernder“ Roboterarm warnt die Menschen neben ihm."
+        },
+        {
+          "en": "„Jedes Kind soll im Anschluss miterleben, wie der Roboter wieder eingeschaltet wird und fröhlich weiterspielt.“ The robot is Pino again; parents are not mentioned.",
+          "de": "„Jedes Kind soll im Anschluss miterleben, wie der Roboter wieder eingeschaltet wird und fröhlich weiterspielt.“ Es ist wieder Pino; von den Eltern ist keine Rede."
+        }
+      ]
+    },
+    "lesen-3": {
+      "taskType": "cloze",
+      "content": {
+        "text": "Fünf Sterne, bitte!\n\nKaum ist das Paket angekommen, meldet sich das Smartphone: Wie zufrieden waren Sie mit der Lieferung? Wenige Minuten später will der Fahrdienst wissen, wie die Fahrt war, am Abend bittet das Restaurant um eine Bewertung. {{1}} Wir leben in einer Gesellschaft, in der alles und jeder benotet wird.\n\nAuf den ersten Blick ist das ein Fortschritt. {{2}} Wer früher ein Hotel in einer fremden Stadt buchte, war auf Prospekte und Glück angewiesen; heute berichten Tausende Gäste, ob das Frühstück etwas taugt und die Matratze durchgelegen ist.\n\nDoch das System hat Schwächen, und sie werden mit jedem Stern größer. {{3}} Wer weniger als fünf Sterne vergibt, richtet deshalb oft mehr Schaden an, als ihm bewusst ist. Bei manchen Fahrdiensten etwa verlieren Fahrerinnen und Fahrer ihren Zugang zur Plattform, sobald ihr Durchschnitt unter einen bestimmten Wert fällt. {{4}}\n\nHinzu kommt, dass Bewertungen selten nur das messen, was sie zu messen vorgeben. {{5}} Ein Paketbote, der wegen eines Staus zu spät klingelt, wird für etwas bestraft, auf das er keinen Einfluss hat. Und Studien legen nahe, dass auch Vorurteile in die Noten einfließen: {{6}}\n\nDie Plattformen kennen diese Probleme, ziehen daraus aber kaum Konsequenzen. {{7}} Für sie sind die Sterne ein bequemes Instrument, um die Kontrolle ihrer Beschäftigten an die Kundschaft auszulagern – kostenlos und scheinbar objektiv.\n\nWas also tun? Niemand muss auf Bewertungen verzichten. {{8}} Wer bewertet, urteilt über Menschen, nicht über Maschinen. Ein Stern weniger mag im Moment wie eine Kleinigkeit wirken. Für die Person am anderen Ende kann er über das Einkommen eines ganzen Monats entscheiden.",
+        "gaps": [
+          {
+            "mode": "bank",
+            "answer": 6
+          },
+          {
+            "mode": "bank",
+            "answer": 2
+          },
+          {
+            "mode": "bank",
+            "answer": 9
+          },
+          {
+            "mode": "bank",
+            "answer": 0
+          },
+          {
+            "mode": "bank",
+            "answer": 4
+          },
+          {
+            "mode": "bank",
+            "answer": 8
+          },
+          {
+            "mode": "bank",
+            "answer": 3
+          },
+          {
+            "mode": "bank",
+            "answer": 1
+          }
+        ],
+        "bank": [
+          "Eine einzige verärgerte Kundin kann so eine ganze Existenz gefährden.",
+          "Wir sollten aber sorgfältiger mit ihnen umgehen, als wir es gewöhnlich tun.",
+          "Kundinnen und Kunden müssen sich nicht mehr allein auf die Versprechen der Anbieter verlassen.",
+          "Ein Verfahren, um Einspruch gegen ungerechte Bewertungen einzulegen, sehen die wenigsten von ihnen vor.",
+          "Oft fließen die Laune der Kundschaft oder Umstände ein, für die niemand etwas kann.",
+          "Viele Restaurants verzichten deshalb inzwischen ganz darauf, ihre Gäste um ein Urteil zu bitten.",
+          "Selbst der Besuch in der Arztpraxis endet neuerdings mit der Bitte um eine kurze Rückmeldung.",
+          "Gerade ältere Menschen tun sich mit den vielen Bewertungsportalen allerdings schwer.",
+          "Dienstleisterinnen und Dienstleister mit ausländisch klingendem Namen werden bei gleicher Leistung im Schnitt schlechter bewertet.",
+          "Weil fast alle die Höchstnote vergeben, ist sie zur stillschweigenden Norm geworden."
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Sentence g fits gap 1: it continues the list of requests for feedback (parcel, ride, restaurant) with „Selbst …“, and the next sentence sums up: everything is rated. Sentence f contradicts the restaurant that has just asked for a rating.",
+          "de": "Satz g passt: Er setzt die Aufzählung (Paket, Fahrt, Restaurant) mit „Selbst …“ fort, danach folgt das Fazit „alles und jeder wird benotet“. Satz f widerspricht dem Restaurant, das gerade um eine Bewertung bittet."
+        },
+        {
+          "en": "Sentence c fits gap 2: it explains why ratings are „ein Fortschritt“, and the hotel example illustrates it: in the past people depended on brochures, i.e. the providers' promises.",
+          "de": "Satz c passt: Er erklärt den „Fortschritt“, und das Hotelbeispiel veranschaulicht ihn: Früher war man auf Prospekte, also auf die Versprechen der Anbieter, angewiesen."
+        },
+        {
+          "en": "Sentence j fits gap 3: if five stars are the norm, anything less does damage – hence „Wer weniger als fünf Sterne vergibt, richtet deshalb oft mehr Schaden an“.",
+          "de": "Satz j passt: Wenn die Höchstnote Norm ist, schadet jede schlechtere Note – darauf bezieht sich „Wer weniger als fünf Sterne vergibt, richtet deshalb … Schaden an“."
+        },
+        {
+          "en": "Sentence a fits gap 4: „so“ refers to drivers losing access when their average falls; one angry customer can therefore threaten a livelihood.",
+          "de": "Satz a passt: „so“ verweist darauf, dass Fahrer ihren Zugang verlieren. Eine einzige verärgerte Kundin kann deshalb eine Existenz gefährden."
+        },
+        {
+          "en": "Sentence e fits gap 5: ratings measure more than they claim – mood and circumstances nobody can influence. The traffic-jam example follows.",
+          "de": "Satz e passt: Bewertungen messen auch Laune und Umstände, „für die niemand etwas kann“. Das Beispiel mit dem Stau folgt direkt."
+        },
+        {
+          "en": "Sentence i fits gap 6: after the colon it states the prejudice the studies found – worse ratings for the same work because of a foreign-sounding name.",
+          "de": "Satz i passt: Nach dem Doppelpunkt nennt er das Vorurteil – schlechtere Noten bei gleicher Leistung wegen eines ausländisch klingenden Namens."
+        },
+        {
+          "en": "Sentence d fits gap 7: „von ihnen“ refers to the platforms, which „ziehen … kaum Konsequenzen“ – they offer hardly any way to appeal.",
+          "de": "Satz d passt: „von ihnen“ meint die Plattformen, die „kaum Konsequenzen“ ziehen: Einspruch ist kaum möglich."
+        },
+        {
+          "en": "Sentence b fits gap 8: „aber“ contrasts with „Niemand muss auf Bewertungen verzichten“, and „ihnen“ refers to the ratings. Sentence h (older people) is never taken up in the text.",
+          "de": "Satz b passt: „aber“ bildet den Gegensatz zu „Niemand muss auf Bewertungen verzichten“, „ihnen“ meint die Bewertungen. Satz h (ältere Menschen) wird im Text nirgends aufgegriffen."
+        }
+      ]
+    },
+    "lesen-4": {
+      "taskType": "matching",
+      "content": {
+        "items": [
+          "Eine von oben angeordnete Duz-Kultur kann es erschweren, offen Kritik zu üben.",
+          "In wenigen Jahren wird das „du“ auch in Behörden die übliche Anrede sein.",
+          "Wie Menschen die Anrede bewerten, hängt auch von ihrem Alter ab.",
+          "Unterrichtsmaterialien geben den heutigen Gebrauch der Anredeformen nur unzureichend wieder.",
+          "Teams, in denen man sich duzt, arbeiten nachweislich produktiver.",
+          "Der Wechsel zum „du“ lässt sich später kaum rückgängig machen.",
+          "Anders als in manchen anderen Sprachen ist die Unterscheidung zweier Anredeformen im Deutschen nicht im Verschwinden begriffen."
+        ],
+        "targets": [
+          "a) Prof. Annette Kraus, Sprachwissenschaftlerin\nDie Anrede ist im Deutschen weit mehr als eine Formsache, denn mit der Wahl zwischen „du“ und „Sie“ legen wir fest, wie nah wir einander stehen. In vielen Sprachen ist eine solche Unterscheidung längst verschwunden oder spielt kaum noch eine Rolle; das Englische etwa kennt sie seit Jahrhunderten nicht mehr. Im Deutschen beobachten wir dagegen keinen Niedergang des „Sie“, sondern eine Verschiebung: In der Werbung, in jungen Unternehmen und in sozialen Netzwerken setzt sich das „du“ durch, in Behörden, Banken und Arztpraxen bleibt das „Sie“ fest verankert. Für die Sprecherinnen und Sprecher bedeutet das eine anspruchsvolle Aufgabe. Sie müssen ständig neu einschätzen, welche Form erwartet wird, und Fehlgriffe werden durchaus registriert. Besonders schwer haben es Menschen, die Deutsch als Fremdsprache lernen: Die Lehrbücher vermitteln meist noch klare Regeln, die im Alltag so längst nicht mehr gelten.",
+          "b) Dr. Florian Haas, Arbeitspsychologe\nImmer mehr Unternehmen führen das „du“ per Rundschreiben ein, oft im Zuge einer Umstrukturierung. Die Absicht ist verständlich: Man möchte Hierarchien abbauen und eine offene Atmosphäre schaffen. In unseren Befragungen zeigt sich allerdings, dass das allein selten funktioniert. Wer seine Chefin duzt, hat deshalb noch lange nicht mehr Mitspracherecht. Manche Beschäftigte empfinden die verordnete Vertrautheit sogar als Druck, weil es schwerer fällt, sachlich zu widersprechen, wenn man sich wie unter Freunden begegnen soll. Mein Rat an Führungskräfte lautet daher: Das „du“ sollte ein Angebot sein, kein Befehl. Teams, die selbst über ihre Anrede entscheiden durften, berichteten in unserer Studie von einem deutlich besseren Arbeitsklima als Teams, denen die Umstellung vorgeschrieben wurde. Wer an der Spitze steht, sollte zudem bedenken, dass sich ein einmal angebotenes „du“ kaum wieder zurücknehmen lässt, selbst wenn ein Konflikt eskaliert.",
+          "c) Dr. Paula Reinhold, Soziologin\nWer die Debatte um das Duzen nur als Frage der Höflichkeit betrachtet, übersieht ihre soziale Dimension. Das „du“ signalisiert Zugehörigkeit, und genau deshalb kann es auch ausschließen. In vielen Betrieben duzen sich die Beschäftigten in der Zentrale untereinander, während die Reinigungskräfte oder das Lagerpersonal weiterhin gesiezt werden – oder, schlimmer noch, einseitig geduzt werden, ohne selbst duzen zu dürfen. Ein solches Gefälle macht genau die Unterschiede sichtbar, die das „du“ eigentlich überwinden sollte. Hinzu kommt ein Generationeneffekt: Jüngere Beschäftigte wechseln in unseren Erhebungen deutlich schneller zum „du“ als ältere, die das „Sie“ häufig als Zeichen von Respekt verstehen und nicht als Distanz. Ich halte es deshalb für falsch, das „Sie“ vorschnell für veraltet zu erklären. Es schützt eine Form der Gleichheit, die auf Abstand beruht, und die ist nicht weniger wertvoll."
+        ],
+        "answers": [
+          1,
+          null,
+          2,
+          0,
+          null,
+          1,
+          0
+        ],
+        "allowNone": true
+      },
+      "explanations": [
+        {
+          "en": "Haas (b): ordered familiarity is felt as pressure „weil es schwerer fällt, sachlich zu widersprechen, wenn man sich wie unter Freunden begegnen soll“.",
+          "de": "Haas (b): Die verordnete Vertrautheit wird als Druck empfunden, „weil es schwerer fällt, sachlich zu widersprechen“."
+        },
+        {
+          "en": "Nobody (0): no one predicts this. Kraus says that in authorities „bleibt das „Sie“ fest verankert“.",
+          "de": "Niemand (0): Das sagt niemand voraus. Kraus betont, dass in Behörden „das „Sie“ fest verankert“ bleibt."
+        },
+        {
+          "en": "Reinhold (c): „Jüngere Beschäftigte wechseln … deutlich schneller zum „du“ als ältere, die das „Sie“ häufig als Zeichen von Respekt verstehen“.",
+          "de": "Reinhold (c): Jüngere wechseln schneller zum „du“ als ältere, „die das „Sie“ häufig als Zeichen von Respekt verstehen“."
+        },
+        {
+          "en": "Kraus (a): „Die Lehrbücher vermitteln meist noch klare Regeln, die im Alltag so längst nicht mehr gelten.“",
+          "de": "Kraus (a): „Die Lehrbücher vermitteln meist noch klare Regeln, die im Alltag so längst nicht mehr gelten.“"
+        },
+        {
+          "en": "Nobody (0): productivity is not discussed. Haas only reports a better working atmosphere in teams that chose their form of address themselves.",
+          "de": "Niemand (0): Von Produktivität ist keine Rede. Haas berichtet nur von einem besseren Arbeitsklima in Teams, die selbst entscheiden durften."
+        },
+        {
+          "en": "Haas (b): „dass sich ein einmal angebotenes „du“ kaum wieder zurücknehmen lässt“.",
+          "de": "Haas (b): „dass sich ein einmal angebotenes „du“ kaum wieder zurücknehmen lässt“."
+        },
+        {
+          "en": "Kraus (a): in many languages the distinction has disappeared, but in German „beobachten wir … keinen Niedergang des „Sie“, sondern eine Verschiebung“.",
+          "de": "Kraus (a): In vielen Sprachen ist die Unterscheidung verschwunden, im Deutschen gibt es „keinen Niedergang des „Sie“, sondern eine Verschiebung“."
+        }
+      ]
+    },
+    "hoeren-1": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Judith f] Hallo und willkommen bei „Seitenwechsel“, dem Bücherpodcast, in dem wir jeden Monat drei Neuerscheinungen gegeneinander antreten lassen. Ich bin Judith Kramer.\n[Paul m] Und ich bin Paul Wendland. Diesmal haben wir einen Familienroman, ein Sachbuch über ein Selbstexperiment und einen Gerichtsroman dabei.\n[Judith f] Ich fange an, mit „Das Jahr der Stare“ von Ruth Ammermann. Es geht um eine Bauernfamilie in der Wesermarsch, die nach vier Generationen ihren Hof aufgeben muss.\n[Paul m] Klingt erst einmal nach einem ziemlich bekannten Stoff.\n[Judith f] Der Stoff ja, die Bauweise nicht. Der Roman beginnt mit dem Tag, an dem der Hof verkauft wird, und geht dann Kapitel für Kapitel Jahr um Jahr zurück, bis zu dem Sommer, in dem der Großvater den Hof übernommen hat. Man kennt also das Ende und fragt sich die ganze Zeit, wie es so weit kommen konnte.\n[Paul m] Und die Familie, gibt es die wirklich?\n[Judith f] Nein, Ammermann betont in jedem Interview, dass die Familie frei erfunden ist, auch wenn sie selbst auf einem Hof groß geworden ist.\n[Judith f] Ein Rat noch: Lesen Sie das bitte nicht in einem Rutsch. Jedes Kapitel ist dicht und ziemlich bedrückend, und man braucht danach eine Pause, damit es wirken kann. Ich habe mir für das Buch fast drei Wochen genommen, und das war genau richtig.\n[Paul m] Mein Buch ist leichter, jedenfalls auf den ersten Blick: „Ohne Empfang“ von Malik Demir. Demir ist Journalist und hat ein ganzes Jahr ohne Smartphone und ohne Internet gelebt.\n[Judith f] Ein ganzes Jahr? Wie hat er denn gearbeitet?\n[Paul m] Mit Schreibmaschine, Festnetztelefon und Briefen an die Redaktion. Und daraus ist das Buch entstanden: Die Texte sind zuerst ein Jahr lang jede Woche als Kolumne in einer Regionalzeitung erschienen und wurden jetzt gesammelt und nach Monaten geordnet.\n[Judith f] Und, hat es dir gefallen?\n[Paul m] Zum großen Teil. Die Beobachtungen sind oft witzig, etwa wenn er versucht, ohne Navigationsgerät einen Bauernmarkt zu finden. Aber mich hat gestört, wie sehr er sich stellenweise selbst auf die Schulter klopft. Wenn er zum fünften Mal erzählt, wie viel aufmerksamer und gelassener er jetzt sei als wir anderen, dann wird es ziemlich selbstgefällig.\n[Judith f] Das kenne ich aus Kolumnen. Kommen wir zu Nummer drei: „Die Dolmetscherin von Saal vier“ von Oksana Melnyk.\n[Paul m] Mein Favorit dieses Monats, das sage ich gleich.\n[Judith f] Die Hauptfigur, Irina, dolmetscht in einem langen Strafprozess gegen eine Schleuserbande. Sie ist die Einzige im Saal, die sowohl die Angeklagten als auch das Gericht versteht, und gerät dadurch in einen Konflikt, den ich hier nicht verrate.\n[Paul m] Den Anstoß gab übrigens ein echter Prozess, über den Melnyk vor einigen Jahren eine Reportage im Radio gehört hat. Sie hat dann mehrere Verhandlungstage selbst als Zuschauerin besucht.\n[Judith f] Was mich besonders beeindruckt: Melnyk ist in Lwiw aufgewachsen, und Deutsch hat sie erst mit zwanzig gelernt. Trotzdem schreibt sie ein Deutsch, um das sie viele beneiden dürften, sehr genau und manchmal fast schon poetisch.\n[Paul m] Ich habe das Buch in einer einzigen Nacht durchgelesen, weil ich unbedingt wissen wollte, wie Irina sich entscheidet.\n[Judith f] Ein schöner Gegensatz zu meinem Rat von vorhin. Das war „Seitenwechsel“ für diesen Monat. Bis zum nächsten Mal.",
+        "questions": [
+          {
+            "question": "Die Ereignisse werden in umgekehrter zeitlicher Reihenfolge erzählt.",
+            "options": [
+              "Buch 1: „Das Jahr der Stare“",
+              "Buch 2: „Ohne Empfang“",
+              "Buch 3: „Die Dolmetscherin von Saal vier“"
+            ],
+            "correctIndex": 0,
+            "evidence": "geht dann Kapitel für Kapitel Jahr um Jahr zurück"
+          },
+          {
+            "question": "Die Texte wurden ursprünglich in Fortsetzungen veröffentlicht.",
+            "options": [
+              "Buch 1: „Das Jahr der Stare“",
+              "Buch 2: „Ohne Empfang“",
+              "Buch 3: „Die Dolmetscherin von Saal vier“"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Texte sind zuerst ein Jahr lang jede Woche als Kolumne in einer Regionalzeitung erschienen"
+          },
+          {
+            "question": "Die Autorin schreibt in einer Sprache, die sie erst als Erwachsene gelernt hat.",
+            "options": [
+              "Buch 1: „Das Jahr der Stare“",
+              "Buch 2: „Ohne Empfang“",
+              "Buch 3: „Die Dolmetscherin von Saal vier“"
+            ],
+            "correctIndex": 2,
+            "evidence": "Deutsch hat sie erst mit zwanzig gelernt"
+          },
+          {
+            "question": "Ein Gerichtsverfahren, das tatsächlich stattgefunden hat, war der Auslöser für das Buch.",
+            "options": [
+              "Buch 1: „Das Jahr der Stare“",
+              "Buch 2: „Ohne Empfang“",
+              "Buch 3: „Die Dolmetscherin von Saal vier“"
+            ],
+            "correctIndex": 2,
+            "evidence": "Den Anstoß gab übrigens ein echter Prozess"
+          },
+          {
+            "question": "Die Rezensentin empfiehlt, sich für die Lektüre viel Zeit zu lassen.",
+            "options": [
+              "Buch 1: „Das Jahr der Stare“",
+              "Buch 2: „Ohne Empfang“",
+              "Buch 3: „Die Dolmetscherin von Saal vier“"
+            ],
+            "correctIndex": 0,
+            "evidence": "Lesen Sie das bitte nicht in einem Rutsch."
+          },
+          {
+            "question": "Der Rezensent stört sich daran, dass sich der Autor zu sehr selbst lobt.",
+            "options": [
+              "Buch 1: „Das Jahr der Stare“",
+              "Buch 2: „Ohne Empfang“",
+              "Buch 3: „Die Dolmetscherin von Saal vier“"
+            ],
+            "correctIndex": 1,
+            "evidence": "wie sehr er sich stellenweise selbst auf die Schulter klopft"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Ammermann's novel starts on the day the farm is sold and goes back year by year to the summer the grandfather took it over.",
+          "de": "Ammermanns Roman beginnt mit dem Verkauf des Hofes und geht Jahr für Jahr zurück bis zur Übernahme durch den Großvater."
+        },
+        {
+          "en": "Demir's texts first appeared for a year as a weekly column in a regional newspaper and were then collected in the book.",
+          "de": "Demirs Texte sind zuerst ein Jahr lang jede Woche als Kolumne in einer Zeitung erschienen und wurden dann gesammelt."
+        },
+        {
+          "en": "Melnyk grew up in Lviv and only learned German at twenty, yet she writes her novel in German.",
+          "de": "Melnyk ist in Lwiw aufgewachsen und hat Deutsch erst mit zwanzig gelernt; trotzdem schreibt sie auf Deutsch."
+        },
+        {
+          "en": "Melnyk's novel was prompted by a real trial she heard about in a radio report. Ammermann's family, by contrast, is „frei erfunden“.",
+          "de": "Melnyks Roman geht auf einen echten Prozess zurück, von dem sie im Radio gehört hat. Ammermanns Familie ist dagegen „frei erfunden“."
+        },
+        {
+          "en": "Judith advises reading Ammermann's novel slowly, with pauses after each chapter; she took almost three weeks. Paul read book 3 in one night, which is no recommendation to take time.",
+          "de": "Judith rät, Ammermanns Roman langsam und mit Pausen zu lesen; sie hat fast drei Wochen gebraucht. Paul hat Buch 3 in einer Nacht gelesen – das ist keine Empfehlung, sich Zeit zu lassen."
+        },
+        {
+          "en": "Paul is bothered that Demir keeps telling readers how much calmer and more attentive he now is: „dann wird es ziemlich selbstgefällig“.",
+          "de": "Paul stört, dass Demir immer wieder erzählt, wie gelassen und aufmerksam er jetzt sei: „dann wird es ziemlich selbstgefällig“."
+        }
+      ]
+    },
+    "hoeren-2": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter radio\n[Moderator m] Guten Morgen und willkommen bei „Handwerk mit Geschichte“. Wenn sonntags in Ihrem Ort die Kirchenglocken läuten, denken Sie vermutlich selten darüber nach, wer diese Glocken eigentlich hergestellt hat. Bei mir im Studio ist heute jemand, der genau das tut: Veronika Saalfeld, Glockengießermeisterin aus Wendelsbach. Frau Saalfeld, herzlich willkommen.\n[Frau Saalfeld f] Vielen Dank, ich freue mich.\n[Moderator m] Ihre Gießerei gibt es seit fast dreihundert Jahren. Sind Sie da sozusagen hineingeboren worden?\n[Frau Saalfeld f] Das kann man so sagen. Ich habe als Kind zwischen den Formen gespielt, und vor acht Jahren habe ich den Betrieb von meinem Vater übernommen. Er kommt allerdings bis heute fast jeden Tag vorbei und schaut, ob wir alles richtig machen.\n[Moderator m] Viele Hörerinnen und Hörer stellen sich wahrscheinlich vor, dass so etwas heute vollautomatisch in einer Fabrik passiert.\n[Frau Saalfeld f] Da muss ich enttäuschen oder vielleicht auch beruhigen. Die Form einer Glocke bauen wir bis heute von Hand aus Lehm, Schicht für Schicht, so wie vor Jahrhunderten. Der Computer hilft uns lediglich bei der Berechnung des Profils, also der Wandstärke an jeder Stelle.\n[Moderator m] Und dann wird das flüssige Metall hineingegossen.\n[Frau Saalfeld f] Genau, bei über tausend Grad. Der eigentliche Guss dauert bei einer großen Glocke nur wenige Minuten. Danach aber heißt es warten: Eine große Glocke muss bis zu drei Wochen in der Grube abkühlen, sonst bekommt sie Risse.\n[Moderator m] Das stelle ich mir ziemlich nervenaufreibend vor. Woher wissen Sie, ob die Glocke am Ende richtig klingt?\n[Frau Saalfeld f] Ganz sicher weiß man das erst, wenn sie ausgegraben ist und man zum ersten Mal anschlägt. Hinterher können wir den Ton nur noch minimal korrigieren, indem wir innen ein wenig Metall abdrehen. Deshalb muss die Berechnung vorher stimmen.\n[Moderator m] Wer bestellt heute überhaupt noch Glocken?\n[Frau Saalfeld f] Vor allem Kirchengemeinden, deren alte Glocken beschädigt sind, aber auch Städte für ihre Rathäuser. Unsere Glocken hängen inzwischen auch in Norwegen und in Brasilien.\n[Moderator m] Glockenläuten sorgt ja immer wieder für Streit. In manchen Orten klagen Anwohner, weil sie um sechs Uhr morgens geweckt werden.\n[Frau Saalfeld f] Da werden Sie jetzt vielleicht eine überraschende Antwort von mir bekommen. Ehrlich gesagt halte ich manche dieser Klagen für berechtigt. Wenn eine Glocke direkt neben einem Schlafzimmerfenster jede Viertelstunde schlägt, dann muss man über Lösungen reden, etwa über eine Pause in der Nacht.\n[Moderator m] Ein Handwerk mit so langer Tradition, findet das überhaupt noch Nachwuchs?\n[Frau Saalfeld f] Über Nachwuchs kann ich mich wirklich nicht beklagen. Wir bekommen jedes Jahr mehr Bewerbungen, als wir Ausbildungsplätze haben, und erstaunlich viele junge Frauen sind dabei.\n[Moderator m] Und wenn jemand von unseren Hörern das einmal selbst sehen möchte?\n[Frau Saalfeld f] An Gusstagen dürfen Besucher bei uns zuschauen. Die Termine stehen auf unserer Internetseite, und man sollte sich rechtzeitig anmelden, weil der Platz in der Halle begrenzt ist.\n[Moderator m] Frau Saalfeld, vielen Dank für dieses klangvolle Gespräch.",
+        "questions": [
+          {
+            "question": "Frau Saalfeld führt den Betrieb als Nachfolgerin ihres Vaters.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "vor acht Jahren habe ich den Betrieb von meinem Vater übernommen"
+          },
+          {
+            "question": "Die Gießerei ist der älteste Betrieb dieser Art in Deutschland.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 2,
+            "evidence": "Ihre Gießerei gibt es seit fast dreihundert Jahren."
+          },
+          {
+            "question": "Die Form einer Glocke entsteht heute überwiegend maschinell.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Form einer Glocke bauen wir bis heute von Hand aus Lehm"
+          },
+          {
+            "question": "Eine große Glocke kann schon kurz nach dem Guss aus der Grube geholt werden.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "Eine große Glocke muss bis zu drei Wochen in der Grube abkühlen"
+          },
+          {
+            "question": "Am fertigen Klang lässt sich nach dem Guss nur noch wenig ändern.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "Hinterher können wir den Ton nur noch minimal korrigieren"
+          },
+          {
+            "question": "Die meisten Aufträge der Gießerei kommen inzwischen aus dem Ausland.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 2,
+            "evidence": "Unsere Glocken hängen inzwischen auch in Norwegen und in Brasilien."
+          },
+          {
+            "question": "Frau Saalfeld hat für einige Beschwerden über das Läuten Verständnis.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "Ehrlich gesagt halte ich manche dieser Klagen für berechtigt."
+          },
+          {
+            "question": "Der Betrieb hat Mühe, genügend Auszubildende zu finden.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 1,
+            "evidence": "Wir bekommen jedes Jahr mehr Bewerbungen, als wir Ausbildungsplätze haben"
+          },
+          {
+            "question": "Die Gießerei möchte in Zukunft ein eigenes Museum eröffnen.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 2,
+            "evidence": "An Gusstagen dürfen Besucher bei uns zuschauen."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Stimmt: „vor acht Jahren habe ich den Betrieb von meinem Vater übernommen“.",
+          "de": "Stimmt: „vor acht Jahren habe ich den Betrieb von meinem Vater übernommen“."
+        },
+        {
+          "en": "Nothing is said: the foundry is almost three hundred years old, but it is never compared with other foundries.",
+          "de": "Dazu wird nichts gesagt: Die Gießerei ist fast dreihundert Jahre alt, ein Vergleich mit anderen Betrieben fehlt aber."
+        },
+        {
+          "en": "Stimmt nicht: the mould is still built „von Hand aus Lehm“; the computer only helps to calculate the profile.",
+          "de": "Stimmt nicht: Die Form entsteht „von Hand aus Lehm“; der Computer hilft nur bei der Berechnung des Profils."
+        },
+        {
+          "en": "Stimmt nicht: a large bell has to cool in the pit for up to three weeks, otherwise it cracks.",
+          "de": "Stimmt nicht: Eine große Glocke muss „bis zu drei Wochen in der Grube abkühlen“."
+        },
+        {
+          "en": "Stimmt: afterwards the tone can only be corrected „minimal“ by turning off a little metal inside.",
+          "de": "Stimmt: Hinterher kann man den Ton „nur noch minimal korrigieren“."
+        },
+        {
+          "en": "Nothing is said: bells also hang in Norway and Brazil, but she does not say where most orders come from; she names parishes and towns first.",
+          "de": "Dazu wird nichts gesagt: Glocken hängen auch in Norwegen und Brasilien, aber über den Anteil der Aufträge aus dem Ausland sagt sie nichts."
+        },
+        {
+          "en": "Stimmt: „Ehrlich gesagt halte ich manche dieser Klagen für berechtigt.“",
+          "de": "Stimmt: „Ehrlich gesagt halte ich manche dieser Klagen für berechtigt.“"
+        },
+        {
+          "en": "Stimmt nicht: there are more applications every year than apprenticeship places.",
+          "de": "Stimmt nicht: Es gibt jedes Jahr „mehr Bewerbungen, als wir Ausbildungsplätze haben“."
+        },
+        {
+          "en": "Nothing is said: visitors may watch on casting days, but a museum is never mentioned.",
+          "de": "Dazu wird nichts gesagt: Besucher dürfen an Gusstagen zuschauen, von einem Museum ist keine Rede."
+        }
+      ]
+    },
+    "hoeren-3": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Ansage m] Abschnitt eins.\n[Frau Ebner f] Schön, dass ihr beide gekommen seid. Ich habe euch zusammengetrommelt, weil wir vor der nächsten Saison etwas an der Grauwandhütte ändern müssen. Ihr habt es ja mitbekommen: Im letzten Sommer mussten an fast jedem Samstag Gäste im Gastraum auf dem Boden schlafen, weil alle Betten belegt waren.\n[Herr Lechner m] Das stimmt schon, Frau Ebner, aber ich sehe als Hüttenwirt das Ganze etwas anders. Die Spontangäste, die abends noch an die Tür klopfen, sind gar nicht das Problem. Die nehmen wir gern auf, notfalls eben im Lager.\n[Frau Ebner f] Sondern?\n[Herr Lechner m] Das Problem sind die Reservierungen, die nicht wahrgenommen werden. Ich habe nachgezählt: Fast ein Viertel der reservierten Betten ist im letzten Sommer leer geblieben, ohne dass jemand abgesagt hätte. Und gleichzeitig musste ich am Telefon dauernd Leute abweisen.\n[Ansage m] Abschnitt zwei.\n[Herr Lechner m] Deshalb mein Vorschlag: Wer reserviert, zahlt künftig eine Anzahlung von zwanzig Euro pro Person. Wer bis drei Tage vorher absagt, bekommt sie zurück, wer einfach wegbleibt, nicht.\n[Jana f] Ich verstehe, worauf du hinauswillst, aber da habe ich ein echtes Bauchweh. Am Geld liegt es mir dabei gar nicht mal, zwanzig Euro schaffen auch unsere Jugendgruppen. Mir geht es um die Sicherheit.\n[Herr Lechner m] Inwiefern?\n[Jana f] Das Wetter am Berg kann sich innerhalb eines Tages komplett drehen. Wenn ich weiß, dass mein Geld weg ist, falls ich nicht komme, dann steige ich vielleicht auch dann noch auf, wenn ein Gewitter angesagt ist. Genau dieses Verhalten wollen wir doch eigentlich verhindern.\n[Ansage m] Abschnitt drei.\n[Jana f] Mein Gegenvorschlag wäre: Die Anzahlung gibt es, aber bei einer offiziellen Unwetterwarnung kann man auch am selben Tag noch kostenlos stornieren. Dann hat niemand einen Grund, sich in Gefahr zu bringen.\n[Frau Ebner f] Das finde ich vernünftig. Und noch etwas: Die Kesselalm drüben arbeitet seit zwei Jahren mit einer Warteliste über eine App. Sobald jemand absagt, bekommt der Nächste auf der Liste automatisch eine Nachricht aufs Handy.\n[Herr Lechner m] Auf der Kesselalm vielleicht. Die liegt ja auch fast an der Talstation. Bei uns oben bricht die Verbindung schon bei leichtem Nebel ab, und dann sitze ich da mit einer Liste, die ich nicht abrufen kann. Ich glaube erst daran, wenn ich es oben selbst ausprobiert habe.\n[Ansage m] Abschnitt vier.\n[Frau Ebner f] Gut, dann fasse ich zusammen. Anzahlung ja, aber mit Janas Ausnahme für Unwetter. Die Warteliste prüfen wir noch, ich rufe dazu nächste Woche bei der Kesselalm an. Über die Anzahlung allein können wir drei aber nicht entscheiden, das muss die Mitgliederversammlung im März beschließen.\n[Herr Lechner m] Dann rechne ich bis dahin durch, was uns das an Verwaltung kostet.\n[Frau Ebner f] Sehr gut. Und Jana, könntest du für das nächste Mitteilungsblatt einen kurzen Artikel schreiben, damit die Mitglieder den Vorschlag schon kennen, bevor sie abstimmen?\n[Jana f] Mach ich gern. Dann kann ich gleich erklären, warum uns die Ausnahme bei Unwetter so wichtig ist.",
+        "questions": [
+          {
+            "question": "Warum hat Frau Ebner das Treffen einberufen?",
+            "options": [
+              "Die Hütte muss vor der Saison renoviert werden.",
+              "Die Hütte war an Sommerwochenenden überbelegt.",
+              "Der Vertrag mit dem Hüttenwirt läuft aus."
+            ],
+            "correctIndex": 1,
+            "evidence": "mussten an fast jedem Samstag Gäste im Gastraum auf dem Boden schlafen"
+          },
+          {
+            "question": "Was ist für Herrn Lechner das eigentliche Problem?",
+            "options": [
+              "Zu viele Gäste kommen ohne Reservierung.",
+              "Viele Gäste bleiben länger als geplant.",
+              "Viele reservierte Betten werden nicht genutzt."
+            ],
+            "correctIndex": 2,
+            "evidence": "Fast ein Viertel der reservierten Betten ist im letzten Sommer leer geblieben"
+          },
+          {
+            "question": "Was schlägt Herr Lechner vor?",
+            "options": [
+              "Die Hütte soll nur noch Vereinsmitglieder aufnehmen.",
+              "Reservierungen sollen nur noch telefonisch möglich sein.",
+              "Wer reserviert, soll im Voraus einen Betrag bezahlen."
+            ],
+            "correctIndex": 2,
+            "evidence": "Wer reserviert, zahlt künftig eine Anzahlung von zwanzig Euro pro Person."
+          },
+          {
+            "question": "Welche Gefahr sieht Jana bei diesem Vorschlag?",
+            "options": [
+              "Gäste könnten trotz schlechten Wetters aufsteigen.",
+              "Jugendgruppen könnten sich die Hütte nicht mehr leisten.",
+              "Der Hüttenwirt hätte zu viel Verwaltungsarbeit."
+            ],
+            "correctIndex": 0,
+            "evidence": "dann steige ich vielleicht auch dann noch auf, wenn ein Gewitter angesagt ist"
+          },
+          {
+            "question": "Was schlägt Jana vor?",
+            "options": [
+              "mehr Betten im Lager einzurichten",
+              "bei Unwetterwarnung kostenlose Absagen zu erlauben",
+              "Jugendgruppen bei der Vergabe zu bevorzugen"
+            ],
+            "correctIndex": 1,
+            "evidence": "bei einer offiziellen Unwetterwarnung kann man auch am selben Tag noch kostenlos stornieren"
+          },
+          {
+            "question": "Was hält Herr Lechner von der Warteliste per App?",
+            "options": [
+              "Er bezweifelt, dass sie auf seiner Hütte zuverlässig funktioniert.",
+              "Er findet sie für einen kleinen Verein zu teuer.",
+              "Er glaubt, dass ältere Gäste sie nicht nutzen würden."
+            ],
+            "correctIndex": 0,
+            "evidence": "Bei uns oben bricht die Verbindung schon bei leichtem Nebel ab"
+          },
+          {
+            "question": "Was wird am Ende beschlossen?",
+            "options": [
+              "Die Anzahlung gilt ab sofort ohne Ausnahme.",
+              "Die Hütte nimmt künftig keine Spontangäste mehr auf.",
+              "Die Mitglieder sollen über die Anzahlung abstimmen."
+            ],
+            "correctIndex": 2,
+            "evidence": "das muss die Mitgliederversammlung im März beschließen"
+          },
+          {
+            "question": "Welche Aufgabe übernimmt Jana?",
+            "options": [
+              "Sie informiert die Mitglieder vorab schriftlich.",
+              "Sie erkundigt sich bei der Kesselalm nach der App.",
+              "Sie berechnet die Kosten für die Verwaltung."
+            ],
+            "correctIndex": 0,
+            "evidence": "könntest du für das nächste Mitteilungsblatt einen kurzen Artikel schreiben"
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Frau Ebner: last summer, on almost every Saturday guests had to sleep on the floor because all beds were taken.",
+          "de": "Frau Ebner: Im letzten Sommer mussten fast jeden Samstag Gäste auf dem Boden schlafen, weil alle Betten belegt waren."
+        },
+        {
+          "en": "Lechner: the walk-in guests „sind gar nicht das Problem“; almost a quarter of the reserved beds stayed empty without a cancellation.",
+          "de": "Lechner: Die Spontangäste „sind gar nicht das Problem“; fast ein Viertel der reservierten Betten blieb ohne Absage leer."
+        },
+        {
+          "en": "Lechner proposes a deposit of twenty euros per person, refunded only if you cancel three days in advance.",
+          "de": "Lechner schlägt eine Anzahlung von zwanzig Euro pro Person vor, die man nur bei rechtzeitiger Absage zurückbekommt."
+        },
+        {
+          "en": "Jana says money is not the point („Am Geld liegt es mir dabei gar nicht mal“); she fears people would climb despite a storm warning so as not to lose the deposit.",
+          "de": "Jana sagt, es gehe ihr nicht ums Geld; sie fürchtet, dass Gäste trotz Gewitterwarnung aufsteigen, um die Anzahlung nicht zu verlieren."
+        },
+        {
+          "en": "Jana: keep the deposit, but with an official severe-weather warning you can cancel free of charge even on the same day.",
+          "de": "Jana: Bei einer offiziellen Unwetterwarnung soll man auch am selben Tag noch kostenlos stornieren können."
+        },
+        {
+          "en": "Lechner: up at his hut the connection breaks down even in light fog; he will only believe in it once he has tested it there.",
+          "de": "Lechner: Oben bricht die Verbindung schon bei leichtem Nebel ab; er glaubt erst daran, wenn er es selbst ausprobiert hat."
+        },
+        {
+          "en": "The three cannot decide alone: the members' assembly in March has to vote on the deposit. The weather exception stays, and walk-in guests are still welcome.",
+          "de": "Die drei können nicht allein entscheiden: Die Mitgliederversammlung im März muss beschließen. Die Ausnahme bei Unwetter bleibt, Spontangäste sind weiter willkommen."
+        },
+        {
+          "en": "Jana will write a short article for the newsletter so that members know the proposal before the vote. Frau Ebner calls the Kesselalm, Lechner calculates the costs.",
+          "de": "Jana schreibt einen Artikel für das Mitteilungsblatt. Frau Ebner ruft bei der Kesselalm an, Herr Lechner rechnet die Kosten durch."
+        }
+      ]
+    },
+    "hoeren-4": {
+      "taskType": "audio_questions",
+      "content": {
+        "transcript": "@filter none\n[Moderatorin f] Meine Damen und Herren, herzlich willkommen im Vortragssaal des Technikmuseums. Unser heutiger Referent ist Doktor Arne Feldkamp, Technikhistoriker, und sein Thema klingt zunächst selbstverständlich: Wie kam die Uhrzeit in den Fahrplan? Herr Feldkamp, bitte.\n[Dr. Feldkamp m] Vielen Dank. Meine Damen und Herren, wenn Sie heute auf Ihre Uhr schauen, zeigt sie dieselbe Zeit wie die Uhr Ihrer Bekannten in Hamburg, in München oder in Wien. Das ist erstaunlich jung. Bis weit ins neunzehnte Jahrhundert hatte jede Stadt ihre eigene Zeit. Zwölf Uhr war dann, wenn die Sonne an diesem Ort ihren höchsten Stand erreichte, und danach stellte man die Turmuhren.\n[Dr. Feldkamp m] Zwischen dem Osten und dem Westen des damaligen Deutschen Reiches lag so fast eine Stunde Unterschied. Gestört hat das kaum jemanden. Wer mit der Postkutsche reiste, war tagelang unterwegs, und ob die Uhr am Ziel ein paar Minuten anders ging, spielte keine Rolle.\n[Dr. Feldkamp m] Das änderte sich mit der Eisenbahn. Jede Bahngesellschaft fuhr nach der Zeit ihres eigenen Hauptsitzes. In manchen Bahnhöfen hingen deshalb zwei oder drei Uhren nebeneinander, die alle etwas anderes anzeigten. Wer umsteigen wollte, musste die Fahrpläne verschiedener Gesellschaften erst mühsam umrechnen, und nicht wenige Reisende haben deshalb ihren Anschluss verpasst.\n[Dr. Feldkamp m] Man könnte meinen, eine einheitliche Zeit sei daraufhin von allen begrüßt worden. Das Gegenteil war der Fall. Den Bauern war es übrigens ziemlich gleichgültig, sie standen ohnehin mit der Sonne auf. Am heftigsten wehrten sich Gelehrte, darunter angesehene Astronomen. Für sie war allein die Sonnenzeit die wahre Zeit, und eine Zeit, die per Beschluss festgelegt wird, hielten sie für eine Fälschung der Natur.\n[Dr. Feldkamp m] Auf internationaler Ebene trafen sich im Jahr achtzehnhundertvierundachtzig Vertreter aus über zwanzig Staaten in Washington. Auch das Deutsche Reich hatte Delegierte geschickt. Die Konferenz einigte sich auf Greenwich als Nullmeridian. Verbindliche Zeitzonen hat sie aber nicht beschlossen, das blieb jedem Land selbst überlassen.\n[Dr. Feldkamp m] Im Deutschen Reich wurde die Mitteleuropäische Zeit dann neun Jahre später gesetzlich eingeführt. Verschwunden ist die Ortszeit damit allerdings nicht sofort. Manche Rathäuser hatten noch Jahre danach Uhren mit zwei Minutenzeigern, einem für die Ortszeit und einem für die neue Zeit, weil sich viele Menschen im Alltag weiter nach der Sonne richteten.\n[Dr. Feldkamp m] Dass diese Fragen bis heute nicht erledigt sind, zeigt ein Blick nach Spanien. Spanien liegt größtenteils westlich von Greenwich und lebt trotzdem nach mitteleuropäischer Zeit, also eigentlich eine Stunde zu früh. Manche Fachleute erklären damit, warum man dort so spät zu Abend isst.\n[Dr. Feldkamp m] Ich plädiere übrigens nicht dafür, die Ortszeit zurückzuholen, das wäre in einer vernetzten Welt absurd. Mir geht es um etwas anderes: Die Zeit auf unseren Uhren ist keine Naturgegebenheit, sondern eine gesellschaftliche Vereinbarung. Und Vereinbarungen kann man, wenn es gute Gründe gibt, auch ändern. Vielen Dank.",
+        "questions": [
+          {
+            "question": "Wonach richtete man früher die Uhren in einer Stadt?",
+            "options": [
+              "nach der Zeit der Hauptstadt",
+              "nach der Ankunft der Postkutsche",
+              "nach dem Stand der Sonne am Ort"
+            ],
+            "correctIndex": 2,
+            "evidence": "Zwölf Uhr war dann, wenn die Sonne an diesem Ort ihren höchsten Stand erreichte"
+          },
+          {
+            "question": "Welches Problem entstand durch die Eisenbahn?",
+            "options": [
+              "Reisende konnten Fahrpläne verschiedener Gesellschaften nur schwer vergleichen.",
+              "Die Bahnhofsuhren gingen wegen der Erschütterungen ungenau.",
+              "Die Züge fuhren schneller, als die Fahrpläne vorsahen."
+            ],
+            "correctIndex": 0,
+            "evidence": "musste die Fahrpläne verschiedener Gesellschaften erst mühsam umrechnen"
+          },
+          {
+            "question": "Wer lehnte eine einheitliche Zeit laut dem Vortrag am entschiedensten ab?",
+            "options": [
+              "die Bahngesellschaften",
+              "Wissenschaftler, die nur die Sonnenzeit gelten ließen",
+              "die Landbevölkerung"
+            ],
+            "correctIndex": 1,
+            "evidence": "Am heftigsten wehrten sich Gelehrte, darunter angesehene Astronomen."
+          },
+          {
+            "question": "Was erreichte die Konferenz in Washington?",
+            "options": [
+              "Sie führte weltweit einheitliche Zeitzonen ein.",
+              "Sie scheiterte, weil das Deutsche Reich fernblieb.",
+              "Sie legte einen gemeinsamen Nullmeridian fest."
+            ],
+            "correctIndex": 2,
+            "evidence": "Die Konferenz einigte sich auf Greenwich als Nullmeridian."
+          },
+          {
+            "question": "Was gilt für die Ortszeit nach der Einführung der Mitteleuropäischen Zeit?",
+            "options": [
+              "Ihre Verwendung wurde sofort unter Strafe gestellt.",
+              "Sie war im Alltag noch eine Zeit lang präsent.",
+              "Sie galt nur noch für die Post."
+            ],
+            "correctIndex": 1,
+            "evidence": "Manche Rathäuser hatten noch Jahre danach Uhren mit zwei Minutenzeigern"
+          },
+          {
+            "question": "Was sagt Feldkamp über Spanien?",
+            "options": [
+              "Seine Uhrzeit passt eigentlich nicht zu seiner geografischen Lage.",
+              "Es hat die Sommerzeit inzwischen abgeschafft.",
+              "Es hat als erstes Land eine einheitliche Zeit eingeführt."
+            ],
+            "correctIndex": 0,
+            "evidence": "Spanien liegt größtenteils westlich von Greenwich und lebt trotzdem nach mitteleuropäischer Zeit"
+          },
+          {
+            "question": "Was ist die zentrale Aussage am Ende des Vortrags?",
+            "options": [
+              "Die Ortszeit sollte wieder eingeführt werden.",
+              "Die Uhrzeit beruht auf einer Übereinkunft der Gesellschaft.",
+              "Ohne Eisenbahn gäbe es bis heute keine genauen Uhren."
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Zeit auf unseren Uhren ist keine Naturgegebenheit, sondern eine gesellschaftliche Vereinbarung."
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Noon was when the sun reached its highest point at that place, and the tower clocks were set by it.",
+          "de": "Zwölf Uhr war, wenn die Sonne an diesem Ort am höchsten stand; danach stellte man die Turmuhren."
+        },
+        {
+          "en": "Each railway company used the time of its headquarters, so travellers had to convert the timetables laboriously and some missed connections.",
+          "de": "Jede Bahngesellschaft fuhr nach ihrer eigenen Zeit; Reisende mussten die Fahrpläne mühsam umrechnen."
+        },
+        {
+          "en": "Scholars, among them astronomers, resisted most because only solar time was „die wahre Zeit“ for them. Farmers did not care.",
+          "de": "Am heftigsten wehrten sich Gelehrte und Astronomen, für die nur die Sonnenzeit „die wahre Zeit“ war. Den Bauern war es gleichgültig."
+        },
+        {
+          "en": "The conference agreed on Greenwich as the prime meridian but did not decide on binding time zones. Germany did send delegates.",
+          "de": "Die Konferenz einigte sich auf Greenwich als Nullmeridian, aber nicht auf verbindliche Zeitzonen. Das Deutsche Reich war vertreten."
+        },
+        {
+          "en": "Some town halls had clocks with two minute hands for years, because many people still went by the sun in everyday life.",
+          "de": "Manche Rathäuser hatten noch jahrelang Uhren mit zwei Minutenzeigern, weil sich viele weiter nach der Sonne richteten."
+        },
+        {
+          "en": "Spain lies mostly west of Greenwich but uses Central European Time, i.e. „eigentlich eine Stunde zu früh“.",
+          "de": "Spanien liegt größtenteils westlich von Greenwich, lebt aber nach mitteleuropäischer Zeit, „eigentlich eine Stunde zu früh“."
+        },
+        {
+          "en": "Feldkamp rejects a return to local time („das wäre … absurd“); his point is that clock time is a social agreement, not something given by nature.",
+          "de": "Feldkamp lehnt eine Rückkehr zur Ortszeit ab; seine Hauptaussage ist, dass die Uhrzeit eine gesellschaftliche Vereinbarung ist."
+        }
+      ]
+    },
+    "schreiben-1": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie lesen in einem Online-Forum zum Thema Bildung und Studium folgende Meldung:\n\n„Die Hochschule Lindenau erlaubt ihren Studierenden ab dem kommenden Semester ausdrücklich, Programme mit künstlicher Intelligenz beim Verfassen von Hausarbeiten zu nutzen. Wer solche Werkzeuge verwendet, muss in einem Anhang offenlegen, wofür. Mehrere Lehrende kritisieren die Entscheidung: Sie befürchten, dass grundlegende Fähigkeiten wie eigenständiges Formulieren und Argumentieren verloren gehen. Die Hochschulleitung verweist dagegen auf die Anforderungen der Arbeitswelt.“\n\nSchreiben Sie einen Diskussionsbeitrag für das Forum.",
+            "leitpunkte": [
+              "Gründe, warum Studierende solche Programme nutzen",
+              "Folgen für das Lernen und für die Bewertung von Leistungen",
+              "Was Hochschulen ihren Studierenden heute vermitteln sollten",
+              "Ihre persönliche Einschätzung der Entscheidung"
+            ],
+            "register": "semi_formal",
+            "wordTarget": {
+              "min": 184,
+              "max": 276
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Develop all four points in depth: explain why students use such programs (time pressure, help with structure or language), discuss what this means for learning and for fair assessment, say what universities should teach today, and end with a reasoned personal assessment of the decision. Only a text that misses the situation or hardly touches the Leitpunkte gets an E here and scores 0 overall; a missing or thin point only costs points.",
+          "de": "Führen Sie alle vier Punkte differenziert aus: Erklären Sie, warum Studierende solche Programme nutzen (Zeitdruck, Hilfe bei Gliederung oder Sprache), erörtern Sie die Folgen für das Lernen und eine faire Bewertung, sagen Sie, was Hochschulen heute vermitteln sollten, und schließen Sie mit einer begründeten Einschätzung der Entscheidung. Nur ein Text, der die Situation verfehlt oder die Leitpunkte kaum berührt, bekommt hier ein E und erhält insgesamt 0 Punkte; ein fehlender oder knapper Punkt kostet nur Punkte."
+        },
+        {
+          "en": "Build a clear line of argument: an opening that refers to the report from Lindenau, then reasons, consequences and the role of universities, and a conclusion. Link your ideas with precise connectors and reference words (zum einen … zum anderen, demgegenüber, daraus folgt, nicht zuletzt).",
+          "de": "Bauen Sie eine klare Argumentation auf: eine Einleitung, die sich auf die Meldung aus Lindenau bezieht, dann Gründe, Folgen und die Rolle der Hochschulen, zum Schluss ein Fazit. Verknüpfen Sie Ihre Gedanken mit präzisen Konnektoren und Verweiswörtern (zum einen … zum anderen, demgegenüber, daraus folgt, nicht zuletzt)."
+        },
+        {
+          "en": "Use precise, idiomatic vocabulary, for example eigenständige Leistung, Täuschungsversuch, Quellen kritisch prüfen, Transparenz herstellen, einen Text überarbeiten, Kompetenzen vermitteln. Avoid vague words such as Ding or machen where a more exact expression exists.",
+          "de": "Verwenden Sie präzisen, idiomatischen Wortschatz, zum Beispiel eigenständige Leistung, Täuschungsversuch, Quellen kritisch prüfen, Transparenz herstellen, einen Text überarbeiten, Kompetenzen vermitteln. Vermeiden Sie vage Wörter wie Ding oder machen, wo es einen genaueren Ausdruck gibt."
+        },
+        {
+          "en": "Show confident C1 structures: nominal style (die Offenlegung der Hilfsmittel), passive with modal verbs (Leistungen müssten anders bewertet werden), Konjunktiv II for hypotheses and concessive clauses (so verständlich die Sorge auch ist, …). Check comma placement in complex sentences.",
+          "de": "Zeigen Sie sichere C1-Strukturen: Nominalstil (die Offenlegung der Hilfsmittel), Passiv mit Modalverben (Leistungen müssten anders bewertet werden), Konjunktiv II für Hypothesen und Konzessivsätze (so verständlich die Sorge auch ist, …). Prüfen Sie die Kommasetzung in komplexen Sätzen."
+        }
+      ]
+    },
+    "schreiben-2": {
+      "taskType": "letter",
+      "content": {
+        "tasks": [
+          {
+            "situation": "Sie leiten seit einem Jahr an der Volkshochschule Mühlbrunn einen Abendkurs zur Fotografie. Die Fachbereichsleiterin, Frau Dr. Hentschel, hat Ihnen geschrieben: Wegen der großen Nachfrage möchte sie im Frühjahr zusätzlich einen Wochenendkurs anbieten und fragt, ob Sie diesen übernehmen. Sie würden gern, können aber nur unter bestimmten Bedingungen zusagen. Schreiben Sie Frau Dr. Hentschel eine E-Mail.",
+            "leitpunkte": [
+              "Freude über das Angebot und die gute Resonanz",
+              "Bedenken, die Sie bei dem geplanten Kurs haben",
+              "Bedingungen, unter denen Sie zusagen würden",
+              "Bitte um eine Rückmeldung bis zu einem bestimmten Termin"
+            ],
+            "register": "formal",
+            "wordTarget": {
+              "min": 96,
+              "max": 144
+            }
+          }
+        ]
+      },
+      "explanations": [
+        {
+          "en": "Cover all four points fully: say that you are pleased about the offer and the strong demand, explain your concerns (for example time, room or equipment), name concrete conditions for accepting (for example fewer dates, a co-teacher, a smaller group), and ask for an answer by a specific date. Only a text that misses the situation or hardly touches the Leitpunkte gets an E here and scores 0 overall; a missing or thin point only costs points.",
+          "de": "Behandeln Sie alle vier Punkte vollständig: Drücken Sie Ihre Freude über das Angebot und die große Nachfrage aus, nennen Sie Ihre Bedenken (zum Beispiel Zeit, Raum oder Ausstattung), formulieren Sie konkrete Bedingungen für eine Zusage (zum Beispiel weniger Termine, eine zweite Lehrkraft, eine kleinere Gruppe) und bitten Sie um Antwort bis zu einem bestimmten Datum. Nur ein Text, der die Situation verfehlt oder die Leitpunkte kaum berührt, bekommt hier ein E und erhält insgesamt 0 Punkte; ein fehlender oder knapper Punkt kostet nur Punkte."
+        },
+        {
+          "en": "Use a fitting greeting (Sehr geehrte Frau Dr. Hentschel,) and closing (Mit freundlichen Grüßen). Keep the message compact and logical: pleasure, concerns, conditions, request for an answer, polite closing sentence. Link sentences with precise connectors (allerdings, sofern, unter der Voraussetzung, dass, daher).",
+          "de": "Verwenden Sie eine passende Anrede (Sehr geehrte Frau Dr. Hentschel,) und einen passenden Gruß (Mit freundlichen Grüßen). Halten Sie die Nachricht kompakt und logisch: Freude, Bedenken, Bedingungen, Bitte um Antwort, höflicher Schlusssatz. Verbinden Sie die Sätze mit präzisen Konnektoren (allerdings, sofern, unter der Voraussetzung, dass, daher)."
+        },
+        {
+          "en": "Choose a polished formal style, for example auf große Resonanz stoßen, Bedenken äußern, eine Zusage an Bedingungen knüpfen, die Teilnehmerzahl begrenzen, Ihnen entgegenkommen. Avoid sounding casual or making demands bluntly.",
+          "de": "Wählen Sie einen gepflegten formellen Stil, zum Beispiel auf große Resonanz stoßen, Bedenken äußern, eine Zusage an Bedingungen knüpfen, die Teilnehmerzahl begrenzen, Ihnen entgegenkommen. Klingen Sie weder salopp noch fordernd."
+        },
+        {
+          "en": "Use C1 structures for politeness: Konjunktiv II (Ich würde den Kurs gern übernehmen, sofern …; Wäre es möglich, …), conditional clauses without wenn (Sollte das nicht möglich sein, …) and indirect questions. Check comma placement before dass, ob and infinitive clauses.",
+          "de": "Nutzen Sie C1-Strukturen für Höflichkeit: Konjunktiv II (Ich würde den Kurs gern übernehmen, sofern …; Wäre es möglich, …), Konditionalsätze ohne wenn (Sollte das nicht möglich sein, …) und indirekte Fragen. Prüfen Sie die Kommasetzung vor dass, ob und Infinitivsätzen."
+        }
+      ]
+    },
+    "sprechen-1": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Wählen Sie eines der beiden Themen und halten Sie einen Vortrag von etwa drei bis vier Minuten. Gehen Sie dabei auf alle vier Punkte ein. Danach stellt Ihnen Ihr Partner / Ihre Partnerin etwa zwei Minuten lang Fragen.",
+        "materials": [
+          {
+            "title": "Thema 1: Notlügen – im Alltag unverzichtbar?",
+            "points": [
+              "Beschreiben Sie, in welchen Situationen Menschen zu kleinen Unwahrheiten greifen.",
+              "Stellen Sie dar, wie man in Ihrem Herkunftsland mit Ehrlichkeit und Höflichkeit umgeht.",
+              "Erörtern Sie Vor- und Nachteile von Notlügen für das Zusammenleben.",
+              "Nehmen Sie begründet Stellung und ziehen Sie ein Fazit."
+            ]
+          },
+          {
+            "title": "Thema 2: Erbschaften – Privatsache oder Frage der Gerechtigkeit?",
+            "points": [
+              "Beschreiben Sie, welche Rolle Erbschaften für die Lebenschancen von Menschen spielen.",
+              "Stellen Sie dar, wie Erbschaften in Ihrem Herkunftsland geregelt und besteuert werden.",
+              "Erörtern Sie Vor- und Nachteile einer hohen Steuer auf große Erbschaften.",
+              "Nehmen Sie begründet Stellung und ziehen Sie ein Fazit."
+            ]
+          }
+        ],
+        "examinerIntro": "Guten Tag. Wir beginnen mit Teil 1, dem Vortrag. Sagen Sie bitte zuerst, welches Thema Sie gewählt haben, und sprechen Sie dann etwa drei bis vier Minuten darüber. Bitte gehen Sie auf alle vier Punkte ein. Anschließend stellt Ihnen Ihre Partnerin einige Fragen. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Dr. Corinna Weigand",
+          "gender": "f",
+          "profile": "Corinna Weigand ist 57, Notarin in Bamberg, und hat beruflich täglich mit Testamenten, Familienstreit und schwierigen Gesprächen zu tun; privat engagiert sie sich in einem Verein für Mediation. Sie hört dem Vortrag aufmerksam zu und stellt danach zwei präzise, auch kritische Fragen, die eine Begründung oder ein konkretes Beispiel verlangen."
+        },
+        "turns": 4
+      },
+      "explanations": [
+        {
+          "en": "Name your topic and deal with all four points in depth: describe the phenomenon, present the situation in your country of origin, weigh up advantages and disadvantages, take a reasoned stance with a conclusion, and answer Dr Weigand’s questions in detail.",
+          "de": "Nenne dein Thema und behandle alle vier Punkte gründlich: das Phänomen beschreiben, die Situation in deinem Herkunftsland darstellen, Vor- und Nachteile erörtern, begründet Stellung nehmen und ein Fazit ziehen, und beantworte Dr. Weigands Fragen ausführlich."
+        },
+        {
+          "en": "Announce your structure at the start, link the four points with clear transitions („Damit komme ich zu …“, „Betrachtet man nun …“) and close with a conclusion that refers back to your introduction.",
+          "de": "Kündige am Anfang deine Gliederung an, verbinde die vier Punkte mit klaren Übergängen („Damit komme ich zu …“, „Betrachtet man nun …“) und schließ mit einem Fazit, das an deine Einleitung anknüpft."
+        },
+        {
+          "en": "Use a wide, precise vocabulary for the topic (e.g. jemanden schonen, das Vertrauen untergraben, Chancengleichheit, Vermögen vererben, Freibetrag) and avoid repeating the same words.",
+          "de": "Benutze einen breiten, genauen Wortschatz zum Thema (z. B. jemanden schonen, das Vertrauen untergraben, Chancengleichheit, Vermögen vererben, Freibetrag) und vermeide Wiederholungen."
+        },
+        {
+          "en": "Use complex structures accurately: participle phrases, the passive with modal verbs, Konjunktiv II for hypotheses and concessive clauses (auch wenn …, so … auch).",
+          "de": "Benutze komplexe Strukturen korrekt: Partizipialkonstruktionen, das Passiv mit Modalverben, den Konjunktiv II für Hypothesen und Konzessivsätze (auch wenn …, so … auch)."
+        },
+        {
+          "en": "Present freely for about three to four minutes from notes; vary pace and emphasis and use pauses to make your structure audible.",
+          "de": "Präsentiere etwa drei bis vier Minuten frei nach Stichpunkten; variiere Tempo und Betonung und mach deine Gliederung durch Pausen hörbar."
+        }
+      ]
+    },
+    "sprechen-2": {
+      "taskType": "spoken",
+      "content": {
+        "situation": "Sie diskutieren mit Ihrem Partner / Ihrer Partnerin über die Frage: „Sollte Programmieren ab der Grundschule ein Pflichtfach sein?“ Gehen Sie auf die vier Stichpunkte ein, tauschen Sie Argumente aus und kommen Sie zu einer Einigung oder Zusammenfassung.",
+        "materials": [
+          {
+            "title": "Diskussion: Programmieren als Pflichtfach?",
+            "points": [
+              "Bedeutung digitaler Kompetenzen für Beruf und Alltag",
+              "Belastung der Kinder und volle Stundenpläne",
+              "Ausstattung der Schulen und Ausbildung der Lehrkräfte",
+              "Alternativen: Arbeitsgemeinschaften, fächerübergreifende Projekte"
+            ]
+          }
+        ],
+        "examinerIntro": "Wir kommen zu Teil 2, der Diskussion. Die Frage lautet: „Sollte Programmieren ab der Grundschule ein Pflichtfach sein?“ Bitte diskutieren Sie mit Ihrem Partner darüber, gehen Sie auf die vier Stichpunkte ein und kommen Sie am Ende zu einer Einigung oder einer Zusammenfassung. Bitte beginnen Sie.",
+        "partner": {
+          "name": "Rüdiger",
+          "gender": "m",
+          "profile": "Rüdiger ist 54 und leitet eine Grundschule in einer Kleinstadt in Thüringen. Er hält digitale Bildung für wichtig, lehnt ein eigenes Pflichtfach in der Grundschule aber ab: Die Kinder müssten erst sicher lesen, schreiben und rechnen, und an seiner Schule fehlten Geräte und ausgebildete Lehrkräfte. Für freiwillige Angebote und Projekte in höheren Klassen ist er offen."
+        },
+        "turns": 6
+      },
+      "explanations": [
+        {
+          "en": "Develop a clear, nuanced position on compulsory programming lessons, address all four points (importance of digital skills, workload, equipment and teacher training, alternatives), engage with Rüdiger’s view and end with an agreement or a precise summary.",
+          "de": "Entwickle eine klare, differenzierte Position zum Pflichtfach Programmieren, behandle alle vier Punkte (digitale Kompetenzen, Belastung, Ausstattung und Lehrerbildung, Alternativen), setz dich mit Rüdigers Sicht auseinander und schließ mit einer Einigung oder einer genauen Zusammenfassung."
+        },
+        {
+          "en": "Respond precisely to what your partner says, pick up his arguments („Du hast gerade die Ausstattung angesprochen …“), ask for clarification where useful and finish with an agreement or a summary of where you still differ.",
+          "de": "Reagiere genau auf das, was dein Partner sagt, greif seine Argumente auf („Du hast gerade die Ausstattung angesprochen …“), frag nach, wo es sinnvoll ist, und schließ mit einer Einigung oder einer Zusammenfassung der verbleibenden Unterschiede."
+        },
+        {
+          "en": "Use a broad range of discussion phrases: „Ich gebe zu bedenken, dass …“, „Das leuchtet mir ein, allerdings …“, „Da muss ich dir widersprechen.“, „Können wir uns darauf verständigen, dass …?“.",
+          "de": "Benutze eine große Bandbreite an Redemitteln zum Diskutieren: „Ich gebe zu bedenken, dass …“, „Das leuchtet mir ein, allerdings …“, „Da muss ich dir widersprechen.“, „Können wir uns darauf verständigen, dass …?“."
+        },
+        {
+          "en": "Use the Konjunktiv II for hypotheses and concessions („Selbst wenn die Schulen besser ausgestattet wären, …“), complex connectors (zumal, sofern, wohingegen) and correct word order in subordinate clauses.",
+          "de": "Benutze den Konjunktiv II für Hypothesen und Einräumungen („Selbst wenn die Schulen besser ausgestattet wären, …“), komplexe Konnektoren (zumal, sofern, wohingegen) und die richtige Wortstellung im Nebensatz."
+        },
+        {
+          "en": "Speak fluently and spontaneously; use intonation to mark contrast and concession and to make your main argument stand out.",
+          "de": "Sprich flüssig und spontan; zeig mit der Intonation Gegensätze und Einräumungen und hebe dein Hauptargument hervor."
+        }
+      ]
+    }
+  }
+}

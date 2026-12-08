@@ -1,11 +1,9 @@
 import type Database from 'better-sqlite3';
 import { randomUUID } from 'node:crypto';
 import { formatId as formatIdOf, readFormat, RUNTIME_TASK_TYPES, type ExamFormat, type ExamPart } from '../exam/formats';
-import type { ItemReview, MockRun, OralMockRun, PracticeOverview, PracticeResult, PracticeRun, ReadinessView } from '../exam/practiceViews';
+import type { MockRun, OralMockRun, PracticeOverview, PracticeResult, PracticeRun, ReadinessView } from '../exam/practiceViews';
 import type { TeilSetContent } from '../exam/teilSets';
-import type { MatchingContent } from '../tasks/matching';
-import { correctTexts, gradeTask, parseTaskAnswer, viewTask, type TaskAnswer } from '../tasks/taskTypes';
-import { answerTexts } from '../tasks/answerTexts';
+import { viewTask, type TaskAnswer } from '../tasks/taskTypes';
 import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
 import { createProfileService } from './profileService';
 import { createTeilSetService, TeilSetError } from './teilSetService';
@@ -16,8 +14,7 @@ import { audioReveal, type AudioQuestionsContent, type AudioReveal } from '../ta
 import type { LetterAnswer, LetterContent } from '../tasks/letter';
 import type { LetterGrade } from '../writing/letterGrading';
 import type { SpokenPartContent } from '../tasks/spoken';
-import { pointsFor, rubricMaxPoints, type Grade, type WritingRubric } from '../writing/rubric';
-import { gradeLetter } from './letterGradingService';
+import { emptyLetterGrade, gradeLetterPart, parsePartAnswer, reviewOf, scoreObjective } from './partScoring';
 import { PracticeError } from './practiceError';
 import { createSpokenPartService, spokenStoredResult, type SpokenPartDeps } from './spokenPartService';
 import {
@@ -33,6 +30,7 @@ import {
 } from './teilAttempts';
 
 export { PracticeError, toPracticeErrorResponse, type PracticeErrorKind } from './practiceError';
+export { emptyLetterGrade } from './partScoring';
 
 export interface ExamPracticeDeps {
   generate?: (request: AiRequest) => Promise<AiResult>;
@@ -55,20 +53,6 @@ const isSpoken = (part: ExamPart) => part.taskType === 'spoken';
 // S10: Sprachbausteine are practised only inside the full mock.
 const singlyRunnable = (part: ExamPart) => hasRunner(part) && part.skill !== 'sprachbausteine';
 const percent = (score: number, max: number) => (max > 0 ? (score / max) * 100 : 0);
-
-// Nothing was written: every criterion at its lowest grade, and no AI call.
-export function emptyLetterGrade(rubric: WritingRubric): LetterGrade {
-  const nothing = { en: 'Nothing was written.', de: 'Es wurde nichts geschrieben.' };
-  const criteria = rubric.criteria.map((c) => {
-    const graded = Object.entries(c.points).filter(([, p]) => p !== undefined) as [Grade, number][];
-    const lowest = graded.reduce((low, g) => (g[1] < low[1] ? g : low))[0];
-    return { id: c.id, grade: lowest, justification: nothing };
-  });
-  const maxPoints = rubricMaxPoints(rubric);
-  const points = pointsFor(rubric, Object.fromEntries(criteria.map((c) => [c.id, c.grade])));
-  const percent = maxPoints ? Math.round((points / maxPoints) * 100) : 0;
-  return { marks: [], criteria, points, maxPoints, percent, corrected: '', summary: nothing };
-}
 
 function translate(err: unknown): never {
   if (err instanceof TeilSetError) throw new PracticeError(err.message, err.kind);
@@ -105,7 +89,12 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
   }
 
   const setOf = (setId: string | null) => setOfIn(db, setId);
-  const requireAttempt = (attemptId: number) => requireAttemptIn(db, attemptId);
+  // Level exams: a sitting's parts (kind 'exam') are never submitted or explained through practice.
+  const requireAttempt = (attemptId: number) => {
+    const row = requireAttemptIn(db, attemptId);
+    if (row.kind === 'exam') throw new PracticeError('Attempt not found', 'not_found');
+    return row;
+  };
 
   // S10: while the speech service is down a listening part serves only sets with cached audio and
   // never asks the AI for a new set (its audio couldn't be rendered). `playable` feeds the view.
@@ -186,7 +175,8 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     const format = activeFormat();
     if (!format) return { format: null, parts: [], mockRunnable: false, aiReady: aiReady() };
     const last = db.prepare(
-      'SELECT score, max_score FROM teil_attempts WHERE format_id = ? AND part_id = ? AND finished_at IS NOT NULL ORDER BY finished_at DESC, id DESC LIMIT 1'
+      `SELECT score, max_score FROM teil_attempts WHERE format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
+       ORDER BY finished_at DESC, id DESC LIMIT 1`
     );
     const speechUp = speechCheck();
     const listeningOk = new Map<string, boolean>();
@@ -292,16 +282,6 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     return { mockId, runs };
   }
 
-  // A letter or spoken part has no per-item review (gradeTask throws for them): its grade is stored instead (B4).
-  function reviewOf(set: TeilSetContent, answer: TaskAnswer): { review: ItemReview[]; right: number } {
-    if (set.taskType === 'letter' || set.taskType === 'spoken') return { review: [], right: 0 };
-    const { itemResults } = gradeTask(set.taskType, set.content, answer);
-    const correct = correctTexts(set.taskType, set.content);
-    const given = answerTexts(set.taskType, set.content, answer);
-    const review = itemResults.map((right, index) => ({ index, answerText: given[index], right, correct: correct[index], explanation: set.explanations[index] }));
-    return { review, right: itemResults.filter(Boolean).length };
-  }
-
   // Listening: after submit the transcript and evidence are shown (spec: never before answering).
   function revealOf(set: TeilSetContent): { reveal?: AudioReveal } {
     if (set.taskType !== 'audio_questions') return {};
@@ -386,25 +366,17 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     const unlock = takeGradingLock(db, row.id, clock());
     if (!unlock) return refuseWhileGrading();
 
-    let outcome: Awaited<ReturnType<typeof gradeLetter>>;
+    let grade: LetterGrade;
     try {
-      outcome = await gradeLetter(
-        db,
-        { level: format.level, formatId: format.id, partId: part.id, formatName: format.name, rubric, task, text: answer.text, source: 'teil', germanOnlyTask: true },
-        { generate, now: clock }
-      );
+      grade = await gradeLetterPart(db, { format, part, set, answer }, { generate, now: clock });
     } catch (err) {
       unlock();
       throw err;
     }
-    if (!outcome.ok) {
-      unlock();
-      throw new PracticeError(outcome.error, outcome.code === 'bad_request' ? 'bad_request' : 'ai_failed', outcome.code, outcome.params);
-    }
     // S15: the score is the rubric points, out of the part's points (equal to the rubric's maximum).
-    const score = round2(outcome.grade.points);
-    if (!finish(row, score, part.points, overtimeSeconds, now, answer, outcome.grade)) return storedResult(requireAttempt(row.id));
-    return letterResult(requireAttempt(row.id), set, answer, outcome.grade);
+    const score = round2(grade.points);
+    if (!finish(row, score, part.points, overtimeSeconds, now, answer, grade)) return storedResult(requireAttempt(row.id));
+    return letterResult(requireAttempt(row.id), set, answer, grade);
   }
 
   async function submit(attemptId: number, answers: unknown): Promise<PracticeResult> {
@@ -415,16 +387,12 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     if (now.getTime() - Date.parse(row.started_at) > ABANDONED_MS) throw new PracticeError('This attempt has expired', 'not_found');
     const { format, part } = partOf(row.format_id, row.part_id);
     const set = setOf(row.set_id);
-    const answer = parseTaskAnswer(set.taskType, answers, set.content);
-    // I9: "none" (null) is only an answer when the matching part offers it.
-    const noneWithoutOption =
-      answer?.type === 'matching' && !(set.content as MatchingContent).allowNone && answer.selected.some((s) => s === null);
-    if (!answer || noneWithoutOption) throw new PracticeError('The answers do not fit this task', 'bad_request');
+    const answer = parsePartAnswer(set, answers);
+    if (!answer) throw new PracticeError('The answers do not fit this task', 'bad_request');
     // S4: measured at request entry, before any AI call, so grading time never counts as overtime.
     const overtimeSeconds = overtimeSecondsOf(db, row, part, format, now);
     if (answer.type === 'letter') return submitLetter(row, format, part, set, answer, now, overtimeSeconds);
-    const { review, right } = reviewOf(set, answer);
-    const score = round2((right * part.points) / review.length);
+    const { score, review } = scoreObjective(set, part, answer);
     if (!finish(row, score, part.points, overtimeSeconds, now, answer, null)) return storedResult(requireAttempt(row.id));
     return { attemptId: row.id, score, maxScore: part.points, overtimeSeconds, review, ...revealOf(set) };
   }
@@ -470,7 +438,7 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     const format = activeFormat();
     if (!format) return { formatId: '', formatName: '', parts: [] };
     const recent = db.prepare(
-      `SELECT score, max_score, overtime_seconds FROM teil_attempts WHERE format_id = ? AND part_id = ? AND finished_at IS NOT NULL
+      `SELECT score, max_score, overtime_seconds FROM teil_attempts WHERE format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
        ORDER BY finished_at DESC, id DESC LIMIT ${READINESS_WINDOW}`
     );
     return {

@@ -1,7 +1,7 @@
 import { describe, it, expect, vi } from 'vitest';
 import { createDbClient } from '../db/client';
 import { createTestOutService, TestOutError, type TestOutDeps } from './testOutService';
-import { addListeningExercise, addSecondMilestone, listeningHash, markComplete, scheduleReview, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import { addListeningExercise, addSecondMilestone, listeningHash, markComplete, passLevelExam, scheduleReview, seedTutoringCurriculum } from '@/test/tutoringFixtures';
 import { eligibleCandidates } from './testOutStatus';
 import { loadLevelGating } from './levelGating';
 import type { LessonAnswer } from '../tutoring/lessonAnswers';
@@ -135,6 +135,26 @@ describe('testOutService.start and answer', () => {
     expect(scheduled).toEqual([{ exercise_id: run.questions[5].id, next_due_at: '2026-09-30' }]);
     expect(deckCard(db)).toEqual({ lemma: 'das Haus', source_ref: 'a1-late3__card', status: 'learning', next_due_at: '2026-09-30' });
     expect(service.state('g-a1-m2').status).toEqual({ status: 'none' });
+  });
+
+  // B1: a passing test-out runs the level check, which now needs the exam too. Completing a1-greet covers
+  // Goethe A1's only lesson, so Goethe A1's lessons are done; the test-out pass is what triggers the check.
+  it("on a pass: unlocks the next level only when the finished level's exam is passed too", async () => {
+    const passAll = async (s: ReturnType<typeof setup>) => {
+      const run = s.service.start('g-a1-m2');
+      for (const q of run.questions) await s.service.answer('g-a1-m2', q.id, right(s.db, q.id));
+    };
+    const without = setup();
+    markComplete(without.db, 'a1-greet');
+    await passAll(without);
+    expect(without.db.prepare('SELECT highest_unlocked_level AS l FROM profile').get()).toEqual({ l: 'A1' });
+
+    const withExam = setup();
+    markComplete(withExam.db, 'a1-greet');
+    passLevelExam(withExam.db, 'goethe', 'A1');
+    await passAll(withExam);
+    expect(withExam.db.prepare('SELECT highest_unlocked_level AS l FROM profile').get()).toEqual({ l: 'A2' });
+    expect(withExam.db.prepare('SELECT track, level FROM level_clearances').all()).toEqual([{ track: 'goethe', level: 'A1' }]);
   });
 
   // ON CONFLICT DO NOTHING: an unproven exercise that already has a review keeps it.

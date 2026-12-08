@@ -11,11 +11,14 @@ export function RunnerHeader({
   progress,
   secondsLeft,
   overtime,
+  danger = false,
 }: {
   title: string;
   progress: { current: number; total: number } | null;
   secondsLeft: number;
   overtime: boolean;
+  // The level exam's block clock turns red in its last minutes, before any overtime.
+  danger?: boolean;
 }) {
   const t = useTranslations('exam');
   return (
@@ -27,7 +30,7 @@ export function RunnerHeader({
       <div
         role="timer"
         aria-label={t('timer')}
-        className={cn('flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 font-mono text-base tabular-nums', overtime ? 'border-danger/60 bg-danger/10 text-danger' : 'border-border')}
+        className={cn('flex shrink-0 items-center gap-1.5 rounded-full border px-3 py-1 font-mono text-base tabular-nums', overtime || danger ? 'border-danger/60 bg-danger/10 text-danger' : 'border-border')}
       >
         <Timer aria-hidden className="size-4" />
         {formatClock(secondsLeft)}

@@ -6,7 +6,7 @@
   "sources": ["https://www.telc.net/en/language-examinations/certificate-exams/german/telc-german-b2/", "https://www.telc.net/fileadmin/user_upload/pdfs/Handbuch_und_Tipps_fuer_Pruefungsvorbereitung/Deutsch_B2_Handbuch.pdf"],
   "blocks": [
     { "id": "written", "title": { "en": "Written exam", "de": "Schriftliche Prüfung" }, "minutes": 140, "partIds": ["lesen-1", "lesen-2", "lesen-3", "sprachbausteine-1", "sprachbausteine-2", "hoeren-1", "hoeren-2", "hoeren-3", "schreiben"], "passRatio": 0.6 },
-    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 15, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6 }
+    { "id": "oral", "title": { "en": "Oral exam", "de": "Mündliche Prüfung" }, "minutes": 15, "partIds": ["sprechen-1", "sprechen-2", "sprechen-3"], "passRatio": 0.6, "prepMinutes": 20 }
   ],
   "parts": [
     { "id": "lesen-1", "skill": "reading", "title": { "en": "Reading Part 1", "de": "Leseverstehen Teil 1" }, "taskType": "matching", "items": 5, "points": 25, "minutes": 20, "instructions": "Lesen Sie die Überschriften a–j und die Texte 1–5. Finden Sie für jeden Text die passende Überschrift. Sie können jede Überschrift nur einmal verwenden." },
