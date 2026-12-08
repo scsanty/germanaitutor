@@ -1,7 +1,7 @@
 {
   "examId": "goethe-c1__x1",
   "formatId": "goethe-c1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "cloze",
@@ -377,16 +377,6 @@
         "transcript": "@filter none\n[Judith f] Hallo und willkommen bei „Seitenwechsel“, dem Bücherpodcast, in dem wir jeden Monat drei Neuerscheinungen gegeneinander antreten lassen. Ich bin Judith Kramer.\n[Paul m] Und ich bin Paul Wendland. Diesmal haben wir einen Familienroman, ein Sachbuch über ein Selbstexperiment und einen Gerichtsroman dabei.\n[Judith f] Ich fange an, mit „Das Jahr der Stare“ von Ruth Ammermann. Es geht um eine Bauernfamilie in der Wesermarsch, die nach vier Generationen ihren Hof aufgeben muss.\n[Paul m] Klingt erst einmal nach einem ziemlich bekannten Stoff.\n[Judith f] Der Stoff ja, die Bauweise nicht. Der Roman beginnt mit dem Tag, an dem der Hof verkauft wird, und geht dann Kapitel für Kapitel Jahr um Jahr zurück, bis zu dem Sommer, in dem der Großvater den Hof übernommen hat. Man kennt also das Ende und fragt sich die ganze Zeit, wie es so weit kommen konnte.\n[Paul m] Und die Familie, gibt es die wirklich?\n[Judith f] Nein, Ammermann betont in jedem Interview, dass die Familie frei erfunden ist, auch wenn sie selbst auf einem Hof groß geworden ist.\n[Judith f] Ein Rat noch: Lesen Sie das bitte nicht in einem Rutsch. Jedes Kapitel ist dicht und ziemlich bedrückend, und man braucht danach eine Pause, damit es wirken kann. Ich habe mir für das Buch fast drei Wochen genommen, und das war genau richtig.\n[Paul m] Mein Buch ist leichter, jedenfalls auf den ersten Blick: „Ohne Empfang“ von Malik Demir. Demir ist Journalist und hat ein ganzes Jahr ohne Smartphone und ohne Internet gelebt.\n[Judith f] Ein ganzes Jahr? Wie hat er denn gearbeitet?\n[Paul m] Mit Schreibmaschine, Festnetztelefon und Briefen an die Redaktion. Und daraus ist das Buch entstanden: Die Texte sind zuerst ein Jahr lang jede Woche als Kolumne in einer Regionalzeitung erschienen und wurden jetzt gesammelt und nach Monaten geordnet.\n[Judith f] Und, hat es dir gefallen?\n[Paul m] Zum großen Teil. Die Beobachtungen sind oft witzig, etwa wenn er versucht, ohne Navigationsgerät einen Bauernmarkt zu finden. Aber mich hat gestört, wie sehr er sich stellenweise selbst auf die Schulter klopft. Wenn er zum fünften Mal erzählt, wie viel aufmerksamer und gelassener er jetzt sei als wir anderen, dann wird es ziemlich selbstgefällig.\n[Judith f] Das kenne ich aus Kolumnen. Kommen wir zu Nummer drei: „Die Dolmetscherin von Saal vier“ von Oksana Melnyk.\n[Paul m] Mein Favorit dieses Monats, das sage ich gleich.\n[Judith f] Die Hauptfigur, Irina, dolmetscht in einem langen Strafprozess gegen eine Schleuserbande. Sie ist die Einzige im Saal, die sowohl die Angeklagten als auch das Gericht versteht, und gerät dadurch in einen Konflikt, den ich hier nicht verrate.\n[Paul m] Den Anstoß gab übrigens ein echter Prozess, über den Melnyk vor einigen Jahren eine Reportage im Radio gehört hat. Sie hat dann mehrere Verhandlungstage selbst als Zuschauerin besucht.\n[Judith f] Was mich besonders beeindruckt: Melnyk ist in Lwiw aufgewachsen, und Deutsch hat sie erst mit zwanzig gelernt. Trotzdem schreibt sie ein Deutsch, um das sie viele beneiden dürften, sehr genau und manchmal fast schon poetisch.\n[Paul m] Ich habe das Buch in einer einzigen Nacht durchgelesen, weil ich unbedingt wissen wollte, wie Irina sich entscheidet.\n[Judith f] Ein schöner Gegensatz zu meinem Rat von vorhin. Das war „Seitenwechsel“ für diesen Monat. Bis zum nächsten Mal.",
         "questions": [
           {
-            "question": "Die Texte wurden ursprünglich in Fortsetzungen veröffentlicht.",
-            "options": [
-              "Buch 1: „Das Jahr der Stare“",
-              "Buch 2: „Ohne Empfang“",
-              "Buch 3: „Die Dolmetscherin von Saal vier“"
-            ],
-            "correctIndex": 1,
-            "evidence": "Die Texte sind zuerst ein Jahr lang jede Woche als Kolumne in einer Regionalzeitung erschienen"
-          },
-          {
             "question": "Die Ereignisse werden in umgekehrter zeitlicher Reihenfolge erzählt.",
             "options": [
               "Buch 1: „Das Jahr der Stare“",
@@ -395,6 +385,16 @@
             ],
             "correctIndex": 0,
             "evidence": "geht dann Kapitel für Kapitel Jahr um Jahr zurück"
+          },
+          {
+            "question": "Die Texte wurden ursprünglich in Fortsetzungen veröffentlicht.",
+            "options": [
+              "Buch 1: „Das Jahr der Stare“",
+              "Buch 2: „Ohne Empfang“",
+              "Buch 3: „Die Dolmetscherin von Saal vier“"
+            ],
+            "correctIndex": 1,
+            "evidence": "Die Texte sind zuerst ein Jahr lang jede Woche als Kolumne in einer Regionalzeitung erschienen"
           },
           {
             "question": "Die Autorin schreibt in einer Sprache, die sie erst als Erwachsene gelernt hat.",
@@ -440,12 +440,12 @@
       },
       "explanations": [
         {
-          "en": "Demir's texts first appeared for a year as a weekly column in a regional newspaper and were then collected in the book.",
-          "de": "Demirs Texte sind zuerst ein Jahr lang jede Woche als Kolumne in einer Zeitung erschienen und wurden dann gesammelt."
-        },
-        {
           "en": "Ammermann's novel starts on the day the farm is sold and goes back year by year to the summer the grandfather took it over.",
           "de": "Ammermanns Roman beginnt mit dem Verkauf des Hofes und geht Jahr für Jahr zurück bis zur Übernahme durch den Großvater."
+        },
+        {
+          "en": "Demir's texts first appeared for a year as a weekly column in a regional newspaper and were then collected in the book.",
+          "de": "Demirs Texte sind zuerst ein Jahr lang jede Woche als Kolumne in einer Zeitung erschienen und wurden dann gesammelt."
         },
         {
           "en": "Melnyk grew up in Lviv and only learned German at twenty, yet she writes her novel in German.",
@@ -771,21 +771,21 @@
           {
             "question": "Was gilt für die Ortszeit nach der Einführung der Mitteleuropäischen Zeit?",
             "options": [
-              "Sie war im Alltag noch eine Zeit lang präsent.",
               "Ihre Verwendung wurde sofort unter Strafe gestellt.",
+              "Sie war im Alltag noch eine Zeit lang präsent.",
               "Sie galt nur noch für die Post."
             ],
-            "correctIndex": 0,
+            "correctIndex": 1,
             "evidence": "Manche Rathäuser hatten noch Jahre danach Uhren mit zwei Minutenzeigern"
           },
           {
             "question": "Was sagt Feldkamp über Spanien?",
             "options": [
-              "Es hat die Sommerzeit inzwischen abgeschafft.",
               "Seine Uhrzeit passt eigentlich nicht zu seiner geografischen Lage.",
+              "Es hat die Sommerzeit inzwischen abgeschafft.",
               "Es hat als erstes Land eine einheitliche Zeit eingeführt."
             ],
-            "correctIndex": 1,
+            "correctIndex": 0,
             "evidence": "Spanien liegt größtenteils westlich von Greenwich und lebt trotzdem nach mitteleuropäischer Zeit"
           },
           {

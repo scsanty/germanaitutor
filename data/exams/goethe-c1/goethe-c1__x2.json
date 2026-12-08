@@ -1,32 +1,32 @@
 {
   "examId": "goethe-c1__x2",
   "formatId": "goethe-c1",
-  "version": "1",
+  "version": "2",
   "parts": {
     "lesen-1": {
       "taskType": "cloze",
       "content": {
-        "text": "Die Melodie, die nicht gehen will\n\nFast jeder kennt das: Man hört morgens im Autoradio einen Schlager, und noch am Abend summt man ihn vor sich hin, obwohl man ihn nicht einmal mag. Im Alltag spricht man von einem Ohrwurm, Fachleute {{1}} das Phänomen dagegen etwas umständlicher als „unwillkürliche musikalische Vorstellung“. Meist handelt es sich dabei nicht um ein ganzes Lied, sondern um einen kurzen Ausschnitt von wenigen Takten, der sich wie in einer Endlosschleife {{2}}.\n\nWarum setzen sich ausgerechnet bestimmte Melodien fest? Eine Forschungsgruppe hat dazu Tausende Menschen nach ihren hartnäckigsten Ohrwürmern gefragt und die genannten Lieder anschließend genau untersucht. Eine wichtige Rolle {{3}} dabei offenbar das Tempo: Die Ohrwürmer waren im Schnitt schneller als vergleichbare Lieder, die niemandem im Kopf geblieben waren. Außerdem folgte ihre Melodie meist einem einfachen, gut vorhersehbaren Verlauf, enthielt aber an einer Stelle einen ungewöhnlichen Sprung.\n\nWer einen Ohrwurm loswerden möchte, {{4}} raten Fachleute zu einem überraschenden Mittel: Kaugummi. Weil die Muskeln, die wir beim Kauen bewegen, auch beim lautlosen inneren Mitsingen {{5}} sind, stört das Kauen offenbar die Wiederholung im Kopf. Andere empfehlen, das Lied einfach einmal bis zum Ende anzuhören. Denn {{6}} einer verbreiteten Theorie bleiben gerade unvollständige Melodien hängen, weil das Gehirn bestrebt ist, Begonnenes zu Ende zu {{7}}.\n\n{{8}} man sie nun als lästig empfindet oder nicht: Ohrwürmer gelten in der Forschung nicht als Zeichen einer Störung, sondern als Nebenprodukt eines gesunden Gedächtnisses, das Gehörtes ständig sortiert und wiederholt.",
+        "text": "Die Melodie, die nicht gehen will\n\nFast jeder kennt das: Man hört morgens im Autoradio einen Schlager, und noch am Abend summt man ihn vor sich hin, obwohl man ihn nicht einmal mag. Im Alltag spricht man von einem Ohrwurm, Fachleute bezeichnen das Phänomen dagegen etwas umständlicher als „unwillkürliche musikalische Vorstellung“. Meist {{1}} es sich dabei nicht um ein ganzes Lied, sondern um einen kurzen Ausschnitt von wenigen Takten, der sich wie in einer Endlosschleife {{2}}.\n\nWarum setzen sich ausgerechnet bestimmte Melodien fest? Eine Forschungsgruppe hat dazu Tausende Menschen nach ihren hartnäckigsten Ohrwürmern gefragt und die genannten Lieder anschließend genau untersucht. Eine wichtige Rolle {{3}} dabei offenbar das Tempo: Die Ohrwürmer waren im Schnitt schneller als vergleichbare Lieder, die niemandem im Kopf geblieben waren. Außerdem folgte ihre Melodie meist einem einfachen, gut vorhersehbaren Verlauf, enthielt aber an einer Stelle einen ungewöhnlichen Sprung.\n\nWer einen Ohrwurm loswerden möchte, {{4}} raten Fachleute zu einem überraschenden Mittel: Kaugummi. Weil die Muskeln, die wir beim Kauen bewegen, auch beim lautlosen inneren Mitsingen {{5}} sind, stört das Kauen offenbar die Wiederholung im Kopf. Andere empfehlen, das Lied einfach einmal bis zum Ende anzuhören. Denn {{6}} einer verbreiteten Theorie bleiben gerade unvollständige Melodien hängen, weil das Gehirn bestrebt ist, Begonnenes zu Ende zu {{7}}.\n\n{{8}} man sie nun als lästig empfindet oder nicht: Ohrwürmer gelten in der Forschung nicht als Zeichen einer Störung, sondern als Nebenprodukt eines gesunden Gedächtnisses, das Gehörtes ständig sortiert und wiederholt.",
         "gaps": [
           {
             "mode": "select",
             "options": [
-              "nennen",
-              "heißen",
-              "bezeichnen",
-              "sprechen"
+              "handelt",
+              "geht",
+              "kommt",
+              "stellt"
             ],
-            "correctIndex": 2
+            "correctIndex": 0
           },
           {
             "mode": "select",
             "options": [
-              "wiederholt",
               "erneuert",
               "verdoppelt",
+              "wiederholt",
               "ergänzt"
             ],
-            "correctIndex": 0
+            "correctIndex": 2
           },
           {
             "mode": "select",
@@ -51,27 +51,27 @@
           {
             "mode": "select",
             "options": [
+              "beteiligt",
               "angewiesen",
               "angesetzt",
-              "vorhanden",
-              "beteiligt"
-            ],
-            "correctIndex": 3
-          },
-          {
-            "mode": "select",
-            "options": [
-              "laut",
-              "trotz",
-              "statt",
-              "seit"
+              "vorhanden"
             ],
             "correctIndex": 0
           },
           {
             "mode": "select",
             "options": [
-              "machen",
+              "trotz",
+              "statt",
+              "seit",
+              "laut"
+            ],
+            "correctIndex": 3
+          },
+          {
+            "mode": "select",
+            "options": [
+              "legen",
               "schließen",
               "bringen",
               "setzen"
@@ -92,8 +92,8 @@
       },
       "explanations": [
         {
-          "en": "„etwas als etwas bezeichnen“ means to call something something: „Fachleute bezeichnen das Phänomen … als ‚unwillkürliche musikalische Vorstellung‘“. „nennen“ and „heißen“ do not take „als“, and „sprechen“ would need „von“.",
-          "de": "Es heißt „etwas als etwas bezeichnen“: „Fachleute bezeichnen das Phänomen … als ‚unwillkürliche musikalische Vorstellung‘“. „nennen“ und „heißen“ stehen nicht mit „als“, „sprechen“ bräuchte „von“."
+          "en": "Only „sich handeln um“ takes this frame: „Meist handelt es sich dabei nicht um ein ganzes Lied“. „es geht sich“, „es kommt sich“ and „es stellt sich … um“ are not possible.",
+          "de": "Nur „es handelt sich um“ passt in diesen Rahmen: „Meist handelt es sich dabei nicht um ein ganzes Lied“. „es geht sich“, „es kommt sich“ und „es stellt sich … um“ sind nicht möglich."
         },
         {
           "en": "A passage that runs „wie in einer Endlosschleife“ repeats itself: „der sich … wiederholt“. „erneuert“, „verdoppelt“ and „ergänzt“ do not describe an endless loop.",
@@ -116,8 +116,8 @@
           "de": "„laut“ bedeutet „nach Angabe von“: „laut einer verbreiteten Theorie“. „trotz“, „statt“ und „seit“ ergeben mit einer Theorie als Quelle keinen Sinn."
         },
         {
-          "en": "The expression is „etwas zu Ende bringen“ (to finish something): „Begonnenes zu Ende zu bringen“. „zu Ende machen“, „schließen“ and „setzen“ are not idiomatic here.",
-          "de": "Der Ausdruck lautet „etwas zu Ende bringen“: „Begonnenes zu Ende zu bringen“. „machen“, „schließen“ und „setzen“ bilden mit „zu Ende“ keinen idiomatischen Ausdruck."
+          "en": "The expression is „etwas zu Ende bringen“ (to finish something): „Begonnenes zu Ende zu bringen“. „legen“, „schließen“ and „setzen“ do not form an idiomatic expression with „zu Ende“.",
+          "de": "Der Ausdruck lautet „etwas zu Ende bringen“: „Begonnenes zu Ende zu bringen“. „legen“, „schließen“ und „setzen“ bilden mit „zu Ende“ keinen idiomatischen Ausdruck."
         },
         {
           "en": "„Ob … oder nicht“ introduces an open alternative: „Ob man sie nun als lästig empfindet oder nicht: …“. „Wenn“, „Dass“ and „Weil“ cannot be combined with „oder nicht“ in this way.",
@@ -233,7 +233,7 @@
         "gaps": [
           {
             "mode": "bank",
-            "answer": 3
+            "answer": 9
           },
           {
             "mode": "bank",
@@ -241,7 +241,7 @@
           },
           {
             "mode": "bank",
-            "answer": 0
+            "answer": 2
           },
           {
             "mode": "bank",
@@ -249,11 +249,11 @@
           },
           {
             "mode": "bank",
-            "answer": 9
+            "answer": 3
           },
           {
             "mode": "bank",
-            "answer": 2
+            "answer": 0
           },
           {
             "mode": "bank",
@@ -265,42 +265,42 @@
           }
         ],
         "bank": [
-          "Wo Ehrenamtliche zuverlässig einspringen, fühlt sich der Staat bald nicht mehr zuständig.",
-          "Noch schöner wäre es, wenn ihnen endlich Taten folgten.",
           "Die Bereitschaft zu helfen ist dabei keineswegs gesunken; verändert hat sich vielmehr die Form des Engagements.",
-          "Gegen diese Anerkennung ist nichts einzuwenden – im Gegenteil.",
+          "Noch schöner wäre es, wenn ihnen endlich Taten folgten.",
+          "Wo Ehrenamtliche zuverlässig einspringen, fühlt sich der Staat bald nicht mehr zuständig.",
+          "Die Vorschriften, die mit einem Ehrenamt verbunden sind, haben in den letzten Jahren erheblich zugenommen.",
           "Studien zufolge sind Ehrenamtliche übrigens im Durchschnitt gesünder und zufriedener als Menschen ohne Engagement.",
           "Und Sozialämter schicken Bedürftige zur Tafel, statt zu prüfen, ob die staatlichen Leistungen ausreichen.",
           "Wo eine Aufgabe dauerhaft und verlässlich erfüllt werden muss, gehört sie in die Hände bezahlter Fachkräfte.",
           "Ihr Einsatz ist längst so selbstverständlich, dass man seinen Wert erst bemerken würde, wenn er fehlte.",
           "Die Zahl der eingetragenen Vereine ist in den vergangenen Jahrzehnten stetig gestiegen.",
-          "Die Vorschriften, die mit einem Ehrenamt verbunden sind, haben in den letzten Jahren erheblich zugenommen."
+          "Gegen diese Anerkennung ist nichts einzuwenden – im Gegenteil."
         ]
       },
       "explanations": [
         {
-          "en": "Sentence d fits gap 1: „diese Anerkennung“ refers to the certificates and press releases just described, and „im Gegenteil“ is then limited by „Doch wer genauer hinsieht …“.",
-          "de": "Satz d passt: „diese Anerkennung“ greift Urkunden und Pressemitteilungen auf, und das folgende „Doch wer genauer hinsieht …“ schränkt die Zustimmung ein."
+          "en": "Sentence j fits gap 1: „diese Anerkennung“ refers to the certificates and press releases just described, and „im Gegenteil“ is then limited by „Doch wer genauer hinsieht …“.",
+          "de": "Satz j passt: „diese Anerkennung“ greift Urkunden und Pressemitteilungen auf, und das folgende „Doch wer genauer hinsieht …“ schränkt die Zustimmung ein."
         },
         {
           "en": "Sentence h fits gap 2: „Ihr Einsatz“ refers to the volunteers, and „wenn er fehlte“ is illustrated by the following „Ohne die freiwilligen Feuerwehren gäbe es …“. Sentence e (health and satisfaction) does not lead to this list.",
           "de": "Satz h passt: „Ihr Einsatz“ meint die Freiwilligen, und „wenn er fehlte“ wird mit „Ohne die freiwilligen Feuerwehren gäbe es …“ veranschaulicht. Satz e (Gesundheit, Zufriedenheit) führt nicht zu dieser Aufzählung."
         },
         {
-          "en": "Sentence a fits gap 3: it names „die Gefahr“ – the state withdraws where volunteers step in – and the next sentence restates it: the voluntary extra has become a silent requirement.",
-          "de": "Satz a passt: Er benennt „die Gefahr“ – der Staat zieht sich zurück, wo Freiwillige einspringen –, und der nächste Satz formuliert es neu: Die Ergänzung ist zur Voraussetzung geworden."
+          "en": "Sentence c fits gap 3: it names „die Gefahr“ – the state withdraws where volunteers step in – and the next sentence restates it: the voluntary extra has become a silent requirement.",
+          "de": "Satz c passt: Er benennt „die Gefahr“ – der Staat zieht sich zurück, wo Freiwillige einspringen –, und der nächste Satz formuliert es neu: Die Ergänzung ist zur Voraussetzung geworden."
         },
         {
           "en": "Sentence f fits gap 4: „Und Sozialämter …“ continues the example of the municipalities with a second authority that relies on volunteers (the food bank).",
           "de": "Satz f passt: „Und Sozialämter …“ setzt das Beispiel der Gemeinden mit einer zweiten Behörde fort, die sich auf Freiwillige (die Tafel) verlässt."
         },
         {
-          "en": "Sentence j fits gap 5: it explains the growing pressure, and the next sentence shows it: a club chair is „Buchhalter, Datenschutzbeauftragte und Antragsteller in einer Person“.",
-          "de": "Satz j passt: Er erklärt den wachsenden Druck, den der nächste Satz zeigt: Wer einen Verein führt, ist „Buchhalter, Datenschutzbeauftragte und Antragsteller in einer Person“."
+          "en": "Sentence d fits gap 5: it explains the growing pressure, and the next sentence shows it: a club chair is „Buchhalter, Datenschutzbeauftragte und Antragsteller in einer Person“.",
+          "de": "Satz d passt: Er erklärt den wachsenden Druck, den der nächste Satz zeigt: Wer einen Verein führt, ist „Buchhalter, Datenschutzbeauftragte und Antragsteller in einer Person“."
         },
         {
-          "en": "Sentence c fits gap 6: fewer people take on board posts, but not because they help less; the next sentence describes the new form – short projects instead of years in office. Sentence i (more clubs) does not connect to this.",
-          "de": "Satz c passt: Weniger Menschen übernehmen Vorstandsämter, aber nicht, weil sie weniger helfen; der nächste Satz beschreibt die neue Form – Projekte statt Ämter. Satz i (mehr Vereine) schließt hier nicht an."
+          "en": "Sentence a fits gap 6: fewer people take on board posts, but not because they help less; the next sentence describes the new form – short projects instead of years in office. Sentence i (more clubs) does not connect to this.",
+          "de": "Satz a passt: Weniger Menschen übernehmen Vorstandsämter, aber nicht, weil sie weniger helfen; der nächste Satz beschreibt die neue Form – Projekte statt Ämter. Satz i (mehr Vereine) schließt hier nicht an."
         },
         {
           "en": "Sentence g fits gap 7: it makes the first demand – stop treating volunteering as a way to save money – concrete: permanent tasks belong to paid staff. „Zweitens …“ follows.",
@@ -318,8 +318,8 @@
         "items": [
           "Von einer kürzeren Arbeitswoche profitieren Frauen und Männer nicht automatisch in gleichem Maße.",
           "Die Ergebnisse bisheriger Modellversuche lassen sich nur eingeschränkt verallgemeinern.",
-          "Die Viertagewoche sollte für alle Betriebe gesetzlich vorgeschrieben werden.",
           "Wer dieselbe Arbeit in weniger Tagen erledigen muss, riskiert gesundheitliche Schäden.",
+          "Die Viertagewoche sollte für alle Betriebe gesetzlich vorgeschrieben werden.",
           "In manchen Branchen ist eine kürzere Arbeitszeit ohne zusätzliches Personal kaum umsetzbar.",
           "Die meisten Beschäftigten nutzen den zusätzlichen freien Tag für eine bezahlte Nebentätigkeit.",
           "Für die Erholung ist entscheidend, ob man in der freien Zeit wirklich abschalten kann."
@@ -332,8 +332,8 @@
         "answers": [
           2,
           0,
-          null,
           1,
+          null,
           0,
           null,
           1
@@ -350,12 +350,12 @@
           "de": "Vollmer (a): Teilgenommen haben fast nur Betriebe, „die sich freiwillig gemeldet hatten“; das „sagt wenig darüber, was in einem Krankenhaus … geschieht“."
         },
         {
-          "en": "Nobody (0): no one calls for a law. Vollmer even wants working time negotiated per sector „statt ein Modell für alle zu propagieren“.",
-          "de": "Niemand (0): Keiner fordert ein Gesetz. Vollmer will die Arbeitszeit sogar branchenweise aushandeln, „statt ein Modell für alle zu propagieren“."
-        },
-        {
           "en": "Pichler (b): squeezing the same hours into four days leads to „mehr Fehlern und Unfällen“, and working without breaks can contribute to back problems and high blood pressure.",
           "de": "Pichler (b): Die gleiche Stundenzahl an vier Tagen führt zu „mehr Fehlern und Unfällen“; Durcharbeiten ohne Pausen kann zu Rückenleiden und Bluthochdruck beitragen."
+        },
+        {
+          "en": "Nobody (0): no one calls for a law. Vollmer even wants working time negotiated per sector „statt ein Modell für alle zu propagieren“.",
+          "de": "Niemand (0): Keiner fordert ein Gesetz. Vollmer will die Arbeitszeit sogar branchenweise aushandeln, „statt ein Modell für alle zu propagieren“."
         },
         {
           "en": "Vollmer (a): where work depends on presence, a lost day cannot be made up by working harder; „dort braucht man schlicht mehr Personal“.",
@@ -374,120 +374,120 @@
     "hoeren-1": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter none\n[Helene f] Herzlich willkommen bei „Eselsohr“, dem Podcast für alle, die beim Lesen gern Ecken in die Seiten knicken. Ich bin Helene Sturm.\n[Moritz m] Und ich bin Moritz Albrecht. Wir haben heute einen Roman über das Radio, ein Sachbuch über das, was unter unseren Straßen passiert, und einen Band mit Erzählungen dabei.\n[Helene f] Dann fange ich gleich mit dem Roman an: „Der Geräuschemacher“ von Ansgar Thieme. Hauptfigur ist Wilhelm Brosius, der in den fünfziger Jahren beim Rundfunk in Hamburg arbeitet und für Hörspiele die Geräusche erzeugt, also Pferdehufe mit Kokosnussschalen oder Regen mit getrockneten Erbsen. Thieme ist übrigens Gymnasiallehrer und hat über sechs Jahre an diesem Buch geschrieben.\n[Moritz m] Die Welt der Studios ist wunderbar recherchiert, das gebe ich zu. Aber Brosius selbst? Der bleibt mir bis zur letzten Seite fremd. Man erfährt, was er tut, aber nie, was ihn eigentlich antreibt. Eine so blasse Hauptfigur habe ich lange nicht erlebt.\n[Helene f] Da sind wir uns ausnahmsweise mal einig. Wo wir uns gar nicht einig sind, ist der Schluss.\n[Moritz m] Allerdings. Das Buch hört einfach auf, mitten in einer Aufnahme, und man weiß nicht, ob Brosius seine Stelle behält. Ich habe mich regelrecht geärgert.\n[Helene f] Und ich fand genau das großartig. Wie bei einem Hörspiel, bei dem plötzlich das Band reißt. Für mich ist das der beste Moment des ganzen Romans.\n[Moritz m] Gut, dann zu meinem Buch: „Was unter uns fließt“ von Birte Hollander. Hollander ist Wissenschaftsjournalistin und hat zwei Jahre lang Kanalarbeiter, Ingenieurinnen und Klärwerksleute in drei Städten begleitet. Es geht um Abwasser, um Rohre, die über hundert Jahre alt sind, und darum, was passiert, wenn bei Starkregen alles gleichzeitig in die Kanäle drängt.\n[Helene f] Das klingt erst einmal nicht gerade nach Bettlektüre.\n[Moritz m] Ist es aber, glaub mir. Hollander erzählt so lebendig, dass man das Buch kaum weglegen kann. Ein Wermutstropfen bleibt allerdings: Das Buch kommt praktisch ohne Bilder aus. Wenn sie beschreibt, wie ein Regenüberlaufbecken funktioniert, hätte ich mir dringend eine Zeichnung oder wenigstens ein Foto gewünscht.\n[Helene f] Ich habe es auf deine Empfehlung hin auch gelesen und muss gestehen: Seitdem werfe ich keine Feuchttücher mehr in die Toilette, und das Bratfett landet bei mir jetzt im Restmüll. Das Kapitel über verstopfte Rohre hat mich wirklich kuriert.\n[Moritz m] Dann hat sich das Buch ja schon gelohnt. Und das dritte?\n[Helene f] Das dritte ist „Letzte Linie“ von Tomasz Wrobel, vierzehn Erzählungen, die alle in einem Nachtbus in Leipzig spielen. Wrobel weiß, wovon er schreibt: Er fährt selbst seit fünfzehn Jahren nachts Bus, und vieles, was er im Buch schildert, hat er hinter dem Steuer genau so erlebt.\n[Moritz m] Ich mochte vor allem die Erzählung über die Krankenschwester, die jede Nacht an derselben Haltestelle einsteigt und nie ein Wort sagt. Das ist unglaublich dicht erzählt.\n[Helene f] Und praktisch ist, dass die Geschichten nicht aufeinander aufbauen. Man kann mit jeder beliebigen anfangen und zwischendurch auch mal eine überspringen.\n[Moritz m] Ideal für die Fahrt zur Arbeit also. Das war’s für heute bei „Eselsohr“. Bis zum nächsten Mal!",
+        "transcript": "@filter none\n[Helene f] Herzlich willkommen bei „Eselsohr“, dem Podcast für alle, die beim Lesen gern Ecken in die Seiten knicken. Ich bin Helene Sturm.\n[Moritz m] Und ich bin Moritz Albrecht. Wir haben heute einen Roman über das Radio, ein Sachbuch über das, was unter unseren Straßen passiert, und einen Band mit Erzählungen dabei.\n[Helene f] Dann fange ich gleich mit dem Roman an: „Der Geräuschemacher“ von Ansgar Thieme. Hauptfigur ist Wilhelm Brosius, der in den fünfziger Jahren beim Rundfunk in Baden-Baden arbeitet und für Hörspiele die Geräusche erzeugt, also Pferdehufe mit Kokosnussschalen oder Regen mit getrockneten Erbsen.\n[Moritz m] Und genau da fängt mein Problem an. Thieme erklärt jedes Mikrofon, jeden Regler und jede Bandmaschine bis ins Kleinste. Nach hundert Seiten Studiotechnik war ich ehrlich gesagt erschöpft.\n[Helene f] Siehst du, und für mich sind gerade diese Einzelheiten das Beste am ganzen Buch. Ich hatte beim Lesen das Gefühl, selbst im Studio zu stehen.\n[Moritz m] Da kommen wir wohl nicht zusammen. Bei Brosius selbst allerdings schon, oder? Der bleibt mir bis zur letzten Seite fremd. Man erfährt, was er tut, aber nie, was ihn eigentlich antreibt. Eine so blasse Hauptfigur habe ich lange nicht erlebt.\n[Helene f] Da sind wir uns ausnahmsweise mal einig.\n[Moritz m] Gut, dann zu meinem Buch: „Was unter uns fließt“ von Birte Hollander. Hollander ist Wissenschaftsjournalistin und hat zwei Jahre lang Kanalarbeiter, Ingenieurinnen und Klärwerksleute in drei Städten begleitet. Es geht um Abwasser, um Rohre, die über hundert Jahre alt sind, und darum, was passiert, wenn bei Starkregen alles gleichzeitig in die Kanäle drängt.\n[Helene f] Das klingt erst einmal nicht gerade nach Bettlektüre.\n[Moritz m] Ist es aber, glaub mir. Hollander erzählt so lebendig, dass man das Buch kaum weglegen kann. Ein Wermutstropfen bleibt allerdings: Das Buch kommt praktisch ohne Bilder aus. Wenn sie beschreibt, wie ein Regenüberlaufbecken funktioniert, hätte ich mir dringend eine Zeichnung oder wenigstens ein Foto gewünscht.\n[Helene f] Ich habe es auf deine Empfehlung hin auch gelesen und muss gestehen: Seitdem werfe ich keine Feuchttücher mehr in die Toilette, und das Bratfett landet bei mir jetzt im Restmüll. Das Kapitel über verstopfte Rohre hat mich wirklich kuriert.\n[Moritz m] Dann hat sich das Buch ja schon gelohnt. Und das dritte?\n[Helene f] Das dritte ist „Was die Wände wissen“ von Lukas Remmel, vierzehn Erzählungen, die alle in derselben Altbauwohnung in Görlitz spielen, und zwar über ein ganzes Jahrhundert. Der Clou: Jede Geschichte wird von einem anderen Gegenstand erzählt. Mal spricht der Wasserkessel, mal das Fensterbrett, mal ein Kinderbett, das drei Familien überdauert hat.\n[Moritz m] Ich mochte vor allem die Erzählung des Schlüsselbretts, das jeden Abend zählt, wer nach Hause gekommen ist und wer nicht. Das ist unglaublich dicht erzählt.\n[Helene f] Und praktisch ist, dass die Geschichten nicht aufeinander aufbauen. Man kann mit jeder beliebigen anfangen und zwischendurch auch mal eine überspringen.\n[Moritz m] Ideal für kurze Lesepausen also. Das war’s für heute bei „Eselsohr“. Bis zum nächsten Mal!",
         "questions": [
           {
-            "question": "Der Verfasser verarbeitet darin Erlebnisse aus seinem eigenen Beruf.",
+            "question": "Jede Erzählung wird aus einer anderen Perspektive erzählt.",
             "options": [
               "Buch 1: „Der Geräuschemacher“",
               "Buch 2: „Was unter uns fließt“",
-              "Buch 3: „Letzte Linie“"
+              "Buch 3: „Was die Wände wissen“"
             ],
             "correctIndex": 2,
-            "evidence": "hat er hinter dem Steuer genau so erlebt"
-          },
-          {
-            "question": "Die Hauptfigur wirkt auf den Rezensenten unscharf und wenig lebendig.",
-            "options": [
-              "Buch 1: „Der Geräuschemacher“",
-              "Buch 2: „Was unter uns fließt“",
-              "Buch 3: „Letzte Linie“"
-            ],
-            "correctIndex": 0,
-            "evidence": "Eine so blasse Hauptfigur habe ich lange nicht erlebt."
-          },
-          {
-            "question": "Die Lektüre hat die Rezensentin dazu gebracht, im Alltag etwas anders zu machen.",
-            "options": [
-              "Buch 1: „Der Geräuschemacher“",
-              "Buch 2: „Was unter uns fließt“",
-              "Buch 3: „Letzte Linie“"
-            ],
-            "correctIndex": 1,
-            "evidence": "Seitdem werfe ich keine Feuchttücher mehr in die Toilette"
-          },
-          {
-            "question": "Über das Ende des Buches sind die beiden Rezensenten unterschiedlicher Meinung.",
-            "options": [
-              "Buch 1: „Der Geräuschemacher“",
-              "Buch 2: „Was unter uns fließt“",
-              "Buch 3: „Letzte Linie“"
-            ],
-            "correctIndex": 0,
-            "evidence": "Wo wir uns gar nicht einig sind, ist der Schluss."
-          },
-          {
-            "question": "Man muss die Texte nicht in der gedruckten Reihenfolge lesen.",
-            "options": [
-              "Buch 1: „Der Geräuschemacher“",
-              "Buch 2: „Was unter uns fließt“",
-              "Buch 3: „Letzte Linie“"
-            ],
-            "correctIndex": 2,
-            "evidence": "Man kann mit jeder beliebigen anfangen"
+            "evidence": "Jede Geschichte wird von einem anderen Gegenstand erzählt."
           },
           {
             "question": "Der Rezensent vermisst Abbildungen, die den Inhalt veranschaulichen.",
             "options": [
               "Buch 1: „Der Geräuschemacher“",
               "Buch 2: „Was unter uns fließt“",
-              "Buch 3: „Letzte Linie“"
+              "Buch 3: „Was die Wände wissen“"
             ],
             "correctIndex": 1,
             "evidence": "hätte ich mir dringend eine Zeichnung oder wenigstens ein Foto gewünscht"
+          },
+          {
+            "question": "Die Lektüre hat die Rezensentin dazu gebracht, im Alltag etwas anders zu machen.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 1,
+            "evidence": "Seitdem werfe ich keine Feuchttücher mehr in die Toilette"
+          },
+          {
+            "question": "Die beiden Rezensenten bewerten die vielen Fachdetails unterschiedlich.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 0,
+            "evidence": "für mich sind gerade diese Einzelheiten das Beste am ganzen Buch"
+          },
+          {
+            "question": "Man muss die Texte nicht in der gedruckten Reihenfolge lesen.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 2,
+            "evidence": "Man kann mit jeder beliebigen anfangen"
+          },
+          {
+            "question": "Die Hauptfigur wirkt auf den Rezensenten unscharf und wenig lebendig.",
+            "options": [
+              "Buch 1: „Der Geräuschemacher“",
+              "Buch 2: „Was unter uns fließt“",
+              "Buch 3: „Was die Wände wissen“"
+            ],
+            "correctIndex": 0,
+            "evidence": "Eine so blasse Hauptfigur habe ich lange nicht erlebt."
           }
         ]
       },
       "explanations": [
         {
-          "en": "Wrobel has been driving night buses for fifteen years, and much of what he describes „hat er hinter dem Steuer genau so erlebt“. Thieme is a teacher, Hollander a journalist who accompanied other people.",
-          "de": "Wrobel fährt selbst seit fünfzehn Jahren nachts Bus, und vieles „hat er hinter dem Steuer genau so erlebt“. Thieme ist Lehrer, Hollander Journalistin, die andere begleitet hat."
+          "en": "In Remmel's book „Jede Geschichte wird von einem anderen Gegenstand erzählt“ – the kettle, the windowsill, a child's bed.",
+          "de": "In Remmels Buch „wird jede Geschichte von einem anderen Gegenstand erzählt“ – vom Wasserkessel, vom Fensterbrett, von einem Kinderbett."
         },
         {
-          "en": "Moritz says of Brosius: „Der bleibt mir bis zur letzten Seite fremd … Eine so blasse Hauptfigur habe ich lange nicht erlebt.“",
-          "de": "Moritz über Brosius: „Der bleibt mir bis zur letzten Seite fremd … Eine so blasse Hauptfigur habe ich lange nicht erlebt.“"
+          "en": "Moritz criticises that Hollander's book „kommt praktisch ohne Bilder aus“; he would have liked a drawing or at least a photo.",
+          "de": "Moritz bemängelt, dass Hollanders Buch „praktisch ohne Bilder“ auskommt; er hätte sich eine Zeichnung oder ein Foto gewünscht."
         },
         {
           "en": "After reading Hollander's book Helene no longer throws wet wipes into the toilet and puts frying fat in the residual waste.",
           "de": "Nach Hollanders Buch wirft Helene keine Feuchttücher mehr in die Toilette, und das Bratfett landet im Restmüll."
         },
         {
-          "en": "On Thieme's open ending Moritz says „Ich habe mich regelrecht geärgert“, while Helene calls it „der beste Moment des ganzen Romans“.",
-          "de": "Über Thiemes offenen Schluss hat sich Moritz „regelrecht geärgert“, Helene nennt ihn „der beste Moment des ganzen Romans“."
+          "en": "Moritz was „erschöpft“ after a hundred pages of studio technology in Thieme's novel, while Helene says „für mich sind gerade diese Einzelheiten das Beste am ganzen Buch“.",
+          "de": "Moritz war nach hundert Seiten Studiotechnik in Thiemes Roman „erschöpft“, Helene sagt: „für mich sind gerade diese Einzelheiten das Beste am ganzen Buch“."
         },
         {
-          "en": "Wrobel's stories do not build on each other: „Man kann mit jeder beliebigen anfangen und zwischendurch auch mal eine überspringen.“",
-          "de": "Wrobels Erzählungen bauen nicht aufeinander auf: „Man kann mit jeder beliebigen anfangen und zwischendurch auch mal eine überspringen.“"
+          "en": "Remmel's stories do not build on each other: „Man kann mit jeder beliebigen anfangen und zwischendurch auch mal eine überspringen.“",
+          "de": "Remmels Erzählungen bauen nicht aufeinander auf: „Man kann mit jeder beliebigen anfangen und zwischendurch auch mal eine überspringen.“"
         },
         {
-          "en": "Moritz criticises that Hollander's book „kommt praktisch ohne Bilder aus“; he would have liked a drawing or at least a photo.",
-          "de": "Moritz bemängelt, dass Hollanders Buch „praktisch ohne Bilder“ auskommt; er hätte sich eine Zeichnung oder ein Foto gewünscht."
+          "en": "Moritz says of Brosius: „Der bleibt mir bis zur letzten Seite fremd … Eine so blasse Hauptfigur habe ich lange nicht erlebt.“",
+          "de": "Moritz über Brosius: „Der bleibt mir bis zur letzten Seite fremd … Eine so blasse Hauptfigur habe ich lange nicht erlebt.“"
         }
       ]
     },
     "hoeren-2": {
       "taskType": "audio_questions",
       "content": {
-        "transcript": "@filter radio\n[Moderatorin f] Guten Tag und willkommen bei „Nahaufnahme“. Wer schon einmal im Naturkundemuseum vor einem Fuchs, einem Uhu oder einem Wildschwein gestanden hat, hat das Werk meines heutigen Gastes gesehen, vermutlich ohne es zu wissen. Jakob Strobel ist Präparator am Naturkundemuseum in Lauterbrück. Herr Strobel, willkommen.\n[Herr Strobel m] Danke schön, ich freue mich.\n[Moderatorin f] Haben Sie schon als Kind davon geträumt, Tiere für Museen herzurichten?\n[Herr Strobel m] Überhaupt nicht. Ich wollte eigentlich Tierarzt werden, aber für das Studium hat mein Notendurchschnitt nicht gereicht. Dann habe ich ein Praktikum hier im Museum gemacht, eher als Notlösung, und bin hängen geblieben. Das ist jetzt elf Jahre her.\n[Moderatorin f] Kann man diesen Beruf denn regulär lernen?\n[Herr Strobel m] Ja, es gibt eine dreijährige Ausbildung zum Präparator. Die wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten, man muss also meistens umziehen. Bei mir war das Bochum.\n[Moderatorin f] Viele Hörerinnen und Hörer fragen sich sicher: Woher kommen die Tiere?\n[Herr Strobel m] Das ist die häufigste Frage überhaupt, und ich beantworte sie gern ganz deutlich: Für uns wird kein einziges Tier getötet. Unsere Tiere stammen aus Zoos, wo sie an Altersschwäche oder an einer Krankheit gestorben sind, oder sie wurden tot gefunden, zum Beispiel nach einem Zusammenstoß mit einem Auto oder an einer Fensterscheibe.\n[Moderatorin f] Und wie gehen Sie dann vor?\n[Herr Strobel m] Bevor ich überhaupt ein Werkzeug in die Hand nehme, sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an. Wie hält ein Fuchs den Kopf, wenn er lauscht? Wie verlagert er sein Gewicht? Wenn die Haltung nicht stimmt, merken die Besucher sofort, dass etwas nicht passt, auch wenn sie nicht sagen können, was.\n[Moderatorin f] Und das Tier selbst?\n[Herr Strobel m] Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn. Den Körper darunter forme ich neu, heute meist aus Hartschaum. Die Augen sind übrigens immer aus Glas. Die echten Augen kann man nicht haltbar machen, die würden innerhalb kürzester Zeit zerfallen.\n[Moderatorin f] Das heißt, der Blick, der einen im Museum so lebendig anschaut, ist künstlich.\n[Herr Strobel m] Genau, und gerade deshalb ist er so schwierig. Wenn die Glasaugen ein paar Millimeter zu weit vorn sitzen, sieht selbst ein Reh plötzlich bedrohlich aus.\n[Moderatorin f] Arbeiten Sie nur für die Ausstellung?\n[Herr Strobel m] Nein, im Gegenteil. Der größte Teil unserer Arbeit landet gar nicht in den Schauräumen, sondern in der wissenschaftlichen Sammlung. Wir haben rund zweihunderttausend Objekte im Magazin, und Forschende aus ganz Europa nutzen sie, um zum Beispiel zu untersuchen, wie sich eine Art im Laufe von Jahrzehnten verändert hat.\n[Moderatorin f] Eine letzte Frage: Brauchen wir solche Tiere eigentlich noch, wo doch jeder Naturfilme in bester Qualität auf dem Handy anschauen kann?\n[Herr Strobel m] Ich bin überzeugt, dass ein Film das nicht ersetzen kann. Auf dem Bildschirm ist ein Elch so groß wie eine Katze. Wer aber im Museum vor ihm steht und zu ihm aufschauen muss, begreift etwas, das man nicht erklären kann. Das erleben wir bei Schulklassen jeden Tag.\n[Moderatorin f] Herr Strobel, vielen Dank für das Gespräch.",
+        "transcript": "@filter radio\n[Moderatorin f] Guten Tag und willkommen bei „Nahaufnahme“. Wer schon einmal im Naturkundemuseum vor einem Fuchs, einem Uhu oder einem Wildschwein gestanden hat, hat das Werk meines heutigen Gastes gesehen, vermutlich ohne es zu wissen. Jakob Strobel ist Präparator am Naturkundemuseum in Lauterbrück. Herr Strobel, willkommen.\n[Herr Strobel m] Danke schön, ich freue mich.\n[Moderatorin f] Was war denn das größte Tier, das Sie je auf dem Arbeitstisch hatten?\n[Herr Strobel m] Das größte Tier, das ich präpariert habe, war ein Elch; allein dafür habe ich ein halbes Jahr gebraucht. Er steht heute gleich hinter dem Eingang, und die meisten Besucher bleiben als Erstes vor ihm stehen.\n[Moderatorin f] Kann man diesen Beruf denn regulär lernen?\n[Herr Strobel m] Ja, es gibt eine dreijährige Ausbildung zum Präparator. Die wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten, man muss also meistens umziehen. Bei mir war das Bochum.\n[Moderatorin f] Viele Hörerinnen und Hörer fragen sich sicher: Woher kommen die Tiere?\n[Herr Strobel m] Das ist die häufigste Frage überhaupt, und ich beantworte sie gern ganz deutlich: Für uns wird kein einziges Tier getötet. Unsere Tiere stammen aus Zoos, wo sie an Altersschwäche oder an einer Krankheit gestorben sind, oder sie wurden tot gefunden, zum Beispiel nach einem Zusammenstoß mit einem Auto oder an einer Fensterscheibe.\n[Moderatorin f] Und wie gehen Sie dann vor?\n[Herr Strobel m] Bevor ich überhaupt ein Werkzeug in die Hand nehme, sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an. Wie hält ein Fuchs den Kopf, wenn er lauscht? Wie verlagert er sein Gewicht? Wenn die Haltung nicht stimmt, merken die Besucher sofort, dass etwas nicht passt, auch wenn sie nicht sagen können, was.\n[Moderatorin f] Und das Tier selbst?\n[Herr Strobel m] Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn. Den Körper darunter forme ich neu, heute meist aus Hartschaum. Die Augen sind übrigens immer aus Glas. Die echten Augen kann man nicht haltbar machen, die würden innerhalb kürzester Zeit zerfallen.\n[Moderatorin f] Das heißt, der Blick, der einen im Museum so lebendig anschaut, ist künstlich.\n[Herr Strobel m] Genau, und gerade deshalb ist er so schwierig. Wenn die Glasaugen ein paar Millimeter zu weit vorn sitzen, sieht selbst ein Reh plötzlich bedrohlich aus.\n[Moderatorin f] Arbeiten Sie nur für die Ausstellung?\n[Herr Strobel m] Nein, im Gegenteil. Der größte Teil unserer Arbeit landet gar nicht in den Schauräumen, sondern in der wissenschaftlichen Sammlung. Wir haben rund zweihunderttausend Objekte im Magazin, und Forschende aus ganz Europa nutzen sie, um zum Beispiel zu untersuchen, wie sich eine Art im Laufe von Jahrzehnten verändert hat.\n[Moderatorin f] Eine letzte Frage: Brauchen wir solche Tiere eigentlich noch, wo doch jeder Naturfilme in bester Qualität auf dem Handy anschauen kann?\n[Herr Strobel m] Ich bin überzeugt, dass ein Film das nicht ersetzen kann. Auf dem Bildschirm ist ein Elch so groß wie eine Katze. Wer aber im Museum vor ihm steht und zu ihm aufschauen muss, begreift etwas, das man nicht erklären kann. Das erleben wir bei Schulklassen jeden Tag.\n[Moderatorin f] Herr Strobel, vielen Dank für das Gespräch.",
         "questions": [
           {
-            "question": "Herr Strobel wollte schon als Kind Präparator werden.",
+            "question": "Der Elch, den Herr Strobel präpariert hat, stammt aus Skandinavien.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 2,
+            "evidence": "Das größte Tier, das ich präpariert habe, war ein Elch"
+          },
+          {
+            "question": "Die Ausbildung zum Präparator wird an vielen Schulen in Deutschland angeboten.",
             "options": [
               "stimmt",
               "stimmt nicht",
               "dazu wird nichts gesagt"
             ],
             "correctIndex": 1,
-            "evidence": "Ich wollte eigentlich Tierarzt werden"
-          },
-          {
-            "question": "Die Ausbildung zum Präparator wird nur an wenigen Orten angeboten.",
-            "options": [
-              "stimmt",
-              "stimmt nicht",
-              "dazu wird nichts gesagt"
-            ],
-            "correctIndex": 0,
             "evidence": "Die wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten"
           },
           {
@@ -511,44 +511,44 @@
             "evidence": "Für uns wird kein einziges Tier getötet."
           },
           {
-            "question": "Herr Strobel arbeitet am liebsten mit Vögeln.",
-            "options": [
-              "stimmt",
-              "stimmt nicht",
-              "dazu wird nichts gesagt"
-            ],
-            "correctIndex": 2,
-            "evidence": "Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn."
-          },
-          {
-            "question": "Für die Augen der Tiere werden die echten Augen haltbar gemacht.",
+            "question": "Herr Strobel beginnt mit der Arbeit am Tier, ohne sich vorher Vorlagen anzusehen.",
             "options": [
               "stimmt",
               "stimmt nicht",
               "dazu wird nichts gesagt"
             ],
             "correctIndex": 1,
-            "evidence": "Die Augen sind übrigens immer aus Glas."
+            "evidence": "sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an"
           },
           {
-            "question": "Herr Strobel orientiert sich bei seiner Arbeit an Aufnahmen lebender Tiere.",
+            "question": "Vom Tier selbst wird im Wesentlichen nur die Haut verwendet.",
             "options": [
               "stimmt",
               "stimmt nicht",
               "dazu wird nichts gesagt"
             ],
             "correctIndex": 0,
-            "evidence": "sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an"
+            "evidence": "Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn."
           },
           {
-            "question": "Das Museum will seine wissenschaftliche Sammlung im Internet zugänglich machen.",
+            "question": "Die Glasaugen werden in der Werkstatt des Museums selbst hergestellt.",
             "options": [
               "stimmt",
               "stimmt nicht",
               "dazu wird nichts gesagt"
             ],
             "correctIndex": 2,
-            "evidence": "Wir haben rund zweihunderttausend Objekte im Magazin"
+            "evidence": "Die Augen sind übrigens immer aus Glas."
+          },
+          {
+            "question": "Die Sammlung im Magazin wird auch von Forschenden aus dem Ausland genutzt.",
+            "options": [
+              "stimmt",
+              "stimmt nicht",
+              "dazu wird nichts gesagt"
+            ],
+            "correctIndex": 0,
+            "evidence": "Forschende aus ganz Europa nutzen sie"
           },
           {
             "question": "Herr Strobel hält präparierte Tiere angesichts moderner Naturfilme für überflüssig.",
@@ -564,12 +564,12 @@
       },
       "explanations": [
         {
-          "en": "Stimmt nicht: „Ich wollte eigentlich Tierarzt werden“; he came to the museum through an internship, „eher als Notlösung“.",
-          "de": "Stimmt nicht: „Ich wollte eigentlich Tierarzt werden“; ins Museum kam er über ein Praktikum, „eher als Notlösung“."
+          "en": "Nothing is said: he took half a year for the elk, which now stands behind the entrance, but where it came from is never mentioned.",
+          "de": "Dazu wird nichts gesagt: Für den Elch brauchte er ein halbes Jahr, und er steht hinter dem Eingang; woher er stammt, wird nicht erwähnt."
         },
         {
-          "en": "Stimmt: the three-year training „wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten“.",
-          "de": "Stimmt: Die dreijährige Ausbildung „wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten“."
+          "en": "Stimmt nicht: the three-year training „wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten“.",
+          "de": "Stimmt nicht: Die dreijährige Ausbildung „wird allerdings nur an ganz wenigen Schulen in Deutschland angeboten“."
         },
         {
           "en": "Nothing is said: he explains where the animals come from (zoos, animals found dead), but not how many are offered or whether the museum can handle them all.",
@@ -580,20 +580,20 @@
           "de": "Stimmt: „Für uns wird kein einziges Tier getötet.“ Die Tiere sind im Zoo gestorben oder wurden tot gefunden."
         },
         {
-          "en": "Nothing is said: he mentions fur and feathers and talks about a fox and a deer, but never says which animals he prefers.",
-          "de": "Dazu wird nichts gesagt: Er erwähnt Fell und Federn, einen Fuchs und ein Reh, sagt aber nie, womit er am liebsten arbeitet."
+          "en": "Stimmt nicht: before he picks up a tool, „sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an“.",
+          "de": "Stimmt nicht: Bevor er ein Werkzeug in die Hand nimmt, „sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an“."
         },
         {
-          "en": "Stimmt nicht: „Die Augen sind übrigens immer aus Glas. Die echten Augen kann man nicht haltbar machen.“",
-          "de": "Stimmt nicht: „Die Augen sind übrigens immer aus Glas. Die echten Augen kann man nicht haltbar machen.“"
+          "en": "Stimmt: „Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn.“ The body underneath is formed anew from rigid foam.",
+          "de": "Stimmt: „Verwendet wird im Grunde nur die Haut mit dem Fell oder den Federn.“ Den Körper formt er neu aus Hartschaum."
         },
         {
-          "en": "Stimmt: before he starts, „sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an“.",
-          "de": "Stimmt: Bevor er anfängt, „sehe ich mir stundenlang Fotos und Videos von lebenden Tieren derselben Art an“."
+          "en": "Nothing is said: the eyes are always made of glass and must sit exactly right, but who makes them is never mentioned.",
+          "de": "Dazu wird nichts gesagt: Die Augen sind immer aus Glas und müssen genau sitzen; wer sie herstellt, wird nicht gesagt."
         },
         {
-          "en": "Nothing is said: the collection has about two hundred thousand objects used by researchers from all over Europe, but putting it online is never mentioned.",
-          "de": "Dazu wird nichts gesagt: Die Sammlung umfasst rund zweihunderttausend Objekte für Forschende, von einer Veröffentlichung im Internet ist keine Rede."
+          "en": "Stimmt: the museum has about two hundred thousand objects in its store, and „Forschende aus ganz Europa nutzen sie“.",
+          "de": "Stimmt: Im Magazin liegen rund zweihunderttausend Objekte, und „Forschende aus ganz Europa nutzen sie“."
         },
         {
           "en": "Stimmt nicht: „Ich bin überzeugt, dass ein Film das nicht ersetzen kann.“ Standing in front of an elk teaches something a screen cannot.",
@@ -732,20 +732,20 @@
             "question": "Was war das ursprüngliche Ziel der Begradigung des Oberrheins?",
             "options": [
               "Der Fluss sollte für größere Schiffe befahrbar werden.",
-              "Die Orte am Ufer sollten vor Überschwemmungen geschützt werden.",
-              "Man wollte zusätzliche Flächen für neue Städte gewinnen."
+              "Man wollte Platz für neue Häfen schaffen.",
+              "Die Orte am Ufer sollten vor Überschwemmungen geschützt werden."
             ],
-            "correctIndex": 1,
+            "correctIndex": 2,
             "evidence": "Er wollte die Dörfer am Ufer vor den ständigen Überschwemmungen schützen"
           },
           {
             "question": "Welche Folge hatte die Begradigung für Orte weiter flussabwärts?",
             "options": [
+              "Hochwasser wurden dort gefährlicher.",
               "Der Fluss führte dort im Sommer kaum noch Wasser.",
-              "Die Schifffahrt dort wurde deutlich schwieriger.",
-              "Hochwasser wurden dort gefährlicher."
+              "Die Schifffahrt dort wurde deutlich schwieriger."
             ],
-            "correctIndex": 2,
+            "correctIndex": 0,
             "evidence": "Die Hochwasserwellen weiter unten am Fluss wurden höher und gefährlicher."
           },
           {
@@ -761,11 +761,11 @@
           {
             "question": "Was versteht die Referentin unter Renaturierung?",
             "options": [
-              "Man gibt dem Fluss Raum, damit er sich selbst verändern kann.",
               "Man stellt den Zustand des Flusses von vor zweihundert Jahren exakt wieder her.",
+              "Man gibt dem Fluss Raum, damit er sich selbst verändern kann.",
               "Man befestigt die Ufer mit natürlichen Materialien statt mit Beton."
             ],
-            "correctIndex": 0,
+            "correctIndex": 1,
             "evidence": "Es geht darum, dem Fluss wieder Raum zu geben"
           },
           {
