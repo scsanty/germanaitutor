@@ -145,18 +145,22 @@ export function createExamContentService(db: Database.Database, deps: ExamConten
       }
     }
     // S2: a missing exam is inserted as reserved and approved; a bundled one is refreshed when the file's
-    // version changes; an uploaded replacement is never overwritten.
+    // version changes (once no sitting uses it); an uploaded replacement is never overwritten.
     const insert = db.prepare(
       "INSERT INTO exams (id, format_id, kind, review_status, version, source, created_at) VALUES (?, ?, 'reserved', 'approved', ?, 'bundled', ?)"
     );
     const bump = db.prepare('UPDATE exams SET version = ? WHERE id = ?');
     const setCount = db.prepare("SELECT COUNT(*) AS n FROM teil_sets WHERE exam_id = ? AND status = 'reserved'");
+    // Final review Minor 6: drafts and keys must stay on the content a sitting started with, so a new version waits
+    // while a sitting on the exam is open or grading, and is applied by the next load (startup) after that.
+    const inUse = db.prepare("SELECT 1 FROM exam_sittings WHERE exam_id = ? AND status IN ('preparing','in_progress','grading') LIMIT 1");
     db.transaction(() => {
       for (const file of files) {
         const existing = getExam(file.examId);
         // Same version: skipped, unless its sets went missing (exams and teil_sets.exam_id have no FK between them).
         const complete = () => (setCount.get(file.examId) as { n: number }).n === Object.keys(file.parts).length;
         if (existing && (existing.source !== 'bundled' || (existing.version === file.version && complete()))) continue;
+        if (existing && existing.version !== file.version && inUse.get(file.examId)) continue;
         const at = now();
         if (existing) bump.run(file.version, file.examId);
         else insert.run(file.examId, file.formatId, file.version, at);

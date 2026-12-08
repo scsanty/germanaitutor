@@ -116,6 +116,30 @@ describe('examContentService.loadBundled', () => {
     expect(setsOf(db, 'telc-b1__x1').find((s) => s.part_id === 'lesen-1')!.content).toBe('{}');
   });
 
+  // Final review Minor 6: a version bump never changes the content of an exam a sitting is using; it waits for
+  // the next load after that sitting is graded.
+  it('defers a version bump while a sitting on the exam is open or grading', () => {
+    const v1 = { ...clone(X1), version: '1' };
+    const dir = examsDir(v1);
+    const { db, service } = setup({ dir });
+    service.loadBundled();
+    db.prepare("UPDATE teil_sets SET content = '{}' WHERE id = 'telc-b1__x1__lesen-1'").run();
+    const sitting = db
+      .prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at) VALUES ('telc-b1__x1', 'telc-b1', 'written', 'in_progress', 'now')")
+      .run().lastInsertRowid;
+    writeFileSync(join(dir, 'telc-b1', 'telc-b1__x1.json'), JSON.stringify({ ...v1, version: '2' }));
+    for (const status of ['in_progress', 'grading']) {
+      db.prepare('UPDATE exam_sittings SET status = ? WHERE id = ?').run(status, sitting);
+      service.loadBundled();
+      expect(examRow(db, 'telc-b1__x1')!.version).toBe('1');
+      expect(setsOf(db, 'telc-b1__x1').find((s) => s.part_id === 'lesen-1')!.content).toBe('{}');
+    }
+    db.prepare("UPDATE exam_sittings SET status = 'passed' WHERE id = ?").run(sitting);
+    service.loadBundled();
+    expect(examRow(db, 'telc-b1__x1')!.version).toBe('2');
+    expect(JSON.parse(setsOf(db, 'telc-b1__x1').find((s) => s.part_id === 'lesen-1')!.content)).toEqual(X1.parts['lesen-1']);
+  });
+
   it('restores a bundled exam whose sets went missing, even at the same version', () => {
     const { db, service } = setup();
     service.loadBundled();
