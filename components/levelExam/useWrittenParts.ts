@@ -41,32 +41,50 @@ export function useWrittenParts(sitting: SittingView, onDeadline: () => void) {
     [sitting.id]
   );
 
+  // The latest answer per part and a count of its changes, kept synchronously (not on render) so a save always
+  // sends the newest value and knows whether it changed while the PUT was in flight.
+  const latest = useRef<Record<string, TaskAnswer>>({});
+  const edits = useRef<Record<string, number>>({});
   const change = useCallback((partId: string, value: TaskAnswer) => {
+    latest.current[partId] = value;
+    edits.current[partId] = (edits.current[partId] ?? 0) + 1;
     dirty.current.add(partId);
     setAnswers((a) => ({ ...a, [partId]: value }));
   }, []);
 
   const runsRef = useRef(runs);
   runsRef.current = runs;
-  // Saves every changed answer; false when one could not be saved.
-  const save = useCallback(async (): Promise<boolean> => {
+  // One pass over the changed answers; false when one could not be saved. A part stays dirty until its PUT has
+  // succeeded with its latest value (final review I2).
+  const saveOnce = useCallback(async (): Promise<boolean> => {
     let ok = true;
     for (const partId of [...dirty.current]) {
       const run = runsRef.current[partId];
       if (!run) continue;
-      dirty.current.delete(partId);
-      const res = await callApi(sittingUrl(sitting.id, '/part'), { method: 'PUT', body: { attemptId: run.attemptId, draft: answersRef.current[partId] } });
-      if (res.ok) continue;
+      const sentEdits = edits.current[partId];
+      const draft = latest.current[partId] ?? answersRef.current[partId];
+      const res = await callApi(sittingUrl(sitting.id, '/part'), { method: 'PUT', body: { attemptId: run.attemptId, draft } });
+      if (res.ok) {
+        if (edits.current[partId] === sentEdits) dirty.current.delete(partId);
+        continue;
+      }
       if (codeOf(res.body) === 'exam_deadline_passed') {
         deadline.current();
         return false;
       }
-      dirty.current.add(partId);
       ok = false;
     }
     setSaveFailed(!ok);
     return ok;
   }, [sitting.id]);
+
+  // Every save is chained on the one before, so a hand-in or the time-up flush resolves only after every earlier
+  // PUT has settled, and two saves never race.
+  const inFlight = useRef<Promise<boolean>>(Promise.resolve(true));
+  const save = useCallback((): Promise<boolean> => {
+    inFlight.current = inFlight.current.then(saveOnce, saveOnce);
+    return inFlight.current;
+  }, [saveOnce]);
 
   useEffect(() => {
     const id = setInterval(() => void save(), DRAFT_MS);

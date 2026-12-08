@@ -204,6 +204,41 @@ describe('the written sitting', () => {
     expect(calls(fetchMock, 'POST /api/level-exam/sittings/11/finish')).toHaveLength(1);
   });
 
+  // Final review I2: a hand-in during an in-flight interval save waits for it, and the latest answers are stored.
+  it('hands in only after an in-flight interval save settles, saving the answers changed meanwhile', async () => {
+    const events: string[] = [];
+    let release: () => void = () => {};
+    let puts = 0;
+    const fetchMock = routes({
+      'PUT /api/level-exam/sittings/11/part': () => {
+        const n = ++puts;
+        events.push(`put ${n} sent`);
+        if (n > 1) return delayedResponse({ savedAt: T0 }).then((r) => (events.push(`put ${n} done`), r));
+        return new Promise<FakeResponse>((resolve) => {
+          release = () => resolve({ ok: true, status: 200, json: async () => ({ savedAt: T0 }) });
+        }).then((r) => (events.push('put 1 done'), r));
+      },
+      'POST /api/level-exam/sittings/11/finish': () => {
+        events.push('finish');
+        return delayedResponse(running({ status: 'grading', finishedAt: at(5) }));
+      },
+    });
+    page();
+    fireEvent.click(await screen.findByRole('radio', { name: 'Köln' }));
+    await tick(10_000);
+    expect(events).toEqual(['put 1 sent']);
+    // The interval save is still in flight: a new answer, then hand-in.
+    fireEvent.click(screen.getByRole('radio', { name: 'Anna' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Hand in the written exam' }));
+    fireEvent.click(within(await screen.findByRole('alertdialog')).getByRole('button', { name: 'Hand in the written exam' }));
+    await tick(50);
+    expect(events).toEqual(['put 1 sent']);
+    await act(async () => release());
+    expect(await screen.findByText('Your results are being prepared')).toBeInTheDocument();
+    expect(events).toEqual(['put 1 sent', 'put 1 done', 'put 2 sent', 'put 2 done', 'finish']);
+    expect(calls(fetchMock, 'PUT /api/level-exam/sittings/11/part').at(-1)).toEqual({ attemptId: 101, draft: { type: 'passage_questions', selected: [0, 0] } });
+  });
+
   it('flushes the drafts at once when the clock reaches zero (I3)', async () => {
     // The deadline is 5 s off the 10 s save cadence, so only the flush at zero can save the last answer.
     const deadlineAt = new Date(Date.parse(at(150)) + 5000).toISOString();
