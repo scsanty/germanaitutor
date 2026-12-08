@@ -34,6 +34,21 @@ describe('bundled level exams', () => {
     expect(examFiles().map((e) => `${e.folder}/${e.name}`)).toContain('telc-b1/telc-b1__x1.json');
   });
 
+  // Task 10: every exam format ships exactly two reserved exams, <format>__x1 and <format>__x2.
+  it('every exam format has exactly two reserved exams', () => {
+    const formatsDir = join(process.cwd(), 'data', 'exam-formats');
+    const formatIds = readdirSync(formatsDir)
+      .filter((n) => n.endsWith('.json'))
+      .map((n) => n.replace(/\.json$/, ''))
+      .sort();
+    expect(formatIds).toHaveLength(15);
+    const all = examFiles();
+    for (const formatId of formatIds) {
+      const names = all.filter((e) => e.folder === formatId).map((e) => e.name).sort();
+      expect(names, formatId).toEqual([`${formatId}__x1.json`, `${formatId}__x2.json`]);
+    }
+  });
+
   it('every exam file is valid against its format, and named after its folder and id', () => {
     for (const { folder, name, file } of examFiles()) {
       const format = readFormat(folder);
