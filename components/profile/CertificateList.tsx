@@ -72,12 +72,15 @@ export function CertificateList({ certificates, issuable, onChanged }: { certifi
               )}
             </div>
             <div className="flex flex-wrap items-center gap-x-4">
-              {/* Plain anchors: the PDF is a download and the badge page is public, outside the app shell. */}
+              {/* Plain anchors: the PDF and the baked badge PNG are downloads, and the badge page is public, outside the app shell. */}
               <a href={`/api/certificates/${c.id}/pdf`} className={linkClass} aria-label={t('certificateDownloadLabel', { level: c.level })}>
                 {t('certificateDownload')}
               </a>
               <a href={`/badges/verify/${c.id}`} className={linkClass} aria-label={t('certificateBadgeLabel', { level: c.level })}>
                 {t('certificateBadge')}
+              </a>
+              <a href={`/badges/credentials/${c.id}.png`} className={linkClass} aria-label={t('certificateBadgePngLabel', { level: c.level })} download>
+                {t('certificateBadgePng')}
               </a>
               <Button variant="outline" className="min-h-11" disabled={busy !== null} onClick={() => regenerate(c)} aria-label={t('certificateRegenerateLabel', { level: c.level })}>
                 {t('certificateRegenerate')}

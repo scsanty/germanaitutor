@@ -143,6 +143,8 @@ describe('ProfilePage exam history', () => {
     expect(screen.getByRole('link', { name: 'View the result of TELC B1, Written exam, 2026-10-01' })).toHaveAttribute('href', '/exam/telc/B1?sitting=5');
     expect(screen.getByRole('link', { name: 'Download the A2 certificate as a PDF' })).toHaveAttribute('href', '/api/certificates/c-1/pdf');
     expect(screen.getByRole('link', { name: 'Open the A2 badge' })).toHaveAttribute('href', '/badges/verify/c-1');
+    // Final review Minor 2: the baked PNG badge (spec §Scope) is a download.
+    expect(screen.getByRole('link', { name: 'Download the A2 badge as a PNG image' })).toHaveAttribute('href', '/badges/credentials/c-1.png');
   });
 
   it('says so when there are no exams, and when the history cannot load', async () => {
