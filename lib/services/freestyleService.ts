@@ -264,7 +264,7 @@ export function createFreestyleService(
     if (mode === 'conversation') {
       const reply = await askConversation(r, setup, text);
       const added = save({ corrections: reply.corrections }, reply.reply);
-      recordMistakes(db, 'freestyle_chat', reply.corrections, { now });
+      recordMistakes(db, deps.userId, 'freestyle_chat', reply.corrections, { now });
       return added;
     }
     if (mode === 'grammar_drill') {
@@ -277,7 +277,7 @@ export function createFreestyleService(
       const reply = await ask({ ...buildWritingPrompt({ level: r.level, prompt, text }), maxTokens: WRITING_MAX_TOKENS }, parseWritingReply);
       const added = save(null, reply.corrected, { corrections: reply.corrections, comment: reply.comment });
       // I5: a resubmission logs its corrections again.
-      recordMistakes(db, 'freestyle_writing', reply.corrections, { now });
+      recordMistakes(db, deps.userId, 'freestyle_writing', reply.corrections, { now });
       return added;
     }
     throw new FreestyleError('This mode has no turns', 'bad_request');
@@ -317,7 +317,7 @@ export function createFreestyleService(
       clips.deleteClip(replyClipId);
       throw err;
     }
-    recordMistakes(db, 'freestyle_chat', reply.corrections, { now });
+    recordMistakes(db, deps.userId, 'freestyle_chat', reply.corrections, { now });
     return added;
   }
 
@@ -383,7 +383,7 @@ export function createFreestyleService(
     }
     const isGrammar = db.prepare('SELECT 1 FROM lessons WHERE id = ? AND skill = ?');
     const text = createContentText(db);
-    const titles = loadLevelGating(db, profile.activeTrack, level)
+    const titles = loadLevelGating(db, deps.userId, profile.activeTrack, level)
       .lessonsInTreeOrder()
       .filter((id) => isGrammar.get(id, 'grammar'))
       .map((id) => text.lessonTitle(id, profile.uiLanguage));

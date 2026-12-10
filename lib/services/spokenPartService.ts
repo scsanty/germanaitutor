@@ -286,7 +286,7 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
       );
       if (!graded.ok) throw new PracticeError(graded.error, graded.code === 'bad_request' ? 'bad_request' : 'ai_failed', graded.code, graded.params);
       const grade = graded.value;
-      recordMistakes(db, 'speaking', grade.marks.map((m) => ({ category: m.category, wrong: m.original, right: m.correction })), { now: clock });
+      recordMistakes(db, deps.userId, 'speaking', grade.marks.map((m) => ({ category: m.category, wrong: m.original, right: m.correction })), { now: clock });
 
       // S15 as for letters: the score is the rubric points, out of the part's points (equal to the rubric's maximum).
       const score = round2(grade.points);

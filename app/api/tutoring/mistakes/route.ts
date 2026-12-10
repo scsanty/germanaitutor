@@ -14,6 +14,6 @@ export async function GET() {
   if (user instanceof Response) return user;
   const db = getDb();
   const { activeTrack, activeLevel, uiLanguage } = createProfileService(db, { userId: user.id }).getProfile();
-  const items = createErrorLogService(db).topMistakeItems({ track: activeTrack, level: activeLevel, language: uiLanguage });
+  const items = createErrorLogService(db, { userId: user.id }).topMistakeItems({ track: activeTrack, level: activeLevel, language: uiLanguage });
   return NextResponse.json({ items });
 }

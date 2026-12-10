@@ -173,11 +173,11 @@ describe('testOutService.start and answer', () => {
     const { db, service } = setup();
     const { lastInsertRowid } = db
       .prepare(
-        "INSERT INTO vocabulary_items (lemma, lemma_key, meaning_en, source, source_ref, status, created_at) VALUES ('das Haus', 'das haus', 'the house', 'manual', 'mine', 'learning', '2026-09-01T10:00:00.000Z')"
+        "INSERT INTO vocabulary_items (user_id, lemma, lemma_key, meaning_en, source, source_ref, status, created_at) VALUES ('test-user', 'das Haus', 'das haus', 'the house', 'manual', 'mine', 'learning', '2026-09-01T10:00:00.000Z')"
       )
       .run();
     db.prepare(
-      "INSERT INTO vocabulary_srs_state (item_id, repetitions, ease_factor, interval_days, next_due_at, updated_at) VALUES (?, 3, 2.5, 20, '2026-12-01', '2026-09-01T10:00:00.000Z')"
+      "INSERT INTO vocabulary_srs_state (user_id, item_id, repetitions, ease_factor, interval_days, next_due_at, updated_at) VALUES ('test-user', ?, 3, 2.5, 20, '2026-12-01', '2026-09-01T10:00:00.000Z')"
     ).run(lastInsertRowid);
     const run = service.start('g-a1-m2');
     for (const q of run.questions) await service.answer('g-a1-m2', q.id, right(db, q.id));
@@ -353,7 +353,7 @@ describe('testOutService listening', () => {
     for (const cached of [false, true]) {
       const { db, service } = setup({ audioCached: (h) => cached && h === hash });
       addListeningExercise(db, 'a1-late2__ex3', 'a1-late2');
-      const pool = eligibleCandidates(db, loadLevelGating(db, 'generic', 'A1'), 'g-a1-m2', false, (h) => cached && h === hash);
+      const pool = eligibleCandidates(db, loadLevelGating(db, testUser(db), 'generic', 'A1'), 'g-a1-m2', false, (h) => cached && h === hash);
       expect(pool.find((c) => c.lessonId === 'a1-late2')?.exerciseIds.includes('a1-late2__ex3')).toBe(cached);
       if (!cached) {
         for (let i = 0; i < 3; i++) {

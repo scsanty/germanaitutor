@@ -63,7 +63,7 @@ export function toAttemptErrorResponse(err: unknown): { status: number; body: Ap
 }
 
 export interface AttemptDeps {
-  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  // Task 5: the signed-in user; their profile, AI key and (Task 6) attempts, completions and reviews.
   userId: string;
   gradeFreeText?: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
   // S6: tests inject the lesson letter grader instead of mocking the AI module.
@@ -98,6 +98,7 @@ function storedFeedback(feedback: LocalizedText | null, letter: LetterGrade | un
 }
 
 export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
+  const { userId } = deps;
   const now = deps.now ?? (() => new Date());
   const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, deps.userId, input));
   const gradeLetter = deps.gradeLetter ?? ((input: LessonLetterInput) => gradeLessonLetter(db, input, { userId: deps.userId }));
@@ -132,7 +133,7 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
       .prepare(
         `SELECT 1
          FROM exercises e
-         JOIN exercise_srs_state st ON st.exercise_id = e.id
+         JOIN exercise_srs_state st ON st.exercise_id = e.id AND st.user_id = ?
          JOIN lessons l ON l.id = e.lesson_id
          JOIN lesson_placements p ON p.lesson_id = e.lesson_id
          JOIN milestones m ON m.id = p.milestone_id
@@ -140,10 +141,10 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
            AND NOT (e.type = 'flashcard' AND l.skill = 'vocabulary')
            AND e.type NOT IN ${NEVER_REVIEWED_SQL}
            AND NOT EXISTS (
-             SELECT 1 FROM lesson_attempts a WHERE a.exercise_id = e.id AND a.source = 'queue' AND a.answered_on = ?
+             SELECT 1 FROM lesson_attempts a WHERE a.user_id = st.user_id AND a.exercise_id = e.id AND a.source = 'queue' AND a.answered_on = ?
            )`
       )
-      .get(exerciseId, activeTrack, activeLevel, today, today);
+      .get(userId, exerciseId, activeTrack, activeLevel, today, today);
     if (!due) throw new AttemptError('This review is not due', 'bad_request', 'not_due');
   }
 
@@ -171,8 +172,8 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
 
   function getSrs(exerciseId: string): SrsState | null {
     const row = db
-      .prepare('SELECT repetitions, ease_factor, interval_days, next_due_at FROM exercise_srs_state WHERE exercise_id = ?')
-      .get(exerciseId) as SrsRow | undefined;
+      .prepare('SELECT repetitions, ease_factor, interval_days, next_due_at FROM exercise_srs_state WHERE user_id = ? AND exercise_id = ?')
+      .get(userId, exerciseId) as SrsRow | undefined;
     if (!row) return null;
     return {
       repetitions: row.repetitions,
@@ -182,15 +183,14 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
     };
   }
 
-  // Task 4 interim: the upserts name no conflict target, so the per-user key and the unowned-row key both count
-  // (Task 6 scopes them by user).
+  // Task 6: the user's own review, keyed (user_id, exercise_id).
   function writeSrs(exerciseId: string, state: SrsState, at: string): void {
     db.prepare(
-      `INSERT INTO exercise_srs_state (exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
-       VALUES (?, ?, ?, ?, ?, ?)
-       ON CONFLICT DO UPDATE SET repetitions = excluded.repetitions, ease_factor = excluded.ease_factor,
+      `INSERT INTO exercise_srs_state (user_id, exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?)
+       ON CONFLICT(user_id, exercise_id) DO UPDATE SET repetitions = excluded.repetitions, ease_factor = excluded.ease_factor,
          interval_days = excluded.interval_days, next_due_at = excluded.next_due_at, updated_at = excluded.updated_at`
-    ).run(exerciseId, state.repetitions, state.easeFactor, state.intervalDays, state.nextDueAt, at);
+    ).run(userId, exerciseId, state.repetitions, state.easeFactor, state.intervalDays, state.nextDueAt, at);
   }
 
   // Spec: Spaced Repetition, "Entering review" — based on the exercise's first-ever attempt.
@@ -201,8 +201,8 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
     const type = db.prepare('SELECT type FROM exercises WHERE id = ?').get(exerciseId) as { type: string } | undefined;
     if (type && isNeverReviewedType(type.type)) return;
     const first = db
-      .prepare('SELECT result FROM lesson_attempts WHERE exercise_id = ? ORDER BY id LIMIT 1')
-      .get(exerciseId) as { result: GradeResult } | undefined;
+      .prepare('SELECT result FROM lesson_attempts WHERE user_id = ? AND exercise_id = ? ORDER BY id LIMIT 1')
+      .get(userId, exerciseId) as { result: GradeResult } | undefined;
     if (!first) return;
     const state = seedReview(first.result, today);
     const card = vocabularyCardContent(db, exerciseId);
@@ -213,13 +213,14 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
   // S7: a vocabulary flashcard of a completed lesson enters the deck once (when it was added after
   // completion). Later lesson answers count for the lesson only and never move the deck's due date.
   function inDeck(front: string): boolean {
-    return findItemByKey(db, lessonCardKey(lessonCardLemma(front).lemma))?.status === 'learning';
+    return findItemByKey(db, userId, lessonCardKey(lessonCardLemma(front).lemma))?.status === 'learning';
   }
 
   // Stored once and never revoked. The lesson's exercises enter review at this moment, and the
   // level may now be finished.
   function completeLesson(lessonId: string, level: CefrLevel, exerciseIds: string[], today: string, at: string): void {
-    db.prepare('INSERT INTO lesson_completions (lesson_id, completed_at) VALUES (?, ?) ON CONFLICT DO NOTHING').run(
+    db.prepare('INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES (?, ?, ?) ON CONFLICT(user_id, lesson_id) DO NOTHING').run(
+      userId,
       lessonId,
       at
     );
@@ -229,7 +230,7 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
 
   // Spec: Server Enforcement. Lesson work on a locked lesson is refused; reviews are not affected.
   function assertLessonOpen(lessonId: string): void {
-    if (lessonLock(db, lessonId).locked) throw new AttemptError('This lesson is still locked', 'locked', 'lesson_locked');
+    if (lessonLock(db, userId, lessonId).locked) throw new AttemptError('This lesson is still locked', 'locked', 'lesson_locked');
   }
 
   async function recordAttempt(exerciseId: string, answer: LessonAnswer, source: AttemptSource): Promise<AttemptOutcome> {
@@ -241,7 +242,7 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
     // S7: free-text mistakes go to the error log after a successful grade, outside the transaction;
     // logging never breaks grading. (Letter marks were logged by the letter grader.)
     // S14: a recorded spoken answer logs as speaking; its typed fallback is free text and logs as lesson.
-    recordMistakes(db, spoken ? 'speaking' : 'lesson', mistakes ?? [], { now });
+    recordMistakes(db, userId, spoken ? 'speaking' : 'lesson', mistakes ?? [], { now });
     // S8: availability is async (the speech service), so it's settled before the sync transaction.
     // Spec: completion counts only the exercises available at this moment.
     const exerciseIds = (await progress.availableExercises(lesson)).available.map((e) => e.id);
@@ -253,12 +254,12 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
     return db.transaction((): AttemptOutcome => {
       // Spec: only the first answer to an exercise on a given day moves its schedule.
       const firstToday = !db
-        .prepare('SELECT 1 FROM lesson_attempts WHERE exercise_id = ? AND answered_on = ?')
-        .get(exercise.id, today);
+        .prepare('SELECT 1 FROM lesson_attempts WHERE user_id = ? AND exercise_id = ? AND answered_on = ?')
+        .get(userId, exercise.id, today);
       db.prepare(
-        `INSERT INTO lesson_attempts (exercise_id, lesson_id, source, result, answer_text, ai_feedback, answered_at, answered_on)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?)`
-      ).run(exercise.id, lesson.id, source, result, answerTextFor(exercise, answer), storedFeedback(feedback, letter), at, today);
+        `INSERT INTO lesson_attempts (user_id, exercise_id, lesson_id, source, result, answer_text, ai_feedback, answered_at, answered_on)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`
+      ).run(userId, exercise.id, lesson.id, source, result, answerTextFor(exercise, answer), storedFeedback(feedback, letter), at, today);
 
       const wasComplete = progress.isCompleted(lesson.id);
       let justCompleted = false;

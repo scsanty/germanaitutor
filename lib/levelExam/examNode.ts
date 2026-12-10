@@ -31,7 +31,7 @@ function nadochOpenedByOtherTrack(db: Database.Database, track: Track, level: Ce
 
 export function loadExamNode(db: Database.Database, userId: string, track: Track, level: CefrLevel, now: Date, gating?: LevelGating): ExamNodeState {
   return examNodeState({
-    milestonesComplete: milestonesComplete(gating ?? loadLevelGating(db, track, level)),
+    milestonesComplete: milestonesComplete(gating ?? loadLevelGating(db, userId, track, level)),
     nadochOpenedByOtherTrack: nadochOpenedByOtherTrack(db, track, level),
     sittings: sittingSummaries(db, userId, formatId(track, level)),
     now,

@@ -233,7 +233,7 @@ export function createPracticeService(db: Database.Database, deps: PracticeDeps)
       throw new PracticeError(graded.message, 'ai_failed', graded.code, graded.params);
     }
     // S7: free-text mistakes from lesson content feed the error log; logging never breaks grading.
-    recordMistakes(db, 'lesson', graded.mistakes ?? []);
+    recordMistakes(db, deps.userId, 'lesson', graded.mistakes ?? []);
     const reveal = revealFor(exercise);
     return {
       result: graded.result,

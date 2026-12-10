@@ -37,7 +37,7 @@ function seed(milestones = true) {
       INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('t-b1-m1', 'telc', 'B1', 'B1 basics', 1);
       INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('t-b1-l1', 'telc', 'B1', 'grammar', 'Lesson');
       INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('t-b1-l1', 't-b1-m1');
-      INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('t-b1-l1', '2026-09-01T00:00:00.000Z');
+      INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES ('test-user', 't-b1-l1', '2026-09-01T00:00:00.000Z');
     `);
   }
   db.exec("INSERT INTO provider_connections (user_id, provider_type, selected_model, is_active, last_validated_status) VALUES ('test-user', 'anthropic', 'm', 1, 'valid')");
@@ -102,6 +102,8 @@ describe('/api/level-exam', () => {
     await putNotes(req('PUT', { notes: 'anna-secret-notes' }), ctx(anna.id)).catch(() => undefined);
     signInAs(getDb(), { id: 'ben' });
     getDb().exec("INSERT INTO provider_connections (user_id, provider_type, selected_model, is_active, last_validated_status) VALUES ('ben', 'anthropic', 'm', 1, 'valid')");
+    // Task 6: Ben's own lessons are done too (Anna's completions don't open his exam).
+    getDb().exec("INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES ('ben', 't-b1-l1', '2026-09-01T00:00:00.000Z')");
     const res = await start('written');
     expect(res.status).toBe(200);
     const ben = await res.json();

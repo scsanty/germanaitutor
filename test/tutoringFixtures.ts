@@ -2,6 +2,7 @@ import type Database from 'better-sqlite3';
 import type { GradeResult } from '@/lib/tutoring/grading';
 import type { CefrLevel, Track } from '@/lib/types';
 import { formatId } from '@/lib/exam/formats';
+import { testUser } from './users';
 
 /**
  * Generic A1 has two visible lessons (a1-greet, then a1-sein, which builds on a1-greet).
@@ -41,29 +42,31 @@ export function addAttempt(
   db: Database.Database,
   exerciseId: string,
   result: GradeResult,
-  options: { source?: 'lesson' | 'queue'; on?: string } = {}
+  // Task 6: whose answer it is; the service tests' default user unless given.
+  options: { source?: 'lesson' | 'queue'; on?: string; userId?: string } = {}
 ): void {
   const { lesson_id: lessonId } = db.prepare('SELECT lesson_id FROM exercises WHERE id = ?').get(exerciseId) as {
     lesson_id: string;
   };
   const on = options.on ?? '2026-09-24';
   db.prepare(
-    `INSERT INTO lesson_attempts (exercise_id, lesson_id, source, result, answer_text, answered_at, answered_on)
-     VALUES (?, ?, ?, ?, 'x', ?, ?)`
-  ).run(exerciseId, lessonId, options.source ?? 'lesson', result, `${on}T10:00:00.000Z`, on);
+    `INSERT INTO lesson_attempts (user_id, exercise_id, lesson_id, source, result, answer_text, answered_at, answered_on)
+     VALUES (?, ?, ?, ?, ?, 'x', ?, ?)`
+  ).run(options.userId ?? testUser(db), exerciseId, lessonId, options.source ?? 'lesson', result, `${on}T10:00:00.000Z`, on);
 }
 
-export function markComplete(db: Database.Database, lessonId: string): void {
-  db.prepare("INSERT INTO lesson_completions (lesson_id, completed_at) VALUES (?, '2026-09-24T10:00:00.000Z')").run(
+export function markComplete(db: Database.Database, lessonId: string, userId: string = testUser(db)): void {
+  db.prepare("INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES (?, ?, '2026-09-24T10:00:00.000Z')").run(
+    userId,
     lessonId
   );
 }
 
-export function scheduleReview(db: Database.Database, exerciseId: string, nextDueAt: string): void {
+export function scheduleReview(db: Database.Database, exerciseId: string, nextDueAt: string, userId: string = testUser(db)): void {
   db.prepare(
-    `INSERT OR REPLACE INTO exercise_srs_state (exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
-     VALUES (?, 1, 2.5, 3, ?, '2026-09-24T10:00:00.000Z')`
-  ).run(exerciseId, nextDueAt);
+    `INSERT OR REPLACE INTO exercise_srs_state (user_id, exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
+     VALUES (?, ?, 1, 2.5, 3, ?, '2026-09-24T10:00:00.000Z')`
+  ).run(userId, exerciseId, nextDueAt);
 }
 
 export function addPracticeExercise(

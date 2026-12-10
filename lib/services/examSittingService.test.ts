@@ -82,7 +82,7 @@ function setup(opts: SetupOptions = {}) {
       INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('t-b1-m1', 'telc', 'B1', 'B1 basics', 1);
       INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('t-b1-l1', 'telc', 'B1', 'grammar', 'Lesson');
       INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('t-b1-l1', 't-b1-m1');
-      INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('t-b1-l1', '2026-09-01T00:00:00.000Z');
+      INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES ('test-user', 't-b1-l1', '2026-09-01T00:00:00.000Z');
     `);
   }
   if (opts.provider !== false) {
@@ -218,7 +218,7 @@ describe('written sitting', () => {
 
   it('shows the results page data once graded (Task 5): pass mark, focus points since the start, and the letter review', async () => {
     const { db, service, flush, advance } = setup();
-    db.prepare("INSERT INTO error_log (source, category, wrong, \"right\", created_at) VALUES ('lesson', 'genitive', 'wegen dem', 'wegen des', '2026-09-29T10:00:00.000Z')").run();
+    db.prepare("INSERT INTO error_log (user_id, source, category, wrong, \"right\", created_at) VALUES ('test-user', 'lesson', 'genitive', 'wegen dem', 'wegen des', '2026-09-29T10:00:00.000Z')").run();
     const view = await service.start('telc', 'B1', 'written');
     const lesen = await service.openPart(view.id, 'lesen-1');
     // Task 5: the run carries its part (title, instructions, replays) for the runner.
@@ -227,7 +227,7 @@ describe('written sitting', () => {
     const schreiben = await service.openPart(view.id, 'schreiben');
     await service.submitPart(view.id, schreiben.attemptId, letter());
     advance(10 * MIN);
-    db.prepare("INSERT INTO error_log (source, category, wrong, \"right\", created_at) VALUES ('teil', 'adjective_endings', 'ein gute', 'eine gute', '2026-09-30T10:05:00.000Z')").run();
+    db.prepare("INSERT INTO error_log (user_id, source, category, wrong, \"right\", created_at) VALUES ('test-user', 'teil', 'adjective_endings', 'ein gute', 'eine gute', '2026-09-30T10:05:00.000Z')").run();
     await service.finish(view.id);
     await flush();
     const done = await service.get(view.id);

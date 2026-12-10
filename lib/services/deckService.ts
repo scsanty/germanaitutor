@@ -105,12 +105,13 @@ export function createDeckService(
   // source_ref is `<scope>:<level>:<index>` (e.g. `telc:A1:2`, `shared:B2:0`) so refs from two
   // tracks' lists never collide. A word in several tracks' lists is one item: the first import
   // wins and later ones are ignored by lemma_key, so switching track keeps every existing item.
+  // Task 6: rows are written with their user (lessonCards needs it); Task 7 scopes this service's reads.
   function importStarterLists(activeTrack: Track, activeLevel: CefrLevel): void {
     const present = db.prepare('SELECT COUNT(*) AS n FROM vocabulary_items WHERE lemma_key IN (SELECT value FROM json_each(?))');
     const insert = db.prepare(
       `INSERT OR IGNORE INTO vocabulary_items
-         (lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, source_ref, status, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'starter', ?, 'not_started', ?)`
+         (user_id, lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, source_ref, status, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'starter', ?, 'not_started', ?)`
     );
     const at = now().toISOString();
     for (const level of levelsUpTo(activeLevel)) {
@@ -118,7 +119,7 @@ export function createDeckService(
       const scope = wordListScope(activeTrack, level);
       if ((present.get(keys) as { n: number }).n >= file.entries.length) continue;
       file.entries.forEach((e, index) =>
-        insert.run(e.lemma, lemmaKey(e.lemma), e.partOfSpeech, e.plural, e.meaningEn, e.meaningDe, e.example, level, `${scope}:${level}:${index}`, at)
+        insert.run(deps.userId, e.lemma, lemmaKey(e.lemma), e.partOfSpeech, e.plural, e.meaningEn, e.meaningDe, e.example, level, `${scope}:${level}:${index}`, at)
       );
     }
   }
@@ -155,7 +156,7 @@ export function createDeckService(
     const at = now().toISOString();
     for (const id of ids) {
       introduce.run(day, id);
-      activateItem(db, id, freshState(day), at);
+      activateItem(db, deps.userId, id, freshState(day), at);
     }
   }
 
@@ -260,22 +261,22 @@ export function createDeckService(
     const at = now().toISOString();
     const day = today();
     return db.transaction(() => {
-      const existing = findItemByKey(db, key);
+      const existing = findItemByKey(db, deps.userId, key);
       if (existing?.status === 'learning') throw new DeckError('This word is already in your deck', 'already_in_deck');
       if (existing) {
-        activateItem(db, existing.id, freshState(day), at);
+        activateItem(db, deps.userId, existing.id, freshState(day), at);
         return { itemId: existing.id, lemma: existing.lemma, status: 'activated' as const };
       }
       const itemId = Number(
         db
           .prepare(
-            `INSERT INTO vocabulary_items (lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, status, created_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?, NULL, ?, 'learning', ?)`
+            `INSERT INTO vocabulary_items (user_id, lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, status, created_at)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, NULL, ?, 'learning', ?)`
           )
-          .run(normalized.lemma, key, normalized.partOfSpeech, normalized.plural, normalized.meaningEn, normalized.meaningDe, sentence, source, at)
+          .run(deps.userId, normalized.lemma, key, normalized.partOfSpeech, normalized.plural, normalized.meaningEn, normalized.meaningDe, sentence, source, at)
           .lastInsertRowid
       );
-      insertDeckSrs(db, itemId, freshState(day), at);
+      insertDeckSrs(db, deps.userId, itemId, freshState(day), at);
       return { itemId, lemma: normalized.lemma, status: 'added' as const };
     })();
   }
@@ -294,7 +295,7 @@ export function createDeckService(
   // Task 4: a vocabulary-lesson flashcard enters the deck with its review state (S6, S8).
   function addFromLesson(input: { front: string; meaningEn: string; exerciseId: string; state: SrsState }): number {
     const { lemma, plural } = lessonCardLemma(input.front);
-    return upsertLessonCard(db, { lemma, plural, meaningEn: input.meaningEn, exerciseId: input.exerciseId, state: input.state, at: now().toISOString() });
+    return upsertLessonCard(db, deps.userId, { lemma, plural, meaningEn: input.meaningEn, exerciseId: input.exerciseId, state: input.state, at: now().toISOString() });
   }
 
   return { getDeck, dueCount, answer, addWord, listWords, addFromLesson };

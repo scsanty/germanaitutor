@@ -32,22 +32,25 @@ export interface TopMistakeItem {
 }
 
 export interface ErrorLogDeps {
+  // Task 6: whose mistakes. Every read and write is the user's own.
+  userId: string;
   now?: () => Date;
 }
 
 const WINDOW_MS = 30 * 24 * 60 * 60 * 1000;
 
-export function createErrorLogService(db: Database.Database, deps: ErrorLogDeps = {}) {
+export function createErrorLogService(db: Database.Database, deps: ErrorLogDeps) {
+  const { userId } = deps;
   const now = () => (deps.now ?? (() => new Date()))();
 
   function record(source: ErrorSource, entries: ErrorEntry[]): void {
-    const insert = db.prepare('INSERT INTO error_log (source, category, wrong, "right", created_at) VALUES (?, ?, ?, ?, ?)');
+    const insert = db.prepare('INSERT INTO error_log (user_id, source, category, wrong, "right", created_at) VALUES (?, ?, ?, ?, ?, ?)');
     const at = now().toISOString();
     db.transaction(() => {
       for (const e of entries) {
         const wrong = trimSnippet(e.wrong ?? '');
         if (!wrong) continue;
-        insert.run(source, normalizeCategory(e.category), wrong, trimSnippet(e.right ?? ''), at);
+        insert.run(userId, source, normalizeCategory(e.category), wrong, trimSnippet(e.right ?? ''), at);
       }
     })();
   }
@@ -57,15 +60,15 @@ export function createErrorLogService(db: Database.Database, deps: ErrorLogDeps 
     const since = (from ?? new Date(now().getTime() - WINDOW_MS)).toISOString();
     const rows = db
       .prepare(
-        `SELECT category, COUNT(*) AS n FROM error_log WHERE created_at >= ?
+        `SELECT category, COUNT(*) AS n FROM error_log WHERE user_id = ? AND created_at >= ?
          GROUP BY category ORDER BY COUNT(*) DESC, MAX(id) DESC LIMIT ?`
       )
-      .all(since, limit) as { category: string; n: number }[];
+      .all(userId, since, limit) as { category: string; n: number }[];
     const latest = db.prepare(
-      'SELECT wrong, "right" AS right_text FROM error_log WHERE category = ? AND created_at >= ? ORDER BY id DESC LIMIT 1'
+      'SELECT wrong, "right" AS right_text FROM error_log WHERE user_id = ? AND category = ? AND created_at >= ? ORDER BY id DESC LIMIT 1'
     );
     return rows.map((r) => {
-      const ex = latest.get(r.category, since) as { wrong: string; right_text: string };
+      const ex = latest.get(userId, r.category, since) as { wrong: string; right_text: string };
       return {
         category: TAXONOMY.find((c) => c.id === r.category) ?? TAXONOMY[TAXONOMY.length - 1],
         count: r.n,
@@ -74,7 +77,8 @@ export function createErrorLogService(db: Database.Database, deps: ErrorLogDeps 
     });
   }
 
-  // The grammar lesson matching the most keywords wins; ties go to the earlier (lower-ranked) milestone.
+  // The grammar lesson matching the most keywords wins; ties go to the earlier (lower-ranked) milestone. Shared
+  // curriculum content: no user.
   function bestLesson(categoryId: string, scope: { track: string; level: string } | null): { id: string; title: string } | null {
     const keywords = TAXONOMY.find((c) => c.id === categoryId)?.keywords ?? [];
     if (keywords.length === 0) return null;
@@ -136,11 +140,17 @@ export function createErrorLogService(db: Database.Database, deps: ErrorLogDeps 
 
 export type ErrorLogService = ReturnType<typeof createErrorLogService>;
 
-// S7: graders log after a successful grade, and a logging failure must never break grading.
-export function recordMistakes(db: Database.Database, source: ErrorSource, entries: ErrorEntry[], deps: ErrorLogDeps = {}): void {
+// S7: graders log after a successful grade, and a logging failure must never break grading. B2: the user is required.
+export function recordMistakes(
+  db: Database.Database,
+  userId: string,
+  source: ErrorSource,
+  entries: ErrorEntry[],
+  deps: Omit<ErrorLogDeps, 'userId'> = {}
+): void {
   if (entries.length === 0) return;
   try {
-    createErrorLogService(db, deps).record(source, entries);
+    createErrorLogService(db, { ...deps, userId }).record(source, entries);
   } catch (err) {
     console.error(`Recording ${source} mistakes in the error log failed:`, err);
   }

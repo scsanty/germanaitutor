@@ -35,7 +35,7 @@ describe('/api/tutoring/mistakes', () => {
         ('adj', 'generic', 'A1', 'grammar', 'Adjective endings', 'Adjektivendungen'),
         ('acc', 'generic', 'B1', 'grammar', 'The accusative case', 'Der Akkusativ');
       INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('adj', 'm-a1'), ('acc', 'm-b1');`);
-    createErrorLogService(db).record('teil', [
+    createErrorLogService(db, { userId: testUser(db) }).record('teil', [
       { category: 'adjective_endings', wrong: 'ein gute Idee', right: 'eine gute Idee' },
       { category: 'adjective_endings', wrong: 'mit gute Freunden', right: 'mit guten Freunden' },
       { category: 'case_objects', wrong: 'ich sehe der Mann', right: 'ich sehe den Mann' },
@@ -82,5 +82,12 @@ describe('/api/tutoring/mistakes', () => {
     const register = byId(await items(), 'register');
     expect(register.lesson).toBeNull();
     expect(register.drillTopic).toBe((register.label as { de: string }).de);
+  });
+
+  // Task 6: another user's mistakes are not in the list.
+  it("never lists another user's mistakes", async () => {
+    seed();
+    signInAs(getDb(), { id: 'ben' });
+    expect(await items()).toEqual([]);
   });
 });

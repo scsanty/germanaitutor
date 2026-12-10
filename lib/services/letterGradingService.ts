@@ -105,6 +105,7 @@ export async function gradeLetter(
   // I5: every graded version logs its marks, so revising counts a mistake again (deliberate).
   recordMistakes(
     db,
+    deps.userId,
     input.source,
     graded.value.marks.map((m) => ({ category: m.category, wrong: m.original, right: m.correction })),
     deps.now ? { now: deps.now } : {}

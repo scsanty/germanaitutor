@@ -167,7 +167,7 @@ export function createLessonChatService(db: Database.Database, deps: LessonChatD
     }
     if (exerciseId && practice) throw new ChatError('Ask about one exercise at a time', 'bad_request');
     const lesson = getUnlockedLesson(lessonId);
-    if (lessonLock(db, lesson.id).locked) throw new ChatError('This lesson is still locked', 'locked', 'lesson_locked');
+    if (lessonLock(db, deps.userId, lesson.id).locked) throw new ChatError('This lesson is still locked', 'locked', 'lesson_locked');
     const context = exerciseId
       ? exerciseContext(lesson.id, exerciseId)
       : practice

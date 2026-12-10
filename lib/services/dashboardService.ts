@@ -22,16 +22,17 @@ export function createDashboardService(db: Database.Database, deps: { userId: st
     const { activeTrack, activeLevel, uiLanguage } = profiles.getProfile();
     const today = localDate(now());
     const queue = await progress.getDailyQueue(today);
-    const gating = loadLevelGating(db, activeTrack, activeLevel);
+    const gating = loadLevelGating(db, deps.userId, activeTrack, activeLevel);
 
     // Most recently attempted unfinished lesson in the active level's ranked milestones that is still open; never a locked one.
     const recent = db
       .prepare(
         `SELECT a.lesson_id FROM lesson_attempts a
-         WHERE a.source = 'lesson' AND NOT EXISTS (SELECT 1 FROM lesson_completions c WHERE c.lesson_id = a.lesson_id)
+         WHERE a.user_id = ? AND a.source = 'lesson'
+           AND NOT EXISTS (SELECT 1 FROM lesson_completions c WHERE c.user_id = a.user_id AND c.lesson_id = a.lesson_id)
          GROUP BY a.lesson_id ORDER BY MAX(a.id) DESC`
       )
-      .all() as { lesson_id: string }[];
+      .all(deps.userId) as { lesson_id: string }[];
     const inLevel = new Set(gating.milestones.flatMap((m) => m.lessonIds));
     const open = recent.find((r) => inLevel.has(r.lesson_id) && !gating.isLessonLocked(r.lesson_id));
     const continueLesson = open
@@ -53,8 +54,10 @@ export function createDashboardService(db: Database.Database, deps: { userId: st
     const counts = new Map(
       (
         db
-          .prepare('SELECT answered_on AS date, COUNT(*) AS count FROM lesson_attempts WHERE answered_on BETWEEN ? AND ? GROUP BY answered_on')
-          .all(start, today) as { date: string; count: number }[]
+          .prepare(
+            'SELECT answered_on AS date, COUNT(*) AS count FROM lesson_attempts WHERE user_id = ? AND answered_on BETWEEN ? AND ? GROUP BY answered_on'
+          )
+          .all(deps.userId, start, today) as { date: string; count: number }[]
       ).map((r) => [r.date, r.count])
     );
     const activity = Array.from({ length: ACTIVITY_DAYS }, (_, i) => {

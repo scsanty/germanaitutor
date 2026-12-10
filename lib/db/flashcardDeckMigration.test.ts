@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import { createDbClient } from './client';
 import { runMigrations } from './schema';
 import { seedTutoringCurriculum, scheduleReview } from '@/test/tutoringFixtures';
+import { testUser } from '@/test/users';
 
 function setup() {
   const db = createDbClient(':memory:');
@@ -60,8 +61,8 @@ describe('migrateFlashcardReviewsToDeck', () => {
   // S6 and S8: the key drops the "(pl.)" note, so a not-started starter word is reused, activated, and takes the card's review state.
   it('merges a card into an existing deck item with the same key', () => {
     const db = setup();
-    db.exec(`INSERT INTO vocabulary_items (lemma, lemma_key, meaning_en, level, source, source_ref, status, created_at)
-      VALUES ('die Lebensmittel', 'die lebensmittel', 'groceries', 'A1', 'starter', 'A1:3', 'not_started', '2026-09-01T10:00:00.000Z')`);
+    db.exec(`INSERT INTO vocabulary_items (user_id, lemma, lemma_key, meaning_en, level, source, source_ref, status, created_at)
+      VALUES ('${testUser(db)}', 'die Lebensmittel', 'die lebensmittel', 'groceries', 'A1', 'starter', 'A1:3', 'not_started', '2026-09-01T10:00:00.000Z')`);
     scheduleReview(db, 'a1-greet__ex3', '2026-10-05');
     runMigrations(db);
     expect(deck(db)).toEqual([
@@ -73,11 +74,11 @@ describe('migrateFlashcardReviewsToDeck', () => {
     const db = setup();
     const { lastInsertRowid } = db
       .prepare(
-        "INSERT INTO vocabulary_items (lemma, lemma_key, meaning_en, source, source_ref, status, created_at) VALUES ('der Hund', 'der hund', 'dog', 'manual', NULL, 'learning', '2026-09-01T10:00:00.000Z')"
+        "INSERT INTO vocabulary_items (user_id, lemma, lemma_key, meaning_en, source, source_ref, status, created_at) VALUES (?, 'der Hund', 'der hund', 'dog', 'manual', NULL, 'learning', '2026-09-01T10:00:00.000Z')"
       )
-      .run();
+      .run(testUser(db));
     db.prepare(
-      "INSERT INTO vocabulary_srs_state (item_id, repetitions, ease_factor, interval_days, next_due_at, updated_at) VALUES (?, 5, 2.7, 40, '2026-12-01', '2026-09-01T10:00:00.000Z')"
+      "INSERT INTO vocabulary_srs_state (user_id, item_id, repetitions, ease_factor, interval_days, next_due_at, updated_at) VALUES ('test-user', ?, 5, 2.7, 40, '2026-12-01', '2026-09-01T10:00:00.000Z')"
     ).run(lastInsertRowid);
     scheduleReview(db, 'a1-greet__ex2', '2026-10-03');
     runMigrations(db);
@@ -112,5 +113,42 @@ describe('migrateFlashcardReviewsToDeck', () => {
     expect(() => runMigrations(db)).toThrow('blocked');
     expect(db.prepare('SELECT COUNT(*) AS n FROM vocabulary_items').get()).toEqual({ n: 0 });
     expect(db.prepare('SELECT COUNT(*) AS n FROM exercise_srs_state').get()).toEqual({ n: 1 });
+  });
+
+  // Task 4 M1 (carried to Task 6): each review moves into its own user's deck, also once user_id is NOT NULL.
+  it("moves each user's review into that user's own deck", () => {
+    const db = setup();
+    const anna = testUser(db, { id: 'anna' });
+    const ben = testUser(db, { id: 'ben' });
+    runMigrations(db); // users exist, so user_id becomes NOT NULL everywhere
+    scheduleReview(db, 'a1-greet__ex2', '2026-10-03', anna);
+    scheduleReview(db, 'a1-greet__ex2', '2026-10-07', ben);
+    expect(() => runMigrations(db)).not.toThrow();
+    const owned = db
+      .prepare(
+        `SELECT i.user_id AS item_user, s.user_id AS state_user, i.lemma, s.next_due_at
+         FROM vocabulary_items i JOIN vocabulary_srs_state s ON s.item_id = i.id ORDER BY i.user_id`
+      )
+      .all();
+    expect(owned).toEqual([
+      { item_user: anna, state_user: anna, lemma: 'der Hund', next_due_at: '2026-10-03' },
+      { item_user: ben, state_user: ben, lemma: 'der Hund', next_due_at: '2026-10-07' },
+    ]);
+    expect(db.prepare('SELECT COUNT(*) AS n FROM exercise_srs_state').get()).toEqual({ n: 0 });
+  });
+
+  it("merges a user's review only into that user's existing item", () => {
+    const db = setup();
+    const anna = testUser(db, { id: 'anna' });
+    const ben = testUser(db, { id: 'ben' });
+    db.prepare(
+      "INSERT INTO vocabulary_items (user_id, lemma, lemma_key, meaning_en, source, status, created_at) VALUES (?, 'der Hund', 'der hund', 'dog', 'manual', 'not_started', 'now')"
+    ).run(anna);
+    scheduleReview(db, 'a1-greet__ex2', '2026-10-07', ben);
+    runMigrations(db);
+    expect(db.prepare('SELECT user_id, status FROM vocabulary_items ORDER BY user_id').all()).toEqual([
+      { user_id: anna, status: 'not_started' },
+      { user_id: ben, status: 'learning' },
+    ]);
   });
 });

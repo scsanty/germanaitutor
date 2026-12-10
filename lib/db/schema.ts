@@ -186,7 +186,6 @@ export function runMigrations(db: Database.Database): void {
     migrateBilingualColumns(db);
     migrateProfilePreferences(db);
     migrateFreestyle(db);
-    migrateFlashcardReviewsToDeck(db);
     migrateExerciseTypeCheck(db, EXERCISE_TYPES);
     migrateTeilAttemptColumns(db);
     migrateTeilAttemptKindCheck(db);
@@ -196,6 +195,10 @@ export function runMigrations(db: Database.Database): void {
     migratePlacementServedIds(db);
     // Accounts (B8): last, so the older rebuilds above (which know no user_id) have already run.
     migrateUserScope(db);
+    // Task 6 (T4 M1): after migrateUserScope, so every table has user_id and each review moves into its own user's
+    // deck; before the NOT NULL step, so a review from before Accounts (no user) moves first and is then given away
+    // together with its deck item.
+    migrateFlashcardReviewsToDeck(db);
     enforceUserIdNotNull(db);
     // Accounts (Task 5): roles replace the shared admin password, so its hash goes.
     db.exec('DROP TABLE IF EXISTS admin_auth');
@@ -287,11 +290,12 @@ function migrateFreestyle(db: Database.Database): void {
 // Freestyle spec (B1): existing reviews of vocabulary-lesson flashcards move into the vocabulary deck
 // with their state (due date, interval, ease, repetitions), and leave the Daily Queue. Idempotent:
 // a moved card has no exercise review left, so a second run finds nothing. Runs inside the
-// `runMigrations` transaction, so a failure leaves both tables as they were.
+// `runMigrations` transaction, so a failure leaves both tables as they were. Task 6: per user (a review's user_id,
+// NULL for a row from before Accounts).
 function migrateFlashcardReviewsToDeck(db: Database.Database): void {
   const rows = db
     .prepare(
-      `SELECT s.exercise_id, s.repetitions, s.ease_factor, s.interval_days, s.next_due_at, s.updated_at, e.content
+      `SELECT s.user_id, s.exercise_id, s.repetitions, s.ease_factor, s.interval_days, s.next_due_at, s.updated_at, e.content
        FROM exercise_srs_state s
        JOIN exercises e ON e.id = s.exercise_id
        JOIN lessons l ON l.id = e.lesson_id
@@ -305,8 +309,9 @@ function migrateFlashcardReviewsToDeck(db: Database.Database): void {
     next_due_at: string;
     updated_at: string;
     content: string;
+    user_id: string | null;
   }[];
-  const remove = db.prepare('DELETE FROM exercise_srs_state WHERE exercise_id = ?');
+  const remove = db.prepare('DELETE FROM exercise_srs_state WHERE exercise_id = ? AND user_id IS ?');
   for (const row of rows) {
     let parsed: { front?: unknown; back?: unknown } | null;
     try {
@@ -317,14 +322,14 @@ function migrateFlashcardReviewsToDeck(db: Database.Database): void {
     const front = parsed?.front;
     const back = parsed?.back;
     if (typeof front !== 'string' || !front.trim() || typeof back !== 'string') continue; // broken content stays a review
-    upsertLessonCard(db, {
+    upsertLessonCard(db, row.user_id, {
       ...lessonCardLemma(front),
       meaningEn: back,
       exerciseId: row.exercise_id,
       state: { repetitions: row.repetitions, easeFactor: row.ease_factor, intervalDays: row.interval_days, nextDueAt: row.next_due_at },
       at: row.updated_at,
     });
-    remove.run(row.exercise_id);
+    remove.run(row.exercise_id, row.user_id);
   }
 }
 

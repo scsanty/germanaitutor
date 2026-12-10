@@ -1,5 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
 import { createDbClient } from '../db/client';
+import { testUser } from '@/test/users';
 import { readFormat } from '../exam/formats';
 import { LESSON_LETTER_RUBRIC, type WritingRubric } from '../writing/rubric';
 import type { LetterContent, LetterTask } from '../tasks/letter';
@@ -34,6 +35,7 @@ const telcRubric = readFormat('telc-b1')!.parts.find((p) => p.id === 'schreiben'
 
 function setup(result: AiResult = { ok: true, text: reply }) {
   const db = createDbClient(':memory:');
+  testUser(db, { id: 'u1' });
   const generate = vi.fn<(request: AiRequest) => Promise<AiResult>>().mockResolvedValue(result);
   const rows = (sql: string) => db.prepare(sql).all();
   return { db, generate, rows };

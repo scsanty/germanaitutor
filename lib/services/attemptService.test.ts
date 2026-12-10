@@ -154,7 +154,7 @@ describe('attemptService.recordAttempt', () => {
   it('stores feedback in both languages', async () => {
     const grade = vi.fn<GradeFreeText>().mockResolvedValue({ ok: true, result: 'almost', feedback: { en: 'Good.', de: 'Gut.' } });
     const { db, service } = setup({ grade });
-    db.prepare("INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('a1-greet', '2026-09-20T10:00:00.000Z')").run();
+    db.prepare("INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES ('test-user', 'a1-greet', '2026-09-20T10:00:00.000Z')").run();
     const outcome = await service.recordAttempt('a1-sein__ex10', { type: 'free_text', text: 'Ich bin mude.' }, 'lesson');
     expect(outcome.feedback).toEqual({ en: 'Good.', de: 'Gut.' });
     const row = db.prepare('SELECT ai_feedback FROM lesson_attempts ORDER BY id DESC LIMIT 1').get() as { ai_feedback: string };
@@ -383,7 +383,7 @@ describe('attemptService and the vocabulary deck', () => {
     const { db, service, srs } = setup();
     db.exec(`UPDATE exercises SET content = '{"front":"","back":"the dog"}' WHERE id = 'a1-greet__ex2'`);
     db.prepare(
-      "INSERT INTO lesson_attempts (exercise_id, lesson_id, source, result, answer_text, answered_at, answered_on) VALUES ('a1-greet__ex2', 'a1-greet', 'lesson', 'correct', 'x', '2026-09-24T08:00:00.000Z', '2026-09-24')"
+      "INSERT INTO lesson_attempts (user_id, exercise_id, lesson_id, source, result, answer_text, answered_at, answered_on) VALUES ('test-user', 'a1-greet__ex2', 'a1-greet', 'lesson', 'correct', 'x', '2026-09-24T08:00:00.000Z', '2026-09-24')"
     ).run();
     await service.recordAttempt('a1-greet__ex1', right, 'lesson');
     expect(srs('a1-greet__ex2')).toEqual({ repetitions: 1, interval_days: 3, next_due_at: '2026-09-27' });

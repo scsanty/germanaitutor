@@ -304,7 +304,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     if (result.passed) return result;
     const weak = parts.map((p) => ({ partId: p.partId, title: p.title, percent: p.points > 0 ? Math.round(((p.score ?? 0) / p.points) * 100) : 0 }));
     const language = createProfileService(db, { userId: deps.userId }).getProfile().uiLanguage;
-    const mistakes = createErrorLogService(db, { now: clock }).topMistakeItems({ since: new Date(row.started_at), track: format.track, level: format.level, language });
+    const mistakes = createErrorLogService(db, { userId: deps.userId, now: clock }).topMistakeItems({ since: new Date(row.started_at), track: format.track, level: format.level, language });
     return { ...result, focus: focusPoints(weak, mistakes) };
   }
 
