@@ -1,5 +1,6 @@
 import type Database from 'better-sqlite3';
 import { assignUnownedRows, PER_USER_TABLES, USER_ID_COLUMN } from './userScope';
+import { removeDuplicateRows } from './duplicateRows';
 import { REKEYED_TABLES, UNOWNED_ROW_INDEXES, unownedIndexSql, USER_SCOPE_INDEXES } from './userScopeSchema';
 
 // Preflight B8: the per-user migration, in two stages. Both run inside runMigrations' transaction with foreign keys
@@ -52,15 +53,25 @@ export function rebuildTable(db: Database.Database, table: string, createSql: st
   for (const sql of indexes) db.exec(sql);
 }
 
-// B8: a rebuild must not break a link. Only links into the rebuilt tables, or to a user, are fatal; an unrelated older
-// orphan is logged, as in migrateExerciseTypeCheck (S4), so it can't stop the app from starting.
-function checkForeignKeys(db: Database.Database, rebuilt: string[]): void {
-  const fatalParents = new Set([...rebuilt, 'user']);
-  const rows = db.pragma('foreign_key_check') as { table: string; rowid: number; parent: string }[];
-  const fatal = rows.filter((r) => fatalParents.has(r.parent));
-  const unrelated = rows.filter((r) => !fatalParents.has(r.parent));
-  if (unrelated.length > 0) console.warn(`Ignoring ${unrelated.length} older foreign key problem(s): ${JSON.stringify(unrelated)}`);
-  if (fatal.length > 0) throw new Error(`Foreign key problems after the per-user migration: ${JSON.stringify(fatal)}`);
+type FkProblem = { table: string; rowid: number; parent: string; fkid: number };
+const fkProblems = (db: Database.Database) => db.pragma('foreign_key_check') as FkProblem[];
+const fkKey = (p: FkProblem) => `${p.table}:${p.rowid}:${p.parent}:${p.fkid}`;
+
+// B8: "run PRAGMA foreign_key_check after the rebuilds and throw on any violation". A rebuild that breaks a link is a
+// migration bug, and throwing rolls the whole runMigrations transaction back, so the data stays exactly as before the
+// start (nothing half-migrated) and the next start retries. Only problems the migration itself created are fatal
+// (diffed against `before`): an older broken link is logged, as in migrateExerciseTypeCheck (S4), because throwing on
+// it would stop the app from starting for good, which is B8's own "cost if wrong" (review M4).
+function checkForeignKeys(db: Database.Database, before: FkProblem[]): void {
+  const old = new Set(before.map(fkKey));
+  const rows = fkProblems(db);
+  const created = rows.filter((r) => !old.has(fkKey(r)));
+  const older = rows.filter((r) => old.has(fkKey(r)));
+  if (older.length > 0) console.warn(`Ignoring ${older.length} older foreign key problem(s): ${JSON.stringify(older)}`);
+  if (created.length > 0) {
+    console.error(`The per-user migration would break ${created.length} link(s); rolled back: ${JSON.stringify(created)}`);
+    throw new Error(`Foreign key problems after the per-user migration: ${JSON.stringify(created)}`);
+  }
 }
 
 export function migrateUserScope(db: Database.Database): void {
@@ -68,12 +79,9 @@ export function migrateUserScope(db: Database.Database): void {
     if (table in REKEYED_TABLES) continue;
     if (!tableInfo(db, table).some((c) => c.name === 'user_id')) db.exec(`ALTER TABLE ${table} ADD COLUMN ${USER_ID_COLUMN}`);
   }
-  const rebuilt: string[] = [];
-  for (const [table, ddl] of Object.entries(REKEYED_TABLES)) {
-    if (tableSql(db, table)?.includes('user_id')) continue;
-    rebuildTable(db, table, ddl);
-    rebuilt.push(table);
-  }
+  const toRebuild = Object.entries(REKEYED_TABLES).filter(([table]) => !tableSql(db, table)?.includes('user_id'));
+  const before = toRebuild.length > 0 ? fkProblems(db) : [];
+  for (const [table, ddl] of toRebuild) rebuildTable(db, table, ddl);
   for (const [name, sql] of Object.entries(USER_SCOPE_INDEXES)) {
     const current = indexSql(db, name);
     if (current !== undefined && !current.includes('user_id')) db.exec(`DROP INDEX ${name}`);
@@ -82,7 +90,7 @@ export function migrateUserScope(db: Database.Database): void {
   for (const [name, { table }] of Object.entries(UNOWNED_ROW_INDEXES)) {
     if (userIdNullable(db, table)) db.exec(unownedIndexSql(name));
   }
-  if (rebuilt.length > 0) checkForeignKeys(db, rebuilt);
+  if (toRebuild.length > 0) checkForeignKeys(db, before);
 }
 
 function earliestOwner(db: Database.Database): string {
@@ -95,14 +103,16 @@ function earliestOwner(db: Database.Database): string {
 export function enforceUserIdNotNull(db: Database.Database): void {
   const pending = PER_USER_TABLES.filter((t) => userIdNullable(db, t));
   if (pending.length === 0 || !db.prepare('SELECT 1 FROM "user" LIMIT 1').get()) return;
+  const before = fkProblems(db);
   const owner = earliestOwner(db);
   const { assigned, duplicates } = assignUnownedRows(db, owner, { strict: false });
   if (Object.keys(assigned).length > 0) {
     console.warn(`Gave rows without a user to their parent row's user, else the earliest Owner (${owner}): ${JSON.stringify(assigned)}`);
   }
-  for (const table of Object.keys(duplicates)) db.exec(`DELETE FROM ${table} WHERE user_id IS NULL`);
   if (Object.keys(duplicates).length > 0) {
-    console.warn(`Deleted rows without a user that repeat a row their new user already has: ${JSON.stringify(duplicates)}`);
+    // Review M2: the removed rows themselves are logged, so they can be restored by hand.
+    const removed = removeDuplicateRows(db, owner, Object.keys(duplicates));
+    console.warn(`Removed rows without a user that repeat a row their new user already has (children moved to the kept row): ${JSON.stringify(removed)}`);
   }
   for (const name of Object.keys(UNOWNED_ROW_INDEXES)) db.exec(`DROP INDEX IF EXISTS ${name}`);
   for (const table of pending) {
@@ -111,5 +121,5 @@ export function enforceUserIdNotNull(db: Database.Database): void {
     if (notNull === sql) throw new Error(`Unexpected user_id definition in ${table}; cannot make it NOT NULL`);
     rebuildTable(db, table, notNull);
   }
-  checkForeignKeys(db, [...pending]);
+  checkForeignKeys(db, before);
 }

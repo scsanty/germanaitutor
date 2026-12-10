@@ -228,3 +228,73 @@ describe('per-user keys', () => {
     expect(db.prepare('SELECT display_name FROM profile WHERE user_id = ?').get(user.id)).toEqual({ display_name: 'Ben' });
   });
 });
+
+// Fix round 1 (I1): a stray parent row that repeats one the Owner has is removed with foreign keys OFF, so its
+// children must move to the kept row (or go, where their own key forbids it), or the app could never start again.
+describe('the NOT NULL step with duplicated parent rows', () => {
+  const ownerDb = async () => {
+    const db = openSingleUserDb();
+    runMigrations(db);
+    const { userId } = await setupOwner({ email: 'anna@example.com', password: 'a long password', name: 'Anna' }, db);
+    return { db, userId };
+  };
+
+  it('moves a stray word’s answers to the Owner’s word, drops its review state (the Owner has one), and starts again', async () => {
+    const { db, userId } = await ownerDb();
+    const stray = Number(
+      db.prepare("INSERT INTO vocabulary_items (lemma, lemma_key, meaning_en, source, status, created_at) VALUES ('Haus', 'haus', 'home', 'manual', 'learning', 'later')").run().lastInsertRowid,
+    );
+    db.prepare("INSERT INTO vocabulary_srs_state (item_id, repetitions, ease_factor, interval_days, next_due_at, updated_at) VALUES (?, 7, 2.5, 9, 'x', 'x')").run(stray);
+    const answer = db.prepare("INSERT INTO vocabulary_answers (item_id, rating, answered_on, answered_at) VALUES (?, ?, 'd', 'later')");
+    answer.run(stray, 'sort_of');
+    answer.run(stray, 'didnt_know');
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    runMigrations(db);
+    expect(db.prepare("SELECT id, user_id, meaning_en FROM vocabulary_items WHERE lemma_key = 'haus'").all()).toEqual([{ id: 1, user_id: userId, meaning_en: 'house' }]);
+    expect(db.prepare('SELECT item_id, repetitions FROM vocabulary_srs_state').all()).toEqual([{ item_id: 1, repetitions: 1 }]);
+    expect(db.prepare('SELECT item_id, rating, user_id FROM vocabulary_answers ORDER BY id').all()).toEqual([
+      { item_id: 1, rating: 'knew', user_id: userId },
+      { item_id: 1, rating: 'sort_of', user_id: userId },
+      { item_id: 1, rating: 'didnt_know', user_id: userId },
+    ]);
+    expect(db.pragma('foreign_key_check')).toEqual([]);
+    // Review M2: the removed rows themselves are in the log.
+    expect(warn.mock.calls.flat().join(' ')).toMatch(/"meaning_en":"home"/);
+    expect(warn.mock.calls.flat().join(' ')).toMatch(/"repetitions":7/);
+    const sql = schemaSql(db);
+    runMigrations(db);
+    expect(schemaSql(db)).toEqual(sql);
+    expect(userIdColumn(db, 'vocabulary_items')).toMatchObject({ notnull: 1 });
+  });
+
+  it('moves a stray open session’s messages into the Owner’s open session of that mode', async () => {
+    const { db, userId } = await ownerDb();
+    const stray = Number(db.prepare("INSERT INTO freestyle_sessions (mode, level, started_at) VALUES ('conversation', 'B1', 'later')").run().lastInsertRowid);
+    const message = db.prepare("INSERT INTO freestyle_messages (session_id, role, content, created_at) VALUES (?, 'user', ?, 'later')");
+    message.run(stray, 'eins');
+    message.run(stray, 'zwei');
+    vi.spyOn(console, 'warn').mockImplementation(() => {});
+    runMigrations(db);
+    expect(db.prepare('SELECT id, user_id FROM freestyle_sessions').all()).toEqual([{ id: 1, user_id: userId }]);
+    expect(db.prepare('SELECT session_id, content FROM freestyle_messages ORDER BY id').all()).toEqual([
+      { session_id: 1, content: 'hallo' },
+      { session_id: 1, content: 'eins' },
+      { session_id: 1, content: 'zwei' },
+    ]);
+    expect(db.pragma('foreign_key_check')).toEqual([]);
+    runMigrations(db);
+    expect(userIdColumn(db, 'freestyle_sessions')).toMatchObject({ notnull: 1 });
+    expect(count(db, 'SELECT COUNT(*) AS n FROM freestyle_messages')).toBe(3);
+  });
+
+  it('starts despite an older broken link that the migration did not make (review M4), and says so', () => {
+    const db = openSingleUserDb();
+    db.pragma('foreign_keys = OFF');
+    db.prepare("INSERT INTO vocabulary_answers (item_id, rating, answered_on, answered_at) VALUES (999, 'knew', 'd', 'old')").run();
+    db.pragma('foreign_keys = ON');
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    expect(() => runMigrations(db)).not.toThrow();
+    expect(userIdColumn(db, 'vocabulary_items')).toBeDefined();
+    expect(warn.mock.calls.flat().join(' ')).toMatch(/older foreign key problem/);
+  });
+});
