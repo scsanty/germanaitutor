@@ -7,6 +7,7 @@ import { getSpeechProvider, getSpeechUrl } from '../speech/speechProvider';
 import { runHealthCheck } from './healthCheck';
 import { runContentCheck } from './contentCheck';
 import { CLIP_MAX_AGE_HOURS } from '../speech/clips';
+import { purgeUnverified } from '../services/accountService';
 import { sharedSpeechAvailability } from '../speech/speechAvailability';
 
 const started = Symbol.for('nadoch.worker');
@@ -56,6 +57,11 @@ export function startBackgroundWorker(getDb: () => Database.Database): void {
       createSpeechClipService(db).cleanupOlderThan(CLIP_MAX_AGE_HOURS); // recordings and transcripts live at most 6 h
     } catch (err) {
       console.error('Speech clip cleanup failed:', err); // never skips the health check below
+    }
+    try {
+      purgeUnverified(db); // sign-ups never verified within the 24 h link window (Task 3 review I2)
+    } catch (err) {
+      console.error('Unverified account purge failed:', err);
     }
     const url = getSpeechUrl(db);
     const ok = await runHealthCheck(getSpeechProvider(db), createNotificationService(db), url);

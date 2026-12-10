@@ -2,8 +2,8 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { render, screen, fireEvent, waitFor, within } from '@testing-library/react';
 import { UsersAdmin } from './UsersAdmin';
 
-const OWNER = { id: 'o1', email: 'owner@example.com', name: 'Olga', roles: ['content_admin', 'owner', 'student'], disabled: false, lastSignIn: '2026-12-05T10:00:00.000Z', createdAt: '' };
-const SAM = { id: 's1', email: 'sam@example.com', name: 'Sam', roles: ['student'], disabled: false, lastSignIn: null, createdAt: '' };
+const OWNER = { id: 'o1', email: 'owner@example.com', name: 'Olga', roles: ['content_admin', 'owner', 'student'], verified: true, disabled: false, lastSignIn: '2026-12-05T10:00:00.000Z', createdAt: '' };
+const SAM = { id: 's1', email: 'sam@example.com', name: 'Sam', roles: ['student'], verified: false, disabled: false, lastSignIn: null, createdAt: '' };
 const INVITE = { id: 'i1', email: 'ben@example.com', roles: ['student'], createdAt: '', expiresAt: '2026-12-17T00:00:00.000Z' };
 
 let state: { users: unknown[]; invites: unknown[]; signup: { open: boolean; emailSetUp: boolean } };
@@ -37,6 +37,8 @@ describe('UsersAdmin', () => {
     expect(within(sam).getByLabelText('Owner for sam@example.com')).not.toBeChecked();
     expect(within(sam).getByLabelText('Student for sam@example.com')).toBeDisabled();
     expect(within(sam).getByText('Never')).toBeInTheDocument();
+    expect(within(sam).getByText('Unverified')).toBeInTheDocument();
+    expect(within(owner).queryByText('Unverified')).toBeNull();
   });
 
   it('grants a role with a PATCH, and shows the server refusal for the last Owner', async () => {

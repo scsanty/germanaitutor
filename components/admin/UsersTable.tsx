@@ -66,7 +66,12 @@ export function UsersTable({ users, selfId, busy, onAction }: { users: AdminUser
                   </label>
                 </div>
               </td>
-              <td className={TD}>{u.disabled ? <Badge variant="destructive">Disabled</Badge> : <Badge variant="secondary">Active</Badge>}</td>
+              <td className={TD}>
+                <div className="flex flex-wrap gap-1">
+                  {u.disabled ? <Badge variant="destructive">Disabled</Badge> : <Badge variant="secondary">Active</Badge>}
+                  {!u.verified && <Badge variant="outline">Unverified</Badge>}
+                </div>
+              </td>
               <td className={`${TD} whitespace-nowrap`}>{when(u.lastSignIn)}</td>
               <td className={TD}>
                 {u.id !== selfId && (

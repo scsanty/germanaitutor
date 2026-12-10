@@ -9,6 +9,7 @@ import { saveSmtpSettings } from '@/lib/services/mailService';
 import { createInvite } from '@/lib/services/inviteService';
 import type { Role } from '@/lib/auth/roles';
 import { createTestUser } from './users';
+import { resetSignupLimits } from '@/lib/auth/signupLimits';
 
 // Shared by the sign-up, open sign-up and disabled-user tests (plan 8 Task 3): a temp data folder per test, a fake
 // SMTP transport (N1), and helpers over the real Better Auth instance.
@@ -20,6 +21,7 @@ export function useAuthHarness(prefix: string): void {
     dir = mkdtempSync(join(tmpdir(), prefix));
     process.env.GAIT_DATA_DIR = dir;
     sendMail.mockClear();
+    resetSignupLimits();
     setAuthMailDeps({ createTransport: (() => ({ sendMail })) as never });
   });
   afterEach(() => {

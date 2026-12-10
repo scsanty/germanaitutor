@@ -12,6 +12,7 @@ import { appUrl, isProduction } from './appUrl';
 import { assertEmailSetUp, sendSignInLinkEmail, sendVerificationLinkEmail } from './authEmail';
 import { googleCredentials } from './providers';
 import { claimSignupGate, currentSignupGate, finishSignup } from './signupGate';
+import { takeVerificationMail } from './signupLimits';
 import { isDisabled, isSignupOpen } from '@/lib/services/userAdminService';
 import { MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH } from './rules';
 
@@ -71,9 +72,10 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
       // a sign-up gate, and user.create.before refuses every other creation.
     },
     emailVerification: {
-      // An account created verified (N6) needs no link: nothing is sent, so a sign-up never fails on SMTP.
+      // An account created verified (N6) needs no link: nothing is sent, so a sign-up never fails on SMTP. At most
+      // one link per address per cooldown (review I1), whether from a sign-up or Resend; the answer is the same.
       sendVerificationEmail: async ({ user, token }) => {
-        if (!user.emailVerified) await sendVerificationLinkEmail(user.email, token);
+        if (!user.emailVerified && takeVerificationMail(user.email)) await sendVerificationLinkEmail(user.email, token);
       },
       sendOnSignUp: true,
       autoSignInAfterVerification: true,

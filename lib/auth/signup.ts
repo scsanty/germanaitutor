@@ -1,11 +1,13 @@
 import { APIError } from 'better-auth/api';
 import { getDb } from '@/lib/db/client';
+import { purgeUnverified, replaceUnverified } from '@/lib/services/accountService';
 import { consumeInvite, findInvite, type InviteStatus } from '@/lib/services/inviteService';
 import { isEmailSetUp } from '@/lib/services/mailService';
 import { isSignupOpen } from '@/lib/services/userAdminService';
 import { getAuth } from './auth';
 import { SetupInputError, validateAccountInput } from './setup';
 import { runSignupGate, type SignupGate } from './signupGate';
+import { clientIp, takeOpenSignup } from './signupLimits';
 
 export type SignupError =
   | 'signup_closed' | 'invite_invalid' | 'invite_used' | 'invite_expired' | 'invite_email_mismatch' | 'email_taken' | 'failed';
@@ -36,6 +38,7 @@ export async function signUp(
     throw err;
   }
   const db = getDb();
+  purgeUnverified(db); // lazily, besides the worker's tick (review I2)
   const token = typeof input.invite === 'string' ? input.invite.trim() : '';
   let gate: SignupGate;
   if (token) {
@@ -51,9 +54,14 @@ export async function signUp(
     gate = { email: account.email, mode: 'invite', inviteId: invite.id, roles: invite.roles, verified: invite.email !== null || !isEmailSetUp(db) };
   } else {
     if (!isSignupOpen(db)) return { ok: false, error: 'signup_closed' };
+    // Review I1: the global hourly cap, the per-address cooldown and (Task 11) the per-IP cap. A hit gets the same
+    // answer as a normal open sign-up, so it says nothing about the address.
+    if (!takeOpenSignup(account.email, clientIp(headers))) return { ok: true, status: 'verify' };
     gate = { email: account.email, mode: 'open', roles: ['student'], verified: false };
   }
 
+  // An address held only by an unverified account is taken over by this sign-up (review I2).
+  replaceUnverified(db, account.email);
   try {
     await runSignupGate(gate, () => getAuth().api.signUpEmail({ body: account, headers }));
   } catch (err) {

@@ -14,3 +14,21 @@ export function deleteUser(db: Database.Database, userId: string): void {
     db.prepare('DELETE FROM "user" WHERE id = ?').run(userId);
   }).immediate();
 }
+
+// Task 3 review I2. Better Auth's verification links last 24 h (lib/auth/auth.ts emailVerification.expiresIn); an
+// account still unverified after that can never be verified by its link, so it is removed: by the worker's health
+// tick and lazily at each sign-up. Nobody could ever sign in to it (sign-in needs a verified email).
+export const VERIFICATION_WINDOW_MS = 24 * 60 * 60_000;
+
+export function purgeUnverified(db: Database.Database, now = new Date()): number {
+  const cutoff = new Date(now.getTime() - VERIFICATION_WINDOW_MS).toISOString();
+  return db.prepare('DELETE FROM "user" WHERE emailVerified = 0 AND createdAt < ?').run(cutoff).changes;
+}
+
+// A new sign-up or invite for an address held only by an unverified account replaces it (review I2): the pending
+// account, its password, sessions and passkeys go (cascade), and the new account gets a new id, so every link
+// mailed for the old one is refused (Better Auth binds the verification token to the user id). A squatter can't
+// keep an address, and the person who owns the mailbox verifies the account with their own password.
+export function replaceUnverified(db: Database.Database, email: string): boolean {
+  return db.prepare('DELETE FROM "user" WHERE email = ? AND emailVerified = 0').run(email).changes > 0;
+}

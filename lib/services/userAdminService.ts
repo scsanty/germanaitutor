@@ -25,20 +25,20 @@ export class UserAdminError extends Error {
   }
 }
 
-export type AdminUser = { id: string; email: string; name: string; roles: Role[]; disabled: boolean; lastSignIn: string | null; createdAt: string };
+export type AdminUser = { id: string; email: string; name: string; roles: Role[]; verified: boolean; disabled: boolean; lastSignIn: string | null; createdAt: string };
 
 export function listUsers(db: Database.Database): AdminUser[] {
   const rows = db
     .prepare(
-      `SELECT u.id, u.email, u.name, u.createdAt,
+      `SELECT u.id, u.email, u.name, u.createdAt, u.emailVerified,
               (SELECT group_concat(role) FROM user_roles r WHERE r.user_id = u.id) AS roles,
               EXISTS (SELECT 1 FROM user_status st WHERE st.user_id = u.id) AS disabled,
               (SELECT MAX(s.createdAt) FROM session s WHERE s.userId = u.id) AS lastSignIn
        FROM "user" u ORDER BY u.createdAt, u.email`,
     )
-    .all() as { id: string; email: string; name: string; createdAt: string; roles: string | null; disabled: number; lastSignIn: string | null }[];
+    .all() as { id: string; email: string; name: string; createdAt: string; emailVerified: number; roles: string | null; disabled: number; lastSignIn: string | null }[];
   return rows.map((r) => ({
-    id: r.id, email: r.email, name: r.name, createdAt: r.createdAt, lastSignIn: r.lastSignIn, disabled: r.disabled === 1,
+    id: r.id, email: r.email, name: r.name, createdAt: r.createdAt, lastSignIn: r.lastSignIn, disabled: r.disabled === 1, verified: r.emailVerified === 1,
     roles: (r.roles ?? '').split(',').filter(isRole).sort(),
   }));
 }
@@ -51,10 +51,12 @@ export const isDisabled = (db: Database.Database, userId: string): boolean =>
 
 const userExists = (db: Database.Database, userId: string) => db.prepare('SELECT 1 FROM "user" WHERE id = ?').get(userId) !== undefined;
 
-// Owners who can still sign in, other than `excluding`.
+// Owners who can still sign in (verified, not disabled), other than `excluding`.
 export function otherActiveOwners(db: Database.Database, excluding: string): number {
   const row = db
-    .prepare(`SELECT COUNT(*) AS n FROM user_roles r WHERE r.role = 'owner' AND r.user_id <> ? AND NOT EXISTS (SELECT 1 FROM user_status st WHERE st.user_id = r.user_id)`)
+    .prepare(`SELECT COUNT(*) AS n FROM user_roles r JOIN "user" u ON u.id = r.user_id
+      WHERE r.role = 'owner' AND r.user_id <> ? AND u.emailVerified = 1
+        AND NOT EXISTS (SELECT 1 FROM user_status st WHERE st.user_id = r.user_id)`)
     .get(excluding) as { n: number };
   return row.n;
 }

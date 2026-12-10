@@ -9,6 +9,7 @@ import { createTestUser } from '@/test/users';
 import { getAuth } from './auth';
 import { setAuthMailDeps, verificationUrl } from './authEmail';
 import { appUrl } from './appUrl';
+import { resetSignupLimits } from './signupLimits';
 
 // Magic links and email verification (plan 8 Task 2), through Better Auth's real endpoints with a fake SMTP
 // transport (N1): nothing leaves the machine.
@@ -20,6 +21,7 @@ beforeEach(() => {
   dir = mkdtempSync(join(tmpdir(), 'gait-authflows-'));
   process.env.GAIT_DATA_DIR = dir;
   sendMail.mockClear();
+  resetSignupLimits(); // the per-address mail cooldown (Task 3 review I1) must not carry between tests
   setAuthMailDeps({ createTransport: (() => ({ sendMail })) as never });
 });
 
