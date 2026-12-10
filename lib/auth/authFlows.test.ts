@@ -7,7 +7,8 @@ import { closeDb, getDb } from '@/lib/db/client';
 import { saveSmtpSettings } from '@/lib/services/mailService';
 import { createTestUser } from '@/test/users';
 import { getAuth } from './auth';
-import { setAuthMailDeps } from './authEmail';
+import { setAuthMailDeps, verificationUrl } from './authEmail';
+import { appUrl } from './appUrl';
 
 // Magic links and email verification (plan 8 Task 2), through Better Auth's real endpoints with a fake SMTP
 // transport (N1): nothing leaves the machine.
@@ -35,6 +36,7 @@ const linkIn = (text: string) => /https?:\/\/\S+/.exec(text)?.[0] ?? '';
 const cookiesOf = (res: Response) => res.headers.getSetCookie().map((c) => c.split(';')[0]).join('; ');
 const userCount = () => (getDb().prepare('SELECT COUNT(*) AS n FROM "user"').get() as { n: number }).n;
 const unverify = (id: string) => getDb().prepare('UPDATE "user" SET emailVerified = 0 WHERE id = ?').run(id);
+const settle = () => new Promise((r) => setTimeout(r, 50));
 const get = (url: string, cookie = '') => getAuth().handler(new Request(url, { headers: cookie ? { cookie } : {} }));
 
 async function sessionUser(cookie: string): Promise<string | null> {
@@ -47,7 +49,7 @@ describe('magic link (link-only, N7)', () => {
     turnOnEmail();
     const ada = await createTestUser(getDb(), { email: 'ada@example.com' });
     await getAuth().api.signInMagicLink({ body: { email: 'ada@example.com', callbackURL: '/lesson/x' }, headers: new Headers() });
-    expect(sendMail).toHaveBeenCalledTimes(1);
+    await vi.waitFor(() => expect(sendMail).toHaveBeenCalledTimes(1));
     const mail = sendMail.mock.calls[0][0];
     expect(mail.to).toBe('ada@example.com');
     const url = linkIn(mail.text);
@@ -67,6 +69,7 @@ describe('magic link (link-only, N7)', () => {
   it('sends nothing for an unknown address and never creates an account', async () => {
     turnOnEmail();
     await getAuth().api.signInMagicLink({ body: { email: 'stranger@example.com' }, headers: new Headers() });
+    await settle();
     expect(sendMail).not.toHaveBeenCalled();
     expect(userCount()).toBe(0);
   });
@@ -75,6 +78,7 @@ describe('magic link (link-only, N7)', () => {
     turnOnEmail();
     const ada = await createTestUser(getDb(), { email: 'ada@example.com' });
     await getAuth().api.signInMagicLink({ body: { email: ada.email, errorCallbackURL: '/login?failed=magic-link' }, headers: new Headers() });
+    await vi.waitFor(() => expect(sendMail).toHaveBeenCalledTimes(1));
     getDb().prepare('DELETE FROM "user" WHERE id = ?').run(ada.id);
     const res = await get(linkIn(sendMail.mock.calls[0][0].text));
     expect(res.headers.get('location')).toContain('error=new_user_signup_disabled');
@@ -87,6 +91,7 @@ describe('magic link (link-only, N7)', () => {
     const ada = await createTestUser(getDb(), { email: 'ada@example.com' });
     unverify(ada.id);
     await getAuth().api.signInMagicLink({ body: { email: ada.email }, headers: new Headers() });
+    await settle();
     expect(sendMail).not.toHaveBeenCalled();
   });
 
@@ -121,7 +126,7 @@ describe('email verification (M-5, B9)', () => {
     unverify(ada.id);
     // A client-chosen callback is ignored: the link always comes back to /verify-email.
     await getAuth().api.sendVerificationEmail({ body: { email: ada.email, callbackURL: 'https://evil.example/' }, headers: new Headers() });
-    expect(sendMail).toHaveBeenCalledTimes(1);
+    await vi.waitFor(() => expect(sendMail).toHaveBeenCalledTimes(1));
     const mail = sendMail.mock.calls[0][0];
     expect(mail.to).toBe(ada.email);
     const url = linkIn(mail.text);
@@ -159,5 +164,71 @@ describe('email verification (M-5, B9)', () => {
     expect(await ctx.internalAdapter.createSession(ada.id)).toBeNull();
     getDb().prepare('UPDATE "user" SET emailVerified = 1 WHERE id = ?').run(ada.id);
     expect(await ctx.internalAdapter.createSession(ada.id)).toMatchObject({ userId: ada.id });
+  });
+});
+
+// I2 / M1: the send runs off the response path, so neither a slow nor a failing mail server tells a verified (or
+// pending) account apart from an unknown address.
+describe('sending never shapes the answer', () => {
+  const slow = () => setAuthMailDeps({ createTransport: (() => ({ sendMail: () => new Promise((r) => setTimeout(r, 1500)) })) as never });
+  const broken = () => setAuthMailDeps({ createTransport: (() => ({ sendMail: async () => { throw new Error('SMTP down'); } })) as never });
+  const timed = async (run: () => Promise<Response>) => {
+    const started = Date.now();
+    const res = await run();
+    return { status: res.status, body: await res.text(), ms: Date.now() - started };
+  };
+  const magic = (email: string) => () => getAuth().api.signInMagicLink({ body: { email }, headers: new Headers(), asResponse: true });
+  const resend = (email: string) => () => getAuth().api.sendVerificationEmail({ body: { email }, headers: new Headers(), asResponse: true });
+
+  for (const [name, transport] of [['slow', slow], ['failing', broken]] as const)
+    it(`magic link: same status, body and timing for verified, unverified and unknown with a ${name} mail server`, async () => {
+      turnOnEmail();
+      const ada = await createTestUser(getDb(), { email: 'ada@example.com' });
+      const bob = await createTestUser(getDb(), { email: 'bob@example.com' });
+      unverify(bob.id);
+      transport();
+      const errors = vi.spyOn(console, 'error').mockImplementation(() => {});
+      const answers = [await timed(magic(ada.email)), await timed(magic(bob.email)), await timed(magic('nobody@example.com'))];
+      for (const a of answers) {
+        expect({ status: a.status, body: a.body }).toEqual({ status: 200, body: '{"status":true}' });
+        expect(a.ms).toBeLessThan(500); // the slow server takes 1500 ms
+      }
+      if (name === 'failing') await vi.waitFor(() => expect(errors).toHaveBeenCalledWith(expect.stringContaining('could not send'), 'SMTP down'));
+      errors.mockRestore();
+    });
+
+  for (const [name, transport] of [['slow', slow], ['failing', broken]] as const)
+    it(`Resend: same answer for a pending account and a stranger with a ${name} mail server`, async () => {
+      turnOnEmail();
+      const bob = await createTestUser(getDb(), { email: 'bob@example.com' });
+      unverify(bob.id);
+      transport();
+      const errors = vi.spyOn(console, 'error').mockImplementation(() => {});
+      const [pending, stranger] = [await timed(resend(bob.email)), await timed(resend('nobody@example.com'))];
+      for (const a of [pending, stranger]) {
+        expect({ status: a.status, body: a.body }).toEqual({ status: 200, body: '{"status":true}' });
+        expect(a.ms).toBeLessThan(1000); // Better Auth's 500 ms floor holds; the 1500 ms send is not awaited
+      }
+      if (name === 'failing') await vi.waitFor(() => expect(errors).toHaveBeenCalled());
+      errors.mockRestore();
+    });
+});
+
+
+// Review M3: APP_URL with trailing slashes must not produce "//api/auth/…" links or a slash-ended trusted origin.
+describe('APP_URL normalisation', () => {
+  it('strips trailing slashes, so the emailed links and the trusted origin stay exact', async () => {
+    vi.stubEnv('APP_URL', 'http://localhost:3000//');
+    expect(appUrl()).toBe('http://localhost:3000');
+    expect(verificationUrl('t')).toBe(`${APP}/api/auth/verify-email?token=t&callbackURL=${encodeURIComponent('/verify-email?verified=1')}`);
+    expect(getAuth().options.trustedOrigins).toContain(APP);
+    turnOnEmail();
+    const bob = await createTestUser(getDb(), { email: 'bob@example.com' });
+    unverify(bob.id);
+    await getAuth().api.sendVerificationEmail({ body: { email: bob.email }, headers: new Headers() });
+    await vi.waitFor(() => expect(sendMail).toHaveBeenCalledTimes(1));
+    const link = linkIn(sendMail.mock.calls[0][0].text);
+    expect(link.startsWith(`${APP}/api/auth/verify-email?token=`)).toBe(true);
+    expect((await get(link)).headers.get('location')).toBe('/verify-email?verified=1');
   });
 });

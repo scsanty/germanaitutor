@@ -78,7 +78,9 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
     // N2: Google only when both env values are set. Link-only (B9, N7): it signs in to an existing account
     // with the same email and never creates one.
     socialProviders: google ? { google: { ...google, disableImplicitSignUp: true, disableSignUp: true } } : {},
-    account: { accountLinking: { enabled: true, trustedProviders: ['google'], requireLocalEmailVerified: true } },
+    // No trustedProviders: a trusted provider skips Google's own email_verified check, so an unverified Google
+    // address matching the Owner would link and sign in as them (review I1).
+    account: { accountLinking: { enabled: true, requireLocalEmailVerified: true } },
     // Resend refuses while email isn't set up, before any lookup, so the answer is the same for every address
     // (Better Auth would otherwise fail only for an existing unverified one).
     hooks: {
