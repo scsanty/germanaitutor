@@ -108,7 +108,7 @@ describe('progressService.getTree exam node', () => {
     markComplete(db, 'a1-greet');
     markComplete(db, 'a1-sein');
     expect(progress.getTree().exam).toMatchObject({ status: 'open' });
-    passLevelExam(db, 'generic', 'A1');
+    passLevelExam(db, 'generic', 'A1', undefined, undefined, testUser(db));
     expect(progress.getTree().exam).toMatchObject({ status: 'passed' });
   });
 
@@ -130,7 +130,7 @@ describe('progressService.getTree exam node', () => {
     expect(progress.getTree().exam).toEqual({ status: 'locked' });
 
     markComplete(db, 't-b1-l1');
-    passLevelExam(db, 'telc', 'B1');
+    passLevelExam(db, 'telc', 'B1', undefined, undefined, testUser(db));
     createUnlockService(db, { userId: testUser(db) }).checkLevelFinishedAfterCompletion('B1');
 
     const tree = progress.getTree();

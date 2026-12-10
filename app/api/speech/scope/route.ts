@@ -13,7 +13,7 @@ export async function DELETE(request: Request) {
   const scope = new URL(request.url).searchParams.get('scope');
   if (!isValidScope(scope)) return badRequest('Invalid scope');
   return respond(() => {
-    createSpeechClipService(getDb()).deleteScope(scope);
+    createSpeechClipService(getDb(), { userId: user.id }).deleteScope(scope);
     return { ok: true };
   });
 }

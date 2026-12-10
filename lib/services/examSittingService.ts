@@ -277,7 +277,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
           })
         : undefined;
     const retryAt = row.status === 'failed' && row.finished_at ? cooldownEndsAt(row.finished_at, EXAM_COOLDOWN_HOURS) : null;
-    const nadoch = row.status === 'passed' && format.track !== 'generic' ? loadExamNode(db, 'generic', format.level, clock()).status : null;
+    const nadoch = row.status === 'passed' && format.track !== 'generic' ? loadExamNode(db, deps.userId, 'generic', format.level, clock()).status : null;
     return {
       id: row.id,
       examId: row.exam_id,
@@ -336,7 +336,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     return {
       formatId: format.id,
       name: format.name,
-      state: loadExamNode(db, track, level, clock()),
+      state: loadExamNode(db, deps.userId, track, level, clock()),
       blocks: format.blocks.map((b) => ({
         id: b.id,
         title: b.title,
@@ -354,7 +354,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
 
   // The node must not be locked, the block not passed, and its cooldown over.
   function refuseUnlessStartable(format: ExamFormat, block: BlockId): void {
-    const state = loadExamNode(db, format.track, format.level, clock());
+    const state = loadExamNode(db, deps.userId, format.track, format.level, clock());
     if (state.status === 'locked') throw new ExamError('This exam is still locked', 'unavailable', 'exam_locked');
     const own = 'blocks' in state ? state.blocks.find((b) => b.block === block) : undefined;
     if (own?.passed) throw new ExamError('This block is already passed', 'bad_request', 'exam_passed');
@@ -364,7 +364,8 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   // Spec (Exam selection): a reserved exam not yet sat for this block, then a generated one, else a new one.
   async function pickExam(format: ExamFormat, block: ExamBlock, speechUp: () => Promise<boolean>): Promise<string> {
     const candidates = db.prepare('SELECT id, kind, review_status AS reviewStatus FROM exams WHERE format_id = ?').all(format.id) as ExamCandidate[];
-    const sat = db.prepare('SELECT DISTINCT exam_id FROM exam_sittings WHERE format_id = ? AND block = ?').all(format.id, block.id) as { exam_id: string }[];
+    // Review I1: the exams this user has sat; another user's sittings don't use up this user's choice.
+    const sat = db.prepare('SELECT DISTINCT exam_id FROM exam_sittings WHERE format_id = ? AND block = ? AND user_id = ?').all(format.id, block.id, deps.userId) as { exam_id: string }[];
     const chosen = chooseExam(candidates, new Set(sat.map((s) => s.exam_id)));
     if (chosen) return chosen;
     // A new exam's listening audio isn't rendered yet, so it plays only through the speech service.
@@ -397,8 +398,8 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     } catch (err) {
       // S4: another process started this block first; the open-sitting index refused the second row.
       const running = db
-        .prepare("SELECT * FROM exam_sittings WHERE format_id = ? AND block = ? AND status IN ('preparing','in_progress')")
-        .get(format.id, block.id) as SittingRow | undefined;
+        .prepare("SELECT * FROM exam_sittings WHERE format_id = ? AND block = ? AND user_id = ? AND status IN ('preparing','in_progress')")
+        .get(format.id, block.id, deps.userId) as SittingRow | undefined;
       if (running) return running;
       throw err;
     }
@@ -412,7 +413,10 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     if (!block) throw new ExamError('There is no such block', 'not_found');
     return serialized(db, format.id, async () => {
       closeDue(format.id);
-      const open = db.prepare(`SELECT * FROM exam_sittings WHERE format_id = ? AND status IN ${OPEN} ORDER BY id`).all(format.id) as SittingRow[];
+      // Review I1: only this user's open sittings return a view or refuse the start; another user's never do.
+      const open = db
+        .prepare(`SELECT * FROM exam_sittings WHERE format_id = ? AND user_id = ? AND status IN ${OPEN} ORDER BY id`)
+        .all(format.id, deps.userId) as SittingRow[];
       const own = open.find((r) => r.block === block.id && r.status !== 'grading');
       if (own) return view(own);
       if (open.length > 0) throw new ExamError('Another part of this exam is still running or being graded', 'unavailable', 'exam_in_progress');
@@ -473,8 +477,9 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       const current = partsOf(requireRow(id)).find((p) => p.partId === partId)!;
       if (current.attemptId) return { attemptId: current.attemptId, created: false };
       const info = db
-        .prepare("INSERT INTO teil_attempts (format_id, part_id, set_id, kind, mock_id, max_score, started_at) VALUES (?, ?, ?, 'exam', NULL, ?, ?)")
-        .run(format.id, partId, setId, part.points, clock().toISOString());
+        // S9 (review M1): the attempt records its user, so only they can record into or delete its scope.
+        .prepare("INSERT INTO teil_attempts (user_id, format_id, part_id, set_id, kind, mock_id, max_score, started_at) VALUES (?, ?, ?, ?, 'exam', NULL, ?, ?)")
+        .run(deps.userId, format.id, partId, setId, part.points, clock().toISOString());
       const newId = Number(info.lastInsertRowid);
       writeParts(id, partsOf(requireRow(id)).map((p) => (p.partId === partId ? { ...p, attemptId: newId } : p)));
       return { attemptId: newId, created: true };
@@ -753,7 +758,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       }
     }
     // S10 + spec retention: the recordings and transcripts go once the block is graded.
-    const clips = createSpeechClipService(db, { provider: deps.spoken?.provider, dir: deps.spoken?.clipsDir, now: clock });
+    const clips = createSpeechClipService(db, { userId: deps.userId, provider: deps.spoken?.provider, dir: deps.spoken?.clipsDir, now: clock });
     const spokenParts = parts.filter((x) => x.attemptId && partDef(format, x.partId).taskType === 'spoken');
     for (const p of spokenParts) {
       try {

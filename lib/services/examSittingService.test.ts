@@ -134,7 +134,7 @@ function setup(opts: SetupOptions = {}) {
     background: (task) => void tasks.push(task),
   };
   const service = createExamSittingService(db, { userId: testUser(db), ...deps });
-  const clips = createSpeechClipService(db, { provider, dir: clipsDir, now: clock });
+  const clips = createSpeechClipService(db, { userId: testUser(db), provider, dir: clipsDir, now: clock });
   const say = async (attemptId: number, text: string) => {
     vi.mocked(provider.transcribe).mockResolvedValueOnce({ text, language: 'de', duration: 2, words: text.split(' ').map((word) => ({ word, start: 0, end: 1, probability: 0.9 })) });
     return (await clips.transcribeForScope(`teil:${attemptId}`, Buffer.from('rec'), 'audio/webm')).clipId;

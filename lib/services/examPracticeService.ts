@@ -122,8 +122,9 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
 
   function insertAttempt(formatId: string, part: ExamPart, setId: string, kind: 'practice' | 'mock', mockId: string | null, startedAt: string): number {
     const info = db
-      .prepare('INSERT INTO teil_attempts (format_id, part_id, set_id, kind, mock_id, max_score, started_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
-      .run(formatId, part.id, setId, kind, mockId, part.points, startedAt);
+      // S9 (review M1): the attempt records its user, so only they can record into or delete its scope.
+      .prepare('INSERT INTO teil_attempts (user_id, format_id, part_id, set_id, kind, mock_id, max_score, started_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+      .run(deps.userId, formatId, part.id, setId, kind, mockId, part.points, startedAt);
     return Number(info.lastInsertRowid);
   }
 

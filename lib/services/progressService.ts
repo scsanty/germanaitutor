@@ -121,7 +121,7 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps)
           }),
         };
       }),
-      exam: loadExamNode(db, track, level, now, gating),
+      exam: loadExamNode(db, deps.userId, track, level, now, gating),
     };
   }
 

@@ -90,7 +90,7 @@ export function createFreestyleService(
   const now = deps.now ?? (() => new Date());
   const profiles = createProfileService(db, { userId: deps.userId });
   const speechUp = deps.speechUp ?? (() => isSpeechUp(db));
-  const clips = createSpeechClipService(db, { provider: deps.provider, dir: deps.clipsDir, now });
+  const clips = createSpeechClipService(db, { userId: deps.userId, provider: deps.provider, dir: deps.clipsDir, now });
 
   function row(mode: FreestyleMode): SessionRow | undefined {
     return db.prepare('SELECT id, mode, level, setup, ending FROM freestyle_sessions WHERE mode = ?').get(mode) as SessionRow | undefined;

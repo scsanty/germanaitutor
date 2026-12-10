@@ -22,5 +22,5 @@ export async function POST(request: Request) {
   const audio = await readCappedBody(request, MAX_UPLOAD_BYTES);
   if (audio === null) return tooLarge();
   if (audio.length === 0) return badRequest('The recording is empty');
-  return respond(() => createSpeechClipService(getDb()).transcribeForScope(scope, audio, request.headers.get('content-type')));
+  return respond(() => createSpeechClipService(getDb(), { userId: user.id }).transcribeForScope(scope, audio, request.headers.get('content-type')));
 }

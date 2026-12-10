@@ -14,7 +14,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ id: 
   const user = await guardUser();
   if (user instanceof Response) return user;
   const { id } = await params;
-  const clip = createSpeechClipService(getDb()).getClip(id);
+  const clip = createSpeechClipService(getDb(), { userId: user.id }).getClip(id);
   let audio: Buffer | null = null;
   if (clip?.path) {
     try {

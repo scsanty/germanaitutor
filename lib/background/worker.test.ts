@@ -139,12 +139,12 @@ describe('background worker', () => {
       const db = createDbClient(':memory:');
       setSetting(db, 'speech_url', 'http://127.0.0.1:9');
       const old = new Date(Date.now() - 7 * 3600_000);
-      const stale = createSpeechClipService(db, { now: () => old }).savePartnerClip('placement', Buffer.from('OggS'), 'Hallo');
-      const fresh = createSpeechClipService(db).savePartnerClip('placement', Buffer.from('OggS'), 'Hallo');
+      const stale = createSpeechClipService(db, { userId: testUser(db), now: () => old }).savePartnerClip('placement', Buffer.from('OggS'), 'Hallo');
+      const fresh = createSpeechClipService(db, { userId: testUser(db) }).savePartnerClip('placement', Buffer.from('OggS'), 'Hallo');
       startBackgroundWorker(() => db);
       await vi.advanceTimersByTimeAsync(HEALTH_TICK_MS);
-      await vi.waitFor(() => expect(createSpeechClipService(db).getClip(stale)).toBeNull());
-      expect(createSpeechClipService(db).getClip(fresh)).not.toBeNull();
+      await vi.waitFor(() => expect(createSpeechClipService(db, { userId: testUser(db) }).getClip(stale)).toBeNull());
+      expect(createSpeechClipService(db, { userId: testUser(db) }).getClip(fresh)).not.toBeNull();
     } finally {
       vi.unstubAllGlobals();
       delete process.env.GAIT_DATA_DIR;

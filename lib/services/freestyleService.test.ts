@@ -284,7 +284,7 @@ describe('freestyleService: spoken conversation', () => {
     const dir = mkdtempSync(join(tmpdir(), 'gait-spoken-'));
     const render = vi.fn(opts.render ?? (async () => Buffer.from('ogg')));
     const provider = { render } as unknown as SpeechProvider;
-    const clips = createSpeechClipService(base.db, { provider, dir });
+    const clips = createSpeechClipService(base.db, { userId: testUser(base.db), provider, dir });
     const service = createFreestyleService(base.db, { userId: testUser(base.db),
       generate: base.generate,
       now: () => new Date('2026-09-29T10:00:00Z'),
@@ -295,7 +295,7 @@ describe('freestyleService: spoken conversation', () => {
     const studentClip = (transcript: string, scope = 'freestyle:spoken', role = 'student') => {
       const id = `clip-${Math.random().toString(36).slice(2)}`;
       writeFileSync(join(dir, `${id}.webm`), 'abc');
-      base.db.prepare('INSERT INTO speech_clips (id, scope, role, file, transcript, words, created_at) VALUES (?, ?, ?, ?, ?, NULL, ?)').run(id, scope, role, `${id}.webm`, transcript, '2026-09-29T10:00:00Z');
+      base.db.prepare('INSERT INTO speech_clips (user_id, id, scope, role, file, transcript, words, created_at) VALUES (?, ?, ?, ?, ?, ?, NULL, ?)').run('test-user', id, scope, role, `${id}.webm`, transcript, '2026-09-29T10:00:00Z');
       return id;
     };
     return { ...base, service, render, clips, dir, studentClip };

@@ -325,7 +325,7 @@ describe('toPlacementErrorResponse', () => {
     function spokenSetup(speechUp: () => Promise<boolean>) {
       const gradeFreeText = vi.fn().mockResolvedValue({ ok: true, result: 'correct', feedback: { en: 'Good.', de: 'Gut.' } });
       const db = createDbClient(':memory:');
-      const clips = createSpeechClipService(db, { provider: { async transcribe() { return { text: 'Ich heiße Anna.', language: 'de', duration: 2, words: [] }; } } as unknown as SpeechProvider, dir: mkdtempSync(join(tmpdir(), 'gait-pl-clips-')) });
+      const clips = createSpeechClipService(db, { userId: testUser(db), provider: { async transcribe() { return { text: 'Ich heiße Anna.', language: 'de', duration: 2, words: [] }; } } as unknown as SpeechProvider, dir: mkdtempSync(join(tmpdir(), 'gait-pl-clips-')) });
       const service = createPlacementService(db, { userId: testUser(db), gradeFreeText, speechUp, getSpeechClip: clips.getClip, deleteSpeechScope: clips.deleteScope });
       service.replaceExam(spokenExam);
       return { db, service, clips, gradeFreeText };

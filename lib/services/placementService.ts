@@ -120,9 +120,11 @@ export function createPlacementService(db: Database.Database, deps: PlacementDep
   const profiles = () => createProfileService(db, { userId: user() });
   const unlocks = () => createUnlockService(db, { userId: user() });
   const speechUp = deps.speechUp ?? (() => isSpeechUp(db));
-  const speechClips = createSpeechClipService(db);
+  const speechClips = createSpeechClipService(db, { userId: deps.userId });
   const getClip = deps.getSpeechClip ?? ((id: string) => speechClips.getClip(id));
   const deleteClips = deps.deleteSpeechScope ?? ((scope: string) => speechClips.deleteScope(scope));
+  // A replaced exam ends every user's test, so every user's placement recordings go (S9: no-user deleteScope).
+  const deleteEveryonesClips = deps.deleteSpeechScope ?? ((scope: string) => createSpeechClipService(db, { userId: null }).deleteScope(scope));
 
   // The questions this session serves (see servedExam).
   function servedFor(session: SessionRow): PlacementQuestion[] {
@@ -164,7 +166,7 @@ export function createPlacementService(db: Database.Database, deps: PlacementDep
       questions.forEach((q, i) => insert.run(q.id, i + 1, q.level, q.type, JSON.stringify(q.content)));
       setMeta(options.source ?? 'uploaded', options.contentHash ?? null);
     })();
-    if (!options.keepSession) deleteClips(PLACEMENT_SCOPE);
+    if (!options.keepSession) deleteEveryonesClips(PLACEMENT_SCOPE);
   }
 
   // Seed time: load the bundled exam into an empty table, and refresh a stored exam that came from

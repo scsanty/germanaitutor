@@ -4,10 +4,17 @@ import { existsSync, mkdtempSync, readdirSync, rmSync, utimesSync, writeFileSync
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { createDbClient } from '../db/client';
+import { testUser } from '@/test/users';
 import { SpeechServiceError, SpeechUnreachableError, type SpeechProvider, type Transcription } from '../speech/speechProvider';
 import { isValidScope } from '../speech/clips';
 import { setSetting } from './appSettings';
 import { createSpeechClipService, SpeechClipError, toSpeechClipErrorResponse } from './speechClipService';
+
+// A service on a fresh database, for its test user.
+function freshClips(deps: Omit<Parameters<typeof createSpeechClipService>[1], 'userId'>) {
+  const db = createDbClient(':memory:');
+  return createSpeechClipService(db, { userId: testUser(db), ...deps });
+}
 
 const RESULT: Transcription = {
   text: 'Guten Tag',
@@ -43,7 +50,7 @@ describe('speechClipService', () => {
   it('transcribes with the admin model and stores a student clip (file and row)', async () => {
     const db = createDbClient(':memory:');
     const provider = fakeProvider();
-    const service = createSpeechClipService(db, { provider });
+    const service = createSpeechClipService(db, { userId: testUser(db), provider });
     expect((await service.transcribeForScope('lesson:l1', Buffer.from('audio'), 'audio/webm;codecs=opus')).text).toBe('Guten Tag');
     expect(provider.transcribe).toHaveBeenCalledWith(Buffer.from('audio'), 'small');
 
@@ -62,7 +69,7 @@ describe('speechClipService', () => {
 
   it('keeps nothing when the provider fails, and maps the failures', async () => {
     const db = createDbClient(':memory:');
-    const run = (err: Error) => createSpeechClipService(db, { provider: fakeProvider(async () => { throw err; }) }).transcribeForScope('lesson:l1', Buffer.from('a'), 'audio/webm');
+    const run = (err: Error) => createSpeechClipService(db, { userId: testUser(db), provider: fakeProvider(async () => { throw err; }) }).transcribeForScope('lesson:l1', Buffer.from('a'), 'audio/webm');
     const caught = async (err: Error) => run(err).catch((e) => e);
 
     const long = await caught(new SpeechServiceError('speech service 400: audio longer than 5 minutes', 400));
@@ -81,17 +88,17 @@ describe('speechClipService', () => {
 
   it('refuses an invalid scope, an empty recording, a finished Teil attempt and a missing placement session', async () => {
     const db = createDbClient(':memory:');
-    const service = createSpeechClipService(db, { provider: fakeProvider() });
+    const service = createSpeechClipService(db, { userId: testUser(db), provider: fakeProvider() });
     await expect(service.transcribeForScope('bogus', Buffer.from('a'), 'audio/webm')).rejects.toMatchObject({ kind: 'bad_request' });
     await expect(service.transcribeForScope('placement', Buffer.from('a'), 'audio/webm')).rejects.toMatchObject({ kind: 'bad_request' });
     await expect(service.transcribeForScope('lesson:l1', Buffer.alloc(0))).rejects.toMatchObject({ kind: 'bad_request' });
     await expect(service.transcribeForScope('teil:99', Buffer.from('a'), 'audio/webm')).rejects.toMatchObject({ kind: 'bad_request' });
     // S3: only an open attempt of a spoken part takes recordings.
-    const reading = db.prepare("INSERT INTO teil_attempts (format_id, part_id, kind, started_at) VALUES ('telc-b1', 'lesen-1', 'practice', ?)").run(new Date().toISOString());
+    const reading = db.prepare("INSERT INTO teil_attempts (user_id, format_id, part_id, kind, started_at) VALUES ('test-user', 'telc-b1', 'lesen-1', 'practice', ?)").run(new Date().toISOString());
     await expect(service.transcribeForScope(`teil:${reading.lastInsertRowid}`, Buffer.from('a'), 'audio/webm')).rejects.toMatchObject({ kind: 'bad_request' });
-    const unknown = db.prepare("INSERT INTO teil_attempts (format_id, part_id, kind, started_at) VALUES ('f', 'p', 'practice', ?)").run(new Date().toISOString());
+    const unknown = db.prepare("INSERT INTO teil_attempts (user_id, format_id, part_id, kind, started_at) VALUES ('test-user', 'f', 'p', 'practice', ?)").run(new Date().toISOString());
     await expect(service.transcribeForScope(`teil:${unknown.lastInsertRowid}`, Buffer.from('a'), 'audio/webm')).rejects.toMatchObject({ kind: 'bad_request' });
-    const open = db.prepare("INSERT INTO teil_attempts (format_id, part_id, kind, started_at) VALUES ('telc-b1', 'sprechen-3', 'practice', ?)").run(new Date().toISOString());
+    const open = db.prepare("INSERT INTO teil_attempts (user_id, format_id, part_id, kind, started_at) VALUES ('test-user', 'telc-b1', 'sprechen-3', 'practice', ?)").run(new Date().toISOString());
     await expect(service.transcribeForScope(`teil:${open.lastInsertRowid}`, Buffer.from('a'), 'audio/webm')).resolves.toMatchObject({ text: 'Guten Tag' });
     db.prepare('UPDATE teil_attempts SET finished_at = ? WHERE id = ?').run(new Date().toISOString(), open.lastInsertRowid);
     await expect(service.transcribeForScope(`teil:${open.lastInsertRowid}`, Buffer.from('a'), 'audio/webm')).rejects.toMatchObject({ kind: 'bad_request' });
@@ -100,7 +107,7 @@ describe('speechClipService', () => {
   });
 
   it('takes the container from the bytes when the type is missing, and refuses what it cannot tell', async () => {
-    const service = createSpeechClipService(createDbClient(':memory:'), { provider: fakeProvider() });
+    const service = freshClips({ provider: fakeProvider() });
     const ext = async (bytes: Buffer, type?: string) => (await service.getClip((await service.transcribeForScope('lesson:l1', bytes, type)).clipId)!.path!.split('.').pop());
     await expect(service.transcribeForScope('lesson:l1', Buffer.from('xxxx'), 'application/octet-stream')).rejects.toMatchObject({ kind: 'bad_request' });
     await expect(service.transcribeForScope('lesson:l1', Buffer.from('xxxx'))).rejects.toMatchObject({ kind: 'bad_request' });
@@ -111,7 +118,7 @@ describe('speechClipService', () => {
   });
 
   it('saves a partner clip, with or without audio', () => {
-    const service = createSpeechClipService(createDbClient(':memory:'));
+    const service = freshClips({});
     const withAudio = service.savePartnerClip('freestyle:spoken', Buffer.from('OggS'), 'Hallo!');
     const textOnly = service.savePartnerClip('freestyle:spoken', null, 'Wie geht es dir?');
     expect(service.getClip(withAudio)).toMatchObject({ role: 'partner', transcript: 'Hallo!', words: [] });
@@ -123,7 +130,7 @@ describe('speechClipService', () => {
 
   it('deleteScope removes the rows and files of that scope only', async () => {
     const db = createDbClient(':memory:');
-    const service = createSpeechClipService(db, { provider: fakeProvider() });
+    const service = createSpeechClipService(db, { userId: testUser(db), provider: fakeProvider() });
     await service.transcribeForScope('lesson:l1', Buffer.from('a'), 'audio/webm');
     service.savePartnerClip('lesson:l1', Buffer.from('OggS'), 'x');
     const other = service.savePartnerClip('lesson:l2', Buffer.from('OggS'), 'y');
@@ -136,9 +143,9 @@ describe('speechClipService', () => {
   it('cleanupOlderThan(6) removes a clip made 7 h ago, keeps a new one, and sweeps old orphan files', () => {
     const db = createDbClient(':memory:');
     const hoursAgo = (h: number) => () => new Date(Date.now() - h * 3600_000);
-    const old = createSpeechClipService(db, { now: hoursAgo(7) }).savePartnerClip('placement', Buffer.from('OggS'), 'old');
-    const recent = createSpeechClipService(db, { now: hoursAgo(5) }).savePartnerClip('placement', Buffer.from('OggS'), 'recent');
-    const service = createSpeechClipService(db);
+    const old = createSpeechClipService(db, { userId: testUser(db), now: hoursAgo(7) }).savePartnerClip('placement', Buffer.from('OggS'), 'old');
+    const recent = createSpeechClipService(db, { userId: testUser(db), now: hoursAgo(5) }).savePartnerClip('placement', Buffer.from('OggS'), 'recent');
+    const service = createSpeechClipService(db, { userId: testUser(db) });
     const fresh = service.savePartnerClip('placement', Buffer.from('OggS'), 'new');
     const orphanOld = join(dir, 'speech-tmp', 'orphan-old.webm');
     const orphanNew = join(dir, 'speech-tmp', 'orphan-new.webm');
@@ -168,11 +175,11 @@ describe('speechClipService', () => {
     sitting('telc-b1', 'grading', 7, 11); // held
     sitting('goethe-b1', 'grading', 49, 12); // past the 48 h bound
     sitting('generic-b1', 'failed', 7, 13); // graded: nothing to hold
-    const old = createSpeechClipService(db, { now: () => new Date(Date.now() - 8 * 3600_000) });
+    const old = createSpeechClipService(db, { userId: testUser(db), now: () => new Date(Date.now() - 8 * 3600_000) });
     const held = old.savePartnerClip('teil:11', Buffer.from('OggS'), 'held');
     const expired = old.savePartnerClip('teil:12', Buffer.from('OggS'), 'expired');
     const done = old.savePartnerClip('teil:13', Buffer.from('OggS'), 'done');
-    const service = createSpeechClipService(db);
+    const service = createSpeechClipService(db, { userId: testUser(db) });
     expect(service.cleanupOlderThan(6)).toBe(2);
     expect(service.getClip(held)).not.toBeNull();
     expect(service.getClip(expired)).toBeNull();
@@ -182,6 +189,6 @@ describe('speechClipService', () => {
 
   it('cleanup works before the folder exists', () => {
     mkdirSync(dir, { recursive: true });
-    expect(createSpeechClipService(createDbClient(':memory:')).cleanupOlderThan()).toBe(0);
+    expect(freshClips({}).cleanupOlderThan()).toBe(0);
   });
 });

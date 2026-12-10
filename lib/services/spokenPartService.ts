@@ -81,7 +81,7 @@ export function spokenStoredResult(row: AttemptRow, set: TeilSetContent): Practi
 export function createSpokenPartService(db: Database.Database, deps: SpokenPartDeps) {
   const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
   const clock = deps.now ?? (() => new Date());
-  const clips = createSpeechClipService(db, { provider: deps.provider, dir: deps.clipsDir, now: clock });
+  const clips = createSpeechClipService(db, { userId: deps.userId, provider: deps.provider, dir: deps.clipsDir, now: clock });
   const provider = () => deps.provider ?? getSpeechProvider(db);
   const readAnchors = deps.readAnchors ?? readSpokenAnchors;
 

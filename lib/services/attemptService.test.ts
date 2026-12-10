@@ -547,7 +547,7 @@ describe('attemptService spoken responses (Speaking)', () => {
     markComplete(db, 'a1-greet');
     db.prepare("INSERT INTO exercises (id, lesson_id, type, content) VALUES ('a1-sein__ex12', 'a1-sein', 'spoken_response', ?)").run(JSON.stringify(content));
     const addClip = (id: string, scope = 'lesson:a1-sein', role = 'student') =>
-      db.prepare('INSERT INTO speech_clips (id, scope, role, file, transcript, words, created_at) VALUES (?, ?, ?, NULL, ?, ?, ?)').run(
+      db.prepare('INSERT INTO speech_clips (user_id, id, scope, role, file, transcript, words, created_at) VALUES (?, ?, ?, ?, NULL, ?, ?, ?)').run('test-user', 
         id, scope, role, 'Mir geht gut.', JSON.stringify(words), '2026-09-24T08:00:00.000Z'
       );
     const service = createAttemptService(db, { userId: testUser(db), gradeFreeText, now: () => new Date(2026, 8, 24, 10, 0) });

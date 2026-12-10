@@ -106,7 +106,7 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
   const progress = createProgressService(db, { userId: deps.userId, audio: deps.audio });
   const unlocks = createUnlockService(db, { userId: deps.userId });
   const deck = createDeckService(db, { userId: deps.userId, now });
-  const getSpeechClip = deps.getSpeechClip ?? ((clipId: string) => createSpeechClipService(db).getClip(clipId));
+  const getSpeechClip = deps.getSpeechClip ?? ((clipId: string) => createSpeechClipService(db, { userId: deps.userId }).getClip(clipId));
 
   function getExercise(exerciseId: string): Exercise {
     const row = db.prepare('SELECT * FROM exercises WHERE id = ?').get(exerciseId) as ExerciseRow | undefined;

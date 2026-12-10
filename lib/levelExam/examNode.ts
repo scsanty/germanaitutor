@@ -11,8 +11,10 @@ export function milestonesComplete(gating: LevelGating): boolean {
   return gating.milestones.length > 0 && gating.milestones.every((m) => gating.states.get(m.id) === 'complete');
 }
 
-export function sittingSummaries(db: Database.Database, format: string): SittingSummary[] {
-  const rows = db.prepare('SELECT id, block, status, finished_at FROM exam_sittings WHERE format_id = ? ORDER BY id').all(format) as {
+// Task 5 fix round 1 (review I1): the user's own sittings only, so another user's open sitting, cooldown or pass
+// never changes this user's exam node.
+export function sittingSummaries(db: Database.Database, userId: string, format: string): SittingSummary[] {
+  const rows = db.prepare('SELECT id, block, status, finished_at FROM exam_sittings WHERE format_id = ? AND user_id = ? ORDER BY id').all(format, userId) as {
     id: number;
     block: BlockId;
     status: SittingStatus;
@@ -27,11 +29,11 @@ function nadochOpenedByOtherTrack(db: Database.Database, track: Track, level: Ce
   return db.prepare("SELECT 1 FROM level_clearances WHERE level = ? AND track <> 'generic'").get(level) !== undefined;
 }
 
-export function loadExamNode(db: Database.Database, track: Track, level: CefrLevel, now: Date, gating?: LevelGating): ExamNodeState {
+export function loadExamNode(db: Database.Database, userId: string, track: Track, level: CefrLevel, now: Date, gating?: LevelGating): ExamNodeState {
   return examNodeState({
     milestonesComplete: milestonesComplete(gating ?? loadLevelGating(db, track, level)),
     nadochOpenedByOtherTrack: nadochOpenedByOtherTrack(db, track, level),
-    sittings: sittingSummaries(db, formatId(track, level)),
+    sittings: sittingSummaries(db, userId, formatId(track, level)),
     now,
   });
 }

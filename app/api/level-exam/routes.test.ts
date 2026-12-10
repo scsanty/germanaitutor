@@ -96,6 +96,27 @@ describe('/api/level-exam', () => {
     expect(await res.json()).toMatchObject({ code: 'exam_cooldown', params: { retryAt: new Date(Date.parse(finishedAt) + 24 * 3600_000).toISOString() } });
   });
 
+  it("review I1: a second user's start neither sees nor is blocked by another user's open sitting", async () => {
+    seed();
+    const anna = await (await start('written')).json();
+    await putNotes(req('PUT', { notes: 'anna-secret-notes' }), ctx(anna.id)).catch(() => undefined);
+    signInAs(getDb(), { id: 'ben' });
+    getDb().exec("INSERT INTO provider_connections (user_id, provider_type, selected_model, is_active, last_validated_status) VALUES ('ben', 'anthropic', 'm', 1, 'valid')");
+    const res = await start('written');
+    expect(res.status).toBe(200);
+    const ben = await res.json();
+    expect(ben.id).not.toBe(anna.id);
+    expect(JSON.stringify(ben)).not.toContain('anna-secret-notes');
+    expect(getDb().prepare('SELECT id, user_id, status FROM exam_sittings ORDER BY id').all()).toEqual([
+      { id: anna.id, user_id: 'test-user', status: 'in_progress' },
+      { id: ben.id, user_id: 'ben', status: 'in_progress' },
+    ]);
+    // Each user's second start returns their own running sitting.
+    expect((await (await start('written')).json()).id).toBe(ben.id);
+    signInAs(getDb());
+    expect((await (await start('written')).json()).id).toBe(anna.id);
+  });
+
   it("answers 404 for another user's sitting, never 403 (plan-7 carry, B3)", async () => {
     seed();
     const { id } = await (await start('written')).json();
