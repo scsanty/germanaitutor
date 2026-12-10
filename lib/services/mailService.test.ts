@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { createDbClient } from '../db/client';
 import { getSetting } from './appSettings';
-import { createMailService, readSmtpSettingsForDisplay, saveSmtpSettings, SmtpSettingsError } from './mailService';
+import { clearSmtpSettings, createMailService, isEmailSetUp, readSmtpSettingsForDisplay, saveSmtpSettings, SmtpSettingsError } from './mailService';
 
 const dirs: string[] = [];
 function keyFile() {
@@ -77,5 +77,28 @@ describe('mailService', () => {
   it('throws a clear error when email is not set up', async () => {
     const db = createDbClient(':memory:');
     await expect(createMailService(db).send('s', 't')).rejects.toThrow('Email is not set up');
+  });
+
+  // Accounts (plan 8 Task 2): sign-in links and verification go to the user's own address, not the admin list.
+  it('sendTo mails one given address instead of the admin recipients', async () => {
+    const db = createDbClient(':memory:');
+    const key = keyFile();
+    saveSmtpSettings(db, input, key);
+    const sendMail = vi.fn(async () => ({}));
+    const mail = createMailService(db, { keyFilePath: key, createTransport: (() => ({ sendMail })) as never });
+    await mail.sendTo('ada@example.com', 'Your sign-in link', 'link body');
+    expect(sendMail).toHaveBeenCalledWith({ from: 'nadoch@example.org', to: 'ada@example.com', subject: '[NaDoch!] Your sign-in link', text: 'link body' });
+    await expect(mail.sendTo('a@b.c, evil@example.com', 's', 't')).rejects.toThrow('one address');
+    expect(sendMail).toHaveBeenCalledTimes(1);
+  });
+
+  it('isEmailSetUp follows the stored settings', () => {
+    const db = createDbClient(':memory:');
+    expect(isEmailSetUp(db)).toBe(false);
+    saveSmtpSettings(db, input, keyFile());
+    expect(isEmailSetUp(db)).toBe(true);
+    clearSmtpSettings(db);
+    expect(isEmailSetUp(db)).toBe(false);
+    return expect(createMailService(db).sendTo('ada@example.com', 's', 't')).rejects.toThrow('Email is not set up');
   });
 });

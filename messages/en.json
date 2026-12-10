@@ -779,7 +779,24 @@
       "submit": "Sign in",
       "submitting": "Signing in…",
       "invalid": "Wrong email or password.",
-      "failed": "Sign-in failed. Please try again."
+      "failed": "Sign-in failed. Please try again.",
+      "or": "or",
+      "passkey": "Sign in with a passkey",
+      "passkeyFailed": "The passkey sign-in did not work. Passkeys may not be available on this device; try another way.",
+      "magicLink": "Email me a link",
+      "magicLinkNeedsEmail": "Enter your email address first.",
+      "magicLinkSent": "If an account uses {email}, a sign-in link is on its way. It works once, for 5 minutes.",
+      "magicLinkFailed": "The link could not be sent. Try again later.",
+      "magicLinkInvalid": "That sign-in link has expired or was already used. Ask for a new one.",
+      "google": "Sign in with Google",
+      "googleFailed": "Google sign-in did not work. It only works for an account that already uses this Google address.",
+      "unverifiedTitle": "Verify your email",
+      "unverified": "Open the link we emailed to {email} to finish. No email? Send it again.",
+      "resend": "Resend",
+      "resending": "Sending…",
+      "resent": "A new link is on its way.",
+      "resendFailed": "The email could not be sent. Try again later.",
+      "askOwner": "Email is not set up here. Ask the Owner to verify your account."
     },
     "setup": {
       "title": "Set up NaDoch!",
@@ -803,6 +820,41 @@
       "label": "Account",
       "signOut": "Sign out",
       "signingOut": "Signing out…"
+    },
+    "verify": {
+      "title": "Verify your email",
+      "intro": "Open the link we emailed you. It works for 24 hours.",
+      "email": "Email",
+      "resend": "Resend",
+      "resending": "Sending…",
+      "resent": "If that address is waiting for verification, a new link is on its way.",
+      "resendFailed": "The email could not be sent. Try again later.",
+      "askOwner": "Email is not set up here. Ask the Owner to verify your account.",
+      "invalid": "This link has expired or is not valid. Send a new one.",
+      "doneTitle": "Email verified",
+      "done": "Your email address is verified.",
+      "continue": "Continue"
+    },
+    "passkeys": {
+      "title": "Passkeys",
+      "intro": "Sign in with your fingerprint, face or device PIN instead of a password. A passkey works only on this site's address.",
+      "add": "Add a passkey",
+      "adding": "Adding…",
+      "none": "No passkeys yet.",
+      "added": "Added {date}",
+      "unnamed": "Passkey",
+      "remove": "Remove",
+      "removeLabel": "Remove passkey {name}",
+      "loadFailed": "Your passkeys could not be loaded.",
+      "addFailed": "The passkey could not be added.",
+      "signInAgain": "For your security, sign in again before adding a passkey.",
+      "removeFailed": "The passkey could not be removed."
+    },
+    "email": {
+      "magicLinkSubject": "Your sign-in link",
+      "magicLinkBody": "Open this link to sign in to NaDoch!:\n\n{url}\n\nIt works once, for 5 minutes. If you did not ask for it, ignore this email.",
+      "verifySubject": "Verify your email address",
+      "verifyBody": "Open this link to verify your email address for NaDoch!:\n\n{url}\n\nIt works for 24 hours. If you did not sign up, ignore this email."
     }
   }
 }

@@ -6,6 +6,9 @@ import { renderWithIntl } from '@/test/renderWithIntl';
 const { refreshMock } = vi.hoisted(() => ({ refreshMock: vi.fn() }));
 vi.mock('next/navigation', () => ({ useRouter: () => ({ refresh: refreshMock, push: vi.fn() }) }));
 
+// The passkey card talks to Better Auth's client; it has its own tests (components/auth/verifyAndPasskeys.test.tsx).
+vi.mock('@/components/auth/PasskeyCard', () => ({ PasskeyCard: () => <section aria-label="Passkeys" /> }));
+
 import { ProfilePage } from './ProfilePage';
 
 const PROFILE = {
@@ -183,5 +186,11 @@ describe('ProfilePage exam history', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Issue the B1 certificate' }));
     expect(await screen.findByRole('alert')).toHaveTextContent('The certificate could not be issued right now. Please try again later.');
     expect(fetchMock).toHaveBeenCalledWith('/api/certificates', expect.objectContaining({ method: 'POST', body: JSON.stringify({ level: 'B1' }) }));
+  });
+
+  it('shows the passkey card (plan 8 Task 2)', async () => {
+    stubProfileRoutes();
+    renderWithIntl(<ProfilePage />);
+    expect(await screen.findByRole('region', { name: 'Passkeys' })).toBeInTheDocument();
   });
 });

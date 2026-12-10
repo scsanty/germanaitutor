@@ -779,7 +779,24 @@
       "submit": "Anmelden",
       "submitting": "Anmeldung läuft…",
       "invalid": "E-Mail oder Passwort ist falsch.",
-      "failed": "Die Anmeldung ist fehlgeschlagen. Bitte versuch es noch einmal."
+      "failed": "Die Anmeldung ist fehlgeschlagen. Bitte versuch es noch einmal.",
+      "or": "oder",
+      "passkey": "Mit Passkey anmelden",
+      "passkeyFailed": "Die Anmeldung mit Passkey hat nicht geklappt. Vielleicht unterstützt dieses Gerät keine Passkeys; versuch es auf anderem Weg.",
+      "magicLink": "Link per E-Mail schicken",
+      "magicLinkNeedsEmail": "Gib zuerst deine E-Mail-Adresse ein.",
+      "magicLinkSent": "Wenn ein Konto {email} nutzt, ist ein Anmeldelink unterwegs. Er funktioniert einmal, 5 Minuten lang.",
+      "magicLinkFailed": "Der Link konnte nicht gesendet werden. Versuch es später noch einmal.",
+      "magicLinkInvalid": "Dieser Anmeldelink ist abgelaufen oder wurde schon benutzt. Fordere einen neuen an.",
+      "google": "Mit Google anmelden",
+      "googleFailed": "Die Anmeldung mit Google hat nicht geklappt. Sie funktioniert nur für ein Konto, das diese Google-Adresse schon nutzt.",
+      "unverifiedTitle": "Bestätige deine E-Mail-Adresse",
+      "unverified": "Öffne den Link, den wir an {email} geschickt haben. Keine E-Mail? Schick sie noch einmal.",
+      "resend": "Erneut senden",
+      "resending": "Wird gesendet…",
+      "resent": "Ein neuer Link ist unterwegs.",
+      "resendFailed": "Die E-Mail konnte nicht gesendet werden. Versuch es später noch einmal.",
+      "askOwner": "E-Mail ist hier nicht eingerichtet. Bitte den Owner, dein Konto zu bestätigen."
     },
     "setup": {
       "title": "NaDoch! einrichten",
@@ -803,6 +820,41 @@
       "label": "Konto",
       "signOut": "Abmelden",
       "signingOut": "Abmeldung läuft…"
+    },
+    "verify": {
+      "title": "Bestätige deine E-Mail-Adresse",
+      "intro": "Öffne den Link aus unserer E-Mail. Er funktioniert 24 Stunden lang.",
+      "email": "E-Mail",
+      "resend": "Erneut senden",
+      "resending": "Wird gesendet…",
+      "resent": "Wenn diese Adresse auf Bestätigung wartet, ist ein neuer Link unterwegs.",
+      "resendFailed": "Die E-Mail konnte nicht gesendet werden. Versuch es später noch einmal.",
+      "askOwner": "E-Mail ist hier nicht eingerichtet. Bitte den Owner, dein Konto zu bestätigen.",
+      "invalid": "Dieser Link ist abgelaufen oder ungültig. Fordere einen neuen an.",
+      "doneTitle": "E-Mail bestätigt",
+      "done": "Deine E-Mail-Adresse ist bestätigt.",
+      "continue": "Weiter"
+    },
+    "passkeys": {
+      "title": "Passkeys",
+      "intro": "Melde dich mit Fingerabdruck, Gesicht oder Geräte-PIN an statt mit Passwort. Ein Passkey funktioniert nur unter der Adresse dieser Seite.",
+      "add": "Passkey hinzufügen",
+      "adding": "Wird hinzugefügt…",
+      "none": "Noch keine Passkeys.",
+      "added": "Hinzugefügt am {date}",
+      "unnamed": "Passkey",
+      "remove": "Entfernen",
+      "removeLabel": "Passkey {name} entfernen",
+      "loadFailed": "Deine Passkeys konnten nicht geladen werden.",
+      "addFailed": "Der Passkey konnte nicht hinzugefügt werden.",
+      "signInAgain": "Melde dich zur Sicherheit erneut an, bevor du einen Passkey hinzufügst.",
+      "removeFailed": "Der Passkey konnte nicht entfernt werden."
+    },
+    "email": {
+      "magicLinkSubject": "Dein Anmeldelink",
+      "magicLinkBody": "Öffne diesen Link, um dich bei NaDoch! anzumelden:\n\n{url}\n\nEr funktioniert einmal, 5 Minuten lang. Wenn du ihn nicht angefordert hast, ignoriere diese E-Mail.",
+      "verifySubject": "Bestätige deine E-Mail-Adresse",
+      "verifyBody": "Öffne diesen Link, um deine E-Mail-Adresse für NaDoch! zu bestätigen:\n\n{url}\n\nEr funktioniert 24 Stunden lang. Wenn du dich nicht registriert hast, ignoriere diese E-Mail."
     }
   }
 }

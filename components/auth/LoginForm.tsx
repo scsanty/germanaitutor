@@ -8,23 +8,38 @@ import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { authClient } from '@/lib/auth/authClient';
 import { safeNext } from '@/lib/auth/nextPath';
+import type { AuthProviders } from '@/lib/auth/providers';
 import { AuthCard } from './AuthCard';
+import { OtherSignIn } from './OtherSignIn';
+import { ResendVerification } from './ResendVerification';
 
-// Email and password sign-in. Task 2 adds Google, magic link and passkeys below the form.
-export function LoginForm({ next }: { next?: string }) {
+const PASSKEY_ONLY: AuthProviders = { google: false, magicLink: false, passkey: true };
+
+// Email and password sign-in, then a passkey, an emailed link and Google (plan 8 Task 2). `failed` is set when a
+// link or Google sign-in came back to /login with an error.
+export function LoginForm({ next, providers = PASSKEY_ONLY, failed }: { next?: string; providers?: AuthProviders; failed?: 'magic-link' | 'google' }) {
   const t = useTranslations('auth.login');
   const router = useRouter();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [busy, setBusy] = useState(false);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(failed === 'google' ? t('googleFailed') : failed === 'magic-link' ? t('magicLinkInvalid') : null);
+  const [notice, setNotice] = useState<string | null>(null);
+  // The address of a correct sign-in whose email isn't verified yet.
+  const [unverified, setUnverified] = useState<string | null>(null);
 
   async function submit(e: FormEvent) {
     e.preventDefault();
     setBusy(true);
     setError(null);
+    setNotice(null);
+    setUnverified(null);
     try {
       const { error: failure } = await authClient.signIn.email({ email: email.trim(), password });
+      if (failure?.code === 'EMAIL_NOT_VERIFIED') {
+        setUnverified(email.trim());
+        return;
+      }
       if (failure) {
         setError(failure.status === 401 || failure.code === 'INVALID_EMAIL_OR_PASSWORD' ? t('invalid') : t('failed'));
         return;
@@ -54,10 +69,39 @@ export function LoginForm({ next }: { next?: string }) {
             <AlertDescription>{error}</AlertDescription>
           </Alert>
         )}
+        {notice && (
+          <p role="status" className="text-sm">
+            {notice}
+          </p>
+        )}
+        {unverified && (
+          <div className="flex flex-col gap-2 rounded-md border border-border p-3 text-sm">
+            <p className="font-semibold">{t('unverifiedTitle')}</p>
+            {providers.magicLink ? (
+              <>
+                <p>{t('unverified', { email: unverified })}</p>
+                <ResendVerification email={unverified} namespace="auth.login" />
+              </>
+            ) : (
+              <p>{t('askOwner')}</p>
+            )}
+          </div>
+        )}
         <Button type="submit" disabled={busy}>
           {busy ? t('submitting') : t('submit')}
         </Button>
       </form>
+      <div className="mt-4">
+        <OtherSignIn
+          providers={providers}
+          email={email}
+          next={next}
+          onMessage={(m) => {
+            setError(m?.kind === 'error' ? m.text : null);
+            setNotice(m?.kind === 'notice' ? m.text : null);
+          }}
+        />
+      </div>
     </AuthCard>
   );
 }

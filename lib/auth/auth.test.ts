@@ -5,7 +5,6 @@ import { chmodSync, copyFileSync, mkdtempSync, rmSync, statSync, existsSync, unl
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { getMigrations } from 'better-auth/db/migration';
-import { passkey } from '@better-auth/passkey';
 import { closeDb, getDb, getDbPath } from '@/lib/db/client';
 import { createTestUser } from '@/test/users';
 
@@ -55,7 +54,7 @@ function shape(db: Database.Database) {
 describe('Better Auth on our database (B6)', () => {
   it('has every table Better Auth expects, so its own migrations find nothing to do', async () => {
     const options = getAuth().options;
-    const result = await getMigrations({ ...options, plugins: [...(options.plugins ?? []), passkey()] });
+    const result = await getMigrations(options); // the passkey plugin is part of the live options (Task 2)
     expect(result.toBeCreated).toEqual([]);
     expect(result.toBeAdded).toEqual([]);
     expect(result.toBeAddedIndexes).toEqual([]);
@@ -68,7 +67,7 @@ describe('Better Auth on our database (B6)', () => {
   it('matches the schema Better Auth itself would create, column by column and index by index', async () => {
     const options = getAuth().options;
     const reference = new Database(':memory:');
-    const { compileMigrations } = await getMigrations({ ...options, database: reference, plugins: [...(options.plugins ?? []), passkey()] });
+    const { compileMigrations } = await getMigrations({ ...options, database: reference });
     reference.exec(await compileMigrations());
     expect(shape(getDb())).toEqual(shape(reference));
     reference.close();

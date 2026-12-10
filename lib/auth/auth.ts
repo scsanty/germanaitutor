@@ -3,14 +3,21 @@ import { randomBytes } from 'node:crypto';
 import { chmodSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { betterAuth } from 'better-auth';
+import { createAuthMiddleware } from 'better-auth/api';
 import { nextCookies } from 'better-auth/next-js';
+import { magicLink } from 'better-auth/plugins';
+import { passkey } from '@better-auth/passkey';
 import { dataDir, getDb, getDbPath, onCloseDb } from '@/lib/db/client';
+import { appUrl, isProduction } from './appUrl';
+import { assertEmailSetUp, sendSignInLinkEmail, sendVerificationLinkEmail } from './authEmail';
+import { googleCredentials } from './providers';
 import { MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH } from './rules';
+
+export { appUrl } from './appUrl';
 
 // S2: production takes BETTER_AUTH_SECRET from the environment and refuses to start without it (on first use,
 // never at import, so `next build` works). Development creates auth.key in the data folder once, like master.key.
 export const MIN_SECRET_LENGTH = 32;
-const isProduction = () => process.env.NODE_ENV === 'production';
 
 function authSecret(): string {
   const fromEnv = process.env.BETTER_AUTH_SECRET?.trim();
@@ -34,24 +41,16 @@ function authSecret(): string {
   return secret;
 }
 
-// Production needs an https APP_URL: Better Auth marks cookies Secure only for an https base URL, and the URL is
-// the trusted origin. Development falls back to localhost.
-export function appUrl(): string {
-  const url = process.env.APP_URL?.trim();
-  if (isProduction()) {
-    if (!url || !url.startsWith('https://')) throw new Error('APP_URL must be set to the https address of the app in production');
-    return url;
-  }
-  return url || 'http://localhost:3000';
-}
-
 // S3: the app URL plus any extra origins (e.g. the ts.net name next to localhost in development).
 function trustedOrigins(): string[] {
   const extra = (process.env.TRUSTED_ORIGINS ?? '').split(',').map((o) => o.trim()).filter(Boolean);
   return [appUrl(), ...extra];
 }
 
+type Hooked = { context: { internalAdapter: { findUserById(id: string): Promise<{ emailVerified: boolean } | null> } } };
+
 function createAuth(connection: Database.Database, secret: string, baseURL: string) {
+  const google = googleCredentials();
   return betterAuth({
     appName: 'NaDoch!',
     database: connection,
@@ -63,19 +62,76 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
       enabled: true,
       minPasswordLength: MIN_PASSWORD_LENGTH,
       maxPasswordLength: MAX_PASSWORD_LENGTH,
+      // Spec:44, M-5: a password sign-in needs a verified email. The setup Owner is created verified; Task 3 marks
+      // invite sign-ups verified when SMTP is off (N6).
+      requireEmailVerification: true,
       // Invite-only: no open sign-up endpoint. The Owner is created by /setup (lib/auth/setup.ts); Task 3's
       // invite flow replaces this with its own gate.
       disableSignUp: true,
     },
+    emailVerification: {
+      sendVerificationEmail: ({ user, token }) => sendVerificationLinkEmail(user.email, token),
+      sendOnSignUp: true,
+      autoSignInAfterVerification: true,
+      expiresIn: 60 * 60 * 24,
+    },
+    // N2: Google only when both env values are set. Link-only (B9, N7): it signs in to an existing account
+    // with the same email and never creates one.
+    socialProviders: google ? { google: { ...google, disableImplicitSignUp: true, disableSignUp: true } } : {},
+    account: { accountLinking: { enabled: true, trustedProviders: ['google'], requireLocalEmailVerified: true } },
+    // Resend refuses while email isn't set up, before any lookup, so the answer is the same for every address
+    // (Better Auth would otherwise fail only for an existing unverified one).
+    hooks: {
+      before: createAuthMiddleware(async (ctx) => {
+        if (ctx.path === '/send-verification-email') assertEmailSetUp();
+      }),
+    },
     // S17: no cookie cache, so a revoked session ends at once.
     session: { cookieCache: { enabled: false } },
-    // Task 3 adds the invite and disabled-user hooks here. Until then nothing may create a user through
-    // Better Auth (Google, magic link and passkeys come later): /setup inserts the Owner directly.
     databaseHooks: {
+      // Task 3 adds the invite and disabled-user hooks here. Until then nothing may create a user through
+      // Better Auth (Google, magic link and passkeys are link-only): /setup inserts the Owner directly.
       user: { create: { before: async () => false } },
+      // No session for an unverified email, whatever the method (password, passkey, Google, a future sign-up),
+      // so verification can't be bypassed. Verify-email and magic links mark the user verified before this runs.
+      session: {
+        create: {
+          before: async (session, ctx) => {
+            const user = await (ctx as unknown as Hooked | null)?.context.internalAdapter.findUserById(session.userId);
+            const verified = user ? user.emailVerified : isVerifiedUser(session.userId);
+            if (!verified) return false;
+          },
+        },
+      },
     },
-    plugins: [nextCookies()],
+    plugins: [
+      magicLink({
+        disableSignUp: true, // N7: link-only for existing accounts
+        storeToken: 'hashed',
+        expiresIn: 5 * 60,
+        sendMagicLink: async ({ email, url }) => {
+          assertEmailSetUp(); // first, so the answer never depends on whether the address has an account
+          // Nothing goes to an unknown address (no mail to strangers) or an unverified one (Better Auth would
+          // delete its password to verify it; the verification email is the way there). The answer is the same.
+          if (!isVerifiedEmail(email)) return;
+          await sendSignInLinkEmail(email, url);
+        },
+      }),
+      passkey({ rpID: new URL(baseURL).hostname, rpName: 'NaDoch!', origin: new URL(baseURL).origin }),
+      nextCookies(),
+    ],
   });
+}
+
+// Outside an endpoint (no context), read the flag from the app's handle on the same file.
+function isVerifiedUser(userId: string): boolean {
+  const row = getDb().prepare('SELECT emailVerified FROM "user" WHERE id = ?').get(userId) as { emailVerified: number } | undefined;
+  return row?.emailVerified === 1;
+}
+
+function isVerifiedEmail(email: string): boolean {
+  const row = getDb().prepare('SELECT emailVerified FROM "user" WHERE email = ?').get(email.trim().toLowerCase()) as { emailVerified: number } | undefined;
+  return row?.emailVerified === 1;
 }
 
 export type Auth = ReturnType<typeof createAuth>;

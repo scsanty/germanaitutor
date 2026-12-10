@@ -34,7 +34,7 @@ describe('LoginForm', () => {
     renderWithIntl(<LoginForm next="/lesson/x" />);
     fill(/^email/i, 'ada@example.com');
     fill(/^password/i, 'a long password');
-    fireEvent.click(screen.getByRole('button', { name: /sign in/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^sign in$/i }));
     await waitFor(() => expect(replace).toHaveBeenCalledWith('/lesson/x'));
     expect(signInEmail).toHaveBeenCalledWith({ email: 'ada@example.com', password: 'a long password' });
   });
@@ -44,7 +44,7 @@ describe('LoginForm', () => {
     renderWithIntl(<LoginForm />);
     fill(/^email/i, 'ada@example.com');
     fill(/^password/i, 'wrong password');
-    fireEvent.click(screen.getByRole('button', { name: /sign in/i }));
+    fireEvent.click(screen.getByRole('button', { name: /^sign in$/i }));
     await waitFor(() => expect(screen.getByRole('alert')).toHaveTextContent('Wrong email or password.'));
     expect(replace).not.toHaveBeenCalled();
   });
