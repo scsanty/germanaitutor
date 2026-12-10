@@ -231,7 +231,7 @@ describe('examPracticeService listening', () => {
     cacheRealSet();
     const { db, service } = setup(failing, DOWN, setsDir);
     // An unseen approved set without audio is skipped; the seen cached one is served again.
-    db.prepare("INSERT INTO teil_seen (set_id, seen_at) VALUES ('telc-b1__hoeren-1__s01', '2026-01-01T00:00:00.000Z')").run();
+    db.prepare("INSERT INTO teil_seen (user_id, set_id, seen_at) VALUES ('test-user', 'telc-b1__hoeren-1__s01', '2026-01-01T00:00:00.000Z')").run();
     const other = { ...REAL_SET, content: { ...REAL_SET.content, transcript: REAL_SET.content.transcript.replace('Text 5.', 'Text fünf.') } };
     createTeilSetService(db, { userId: testUser(db), setsDir }).upload('telc-b1', 'hoeren-1', [{ id: 'a-uncached', set: other }]);
     expect((await service.start('telc-b1', 'hoeren-1')).set.id).toBe('telc-b1__hoeren-1__s01');

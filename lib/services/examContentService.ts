@@ -26,9 +26,9 @@ export class ExamContentError extends Error {
 }
 
 export interface ExamContentDeps {
-  // Task 5: the signed-in user (their AI key; Task 7 scopes the seen rows). null only for shared-content work with no
-  // user, such as loading the bundled sets at startup: AI generation then answers no_provider and uses no one's key.
-  userId: string | null;
+  // The signed-in user, whose AI key generates an exam. Shared-content work with no user (loading the bundled exams at
+  // startup) uses createExamContent, which cannot generate (Task 7).
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   // The bundled exams folder; tests point it at a fixture.
@@ -107,6 +107,16 @@ async function mapLimit<T, R>(items: T[], limit: number, task: (item: T) => Prom
 }
 
 export function createExamContentService(db: Database.Database, deps: ExamContentDeps) {
+  return buildExamContentService(db, deps);
+}
+
+// Task 7: the shared exams alone, with no user: loading, listing, review and file import/export. No AI generation.
+export function createExamContent(db: Database.Database, deps: Omit<ExamContentDeps, 'userId'> = {}) {
+  const { generateExam: _needsAKey, ...content } = buildExamContentService(db, { ...deps, userId: null });
+  return content;
+}
+
+function buildExamContentService(db: Database.Database, deps: Omit<ExamContentDeps, 'userId'> & { userId: string | null }) {
   const generate = deps.generate ?? ((request: AiRequest) => generateFor(db, deps.userId, request));
   const now = () => (deps.now ?? (() => new Date()))().toISOString();
   const examsDir = deps.examsDir ?? defaultExamsDir();

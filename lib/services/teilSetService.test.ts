@@ -67,7 +67,7 @@ describe('teilSetService', () => {
     const { db, service } = setup();
     service.upload('telc-b1', 'lesen-1', [{ id: 'a-reserved', set: STARTER_SET }, { id: 'b-approved', set: STARTER_SET }]);
     db.exec("UPDATE teil_sets SET status = 'reserved' WHERE id = 'a-reserved'");
-    db.exec(`INSERT INTO teil_seen (set_id, seen_at) VALUES ('${STARTER_ID}', '2026-01-01T00:00:00.000Z')`);
+    db.exec(`INSERT INTO teil_seen (user_id, set_id, seen_at) VALUES ('test-user', '${STARTER_ID}', '2026-01-01T00:00:00.000Z')`);
     expect((await service.pickForPractice('telc-b1', 'lesen-1')).id).toBe('b-approved');
     const fallback = await service.pickForPractice('telc-b1', 'lesen-1'); // all seen, generation fails
     expect(fallback.id).toBe(STARTER_ID);

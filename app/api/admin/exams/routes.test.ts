@@ -5,7 +5,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { parse as parseYaml, stringify as stringifyYaml } from 'yaml';
 import { getDb, closeDb } from '@/lib/db/client';
-import { createExamContentService, type ExamSummary } from '@/lib/services/examContentService';
+import { createExamContent, type ExamSummary } from '@/lib/services/examContentService';
 import type { ExamFile } from '@/lib/levelExam/examFiles';
 
 vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
@@ -31,7 +31,7 @@ describe('/api/admin/exams', () => {
     prev = process.env.GAIT_DATA_DIR;
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-exams-'));
     mockSignedIn(TEST_ADMIN);
-    createExamContentService(getDb(), { userId: null }).loadBundled();
+    createExamContent(getDb()).loadBundled();
   });
 
   afterEach(() => {

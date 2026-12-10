@@ -12,7 +12,7 @@ vi.mock('@/lib/services/aiService', async (importOriginal) => ({
 }));
 
 import { getDb, closeDb } from '@/lib/db/client';
-import { createExamContentService } from '@/lib/services/examContentService';
+import { createExamContent } from '@/lib/services/examContentService';
 import { sharedSpeechAvailability } from '@/lib/speech/speechAvailability';
 import { getSpeechUrl } from '@/lib/speech/speechProvider';
 import { GET as getNode, POST as startBlock } from './[track]/[level]/route';
@@ -41,7 +41,7 @@ function seed(milestones = true) {
     `);
   }
   db.exec("INSERT INTO provider_connections (user_id, provider_type, selected_model, is_active, last_validated_status) VALUES ('test-user', 'anthropic', 'm', 1, 'valid')");
-  createExamContentService(db, { userId: null }).loadBundled();
+  createExamContent(db).loadBundled();
   return db;
 }
 

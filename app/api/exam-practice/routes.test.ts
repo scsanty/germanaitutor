@@ -113,7 +113,7 @@ describe('/api/exam-practice', () => {
       createTeilSetService(db, { userId: testUser(db) }).upload('telc-b1', part, [{ id: `fixture-${part}`, set: fixture.sets[0].set }]);
     }
     db.prepare(
-      "INSERT INTO teil_seen (set_id, seen_at) SELECT id, '2026-01-01T00:00:00.000Z' FROM teil_sets WHERE format_id = 'telc-b1' AND part_id = 'sprachbausteine-1'"
+      "INSERT INTO teil_seen (user_id, set_id, seen_at) SELECT 'test-user', id, '2026-01-01T00:00:00.000Z' FROM teil_sets WHERE format_id = 'telc-b1' AND part_id = 'sprachbausteine-1'"
     ).run();
     const gaps = Array.from({ length: 10 }, (_, i) => (i === 3 ? null : { mode: 'select', options: ['a', 'b', 'c'], correctIndex: 0 }));
     const text = Array.from({ length: 10 }, (_, i) => `Wort {{${i + 1}}}`).join(' ');

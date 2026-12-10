@@ -4,7 +4,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { parse as parseYaml } from 'yaml';
 import { getDb, closeDb } from '@/lib/db/client';
-import { createTeilSetService } from '@/lib/services/teilSetService';
+import { createTeilSetContent } from '@/lib/services/teilSetService';
 import type { TeilSetRow } from '@/lib/exam/teilSets';
 
 vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
@@ -26,7 +26,7 @@ describe('/api/admin/exam-practice', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-teil-'));
     mockSignedIn(TEST_ADMIN);
-    createTeilSetService(getDb(), { userId: null }).loadBundled();
+    createTeilSetContent(getDb()).loadBundled();
   });
 
   afterEach(() => {
@@ -152,7 +152,7 @@ describe('/api/admin/exam-practice', () => {
     expect(res.headers.get('Content-Disposition')).toBe('attachment; filename="telc-b1__lesen-1.yaml"');
     const text = await res.text();
     const bundle = parseYaml(text);
-    const expected = createTeilSetService(getDb(), { userId: null }).exportPart('telc-b1', 'lesen-1');
+    const expected = createTeilSetContent(getDb()).exportPart('telc-b1', 'lesen-1');
     expect(bundle).toEqual(expected);
     expect(bundle.sets.map((s: { id: string }) => s.id)).toContain(STARTER);
 
