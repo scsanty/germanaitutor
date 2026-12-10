@@ -8,6 +8,7 @@ import { Logo } from '@/components/brand/Logo';
 import { useMediaQuery } from '@/hooks/useMediaQuery';
 import { navFor, type NavItem } from '@/lib/nav/navItems';
 import { UserMenu, type ShellUser } from '@/components/auth/UserMenu';
+import { SessionRefresher } from '@/components/auth/SessionRefresher';
 import { cn } from '@/lib/utils';
 import { useShell } from './ShellContext';
 
@@ -89,6 +90,7 @@ export function AppShell({ children, user = null }: { children: ReactNode; user?
   // or resizing across a breakpoint, never remounts the page and loses its state.
   return (
     <div className={cn('flex min-h-dvh', !wide && 'flex-col')}>
+      {user && <SessionRefresher />}
       {!hidden && wide && (
         <nav aria-label={tNav('main')} className={cn('sticky top-0 flex h-dvh flex-col gap-1 border-r border-border bg-surface p-3', desktop ? 'w-60' : 'w-16')}>
           {/* Full sidebar width (desktop w-60, tablet rail w-16): the -mx-3 cancels the nav padding. */}

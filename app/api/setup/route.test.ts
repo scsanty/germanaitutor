@@ -4,7 +4,6 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { closeDb, getDb } from '@/lib/db/client';
-import { resetAuthForTests } from '@/lib/auth/auth';
 import { POST } from './route';
 
 let dir: string;
@@ -13,7 +12,6 @@ beforeEach(() => {
   process.env.GAIT_DATA_DIR = dir;
 });
 afterEach(() => {
-  resetAuthForTests();
   closeDb();
   rmSync(dir, { recursive: true, force: true });
 });

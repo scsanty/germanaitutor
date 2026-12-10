@@ -1,17 +1,18 @@
 // @vitest-environment node
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
-import { mkdtempSync, rmSync, statSync, existsSync } from 'node:fs';
+import Database from 'better-sqlite3';
+import { chmodSync, copyFileSync, mkdtempSync, rmSync, statSync, existsSync, unlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { getMigrations } from 'better-auth/db/migration';
 import { passkey } from '@better-auth/passkey';
-import { closeDb, getDb } from '@/lib/db/client';
+import { closeDb, getDb, getDbPath } from '@/lib/db/client';
 import { createTestUser } from '@/test/users';
 
 let cookieHeader = '';
 vi.mock('next/headers', () => ({ headers: async () => new Headers(cookieHeader ? { cookie: cookieHeader } : {}) }));
 
-import { getAuth, resetAuthForTests } from './auth';
+import { getAuth } from './auth';
 import { setupOwner, SetupDoneError } from './setup';
 import { AuthError, getCurrentUser, requireRole, requireUser, toAuthErrorResponse } from './session';
 
@@ -25,8 +26,7 @@ beforeEach(() => {
 });
 
 afterEach(() => {
-  resetAuthForTests();
-  closeDb();
+  closeDb(); // also closes Better Auth's connection (onCloseDb)
   vi.unstubAllEnvs();
   rmSync(dir, { recursive: true, force: true });
 });
@@ -38,13 +38,40 @@ async function signIn(email: string, password: string): Promise<void> {
   cookieHeader = res.headers.getSetCookie().map((c) => c.split(';')[0]).join('; ');
 }
 
+const AUTH_TABLES = ['user', 'session', 'account', 'verification', 'passkey'];
+type Column = { name: string; type: string; notnull: number; pk: number };
+type Index = { name: string; unique: number };
+
+function shape(db: Database.Database) {
+  return AUTH_TABLES.map((table) => ({
+    table,
+    columns: (db.pragma(`table_info("${table}")`) as Column[]).map((c) => `${c.name} ${c.type.toLowerCase()} notnull=${c.notnull} pk=${c.pk}`).sort(),
+    indexes: (db.pragma(`index_list("${table}")`) as Index[])
+      .map((i) => `${(db.pragma(`index_info("${i.name}")`) as { name: string }[]).map((c) => c.name).join(',')} unique=${i.unique}`)
+      .sort(),
+  }));
+}
+
 describe('Better Auth on our database (B6)', () => {
   it('has every table Better Auth expects, so its own migrations find nothing to do', async () => {
-    getDb();
     const options = getAuth().options;
-    const { toBeCreated, toBeAdded } = await getMigrations({ ...options, plugins: [...(options.plugins ?? []), passkey()] });
-    expect(toBeCreated).toEqual([]);
-    expect(toBeAdded).toEqual([]);
+    const result = await getMigrations({ ...options, plugins: [...(options.plugins ?? []), passkey()] });
+    expect(result.toBeCreated).toEqual([]);
+    expect(result.toBeAdded).toEqual([]);
+    expect(result.toBeAddedIndexes).toEqual([]);
+    expect(result.unsafeChanges).toEqual([]);
+    expect(result.schemaProblems).toEqual([]);
+  });
+
+  // getMigrations only spots missing tables and columns, so the shape is also compared with a database built
+  // from Better Auth's own DDL: column types, NOT NULL, primary keys, and every index with its uniqueness.
+  it('matches the schema Better Auth itself would create, column by column and index by index', async () => {
+    const options = getAuth().options;
+    const reference = new Database(':memory:');
+    const { compileMigrations } = await getMigrations({ ...options, database: reference, plugins: [...(options.plugins ?? []), passkey()] });
+    reference.exec(await compileMigrations());
+    expect(shape(getDb())).toEqual(shape(reference));
+    reference.close();
   });
 
   it('has no open sign-up: Better Auth refuses to create a user (invite-only)', async () => {
@@ -59,17 +86,23 @@ describe('Better Auth on our database (B6)', () => {
     expect(getDb().prepare('SELECT COUNT(*) AS n FROM "user"').get()).toEqual({ n: 0 });
   });
 
-  it('is memoized per database path and rebuilt after the path changes', () => {
+  it('is memoized, and closeDb() drops it so the next call opens a new connection', () => {
     const first = getAuth();
     expect(getAuth()).toBe(first);
-    resetAuthForTests();
+    closeDb();
+    const second = getAuth();
+    expect(second).not.toBe(first);
+    expect(getAuth()).toBe(second);
+  });
+
+  it('is rebuilt after the database path changes', () => {
+    const first = getAuth();
     closeDb();
     const other = mkdtempSync(join(tmpdir(), 'gait-auth-'));
     process.env.GAIT_DATA_DIR = other;
     try {
       expect(getAuth()).not.toBe(first);
     } finally {
-      resetAuthForTests();
       closeDb();
       rmSync(other, { recursive: true, force: true });
     }

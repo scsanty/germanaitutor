@@ -7,10 +7,14 @@ const refresh = vi.fn();
 vi.mock('next/navigation', () => ({ useRouter: () => ({ replace, refresh, push: vi.fn() }) }));
 
 const signInEmail = vi.fn();
-vi.mock('@/lib/auth/authClient', () => ({ authClient: { signIn: { email: (...args: unknown[]) => signInEmail(...args) } } }));
+const getSession = vi.fn();
+vi.mock('@/lib/auth/authClient', () => ({
+  authClient: { signIn: { email: (...args: unknown[]) => signInEmail(...args) }, getSession: () => getSession() },
+}));
 
 import { LoginForm } from './LoginForm';
 import { SetupForm } from './SetupForm';
+import { SessionRefresher } from './SessionRefresher';
 import { safeNext } from '@/lib/auth/nextPath';
 
 beforeEach(() => {
@@ -97,5 +101,23 @@ describe('SetupForm', () => {
     renderWithIntl(<SetupForm />);
     fillAll('a long password', 'a long password');
     expect(await screen.findByRole('alert')).toHaveTextContent('Setup is already done');
+  });
+});
+
+describe('SessionRefresher', () => {
+  it('asks get-session on mount and every hour, so the refreshed cookie reaches the browser', () => {
+    vi.useFakeTimers();
+    try {
+      getSession.mockReset().mockResolvedValue({ data: null, error: null });
+      const { unmount } = renderWithIntl(<SessionRefresher />);
+      expect(getSession).toHaveBeenCalledTimes(1);
+      vi.advanceTimersByTime(60 * 60 * 1000);
+      expect(getSession).toHaveBeenCalledTimes(2);
+      unmount();
+      vi.advanceTimersByTime(60 * 60 * 1000);
+      expect(getSession).toHaveBeenCalledTimes(2);
+    } finally {
+      vi.useRealTimers();
+    }
   });
 });

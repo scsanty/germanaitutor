@@ -37,7 +37,17 @@ export function getDb(): Database.Database {
   return singleton;
 }
 
+// Other connections to the same file (Better Auth's, lib/auth/auth.ts) register here, so closing the app handle
+// before a reset or a backup import closes them too: an open WAL connection would keep the old file, or replay
+// stale -wal frames over the restored one.
+const closeHooks = new Set<() => void>();
+
+export function onCloseDb(hook: () => void): void {
+  closeHooks.add(hook);
+}
+
 export function closeDb(): void {
+  for (const hook of closeHooks) hook();
   singleton?.close();
   singleton = null;
 }
