@@ -41,10 +41,10 @@ export function createUnlockService(db: Database.Database, { userId }: { userId:
   function checkLevelFinishedAfterCompletion(level: CefrLevel): Profile {
     const progress = createProgressService(db, { userId });
     for (const track of TRACKS) {
-      if (progress.isLevelFinished(track, level) && examPassed(db, track, level)) recordClearance(db, track, level, new Date());
+      if (progress.isLevelFinished(track, level) && examPassed(db, userId, track, level)) recordClearance(db, userId, track, level, new Date());
     }
     const next = nextLevel(level);
-    if (next && isClearedInAnyTrack(db, level)) return raiseUnlockedLevel(next, { notify: true });
+    if (next && isClearedInAnyTrack(db, userId, level)) return raiseUnlockedLevel(next, { notify: true });
     return profiles.getProfile();
   }
 

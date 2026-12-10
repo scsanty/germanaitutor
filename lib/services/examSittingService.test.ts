@@ -363,7 +363,7 @@ describe('level clearing (B1)', () => {
 
   it('a block pass that completes the exam clears the level and unlocks the next one in all tracks', async () => {
     const s = setup({ realOnPassed: true });
-    passLevelExam(s.db, 'telc', 'B1', ['oral']);
+    passLevelExam(s.db, testUser(s.db), 'telc', 'B1', ['oral']);
     // Final review Minor 5: the level is cleared, so the NaDoch! exam is open and the result page invites to it.
     expect(await passWritten(s)).toMatchObject({ status: 'passed', nadochOpen: true });
     expect(s.db.prepare('SELECT track, level FROM level_clearances').all()).toEqual([{ track: 'telc', level: 'B1' }]);

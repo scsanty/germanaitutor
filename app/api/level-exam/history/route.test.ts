@@ -46,15 +46,15 @@ describe('GET /api/level-exam/history', () => {
 
   it('lists the NaDoch levels passed in both blocks that have no certificate (S14)', async () => {
     const db = getDb();
-    passLevelExam(db, 'generic', 'B1', undefined, undefined, 'test-user');
-    passLevelExam(db, 'generic', 'A1', ['written'], undefined, 'test-user');
-    passLevelExam(db, 'telc', 'B2', undefined, undefined, 'test-user');
+    passLevelExam(db, 'test-user', 'generic', 'B1');
+    passLevelExam(db, 'test-user', 'generic', 'A1', ['written']);
+    passLevelExam(db, 'test-user', 'telc', 'B2');
     expect((await (await GET()).json()).issuable).toEqual(['B1']);
   });
 
   it("shows nothing of another user's sittings or certificates (plan-7 carry)", async () => {
     const db = getDb();
-    passLevelExam(db, 'generic', 'B1', undefined, undefined, 'test-user');
+    passLevelExam(db, 'test-user', 'generic', 'B1');
     db.prepare("INSERT INTO certificates (user_id, id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES ('test-user', 'c-9', 'A2', 'Ana', 'x', 1, 1, 'jwt')").run();
     signInAs(db, { id: 'ben' });
     expect(await (await GET()).json()).toEqual({ sittings: [], certificates: [], issuable: [] });

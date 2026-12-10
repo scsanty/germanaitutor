@@ -23,16 +23,17 @@ export function sittingSummaries(db: Database.Database, userId: string, format: 
   return rows.map((r) => ({ id: r.id, block: r.block, status: r.status, finishedAt: r.finished_at }));
 }
 
-// The NaDoch exam of a level also opens once that level is cleared in another track.
-function nadochOpenedByOtherTrack(db: Database.Database, track: Track, level: CefrLevel): boolean {
+// The NaDoch exam of a level also opens once this user has cleared that level in another track (Task 7: never
+// through another user's clearance).
+function nadochOpenedByOtherTrack(db: Database.Database, userId: string, track: Track, level: CefrLevel): boolean {
   if (track !== 'generic') return false;
-  return db.prepare("SELECT 1 FROM level_clearances WHERE level = ? AND track <> 'generic'").get(level) !== undefined;
+  return db.prepare("SELECT 1 FROM level_clearances WHERE user_id = ? AND level = ? AND track <> 'generic'").get(userId, level) !== undefined;
 }
 
 export function loadExamNode(db: Database.Database, userId: string, track: Track, level: CefrLevel, now: Date, gating?: LevelGating): ExamNodeState {
   return examNodeState({
     milestonesComplete: milestonesComplete(gating ?? loadLevelGating(db, userId, track, level)),
-    nadochOpenedByOtherTrack: nadochOpenedByOtherTrack(db, track, level),
+    nadochOpenedByOtherTrack: nadochOpenedByOtherTrack(db, userId, track, level),
     sittings: sittingSummaries(db, userId, formatId(track, level)),
     now,
   });

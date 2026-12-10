@@ -206,7 +206,7 @@ describe('attemptService.recordAttempt', () => {
 
   it('unlocks the next level when a completion finishes a level, including through a concept link', async () => {
     const { db, service, profiles } = setup();
-    passLevelExam(db, 'goethe', 'A1');
+    passLevelExam(db, testUser(db), 'goethe', 'A1');
     await service.recordAttempt('a1-greet__ex1', right, 'lesson');
     expect(profiles.getProfile().highestUnlockedLevel).toBe('A1');
     // Completing a1-greet also covers Goethe A1's only lesson, which finishes Goethe A1.
@@ -440,7 +440,7 @@ describe('attemptService.markLessonDone', () => {
   // I-1: an admin deleting the only unpassed exercise must not strand the lesson.
   it('completes a lesson after an admin deletes its last unpassed exercise, seeding review for what remains', async () => {
     const { db, service, srs, count, profiles } = setup();
-    passLevelExam(db, 'goethe', 'A1');
+    passLevelExam(db, testUser(db), 'goethe', 'A1');
     await service.recordAttempt('a1-greet__ex1', right, 'lesson');
     expect(count('lesson_completions')).toBe(0);
 

@@ -69,7 +69,7 @@ describe("another user's certificate (plan-7 carry, B3)", () => {
   });
 
   it("issues nothing to a user from another user's passed exam", async () => {
-    passLevelExam(getDb(), 'generic', 'B1', undefined, undefined, 'test-user');
+    passLevelExam(getDb(), 'test-user', 'generic', 'B1');
     signInAs(getDb(), { id: 'ben' });
     const res = await issue(post({ level: 'B1' }));
     expect(res.status).toBeGreaterThanOrEqual(400);
@@ -105,21 +105,21 @@ describe('POST /api/certificates/[id]/regenerate', () => {
 describe('POST /api/certificates', () => {
   it('refuses a bad level, and a level without both NaDoch blocks passed', async () => {
     expect((await issue(post({ level: 'Z9' }))).status).toBe(400);
-    passLevelExam(getDb(), 'generic', 'B1', ['written'], undefined, 'test-user');
+    passLevelExam(getDb(), 'test-user', 'generic', 'B1', ['written']);
     const res = await issue(post({ level: 'B1' }));
     expect(res.status).toBe(400);
     expect(await res.json()).toMatchObject({ code: 'bad_request' });
   });
 
   it('issues and stores a signed certificate for an eligible level', async () => {
-    passLevelExam(getDb(), 'generic', 'B1', undefined, undefined, 'test-user');
+    passLevelExam(getDb(), 'test-user', 'generic', 'B1');
     const res = await issue(post({ level: 'B1' }));
     expect(res.status).toBeLessThan(300);
     expect(getDb().prepare("SELECT level FROM certificates").all()).toEqual([{ level: 'B1' }]);
   });
 
   it('reports a signing failure for an eligible level, storing nothing', async () => {
-    passLevelExam(getDb(), 'generic', 'B1', undefined, undefined, 'test-user');
+    passLevelExam(getDb(), 'test-user', 'generic', 'B1');
     breakKeyStore();
     const res = await issue(post({ level: 'B1' }));
     expect(res.status).toBe(502);

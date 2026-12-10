@@ -128,14 +128,14 @@ export async function listeningHash(variant = 'Berlin'): Promise<string> {
  * clear the level. The exam row satisfies the sittings' FK; it is 'rejected' so chooseExam never picks it
  * for a real sitting in tests that also load bundled exams.
  */
+// Task 7 (preflight 3a): whose sittings they are comes right after `db`; every reader is per user.
 export function passLevelExam(
   db: Database.Database,
+  userId: string,
   track: Track,
   level: CefrLevel,
   blocks: ('written' | 'oral')[] = ['written', 'oral'],
-  at = '2026-09-24T10:00:00.000Z',
-  // Task 5: whose sittings they are (certificates and the exam history read the user's own); null until Task 7.
-  userId: string | null = null
+  at = '2026-09-24T10:00:00.000Z'
 ): void {
   const format = formatId(track, level);
   const examId = `${format}__fixture`;

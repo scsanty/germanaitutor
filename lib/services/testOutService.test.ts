@@ -152,7 +152,7 @@ describe('testOutService.start and answer', () => {
 
     const withExam = setup();
     markComplete(withExam.db, 'a1-greet');
-    passLevelExam(withExam.db, 'goethe', 'A1');
+    passLevelExam(withExam.db, testUser(withExam.db), 'goethe', 'A1');
     await passAll(withExam);
     expect(withExam.db.prepare('SELECT highest_unlocked_level AS l FROM profile').get()).toEqual({ l: 'A2' });
     expect(withExam.db.prepare('SELECT track, level FROM level_clearances').all()).toEqual([{ track: 'goethe', level: 'A1' }]);

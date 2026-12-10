@@ -51,7 +51,7 @@ describe('/api/tutoring', () => {
   // B1: with the level's exam passed, as the lessons alone no longer clear it.
   it('GET tree unlocks the next level when an admin edit already finished the active one', async () => {
     const db = getDb();
-    passLevelExam(db, 'generic', 'A1');
+    passLevelExam(db, testUser(db), 'generic', 'A1');
     markComplete(db, 'a1-greet');
     db.prepare('DELETE FROM lessons WHERE id = ?').run('a1-sein');
 

@@ -87,16 +87,16 @@ function setup(name = 'Anna Schmidt') {
 describe('certificate service', () => {
   it('issues nothing for a telc pass, or for one NaDoch block', async () => {
     const { db, service, rows } = setup();
-    passLevelExam(db, 'telc', 'B1', undefined, undefined, testUser(db));
+    passLevelExam(db, testUser(db), 'telc', 'B1');
     expect(await service.issueIfEligible('telc', 'B1')).toBeNull();
-    passLevelExam(db, 'generic', 'B1', ['written'], undefined, testUser(db));
+    passLevelExam(db, testUser(db), 'generic', 'B1', ['written']);
     expect(await service.issueIfEligible('generic', 'B1')).toBeNull();
     expect(rows()).toEqual([]);
   });
 
   it('issues a NaDoch certificate once, with the signed credential', async () => {
     const { db, service, sign, rows } = setup();
-    passLevelExam(db, 'generic', 'B1', undefined, undefined, testUser(db));
+    passLevelExam(db, testUser(db), 'generic', 'B1');
     const cert = await service.issueIfEligible('generic', 'B1');
     expect(cert).toEqual({
       id: 'cert-1',
@@ -116,15 +116,15 @@ describe('certificate service', () => {
 
   it('names an empty display name "NaDoch! learner"', async () => {
     const { db, service } = setup('   ');
-    passLevelExam(db, 'generic', 'A2', undefined, undefined, testUser(db));
+    passLevelExam(db, testUser(db), 'generic', 'A2');
     expect((await service.issueIfEligible('generic', 'A2'))?.holderName).toBe(FALLBACK_HOLDER);
     expect(FALLBACK_HOLDER).toBe('NaDoch! learner');
   });
 
   it('stores nothing when signing fails, and lists the level as issuable', async () => {
     const { db, service, sign, rows } = setup();
-    passLevelExam(db, 'generic', 'B1', undefined, undefined, testUser(db));
-    passLevelExam(db, 'generic', 'A1', ['oral'], undefined, testUser(db));
+    passLevelExam(db, testUser(db), 'generic', 'B1');
+    passLevelExam(db, testUser(db), 'generic', 'A1', ['oral']);
     sign.mockRejectedValueOnce(new Error('no key'));
     await expect(service.issueIfEligible('generic', 'B1')).rejects.toMatchObject({ code: 'certificate_failed' });
     expect(rows()).toEqual([]);
@@ -135,7 +135,7 @@ describe('certificate service', () => {
 
   it('regenerates with the current display name, keeping the id, and re-signs', async () => {
     const { db, service, sign } = setup('');
-    passLevelExam(db, 'generic', 'B1', undefined, undefined, testUser(db));
+    passLevelExam(db, testUser(db), 'generic', 'B1');
     const cert = (await service.issueIfEligible('generic', 'B1'))!;
     createProfileService(db, { userId: testUser(db) }).updateProfile({ displayName: 'Łukasz' });
     const again = await service.regenerate(cert.id);
@@ -155,7 +155,7 @@ describe('certificate service', () => {
     const keyFilePath = join(mkdtempSync(join(tmpdir(), 'cert-keys-')), 'master.key');
     setSetting(db, 'public_base_url', 'https://nadoch.example.ts.net');
     createProfileService(db, { userId: testUser(db) }).updateProfile({ displayName: 'Anna Schmidt' });
-    passLevelExam(db, 'generic', 'B1', undefined, undefined, testUser(db));
+    passLevelExam(db, testUser(db), 'generic', 'B1');
     const cert = await createCertificateService(db, { userId: testUser(db), keyFilePath }).issueIfEligible('generic', 'B1');
     expect(cert).not.toBeNull();
     expect(db.prepare('SELECT COUNT(*) AS n FROM certificates').get()).toEqual({ n: 1 });

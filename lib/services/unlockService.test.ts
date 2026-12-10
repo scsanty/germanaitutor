@@ -84,7 +84,7 @@ describe('unlockService', () => {
     const db = createDbClient(':memory:');
     seedTutoringCurriculum(db);
     const unlocks = createUnlockService(db, { userId: testUser(db) });
-    passLevelExam(db, 'goethe', 'A1');
+    passLevelExam(db, testUser(db), 'goethe', 'A1');
     expect(unlocks.checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A1');
     expect(clearances(db)).toEqual([]);
     markComplete(db, 'a1-goethe-greet');
@@ -110,10 +110,10 @@ describe('unlockService', () => {
     const db = createDbClient(':memory:');
     seedTutoringCurriculum(db);
     markComplete(db, 'a1-goethe-greet');
-    passLevelExam(db, 'goethe', 'A1', ['written']);
+    passLevelExam(db, testUser(db), 'goethe', 'A1', ['written']);
     const unlocks = createUnlockService(db, { userId: testUser(db) });
     expect(unlocks.checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A1');
-    passLevelExam(db, 'goethe', 'A1', ['oral']);
+    passLevelExam(db, testUser(db), 'goethe', 'A1', ['oral']);
     expect(unlocks.checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A2');
   });
 
@@ -121,8 +121,8 @@ describe('unlockService', () => {
     const db = createDbClient(':memory:');
     seedTutoringCurriculum(db);
     markComplete(db, 'a1-goethe-greet');
-    passLevelExam(db, 'goethe', 'A2');
-    passLevelExam(db, 'telc', 'A1');
+    passLevelExam(db, testUser(db), 'goethe', 'A2');
+    passLevelExam(db, testUser(db), 'telc', 'A1');
     expect(createUnlockService(db, { userId: testUser(db) }).checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A1');
   });
 
@@ -132,7 +132,7 @@ describe('unlockService', () => {
     addTelcB1(db);
     createProfileService(db, { userId: testUser(db) }).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
     markComplete(db, 't-b1-l1');
-    passLevelExam(db, 'telc', 'B1');
+    passLevelExam(db, testUser(db), 'telc', 'B1');
     const unlocks = createUnlockService(db, { userId: testUser(db) });
     expect(unlocks.checkLevelFinishedAfterCompletion('B1')).toMatchObject({ highestUnlockedLevel: 'B2', unlockNoticeLevel: 'B2' });
     expect(clearances(db)).toEqual([{ track: 'telc', level: 'B1' }]);
@@ -156,7 +156,7 @@ describe('unlockService', () => {
   // A clearance, once recorded, keeps counting even if an admin edit later adds an unfinished lesson.
   it('raises the unlock from an earlier clearance', () => {
     const db = createDbClient(':memory:');
-    db.prepare("INSERT INTO level_clearances (track, level, cleared_at) VALUES ('telc', 'A1', '2026-09-01T00:00:00.000Z')").run();
+    db.prepare("INSERT INTO level_clearances (user_id, track, level, cleared_at) VALUES (?, 'telc', 'A1', '2026-09-01T00:00:00.000Z')").run(testUser(db));
     expect(createUnlockService(db, { userId: testUser(db) }).checkLevelFinishedAfterCompletion('A1').highestUnlockedLevel).toBe('A2');
   });
 

@@ -36,7 +36,7 @@ const req = (path: string) => new Request(`http://localhost${path}`);
 async function issueB1() {
   const db = getDb();
   createProfileService(db, { userId: testUser(db) }).updateProfile({ displayName: 'Anna <Schmidt>' });
-  passLevelExam(db, 'generic', 'B1', undefined, undefined, testUser(db));
+  passLevelExam(db, testUser(db), 'generic', 'B1');
   return (await createCertificateService(db, { userId: testUser(db) }).issueIfEligible('generic', 'B1'))!;
 }
 
