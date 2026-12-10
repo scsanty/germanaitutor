@@ -22,7 +22,7 @@ export function setAuthMailDeps(deps: MailServiceDeps | null): void {
   depsStore().deps = deps;
 }
 
-type Kind = 'magicLink' | 'verify';
+type Kind = 'magicLink' | 'verify' | 'invite';
 
 function compose(kind: Kind, url: string): { subject: string; text: string } {
   const pick = (m: typeof en) => ({ subject: m.auth.email[`${kind}Subject`], body: m.auth.email[`${kind}Body`].replace('{url}', url) });
@@ -57,4 +57,11 @@ export function verificationUrl(token: string): string {
 
 export async function sendVerificationLinkEmail(to: string, token: string): Promise<void> {
   sendInBackground('verify', to, verificationUrl(token));
+}
+
+// Invites (Task 3) are sent by the Owner, so the send is awaited: the Owner sees a failure and still has the link.
+export async function sendInviteEmail(to: string, url: string): Promise<void> {
+  assertEmailSetUp();
+  const { subject, text } = compose('invite', url);
+  await createMailService(getDb(), depsStore().deps ?? {}).sendTo(to, subject, text);
 }

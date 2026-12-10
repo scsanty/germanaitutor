@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, type FormEvent } from 'react';
+import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useTranslations } from 'next-intl';
 import { Alert, AlertDescription } from '@/components/ui/alert';
@@ -17,7 +18,9 @@ const PASSKEY_ONLY: AuthProviders = { google: false, magicLink: false, passkey: 
 
 // Email and password sign-in, then a passkey, an emailed link and Google (plan 8 Task 2). `failed` is set when a
 // link or Google sign-in came back to /login with an error.
-export function LoginForm({ next, providers = PASSKEY_ONLY, failed }: { next?: string; providers?: AuthProviders; failed?: 'magic-link' | 'google' }) {
+export function LoginForm({
+  next, providers = PASSKEY_ONLY, failed, signupOpen = false,
+}: { next?: string; providers?: AuthProviders; failed?: 'magic-link' | 'google'; signupOpen?: boolean }) {
   const t = useTranslations('auth.login');
   const router = useRouter();
   const [email, setEmail] = useState('');
@@ -38,6 +41,11 @@ export function LoginForm({ next, providers = PASSKEY_ONLY, failed }: { next?: s
       const { error: failure } = await authClient.signIn.email({ email: email.trim(), password });
       if (failure?.code === 'EMAIL_NOT_VERIFIED') {
         setUnverified(email.trim());
+        return;
+      }
+      // S17: shown only after the password was right (Better Auth checks it before the session hook).
+      if (failure?.code === 'ACCOUNT_DISABLED') {
+        setError(t('disabled'));
         return;
       }
       if (failure) {
@@ -102,6 +110,14 @@ export function LoginForm({ next, providers = PASSKEY_ONLY, failed }: { next?: s
           }}
         />
       </div>
+      {signupOpen && (
+        <p className="mt-4 text-center text-sm">
+          {t('newHere')}{' '}
+          <Link href="/signup" className="underline">
+            {t('createAccount')}
+          </Link>
+        </p>
+      )}
     </AuthCard>
   );
 }

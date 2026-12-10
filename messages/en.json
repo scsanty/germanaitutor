@@ -796,7 +796,10 @@
       "resending": "Sending…",
       "resent": "A new link is on its way.",
       "resendFailed": "The email could not be sent. Try again later.",
-      "askOwner": "Email is not set up here. Ask the Owner to verify your account."
+      "askOwner": "Email is not set up here. Ask the Owner to verify your account.",
+      "disabled": "This account is disabled. Ask the Owner.",
+      "newHere": "New here?",
+      "createAccount": "Create an account"
     },
     "setup": {
       "title": "Set up NaDoch!",
@@ -815,6 +818,35 @@
       "done": "Setup is already done. Sign in instead.",
       "failed": "Setup failed. Please try again.",
       "toLogin": "Go to sign-in"
+    },
+    "signup": {
+      "title": "Create your account",
+      "intro": "You have been invited to NaDoch!. Choose your name and a password.",
+      "introOpen": "Create a NaDoch! account. We will email you a link to verify your address.",
+      "name": "Name",
+      "email": "Email",
+      "emailLocked": "This invite is for this address.",
+      "password": "Password",
+      "confirm": "Confirm password",
+      "passwordHint": "At least {min} characters.",
+      "submit": "Create account",
+      "submitting": "Creating…",
+      "nameRequired": "Enter your name.",
+      "invalidEmail": "Enter a valid email address.",
+      "passwordTooShort": "The password needs at least {min} characters.",
+      "mismatch": "The passwords do not match.",
+      "failed": "The account could not be created. Please try again.",
+      "closedTitle": "Sign-up is by invite",
+      "closed": "You need an invite to join this NaDoch!. Ask the Owner for one.",
+      "inviteInvalid": "This invite link is not valid. Check that you copied all of it, or ask the Owner for a new one.",
+      "inviteUsed": "This invite was already used. Ask the Owner for a new one.",
+      "inviteExpired": "This invite has expired. Ask the Owner for a new one.",
+      "emailMismatch": "This invite is for a different email address.",
+      "emailTaken": "This invite could not be used for that address. If you already have an account, sign in instead.",
+      "checkEmailTitle": "Check your email",
+      "checkEmail": "If {email} can be used, a link is on its way to it. Open it to finish creating your account.",
+      "haveAccount": "Already have an account?",
+      "toLogin": "Sign in"
     },
     "menu": {
       "label": "Account",
@@ -854,7 +886,9 @@
       "magicLinkSubject": "Your sign-in link",
       "magicLinkBody": "Open this link to sign in to NaDoch!:\n\n{url}\n\nIt works once, for 5 minutes. If you did not ask for it, ignore this email.",
       "verifySubject": "Verify your email address",
-      "verifyBody": "Open this link to verify your email address for NaDoch!:\n\n{url}\n\nIt works for 24 hours. If you did not sign up, ignore this email."
+      "verifyBody": "Open this link to verify your email address for NaDoch!:\n\n{url}\n\nIt works for 24 hours. If you did not sign up, ignore this email.",
+      "inviteSubject": "You're invited to NaDoch!",
+      "inviteBody": "You have been invited to learn German with NaDoch!. Open this link to create your account:\n\n{url}\n\nThe link works once. If you did not expect this email, ignore it."
     }
   }
 }

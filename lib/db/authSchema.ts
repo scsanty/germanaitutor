@@ -45,5 +45,26 @@ export function createAuthTables(db: Database.Database): void {
       role TEXT NOT NULL CHECK (role IN ('owner', 'content_admin', 'student')),
       PRIMARY KEY (user_id, role)
     );
+
+    -- Invites (spec: Accounts; plan 8 Task 3). Only the SHA-256 of the token is stored. roles is a JSON array that
+    -- always includes 'student'. email, when set, binds the invite to that address. used_at is set by one atomic
+    -- UPDATE before the account is created (preflight B9), so a token works once.
+    CREATE TABLE IF NOT EXISTS invites (
+      id TEXT NOT NULL PRIMARY KEY,
+      token_hash TEXT NOT NULL UNIQUE,
+      email TEXT,
+      roles TEXT NOT NULL,
+      created_by TEXT REFERENCES "user"(id) ON DELETE SET NULL,
+      created_at TEXT NOT NULL,
+      expires_at TEXT NOT NULL,
+      used_at TEXT,
+      used_by TEXT REFERENCES "user"(id) ON DELETE SET NULL
+    );
+
+    -- A row means the user is disabled: no new sessions, and getCurrentUser() treats them as signed out (S17).
+    CREATE TABLE IF NOT EXISTS user_status (
+      user_id TEXT NOT NULL PRIMARY KEY REFERENCES "user"(id) ON DELETE CASCADE,
+      disabled_at TEXT NOT NULL
+    );
   `);
 }

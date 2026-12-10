@@ -796,7 +796,10 @@
       "resending": "Wird gesendet…",
       "resent": "Ein neuer Link ist unterwegs.",
       "resendFailed": "Die E-Mail konnte nicht gesendet werden. Versuch es später noch einmal.",
-      "askOwner": "E-Mail ist hier nicht eingerichtet. Bitte den Owner, dein Konto zu bestätigen."
+      "askOwner": "E-Mail ist hier nicht eingerichtet. Bitte den Owner, dein Konto zu bestätigen.",
+      "disabled": "Dieses Konto ist deaktiviert. Wende dich an den Owner.",
+      "newHere": "Neu hier?",
+      "createAccount": "Konto erstellen"
     },
     "setup": {
       "title": "NaDoch! einrichten",
@@ -815,6 +818,35 @@
       "done": "Die Einrichtung ist schon erledigt. Melde dich stattdessen an.",
       "failed": "Die Einrichtung ist fehlgeschlagen. Bitte versuch es noch einmal.",
       "toLogin": "Zur Anmeldung"
+    },
+    "signup": {
+      "title": "Konto erstellen",
+      "intro": "Du wurdest zu NaDoch! eingeladen. Wähle deinen Namen und ein Passwort.",
+      "introOpen": "Erstelle ein NaDoch!-Konto. Wir schicken dir einen Link, um deine Adresse zu bestätigen.",
+      "name": "Name",
+      "email": "E-Mail",
+      "emailLocked": "Diese Einladung gilt für diese Adresse.",
+      "password": "Passwort",
+      "confirm": "Passwort bestätigen",
+      "passwordHint": "Mindestens {min} Zeichen.",
+      "submit": "Konto erstellen",
+      "submitting": "Wird erstellt…",
+      "nameRequired": "Gib deinen Namen ein.",
+      "invalidEmail": "Gib eine gültige E-Mail-Adresse ein.",
+      "passwordTooShort": "Das Passwort braucht mindestens {min} Zeichen.",
+      "mismatch": "Die Passwörter stimmen nicht überein.",
+      "failed": "Das Konto konnte nicht erstellt werden. Bitte versuche es noch einmal.",
+      "closedTitle": "Registrierung nur mit Einladung",
+      "closed": "Für dieses NaDoch! brauchst du eine Einladung. Frag den Owner danach.",
+      "inviteInvalid": "Dieser Einladungslink ist nicht gültig. Prüfe, ob du ihn vollständig kopiert hast, oder frag den Owner nach einem neuen.",
+      "inviteUsed": "Diese Einladung wurde schon benutzt. Frag den Owner nach einer neuen.",
+      "inviteExpired": "Diese Einladung ist abgelaufen. Frag den Owner nach einer neuen.",
+      "emailMismatch": "Diese Einladung gilt für eine andere E-Mail-Adresse.",
+      "emailTaken": "Mit dieser Adresse konnte die Einladung nicht benutzt werden. Wenn du schon ein Konto hast, melde dich an.",
+      "checkEmailTitle": "Schau in dein Postfach",
+      "checkEmail": "Wenn {email} verwendet werden kann, ist ein Link dorthin unterwegs. Öffne ihn, um dein Konto fertig zu erstellen.",
+      "haveAccount": "Schon ein Konto?",
+      "toLogin": "Anmelden"
     },
     "menu": {
       "label": "Konto",
@@ -854,7 +886,9 @@
       "magicLinkSubject": "Dein Anmeldelink",
       "magicLinkBody": "Öffne diesen Link, um dich bei NaDoch! anzumelden:\n\n{url}\n\nEr funktioniert einmal, 5 Minuten lang. Wenn du ihn nicht angefordert hast, ignoriere diese E-Mail.",
       "verifySubject": "Bestätige deine E-Mail-Adresse",
-      "verifyBody": "Öffne diesen Link, um deine E-Mail-Adresse für NaDoch! zu bestätigen:\n\n{url}\n\nEr funktioniert 24 Stunden lang. Wenn du dich nicht registriert hast, ignoriere diese E-Mail."
+      "verifyBody": "Öffne diesen Link, um deine E-Mail-Adresse für NaDoch! zu bestätigen:\n\n{url}\n\nEr funktioniert 24 Stunden lang. Wenn du dich nicht registriert hast, ignoriere diese E-Mail.",
+      "inviteSubject": "Deine Einladung zu NaDoch!",
+      "inviteBody": "Du wurdest eingeladen, mit NaDoch! Deutsch zu lernen. Öffne diesen Link, um dein Konto zu erstellen:\n\n{url}\n\nDer Link funktioniert einmal. Wenn du diese E-Mail nicht erwartet hast, ignoriere sie."
     }
   }
 }

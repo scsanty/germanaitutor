@@ -23,7 +23,8 @@ export function isSetupDone(db: Database.Database = getDb()): boolean {
   return db.prepare('SELECT 1 FROM "user" LIMIT 1').get() !== undefined;
 }
 
-function validate({ email, password, name }: { email: unknown; password: unknown; name: unknown }) {
+// Shared with sign-up (lib/auth/signup.ts).
+export function validateAccountInput({ email, password, name }: { email: unknown; password: unknown; name: unknown }) {
   const address = typeof email === 'string' ? email.trim().toLowerCase() : '';
   const displayName = typeof name === 'string' ? name.trim() : '';
   if (!isEmail(address)) throw new SetupInputError('email', 'Enter a valid email address');
@@ -38,7 +39,7 @@ function validate({ email, password, name }: { email: unknown; password: unknown
 // one creates the Owner, and a failure anywhere rolls the Owner back too. Nothing awaits inside the transaction.
 // The caller signs the Owner in afterwards (app/api/setup/route.ts).
 export async function setupOwner(input: { email: unknown; password: unknown; name: unknown }, db: Database.Database = getDb()): Promise<{ userId: string; email: string }> {
-  const { email, password, name } = validate(input);
+  const { email, password, name } = validateAccountInput(input);
   if (isSetupDone(db)) throw new SetupDoneError();
   const hash = await hashPassword(password);
   const userId = randomBytes(16).toString('hex');

@@ -16,6 +16,7 @@ const ITEMS = [
   { href: '/admin/exam-practice', label: 'Exam practice' },
   { href: '/admin/exams', label: 'Exams' },
   { href: '/admin/notifications', label: 'Notifications' },
+  { href: '/admin/users', label: 'Users' },
   { href: '/admin/settings', label: 'Settings' },
 ];
 

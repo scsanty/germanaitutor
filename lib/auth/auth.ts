@@ -3,7 +3,7 @@ import { randomBytes } from 'node:crypto';
 import { chmodSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { betterAuth } from 'better-auth';
-import { createAuthMiddleware } from 'better-auth/api';
+import { APIError, createAuthMiddleware } from 'better-auth/api';
 import { nextCookies } from 'better-auth/next-js';
 import { magicLink } from 'better-auth/plugins';
 import { passkey } from '@better-auth/passkey';
@@ -11,6 +11,8 @@ import { dataDir, getDb, getDbPath, onCloseDb } from '@/lib/db/client';
 import { appUrl, isProduction } from './appUrl';
 import { assertEmailSetUp, sendSignInLinkEmail, sendVerificationLinkEmail } from './authEmail';
 import { googleCredentials } from './providers';
+import { claimSignupGate, currentSignupGate, finishSignup } from './signupGate';
+import { isDisabled, isSignupOpen } from '@/lib/services/userAdminService';
 import { MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH } from './rules';
 
 export { appUrl } from './appUrl';
@@ -62,15 +64,17 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
       enabled: true,
       minPasswordLength: MIN_PASSWORD_LENGTH,
       maxPasswordLength: MAX_PASSWORD_LENGTH,
-      // Spec:44, M-5: a password sign-in needs a verified email. The setup Owner is created verified; Task 3 marks
-      // invite sign-ups verified when SMTP is off (N6).
+      // Spec:44, M-5: a password sign-in needs a verified email. The setup Owner is created verified; invite
+      // sign-ups are created verified when the invite named the email or SMTP is off (N6, B9).
       requireEmailVerification: true,
-      // Invite-only: no open sign-up endpoint. The Owner is created by /setup (lib/auth/setup.ts); Task 3's
-      // invite flow replaces this with its own gate.
-      disableSignUp: true,
+      // Sign-up is on, but only /api/signup can reach it (B9): the before hook below refuses /sign-up/email outside
+      // a sign-up gate, and user.create.before refuses every other creation.
     },
     emailVerification: {
-      sendVerificationEmail: ({ user, token }) => sendVerificationLinkEmail(user.email, token),
+      // An account created verified (N6) needs no link: nothing is sent, so a sign-up never fails on SMTP.
+      sendVerificationEmail: async ({ user, token }) => {
+        if (!user.emailVerified) await sendVerificationLinkEmail(user.email, token);
+      },
       sendOnSignUp: true,
       autoSignInAfterVerification: true,
       expiresIn: 60 * 60 * 24,
@@ -86,19 +90,36 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
     hooks: {
       before: createAuthMiddleware(async (ctx) => {
         if (ctx.path === '/send-verification-email') assertEmailSetUp();
+        // Only /api/signup (lib/auth/signup.ts) opens a gate; a direct POST to Better Auth's endpoint is refused.
+        if (ctx.path === '/sign-up/email' && !currentSignupGate())
+          throw new APIError('FORBIDDEN', { code: 'SIGNUP_CLOSED', message: 'Sign-up needs an invite' });
       }),
     },
     // S17: no cookie cache, so a revoked session ends at once.
     session: { cookieCache: { enabled: false } },
     databaseHooks: {
-      // Task 3 adds the invite and disabled-user hooks here. Until then nothing may create a user through
-      // Better Auth (Google, magic link and passkeys are link-only): /setup inserts the Owner directly.
-      user: { create: { before: async () => false } },
+      // B9, N7: a user is created only inside a sign-up gate (a consumed invite, or open sign-up while it is on),
+      // for the gated address, once. Google, magic links and passkeys never create accounts; /setup inserts the
+      // Owner directly.
+      user: {
+        create: {
+          before: async (user) => {
+            const gate = claimSignupGate(user.email, () => isSignupOpen(getDb()));
+            if (!gate) return false;
+            return { data: { ...user, emailVerified: gate.verified } };
+          },
+          after: async (user) => finishSignup(getDb(), user.id),
+        },
+      },
       // No session for an unverified email, whatever the method (password, passkey, Google, a future sign-up),
       // so verification can't be bypassed. Verify-email and magic links mark the user verified before this runs.
       session: {
         create: {
           before: async (session, ctx) => {
+            // S17: a disabled user gets no session, whatever the method. Thrown (not `false`) so sign-in can say so;
+            // Better Auth checks the password first, so only someone who knows it learns the account is disabled.
+            if (isDisabled(getDb(), session.userId))
+              throw new APIError('FORBIDDEN', { code: 'ACCOUNT_DISABLED', message: 'This account is disabled' });
             const user = await (ctx as unknown as Hooked | null)?.context.internalAdapter.findUserById(session.userId);
             const verified = user ? user.emailVerified : isVerifiedUser(session.userId);
             if (!verified) return false;

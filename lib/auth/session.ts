@@ -16,14 +16,15 @@ export class AuthError extends Error {
   }
 }
 
-// The real session check (the proxy only sees that a cookie exists). Roles come from user_roles.
-// Task 3 adds the user_status join (a disabled user counts as signed out).
+// The real session check (the proxy only sees that a cookie exists). Roles come from user_roles. A disabled user
+// counts as signed out (S17), even if a session row somehow survived disableUser().
 export async function getCurrentUser(): Promise<CurrentUser | null> {
   // No refresh here: a Server Component can't set cookies, so a refresh would extend the row but not the cookie,
   // and later refreshes would see a fresh row. The browser refreshes instead (components/auth/SessionRefresher).
   const session = await getAuth().api.getSession({ headers: await headers(), query: { disableRefresh: true } });
   if (!session) return null;
   const { id, email, name } = session.user;
+  if (getDb().prepare('SELECT 1 FROM user_status WHERE user_id = ?').get(id)) return null;
   const rows = getDb().prepare('SELECT role FROM user_roles WHERE user_id = ? ORDER BY role').all(id) as { role: string }[];
   return { id, email, name, roles: rows.map((r) => r.role).filter(isRole) };
 }

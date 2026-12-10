@@ -5,6 +5,7 @@ import { isSetupDone } from '@/lib/auth/setup';
 import { safeNext } from '@/lib/auth/nextPath';
 import { authProviders } from '@/lib/auth/providers';
 import { getDb } from '@/lib/db/client';
+import { isSignupOpen } from '@/lib/services/userAdminService';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,5 +19,5 @@ export default async function LoginPage({ searchParams }: { searchParams: Promis
   const target = safeNext(typeof next === 'string' ? next : undefined);
   if (await getCurrentUser()) redirect(target);
   const failure = failed === 'google' || failed === 'magic-link' ? failed : undefined;
-  return <LoginForm next={target} providers={authProviders(getDb())} failed={failure} />;
+  return <LoginForm next={target} providers={authProviders(getDb())} failed={failure} signupOpen={isSignupOpen(getDb())} />;
 }

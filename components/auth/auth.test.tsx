@@ -29,6 +29,20 @@ function fill(label: RegExp, value: string) {
 }
 
 describe('LoginForm', () => {
+  it('says the account is disabled (ACCOUNT_DISABLED), and links to sign-up only while it is open', async () => {
+    signInEmail.mockResolvedValue({ data: null, error: { status: 403, code: 'ACCOUNT_DISABLED' } });
+    const { unmount } = renderWithIntl(<LoginForm signupOpen />);
+    expect(screen.getByRole('link', { name: 'Create an account' })).toHaveAttribute('href', '/signup');
+    fill(/^email/i, 'sam@example.com');
+    fill(/^password/i, 'a long password');
+    fireEvent.click(screen.getByRole('button', { name: /^sign in$/i }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('This account is disabled.');
+    expect(replace).not.toHaveBeenCalled();
+    unmount();
+    renderWithIntl(<LoginForm />);
+    expect(screen.queryByRole('link', { name: 'Create an account' })).toBeNull();
+  });
+
   it('signs in with email and password and goes to the next page', async () => {
     signInEmail.mockResolvedValue({ data: { user: { id: 'u1' } }, error: null });
     renderWithIntl(<LoginForm next="/lesson/x" />);
