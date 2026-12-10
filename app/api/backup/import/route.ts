@@ -8,11 +8,14 @@ import { speechTmpDir } from '@/lib/speech/clips';
 import { audioDir } from '@/lib/audio/audioStore';
 import { createAudioService } from '@/lib/services/audioService';
 import { createNotificationService } from '@/lib/services/notificationService';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 const TOO_LARGE = 'The backup file is too large';
 
 // No auth yet: Accounts adds it. The size caps keep an anonymous upload from exhausting memory.
 export async function POST(request: Request) {
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
   if (declaresMoreThan(request, MAX_BACKUP_ARCHIVE_BYTES)) return NextResponse.json({ error: TOO_LARGE }, { status: 413 });
   const archive = await readCappedBody(request, MAX_BACKUP_ARCHIVE_BYTES);
   if (archive === null) return NextResponse.json({ error: TOO_LARGE }, { status: 413 });

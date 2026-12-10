@@ -5,8 +5,8 @@ import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
 import { createNotificationService } from '@/lib/services/notificationService';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn() }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 import { GET, POST } from './route';
 import { GET as count } from './count/route';
 
@@ -16,7 +16,7 @@ const list = async (filter?: string) =>
 describe('/api/admin/notifications', () => {
   beforeEach(async () => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-notify-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
     const failing = { send: vi.fn(async () => Promise.reject(new Error('Email is not set up'))) };
     const service = createNotificationService(getDb(), { mailer: failing });
     await service.raise('speech_down', 'speech_down', 'Speech service is down', 'No answer from http://127.0.0.1:5002');
@@ -31,7 +31,7 @@ describe('/api/admin/notifications', () => {
   });
 
   it('returns 401 without an admin session', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await GET(new Request('http://localhost/api/admin/notifications'))).status).toBe(401);
     expect((await POST()).status).toBe(401);
     expect((await count()).status).toBe(401);

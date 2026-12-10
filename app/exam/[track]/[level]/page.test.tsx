@@ -1,4 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
 
 const { mockRedirect, mockNotFound, mockGetProfile } = vi.hoisted(() => ({
   mockRedirect: vi.fn(),
@@ -8,11 +9,14 @@ const { mockRedirect, mockNotFound, mockGetProfile } = vi.hoisted(() => ({
   mockGetProfile: vi.fn(),
 }));
 vi.mock('next/navigation', () => ({ redirect: mockRedirect, notFound: mockNotFound }));
-vi.mock('@/lib/db/client', () => ({ getDb: () => ({}) }));
+vi.mock('@/lib/db/client', () => ({ getDb: () => ({}), onCloseDb: () => {} }));
 vi.mock('@/lib/services/profileService', () => ({ createProfileService: () => ({ getProfile: mockGetProfile }) }));
 vi.mock('@/components/levelExam/LevelExamPage', () => ({ LevelExamPage: () => null }));
 
 import ExamPage from './page';
+import { mockSignedIn } from '@/test/session';
+
+mockSignedIn({ id: 'u1', roles: ['student'] });
 
 const props = (track: string, level: string, sitting?: string) => ({
   params: Promise.resolve({ track, level }),

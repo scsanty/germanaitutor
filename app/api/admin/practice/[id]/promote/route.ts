@@ -1,12 +1,13 @@
 import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db/client';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
 import { createPracticeAdminService, PracticeAdminError } from '@/lib/services/practiceAdminService';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(_request: Request, props: { params: Promise<{ id: string }> }) {
-  if (!(await isAdminSessionValid())) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const { id } = await props.params;
   try {
     return NextResponse.json(createPracticeAdminService(getDb()).promote(id));

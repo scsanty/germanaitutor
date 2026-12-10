@@ -3,10 +3,13 @@ import { getDb } from '@/lib/db/client';
 import { createAttemptService, toAttemptErrorResponse } from '@/lib/services/attemptService';
 import { isAttemptSource, parseLessonAnswer } from '@/lib/tutoring/lessonAnswers';
 import { errorBody } from '@/lib/tutoring/errorCodes';
+import { guardUser } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(request: Request) {
+  const user = await guardUser();
+  if (user instanceof Response) return user;
   const body = await request.json().catch(() => null);
   const exerciseId = body?.exerciseId;
   const answer = parseLessonAnswer(body?.answer);
@@ -18,7 +21,7 @@ export async function POST(request: Request) {
     );
   }
   try {
-    return NextResponse.json(await createAttemptService(getDb()).recordAttempt(exerciseId, answer, source));
+    return NextResponse.json(await createAttemptService(getDb(), { userId: user.id }).recordAttempt(exerciseId, answer, source));
   } catch (err) {
     const mapped = toAttemptErrorResponse(err);
     if (mapped) return NextResponse.json(mapped.body, { status: mapped.status });

@@ -1,4 +1,5 @@
 // components/settings/SettingsPage.test.tsx
+import type { Role } from '@/lib/auth/roles';
 import { screen, fireEvent, waitFor } from '@testing-library/react';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderWithIntl } from '@/test/renderWithIntl';
@@ -30,11 +31,10 @@ const PROFILE = {
  * "METHOD url"-keyed fetch stub; individual tests override only what they care
  * about. Keyed by method too, since GET and POST /api/providers differ.
  */
-function stubProfileRoutes(profilePatch: Record<string, unknown> = {}, adminAuth: Record<string, unknown> = { authenticated: false }, overrides: Record<string, unknown> = {}) {
+function stubProfileRoutes(profilePatch: Record<string, unknown> = {}, _unused?: undefined, overrides: Record<string, unknown> = {}) {
   const routes: Record<string, any> = {
     'GET /api/profile': { ok: true, json: async () => ({ ...PROFILE, ...profilePatch }) },
     'GET /api/providers': { ok: true, json: async () => [] },
-    'GET /api/admin/auth': { ok: true, json: async () => ({ passwordSet: true, ...adminAuth }) },
     'POST /api/providers': { ok: true, json: async () => ({ id: 7 }) },
     'GET /api/providers/7/models': { ok: true, json: async () => [{ id: 'model-a', label: 'Model A' }] },
     'PATCH /api/providers/7': { ok: true, json: async () => ({ id: 7 }) },
@@ -48,10 +48,10 @@ function stubProfileRoutes(profilePatch: Record<string, unknown> = {}, adminAuth
 }
 
 
-function renderSettings() {
+function renderSettings(roles: Role[] = ['student']) {
   return renderWithIntl(
     <PreferencesProvider initial={{ theme: 'dark', soundEnabled: true }}>
-      <SettingsPage />
+      <SettingsPage roles={roles} />
     </PreferencesProvider>
   );
 }
@@ -348,13 +348,13 @@ describe('SettingsPage', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('Could not save this setting');
   });
 
-  it('shows Content Admin only with an admin session', async () => {
-    stubProfileRoutes({}, { authenticated: true });
-    renderSettings();
+  it('shows Content Admin only to the Content admin role', async () => {
+    stubProfileRoutes({});
+    renderSettings(['content_admin', 'student']);
     expect(await screen.findByRole('link', { name: 'Content Admin' })).toHaveAttribute('href', '/admin/curriculum');
   });
 
-  it('has no admin link without an admin session', async () => {
+  it('has no admin link for a student', async () => {
     stubProfileRoutes({});
     renderSettings();
     await screen.findByRole('heading', { name: 'Providers' });

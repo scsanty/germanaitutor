@@ -5,8 +5,8 @@ import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
 import { addPracticeExercise, seedTutoringCurriculum } from '@/test/tutoringFixtures';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn() }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 import { GET } from './route';
 import { PATCH } from './[id]/route';
 import { POST as promote } from './[id]/promote/route';
@@ -16,7 +16,7 @@ const ctx = (id: string) => ({ params: Promise.resolve({ id }) });
 describe('/api/admin/practice', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-practice-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
     const db = getDb();
     seedTutoringCurriculum(db);
     addPracticeExercise(db, 'px-1', 'a1-greet');
@@ -28,7 +28,7 @@ describe('/api/admin/practice', () => {
   });
 
   it('requires an admin session', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await GET(new Request('http://localhost/api/admin/practice'))).status).toBe(401);
     expect((await PATCH(new Request('http://localhost', { method: 'PATCH', body: '{}' }), ctx('px-1'))).status).toBe(401);
     expect((await promote(new Request('http://localhost', { method: 'POST' }), ctx('px-1'))).status).toBe(401);

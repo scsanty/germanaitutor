@@ -8,8 +8,9 @@ import { serializePlacementExam } from '@/lib/tutoring/placementExamFormat';
 import { smallPlacementExam } from '@/test/placementFixtures';
 import { GET, PUT } from './route';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn(() => true) }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+mockSignedIn(TEST_ADMIN);
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 
 function put(body: string, format = 'json') {
   return PUT(new Request(`http://localhost/api/admin/placement-exam?format=${format}`, { method: 'PUT', body }));
@@ -18,8 +19,8 @@ function put(body: string, format = 'json') {
 describe('/api/admin/placement-exam', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-exam-admin-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
-    createPlacementService(getDb()).replaceExam(smallPlacementExam());
+    mockSignedIn(TEST_ADMIN);
+    createPlacementService(getDb(), { userId: null }).replaceExam(smallPlacementExam());
   });
 
   afterEach(() => {
@@ -28,7 +29,7 @@ describe('/api/admin/placement-exam', () => {
   });
 
   it('returns 401 when not authenticated', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await GET(new Request('http://localhost/api/admin/placement-exam'))).status).toBe(401);
     expect((await put('{}')).status).toBe(401);
   });
@@ -49,7 +50,7 @@ describe('/api/admin/placement-exam', () => {
     const res = await put(serializePlacementExam(exam, 'yaml'), 'yaml');
     expect(res.status).toBe(200);
     expect(await res.json()).toEqual({ ok: true, questionCount: 5 });
-    expect(createPlacementService(getDb()).questionCount()).toBe(5);
+    expect(createPlacementService(getDb(), { userId: null }).questionCount()).toBe(5);
   });
 
   it('accepts an exam with a spoken item, and stores it', async () => {
@@ -57,7 +58,7 @@ describe('/api/admin/placement-exam', () => {
     const spoken = { id: 'A1-spoken', level: 'A1' as const, type: 'spoken' as const, content: { prompt: 'Stellen Sie sich vor.', modelAnswer: 'Ich heiße Anna.' } };
     const res = await put(serializePlacementExam([mcs[0], spoken, ...mcs.slice(1)], 'json'));
     expect(res.status).toBe(200);
-    expect(createPlacementService(getDb()).getExam().map((q) => q.type)).toContain('spoken');
+    expect(createPlacementService(getDb(), { userId: null }).getExam().map((q) => q.type)).toContain('spoken');
   });
 
   it('rejects an invalid upload with every error and changes nothing', async () => {
@@ -65,7 +66,7 @@ describe('/api/admin/placement-exam', () => {
     expect(res.status).toBe(400);
     const body = await res.json();
     expect(body.errors).toContain('Question 1 (x): type must be one of multiple_choice, fill_blank, free_text, spoken');
-    expect(createPlacementService(getDb()).questionCount()).toBe(10);
+    expect(createPlacementService(getDb(), { userId: null }).questionCount()).toBe(10);
   });
 
   it('rejects an unknown format', async () => {

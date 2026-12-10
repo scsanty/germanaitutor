@@ -7,8 +7,8 @@ import { getDb, closeDb } from '@/lib/db/client';
 import { createTeilSetService } from '@/lib/services/teilSetService';
 import type { TeilSetRow } from '@/lib/exam/teilSets';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn() }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 import { GET, PUT } from './route';
 import { PATCH, POST, DELETE } from './[id]/route';
 import { GET as exportPart } from './export/route';
@@ -25,8 +25,8 @@ async function list(): Promise<TeilSetRow[]> {
 describe('/api/admin/exam-practice', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-teil-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
-    createTeilSetService(getDb()).loadBundled();
+    mockSignedIn(TEST_ADMIN);
+    createTeilSetService(getDb(), { userId: null }).loadBundled();
   });
 
   afterEach(() => {
@@ -35,7 +35,7 @@ describe('/api/admin/exam-practice', () => {
   });
 
   it('returns 401 without an admin session', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await GET(new Request(LIST_URL))).status).toBe(401);
     expect((await PUT(json('PUT', {}))).status).toBe(401);
     expect((await PATCH(json('PATCH', { status: 'approved' }), ctx(STARTER))).status).toBe(401);
@@ -152,7 +152,7 @@ describe('/api/admin/exam-practice', () => {
     expect(res.headers.get('Content-Disposition')).toBe('attachment; filename="telc-b1__lesen-1.yaml"');
     const text = await res.text();
     const bundle = parseYaml(text);
-    const expected = createTeilSetService(getDb()).exportPart('telc-b1', 'lesen-1');
+    const expected = createTeilSetService(getDb(), { userId: null }).exportPart('telc-b1', 'lesen-1');
     expect(bundle).toEqual(expected);
     expect(bundle.sets.map((s: { id: string }) => s.id)).toContain(STARTER);
 

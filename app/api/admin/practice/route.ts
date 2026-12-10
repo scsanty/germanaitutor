@@ -1,15 +1,16 @@
 import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db/client';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
 import { createPracticeAdminService, type PracticeReviewStatus } from '@/lib/services/practiceAdminService';
 import { isCefrLevel, isTrack } from '@/lib/tutoring/levels';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 const STATUSES: readonly string[] = ['unreviewed', 'approved', 'rejected'];
 
 export async function GET(request: Request) {
-  if (!(await isAdminSessionValid())) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const query = new URL(request.url).searchParams;
   const status = query.get('status');
   const track = query.get('track');

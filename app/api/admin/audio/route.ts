@@ -1,14 +1,16 @@
 import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db/client';
 import { audioStatusFor, AudioTranscriptError } from '@/lib/services/audioAdminService';
-import { adminError, notAdmin, readJsonObject, unauthorized } from '../adminResponses';
+import { adminError, readJsonObject } from '../adminResponses';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 // POST { transcript } → AdminAudioStatus: the clip's hash, job status, whether the file exists, and
 // whether saved content owns it. The editors use it to show Regenerate and Upload.
 export async function POST(request: Request) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const body = await readJsonObject(request);
   if (!body || typeof body.transcript !== 'string') return adminError('Send { transcript }', 400);
   try {

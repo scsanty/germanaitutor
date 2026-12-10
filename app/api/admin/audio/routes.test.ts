@@ -7,7 +7,7 @@ import { hasAudio, readAudio, writeAudio } from '@/lib/audio/audioStore';
 import { SpeechServiceError } from '@/lib/speech/speechProvider';
 import { addListeningExercise, listeningContent, listeningHash, seedTutoringCurriculum } from '@/test/tutoringFixtures';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn() }));
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
 // The real service with a fake speech provider, so nothing opens a connection; upload is spied on.
 const provider = {
   health: vi.fn(async () => ({ ok: true, voices: [] })),
@@ -32,7 +32,7 @@ vi.mock('@/lib/services/audioService', async (importOriginal) => {
     },
   };
 });
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 import { POST as status } from './route';
 import { POST as regenerate, PUT as upload } from './[hash]/route';
 
@@ -46,7 +46,7 @@ describe('/api/admin/audio', () => {
   let hash: string;
   beforeEach(async () => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-audio-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
     uploadSpy.mockReset();
     provider.convert.mockClear();
     const db = getDb();
@@ -61,7 +61,7 @@ describe('/api/admin/audio', () => {
   });
 
   it('returns 401 without an admin session', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await status(post({ transcript: listeningContent().transcript }))).status).toBe(401);
     expect((await regenerate(post({}), ctx(hash))).status).toBe(401);
     expect((await upload(putBytes(new Uint8Array([1, 2, 3])), ctx(hash))).status).toBe(401);

@@ -1,4 +1,6 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -24,6 +26,7 @@ import { POST as startMockOral } from './mock/oral/route';
 import { POST as spokenTurn } from './spoken/turn/route';
 import { POST as spokenFinish } from './spoken/finish/route';
 import { GET as readiness } from './readiness/route';
+import { testUser } from '@/test/users';
 
 const post = (fn: (r: Request) => Promise<Response>, body: unknown) =>
   fn(new Request('http://localhost', { method: 'POST', body: typeof body === 'string' ? body : JSON.stringify(body) }));
@@ -31,10 +34,11 @@ const post = (fn: (r: Request) => Promise<Response>, body: unknown) =>
 describe('/api/exam-practice', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-exam-practice-'));
+    signInAs(getDb());
     const db = getDb();
-    createProfileService(db).updateProfile({ activeTrack: 'telc' });
-    createProfileService(db).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
-    createTeilSetService(db).loadBundled();
+    createProfileService(db, { userId: testUser(db) }).updateProfile({ activeTrack: 'telc' });
+    createProfileService(db, { userId: testUser(db) }).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
+    createTeilSetService(db, { userId: testUser(db) }).loadBundled();
     // S7: the speech service is down for these tests, without any network call.
     sharedSpeechAvailability().record(getSpeechUrl(db), false);
   });
@@ -106,7 +110,7 @@ describe('/api/exam-practice', () => {
     sharedSpeechAvailability().record(getSpeechUrl(db), true);
     for (const part of ['hoeren-2', 'hoeren-3', 'schreiben']) {
       const fixture = JSON.parse(readFileSync(join(process.cwd(), 'test', 'fixtures', 'teil-sets', 'telc-b1', `${part}.json`), 'utf8'));
-      createTeilSetService(db).upload('telc-b1', part, [{ id: `fixture-${part}`, set: fixture.sets[0].set }]);
+      createTeilSetService(db, { userId: testUser(db) }).upload('telc-b1', part, [{ id: `fixture-${part}`, set: fixture.sets[0].set }]);
     }
     db.prepare(
       "INSERT INTO teil_seen (set_id, seen_at) SELECT id, '2026-01-01T00:00:00.000Z' FROM teil_sets WHERE format_id = 'telc-b1' AND part_id = 'sprachbausteine-1'"
@@ -128,7 +132,7 @@ describe('/api/exam-practice', () => {
   it('submit answers 409 letter_grading while the letter is being graded', async () => {
     const db = getDb();
     const fixture = JSON.parse(readFileSync(join(process.cwd(), 'test', 'fixtures', 'teil-sets', 'telc-b1', 'schreiben.json'), 'utf8'));
-    createTeilSetService(db).upload('telc-b1', 'schreiben', [{ id: 'fixture-schreiben', set: fixture.sets[0].set }]);
+    createTeilSetService(db, { userId: testUser(db) }).upload('telc-b1', 'schreiben', [{ id: 'fixture-schreiben', set: fixture.sets[0].set }]);
     const run = await (await post(start, { formatId: 'telc-b1', partId: 'schreiben' })).json();
     db.prepare('UPDATE teil_attempts SET grading_started_at = ? WHERE id = ?').run(new Date().toISOString(), run.attemptId);
     const res = await post(submit, { attemptId: run.attemptId, answers: { type: 'letter', taskIndex: 0, text: 'Liebe Anna, danke!' } });
@@ -141,7 +145,7 @@ describe('/api/exam-practice', () => {
   it('submit answers 400 for a letter longer than LETTER_MAX_LENGTH', async () => {
     const db = getDb();
     const fixture = JSON.parse(readFileSync(join(process.cwd(), 'test', 'fixtures', 'teil-sets', 'telc-b1', 'schreiben.json'), 'utf8'));
-    createTeilSetService(db).upload('telc-b1', 'schreiben', [{ id: 'fixture-schreiben', set: fixture.sets[0].set }]);
+    createTeilSetService(db, { userId: testUser(db) }).upload('telc-b1', 'schreiben', [{ id: 'fixture-schreiben', set: fixture.sets[0].set }]);
     const run = await (await post(start, { formatId: 'telc-b1', partId: 'schreiben' })).json();
     const text = 'a'.repeat(LETTER_MAX_LENGTH + 1);
     const res = await post(submit, { attemptId: run.attemptId, answers: { type: 'letter', taskIndex: 0, text } });

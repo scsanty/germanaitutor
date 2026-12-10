@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach } from "vitest";
+import { vi, describe, it, expect, beforeEach, afterEach } from "vitest";
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
@@ -6,6 +8,7 @@ import { getDb, closeDb } from "@/lib/db/client";
 import { createProfileService } from "@/lib/services/profileService";
 import { seedTutoringCurriculum } from "@/test/tutoringFixtures";
 import { GET } from "./route";
+import { testUser } from '@/test/users';
 
 const get = (query: string) =>
   GET(new Request(`http://localhost/api/freestyle/topics${query}`));
@@ -13,6 +16,7 @@ const get = (query: string) =>
 describe("GET /api/freestyle/topics", () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), "gait-topics-"));
+    signInAs(getDb());
     getDb();
   });
   afterEach(() => {
@@ -23,7 +27,7 @@ describe("GET /api/freestyle/topics", () => {
   it("returns the unlocked level’s grammar lesson titles in the UI language, without duplicates", async () => {
     const db = getDb();
     seedTutoringCurriculum(db);
-    const track = createProfileService(db).getProfile().activeTrack;
+    const track = createProfileService(db, { userId: testUser(db) }).getProfile().activeTrack;
     expect(track).toBe("generic");
     db.exec(`INSERT INTO lessons (id, track, source_level, skill, title, title_de) VALUES
       ('t-dupe', 'generic', 'A1', 'grammar', 'The verb sein', 'Das Verb sein');

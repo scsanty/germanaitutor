@@ -1,5 +1,7 @@
 // @vitest-environment node
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync, rmSync, utimesSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -19,6 +21,7 @@ describe('/api/audio/[hash]', () => {
   beforeEach(() => {
     dir = mkdtempSync(join(tmpdir(), 'gait-audio-route-'));
     process.env.GAIT_DATA_DIR = dir;
+    signInAs(getDb());
     // S6/S7: nothing listens on port 9, so the service is unreachable without any network access.
     setSetting(getDb(), 'speech_url', 'http://127.0.0.1:9');
   });

@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -12,6 +14,7 @@ const ctx = (id: string) => ({ params: Promise.resolve({ id }) });
 describe('/api/tutoring/milestones/[id]/testout', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-testout-'));
+    signInAs(getDb());
     const db = getDb();
     seedTutoringCurriculum(db);
     addSecondMilestone(db);

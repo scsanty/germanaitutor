@@ -3,8 +3,11 @@ import { unlinkSync, existsSync } from 'node:fs';
 import { getDb, getDbPath, closeDb } from '@/lib/db/client';
 import { defaultKeyFilePath } from '@/lib/crypto/keyfile';
 import { loadBundledSeeds } from '@/lib/services/bundledSeeds';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export async function POST() {
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
   closeDb();
   const dbPath = getDbPath();
   for (const path of [dbPath, `${dbPath}-wal`, `${dbPath}-shm`, defaultKeyFilePath()]) {

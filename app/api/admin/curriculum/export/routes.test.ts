@@ -8,8 +8,9 @@ import { ensureUnsortedExists } from '@/lib/curriculum-admin/unsortedBucket';
 import { GET as exportAll } from './route';
 import { GET as exportOne } from './[track]/[level]/route';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn(() => true) }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+mockSignedIn(TEST_ADMIN);
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 
 function one(track: string, level: string) {
   return exportOne(new Request('http://localhost'), { params: Promise.resolve({ track, level }) });
@@ -18,7 +19,7 @@ function one(track: string, level: string) {
 describe('/api/admin/curriculum/export', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-export-routes-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
   });
 
   afterEach(() => {
@@ -27,7 +28,7 @@ describe('/api/admin/curriculum/export', () => {
   });
 
   it('returns 401 when not authenticated', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await exportAll()).status).toBe(401);
     expect((await one('generic', 'A1')).status).toBe(401);
   });

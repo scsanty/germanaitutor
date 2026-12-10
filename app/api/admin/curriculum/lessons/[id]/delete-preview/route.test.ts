@@ -5,13 +5,14 @@ import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
 import { GET } from './route';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn(() => true) }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+mockSignedIn(TEST_ADMIN);
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 
 describe('/api/admin/curriculum/lessons/[id]/delete-preview', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-delete-preview-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
     getDb().exec(`
       INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('a1-l1', 'generic', 'A1', 'grammar', 'L1');
     `);
@@ -23,7 +24,7 @@ describe('/api/admin/curriculum/lessons/[id]/delete-preview', () => {
   });
 
   it('returns 401 when not authenticated', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     const res = await GET(new Request('http://localhost'), { params: Promise.resolve({ id: 'a1-l1' }) });
     expect(res.status).toBe(401);
   });

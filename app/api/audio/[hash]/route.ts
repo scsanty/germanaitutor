@@ -3,6 +3,7 @@ import { isAudioHash, statAudio } from '@/lib/audio/audioStore';
 import { createAudioService } from '@/lib/services/audioService';
 import { parseRange } from '@/lib/http/byteRange';
 import { errorBody } from '@/lib/tutoring/errorCodes';
+import { guardUser } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
@@ -23,6 +24,8 @@ function matches(ifNoneMatch: string | null, etag: string): boolean {
 }
 
 export async function GET(request: Request, props: { params: Promise<{ hash: string }> }) {
+  const user = await guardUser();
+  if (user instanceof Response) return user;
   const { hash } = await props.params;
   if (!isAudioHash(hash)) return Response.json(errorBody('Invalid audio id', 'bad_request'), { status: 400 });
 

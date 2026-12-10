@@ -5,11 +5,14 @@ import { parseRange } from '@/lib/http/byteRange';
 import { contentTypeFor } from '@/lib/speech/clips';
 import { createSpeechClipService } from '@/lib/services/speechClipService';
 import { errorBody } from '@/lib/tutoring/errorCodes';
+import { guardUser } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 // The audio of a student, partner or examiner clip (replay during feedback). Never cached: it is deleted with its scope.
 export async function GET(request: Request, { params }: { params: Promise<{ id: string }> }) {
+  const user = await guardUser();
+  if (user instanceof Response) return user;
   const { id } = await params;
   const clip = createSpeechClipService(getDb()).getClip(id);
   let audio: Buffer | null = null;

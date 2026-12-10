@@ -1,4 +1,5 @@
 import { notFound, redirect } from "next/navigation";
+import { requireUserPage } from "@/lib/auth/session";
 import { getDb } from "@/lib/db/client";
 import { createProfileService } from "@/lib/services/profileService";
 import { isFreestyleMode, isModeEnabled } from "@/lib/freestyle/modes";
@@ -14,9 +15,10 @@ export default async function FreestyleModePage(props: {
   searchParams: Promise<{ topic?: string | string[] }>;
 }) {
   const { mode } = await props.params;
+  const user = await requireUserPage(`/freestyle/${encodeURIComponent(mode)}`);
   const { topic } = await props.searchParams;
   if (!isFreestyleMode(mode) || !isModeEnabled(mode)) notFound();
-  if (!createProfileService(getDb()).getProfile().onboardingComplete) {
+  if (!createProfileService(getDb(), { userId: user.id }).getProfile().onboardingComplete) {
     redirect("/onboarding");
   }
   // S12: exam practice has its own screen and no session (FreestyleSession fetches one on mount).

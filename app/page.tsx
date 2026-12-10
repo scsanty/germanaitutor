@@ -1,4 +1,5 @@
 import { redirect } from 'next/navigation';
+import { requireUserPage } from '@/lib/auth/session';
 import { getDb } from '@/lib/db/client';
 import { createProfileService } from '@/lib/services/profileService';
 import { ActiveProviderBanner } from '@/components/ActiveProviderBanner';
@@ -9,8 +10,9 @@ import { HomeScreen } from '@/components/home/HomeScreen';
 // time and freeze the onboarding gate into the static output.
 export const dynamic = 'force-dynamic';
 
-export default function Home() {
-  const profile = createProfileService(getDb()).getProfile();
+export default async function Home() {
+  const user = await requireUserPage('/');
+  const profile = createProfileService(getDb(), { userId: user.id }).getProfile();
   if (!profile.onboardingComplete) {
     redirect('/onboarding');
   }

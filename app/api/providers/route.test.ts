@@ -1,8 +1,10 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { closeDb } from '@/lib/db/client';
+import { closeDb, getDb } from '@/lib/db/client';
 
 const { listModels, testConnection } = vi.hoisted(() => ({ listModels: vi.fn(), testConnection: vi.fn() }));
 
@@ -30,6 +32,7 @@ async function createConnection(body: Record<string, unknown>) {
 describe('/api/providers', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-api-'));
+    signInAs(getDb());
     listModels.mockReset();
     testConnection.mockReset();
     testConnection.mockResolvedValue({ ok: true });
@@ -140,5 +143,36 @@ describe('/api/providers', () => {
   it('returns 404 when listing models for an unknown connection', async () => {
     const res = await modelsRoute(new Request('http://localhost'), { params: Promise.resolve({ id: '999' }) });
     expect(res.status).toBe(404);
+  });
+
+  describe("another user's key (BYOK, B12)", () => {
+    const params = (id: number) => ({ params: Promise.resolve({ id: String(id) }) });
+    const json = (method: string, body: unknown) => new Request('http://localhost/x', { method, body: JSON.stringify(body) });
+
+    it('is invisible, and every route on its id answers 404 without touching it', async () => {
+      const anna = await createConnection({ providerType: 'anthropic', apiKey: 'sk-anna', selectedModel: 'm' });
+      await setActive(json('PUT', { id: anna.id }));
+      signInAs(getDb(), { id: 'ben' });
+      expect(await (await GET()).json()).toEqual([]);
+      expect(await (await getActive()).json()).toBeNull();
+      expect((await PATCH(json('PATCH', { label: 'mine' }), params(anna.id))).status).toBe(404);
+      expect((await DELETE(new Request('http://localhost/x', { method: 'DELETE' }), params(anna.id))).status).toBe(404);
+      expect((await testRoute(new Request('http://localhost/x', { method: 'POST' }), params(anna.id))).status).toBe(404);
+      expect((await modelsRoute(new Request('http://localhost/x'), params(anna.id))).status).toBe(404);
+      expect((await setActive(json('PUT', { id: anna.id }))).status).toBe(404);
+      expect(testConnection).not.toHaveBeenCalled();
+      expect(listModels).not.toHaveBeenCalled();
+      expect(getDb().prepare('SELECT label, is_active, user_id FROM provider_connections WHERE id = ?').get(anna.id)).toEqual({ label: null, is_active: 1, user_id: 'test-user' });
+    });
+
+    it("activating one user's key leaves another user's key active", async () => {
+      const anna = await createConnection({ providerType: 'anthropic', apiKey: 'sk-anna', selectedModel: 'm' });
+      await setActive(json('PUT', { id: anna.id }));
+      signInAs(getDb(), { id: 'ben' });
+      const ben = await createConnection({ providerType: 'openai', apiKey: 'sk-ben', selectedModel: 'm' });
+      await setActive(json('PUT', { id: ben.id }));
+      const active = getDb().prepare('SELECT id FROM provider_connections WHERE is_active = 1 ORDER BY id').all();
+      expect(active).toEqual([{ id: anna.id }, { id: ben.id }]);
+    });
   });
 });

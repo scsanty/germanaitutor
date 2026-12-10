@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db/client';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
 import { createPlacementService } from '@/lib/services/placementService';
 import { parsePlacementExam, serializePlacementExam, type ExamFormat } from '@/lib/tutoring/placementExamFormat';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
@@ -12,10 +12,11 @@ function formatFrom(request: Request): ExamFormat | null {
 }
 
 export async function GET(request: Request) {
-  if (!(await isAdminSessionValid())) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const format = formatFrom(request);
   if (!format) return NextResponse.json({ error: 'format must be json or yaml' }, { status: 400 });
-  const text = serializePlacementExam(createPlacementService(getDb()).getExam(), format);
+  const text = serializePlacementExam(createPlacementService(getDb(), { userId: admin.id }).getExam(), format);
   return new Response(text, {
     headers: {
       'Content-Type': format === 'json' ? 'application/json' : 'application/yaml',
@@ -25,12 +26,13 @@ export async function GET(request: Request) {
 }
 
 export async function PUT(request: Request) {
-  if (!(await isAdminSessionValid())) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const format = formatFrom(request);
   if (!format) return NextResponse.json({ errors: ['format must be json or yaml'] }, { status: 400 });
   const parsed = parsePlacementExam(await request.text(), format);
   if (!parsed.ok) return NextResponse.json({ errors: parsed.errors }, { status: 400 });
-  const service = createPlacementService(getDb());
+  const service = createPlacementService(getDb(), { userId: admin.id });
   service.replaceExam(parsed.questions, { source: 'uploaded' });
   return NextResponse.json({ ok: true, questionCount: service.questionCount() });
 }

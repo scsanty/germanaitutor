@@ -1,17 +1,21 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
 
 const { mockRedirect, mockGetProfile } = vi.hoisted(() => ({
   mockRedirect: vi.fn(),
   mockGetProfile: vi.fn(),
 }));
-vi.mock('next/navigation', () => ({ redirect: mockRedirect }));
-vi.mock('@/lib/db/client', () => ({ getDb: () => ({}) }));
+vi.mock('next/navigation', () => ({ redirect: mockRedirect, notFound: vi.fn() }));
+vi.mock('@/lib/db/client', () => ({ getDb: () => ({}), onCloseDb: () => {} }));
 vi.mock('@/lib/services/profileService', () => ({
   createProfileService: () => ({ getProfile: mockGetProfile }),
 }));
 vi.mock('@/components/tutoring/LessonPage', () => ({ LessonPage: () => null }));
 
 import Lesson from './page';
+import { mockSignedIn } from '@/test/session';
+
+mockSignedIn({ id: 'u1', roles: ['student'] });
 
 describe('Lesson page', () => {
   beforeEach(() => {

@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -6,10 +8,12 @@ import { getDb, closeDb } from '@/lib/db/client';
 import { createErrorLogService } from '@/lib/services/errorLogService';
 import { createProfileService } from '@/lib/services/profileService';
 import { GET } from './route';
+import { testUser } from '@/test/users';
 
 describe('/api/tutoring/mistakes', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-mistakes-'));
+    signInAs(getDb());
   });
 
   afterEach(() => {
@@ -59,7 +63,7 @@ describe('/api/tutoring/mistakes', () => {
 
   it('gives the lesson title in German when the UI language is German', async () => {
     const db = seed();
-    createProfileService(db).getProfile(); // creates the profile row
+    createProfileService(db, { userId: testUser(db) }).getProfile(); // creates the profile row
     db.prepare("UPDATE profile SET ui_language = 'de'").run();
     expect(byId(await items(), 'adjective_endings').lesson).toEqual({ id: 'adj', title: 'Adjektivendungen' });
   });

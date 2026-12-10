@@ -24,7 +24,8 @@ export async function sittingIdOf(props: SittingCtx): Promise<number | null> {
   return Number.isSafeInteger(n) && n > 0 ? n : null;
 }
 
-export const sittings = () => createExamSittingService(getDb());
+// I6: built for the signed-in user (their AI key; Task 7 scopes the sitting rows by user).
+export const sittings = (userId: string) => createExamSittingService(getDb(), { userId });
 
 // Runs a service call and maps ExamError (and the practice and exam content errors) to its status and body.
 export async function respond(run: () => unknown | Promise<unknown>): Promise<NextResponse> {

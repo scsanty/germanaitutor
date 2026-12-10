@@ -6,7 +6,8 @@ import { findOwnedTranscript } from '@/lib/services/audioAdminService';
 import { MAX_UPLOAD_BYTES } from '@/lib/audio/uploadLimit';
 import { declaresMoreThan, readCappedBody } from '@/lib/http/readCappedBody';
 import { isUnreachableError, SpeechServiceError } from '@/lib/speech/speechProvider';
-import { adminError, notAdmin, readJsonObject, unauthorized } from '../../adminResponses';
+import { adminError, readJsonObject } from '../../adminResponses';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
@@ -27,7 +28,8 @@ async function ownedHash(props: Props): Promise<{ hash: string; transcript: stri
 // POST { replaceUpload? } → { status: 'queued' }. Review Focus 2: replacing an uploaded recording is
 // an explicit, confirmed action, so without replaceUpload: true an upload is a 409.
 export async function POST(request: Request, props: Props) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const owned = await ownedHash(props);
   if (owned instanceof NextResponse) return owned;
   const body = (await readJsonObject(request)) ?? {};
@@ -45,7 +47,8 @@ export async function POST(request: Request, props: Props) {
 // PUT <raw audio bytes> → { ok: true }. The recording is converted by the speech service and replaces
 // the clip; the worker never renders over it.
 export async function PUT(request: Request, props: Props) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   if (declaresMoreThan(request, MAX_UPLOAD_BYTES)) return adminError(TOO_LARGE, 413);
   const owned = await ownedHash(props);
   if (owned instanceof NextResponse) return owned;

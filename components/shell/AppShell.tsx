@@ -13,8 +13,7 @@ import { cn } from '@/lib/utils';
 import { useShell } from './ShellContext';
 
 // S7: the auth and legal pages render without the shell (and without its due-count fetches, which need a session).
-// /admin/login goes with the admin password in Task 5.
-const BARE_ROUTES = ['/onboarding', '/admin/login', '/login', '/signup', '/setup', '/verify-email', '/privacy', '/impressum'];
+const BARE_ROUTES = ['/onboarding', '/login', '/signup', '/setup', '/verify-email', '/privacy', '/impressum'];
 
 type BadgeCounts = Record<NonNullable<NavItem['badge']>, number | null>;
 

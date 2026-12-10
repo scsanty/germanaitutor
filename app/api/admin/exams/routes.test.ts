@@ -8,8 +8,8 @@ import { getDb, closeDb } from '@/lib/db/client';
 import { createExamContentService, type ExamSummary } from '@/lib/services/examContentService';
 import type { ExamFile } from '@/lib/levelExam/examFiles';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn() }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 import { GET as list, PUT as upload } from './route';
 import { GET as view, PATCH as review } from './[id]/route';
 import { GET as exportExam } from './[id]/export/route';
@@ -30,8 +30,8 @@ describe('/api/admin/exams', () => {
   beforeEach(() => {
     prev = process.env.GAIT_DATA_DIR;
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-exams-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
-    createExamContentService(getDb()).loadBundled();
+    mockSignedIn(TEST_ADMIN);
+    createExamContentService(getDb(), { userId: null }).loadBundled();
   });
 
   afterEach(() => {
@@ -41,7 +41,7 @@ describe('/api/admin/exams', () => {
   });
 
   it('returns 401 without an admin session', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await list(new Request(LIST_URL))).status).toBe(401);
     expect((await upload(json('PUT', {}))).status).toBe(401);
     expect((await view(new Request('http://localhost'), ctx(X1))).status).toBe(401);

@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -13,6 +15,7 @@ function post(body: unknown) {
 describe('/api/tutoring/unlock-notice', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-unlock-'));
+    signInAs(getDb());
   });
 
   afterEach(() => {
@@ -21,14 +24,14 @@ describe('/api/tutoring/unlock-notice', () => {
   });
 
   it('switches to the unlocked level', async () => {
-    createUnlockService(getDb()).raiseUnlockedLevel('A2', { notify: true });
+    createUnlockService(getDb(), { userId: 'test-user' }).raiseUnlockedLevel('A2', { notify: true });
     const res = await post({ action: 'switch' });
     expect(res.status).toBe(200);
     expect(await res.json()).toMatchObject({ activeLevel: 'A2', unlockNoticeLevel: null });
   });
 
   it('dismisses the notice', async () => {
-    createUnlockService(getDb()).raiseUnlockedLevel('A2', { notify: true });
+    createUnlockService(getDb(), { userId: 'test-user' }).raiseUnlockedLevel('A2', { notify: true });
     const res = await post({ action: 'dismiss' });
     expect(await res.json()).toMatchObject({ activeLevel: 'A1', unlockNoticeLevel: null });
   });

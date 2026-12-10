@@ -5,8 +5,9 @@ import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
 import { PATCH } from './route';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn(() => true) }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+mockSignedIn(TEST_ADMIN);
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 
 function patch(body: unknown) {
   return PATCH(new Request('http://localhost', { method: 'PATCH', body: JSON.stringify(body) }), {
@@ -17,7 +18,7 @@ function patch(body: unknown) {
 describe('PATCH /api/admin/curriculum/lessons/[id]/milestone', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-move-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
     getDb().exec(`
       INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('m1', 'generic', 'A1', 'One', 1), ('m2', 'generic', 'A1', 'Two', 2);
       INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('a', 'generic', 'A1', 'grammar', 'Alpha');
@@ -31,7 +32,7 @@ describe('PATCH /api/admin/curriculum/lessons/[id]/milestone', () => {
   });
 
   it('returns 401 without an admin session', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await patch({ milestoneId: 'm2' })).status).toBe(401);
   });
 

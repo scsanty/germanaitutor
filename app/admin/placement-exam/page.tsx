@@ -1,5 +1,4 @@
-import { redirect } from 'next/navigation';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+import { requireRolePage } from '@/lib/auth/session';
 import { getDb } from '@/lib/db/client';
 import { createPlacementService } from '@/lib/services/placementService';
 import { PlacementExamAdmin } from '@/components/admin/PlacementExamAdmin';
@@ -7,6 +6,6 @@ import { PlacementExamAdmin } from '@/components/admin/PlacementExamAdmin';
 export const dynamic = 'force-dynamic';
 
 export default async function PlacementExamAdminPage() {
-  if (!(await isAdminSessionValid())) redirect('/admin/login');
-  return <PlacementExamAdmin questionCount={createPlacementService(getDb()).questionCount()} />;
+  const admin = await requireRolePage('content_admin', '/admin/placement-exam');
+  return <PlacementExamAdmin questionCount={createPlacementService(getDb(), { userId: admin.id }).questionCount()} />;
 }

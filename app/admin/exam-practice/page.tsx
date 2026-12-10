@@ -1,5 +1,4 @@
-import { redirect } from 'next/navigation';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+import { requireRolePage } from '@/lib/auth/session';
 import { listFormats } from '@/lib/exam/formats';
 import { isSetTaskType } from '@/lib/tasks/taskTypes';
 import { ExamPracticeAdmin, type ExamPracticeFormatOption } from '@/components/admin/ExamPracticeAdmin';
@@ -21,7 +20,7 @@ function formatOptions(): ExamPracticeFormatOption[] {
 }
 
 export default async function ExamPracticeAdminPage() {
-  if (!(await isAdminSessionValid())) redirect('/admin/login');
+  await requireRolePage('content_admin', '/admin/exam-practice');
   return (
     <div>
       <h1 className={PAGE_TITLE}>Exam practice sets</h1>

@@ -1,14 +1,7 @@
 import { NextResponse } from 'next/server';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
 
-// Shared by the admin settings, notifications and audio routes. Admin errors are English text.
-export async function notAdmin(): Promise<boolean> {
-  return !(await isAdminSessionValid());
-}
-
-export function unauthorized(): NextResponse {
-  return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
-}
+// Shared by the admin settings, notifications and audio routes. Admin errors are English text. Every admin route
+// starts with adminGuard(role) from lib/auth/routeGuard (preflight S8): 401 signed out, 403 without the role.
 
 export function adminError(error: string, status: number): NextResponse {
   return NextResponse.json({ error }, { status });

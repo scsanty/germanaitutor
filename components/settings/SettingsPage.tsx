@@ -1,5 +1,6 @@
 'use client';
 
+import type { Role } from '@/lib/auth/roles';
 import { useEffect, useId, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl';
@@ -45,7 +46,8 @@ interface UsageTotals {
   tokenCount: number;
 }
 
-export function SettingsPage() {
+// `roles`: the signed-in user's roles, from the server page (Task 5: roles replace the admin password).
+export function SettingsPage({ roles = [] }: { roles?: readonly Role[] }) {
   const t = useTranslations('settings');
   const tCommon = useTranslations('common');
   const errorText = useApiErrorText();
@@ -54,7 +56,6 @@ export function SettingsPage() {
   const [profile, setProfile] = useState<Profile | null>(null);
   const [loadFailed, setLoadFailed] = useState(false);
   const [profileError, setProfileError] = useState<string | null>(null);
-  const [adminSession, setAdminSession] = useState(false);
   const [preferenceError, setPreferenceError] = useState<string | null>(null);
   const [connections, setConnections] = useState<ProviderConnection[]>([]);
   const [usage, setUsage] = useState<Record<number, UsageTotals>>({});
@@ -86,14 +87,6 @@ export function SettingsPage() {
         setProfile(await res.json());
       })
       .catch(() => setLoadFailed(true));
-    // The Content Admin link is only offered with an admin session; a failed check just hides it.
-    fetch('/api/admin/auth')
-      .then(async (res) => {
-        if (!res.ok) throw new Error(String(res.status));
-        const data = await res.json();
-        setAdminSession(data.authenticated === true);
-      })
-      .catch(() => setAdminSession(false));
     fetch('/api/providers')
       .then(async (res) => {
         if (!res.ok) throw new Error(String(res.status));
@@ -571,7 +564,8 @@ export function SettingsPage() {
         {resetError && <ErrorAlert>{resetError}</ErrorAlert>}
       </SectionCard>
 
-      {adminSession && (
+      {/* The Content Admin link is offered to the Content admin role only (the admin pages check it again). */}
+      {roles.includes('content_admin') && (
         <SectionCard title={t('contentAdmin')}>
           <Button asChild variant="secondary" className={cn(SECONDARY, 'self-start')}>
             <Link href="/admin/curriculum">{t('contentAdmin')}</Link>

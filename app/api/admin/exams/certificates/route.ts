@@ -1,14 +1,15 @@
 import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db/client';
 import { createCertificateService } from '@/lib/services/certificateService';
-import { notAdmin, unauthorized } from '../../adminResponses';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 // GET → every issued certificate with its PDF and public verify links. The signed credential stays out.
 export async function GET() {
-  if (await notAdmin()) return unauthorized();
-  const service = createCertificateService(getDb());
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
+  const service = createCertificateService(getDb(), { userId: admin.id });
   return NextResponse.json(
     service.list().map((c) => ({
       id: c.id,

@@ -4,10 +4,13 @@ import { BackupTooLargeError, createBackupStream } from '@/lib/services/backupSe
 import { getDb, getDbPath } from '@/lib/db/client';
 import { defaultKeyFilePath } from '@/lib/crypto/keyfile';
 import { audioDir } from '@/lib/audio/audioStore';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
   // The DB runs in WAL mode, so committed writes may still live only in the
   // `-wal` sidecar file. Fold them into `app.db` before snapshotting the file,
   // otherwise the archive can be stale (or empty).

@@ -3,10 +3,13 @@ import { getDb } from '@/lib/db/client';
 import { createCurriculumService } from '@/lib/services/curriculumService';
 import { createConceptLinkService } from '@/lib/services/conceptLinkService';
 import type { Track } from '@/lib/types';
+import { guardUser } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(request: Request, props: { params: Promise<{ id: string }> }) {
+  const user = await guardUser();
+  if (user instanceof Response) return user;
   const params = await props.params;
   const url = new URL(request.url);
   const track = (url.searchParams.get('track') ?? 'generic') as Track;

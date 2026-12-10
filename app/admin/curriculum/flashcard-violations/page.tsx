@@ -1,5 +1,4 @@
-import { redirect } from 'next/navigation';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+import { requireRolePage } from '@/lib/auth/session';
 import { getDb } from '@/lib/db/client';
 import { createCurriculumAuditService } from '@/lib/services/curriculumAuditService';
 import { HINT, LINK, PAGE_TITLE, TABLE, TABLE_WRAP, TD, TH } from '@/components/admin/adminStyles';
@@ -7,7 +6,7 @@ import { HINT, LINK, PAGE_TITLE, TABLE, TABLE_WRAP, TD, TH } from '@/components/
 export const dynamic = 'force-dynamic';
 
 export default async function FlashcardViolationsPage() {
-  if (!(await isAdminSessionValid())) redirect('/admin/login');
+  await requireRolePage('content_admin', '/admin/curriculum/flashcard-violations');
   const violations = createCurriculumAuditService(getDb()).listFlashcardViolations();
   return (
     <div>

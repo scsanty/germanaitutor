@@ -1,4 +1,5 @@
 import { notFound, redirect } from 'next/navigation';
+import { requireUserPage } from '@/lib/auth/session';
 import { getDb } from '@/lib/db/client';
 import { createProfileService } from '@/lib/services/profileService';
 import { isTrack, LEVELS } from '@/lib/tutoring/levels';
@@ -13,8 +14,9 @@ type Props = { params: Promise<{ track: string; level: string }>; searchParams: 
 // and the NaDoch! invitation. `?sitting=<id>` opens one sitting (its result) directly.
 export default async function ExamPage(props: Props) {
   const { track, level } = await props.params;
+  const user = await requireUserPage(`/exam/${encodeURIComponent(track)}/${encodeURIComponent(level)}`);
   if (!isTrack(track) || !(LEVELS as readonly string[]).includes(level)) notFound();
-  if (!createProfileService(getDb()).getProfile().onboardingComplete) redirect('/onboarding');
+  if (!createProfileService(getDb(), { userId: user.id }).getProfile().onboardingComplete) redirect('/onboarding');
   const { sitting } = await props.searchParams;
   const id = typeof sitting === 'string' && /^\d+$/.test(sitting) ? Number(sitting) : undefined;
   return <LevelExamPage track={track} level={level as CefrLevel} sittingId={id && Number.isSafeInteger(id) && id > 0 ? id : undefined} />;

@@ -1,5 +1,4 @@
-import { redirect } from 'next/navigation';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+import { requireRolePage } from '@/lib/auth/session';
 import { LessonDetail } from '@/components/admin/CurriculumBrowser';
 
 export const dynamic = 'force-dynamic';
@@ -13,6 +12,6 @@ export default async function AdminLessonPage({
 }) {
   const { id } = await params;
   const { track } = await searchParams;
-  if (!(await isAdminSessionValid())) redirect('/admin/login');
+  await requireRolePage('content_admin', `/admin/curriculum/lesson/${encodeURIComponent(id)}`);
   return <LessonDetail lessonId={id} track={track ?? 'generic'} />;
 }

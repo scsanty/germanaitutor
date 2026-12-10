@@ -5,8 +5,9 @@ import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
 import { POST, DELETE } from './route';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn(() => true) }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+mockSignedIn(TEST_ADMIN);
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 
 function seedMilestone() {
   getDb().exec(`
@@ -17,7 +18,7 @@ function seedMilestone() {
 describe('/api/admin/curriculum/lessons', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-lessons-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
   });
 
   afterEach(() => {
@@ -26,7 +27,7 @@ describe('/api/admin/curriculum/lessons', () => {
   });
 
   it('returns 401 when not authenticated', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     const res = await POST(
       new Request('http://localhost', { method: 'POST', body: JSON.stringify({}) })
     );

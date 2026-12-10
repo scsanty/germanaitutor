@@ -5,7 +5,7 @@ import { Inter, Nunito } from 'next/font/google';
 import { NextIntlClientProvider } from 'next-intl';
 import { getLocale, getMessages, getTimeZone } from 'next-intl/server';
 import { getDb } from '@/lib/db/client';
-import { createProfileService } from '@/lib/services/profileService';
+import { getProfileForRequest } from '@/lib/auth/requestProfile';
 import { PreferencesProvider } from '@/components/providers/PreferencesProvider';
 import { ShellProvider } from '@/components/shell/ShellContext';
 import { AppShell } from '@/components/shell/AppShell';
@@ -29,7 +29,7 @@ export const dynamic = 'force-dynamic';
 
 export default async function RootLayout({ children }: { children: ReactNode }) {
   ensureBundledSeeds(getDb);
-  const profile = createProfileService(getDb()).getProfile();
+  const profile = await getProfileForRequest();
   const locale = await getLocale();
   const messages = await getMessages();
   const timeZone = await getTimeZone();
