@@ -120,7 +120,7 @@ describe('placementService', () => {
     const { db, service } = setup();
     await service.start();
     const legacy = [{ questionId: 'A1-mc', level: 'A1', type: 'multiple_choice', question: 'Q', given: 'a', correctAnswer: 'b', result: 'wrong', feedback: 'legacy' }];
-    db.prepare('UPDATE placement_session SET answers = ? WHERE id = 1').run(JSON.stringify(legacy));
+    db.prepare("UPDATE placement_session SET answers = ? WHERE user_id = 'test-user'").run(JSON.stringify(legacy));
     const state = service.stop();
     expect(state.status === 'finished' && state.outcome.answers[0].feedback).toEqual({ en: 'legacy', de: 'legacy' });
   });
@@ -255,8 +255,8 @@ describe('placementService', () => {
     const exam = (['A1', 'A2', 'B1', 'B2', 'C1'] as const).flatMap((level) => Array.from({ length: 9 }, (_, i) => mc(level, i)));
     const { db, service } = setup(exam);
     db.prepare(
-      `INSERT INTO placement_best_result (id, score, max_score, placed_level, stop_reason, taken_at)
-       VALUES (1, 36, 120, 'B2', 'beyond_my_knowledge', '2026-01-01 00:00:00')`
+      `INSERT INTO placement_best_result (user_id, score, max_score, placed_level, stop_reason, taken_at)
+       VALUES ('test-user', 36, 120, 'B2', 'beyond_my_knowledge', '2026-01-01 00:00:00')`
     ).run();
     // A1 all right (9), A2 eight right and one wrong (16), B1 four right (12): 37 of 135, placed B1.
     let state = await service.start();
@@ -271,9 +271,9 @@ describe('placementService', () => {
     const { db, service, exam } = setup();
     const best = (score: number, max: number) =>
       db.prepare(
-        `INSERT INTO placement_best_result (id, score, max_score, placed_level, stop_reason, taken_at)
-         VALUES (1, ?, ?, 'A2', 'beyond_my_knowledge', '2026-01-01 00:00:00')
-         ON CONFLICT(id) DO UPDATE SET score = excluded.score, max_score = excluded.max_score, placed_level = 'A2'`
+        `INSERT INTO placement_best_result (user_id, score, max_score, placed_level, stop_reason, taken_at)
+         VALUES ('test-user', ?, ?, 'A2', 'beyond_my_knowledge', '2026-01-01 00:00:00')
+         ON CONFLICT(user_id) DO UPDATE SET score = excluded.score, max_score = excluded.max_score, placed_level = 'A2'`
       ).run(score, max);
     // Three right (A1 mc, A1 fill, A2 mc): 4 of 30, placed A2, a share of 0.133.
     best(3, 10); // 0.3: a lower raw score but a higher share stays best.

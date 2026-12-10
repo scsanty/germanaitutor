@@ -98,7 +98,7 @@ export function migrateUserScope(db: Database.Database): void {
 // the row by user_id. A fresh install never has it; a database from Task 4 is rebuilt once without it (its current
 // definition otherwise unchanged, NOT NULL included). An older single-user table never gets here with it: stage 1
 // rebuilds that to REKEYED_TABLES, which has no `id`.
-export const SINGLETON_ID_DROPPED = ['profile'] as const;
+export const SINGLETON_ID_DROPPED = ['profile', 'placement_session', 'placement_best_result'] as const;
 const SINGLETON_ID = /\s*\bid INTEGER UNIQUE CHECK \(id = 1\),/;
 
 function dropSingletonId(db: Database.Database, table: string): void {

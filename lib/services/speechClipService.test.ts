@@ -102,7 +102,7 @@ describe('speechClipService', () => {
     await expect(service.transcribeForScope(`teil:${open.lastInsertRowid}`, Buffer.from('a'), 'audio/webm')).resolves.toMatchObject({ text: 'Guten Tag' });
     db.prepare('UPDATE teil_attempts SET finished_at = ? WHERE id = ?').run(new Date().toISOString(), open.lastInsertRowid);
     await expect(service.transcribeForScope(`teil:${open.lastInsertRowid}`, Buffer.from('a'), 'audio/webm')).rejects.toMatchObject({ kind: 'bad_request' });
-    db.prepare("INSERT INTO placement_session (id, started_at, next_position, score, mistakes, answers) VALUES (1, ?, 0, 0, 0, '[]')").run('now');
+    db.prepare("INSERT INTO placement_session (user_id, started_at, next_position, score, mistakes, answers) VALUES ('test-user', ?, 0, 0, 0, '[]')").run('now');
     await expect(service.transcribeForScope('placement', Buffer.from('a'), 'audio/webm')).resolves.toBeDefined();
   });
 

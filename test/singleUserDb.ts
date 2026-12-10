@@ -1,6 +1,7 @@
 import Database from 'better-sqlite3';
 import { readFileSync } from 'node:fs';
 import path from 'node:path';
+import { SINGLETON_ID_DROPPED } from '@/lib/db/userScopeMigration';
 
 // A single-learner database from before Accounts (preflight I3, B8): the frozen pre-Accounts schema, with a row in
 // every per-user table (and freestyle_messages), the parents they point at, and AUTOINCREMENT high-water marks above
@@ -54,9 +55,9 @@ export function snapshotRows(db: Database.Database, tables: readonly string[]): 
   const out: Snapshot = {};
   for (const table of tables) {
     const rows = db.prepare(`SELECT * FROM ${table} ORDER BY rowid`).all() as Record<string, unknown>[];
-    // Task 5 dropped profile's interim singleton id; every other column is kept as it was.
+    // Tasks 5 and 6 dropped the interim singleton id of profile and the placement tables; every other column is kept.
     out[table] = rows.map(({ user_id: _ignored, ...rest }) => {
-      if (table === 'profile') delete rest.id;
+      if (SINGLETON_ID_DROPPED.includes(table as (typeof SINGLETON_ID_DROPPED)[number])) delete rest.id;
       return rest;
     });
   }

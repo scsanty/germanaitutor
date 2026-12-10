@@ -2,10 +2,8 @@ import { USER_ID_COLUMN } from './userScope';
 
 // Preflight B1: the per-user tables whose own key changes, as a fresh install creates them. An older table is rebuilt
 // to this shape once (lib/db/userScopeMigration.ts). Every other per-user table just gains USER_ID_COLUMN at its end.
-//
-// Task 4 interim: the two placement tables keep their old singleton `id` (= 1) as a nullable UNIQUE column, because
-// their service still addresses the row by it until Task 6 scopes it by user. A new user's row has id NULL. Task 5
-// dropped profile's (SINGLETON_ID_DROPPED, lib/db/userScopeMigration.ts); Task 6 adds the placement tables there.
+// The old singleton `id` (= 1) of profile and the placement tables is gone; a Task 4-era table that still has it is
+// rebuilt without it (SINGLETON_ID_DROPPED, lib/db/userScopeMigration.ts).
 const USER_PK = 'user_id TEXT PRIMARY KEY REFERENCES "user"(id) ON DELETE CASCADE';
 
 export const REKEYED_TABLES: Record<string, string> = {
@@ -39,7 +37,6 @@ export const REKEYED_TABLES: Record<string, string> = {
     )`,
   placement_session: `CREATE TABLE IF NOT EXISTS placement_session (
       ${USER_PK},
-      id INTEGER UNIQUE CHECK (id = 1),
       started_at TEXT NOT NULL,
       next_position INTEGER NOT NULL,
       score REAL NOT NULL,
@@ -49,7 +46,6 @@ export const REKEYED_TABLES: Record<string, string> = {
     )`,
   placement_best_result: `CREATE TABLE IF NOT EXISTS placement_best_result (
       ${USER_PK},
-      id INTEGER UNIQUE CHECK (id = 1),
       score REAL NOT NULL,
       max_score REAL NOT NULL,
       placed_level TEXT NOT NULL CHECK (placed_level IN ('A1','A2','B1','B2','C1')),

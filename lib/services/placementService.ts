@@ -57,8 +57,8 @@ export function toPlacementErrorResponse(err: unknown): { status: number; body: 
 }
 
 export interface PlacementDeps {
-  // Task 5: the signed-in user (their profile and AI key; Task 6 scopes the session rows). null only for shared-content
-  // work with no user (loading the bundled exam at startup); a per-user call then throws.
+  // Task 5: the signed-in user (their profile, AI key, and since Task 6 their session and best result). null only for
+  // shared-content work with no user (loading the bundled exam at startup); a per-user call then throws.
   userId: string | null;
   gradeFreeText?: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
   // Asked once, at the start of a session, and only when the exam has spoken items.
@@ -160,6 +160,7 @@ export function createPlacementService(db: Database.Database, deps: PlacementDep
     options: { source?: PlacementExamSource; contentHash?: string | null; keepSession?: boolean } = {}
   ): void {
     db.transaction(() => {
+      // Deliberately every user's session: each was served from the old questions (shared content).
       if (!options.keepSession) db.prepare('DELETE FROM placement_session').run();
       db.prepare('DELETE FROM placement_questions').run();
       const insert = db.prepare('INSERT INTO placement_questions (id, position, level, type, content) VALUES (?, ?, ?, ?, ?)');
@@ -199,7 +200,7 @@ export function createPlacementService(db: Database.Database, deps: PlacementDep
   }
 
   function getSession(): SessionRow {
-    const row = db.prepare('SELECT * FROM placement_session WHERE id = 1').get() as SessionRow | undefined;
+    const row = db.prepare('SELECT * FROM placement_session WHERE user_id = ?').get(user()) as SessionRow | undefined;
     if (!row) throw new PlacementError('No placement test is in progress', 'no_session');
     return row;
   }
@@ -215,11 +216,11 @@ export function createPlacementService(db: Database.Database, deps: PlacementDep
     if (served.length === 0) throw new PlacementError('No placement exam is loaded', 'no_exam');
     deleteClips(PLACEMENT_SCOPE);
     db.prepare(
-      `INSERT INTO placement_session (id, started_at, next_position, score, mistakes, answers, served_ids)
-       VALUES (1, datetime('now'), 1, 0, 0, '[]', ?)
-       ON CONFLICT(id) DO UPDATE SET started_at = excluded.started_at, next_position = 1, score = 0, mistakes = 0,
+      `INSERT INTO placement_session (user_id, started_at, next_position, score, mistakes, answers, served_ids)
+       VALUES (?, datetime('now'), 1, 0, 0, '[]', ?)
+       ON CONFLICT(user_id) DO UPDATE SET started_at = excluded.started_at, next_position = 1, score = 0, mistakes = 0,
          answers = '[]', served_ids = excluded.served_ids`
-    ).run(JSON.stringify(served.map((q) => q.id)));
+    ).run(user(), JSON.stringify(served.map((q) => q.id)));
     return { status: 'in_progress', question: toView(served[0], 1, served.length) };
   }
 
@@ -312,11 +313,12 @@ export function createPlacementService(db: Database.Database, deps: PlacementDep
     const skipped = 'skipped' in given;
     const mistakes = current.mistakes + (record.result === 'wrong' && !skipped ? 1 : 0);
     const records = [...readAnswers(current.answers), record];
-    db.prepare('UPDATE placement_session SET next_position = ?, score = ?, mistakes = ?, answers = ? WHERE id = 1').run(
+    db.prepare('UPDATE placement_session SET next_position = ?, score = ?, mistakes = ?, answers = ? WHERE user_id = ?').run(
       answered + 1,
       score,
       mistakes,
-      JSON.stringify(records)
+      JSON.stringify(records),
+      user()
     );
 
     const stopReason = stopReasonAfterAnswer(mistakes, answered, exam.length);
@@ -339,11 +341,11 @@ export function createPlacementService(db: Database.Database, deps: PlacementDep
       const isNewBest = best === null || isBetterResult({ score: session.score, maxScore: max, placedLevel: placed }, best);
       if (isNewBest) {
         db.prepare(
-          `INSERT INTO placement_best_result (id, score, max_score, placed_level, stop_reason, taken_at)
-           VALUES (1, ?, ?, ?, ?, datetime('now'))
-           ON CONFLICT(id) DO UPDATE SET score = excluded.score, max_score = excluded.max_score,
+          `INSERT INTO placement_best_result (user_id, score, max_score, placed_level, stop_reason, taken_at)
+           VALUES (?, ?, ?, ?, ?, datetime('now'))
+           ON CONFLICT(user_id) DO UPDATE SET score = excluded.score, max_score = excluded.max_score,
              placed_level = excluded.placed_level, stop_reason = excluded.stop_reason, taken_at = excluded.taken_at`
-        ).run(session.score, max, placed, stopReason);
+        ).run(user(), session.score, max, placed, stopReason);
       }
 
       const profile = profiles().getProfile();
@@ -366,7 +368,7 @@ export function createPlacementService(db: Database.Database, deps: PlacementDep
         if (raised.highestUnlockedLevel !== profile.highestUnlockedLevel) unlockOffer = placed;
       }
 
-      db.prepare('DELETE FROM placement_session').run();
+      db.prepare('DELETE FROM placement_session WHERE user_id = ?').run(user());
       deleteClips(PLACEMENT_SCOPE);
       return {
         score: session.score,
@@ -400,7 +402,7 @@ export function createPlacementService(db: Database.Database, deps: PlacementDep
   }
 
   function getBestResult(): PlacementBestResult | null {
-    const row = db.prepare('SELECT * FROM placement_best_result WHERE id = 1').get() as BestRow | undefined;
+    const row = db.prepare('SELECT * FROM placement_best_result WHERE user_id = ?').get(user()) as BestRow | undefined;
     if (!row) return null;
     return {
       score: row.score,

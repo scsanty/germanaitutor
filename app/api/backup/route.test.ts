@@ -3,6 +3,7 @@ import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
 vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
 import { signInAs } from '@/test/session';
 import { createPlacementService } from '@/lib/services/placementService';
+import { POST as startPlacement } from '@/app/api/placement/start/route';
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -77,9 +78,10 @@ describe('/api/backup', () => {
     const importRes = await importRoute(importRequest(archive));
     expect((await importRes.json()).ok).toBe(true);
 
-    // Task 5: checked on the table, not by starting a test: the restored database holds the signed-in user, so its
-    // user_id is NOT NULL now, and placement_session inserts get their user in Task 6.
+    // Task 6: placement sessions carry their user, so a test starts on the restored (NOT NULL) database again.
     expect(createPlacementService(getDb(), { userId: null }).questionCount()).toBeGreaterThan(0);
+    const res = await startPlacement();
+    expect(res.status).toBe(200);
   });
 
   const HASH = 'c'.repeat(64);

@@ -118,7 +118,7 @@ export function createSpeechClipService(db: Database.Database, deps: SpeechClipD
   }
 
   // S3: a Teil recording needs an open attempt of a spoken part, a placement one an open session. S9: the attempt must
-  // be the user's own; another user's attempt reads as not open. (The placement session gets its user in Task 6.)
+  // be the user's own; another user's attempt or placement session reads as not open.
   function assertScopeOpen(scope: string): void {
     if (scope.startsWith('teil:')) {
       const row = db.prepare('SELECT format_id, part_id, finished_at FROM teil_attempts WHERE id = ? AND user_id = ?').get(Number(scope.slice(5)), owner()) as
@@ -128,7 +128,7 @@ export function createSpeechClipService(db: Database.Database, deps: SpeechClipD
       const part = readFormat(row.format_id)?.parts.find((p) => p.id === row.part_id);
       if (part?.taskType !== 'spoken') throw new SpeechClipError('This attempt takes no recordings', 'bad_request');
     } else if (scope === 'placement') {
-      if (!db.prepare('SELECT 1 FROM placement_session WHERE id = 1').get()) throw new SpeechClipError('No placement test is open', 'bad_request');
+      if (!db.prepare('SELECT 1 FROM placement_session WHERE user_id = ?').get(owner())) throw new SpeechClipError('No placement test is open', 'bad_request');
     }
   }
 

@@ -10,8 +10,8 @@ const OPEN_SITTING = "status IN ('preparing','in_progress','grading')";
 // B1: the keys that must hold per user. Every other per-user table has no unique key of its own.
 const KEYS: Record<string, { pk: string[]; uniques: string[] }> = {
   profile: { pk: ['user_id'], uniques: [] },
-  placement_session: { pk: ['user_id'], uniques: ['id'] },
-  placement_best_result: { pk: ['user_id'], uniques: ['id'] },
+  placement_session: { pk: ['user_id'], uniques: [] },
+  placement_best_result: { pk: ['user_id'], uniques: [] },
   lesson_completions: { pk: ['user_id', 'lesson_id'], uniques: [] },
   exercise_srs_state: { pk: ['user_id', 'exercise_id'], uniques: [] },
   practice_seen: { pk: ['user_id', 'practice_exercise_id'], uniques: [] },
@@ -327,5 +327,36 @@ describe('the NOT NULL step with duplicated parent rows', () => {
     expect(() => runMigrations(db)).not.toThrow();
     expect(userIdColumn(db, 'vocabulary_items')).toBeDefined();
     expect(warn.mock.calls.flat().join(' ')).toMatch(/older foreign key problem/);
+  });
+});
+
+// Task 6: the placement tables lose their interim singleton id too, keeping their rows and NOT NULL.
+describe("Task 6: the placement tables' interim singleton id", () => {
+  it('is dropped from a Task 4 database', async () => {
+    const db = new Database(':memory:');
+    runMigrations(db);
+    const withId = (table: string) => {
+      const sql = (db.prepare('SELECT sql FROM sqlite_master WHERE name = ?').get(table) as { sql: string }).sql;
+      expect(sql).not.toMatch(/\bid INTEGER/);
+      db.exec(`DROP TABLE ${table}; ${sql.replace(/(user_id TEXT PRIMARY KEY[^,]*,)/, '$1\n      id INTEGER UNIQUE CHECK (id = 1),')}`);
+    };
+    db.pragma('foreign_keys = OFF');
+    withId('placement_session');
+    withId('placement_best_result');
+    db.pragma('foreign_keys = ON');
+    const { id } = await createTestUser(db, { name: 'Anna' });
+    db.prepare("INSERT INTO placement_session (user_id, id, started_at, next_position, score, mistakes, answers) VALUES (?, 1, 'now', 3, 2, 0, '[]')").run(id);
+    db.prepare("INSERT INTO placement_best_result (user_id, id, score, max_score, placed_level, stop_reason, taken_at) VALUES (?, 1, 4, 5, 'B1', 'finished', 'now')").run(id);
+    runMigrations(db);
+    for (const table of ['placement_session', 'placement_best_result']) {
+      const columns = db.prepare(`PRAGMA table_info(${table})`).all() as { name: string; notnull: number }[];
+      expect(columns.map((c) => c.name), table).not.toContain('id');
+      expect(columns.find((c) => c.name === 'user_id'), table).toMatchObject({ notnull: 1 });
+    }
+    expect(db.prepare('SELECT user_id, next_position FROM placement_session').all()).toEqual([{ user_id: id, next_position: 3 }]);
+    expect(db.prepare('SELECT user_id, placed_level FROM placement_best_result').all()).toEqual([{ user_id: id, placed_level: 'B1' }]);
+    const after = schemaSql(db);
+    runMigrations(db);
+    expect(schemaSql(db)).toEqual(after);
   });
 });
