@@ -46,6 +46,8 @@ describe('/api/reset', () => {
 
     await POST();
 
+    // Every account went with the reset; the next person sets up again (here: the signed-in test user, recreated).
+    signInAs(getDb());
     const res = await startPlacement();
     expect(res.status).toBe(200);
   });

@@ -1,4 +1,5 @@
 // lib/services/backupService.test.ts
+import { testUser } from '@/test/users';
 import { describe, it, expect, vi } from 'vitest';
 import { mkdtempSync, writeFileSync, readFileSync, mkdirSync, readdirSync, existsSync, chmodSync } from 'node:fs';
 import { join } from 'node:path';
@@ -316,8 +317,8 @@ describe('backupService', () => {
       const msg = db.prepare("INSERT INTO freestyle_messages (session_id, role, content, created_at) VALUES (?, 'user', ?, ?)");
       msg.run(spoken, 'GESPROCHENES-TRANSKRIPT', now);
       msg.run(chat, 'getippte Nachricht', now);
-      db.prepare("INSERT INTO placement_session (id, started_at, next_position, score, mistakes, answers) VALUES (1, ?, 3, 1, 0, ?)")
-        .run(now, JSON.stringify([{ given: 'PLATZIERUNG-TRANSKRIPT' }]));
+      db.prepare("INSERT INTO placement_session (user_id, started_at, next_position, score, mistakes, answers) VALUES (?, ?, 3, 1, 0, ?)")
+        .run(testUser(db), now, JSON.stringify([{ given: 'PLATZIERUNG-TRANSKRIPT' }]));
       db.pragma('wal_checkpoint(TRUNCATE)');
 
       const archive = await exportBackup(dbPath, keyPath, join(dir, 'audio'));
