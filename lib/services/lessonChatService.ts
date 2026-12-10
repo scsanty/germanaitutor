@@ -89,9 +89,9 @@ export function createLessonChatService(db: Database.Database, deps: LessonChatD
   function listMessages(lessonId: string): ChatMessageView[] {
     const rows = db
       .prepare(
-        'SELECT id, role, content, exercise_id, practice_exercise_id, created_at FROM lesson_chat_messages WHERE lesson_id = ? ORDER BY id'
+        'SELECT id, role, content, exercise_id, practice_exercise_id, created_at FROM lesson_chat_messages WHERE user_id = ? AND lesson_id = ? ORDER BY id'
       )
-      .all(lessonId) as MessageRow[];
+      .all(deps.userId, lessonId) as MessageRow[];
     return rows.map((row) => ({
       id: row.id,
       role: row.role,
@@ -115,8 +115,8 @@ export function createLessonChatService(db: Database.Database, deps: LessonChatD
     if (!row) throw new ChatError('That exercise is not part of this lesson', 'bad_request');
     if (row.type === 'flashcard') throw new ChatError('Ask AI is not available for flashcards', 'bad_request');
     const attempt = db
-      .prepare('SELECT result, answer_text, ai_feedback FROM lesson_attempts WHERE exercise_id = ? ORDER BY id DESC LIMIT 1')
-      .get(exerciseId) as { result: GradeResult; answer_text: string | null; ai_feedback: string | null } | undefined;
+      .prepare('SELECT result, answer_text, ai_feedback FROM lesson_attempts WHERE user_id = ? AND exercise_id = ? ORDER BY id DESC LIMIT 1')
+      .get(deps.userId, exerciseId) as { result: GradeResult; answer_text: string | null; ai_feedback: string | null } | undefined;
     if (!attempt) throw new ChatError('Answer this exercise before asking about it', 'bad_request');
     const exercise: Exercise = {
       id: row.id,
@@ -191,12 +191,12 @@ export function createLessonChatService(db: Database.Database, deps: LessonChatD
 
     const at = now().toISOString();
     const insert = db.prepare(
-      'INSERT INTO lesson_chat_messages (lesson_id, exercise_id, practice_exercise_id, role, content, created_at) VALUES (?, ?, ?, ?, ?, ?)'
+      'INSERT INTO lesson_chat_messages (user_id, lesson_id, exercise_id, practice_exercise_id, role, content, created_at) VALUES (?, ?, ?, ?, ?, ?, ?)'
     );
     const practiceId = practice?.practiceExerciseId ?? null;
     const ids = db.transaction(() => [
-      Number(insert.run(lesson.id, exerciseId, practiceId, 'user', content, at).lastInsertRowid),
-      Number(insert.run(lesson.id, exerciseId, practiceId, 'assistant', reply.text, at).lastInsertRowid),
+      Number(insert.run(deps.userId, lesson.id, exerciseId, practiceId, 'user', content, at).lastInsertRowid),
+      Number(insert.run(deps.userId, lesson.id, exerciseId, practiceId, 'assistant', reply.text, at).lastInsertRowid),
     ])();
     return { messages: listMessages(lesson.id).filter((m) => ids.includes(m.id)) };
   }

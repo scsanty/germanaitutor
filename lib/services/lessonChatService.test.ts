@@ -77,7 +77,7 @@ describe('lessonChatService', () => {
   it('sends at most the last 20 messages, starting with a learner message', async () => {
     const { db, chat, generate } = setup();
     const insert = db.prepare(
-      `INSERT INTO lesson_chat_messages (lesson_id, role, content, created_at) VALUES ('a1-greet', ?, ?, '2026-09-23T10:00:00.000Z')`
+      `INSERT INTO lesson_chat_messages (user_id, lesson_id, role, content, created_at) VALUES ('test-user', 'a1-greet', ?, ?, '2026-09-23T10:00:00.000Z')`
     );
     for (let i = 0; i < 25; i++) insert.run(i % 2 === 0 ? 'assistant' : 'user', `old ${i}`);
     await chat.send('a1-greet', 'new', null);

@@ -22,6 +22,7 @@ import { cooldownEndsAt } from '../tutoring/testOut';
 import type { CefrLevel, Track } from '../types';
 import { generateWithActiveProvider, isAiAvailable, type AiRequest, type AiResult } from './aiService';
 import { createCertificateService } from './certificateService';
+import { serialized } from './serialized';
 import { createErrorLogService, type TopMistakeItem } from './errorLogService';
 import { createExamContentService } from './examContentService';
 import { createNotificationService, type NotificationService } from './notificationService';
@@ -185,19 +186,7 @@ const alreadySubmitted = () => new ExamError('This part is already submitted', '
 const NOT_GRADED = { en: 'This part could not be graded in time, so it scores 0.', de: 'Dieser Teil konnte nicht rechtzeitig bewertet werden und zählt 0 Punkte.' };
 
 // Review: two starts at the same moment must not generate two exams. Starts of one format run one at a time
-// (per database handle, in this process); the open-sitting index guards the rest.
-const startQueues = new WeakMap<Database.Database, Map<string, Promise<unknown>>>();
-function serialized<T>(db: Database.Database, key: string, task: () => Promise<T>): Promise<T> {
-  let queue = startQueues.get(db);
-  if (!queue) startQueues.set(db, (queue = new Map()));
-  const run = (queue.get(key) ?? Promise.resolve()).then(task, task);
-  const tail = run.catch(() => undefined);
-  queue.set(key, tail);
-  void tail.then(() => {
-    if (queue.get(key) === tail) queue.delete(key);
-  });
-  return run;
-}
+// (serialized); the open-sitting index guards the rest.
 
 export function createExamSittingService(db: Database.Database, deps: ExamSittingDeps) {
   const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));

@@ -15,6 +15,7 @@ import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiS
 import { createNotificationService, type NotificationService } from './notificationService';
 import { createCurriculumService } from './curriculumService';
 import { gradeExerciseAnswer } from './exerciseGrading';
+import { serialized } from './serialized';
 import { recordMistakes } from './errorLogService';
 import { gradeFreeText, type FreeTextGradeOutcome } from './freeTextGradingService';
 import { createProgressService } from './progressService';
@@ -161,18 +162,23 @@ export function createPracticeService(db: Database.Database, deps: PracticeDeps)
     };
   }
 
-  // Spec: Student Flow, "Starting a batch". Unseen pool exercises first; the AI fills the rest.
-  async function serveBatch(lessonId: string): Promise<PracticeBatch> {
+  // Spec: Student Flow, "Starting a batch". Unseen pool exercises first; the AI fills the rest. Task 6: "seen" is
+  // per user (practice_seen), and S10 serves one user's batches of a lesson one at a time (two tabs).
+  function serveBatch(lessonId: string): Promise<PracticeBatch> {
+    return serialized(db, `practice:${deps.userId}:${lessonId}`, () => serveBatchNow(lessonId));
+  }
+
+  async function serveBatchNow(lessonId: string): Promise<PracticeBatch> {
     const lesson = getPracticeLesson(lessonId);
     const candidates = db
       .prepare(
         `SELECT p.id, p.lesson_id, p.type, p.content FROM practice_exercises p
          WHERE p.lesson_id = ? AND p.review_status != 'rejected'
            AND (p.type != 'flashcard' OR ? = 'vocabulary')
-           AND NOT EXISTS (SELECT 1 FROM practice_seen s WHERE s.practice_exercise_id = p.id)
+           AND NOT EXISTS (SELECT 1 FROM practice_seen s WHERE s.user_id = ? AND s.practice_exercise_id = p.id)
          ORDER BY p.created_at, p.rowid`
       )
-      .all(lesson.id, lesson.skill) as PoolRow[];
+      .all(lesson.id, lesson.skill, deps.userId) as PoolRow[];
     // S9: an unseen listening item that can't be heard right now is skipped and stays unseen.
     let speechAnswer: Promise<boolean> | undefined;
     const speechUp = () => (speechAnswer ??= (deps.audio?.speechUp ?? (() => isSpeechUp(db)))());
@@ -194,7 +200,7 @@ export function createPracticeService(db: Database.Database, deps: PracticeDeps)
     const insert = db.prepare(
       `INSERT INTO practice_exercises (id, lesson_id, type, content, review_status, created_at) VALUES (?, ?, ?, ?, 'unreviewed', ?)`
     );
-    const markSeen = db.prepare('INSERT OR IGNORE INTO practice_seen (practice_exercise_id, served_at) VALUES (?, ?)');
+    const markSeen = db.prepare('INSERT OR IGNORE INTO practice_seen (user_id, practice_exercise_id, served_at) VALUES (?, ?, ?)');
     const served = db.transaction((): PoolRow[] => {
       const rows = [...unseen];
       for (const exercise of generated.exercises) {
@@ -203,7 +209,7 @@ export function createPracticeService(db: Database.Database, deps: PracticeDeps)
         insert.run(id, lesson.id, exercise.type, content, at);
         rows.push({ id, lesson_id: lesson.id, type: exercise.type, content });
       }
-      for (const row of rows) markSeen.run(row.id, at);
+      for (const row of rows) markSeen.run(deps.userId, row.id, at);
       return rows;
     })();
     // Generated listening items queue their audio (they were generated while the service was up).
