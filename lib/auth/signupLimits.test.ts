@@ -6,7 +6,7 @@ import { createTestUser } from '@/test/users';
 import { inviteToken, makeOwner, sendMail, settle, turnOnEmail, useAuthHarness, userCount } from '@/test/signupHarness';
 import { getAuth } from './auth';
 import { signUp } from './signup';
-import { ADDRESS_COOLDOWN_MS, DEFAULT_SIGNUPS_PER_HOUR, resetSignupLimits, signupsPerHour } from './signupLimits';
+import { ADDRESS_COOLDOWN_MS, DEFAULT_SIGNUPS_PER_HOUR, DEFAULT_VERIFICATION_MAILS_PER_HOUR, resetSignupLimits, signupsPerHour, verificationMailsPerHour } from './signupLimits';
 
 // Task 3 review I1: /api/signup skips Better Auth's HTTP limiter, so the app caps open sign-ups and mail.
 useAuthHarness('gait-signuplimits-');
@@ -85,5 +85,39 @@ describe('the per-address cooldown', () => {
     clock += ADDRESS_COOLDOWN_MS;
     await resend();
     await vi.waitFor(() => expect(sendMail).toHaveBeenCalledTimes(2));
+  });
+});
+
+describe('the global hourly cap on verification mail (re-review N1)', () => {
+  it('defaults to 60 and reads VERIFICATION_MAX_PER_HOUR', () => {
+    expect(verificationMailsPerHour()).toBe(DEFAULT_VERIFICATION_MAILS_PER_HOUR);
+    vi.stubEnv('VERIFICATION_MAX_PER_HOUR', '7');
+    expect(verificationMailsPerHour()).toBe(7);
+  });
+
+  it('Resend across many pending addresses stops mailing at the cap, with the same answer; an hour later it mails again', async () => {
+    vi.stubEnv('VERIFICATION_MAX_PER_HOUR', '3');
+    await openUp();
+    const emails = ['p1', 'p2', 'p3', 'p4', 'p5'].map((p) => `${p}@example.com`);
+    for (const email of emails) {
+      const u = await createTestUser(getDb(), { email });
+      getDb().prepare('UPDATE "user" SET emailVerified = 0 WHERE id = ?').run(u.id);
+    }
+    const resend = (email: string) => getAuth().api.sendVerificationEmail({ body: { email }, headers: new Headers() });
+    for (const email of emails) expect(await resend(email)).toEqual({ status: true });
+    await settle();
+    expect(sendMail).toHaveBeenCalledTimes(3);
+    clock += 60 * 60_000;
+    expect(await resend('p5@example.com')).toEqual({ status: true });
+    await vi.waitFor(() => expect(sendMail).toHaveBeenCalledTimes(4));
+  });
+
+  it('sign-up mail counts too: past the cap an open sign-up still answers the same and mails nothing', async () => {
+    vi.stubEnv('VERIFICATION_MAX_PER_HOUR', '1');
+    await openUp();
+    expect(await join('a@example.com')).toEqual(GENERIC);
+    expect(await join('b@example.com')).toEqual(GENERIC);
+    await settle();
+    expect(sendMail).toHaveBeenCalledTimes(1);
   });
 });

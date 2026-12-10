@@ -10,22 +10,29 @@ export const DEFAULT_SIGNUPS_PER_HOUR = 30;
 export const ADDRESS_COOLDOWN_MS = 2 * 60_000;
 const HOUR_MS = 60 * 60_000;
 
-export function signupsPerHour(): number {
-  const n = Number(process.env.SIGNUP_MAX_PER_HOUR);
-  return Number.isInteger(n) && n > 0 ? n : DEFAULT_SIGNUPS_PER_HOUR;
-}
+const fromEnv = (name: string, fallback: number) => {
+  const n = Number(process.env[name]);
+  return Number.isInteger(n) && n > 0 ? n : fallback;
+};
+export const signupsPerHour = (): number => fromEnv('SIGNUP_MAX_PER_HOUR', DEFAULT_SIGNUPS_PER_HOUR);
 
-type State = { signups: number[]; byIp: Map<string, number[]>; last: Map<string, number>; now: () => number };
+// Re-review N1: every verification mail (sign-up, invite, Resend) also counts against one global rolling-hour cap,
+// so Resend can't be used to flood mail to a pile of pending addresses. VERIFICATION_MAX_PER_HOUR, default 60.
+export const DEFAULT_VERIFICATION_MAILS_PER_HOUR = 60;
+export const verificationMailsPerHour = (): number => fromEnv('VERIFICATION_MAX_PER_HOUR', DEFAULT_VERIFICATION_MAILS_PER_HOUR);
+
+type State = { signups: number[]; mails: number[]; byIp: Map<string, number[]>; last: Map<string, number>; now: () => number };
 const KEY = Symbol.for('nadoch.signupLimits');
 function state(): State {
   const g = globalThis as typeof globalThis & { [KEY]?: State };
-  return (g[KEY] ??= { signups: [], byIp: new Map(), last: new Map(), now: () => Date.now() });
+  return (g[KEY] ??= { signups: [], mails: [], byIp: new Map(), last: new Map(), now: () => Date.now() });
 }
 
 // Tests only: clear the counts, and optionally drive the clock.
 export function resetSignupLimits(now?: () => number): void {
   const s = state();
   s.signups = [];
+  s.mails = [];
   s.byIp.clear();
   s.last.clear();
   s.now = now ?? (() => Date.now());
@@ -33,6 +40,9 @@ export function resetSignupLimits(now?: () => number): void {
 
 // Task 11 hook: return the client IP from the trusted proxy header, and set a per-IP cap below. Until then there
 // is no IP the app can trust (every request may come from the Tailscale or Docker proxy), so none is used.
+// Task 11 also: Better Auth's own limiter keys on the LEFTMOST x-forwarded-for entry with no trustedProxies set
+// (@better-auth/core utils/ip getIP), which a client can rotate; set advanced.ipAddress.ipAddressHeaders and
+// trustedProxies so it keys on the real client IP (Task 3 re-review N1).
 export function clientIp(_headers: Headers): string | null {
   return null;
 }
@@ -69,10 +79,18 @@ export function takeOpenSignup(email: string, ip: string | null): boolean {
   return true;
 }
 
-// One verification mail per address per cooldown, whatever asked for it (sign-up, Resend, a replaced account).
-export function takeVerificationMail(email: string): boolean {
+// One verification mail per address per cooldown, whatever asked for it (sign-up, Resend, a replaced account),
+// and at most verificationMailsPerHour() in all. `bypassCooldown` is for an invite sign-up (one Owner-issued token),
+// so a recent squatter's mail can't swallow the invitee's link; the global cap still applies. Silent: the caller
+// gives its usual answer either way.
+export function takeVerificationMail(email: string, { bypassCooldown = false } = {}): boolean {
+  const s = state();
+  const now = s.now();
   const key = `mail:${email.trim().toLowerCase()}`;
-  if (coolingDown(key)) return false;
+  if (!bypassCooldown && coolingDown(key)) return false;
+  s.mails = s.mails.filter((t) => now - t < HOUR_MS);
+  if (s.mails.length >= verificationMailsPerHour()) return false;
+  s.mails.push(now);
   mark(key);
   return true;
 }

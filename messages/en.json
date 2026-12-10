@@ -846,6 +846,23 @@
       "checkEmailTitle": "Check your email",
       "checkEmail": "If {email} can be used, a link is on its way to it. Open it to finish creating your account.",
       "haveAccount": "Already have an account?",
+      "toLogin": "Sign in",
+      "introPending": "You have been invited to NaDoch!. Enter your name and email; we will email you a link to choose your password.",
+      "introOpenPending": "Create a NaDoch! account. We will email you a link to confirm your address and choose your password."
+    },
+    "finish": {
+      "title": "Choose your password",
+      "intro": "This confirms your email address. The link works once.",
+      "password": "Password",
+      "confirm": "Confirm password",
+      "passwordHint": "At least {min} characters.",
+      "submit": "Save and sign in",
+      "submitting": "Saving…",
+      "passwordTooShort": "The password needs at least {min} characters.",
+      "mismatch": "The passwords do not match.",
+      "invalid": "This link has expired or was already used. Use the newest email, or sign up again for a new link.",
+      "failed": "That did not work. Please try again.",
+      "done": "Your password is set. Sign in to continue.",
       "toLogin": "Sign in"
     },
     "menu": {
@@ -888,7 +905,9 @@
       "verifySubject": "Verify your email address",
       "verifyBody": "Open this link to verify your email address for NaDoch!:\n\n{url}\n\nIt works for 24 hours. If you did not sign up, ignore this email.",
       "inviteSubject": "You're invited to NaDoch!",
-      "inviteBody": "You have been invited to learn German with NaDoch!. Open this link to create your account:\n\n{url}\n\nThe link works once. If you did not expect this email, ignore it."
+      "inviteBody": "You have been invited to learn German with NaDoch!. Open this link to create your account:\n\n{url}\n\nThe link works once. If you did not expect this email, ignore it.",
+      "finishSubject": "Confirm your email for NaDoch!",
+      "finishBody": "Open this link to confirm your email address and choose your password for NaDoch!:\n\n{url}\n\nIt works once, for 24 hours. If you did not sign up, ignore this email: nobody can use the account without this link."
     }
   }
 }

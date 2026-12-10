@@ -25,6 +25,9 @@ export type SignupFormProps = {
   inviteStatus?: 'ok' | 'invalid' | 'used' | 'expired';
   lockedEmail?: string; // the invite is bound to this address
   open?: boolean; // open sign-up is on (only matters without an invite)
+  // The email is trusted (bound invite, or SMTP off): the password is chosen now. Otherwise the emailed link asks
+  // for it, so no password exists before the mailbox is proven (Task 3 re-review N2).
+  askPassword?: boolean;
 };
 
 const ToLogin = ({ t }: { t: ReturnType<typeof useTranslations> }) => (
@@ -38,7 +41,7 @@ const ToLogin = ({ t }: { t: ReturnType<typeof useTranslations> }) => (
 
 // Sign-up (plan 8 Task 3): through an invite link, or open sign-up when the Owner has switched it on. The server
 // (POST /api/signup) decides; this only shows its answer.
-export function SignupForm({ invite, inviteStatus, lockedEmail, open = false }: SignupFormProps) {
+export function SignupForm({ invite, inviteStatus, lockedEmail, open = false, askPassword = false }: SignupFormProps) {
   const t = useTranslations('auth.signup');
   const router = useRouter();
   const [fields, setFields] = useState({ name: '', email: lockedEmail ?? '', password: '', confirm: '' });
@@ -59,6 +62,7 @@ export function SignupForm({ invite, inviteStatus, lockedEmail, open = false }: 
   function check(): Problem | null {
     if (!fields.name.trim()) return 'nameRequired';
     if (!isEmail(fields.email.trim())) return 'invalidEmail';
+    if (!askPassword) return null;
     if (fields.password.length < MIN_PASSWORD_LENGTH) return 'passwordTooShort';
     if (fields.password !== fields.confirm) return 'mismatch';
     return null;
@@ -75,7 +79,7 @@ export function SignupForm({ invite, inviteStatus, lockedEmail, open = false }: 
       const res = await fetch('/api/signup', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ invite, name: fields.name.trim(), email, password: fields.password }),
+        body: JSON.stringify({ invite, name: fields.name.trim(), email, ...(askPassword ? { password: fields.password } : {}) }),
       });
       const data = (await res.json().catch(() => ({}))) as { status?: string; error?: string };
       if (!res.ok) return setProblem(FROM_SERVER[data.error ?? ''] ?? 'failed');
@@ -97,14 +101,18 @@ export function SignupForm({ invite, inviteStatus, lockedEmail, open = false }: 
   );
 
   return (
-    <AuthCard title={t('title')} intro={invite ? t('intro') : t('introOpen')}>
+    <AuthCard title={t('title')} intro={askPassword ? t('intro') : invite ? t('introPending') : t('introOpenPending')}>
       <form onSubmit={submit} className="flex flex-col gap-4" noValidate>
         {field('name', 'text', 'name', t('name'))}
         {field('email', 'email', 'username', t('email'), Boolean(lockedEmail))}
         {lockedEmail && <p className="-mt-2 text-xs text-text-muted">{t('emailLocked')}</p>}
-        {field('password', 'password', 'new-password', t('password'))}
-        <p className="-mt-2 text-xs text-text-muted">{t('passwordHint', { min: MIN_PASSWORD_LENGTH })}</p>
-        {field('confirm', 'password', 'new-password', t('confirm'))}
+        {askPassword && (
+          <>
+            {field('password', 'password', 'new-password', t('password'))}
+            <p className="-mt-2 text-xs text-text-muted">{t('passwordHint', { min: MIN_PASSWORD_LENGTH })}</p>
+            {field('confirm', 'password', 'new-password', t('confirm'))}
+          </>
+        )}
         {problem && (
           <Alert variant="destructive">
             <AlertDescription>{t(problem, { min: MIN_PASSWORD_LENGTH })}</AlertDescription>

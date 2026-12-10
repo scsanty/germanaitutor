@@ -58,7 +58,11 @@ describe('an invite', () => {
     expect(rolesOf('ben@example.com')).toEqual(['student']);
     await vi.waitFor(() => expect(sendMail).toHaveBeenCalledTimes(1));
     expect(sendMail.mock.calls[0][0].to).toBe('ben@example.com');
-    expect(sendMail.mock.calls[0][0].text).toContain('http://localhost:3000/api/auth/verify-email?token=');
+    expect(sendMail.mock.calls[0][0].text).toContain('http://localhost:3000/signup/finish?token=');
+    // No password exists before the mailbox is proven (re-review N2), even though one was sent.
+    expect(count(`SELECT COUNT(*) AS n FROM account a JOIN "user" u ON u.id = a.userId WHERE u.email = 'ben@example.com'`)).toBe(0);
+    const ben = getDb().prepare('SELECT id FROM "user" WHERE email = ?').get('ben@example.com') as { id: string };
+    expect(usedBy()).toEqual({ used_by: ben.id, used: 1 });
   });
 
   it('works once, even while the first account is still unverified (Review Focus 3)', async () => {

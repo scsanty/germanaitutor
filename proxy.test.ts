@@ -31,12 +31,12 @@ describe('proxy: the page guard', () => {
   });
 
   it('lets public pages, badges, Better Auth and static files through without a session', () => {
-    for (const path of ['/badges/issuer', '/badges', '/badges/verify/abc', '/privacy', '/impressum', '/login', '/signup', '/setup', '/verify-email', '/api/auth-providers', '/api/signup', '/api/auth/sign-in/email', '/api/auth/get-session', '/_next/static/chunks/a.js', '/brand/nadoch-logo.svg', '/icons/icon-192.png', '/favicon.ico', '/icon.svg', '/apple-icon.png', '/manifest.webmanifest'])
+    for (const path of ['/badges/issuer', '/badges', '/badges/verify/abc', '/privacy', '/impressum', '/login', '/signup', '/setup', '/verify-email', '/api/auth-providers', '/api/signup', '/signup/finish', '/api/signup/finish', '/api/auth/sign-in/email', '/api/auth/get-session', '/_next/static/chunks/a.js', '/brand/nadoch-logo.svg', '/icons/icon-192.png', '/favicon.ico', '/icon.svg', '/apple-icon.png', '/manifest.webmanifest'])
       expect({ path, passes: passes(proxy(req(path))) }).toEqual({ path, passes: true });
   });
 
   it('does not treat look-alike paths as public', () => {
-    for (const path of ['/login/x', '/loginx', '/privacy/../api/x', '/badgesx', '/api/auth', '/api/authx/y', '/api/auth-providers/x', '/api/auth-providersx', '/api/signup/x', '/api/signupx', '/_nextx/y', '/brandx'])
+    for (const path of ['/login/x', '/loginx', '/privacy/../api/x', '/badgesx', '/api/auth', '/api/authx/y', '/api/auth-providers/x', '/api/auth-providersx', '/api/signup/x', '/api/signupx', '/signup/finishx', '/api/signup/finish/x', '/_nextx/y', '/brandx'])
       expect({ path, passes: passes(proxy(req(path))) }).toEqual({ path, passes: false });
   });
 

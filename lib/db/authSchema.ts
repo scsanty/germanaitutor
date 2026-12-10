@@ -61,6 +61,15 @@ export function createAuthTables(db: Database.Database): void {
       used_by TEXT REFERENCES "user"(id) ON DELETE SET NULL
     );
 
+    -- Sign-ups whose email isn't proven yet (open sign-up; an unbound invite while SMTP is on) have no password.
+    -- The emailed link carries one of these single-use tokens (SHA-256 stored); it proves the mailbox and sets the
+    -- password in one step (lib/auth/pendingSignup.ts; Task 3 re-review N2).
+    CREATE TABLE IF NOT EXISTS pending_signups (
+      token_hash TEXT NOT NULL PRIMARY KEY,
+      user_id TEXT NOT NULL REFERENCES "user"(id) ON DELETE CASCADE,
+      expires_at TEXT NOT NULL
+    );
+
     -- A row means the user is disabled: no new sessions, and getCurrentUser() treats them as signed out (S17).
     CREATE TABLE IF NOT EXISTS user_status (
       user_id TEXT NOT NULL PRIMARY KEY REFERENCES "user"(id) ON DELETE CASCADE,

@@ -23,15 +23,24 @@ export function isSetupDone(db: Database.Database = getDb()): boolean {
   return db.prepare('SELECT 1 FROM "user" LIMIT 1').get() !== undefined;
 }
 
-// Shared with sign-up (lib/auth/signup.ts).
-export function validateAccountInput({ email, password, name }: { email: unknown; password: unknown; name: unknown }) {
+// Shared with sign-up (lib/auth/signup.ts), which takes the password separately when the email isn't proven yet.
+export function validateIdentity({ email, name }: { email: unknown; name: unknown }) {
   const address = typeof email === 'string' ? email.trim().toLowerCase() : '';
   const displayName = typeof name === 'string' ? name.trim() : '';
   if (!isEmail(address)) throw new SetupInputError('email', 'Enter a valid email address');
+  if (!displayName || displayName.length > MAX_NAME_LENGTH) throw new SetupInputError('name', 'Enter a name');
+  return { email: address, name: displayName };
+}
+
+export function validatePassword(password: unknown): string {
   if (typeof password !== 'string' || password.length < MIN_PASSWORD_LENGTH || password.length > MAX_PASSWORD_LENGTH)
     throw new SetupInputError('password', `The password needs ${MIN_PASSWORD_LENGTH} to ${MAX_PASSWORD_LENGTH} characters`);
-  if (!displayName || displayName.length > MAX_NAME_LENGTH) throw new SetupInputError('name', 'Enter a name');
-  return { email: address, password, name: displayName };
+  return password;
+}
+
+export function validateAccountInput({ email, password, name }: { email: unknown; password: unknown; name: unknown }) {
+  const identity = validateIdentity({ email, name });
+  return { ...identity, password: validatePassword(password) };
 }
 
 // B7: the first-run Owner. The password is hashed first (the only await); then every insert happens in one

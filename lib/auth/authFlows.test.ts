@@ -7,7 +7,9 @@ import { closeDb, getDb } from '@/lib/db/client';
 import { saveSmtpSettings } from '@/lib/services/mailService';
 import { createTestUser } from '@/test/users';
 import { getAuth } from './auth';
-import { setAuthMailDeps, verificationUrl } from './authEmail';
+import { SignJWT } from 'jose';
+import { finishUrl, setAuthMailDeps } from './authEmail';
+import { completePendingSignup } from './signup';
 import { appUrl } from './appUrl';
 import { resetSignupLimits } from './signupLimits';
 
@@ -122,25 +124,24 @@ describe('email verification (M-5, B9)', () => {
     expect(res.status).toBe(401);
   });
 
-  it('Resend mails a verification link; the link verifies, signs in and lands on /verify-email', async () => {
+  it('Resend mails a finish link (re-review N2): choosing the password verifies and signs in; the old password is gone', async () => {
     turnOnEmail();
     const ada = await createTestUser(getDb(), { email: 'ada@example.com', password: 'a long password' });
     unverify(ada.id);
-    // A client-chosen callback is ignored: the link always comes back to /verify-email.
     await getAuth().api.sendVerificationEmail({ body: { email: ada.email, callbackURL: 'https://evil.example/' }, headers: new Headers() });
     await vi.waitFor(() => expect(sendMail).toHaveBeenCalledTimes(1));
     const mail = sendMail.mock.calls[0][0];
     expect(mail.to).toBe(ada.email);
     const url = linkIn(mail.text);
-    expect(url.startsWith(`${APP}/api/auth/verify-email?token=`)).toBe(true);
-    expect(new URL(url).searchParams.get('callbackURL')).toBe('/verify-email?verified=1');
+    expect(url.startsWith(`${APP}/signup/finish?token=`)).toBe(true);
+    expect(url).not.toContain('evil');
 
-    const res = await get(url);
-    expect(res.headers.get('location')).toBe('/verify-email?verified=1');
-    expect(await sessionUser(cookiesOf(res))).toBe(ada.email);
+    const done = await completePendingSignup({ token: new URL(url).searchParams.get('token'), password: 'a chosen password' }, new Headers());
+    expect(done).toMatchObject({ ok: true, status: 'signedIn' });
+    if (done.ok && done.status === 'signedIn') expect(await sessionUser(done.cookies.map((c) => c.split(';')[0]).join('; '))).toBe(ada.email);
     expect(getDb().prepare('SELECT emailVerified FROM "user" WHERE id = ?').get(ada.id)).toEqual({ emailVerified: 1 });
-    const again = await getAuth().api.signInEmail({ body: { email: ada.email, password: 'a long password' }, asResponse: true });
-    expect(again.status).toBe(200);
+    expect((await getAuth().api.signInEmail({ body: { email: ada.email, password: 'a long password' }, asResponse: true })).status).toBe(401);
+    expect((await getAuth().api.signInEmail({ body: { email: ada.email, password: 'a chosen password' }, asResponse: true })).status).toBe(200);
   });
 
   it('while email is not set up, Resend is refused the same way for every address (no account probing)', async () => {
@@ -151,11 +152,17 @@ describe('email verification (M-5, B9)', () => {
     expect(sendMail).not.toHaveBeenCalled();
   });
 
-  it('a forged or expired link is refused and leaves the user unverified', async () => {
+  it('Better Auth\'s own verify link is refused, even a genuinely signed one, and leaves the user unverified (re-review N2)', async () => {
     const ada = await createTestUser(getDb(), { email: 'ada@example.com' });
     unverify(ada.id);
-    const res = await get(`${APP}/api/auth/verify-email?token=forged&callbackURL=${encodeURIComponent('/verify-email?verified=1')}`);
-    expect(res.headers.get('location')).toBe('/verify-email?verified=1&error=INVALID_TOKEN');
+    const secret = (await getAuth().$context).secret;
+    const genuine = await new SignJWT({ email: ada.email, userId: ada.id })
+      .setProtectedHeader({ alg: 'HS256' }).setIssuedAt().setExpirationTime('1h').sign(new TextEncoder().encode(secret));
+    for (const token of [genuine, 'forged']) {
+      const res = await get(`${APP}/api/auth/verify-email?token=${token}&callbackURL=${encodeURIComponent('/verify-email?verified=1')}`);
+      expect(res.headers.get('location')).toBe('/verify-email?error=INVALID_TOKEN');
+      expect(res.headers.getSetCookie()).toEqual([]);
+    }
     expect(getDb().prepare('SELECT emailVerified FROM "user" WHERE id = ?').get(ada.id)).toEqual({ emailVerified: 0 });
   });
 
@@ -222,7 +229,7 @@ describe('APP_URL normalisation', () => {
   it('strips trailing slashes, so the emailed links and the trusted origin stay exact', async () => {
     vi.stubEnv('APP_URL', 'http://localhost:3000//');
     expect(appUrl()).toBe('http://localhost:3000');
-    expect(verificationUrl('t')).toBe(`${APP}/api/auth/verify-email?token=t&callbackURL=${encodeURIComponent('/verify-email?verified=1')}`);
+    expect(finishUrl('t')).toBe(`${APP}/signup/finish?token=t`);
     expect(getAuth().options.trustedOrigins).toContain(APP);
     turnOnEmail();
     const bob = await createTestUser(getDb(), { email: 'bob@example.com' });
@@ -230,7 +237,7 @@ describe('APP_URL normalisation', () => {
     await getAuth().api.sendVerificationEmail({ body: { email: bob.email }, headers: new Headers() });
     await vi.waitFor(() => expect(sendMail).toHaveBeenCalledTimes(1));
     const link = linkIn(sendMail.mock.calls[0][0].text);
-    expect(link.startsWith(`${APP}/api/auth/verify-email?token=`)).toBe(true);
-    expect((await get(link)).headers.get('location')).toBe('/verify-email?verified=1');
+    expect(link.startsWith(`${APP}/signup/finish?token=`)).toBe(true);
+    expect(await completePendingSignup({ token: new URL(link).searchParams.get('token'), password: 'bobs new password' }, new Headers())).toMatchObject({ ok: true });
   });
 });

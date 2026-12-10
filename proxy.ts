@@ -14,8 +14,8 @@ const STATIC_PREFIXES = ['/_next/', '/brand/', '/icons/'];
 const STATIC_FILES = new Set(['/favicon.ico', '/icon.svg', '/apple-icon.png', '/manifest.webmanifest']);
 // /api/setup refuses on its own once a user exists (lib/auth/setup.ts); /setup redirects to /login then.
 // /api/auth-providers says which sign-in buttons to show (S4). /api/signup creates accounts only through a valid
-// invite or open sign-up (lib/auth/signup.ts).
-const PUBLIC_PATHS = new Set(['/login', '/signup', '/setup', '/verify-email', '/privacy', '/impressum', '/api/setup', '/api/signup', '/api/auth-providers']);
+// invite or open sign-up (lib/auth/signup.ts); /signup/finish and its API take the emailed single-use link.
+const PUBLIC_PATHS = new Set(['/login', '/signup', '/setup', '/verify-email', '/privacy', '/impressum', '/api/setup', '/api/signup', '/signup/finish', '/api/signup/finish', '/api/auth-providers']);
 // Same rule as the badge paths: no leading dot, so no "." or ".." segment.
 const SEGMENT = /^[A-Za-z0-9_-][A-Za-z0-9._-]*$/;
 const ENCODED_OR_BACKSLASH = /%2e|%2f|%5c|\\/i;

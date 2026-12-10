@@ -17,9 +17,10 @@ beforeEach(() => {
 
 const answer = (status: number, body: unknown) => fetchMock.mockResolvedValueOnce(new Response(JSON.stringify(body), { status }));
 const fill = (label: RegExp, value: string) => fireEvent.change(screen.getByLabelText(label), { target: { value } });
-function fillAll(email = 'ben@example.com') {
+function fillAll(withPassword = true) {
   fill(/^name/i, 'Ben');
-  if (email) fill(/^email/i, email);
+  fill(/^email/i, 'ben@example.com');
+  if (!withPassword) return;
   fill(/^password$/i, 'a fine password');
   fill(/^confirm password/i, 'a fine password');
 }
@@ -28,7 +29,7 @@ const submit = () => fireEvent.click(screen.getByRole('button', { name: /create 
 describe('SignupForm', () => {
   it('posts the invite and the fields, then goes home when signed in', async () => {
     answer(200, { ok: true, status: 'signedIn' });
-    renderWithIntl(<SignupForm invite="tok" inviteStatus="ok" />);
+    renderWithIntl(<SignupForm invite="tok" inviteStatus="ok" askPassword />);
     fillAll();
     submit();
     await waitFor(() => expect(replace).toHaveBeenCalledWith('/'));
@@ -37,12 +38,15 @@ describe('SignupForm', () => {
     expect(JSON.parse(init.body)).toEqual({ invite: 'tok', name: 'Ben', email: 'ben@example.com', password: 'a fine password' });
   });
 
-  it('shows "check your email" when the account must verify', async () => {
+  it('open sign-up asks no password (it is chosen from the emailed link), then says "check your email"', async () => {
     answer(200, { ok: true, status: 'verify' });
     renderWithIntl(<SignupForm open />);
-    fillAll();
+    expect(screen.queryByLabelText(/^password$/i)).toBeNull();
+    expect(screen.getByText(/link to confirm your address and choose your password/)).toBeInTheDocument();
+    fillAll(false);
     submit();
     expect(await screen.findByRole('status')).toHaveTextContent('ben@example.com');
+    expect(JSON.parse(fetchMock.mock.calls[0][1].body)).toEqual({ name: 'Ben', email: 'ben@example.com' });
     expect(replace).not.toHaveBeenCalled();
   });
 
@@ -54,7 +58,7 @@ describe('SignupForm', () => {
   });
 
   it('checks the fields before posting', async () => {
-    renderWithIntl(<SignupForm invite="tok" inviteStatus="ok" />);
+    renderWithIntl(<SignupForm invite="tok" inviteStatus="ok" askPassword />);
     fill(/^name/i, 'Ben');
     fill(/^email/i, 'ben@example.com');
     fill(/^password$/i, 'short');
@@ -67,7 +71,7 @@ describe('SignupForm', () => {
   it('shows the server refusal in an alert: an invite used meanwhile', async () => {
     answer(409, { error: 'invite_used' });
     renderWithIntl(<SignupForm invite="tok" inviteStatus="ok" />);
-    fillAll();
+    fillAll(false);
     submit();
     expect(await screen.findByRole('alert')).toHaveTextContent('already used');
   });

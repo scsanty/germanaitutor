@@ -2,7 +2,6 @@ import { APIError } from 'better-auth/api';
 import { getDb } from '@/lib/db/client';
 import { createMailService, isEmailSetUp, EMAIL_NOT_SET_UP, type MailServiceDeps } from '@/lib/services/mailService';
 import { appUrl } from './appUrl';
-import { VERIFY_CALLBACK } from './verifyPath';
 import en from '@/messages/en.json';
 import de from '@/messages/de.json';
 
@@ -22,7 +21,7 @@ export function setAuthMailDeps(deps: MailServiceDeps | null): void {
   depsStore().deps = deps;
 }
 
-type Kind = 'magicLink' | 'verify' | 'invite';
+type Kind = 'magicLink' | 'invite' | 'finish';
 
 function compose(kind: Kind, url: string): { subject: string; text: string } {
   const pick = (m: typeof en) => ({ subject: m.auth.email[`${kind}Subject`], body: m.auth.email[`${kind}Body`].replace('{url}', url) });
@@ -50,13 +49,13 @@ export async function sendSignInLinkEmail(to: string, url: string): Promise<void
   sendInBackground('magicLink', to, url);
 }
 
-// Better Auth's verify endpoint, built here so the callback is ours, not the requester's.
-export function verificationUrl(token: string): string {
-  return `${appUrl()}/api/auth/verify-email?token=${encodeURIComponent(token)}&callbackURL=${encodeURIComponent(VERIFY_CALLBACK)}`;
+// The link that proves the mailbox and lets the person choose their password (lib/auth/pendingSignup.ts).
+export function finishUrl(token: string): string {
+  return `${appUrl()}/signup/finish?token=${encodeURIComponent(token)}`;
 }
 
-export async function sendVerificationLinkEmail(to: string, token: string): Promise<void> {
-  sendInBackground('verify', to, verificationUrl(token));
+export function sendFinishLinkEmail(to: string, token: string): void {
+  sendInBackground('finish', to, finishUrl(token));
 }
 
 // Invites (Task 3) are sent by the Owner, so the send is awaited: the Owner sees a failure and still has the link.

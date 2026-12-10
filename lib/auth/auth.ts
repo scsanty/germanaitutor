@@ -9,10 +9,10 @@ import { magicLink } from 'better-auth/plugins';
 import { passkey } from '@better-auth/passkey';
 import { dataDir, getDb, getDbPath, onCloseDb } from '@/lib/db/client';
 import { appUrl, isProduction } from './appUrl';
-import { assertEmailSetUp, sendSignInLinkEmail, sendVerificationLinkEmail } from './authEmail';
+import { assertEmailSetUp, sendSignInLinkEmail } from './authEmail';
 import { googleCredentials } from './providers';
 import { claimSignupGate, currentSignupGate, finishSignup } from './signupGate';
-import { takeVerificationMail } from './signupLimits';
+import { issueFinishLink } from './pendingSignup';
 import { isDisabled, isSignupOpen } from '@/lib/services/userAdminService';
 import { MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH } from './rules';
 
@@ -72,13 +72,15 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
       // a sign-up gate, and user.create.before refuses every other creation.
     },
     emailVerification: {
-      // An account created verified (N6) needs no link: nothing is sent, so a sign-up never fails on SMTP. At most
-      // one link per address per cooldown (review I1), whether from a sign-up or Resend; the answer is the same.
-      sendVerificationEmail: async ({ user, token }) => {
-        if (!user.emailVerified && takeVerificationMail(user.email)) await sendVerificationLinkEmail(user.email, token);
+      // Re-review N2: Better Auth's own verification link (verify, then sign in to the password set at sign-up) is
+      // never used. Resend mails our finish link instead, which proves the mailbox and sets the password in one step
+      // (lib/auth/pendingSignup.ts), subject to the mail limits; the answer is the same either way. An account
+      // created verified (N6, bound invites) needs no link.
+      sendVerificationEmail: async ({ user }) => {
+        if (!user.emailVerified) issueFinishLink(getDb(), user.id, user.email);
       },
       sendOnSignUp: true,
-      autoSignInAfterVerification: true,
+      autoSignInAfterVerification: false,
       expiresIn: 60 * 60 * 24,
     },
     // N2: Google only when both env values are set. Link-only (B9, N7): it signs in to an existing account
@@ -92,6 +94,9 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
     hooks: {
       before: createAuthMiddleware(async (ctx) => {
         if (ctx.path === '/send-verification-email') assertEmailSetUp();
+        // Re-review N2: no Better Auth verification link is ever mailed; one made earlier must not verify an account
+        // whose password was chosen before the email was proven.
+        if (ctx.path === '/verify-email') throw ctx.redirect('/verify-email?error=INVALID_TOKEN');
         // Only /api/signup (lib/auth/signup.ts) opens a gate; a direct POST to Better Auth's endpoint is refused.
         if (ctx.path === '/sign-up/email' && !currentSignupGate())
           throw new APIError('FORBIDDEN', { code: 'SIGNUP_CLOSED', message: 'Sign-up needs an invite' });

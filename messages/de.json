@@ -846,6 +846,23 @@
       "checkEmailTitle": "Schau in dein Postfach",
       "checkEmail": "Wenn {email} verwendet werden kann, ist ein Link dorthin unterwegs. Öffne ihn, um dein Konto fertig zu erstellen.",
       "haveAccount": "Schon ein Konto?",
+      "toLogin": "Anmelden",
+      "introPending": "Du wurdest zu NaDoch! eingeladen. Gib deinen Namen und deine E-Mail-Adresse ein; wir schicken dir einen Link, um dein Passwort zu wählen.",
+      "introOpenPending": "Erstelle ein NaDoch!-Konto. Wir schicken dir einen Link, um deine Adresse zu bestätigen und dein Passwort zu wählen."
+    },
+    "finish": {
+      "title": "Wähle dein Passwort",
+      "intro": "Damit bestätigst du deine E-Mail-Adresse. Der Link funktioniert einmal.",
+      "password": "Passwort",
+      "confirm": "Passwort bestätigen",
+      "passwordHint": "Mindestens {min} Zeichen.",
+      "submit": "Speichern und anmelden",
+      "submitting": "Wird gespeichert…",
+      "passwordTooShort": "Das Passwort braucht mindestens {min} Zeichen.",
+      "mismatch": "Die Passwörter stimmen nicht überein.",
+      "invalid": "Dieser Link ist abgelaufen oder wurde schon benutzt. Nimm die neueste E-Mail oder registriere dich erneut für einen neuen Link.",
+      "failed": "Das hat nicht geklappt. Bitte versuche es noch einmal.",
+      "done": "Dein Passwort ist gespeichert. Melde dich an, um weiterzumachen.",
       "toLogin": "Anmelden"
     },
     "menu": {
@@ -888,7 +905,9 @@
       "verifySubject": "Bestätige deine E-Mail-Adresse",
       "verifyBody": "Öffne diesen Link, um deine E-Mail-Adresse für NaDoch! zu bestätigen:\n\n{url}\n\nEr funktioniert 24 Stunden lang. Wenn du dich nicht registriert hast, ignoriere diese E-Mail.",
       "inviteSubject": "Deine Einladung zu NaDoch!",
-      "inviteBody": "Du wurdest eingeladen, mit NaDoch! Deutsch zu lernen. Öffne diesen Link, um dein Konto zu erstellen:\n\n{url}\n\nDer Link funktioniert einmal. Wenn du diese E-Mail nicht erwartet hast, ignoriere sie."
+      "inviteBody": "Du wurdest eingeladen, mit NaDoch! Deutsch zu lernen. Öffne diesen Link, um dein Konto zu erstellen:\n\n{url}\n\nDer Link funktioniert einmal. Wenn du diese E-Mail nicht erwartet hast, ignoriere sie.",
+      "finishSubject": "Bestätige deine E-Mail für NaDoch!",
+      "finishBody": "Öffne diesen Link, um deine E-Mail-Adresse zu bestätigen und dein Passwort für NaDoch! zu wählen:\n\n{url}\n\nEr funktioniert einmal, 24 Stunden lang. Wenn du dich nicht registriert hast, ignoriere diese E-Mail: Ohne diesen Link kann niemand das Konto benutzen."
     }
   }
 }
