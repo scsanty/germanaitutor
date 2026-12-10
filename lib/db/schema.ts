@@ -1,5 +1,5 @@
 import type Database from 'better-sqlite3';
-import { lessonCardLemma, upsertLessonCard } from '../deck/lessonCards';
+import { lessonCardLemma, upsertLegacyLessonCard } from '../deck/lessonCards';
 import { createAuthTables } from './authSchema';
 import { USER_ID_COLUMN } from './userScope';
 import { enforceUserIdNotNull, migrateUserScope } from './userScopeMigration';
@@ -322,7 +322,7 @@ function migrateFlashcardReviewsToDeck(db: Database.Database): void {
     const front = parsed?.front;
     const back = parsed?.back;
     if (typeof front !== 'string' || !front.trim() || typeof back !== 'string') continue; // broken content stays a review
-    upsertLessonCard(db, row.user_id, {
+    upsertLegacyLessonCard(db, row.user_id, {
       ...lessonCardLemma(front),
       meaningEn: back,
       exerciseId: row.exercise_id,

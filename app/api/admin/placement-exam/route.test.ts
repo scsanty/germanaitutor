@@ -3,7 +3,7 @@ import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
-import { createPlacementService } from '@/lib/services/placementService';
+import { createPlacementContent } from '@/lib/services/placementService';
 import { serializePlacementExam } from '@/lib/tutoring/placementExamFormat';
 import { smallPlacementExam } from '@/test/placementFixtures';
 import { GET, PUT } from './route';
@@ -20,7 +20,7 @@ describe('/api/admin/placement-exam', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-exam-admin-'));
     mockSignedIn(TEST_ADMIN);
-    createPlacementService(getDb(), { userId: null }).replaceExam(smallPlacementExam());
+    createPlacementContent(getDb()).replaceExam(smallPlacementExam());
   });
 
   afterEach(() => {
@@ -50,7 +50,7 @@ describe('/api/admin/placement-exam', () => {
     const res = await put(serializePlacementExam(exam, 'yaml'), 'yaml');
     expect(res.status).toBe(200);
     expect(await res.json()).toEqual({ ok: true, questionCount: 5 });
-    expect(createPlacementService(getDb(), { userId: null }).questionCount()).toBe(5);
+    expect(createPlacementContent(getDb()).questionCount()).toBe(5);
   });
 
   it('accepts an exam with a spoken item, and stores it', async () => {
@@ -58,7 +58,7 @@ describe('/api/admin/placement-exam', () => {
     const spoken = { id: 'A1-spoken', level: 'A1' as const, type: 'spoken' as const, content: { prompt: 'Stellen Sie sich vor.', modelAnswer: 'Ich heiße Anna.' } };
     const res = await put(serializePlacementExam([mcs[0], spoken, ...mcs.slice(1)], 'json'));
     expect(res.status).toBe(200);
-    expect(createPlacementService(getDb(), { userId: null }).getExam().map((q) => q.type)).toContain('spoken');
+    expect(createPlacementContent(getDb()).getExam().map((q) => q.type)).toContain('spoken');
   });
 
   it('rejects an invalid upload with every error and changes nothing', async () => {
@@ -66,7 +66,7 @@ describe('/api/admin/placement-exam', () => {
     expect(res.status).toBe(400);
     const body = await res.json();
     expect(body.errors).toContain('Question 1 (x): type must be one of multiple_choice, fill_blank, free_text, spoken');
-    expect(createPlacementService(getDb(), { userId: null }).questionCount()).toBe(10);
+    expect(createPlacementContent(getDb()).questionCount()).toBe(10);
   });
 
   it('rejects an unknown format', async () => {

@@ -1,7 +1,7 @@
 import { join } from 'node:path';
 import type Database from 'better-sqlite3';
 import { loadSeedIfNeeded } from './curriculumSeedLoader';
-import { createPlacementService } from './placementService';
+import { createPlacementContent } from './placementService';
 import { createTeilSetService } from './teilSetService';
 import { createExamContentService } from './examContentService';
 
@@ -14,7 +14,7 @@ import { createExamContentService } from './examContentService';
 export function loadBundledSeeds(db: Database.Database): void {
   loadSeedIfNeeded(db, join(process.cwd(), 'data', 'curriculum-seed'));
   // Shared content, loaded with no user (userId null: no profile is read and no AI key is used).
-  createPlacementService(db, { userId: null }).syncBundledExam(join(process.cwd(), 'data', 'placement-exam.json'));
+  createPlacementContent(db).syncBundledExam(join(process.cwd(), 'data', 'placement-exam.json'));
   createTeilSetService(db, { userId: null }).loadBundled();
   createExamContentService(db, { userId: null }).loadBundled();
 }

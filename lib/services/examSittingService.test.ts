@@ -9,7 +9,7 @@ import type { SpokenAnchor } from '../speaking/spokenGrading';
 import type { AiRequest, AiResult } from './aiService';
 import { createExamContentService } from './examContentService';
 import { createExamSittingService, type ExamSittingDeps } from './examSittingService';
-import { createSpeechClipService } from './speechClipService';
+import { createSpeechClipMaintenance, createSpeechClipService } from './speechClipService';
 import { passLevelExam } from '@/test/tutoringFixtures';
 import { closeDueSittings, retryGrading } from '../levelExam/sittingSweeper';
 import { testUser } from '@/test/users';
@@ -148,7 +148,7 @@ function setup(opts: SetupOptions = {}) {
   const advance = (sec: number) => (now = new Date(now.getTime() + sec * 1000));
   // The worker's sweep (B12), routed to this service: every sitting here belongs to the one test user.
   const sweep = { close: () => closeDueSittings(db, { now: clock, serviceFor: () => service }), retry: () => retryGrading(db, { now: clock, serviceFor: () => service }) };
-  return { sweep, db, service, generate, provider, notify, onPassed, issueIfEligible, generateExam, say, flush, tasks, sitting, attempt, advance, state, clock, clips };
+  return { sweep, db, service, generate, provider, notify, onPassed, issueIfEligible, generateExam, say, flush, tasks, sitting, attempt, advance, state, clock, clips, clipsDir };
 }
 
 const MIN = 60;
@@ -520,7 +520,7 @@ describe('oral grading past the clip lifetime', () => {
     const before = clipCount(s, attemptId);
     expect(before).toBeGreaterThan(1);
     s.advance(7 * 3600);
-    s.clips.cleanupOlderThan(6);
+    createSpeechClipMaintenance(s.db, { dir: s.clipsDir, now: s.clock }).cleanupOlderThan(6);
     expect(clipCount(s, attemptId)).toBe(before);
     s.state.spokenFails = false;
     await s.sweep.retry();
@@ -534,7 +534,7 @@ describe('oral grading past the clip lifetime', () => {
     const s = setup();
     const { id, attemptId } = await failedOral(s);
     s.advance(48 * 3600 + 1);
-    s.clips.cleanupOlderThan(6);
+    createSpeechClipMaintenance(s.db, { dir: s.clipsDir, now: s.clock }).cleanupOlderThan(6);
     expect(clipCount(s, attemptId)).toBe(0);
     s.state.spokenFails = false;
     const grading = s.generate.mock.calls.length;

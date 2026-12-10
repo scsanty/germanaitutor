@@ -8,7 +8,7 @@ import { testUser } from '@/test/users';
 import { SpeechServiceError, SpeechUnreachableError, type SpeechProvider, type Transcription } from '../speech/speechProvider';
 import { isValidScope } from '../speech/clips';
 import { setSetting } from './appSettings';
-import { createSpeechClipService, SpeechClipError, toSpeechClipErrorResponse } from './speechClipService';
+import { createSpeechClipMaintenance, createSpeechClipService, SpeechClipError, toSpeechClipErrorResponse } from './speechClipService';
 
 // A service on a fresh database, for its test user.
 function freshClips(deps: Omit<Parameters<typeof createSpeechClipService>[1], 'userId'>) {
@@ -154,7 +154,7 @@ describe('speechClipService', () => {
     const eightHoursAgo = new Date(Date.now() - 8 * 3600_000);
     utimesSync(orphanOld, eightHoursAgo, eightHoursAgo);
 
-    expect(service.cleanupOlderThan(6)).toBe(1);
+    expect(createSpeechClipMaintenance(db).cleanupOlderThan(6)).toBe(1);
     expect(service.getClip(old)).toBeNull();
     expect(service.getClip(recent)).not.toBeNull();
     expect(service.getClip(fresh)).not.toBeNull();
@@ -180,7 +180,7 @@ describe('speechClipService', () => {
     const expired = old.savePartnerClip('teil:12', Buffer.from('OggS'), 'expired');
     const done = old.savePartnerClip('teil:13', Buffer.from('OggS'), 'done');
     const service = createSpeechClipService(db, { userId: testUser(db) });
-    expect(service.cleanupOlderThan(6)).toBe(2);
+    expect(createSpeechClipMaintenance(db).cleanupOlderThan(6)).toBe(2);
     expect(service.getClip(held)).not.toBeNull();
     expect(service.getClip(expired)).toBeNull();
     expect(service.getClip(done)).toBeNull();
@@ -189,6 +189,6 @@ describe('speechClipService', () => {
 
   it('cleanup works before the folder exists', () => {
     mkdirSync(dir, { recursive: true });
-    expect(freshClips({}).cleanupOlderThan()).toBe(0);
+    expect(createSpeechClipMaintenance(createDbClient(':memory:')).cleanupOlderThan()).toBe(0);
   });
 });

@@ -132,8 +132,8 @@ describe('deckService starter words per track (amended 2026-10-08)', () => {
     service.getDeck();
     // A ref from before scopes existed: it counts as the active track's.
     db.prepare(
-      `INSERT INTO vocabulary_items (lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, source_ref, status, created_at)
-       VALUES ('alt', 'alt', 'adjective', NULL, 'old', 'nicht neu', 'Das ist alt.', 'A1', 'starter', 'A1:9', 'not_started', '2026-09-01T00:00:00.000Z')`
+      `INSERT INTO vocabulary_items (user_id, lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, source_ref, status, created_at)
+       VALUES ('test-user', 'alt', 'alt', 'adjective', NULL, 'old', 'nicht neu', 'Das ist alt.', 'A1', 'starter', 'A1:9', 'not_started', '2026-09-01T00:00:00.000Z')`
     ).run();
     profiles.updateProfile({ activeTrack: 'telc', newWordsPerDay: 50 });
     setDay(30);

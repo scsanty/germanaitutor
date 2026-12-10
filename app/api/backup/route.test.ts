@@ -2,7 +2,7 @@
 import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
 vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
 import { signInAs } from '@/test/session';
-import { createPlacementService } from '@/lib/services/placementService';
+import { createPlacementContent } from '@/lib/services/placementService';
 import { POST as startPlacement } from '@/app/api/placement/start/route';
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -79,7 +79,7 @@ describe('/api/backup', () => {
     expect((await importRes.json()).ok).toBe(true);
 
     // Task 6: placement sessions carry their user, so a test starts on the restored (NOT NULL) database again.
-    expect(createPlacementService(getDb(), { userId: null }).questionCount()).toBeGreaterThan(0);
+    expect(createPlacementContent(getDb()).questionCount()).toBeGreaterThan(0);
     const res = await startPlacement();
     expect(res.status).toBe(200);
   });

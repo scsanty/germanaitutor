@@ -5,7 +5,7 @@ import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
-import { createPlacementService } from '@/lib/services/placementService';
+import { createPlacementContent } from '@/lib/services/placementService';
 import { smallPlacementExam } from '@/test/placementFixtures';
 import { GET } from './route';
 import { POST as start } from './start/route';
@@ -21,7 +21,7 @@ describe('/api/placement', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-placement-'));
     signInAs(getDb());
-    createPlacementService(getDb(), { userId: null }).replaceExam(smallPlacementExam());
+    createPlacementContent(getDb()).replaceExam(smallPlacementExam());
   });
 
   afterEach(() => {

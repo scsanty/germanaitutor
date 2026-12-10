@@ -28,9 +28,9 @@ export function toSpeechClipErrorResponse(err: unknown): { status: number; body:
 
 export interface SpeechClipDeps {
   // Preflight S9 (pulled into Task 5, review M1): whose clips. Every clip row carries user_id; reads, deletes and new
-  // recordings act on this user's clips only, so another user's clip or scope reads as missing. null only for the
-  // maintenance that spans users: the worker's age sweep and a replaced placement exam (deleteScope of everyone's).
-  userId: string | null;
+  // recordings act on this user's clips only, so another user's clip or scope reads as missing. Task 7: always a user;
+  // the maintenance that spans users (the worker's age sweep, a replaced placement exam) is createSpeechClipMaintenance.
+  userId: string;
   provider?: SpeechProvider;
   now?: () => Date;
   // Where the files go; defaults to <data dir>/speech-tmp.
@@ -78,14 +78,15 @@ function mapProviderError(err: unknown): SpeechClipError | null {
   return null;
 }
 
+function removeClipFile(dir: string, file: string | null): void {
+  if (file) rmSync(join(dir, file), { force: true });
+}
+
 export function createSpeechClipService(db: Database.Database, deps: SpeechClipDeps) {
   const now = deps.now ?? (() => new Date());
   const dir = () => deps.dir ?? speechTmpDir();
   const provider = () => deps.provider ?? getSpeechProvider(db);
-  const owner = (): string => {
-    if (deps.userId === null) throw new Error('This speech clip call needs a signed-in user');
-    return deps.userId;
-  };
+  const owner = (): string => deps.userId;
 
   function insert(id: string, scope: string, role: SpeechClipRole, file: string | null, transcript: string | null, words: TranscribedWord[] | null): void {
     db.prepare('INSERT INTO speech_clips (id, user_id, scope, role, file, transcript, words, created_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)').run(
@@ -114,7 +115,7 @@ export function createSpeechClipService(db: Database.Database, deps: SpeechClipD
   }
 
   function removeFile(file: string | null): void {
-    if (file) rmSync(join(dir(), file), { force: true });
+    removeClipFile(dir(), file);
   }
 
   // S3: a Teil recording needs an open attempt of a spoken part, a placement one an open session. S9: the attempt must
@@ -162,7 +163,6 @@ export function createSpeechClipService(db: Database.Database, deps: SpeechClipD
     },
 
     getClip(id: string): SpeechClip | null {
-      if (deps.userId === null) return null;
       const row = db.prepare('SELECT * FROM speech_clips WHERE id = ? AND user_id = ?').get(id, deps.userId) as ClipRow | undefined;
       if (!row) return null;
       let words: TranscribedWord[] = [];
@@ -191,13 +191,28 @@ export function createSpeechClipService(db: Database.Database, deps: SpeechClipD
     },
 
     // Removes the user's clips of a scope, rows and files; returns how many went. Scope strings repeat across users
-    // (placement, freestyle:spoken) and Teil ids are sequential, so another user's clips are never touched. With no
-    // user (userId null), every user's clips of the scope go: a replaced placement exam ends every test.
+    // (placement, freestyle:spoken) and Teil ids are sequential, so another user's clips are never touched.
     deleteScope(scope: string): number {
-      const mine = deps.userId === null ? '' : ' AND user_id = ?';
-      const args = deps.userId === null ? [scope] : [scope, deps.userId];
-      const rows = db.prepare(`SELECT id, file FROM speech_clips WHERE scope = ?${mine}`).all(...args) as { id: string; file: string | null }[];
-      db.prepare(`DELETE FROM speech_clips WHERE scope = ?${mine}`).run(...args);
+      const rows = db.prepare('SELECT id, file FROM speech_clips WHERE scope = ? AND user_id = ?').all(scope, owner()) as { id: string; file: string | null }[];
+      db.prepare('DELETE FROM speech_clips WHERE scope = ? AND user_id = ?').run(scope, owner());
+      for (const row of rows) removeFile(row.file);
+      return rows.length;
+    },
+  };
+}
+
+// Task 7: the clip maintenance that spans every user, kept apart from the per-user service so no request path can
+// reach it by passing no user: the worker's age sweep, and a replaced placement exam ending every user's test.
+export function createSpeechClipMaintenance(db: Database.Database, deps: Omit<SpeechClipDeps, 'userId' | 'provider'> = {}) {
+  const now = deps.now ?? (() => new Date());
+  const dir = () => deps.dir ?? speechTmpDir();
+  const removeFile = (file: string | null) => removeClipFile(dir(), file);
+
+  return {
+    // Every user's clips of the scope, rows and files.
+    deleteScopeForEveryone(scope: string): number {
+      const rows = db.prepare('SELECT id, file FROM speech_clips WHERE scope = ?').all(scope) as { id: string; file: string | null }[];
+      db.prepare('DELETE FROM speech_clips WHERE scope = ?').run(scope);
       for (const row of rows) removeFile(row.file);
       return rows.length;
     },

@@ -1,7 +1,7 @@
 import type Database from 'better-sqlite3';
 import { createAudioService } from '../services/audioService';
 import { closeDueSittings, retryGrading } from '../levelExam/sittingSweeper';
-import { createSpeechClipService } from '../services/speechClipService';
+import { createSpeechClipMaintenance } from '../services/speechClipService';
 import { createNotificationService } from '../services/notificationService';
 import { getSpeechProvider, getSpeechUrl } from '../speech/speechProvider';
 import { runHealthCheck } from './healthCheck';
@@ -54,7 +54,7 @@ export function startBackgroundWorker(getDb: () => Database.Database): void {
   const health = createTick('health', async () => {
     const db = getDb();
     try {
-      createSpeechClipService(db, { userId: null }).cleanupOlderThan(CLIP_MAX_AGE_HOURS); // recordings and transcripts live at most 6 h
+      createSpeechClipMaintenance(db).cleanupOlderThan(CLIP_MAX_AGE_HOURS); // recordings and transcripts live at most 6 h
     } catch (err) {
       console.error('Speech clip cleanup failed:', err); // never skips the health check below
     }
