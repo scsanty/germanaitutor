@@ -57,6 +57,8 @@ export function toPracticeErrorResponse(err: unknown): { status: number; body: A
 }
 
 export interface PracticeDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   gradeFreeText?: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
   now?: () => Date;
@@ -79,13 +81,13 @@ interface GenerationFailure {
   params?: ErrorParams;
 }
 
-export function createPracticeService(db: Database.Database, deps: PracticeDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
-  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, input));
+export function createPracticeService(db: Database.Database, deps: PracticeDeps) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
+  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, deps.userId, input));
   const now = deps.now ?? (() => new Date());
   const curriculum = createCurriculumService(db);
-  const progress = createProgressService(db);
-  const unlocks = createUnlockService(db);
+  const progress = createProgressService(db, { userId: deps.userId });
+  const unlocks = createUnlockService(db, { userId: deps.userId });
 
   // Spec: practice is only for a lesson in an unlocked level with the student's own completion.
   function getPracticeLesson(lessonId: string) {

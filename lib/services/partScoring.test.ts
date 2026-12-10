@@ -70,20 +70,20 @@ describe('gradeLetterPart', () => {
 
   it('grades a letter with the AI on the part rubric', async () => {
     const generate = vi.fn(async (_r: AiRequest): Promise<AiResult> => ({ ok: true, text: LETTER_REPLY }));
-    const grade = await gradeLetterPart(createDbClient(':memory:'), input('Liebe Anna, danke für die Einladung.'), { generate });
+    const grade = await gradeLetterPart(createDbClient(':memory:'), input('Liebe Anna, danke für die Einladung.'), { userId: 'u', generate });
     expect(grade).toMatchObject({ points: 21, maxPoints: 45 });
     expect(generate).toHaveBeenCalledTimes(1);
   });
 
   it('scores an empty letter without the AI, and refuses a task that does not exist', async () => {
     const generate = vi.fn();
-    expect(await gradeLetterPart(createDbClient(':memory:'), input('   '), { generate })).toMatchObject({ points: 0 });
+    expect(await gradeLetterPart(createDbClient(':memory:'), input('   '), { userId: 'u', generate })).toMatchObject({ points: 0 });
     expect(generate).not.toHaveBeenCalled();
-    await expect(gradeLetterPart(createDbClient(':memory:'), input('Hallo', 5), { generate })).rejects.toMatchObject({ kind: 'bad_request' });
+    await expect(gradeLetterPart(createDbClient(':memory:'), input('Hallo', 5), { userId: 'u', generate })).rejects.toMatchObject({ kind: 'bad_request' });
   });
 
   it('throws ai_failed when the AI fails', async () => {
     const generate = async (): Promise<AiResult> => ({ ok: false, error: 'offline', code: 'ai_failed' });
-    await expect(gradeLetterPart(createDbClient(':memory:'), input('Liebe Anna'), { generate })).rejects.toMatchObject({ kind: 'ai_failed' });
+    await expect(gradeLetterPart(createDbClient(':memory:'), input('Liebe Anna'), { userId: 'u', generate })).rejects.toMatchObject({ kind: 'ai_failed' });
   });
 });

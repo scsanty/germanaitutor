@@ -63,6 +63,8 @@ export function toAttemptErrorResponse(err: unknown): { status: number; body: Ap
 }
 
 export interface AttemptDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   gradeFreeText?: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
   // S6: tests inject the lesson letter grader instead of mocking the AI module.
   gradeLetter?: (input: LessonLetterInput) => Promise<LetterGradeOutcome>;
@@ -95,15 +97,15 @@ function storedFeedback(feedback: LocalizedText | null, letter: LetterGrade | un
   return feedback ? storeFeedback(feedback) : null;
 }
 
-export function createAttemptService(db: Database.Database, deps: AttemptDeps = {}) {
+export function createAttemptService(db: Database.Database, deps: AttemptDeps) {
   const now = deps.now ?? (() => new Date());
-  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, input));
-  const gradeLetter = deps.gradeLetter ?? ((input: LessonLetterInput) => gradeLessonLetter(db, input));
+  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, deps.userId, input));
+  const gradeLetter = deps.gradeLetter ?? ((input: LessonLetterInput) => gradeLessonLetter(db, input, { userId: deps.userId }));
   const curriculum = createCurriculumService(db);
-  const profiles = createProfileService(db);
-  const progress = createProgressService(db, { audio: deps.audio });
-  const unlocks = createUnlockService(db);
-  const deck = createDeckService(db, { now });
+  const profiles = createProfileService(db, { userId: deps.userId });
+  const progress = createProgressService(db, { userId: deps.userId, audio: deps.audio });
+  const unlocks = createUnlockService(db, { userId: deps.userId });
+  const deck = createDeckService(db, { userId: deps.userId, now });
   const getSpeechClip = deps.getSpeechClip ?? ((clipId: string) => createSpeechClipService(db).getClip(clipId));
 
   function getExercise(exerciseId: string): Exercise {

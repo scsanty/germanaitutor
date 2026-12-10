@@ -57,7 +57,10 @@ export function toPlacementErrorResponse(err: unknown): { status: number; body: 
 }
 
 export interface PlacementDeps {
-  gradeFreeText: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
+  // Task 5: the signed-in user (their profile and AI key; Task 6 scopes the session rows). null only for shared-content
+  // work with no user (loading the bundled exam at startup); a per-user call then throws.
+  userId: string | null;
+  gradeFreeText?: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
   // Asked once, at the start of a session, and only when the exam has spoken items.
   speechUp?: () => Promise<boolean>;
   getSpeechClip?: (id: string) => SpeechClip | null;
@@ -108,14 +111,18 @@ function toView(question: PlacementQuestion, position: number, total: number): P
   }
 }
 
-export function createPlacementService(db: Database.Database, deps?: PlacementDeps) {
-  const gradeFree = deps?.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, input));
-  const profiles = createProfileService(db);
-  const unlocks = createUnlockService(db);
-  const speechUp = deps?.speechUp ?? (() => isSpeechUp(db));
+export function createPlacementService(db: Database.Database, deps: PlacementDeps) {
+  const user = (): string => {
+    if (deps.userId === null) throw new Error('This placement call needs a signed-in user');
+    return deps.userId;
+  };
+  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, user(), input));
+  const profiles = () => createProfileService(db, { userId: user() });
+  const unlocks = () => createUnlockService(db, { userId: user() });
+  const speechUp = deps.speechUp ?? (() => isSpeechUp(db));
   const speechClips = createSpeechClipService(db);
-  const getClip = deps?.getSpeechClip ?? ((id: string) => speechClips.getClip(id));
-  const deleteClips = deps?.deleteSpeechScope ?? ((scope: string) => speechClips.deleteScope(scope));
+  const getClip = deps.getSpeechClip ?? ((id: string) => speechClips.getClip(id));
+  const deleteClips = deps.deleteSpeechScope ?? ((scope: string) => speechClips.deleteScope(scope));
 
   // The questions this session serves (see servedExam).
   function servedFor(session: SessionRow): PlacementQuestion[] {
@@ -337,7 +344,7 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
         ).run(session.score, max, placed, stopReason);
       }
 
-      const profile = profiles.getProfile();
+      const profile = profiles().getProfile();
       let unlockOffer: CefrLevel | null = null;
       if (profile.placementStatus !== 'taken') {
         // First placement: the active level is the placed level (Ruling M-4), but the
@@ -345,7 +352,7 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
         // Any notice left over from before is for a level at or below this new highest level,
         // so it is always obsolete here.
         const highest = higherLevel(profile.highestUnlockedLevel, placed);
-        profiles.writeLevelState({
+        profiles().writeLevelState({
           highestUnlockedLevel: highest,
           activeLevel: placed,
           placementStatus: 'taken',
@@ -353,7 +360,7 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
         });
       } else {
         // Retake: unlocks only go up. A higher placement is offered on the end screen too.
-        const raised = unlocks.raiseUnlockedLevel(placed, { notify: true });
+        const raised = unlocks().raiseUnlockedLevel(placed, { notify: true });
         if (raised.highestUnlockedLevel !== profile.highestUnlockedLevel) unlockOffer = placed;
       }
 
@@ -372,9 +379,9 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
   }
 
   function skip(): Profile {
-    const profile = profiles.getProfile();
+    const profile = profiles().getProfile();
     if (profile.placementStatus !== 'pending') return profile;
-    return profiles.writeLevelState({ placementStatus: 'skipped' });
+    return profiles().writeLevelState({ placementStatus: 'skipped' });
   }
 
   // Sessions can serve different question sets (spoken items only when the speech service is up), so raw

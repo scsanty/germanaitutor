@@ -47,6 +47,8 @@ export function toChatErrorResponse(err: unknown): { status: number; body: ApiEr
 }
 
 export interface LessonChatDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
 }
@@ -68,11 +70,11 @@ interface ExerciseRow {
   content: string;
 }
 
-export function createLessonChatService(db: Database.Database, deps: LessonChatDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createLessonChatService(db: Database.Database, deps: LessonChatDeps) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
   const now = deps.now ?? (() => new Date());
   const curriculum = createCurriculumService(db);
-  const unlocks = createUnlockService(db);
+  const unlocks = createUnlockService(db, { userId: deps.userId });
 
   // Spec: Level Unlocking — chatting about a lesson in a locked level is rejected.
   function getUnlockedLesson(lessonId: string) {
@@ -102,7 +104,7 @@ export function createLessonChatService(db: Database.Database, deps: LessonChatD
 
   function getThread(lessonId: string): { messages: ChatMessageView[]; aiAvailable: boolean } {
     const lesson = getUnlockedLesson(lessonId);
-    return { messages: listMessages(lesson.id), aiAvailable: isAiAvailable(db) };
+    return { messages: listMessages(lesson.id), aiAvailable: isAiAvailable(db, deps.userId) };
   }
 
   // "Ask AI" is offered only after answering, and never on flashcards (spec: AI Behavior).

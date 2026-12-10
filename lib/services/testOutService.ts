@@ -59,6 +59,8 @@ export function toTestOutErrorResponse(err: unknown): { status: number; body: Ap
 }
 
 export interface TestOutDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   gradeFreeText?: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
   now?: () => Date;
   random?: () => number;
@@ -83,17 +85,17 @@ interface AttemptRow {
   status: 'in_progress' | 'passed' | 'failed';
 }
 
-export function createTestOutService(db: Database.Database, deps: TestOutDeps = {}) {
+export function createTestOutService(db: Database.Database, deps: TestOutDeps) {
   const now = deps.now ?? (() => new Date());
   const random = deps.random ?? Math.random;
-  const aiAvailable = deps.aiAvailable ?? (() => isAiAvailable(db));
+  const aiAvailable = deps.aiAvailable ?? (() => isAiAvailable(db, deps.userId));
   const audioCached = deps.audioCached ?? hasAudio;
   // Drawn listening items have cached audio; one whose file went missing since shows "unavailable".
   const viewOf = (exercise: Exercise) => toExerciseView(exercise, audioCached);
-  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, input));
-  const profiles = createProfileService(db);
+  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, deps.userId, input));
+  const profiles = createProfileService(db, { userId: deps.userId });
   const text = createContentText(db);
-  const unlocks = createUnlockService(db);
+  const unlocks = createUnlockService(db, { userId: deps.userId });
 
   function context(milestoneId: string) {
     const milestone = db

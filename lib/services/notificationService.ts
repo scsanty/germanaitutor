@@ -194,38 +194,48 @@ export function createNotificationService(db: Database.Database, deps: Notificat
 export type NotificationService = ReturnType<typeof createNotificationService>;
 
 // Spec: repeated AI provider errors, 3 failures within 10 minutes. Timestamps live in memory, per
-// database handle. A success resolves the problem and clears the count, so an intermittent provider
+// database handle and user. A success resolves the problem and clears the count, so an intermittent provider
 // can't flap between raise and resolve (one email each time).
+// S11 (BYOK): each user's key is their own problem, `provider_errors:<userId>`, and it is raised only for an Owner's
+// or Content admin's key. A student sees the failure in their own UI (the ai_failed answers), never as an admin notice.
 export const PROVIDER_FAILURE_LIMIT = 3;
 export const PROVIDER_FAILURE_WINDOW_MS = 10 * 60_000;
-const providerFailures = new WeakMap<Database.Database, number[]>();
+const providerFailures = new WeakMap<Database.Database, Map<string, number[]>>();
 
-export async function recordProviderFailure(db: Database.Database, deps: NotificationDeps = {}): Promise<void> {
+const providerProblemKey = (userId: string) => `provider_errors:${userId}`;
+const isAdminUser = (db: Database.Database, userId: string) =>
+  db.prepare("SELECT 1 FROM user_roles WHERE user_id = ? AND role IN ('owner','content_admin')").get(userId) !== undefined;
+
+export async function recordProviderFailure(db: Database.Database, userId: string, deps: NotificationDeps = {}): Promise<void> {
   try {
+    if (!isAdminUser(db, userId)) return;
     const at = (deps.now ?? (() => new Date()))().getTime();
-    const recent = (providerFailures.get(db) ?? []).filter((t) => at - t < PROVIDER_FAILURE_WINDOW_MS);
+    let byUser = providerFailures.get(db);
+    if (!byUser) providerFailures.set(db, (byUser = new Map()));
+    const recent = (byUser.get(userId) ?? []).filter((t) => at - t < PROVIDER_FAILURE_WINDOW_MS);
     recent.push(at);
-    providerFailures.set(db, recent);
+    byUser.set(userId, recent);
     if (recent.length < PROVIDER_FAILURE_LIMIT) return;
+    const who = db.prepare('SELECT email FROM "user" WHERE id = ?').get(userId) as { email: string } | undefined;
     await createNotificationService(db, deps).raise(
       'provider_errors',
-      'provider_errors',
+      providerProblemKey(userId),
       'AI provider errors',
-      `The active AI provider failed ${recent.length} times within 10 minutes. Check the provider settings and its status.`
+      `The active AI provider of ${who?.email ?? userId} failed ${recent.length} times within 10 minutes. Check the provider settings and its status.`
     );
   } catch (err) {
     console.error('Recording an AI provider failure failed:', err);
   }
 }
 
-export async function recordProviderSuccess(db: Database.Database, deps: NotificationDeps = {}): Promise<void> {
+export async function recordProviderSuccess(db: Database.Database, userId: string, deps: NotificationDeps = {}): Promise<void> {
   try {
-    providerFailures.delete(db);
+    providerFailures.get(db)?.delete(userId);
     const open = db
-      .prepare("SELECT 1 FROM admin_notifications WHERE problem_key = 'provider_errors' AND resolved_at IS NULL")
-      .get();
+      .prepare('SELECT 1 FROM admin_notifications WHERE problem_key = ? AND resolved_at IS NULL')
+      .get(providerProblemKey(userId));
     if (!open) return;
-    await createNotificationService(db, deps).resolve('provider_errors');
+    await createNotificationService(db, deps).resolve(providerProblemKey(userId));
   } catch (err) {
     console.error('Recording an AI provider success failed:', err);
   }

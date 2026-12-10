@@ -26,3 +26,22 @@ export async function createTestUser(
   })();
   return { id, email: address, name, roles: [...roles].sort() };
 }
+
+// Task 5: a synchronous user for service tests (no password account, no profile row: profileService creates it on
+// first use). Idempotent per id, so a test can call it wherever it builds a service: `{ userId: testUser(db) }`.
+export function testUser(
+  db: Database.Database,
+  { id = 'test-user', roles = ['student'], name = 'Test User', email }: { id?: string; roles?: Role[]; name?: string; email?: string } = {},
+): string {
+  const now = new Date().toISOString();
+  db.prepare('INSERT OR IGNORE INTO "user" (id, name, email, emailVerified, createdAt, updatedAt) VALUES (?, ?, ?, 1, ?, ?)').run(
+    id,
+    name,
+    (email ?? `${id}@example.com`).toLowerCase(),
+    now,
+    now,
+  );
+  const role = db.prepare('INSERT OR IGNORE INTO user_roles (user_id, role) VALUES (?, ?)');
+  for (const r of roles) role.run(id, r);
+  return id;
+}

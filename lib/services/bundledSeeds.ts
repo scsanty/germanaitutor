@@ -13,9 +13,10 @@ import { createExamContentService } from './examContentService';
 // Reserved level exams load per exam when the file's version changes; an uploaded replacement is never touched.
 export function loadBundledSeeds(db: Database.Database): void {
   loadSeedIfNeeded(db, join(process.cwd(), 'data', 'curriculum-seed'));
-  createPlacementService(db).syncBundledExam(join(process.cwd(), 'data', 'placement-exam.json'));
-  createTeilSetService(db).loadBundled();
-  createExamContentService(db).loadBundled();
+  // Shared content, loaded with no user (userId null: no profile is read and no AI key is used).
+  createPlacementService(db, { userId: null }).syncBundledExam(join(process.cwd(), 'data', 'placement-exam.json'));
+  createTeilSetService(db, { userId: null }).loadBundled();
+  createExamContentService(db, { userId: null }).loadBundled();
 }
 
 let seeded = false;

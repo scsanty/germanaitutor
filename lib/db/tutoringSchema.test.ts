@@ -97,7 +97,7 @@ describe('daily review cap migration', () => {
 
     runMigrations(db);
 
-    expect(db.prepare('SELECT daily_review_cap, active_level FROM profile WHERE id = 1').get()).toEqual({
+    expect(db.prepare('SELECT daily_review_cap, active_level FROM profile').get()).toEqual({
       daily_review_cap: 50,
       active_level: 'B1',
     });

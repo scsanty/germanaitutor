@@ -3,12 +3,13 @@ import { createDbClient } from '../db/client';
 import { createAttemptService } from './attemptService';
 import { ChatError, createLessonChatService, toChatErrorResponse } from './lessonChatService';
 import { addPracticeExercise, markComplete, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import { testUser } from '@/test/users';
 
 function setup(generate = vi.fn().mockResolvedValue({ ok: true, text: 'Weil man so grüßt.' })) {
   const db = createDbClient(':memory:');
   seedTutoringCurriculum(db);
-  const chat = createLessonChatService(db, { generate, now: () => new Date('2026-09-24T10:00:00.000Z') });
-  const attempts = createAttemptService(db, { now: () => new Date(2026, 8, 24, 10) });
+  const chat = createLessonChatService(db, { userId: testUser(db), generate, now: () => new Date('2026-09-24T10:00:00.000Z') });
+  const attempts = createAttemptService(db, { userId: testUser(db), now: () => new Date(2026, 8, 24, 10) });
   return { db, chat, generate, attempts };
 }
 

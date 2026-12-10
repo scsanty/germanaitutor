@@ -6,6 +6,7 @@ import { createDbClient } from '../db/client';
 import { createPlacementService } from './placementService';
 import type { PlacementQuestion } from '../tutoring/placementExamFormat';
 import { smallPlacementExam } from '@/test/placementFixtures';
+import { testUser } from '@/test/users';
 
 function examFile(questions: PlacementQuestion[]): string {
   const file = join(mkdtempSync(join(tmpdir(), 'gait-exam-')), 'exam.json');
@@ -24,7 +25,7 @@ function reworded(): PlacementQuestion[] {
 
 function setup() {
   const db = createDbClient(':memory:');
-  const service = createPlacementService(db, { gradeFreeText: vi.fn() });
+  const service = createPlacementService(db, { userId: testUser(db), gradeFreeText: vi.fn() });
   return { db, service };
 }
 

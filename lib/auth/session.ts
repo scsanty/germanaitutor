@@ -61,9 +61,10 @@ export async function requireUserPage(next = '/'): Promise<CurrentUser> {
   return user;
 }
 
-// A signed-in user without the role sees a 404, so the page doesn't reveal that it exists.
-export async function requireRolePage(role: Role, next = '/'): Promise<CurrentUser> {
+// A signed-in user without the role sees a 404, so the page doesn't reveal that it exists. Several roles: any of them.
+export async function requireRolePage(role: Role | readonly Role[], next = '/'): Promise<CurrentUser> {
   const user = await requireUserPage(next);
-  if (!user.roles.includes(role)) notFound();
+  const allowed: readonly Role[] = typeof role === 'string' ? [role] : role;
+  if (!allowed.some((r) => user.roles.includes(r))) notFound();
   return user;
 }

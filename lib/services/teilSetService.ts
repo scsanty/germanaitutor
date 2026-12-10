@@ -7,7 +7,7 @@ import { buildTeilSetPrompt, parseTeilSetReply, teilSetProblems, type BundledSet
 import { isExamSetIdShape } from '../levelExam/examFiles';
 import { isSetTaskType, itemCount } from '../tasks/taskTypes';
 import { errorBodyFor, type ApiErrorBody, type ErrorCode } from '../tutoring/errorCodes';
-import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
+import { generateFor, type AiRequest, type AiResult } from './aiService';
 import { createNotificationService, type NotificationService } from './notificationService';
 import { createAudioService } from './audioService';
 
@@ -33,6 +33,9 @@ export function toTeilSetErrorResponse(err: unknown): { status: number; body: Ap
 }
 
 export interface TeilSetDeps {
+  // Task 5: the signed-in user (their AI key; Task 7 scopes the seen rows). null only for shared-content work with no
+  // user, such as loading the bundled sets at startup: AI generation then answers no_provider and uses no one's key.
+  userId: string | null;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   // The bundled sets folder; tests point it at a fixture.
@@ -108,8 +111,8 @@ function readBundle(dir: string, formatDir: string, file: string): BundledSetFil
   return bundle;
 }
 
-export function createTeilSetService(db: Database.Database, deps: TeilSetDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createTeilSetService(db: Database.Database, deps: TeilSetDeps) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateFor(db, deps.userId, request));
   const now = () => (deps.now ?? (() => new Date()))().toISOString();
   const setsDir = deps.setsDir ?? defaultSetsDir();
   // Listening sets queue their transcript for the background renderer (rows only; nothing renders here).

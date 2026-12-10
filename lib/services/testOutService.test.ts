@@ -5,6 +5,7 @@ import { addListeningExercise, addSecondMilestone, listeningHash, markComplete, 
 import { eligibleCandidates } from './testOutStatus';
 import { loadLevelGating } from './levelGating';
 import type { LessonAnswer } from '../tutoring/lessonAnswers';
+import { testUser } from '@/test/users';
 
 // Generic A1: "Basics" (rank 1, open) and "Later" (rank 2, the next locked rank) with three
 // lessons: 2 + 2 + 2 eligible exercises and one flashcard, so a test-out draws 6.
@@ -24,7 +25,7 @@ function setup(deps: Partial<TestOutDeps> = {}) {
       ('a1-late3__card', 'a1-late3', 'flashcard', '{"front":"das Haus","back":"the house"}');
   `);
   let now = new Date('2026-09-29T10:00:00.000Z');
-  const service = createTestOutService(db, {
+  const service = createTestOutService(db, { userId: testUser(db),
     now: () => now,
     random: () => 0.3,
     aiAvailable: () => false,
@@ -361,7 +362,7 @@ describe('testOutService listening', () => {
           db.exec('DELETE FROM milestone_testouts');
         }
       } else {
-        const run = createTestOutService(db, { random: () => 0, aiAvailable: () => false, audioCached: (h) => h === hash }).start('g-a1-m2');
+        const run = createTestOutService(db, { userId: testUser(db), random: () => 0, aiAvailable: () => false, audioCached: (h) => h === hash }).start('g-a1-m2');
         const drawn = run.questions.find((q) => q.id === 'a1-late2__ex3');
         if (drawn) expect(drawn).toMatchObject({ type: 'audio_questions', audio: { hash, available: true } });
       }
@@ -377,7 +378,7 @@ describe('testOutService listening reveal', () => {
     for (const r of [0, 0.2, 0.4, 0.6, 0.8, 0.99]) {
       const { db } = setup();
       addListeningExercise(db, 'a1-late2__ex3', 'a1-late2');
-      const service = createTestOutService(db, { random: () => r, aiAvailable: () => false, audioCached: (h) => h === hash });
+      const service = createTestOutService(db, { userId: testUser(db), random: () => r, aiAvailable: () => false, audioCached: (h) => h === hash });
       const run = service.start('g-a1-m2');
       if (!run.questions.some((q) => q.id === 'a1-late2__ex3')) continue;
       let last: Awaited<ReturnType<typeof service.answer>> | null = null;

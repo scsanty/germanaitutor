@@ -197,6 +197,8 @@ export function runMigrations(db: Database.Database): void {
     // Accounts (B8): last, so the older rebuilds above (which know no user_id) have already run.
     migrateUserScope(db);
     enforceUserIdNotNull(db);
+    // Accounts (Task 5): roles replace the shared admin password, so its hash goes.
+    db.exec('DROP TABLE IF EXISTS admin_auth');
   });
   // Table rebuilds (migrateExerciseTypeCheck) must run with foreign keys OFF, or DROP TABLE would cascade
   // to attempts and reviews. SQLite ignores this pragma inside a transaction, so it wraps the transaction.
@@ -363,12 +365,6 @@ function createTablesIfMissing(db: Database.Database): void {
       token_count INTEGER NOT NULL DEFAULT 0,
       ${USER_ID_COLUMN},
       UNIQUE(connection_id, date)
-    );
-
-    CREATE TABLE IF NOT EXISTS admin_auth (
-      id INTEGER PRIMARY KEY CHECK (id = 1),
-      password_hash TEXT NOT NULL,
-      created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
 
     CREATE TABLE IF NOT EXISTS milestones (

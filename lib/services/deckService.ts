@@ -78,14 +78,16 @@ function loadList(track: Track, level: CefrLevel, dir: string): { file: WordList
 export function createDeckService(
   db: Database.Database,
   deps: {
+    // Task 5: the signed-in user (their profile; Tasks 6–7 scope the deck rows).
+    userId: string;
     now?: () => Date;
     normalize?: (word: string, sentence: string | null) => Promise<NormalizeOutcome>;
     listDir?: string;
-  } = {}
+  }
 ) {
   const now = deps.now ?? (() => new Date());
   const listDir = deps.listDir ?? WORD_LIST_DIR;
-  const profiles = createProfileService(db);
+  const profiles = createProfileService(db, { userId: deps.userId });
 
   function today(): string {
     return localDate(now());
@@ -199,7 +201,7 @@ export function createDeckService(
       answeredToday: answered,
       newWordsPerDay: profile.newWordsPerDay,
       deckReviewCap: profile.deckReviewCap,
-      aiAvailable: isAiAvailable(db),
+      aiAvailable: isAiAvailable(db, deps.userId),
     };
   }
 

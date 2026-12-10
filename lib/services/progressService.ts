@@ -19,6 +19,8 @@ import { resolveAudioGate, type AudioAvailabilityDeps } from '../audio/audioAvai
 import { loadExamNode } from '../levelExam/examNode';
 
 export interface ProgressDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   // Listening availability (S7): tests inject fakes for the speech service and the audio cache.
   audio?: AudioAvailabilityDeps;
 }
@@ -42,8 +44,8 @@ interface DueRow {
 
 const isDone = (state: DoneState, id: string) => state.completed.has(id) || state.coveredVia.has(id);
 
-export function createProgressService(db: Database.Database, deps: ProgressDeps = {}) {
-  const profiles = createProfileService(db);
+export function createProgressService(db: Database.Database, deps: ProgressDeps) {
+  const profiles = createProfileService(db, { userId: deps.userId });
   const curriculum = createCurriculumService(db);
   const text = createContentText(db);
 
@@ -69,7 +71,7 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
       (db.prepare('SELECT DISTINCT lesson_id FROM lesson_attempts').all() as { lesson_id: string }[]).map((r) => r.lesson_id)
     );
     const now = new Date();
-    const statusOpts = { now, aiAvailable: isAiAvailable(db), audioCached: deps.audio?.cached };
+    const statusOpts = { now, aiAvailable: isAiAvailable(db, deps.userId), audioCached: deps.audio?.cached };
 
     return {
       track,

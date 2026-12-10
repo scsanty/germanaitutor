@@ -6,6 +6,7 @@ import { createDbClient } from '../db/client';
 import { createProfileService } from './profileService';
 import { wordListPath } from '../deck/wordLists';
 import { createDeckService, DeckError, toDeckErrorResponse, type NormalizeOutcome } from './deckService';
+import { testUser } from '@/test/users';
 
 // Fixed copies of the sample lists (3 words per level), so the counts here never move when the
 // real lists in data/wortlisten grow. A1–B1 sit in one folder per track and differ in their third
@@ -15,12 +16,12 @@ const FIXTURES = join('test', 'fixtures', 'wortlisten');
 function setup(opts: { day?: number; normalize?: (word: string, sentence: string | null) => Promise<NormalizeOutcome>; listDir?: string } = {}) {
   const db = createDbClient(':memory:');
   let day = opts.day ?? 29;
-  const profiles = createProfileService(db);
+  const profiles = createProfileService(db, { userId: testUser(db) });
   profiles.updateProfile({ onboardingComplete: true });
   const normalize =
     opts.normalize ??
     vi.fn(async (word: string) => ({ ok: true as const, lemma: word === 'hund' ? 'der Hund' : word, partOfSpeech: 'noun', plural: null, meaningEn: 'x', meaningDe: 'y' }));
-  const service = createDeckService(db, { now: () => new Date(2026, 8, day, 10), normalize, listDir: opts.listDir ?? FIXTURES });
+  const service = createDeckService(db, { userId: testUser(db), now: () => new Date(2026, 8, day, 10), normalize, listDir: opts.listDir ?? FIXTURES });
   return { db, service, profiles, normalize, setDay: (d: number) => (day = d) };
 }
 

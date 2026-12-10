@@ -9,7 +9,7 @@ import { keyShape, openSingleUserDb, sequences, snapshotRows } from '@/test/sing
 const OPEN_SITTING = "status IN ('preparing','in_progress','grading')";
 // B1: the keys that must hold per user. Every other per-user table has no unique key of its own.
 const KEYS: Record<string, { pk: string[]; uniques: string[] }> = {
-  profile: { pk: ['user_id'], uniques: ['id'] },
+  profile: { pk: ['user_id'], uniques: [] },
   placement_session: { pk: ['user_id'], uniques: ['id'] },
   placement_best_result: { pk: ['user_id'], uniques: ['id'] },
   lesson_completions: { pk: ['user_id', 'lesson_id'], uniques: [] },
@@ -127,6 +127,37 @@ describe('an existing single-learner database', () => {
     await expect(setupOwner({ email: 'anna@example.com', password: 'a long password', name: 'Anna' }, db)).rejects.toThrow('boom');
     expect(count(db, 'SELECT COUNT(*) AS n FROM "user"')).toBe(0);
     expect(count(db, 'SELECT COUNT(*) AS n FROM profile WHERE user_id IS NOT NULL')).toBe(0);
+  });
+});
+
+describe('Task 5: the admin password table', () => {
+  it('is dropped from an older database', () => {
+    const db = openSingleUserDb();
+    expect(db.prepare("SELECT 1 FROM sqlite_master WHERE name = 'admin_auth'").get()).toBeDefined();
+    runMigrations(db);
+    expect(db.prepare("SELECT 1 FROM sqlite_master WHERE name = 'admin_auth'").get()).toBeUndefined();
+  });
+});
+
+describe("Task 5: profile's interim singleton id", () => {
+  it('is dropped from a Task 4 database, keeping the rows, NOT NULL and the other columns', async () => {
+    const db = new Database(':memory:');
+    runMigrations(db);
+    const sql = (db.prepare("SELECT sql FROM sqlite_master WHERE name = 'profile'").get() as { sql: string }).sql;
+    expect(sql).not.toMatch(/\bid INTEGER/);
+    db.pragma('foreign_keys = OFF');
+    db.exec(`DROP TABLE profile; ${sql.replace(/(user_id TEXT PRIMARY KEY[^,]*,)/, '$1\n      id INTEGER UNIQUE CHECK (id = 1),')}`);
+    db.pragma('foreign_keys = ON');
+    const { id } = await createTestUser(db, { name: 'Anna' });
+    db.prepare('UPDATE profile SET id = 1, active_level = ? WHERE user_id = ?').run('B1', id);
+    runMigrations(db);
+    const columns = (db.prepare('PRAGMA table_info(profile)').all() as { name: string; notnull: number }[]);
+    expect(columns.map((c) => c.name)).not.toContain('id');
+    expect(columns.find((c) => c.name === 'user_id')).toMatchObject({ notnull: 1 });
+    expect(db.prepare('SELECT display_name, active_level FROM profile WHERE user_id = ?').get(id)).toEqual({ display_name: 'Anna', active_level: 'B1' });
+    const after = schemaSql(db);
+    runMigrations(db);
+    expect(schemaSql(db)).toEqual(after);
   });
 });
 

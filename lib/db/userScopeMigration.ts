@@ -91,6 +91,22 @@ export function migrateUserScope(db: Database.Database): void {
     if (userIdNullable(db, table)) db.exec(unownedIndexSql(name));
   }
   if (toRebuild.length > 0) checkForeignKeys(db, before);
+  for (const table of SINGLETON_ID_DROPPED) dropSingletonId(db, table);
+}
+
+// The per-user tables whose Task 4 interim singleton `id` (= 1) column is gone, because their service now addresses
+// the row by user_id. A fresh install never has it; a database from Task 4 is rebuilt once without it (its current
+// definition otherwise unchanged, NOT NULL included). An older single-user table never gets here with it: stage 1
+// rebuilds that to REKEYED_TABLES, which has no `id`.
+export const SINGLETON_ID_DROPPED = ['profile'] as const;
+const SINGLETON_ID = /\s*\bid INTEGER UNIQUE CHECK \(id = 1\),/;
+
+function dropSingletonId(db: Database.Database, table: string): void {
+  if (!tableInfo(db, table).some((c) => c.name === 'id')) return;
+  const sql = tableSql(db, table) ?? '';
+  const without = sql.replace(SINGLETON_ID, '');
+  if (without === sql) throw new Error(`Unexpected id column in ${table}; cannot drop it`);
+  rebuildTable(db, table, without);
 }
 
 function earliestOwner(db: Database.Database): string {

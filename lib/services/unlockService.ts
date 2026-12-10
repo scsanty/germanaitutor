@@ -5,8 +5,8 @@ import { examPassed, isClearedInAnyTrack, recordClearance } from '../levelExam/c
 import { createProfileService } from './profileService';
 import { createProgressService } from './progressService';
 
-export function createUnlockService(db: Database.Database) {
-  const profiles = createProfileService(db);
+export function createUnlockService(db: Database.Database, { userId }: { userId: string }) {
+  const profiles = createProfileService(db, { userId });
 
   function isLevelUnlocked(level: CefrLevel): boolean {
     return isAtOrBelow(level, profiles.getProfile().highestUnlockedLevel);
@@ -39,7 +39,7 @@ export function createUnlockService(db: Database.Database) {
   // clearance is recorded once. If any track has cleared the level, now or earlier, the next level
   // unlocks everywhere. Unlocks never go down, so levels unlocked before exams existed stay unlocked.
   function checkLevelFinishedAfterCompletion(level: CefrLevel): Profile {
-    const progress = createProgressService(db);
+    const progress = createProgressService(db, { userId });
     for (const track of TRACKS) {
       if (progress.isLevelFinished(track, level) && examPassed(db, track, level)) recordClearance(db, track, level, new Date());
     }

@@ -10,12 +10,14 @@ export type FreeTextGradeOutcome =
   | { ok: true; result: GradeResult; feedback: LocalizedText | null; mistakes?: FreeTextMistake[]; pronunciation?: LocalizedText }
   | { ok: false; error: string; code?: ErrorCode; params?: ErrorParams };
 
+// Graded with `userId`'s own AI key (BYOK).
 export async function gradeFreeText(
   db: Database.Database,
+  userId: string,
   input: FreeTextGradingInput,
   keyFilePath?: string
 ): Promise<FreeTextGradeOutcome> {
-  const response = await generateWithActiveProvider(db, buildFreeTextGradingPrompt(input), keyFilePath);
+  const response = await generateWithActiveProvider(db, buildFreeTextGradingPrompt(input), userId, keyFilePath);
   if (!response.ok) return response;
   const parsed = parseFreeTextGrade(response.text, { pronunciation: input.unclearWords !== undefined });
   if (!parsed) return { ok: false, error: 'The AI replied in an unexpected format', code: 'ai_bad_reply' };

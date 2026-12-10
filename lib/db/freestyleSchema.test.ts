@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import Database from 'better-sqlite3';
 import { createDbClient } from './client';
+import { testUser } from '@/test/users';
 import { runMigrations } from './schema';
 
 describe('freestyle and deck schema', () => {
@@ -24,7 +25,7 @@ describe('freestyle and deck schema', () => {
     );
     add.run();
     expect(() => add.run()).toThrow(/UNIQUE/);
-    db.prepare('INSERT INTO profile (id) VALUES (1)').run();
+    db.prepare('INSERT INTO profile (user_id) VALUES (?)').run(testUser(db));
     expect(db.prepare('SELECT new_words_per_day, deck_review_cap FROM profile').get()).toEqual({ new_words_per_day: 10, deck_review_cap: 50 });
   });
 

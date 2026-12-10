@@ -26,33 +26,33 @@ function rowToEntity(row: Row): MemoryEntity {
   };
 }
 
-export function createMemoryStore(db: Database.Database) {
-  // Task 4 interim: no conflict target, so the per-user key and the unowned-row key both count (Task 5 scopes it).
+// The user's own memory entries (key: user_id, entity_type, entity_key).
+export function createMemoryStore(db: Database.Database, { userId }: { userId: string }) {
   function setEntity(entityType: string, entityKey: string, value: unknown, updatedByProvider?: string): void {
     db.prepare(
-      `INSERT INTO memory_store (entity_type, entity_key, value, updated_by_provider, updated_at)
-       VALUES (?, ?, ?, ?, datetime('now'))
-       ON CONFLICT DO UPDATE SET
+      `INSERT INTO memory_store (user_id, entity_type, entity_key, value, updated_by_provider, updated_at)
+       VALUES (?, ?, ?, ?, ?, datetime('now'))
+       ON CONFLICT(user_id, entity_type, entity_key) DO UPDATE SET
          value = excluded.value, updated_by_provider = excluded.updated_by_provider, updated_at = excluded.updated_at`
-    ).run(entityType, entityKey, JSON.stringify(value), updatedByProvider ?? null);
+    ).run(userId, entityType, entityKey, JSON.stringify(value), updatedByProvider ?? null);
   }
 
   function getEntity(entityType: string, entityKey: string): MemoryEntity | null {
     const row = db
-      .prepare('SELECT * FROM memory_store WHERE entity_type = ? AND entity_key = ?')
-      .get(entityType, entityKey) as Row | undefined;
+      .prepare('SELECT * FROM memory_store WHERE user_id = ? AND entity_type = ? AND entity_key = ?')
+      .get(userId, entityType, entityKey) as Row | undefined;
     return row ? rowToEntity(row) : null;
   }
 
   function queryEntities(entityType: string): MemoryEntity[] {
     const rows = db
-      .prepare('SELECT * FROM memory_store WHERE entity_type = ? ORDER BY updated_at DESC')
-      .all(entityType) as Row[];
+      .prepare('SELECT * FROM memory_store WHERE user_id = ? AND entity_type = ? ORDER BY updated_at DESC')
+      .all(userId, entityType) as Row[];
     return rows.map(rowToEntity);
   }
 
   function deleteEntity(entityType: string, entityKey: string): void {
-    db.prepare('DELETE FROM memory_store WHERE entity_type = ? AND entity_key = ?').run(entityType, entityKey);
+    db.prepare('DELETE FROM memory_store WHERE user_id = ? AND entity_type = ? AND entity_key = ?').run(userId, entityType, entityKey);
   }
 
   return { setEntity, getEntity, queryEntities, deleteEntity };

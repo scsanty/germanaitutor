@@ -10,6 +10,7 @@ import { createProgressService } from './progressService';
 import { AttemptError, createAttemptService, toAttemptErrorResponse, type AttemptDeps } from './attemptService';
 import type { LetterGrade } from '../writing/letterGrading';
 import { addListeningExercise, listeningHash, markComplete, passLevelExam, scheduleReview, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import { testUser } from '@/test/users';
 
 type GradeFreeText = NonNullable<AttemptDeps['gradeFreeText']>;
 
@@ -18,12 +19,12 @@ function setup(options: { day?: number; grade?: Mock<GradeFreeText> } = {}) {
   seedTutoringCurriculum(db);
   let day = options.day ?? 24;
   const gradeFreeText = options.grade ?? vi.fn<GradeFreeText>().mockResolvedValue({ ok: true, result: 'correct', feedback: { en: 'Good.', de: 'Gut.' } });
-  const service = createAttemptService(db, { gradeFreeText, now: () => new Date(2026, 8, day, 10, 0) });
+  const service = createAttemptService(db, { userId: testUser(db), gradeFreeText, now: () => new Date(2026, 8, day, 10, 0) });
   return {
     db,
     service,
     gradeFreeText,
-    profiles: createProfileService(db),
+    profiles: createProfileService(db, { userId: testUser(db) }),
     setDay: (value: number) => {
       day = value;
     },
@@ -251,7 +252,7 @@ describe('attemptService lesson letters', () => {
     db.prepare("INSERT INTO exercises (id, lesson_id, type, content) VALUES ('a1-sein__ex11', 'a1-sein', 'letter', ?)").run(
       JSON.stringify(letterContent)
     );
-    const service = createAttemptService(db, {
+    const service = createAttemptService(db, { userId: testUser(db),
       gradeFreeText: vi.fn<GradeFreeText>().mockResolvedValue({ ok: true, result: 'correct', feedback: null, mistakes: [] }),
       gradeLetter,
       now: () => new Date(2026, 8, 24, 10, 0),
@@ -373,7 +374,7 @@ describe('attemptService and the vocabulary deck', () => {
     expect(srs('a1-sein__card')).toEqual({ repetitions: 1, interval_days: 3, next_due_at: '2026-09-27' });
     expect(db.prepare('SELECT COUNT(*) AS n FROM vocabulary_items').get()).toEqual({ n: 0 });
     setDay(27);
-    const queue = await createProgressService(db).getDailyQueue('2026-09-27');
+    const queue = await createProgressService(db, { userId: testUser(db) }).getDailyQueue('2026-09-27');
     expect(queue.items.map((i) => i.exercise.id)).toContain('a1-sein__card');
     await expect(service.recordAttempt('a1-sein__card', knew, 'queue')).resolves.toMatchObject({ result: 'correct' });
   });
@@ -491,7 +492,7 @@ describe('attemptService listening availability', () => {
     const db = createDbClient(':memory:');
     seedTutoringCurriculum(db);
     addListeningExercise(db, 'a1-greet__ex3', 'a1-greet');
-    const service = createAttemptService(db, { now: () => new Date(2026, 8, 24, 10, 0), audio: { speechUp } });
+    const service = createAttemptService(db, { userId: testUser(db), now: () => new Date(2026, 8, 24, 10, 0), audio: { speechUp } });
     return { db, service };
   }
 
@@ -549,7 +550,7 @@ describe('attemptService spoken responses (Speaking)', () => {
       db.prepare('INSERT INTO speech_clips (id, scope, role, file, transcript, words, created_at) VALUES (?, ?, ?, NULL, ?, ?, ?)').run(
         id, scope, role, 'Mir geht gut.', JSON.stringify(words), '2026-09-24T08:00:00.000Z'
       );
-    const service = createAttemptService(db, { gradeFreeText, now: () => new Date(2026, 8, 24, 10, 0) });
+    const service = createAttemptService(db, { userId: testUser(db), gradeFreeText, now: () => new Date(2026, 8, 24, 10, 0) });
     return { db, service, gradeFreeText, addClip };
   }
 

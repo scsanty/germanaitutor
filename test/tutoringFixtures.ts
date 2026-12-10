@@ -130,7 +130,9 @@ export function passLevelExam(
   track: Track,
   level: CefrLevel,
   blocks: ('written' | 'oral')[] = ['written', 'oral'],
-  at = '2026-09-24T10:00:00.000Z'
+  at = '2026-09-24T10:00:00.000Z',
+  // Task 5: whose sittings they are (certificates and the exam history read the user's own); null until Task 7.
+  userId: string | null = null
 ): void {
   const format = formatId(track, level);
   const examId = `${format}__fixture`;
@@ -138,7 +140,7 @@ export function passLevelExam(
     "INSERT OR IGNORE INTO exams (id, format_id, kind, review_status, created_at) VALUES (?, ?, 'reserved', 'rejected', ?)"
   ).run(examId, format, at);
   const sit = db.prepare(
-    "INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at, finished_at, score, max_score) VALUES (?, ?, ?, 'passed', ?, ?, 80, 100)"
+    "INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at, finished_at, score, max_score) VALUES (?, ?, ?, ?, 'passed', ?, ?, 80, 100)"
   );
-  for (const block of blocks) sit.run(examId, format, block, at, at);
+  for (const block of blocks) sit.run(userId, examId, format, block, at, at);
 }

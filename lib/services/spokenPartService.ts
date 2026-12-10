@@ -32,6 +32,8 @@ export const SPOKEN_GRADING_TIMEOUT_MS = 90_000;
 const RENDER = { filter: 'none' as const, pauseMs: 600 };
 
 export interface SpokenPartDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   provider?: SpeechProvider;
@@ -76,8 +78,8 @@ export function spokenStoredResult(row: AttemptRow, set: TeilSetContent): Practi
   };
 }
 
-export function createSpokenPartService(db: Database.Database, deps: SpokenPartDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createSpokenPartService(db: Database.Database, deps: SpokenPartDeps) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
   const clock = deps.now ?? (() => new Date());
   const clips = createSpeechClipService(db, { provider: deps.provider, dir: deps.clipsDir, now: clock });
   const provider = () => deps.provider ?? getSpeechProvider(db);

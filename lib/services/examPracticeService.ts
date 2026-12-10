@@ -4,7 +4,7 @@ import { formatId as formatIdOf, readFormat, RUNTIME_TASK_TYPES, type ExamFormat
 import type { MockRun, OralMockRun, PracticeOverview, PracticeResult, PracticeRun, ReadinessView } from '../exam/practiceViews';
 import type { TeilSetContent } from '../exam/teilSets';
 import { viewTask, type TaskAnswer } from '../tasks/taskTypes';
-import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
+import { generateWithActiveProvider, isAiAvailable, type AiRequest, type AiResult } from './aiService';
 import { createProfileService } from './profileService';
 import { createTeilSetService, TeilSetError } from './teilSetService';
 import { audioHashOf, type AudioAvailabilityDeps } from '../audio/audioAvailability';
@@ -33,6 +33,8 @@ export { PracticeError, toPracticeErrorResponse, type PracticeErrorKind } from '
 export { emptyLetterGrade } from './partScoring';
 
 export interface ExamPracticeDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   // The bundled Teil sets folder (B2); tests point it at a fixture.
@@ -41,7 +43,7 @@ export interface ExamPracticeDeps {
   // Spoken parts ask the same speech check.
   audio?: AudioAvailabilityDeps;
   // Spoken parts: the voice renderer, the clip folder and the anchor reader (tests inject them).
-  spoken?: Omit<SpokenPartDeps, 'generate' | 'now'>;
+  spoken?: Omit<SpokenPartDeps, 'generate' | 'now' | 'userId'>;
 }
 
 const READINESS_WINDOW = 5;
@@ -59,11 +61,11 @@ function translate(err: unknown): never {
   throw err;
 }
 
-export function createExamPracticeService(db: Database.Database, deps: ExamPracticeDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createExamPracticeService(db: Database.Database, deps: ExamPracticeDeps) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
   const clock = deps.now ?? (() => new Date());
-  const teilSets = createTeilSetService(db, { generate, now: clock, setsDir: deps.setsDir });
-  const spoken = createSpokenPartService(db, { ...deps.spoken, generate, now: clock });
+  const teilSets = createTeilSetService(db, { userId: deps.userId, generate, now: clock, setsDir: deps.setsDir });
+  const spoken = createSpokenPartService(db, { ...deps.spoken, userId: deps.userId, generate, now: clock });
   const cached = deps.audio?.cached ?? hasAudio;
   const askSpeech = deps.audio?.speechUp ?? (() => isSpeechUp(db));
   // One speech check per request (the answer is memoized in-process for 30 s anyway).
@@ -84,7 +86,7 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
   }
 
   function activeFormat(): ExamFormat | null {
-    const profile = createProfileService(db).getProfile();
+    const profile = createProfileService(db, { userId: deps.userId }).getProfile();
     return readFormat(formatIdOf(profile.activeTrack, profile.activeLevel));
   }
 
@@ -169,7 +171,8 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     return runOf(attemptId, formatId, part, picked, startedAt, mockId, spokenRun);
   }
 
-  const aiReady = () => db.prepare('SELECT 1 FROM provider_connections WHERE is_active = 1').get() !== undefined;
+  // B12: the user's own AI key decides, never any active key in the database.
+  const aiReady = () => isAiAvailable(db, deps.userId);
 
   async function overview(): Promise<PracticeOverview> {
     const format = activeFormat();
@@ -368,7 +371,7 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
 
     let grade: LetterGrade;
     try {
-      grade = await gradeLetterPart(db, { format, part, set, answer }, { generate, now: clock });
+      grade = await gradeLetterPart(db, { format, part, set, answer }, { userId: deps.userId, generate, now: clock });
     } catch (err) {
       unlock();
       throw err;

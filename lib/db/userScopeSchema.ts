@@ -3,15 +3,14 @@ import { USER_ID_COLUMN } from './userScope';
 // Preflight B1: the per-user tables whose own key changes, as a fresh install creates them. An older table is rebuilt
 // to this shape once (lib/db/userScopeMigration.ts). Every other per-user table just gains USER_ID_COLUMN at its end.
 //
-// Task 4 interim: profile and the two placement tables keep their old singleton `id` (= 1) as a nullable UNIQUE
-// column, because their services still address the row by it until Tasks 5 and 6 scope them by user. A new user's
-// row has id NULL. Task 5 / Task 6 drop the column when they move the queries to user_id.
+// Task 4 interim: the two placement tables keep their old singleton `id` (= 1) as a nullable UNIQUE column, because
+// their service still addresses the row by it until Task 6 scopes it by user. A new user's row has id NULL. Task 5
+// dropped profile's (SINGLETON_ID_DROPPED, lib/db/userScopeMigration.ts); Task 6 adds the placement tables there.
 const USER_PK = 'user_id TEXT PRIMARY KEY REFERENCES "user"(id) ON DELETE CASCADE';
 
 export const REKEYED_TABLES: Record<string, string> = {
   profile: `CREATE TABLE IF NOT EXISTS profile (
       ${USER_PK},
-      id INTEGER UNIQUE CHECK (id = 1),
       display_name TEXT NOT NULL DEFAULT '',
       ui_language TEXT NOT NULL DEFAULT 'en' CHECK (ui_language IN ('en','de')),
       active_track TEXT NOT NULL DEFAULT 'generic' CHECK (active_track IN ('generic','telc','goethe')),

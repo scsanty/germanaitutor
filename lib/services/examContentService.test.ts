@@ -8,6 +8,7 @@ import { readFormat } from '../exam/formats';
 import type { ExamFile } from '../levelExam/examFiles';
 import { createExamContentService, ExamContentError } from './examContentService';
 import { createTeilSetService } from './teilSetService';
+import { testUser } from '@/test/users';
 
 const REAL_DIR = join(process.cwd(), 'data', 'exams');
 const X1: ExamFile = JSON.parse(readFileSync(join(REAL_DIR, 'telc-b1', 'telc-b1__x1.json'), 'utf8'));
@@ -48,7 +49,7 @@ function setup(opts: { dir?: string; generate?: ReturnType<typeof replyByPart> }
   const notify = { info: vi.fn(async () => {}) };
   const generate = opts.generate ?? replyByPart();
   let clock = 0;
-  const service = createExamContentService(db, {
+  const service = createExamContentService(db, { userId: testUser(db),
     examsDir: opts.dir ?? REAL_DIR,
     generate,
     notify,
@@ -181,7 +182,7 @@ describe('exam sets never reach practice (B5)', () => {
     await service.generateExam('telc-b1');
     expect((db.prepare("SELECT COUNT(DISTINCT exam_id) AS n FROM teil_sets WHERE status = 'reserved' AND exam_id LIKE 'telc-b1__%'").get() as { n: number }).n).toBe(2);
     // No practice sets loaded and no AI: the only sets of the part are exam sets.
-    const practice = createTeilSetService(db, { setsDir: tempDir('no-sets-'), generate: async () => ({ ok: false, error: 'off' }) });
+    const practice = createTeilSetService(db, { userId: testUser(db), setsDir: tempDir('no-sets-'), generate: async () => ({ ok: false, error: 'off' }) });
     for (const partId of ['lesen-1', 'lesen-2', 'lesen-3']) {
       await expect(practice.pickForPractice('telc-b1', partId)).rejects.toMatchObject({ kind: 'unavailable' });
     }

@@ -68,6 +68,8 @@ export function emptySpokenGrade(rubric: WritingRubric, summary?: LocalizedText)
 }
 
 export interface LetterPartDeps {
+  // Task 5: whose AI key grades the letter (BYOK).
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
 }
@@ -77,7 +79,7 @@ export interface LetterPartDeps {
 export async function gradeLetterPart(
   db: Database.Database,
   input: { format: ExamFormat; part: ExamPart; set: TeilSetContent; answer: LetterAnswer },
-  deps: LetterPartDeps = {}
+  deps: LetterPartDeps
 ): Promise<LetterGrade> {
   const { format, part, set, answer } = input;
   const rubric = part.rubric;
@@ -88,7 +90,7 @@ export async function gradeLetterPart(
   const outcome = await gradeLetter(
     db,
     { level: format.level, formatId: format.id, partId: part.id, formatName: format.name, rubric, task, text: answer.text, source: 'teil', germanOnlyTask: true },
-    { generate: deps.generate, now: deps.now }
+    { userId: deps.userId, generate: deps.generate, now: deps.now }
   );
   if (!outcome.ok) throw new PracticeError(outcome.error, outcome.code === 'bad_request' ? 'bad_request' : 'ai_failed', outcome.code, outcome.params);
   return outcome.grade;

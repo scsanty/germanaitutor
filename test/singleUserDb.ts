@@ -54,7 +54,11 @@ export function snapshotRows(db: Database.Database, tables: readonly string[]): 
   const out: Snapshot = {};
   for (const table of tables) {
     const rows = db.prepare(`SELECT * FROM ${table} ORDER BY rowid`).all() as Record<string, unknown>[];
-    out[table] = rows.map(({ user_id: _ignored, ...rest }) => rest);
+    // Task 5 dropped profile's interim singleton id; every other column is kept as it was.
+    out[table] = rows.map(({ user_id: _ignored, ...rest }) => {
+      if (table === 'profile') delete rest.id;
+      return rest;
+    });
   }
   return out;
 }

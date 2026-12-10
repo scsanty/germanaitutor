@@ -13,6 +13,7 @@ import { createLocalSpeechProvider, renderTimeoutMs } from '../speech/localSpeec
 import { getSpeechUrl, isUnreachableError, SpeechServiceError, SpeechUnreachableError } from '../speech/speechProvider';
 import { setSetting } from './appSettings';
 import { createNotificationService } from './notificationService';
+import { testUser } from '@/test/users';
 
 const T = '@filter phone\n[Anrufer m] Hallo, hier ist Thomas.';
 
@@ -461,7 +462,7 @@ describe('audioService', () => {
     };
     const fetchSpy = vi.spyOn(globalThis, 'fetch');
     try {
-      createTeilSetService(db, { setsDir: join(process.env.GAIT_DATA_DIR!, 'none') }).upload('telc-b1', 'hoeren-1', [{ id: 'mine-1', set }]);
+      createTeilSetService(db, { userId: testUser(db), setsDir: join(process.env.GAIT_DATA_DIR!, 'none') }).upload('telc-b1', 'hoeren-1', [{ id: 'mine-1', set }]);
       expect(job(db, createAudioService(db).enqueue(T)!)).toEqual({ status: 'pending', attempts: 0 });
       expect(fetchSpy).not.toHaveBeenCalled();
     } finally {

@@ -2,11 +2,12 @@ import { describe, it, expect } from 'vitest';
 import { createDbClient } from '../db/client';
 import { ACTIVITY_DAYS, createDashboardService } from './dashboardService';
 import { addAttempt, addSecondMilestone, markComplete, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import { testUser } from '@/test/users';
 
 function setup() {
   const db = createDbClient(':memory:');
   seedTutoringCurriculum(db);
-  const service = createDashboardService(db, { now: () => new Date(2026, 8, 29, 10, 0) });
+  const service = createDashboardService(db, { userId: testUser(db), now: () => new Date(2026, 8, 29, 10, 0) });
   return { db, service };
 }
 

@@ -76,17 +76,19 @@ const WRITING_MAX_TOKENS = 8192;
 export function createFreestyleService(
   db: Database.Database,
   deps: {
+    // Task 5: the signed-in user (their profile and AI key; Task 7 scopes the session rows).
+    userId: string;
     generate?: (request: AiRequest) => Promise<AiResult>;
     now?: () => Date;
     // Spoken conversation: the speech service (tests inject fakes), the clip folder and the availability check.
     provider?: SpeechProvider;
     clipsDir?: string;
     speechUp?: () => Promise<boolean>;
-  } = {}
+  }
 ) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
   const now = deps.now ?? (() => new Date());
-  const profiles = createProfileService(db);
+  const profiles = createProfileService(db, { userId: deps.userId });
   const speechUp = deps.speechUp ?? (() => isSpeechUp(db));
   const clips = createSpeechClipService(db, { provider: deps.provider, dir: deps.clipsDir, now });
 
@@ -189,7 +191,7 @@ export function createFreestyleService(
   function overview() {
     return {
       modes: FREESTYLE_MODES.filter((m) => m.enabled).map((m) => ({ mode: m.mode, enabled: true, open: m.mode !== 'exam_practice' && !!row(m.mode) })),
-      aiAvailable: isAiAvailable(db),
+      aiAvailable: isAiAvailable(db, deps.userId),
       levels: levelsUpTo(profiles.getProfile().highestUnlockedLevel),
       // Spec: setup defaults to the active level.
       activeLevel: profiles.getProfile().activeLevel,

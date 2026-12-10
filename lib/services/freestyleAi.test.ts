@@ -1,4 +1,5 @@
 import { describe, it, expect, vi } from 'vitest';
+import { testUser } from '@/test/users';
 import { createDbClient } from '../db/client';
 
 vi.mock('./aiService', () => ({
@@ -11,6 +12,6 @@ import { normalizeWord } from './freestyleAi';
 describe('normalizeWord', () => {
   it('turns a reply it cannot parse into ai_bad_reply', async () => {
     const db = createDbClient(':memory:');
-    expect(await normalizeWord(db, 'Hund', null)).toMatchObject({ ok: false, code: 'ai_bad_reply' });
+    expect(await normalizeWord(db, testUser(db), 'Hund', null)).toMatchObject({ ok: false, code: 'ai_bad_reply' });
   });
 });

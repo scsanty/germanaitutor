@@ -20,7 +20,7 @@ import type { WritingRubric } from '../writing/rubric';
 import { viewTask, type TaskAnswer, type TaskView } from '../tasks/taskTypes';
 import { cooldownEndsAt } from '../tutoring/testOut';
 import type { CefrLevel, Track } from '../types';
-import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
+import { generateWithActiveProvider, isAiAvailable, type AiRequest, type AiResult } from './aiService';
 import { createCertificateService } from './certificateService';
 import { createErrorLogService, type TopMistakeItem } from './errorLogService';
 import { createExamContentService } from './examContentService';
@@ -34,12 +34,14 @@ import { requireAttempt, round2, setOf, takeGradingLock, type AttemptRow } from 
 import { createUnlockService } from './unlockService';
 
 export interface ExamSittingDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   // Listening and speaking availability (tests inject fakes).
   audio?: AudioAvailabilityDeps;
   // The spoken parts' voice renderer, clip folder and anchor reader (tests inject them).
-  spoken?: Omit<SpokenPartDeps, 'generate' | 'now' | 'attempts'>;
+  spoken?: Omit<SpokenPartDeps, 'generate' | 'now' | 'attempts' | 'userId'>;
   notify?: Pick<NotificationService, 'raise' | 'resolve' | 'info'>;
   // A new exam when none is left to sit (tests inject a fake).
   exams?: { generateExam(formatId: string): Promise<string> };
@@ -197,17 +199,17 @@ function serialized<T>(db: Database.Database, key: string, task: () => Promise<T
   return run;
 }
 
-export function createExamSittingService(db: Database.Database, deps: ExamSittingDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createExamSittingService(db: Database.Database, deps: ExamSittingDeps) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
   const clock = deps.now ?? (() => new Date());
   const cached = deps.audio?.cached ?? hasAudio;
   const askSpeech = deps.audio?.speechUp ?? (() => isSpeechUp(db));
   // B2 + S10: the exam's own spoken instance acts only on exam attempts.
-  const spoken = createSpokenPartService(db, { ...deps.spoken, generate, now: clock, attempts: 'exam' });
+  const spoken = createSpokenPartService(db, { ...deps.spoken, userId: deps.userId, generate, now: clock, attempts: 'exam' });
   const notify = () => deps.notify ?? createNotificationService(db);
-  const exams = () => deps.exams ?? createExamContentService(db, { generate, now: clock });
-  const onPassed = deps.onPassed ?? ((format: ExamFormat) => void createUnlockService(db).checkLevelFinishedAfterCompletion(format.level));
-  const certificates = () => deps.certificates ?? createCertificateService(db, { now: clock });
+  const exams = () => deps.exams ?? createExamContentService(db, { userId: deps.userId, generate, now: clock });
+  const onPassed = deps.onPassed ?? ((format: ExamFormat) => void createUnlockService(db, { userId: deps.userId }).checkLevelFinishedAfterCompletion(format.level));
+  const certificates = () => deps.certificates ?? createCertificateService(db, { userId: deps.userId, now: clock });
   const background =
     deps.background ??
     ((task: () => Promise<void>) => {
@@ -219,7 +221,9 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     return () => (answer ??= askSpeech());
   };
 
-  const getRow = (id: number) => (Number.isInteger(id) ? (db.prepare('SELECT * FROM exam_sittings WHERE id = ?').get(id) as SittingRow | undefined) : undefined);
+  // Task 5 (plan-7 carry, B3): the user's own sittings only; another user's id reads as not found (404).
+  const getRow = (id: number) =>
+    Number.isInteger(id) ? (db.prepare('SELECT * FROM exam_sittings WHERE id = ? AND user_id = ?').get(id, deps.userId) as SittingRow | undefined) : undefined;
   function requireRow(id: number): SittingRow {
     const row = getRow(id);
     if (!row) throw new ExamError('Sitting not found', 'not_found');
@@ -234,7 +238,8 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   }
   const blockOf = (format: ExamFormat, id: BlockId) => format.blocks.find((b) => b.id === id)!;
   const partDef = (format: ExamFormat, partId: string) => format.parts.find((p) => p.id === partId)!;
-  const aiReady = () => db.prepare('SELECT 1 FROM provider_connections WHERE is_active = 1').get() !== undefined;
+  // B12: the user's own AI key decides, never any active key in the database.
+  const aiReady = () => isAiAvailable(db, deps.userId);
   const listeningParts = (format: ExamFormat, block: ExamBlock) => block.partIds.map((id) => partDef(format, id)).filter((p) => p.taskType === 'audio_questions');
 
   function resultOf(format: ExamFormat, block: BlockId, parts: SittingPart[]): BlockResult {
@@ -298,7 +303,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     const result = { ...resultOf(format, row.block, partsOf(row)), retryAt, passRatio: block.passRatio, passBy: block.passBy ?? 'block' };
     if (result.passed) return result;
     const weak = parts.map((p) => ({ partId: p.partId, title: p.title, percent: p.points > 0 ? Math.round(((p.score ?? 0) / p.points) * 100) : 0 }));
-    const language = createProfileService(db).getProfile().uiLanguage;
+    const language = createProfileService(db, { userId: deps.userId }).getProfile().uiLanguage;
     const mistakes = createErrorLogService(db, { now: clock }).topMistakeItems({ since: new Date(row.started_at), track: format.track, level: format.level, language });
     return { ...result, focus: focusPoints(weak, mistakes) };
   }
@@ -385,8 +390,9 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     const parts: SittingPart[] = block.partIds.map((partId) => ({ partId, attemptId: null, submitted: false, score: null, maxScore: partDef(format, partId).points }));
     try {
       const info = db
-        .prepare('INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at, deadline_at, parts) VALUES (?, ?, ?, ?, ?, ?, ?)')
-        .run(examId, format.id, block.id, status, iso(now), iso(deadline), JSON.stringify(parts));
+        // Task 5 (B12): the sitting records its user, so the worker grades it with that user's key (sittingSweeper).
+        .prepare('INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at, deadline_at, parts) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+        .run(deps.userId, examId, format.id, block.id, status, iso(now), iso(deadline), JSON.stringify(parts));
       return requireRow(Number(info.lastInsertRowid));
     } catch (err) {
       // S4: another process started this block first; the open-sitting index refused the second row.
@@ -650,10 +656,12 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     writeObjective(attemptId, score, attempt.max_score, at, draft);
   }
 
-  function closeDue(formatId?: string): number {
+  // Task 5 (B12): only this user's sittings. Closing one starts its grading with this service's AI key, so another
+  // user's sitting must never be closed here; the worker closes those with their own user's service.
+  function closeDue(formatId: string): number {
     const rows = db
-      .prepare(`SELECT * FROM exam_sittings WHERE status IN ('preparing','in_progress') AND deadline_at <= ? ${formatId ? 'AND format_id = ?' : ''} ORDER BY id`)
-      .all(clock().toISOString(), ...(formatId ? [formatId] : [])) as SittingRow[];
+      .prepare(`SELECT * FROM exam_sittings WHERE status IN ('preparing','in_progress') AND deadline_at <= ? AND format_id = ? AND user_id = ? ORDER BY id`)
+      .all(clock().toISOString(), formatId, deps.userId) as SittingRow[];
     return rows.filter((row) => closeIfDue(row).status === 'grading').length;
   }
 
@@ -691,7 +699,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     const unlock = takeGradingLock(db, attemptId, clock());
     if (!unlock) return 'pending';
     try {
-      const grade = await gradeLetterPart(db, { format, part, set, answer }, { generate, now: clock });
+      const grade = await gradeLetterPart(db, { format, part, set, answer }, { userId: deps.userId, generate, now: clock });
       db.prepare(
         `UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = 0, finished_at = ?, answers = ?, result = ?, grading_started_at = NULL
          WHERE id = ? AND finished_at IS NULL`
@@ -789,12 +797,10 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     );
   }
 
-  // The worker: every grading sitting whose retry is due.
-  async function retryGrading(): Promise<void> {
-    const due = db
-      .prepare("SELECT id FROM exam_sittings WHERE status = 'grading' AND (next_grading_at IS NULL OR next_grading_at <= ?) ORDER BY id")
-      .all(clock().toISOString()) as { id: number }[];
-    for (const { id } of due) await gradeSitting(id);
+  // The worker (lib/levelExam/sittingSweeper.ts, B12): one sitting, by a service built for the sitting's own user.
+  function closeDueSitting(id: number): boolean {
+    const row = getRow(id);
+    return row !== undefined && closeIfDue(row).status === 'grading';
   }
 
   return {
@@ -809,9 +815,8 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     saveNotes,
     begin,
     finish,
-    closeDueSittings: () => closeDue(),
+    closeDueSitting,
     gradeSitting,
-    retryGrading,
   };
 }
 

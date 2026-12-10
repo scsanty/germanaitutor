@@ -1,6 +1,6 @@
 import type Database from 'better-sqlite3';
 import { createAudioService } from '../services/audioService';
-import { createExamSittingService } from '../services/examSittingService';
+import { closeDueSittings, retryGrading } from '../levelExam/sittingSweeper';
 import { createSpeechClipService } from '../services/speechClipService';
 import { createNotificationService } from '../services/notificationService';
 import { getSpeechProvider, getSpeechUrl } from '../speech/speechProvider';
@@ -69,10 +69,11 @@ export function startBackgroundWorker(getDb: () => Database.Database): void {
   });
   // Level exams (I8): sittings past their deadline (written, oral preparation, the 2 h oral expiry) are closed even
   // when nobody reads them, and grading sittings whose retry is due are graded again (S7).
+  // B12: each sitting is closed and graded by a service for its own user, with that user's AI key.
   const exams = createTick('exams', async () => {
-    const sittings = createExamSittingService(getDb());
-    sittings.closeDueSittings();
-    await sittings.retryGrading();
+    const db = getDb();
+    closeDueSittings(db);
+    await retryGrading(db);
   });
   const content = createTick('content', async () => {
     await runContentCheck(getDb());

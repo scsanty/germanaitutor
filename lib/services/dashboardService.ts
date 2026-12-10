@@ -12,10 +12,10 @@ export const ACTIVITY_DAYS = 84;
 const SKILL_ORDER: Skill[] = ['grammar', 'vocabulary', 'reading', 'listening', 'writing', 'speaking'];
 
 // Spec: Pages, Dashboard.
-export function createDashboardService(db: Database.Database, deps: { now?: () => Date; audio?: AudioAvailabilityDeps } = {}) {
+export function createDashboardService(db: Database.Database, deps: { userId: string; now?: () => Date; audio?: AudioAvailabilityDeps }) {
   const now = deps.now ?? (() => new Date());
-  const profiles = createProfileService(db);
-  const progress = createProgressService(db, { audio: deps.audio });
+  const profiles = createProfileService(db, { userId: deps.userId });
+  const progress = createProgressService(db, { userId: deps.userId, audio: deps.audio });
   const text = createContentText(db);
 
   async function getDashboard(): Promise<DashboardView> {

@@ -1,12 +1,13 @@
 import { describe, it, expect } from 'vitest';
 import { createDbClient } from '../db/client';
 import { isAiAvailable } from './aiService';
+import { testUser } from '@/test/users';
 
 function addConnection(db: ReturnType<typeof createDbClient>, values: { active: number; model: string | null; status: string }) {
   db.prepare(
-    `INSERT INTO provider_connections (provider_type, selected_model, is_active, last_validated_status)
-     VALUES ('ollama', ?, ?, ?)`
-  ).run(values.model, values.active, values.status);
+    `INSERT INTO provider_connections (user_id, provider_type, selected_model, is_active, last_validated_status)
+     VALUES (?, 'ollama', ?, ?, ?)`
+  ).run(testUser(db), values.model, values.active, values.status);
 }
 
 describe('isAiAvailable', () => {
@@ -23,7 +24,14 @@ describe('isAiAvailable', () => {
     for (const [connection, expected] of cases) {
       const db = createDbClient(':memory:');
       if (connection) addConnection(db, connection);
-      expect({ connection, available: isAiAvailable(db) }).toEqual({ connection, available: expected });
+      expect({ connection, available: isAiAvailable(db, testUser(db)) }).toEqual({ connection, available: expected });
     }
+  });
+
+  it("never counts another user's working key (BYOK)", () => {
+    const db = createDbClient(':memory:');
+    addConnection(db, { active: 1, model: 'm', status: 'valid' });
+    expect(isAiAvailable(db, testUser(db))).toBe(true);
+    expect(isAiAvailable(db, testUser(db, { id: 'ben' }))).toBe(false);
   });
 });

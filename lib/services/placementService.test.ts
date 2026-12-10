@@ -10,12 +10,13 @@ import type { SpeechProvider } from '../speech/speechProvider';
 import type { PlacementQuestion } from '../tutoring/placementExamFormat';
 import type { PlacementState } from '../tutoring/placementTypes';
 import { smallPlacementExam, rightAnswer, wrongAnswer } from '@/test/placementFixtures';
+import { testUser } from '@/test/users';
 
-function setup(exam: PlacementQuestion[] = smallPlacementExam(), deps?: PlacementDeps) {
+function setup(exam: PlacementQuestion[] = smallPlacementExam(), deps?: Omit<PlacementDeps, 'userId'>) {
   const db = createDbClient(':memory:');
-  const service = createPlacementService(db, deps ?? { gradeFreeText: vi.fn() });
+  const service = createPlacementService(db, { userId: testUser(db), ...(deps ?? { gradeFreeText: vi.fn() }) });
   service.replaceExam(exam);
-  return { db, service, profiles: createProfileService(db), exam };
+  return { db, service, profiles: createProfileService(db, { userId: testUser(db) }), exam };
 }
 
 // Answers questions in order, right for the first `rightCount` and wrong after,
@@ -37,7 +38,7 @@ async function answerInOrder(
 describe('placementService', () => {
   it('loads the bundled exam into an empty table and leaves an uploaded one alone', async () => {
     const db = createDbClient(':memory:');
-    const service = createPlacementService(db, { gradeFreeText: vi.fn() });
+    const service = createPlacementService(db, { userId: testUser(db), gradeFreeText: vi.fn() });
     const file = join(mkdtempSync(join(tmpdir(), 'gait-exam-')), 'exam.json');
     writeFileSync(file, JSON.stringify({ questions: smallPlacementExam() }));
 
@@ -325,7 +326,7 @@ describe('toPlacementErrorResponse', () => {
       const gradeFreeText = vi.fn().mockResolvedValue({ ok: true, result: 'correct', feedback: { en: 'Good.', de: 'Gut.' } });
       const db = createDbClient(':memory:');
       const clips = createSpeechClipService(db, { provider: { async transcribe() { return { text: 'Ich heiße Anna.', language: 'de', duration: 2, words: [] }; } } as unknown as SpeechProvider, dir: mkdtempSync(join(tmpdir(), 'gait-pl-clips-')) });
-      const service = createPlacementService(db, { gradeFreeText, speechUp, getSpeechClip: clips.getClip, deleteSpeechScope: clips.deleteScope });
+      const service = createPlacementService(db, { userId: testUser(db), gradeFreeText, speechUp, getSpeechClip: clips.getClip, deleteSpeechScope: clips.deleteScope });
       service.replaceExam(spokenExam);
       return { db, service, clips, gradeFreeText };
     }

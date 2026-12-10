@@ -7,7 +7,7 @@ import { buildTeilSetPrompt, parseTeilSetReply, type TeilSetContent } from '../e
 import { examFileProblems, examPartProblems, examSetId, type ExamFile } from '../levelExam/examFiles';
 import { isSetTaskType } from '../tasks/taskTypes';
 import type { ErrorCode } from '../tutoring/errorCodes';
-import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
+import { generateFor, type AiRequest, type AiResult } from './aiService';
 import { createAudioService } from './audioService';
 import { createNotificationService, type NotificationService } from './notificationService';
 
@@ -26,6 +26,9 @@ export class ExamContentError extends Error {
 }
 
 export interface ExamContentDeps {
+  // Task 5: the signed-in user (their AI key; Task 7 scopes the seen rows). null only for shared-content work with no
+  // user, such as loading the bundled sets at startup: AI generation then answers no_provider and uses no one's key.
+  userId: string | null;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   // The bundled exams folder; tests point it at a fixture.
@@ -103,8 +106,8 @@ async function mapLimit<T, R>(items: T[], limit: number, task: (item: T) => Prom
   return results;
 }
 
-export function createExamContentService(db: Database.Database, deps: ExamContentDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createExamContentService(db: Database.Database, deps: ExamContentDeps) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateFor(db, deps.userId, request));
   const now = () => (deps.now ?? (() => new Date()))().toISOString();
   const examsDir = deps.examsDir ?? defaultExamsDir();
   // B6: listening sets queue their transcript, or the audio route has no job and the part never plays.

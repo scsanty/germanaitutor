@@ -1,3 +1,4 @@
+import { testUser } from '@/test/users';
 import { describe, it, expect } from 'vitest';
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -95,11 +96,11 @@ describe('loadSeedIfNeeded', () => {
 
   it('never touches profile or memory_store data', () => {
     const db = createDbClient(':memory:');
-    db.prepare(`INSERT INTO profile (id, display_name) VALUES (1, 'Real User')`).run();
+    db.prepare(`INSERT INTO profile (user_id, display_name) VALUES (?, 'Real User')`).run(testUser(db));
     const seedDir = mkdtempSync(join(tmpdir(), 'gait-seed-'));
     writeSeedFile(seedDir, 'generic-a1.json', '1');
     loadSeedIfNeeded(db, seedDir);
-    const profile = db.prepare('SELECT display_name FROM profile WHERE id = 1').get() as any;
+    const profile = db.prepare('SELECT display_name FROM profile').get() as any;
     expect(profile.display_name).toBe('Real User');
   });
 

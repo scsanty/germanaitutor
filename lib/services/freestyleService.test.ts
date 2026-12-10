@@ -8,15 +8,16 @@ import { createDbClient } from '../db/client';
 import { createProfileService } from './profileService';
 import { createFreestyleService, FreestyleError, MAX_SETUP_VALUE_LENGTH } from './freestyleService';
 import type { AiRequest, AiResult } from './aiService';
+import { testUser } from '@/test/users';
 
 function setup(replies: string[]) {
   const db = createDbClient(':memory:');
-  createProfileService(db).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
+  createProfileService(db, { userId: testUser(db) }).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
   const generate = vi.fn(async () => {
     const text = replies.shift();
     return text === undefined ? { ok: false as const, error: 'No AI provider is set up', code: 'no_provider' as const } : { ok: true as const, text };
   });
-  return { db, generate, service: createFreestyleService(db, { generate, now: () => new Date('2026-09-29T10:00:00Z') }) };
+  return { db, generate, service: createFreestyleService(db, { userId: testUser(db), generate, now: () => new Date('2026-09-29T10:00:00Z') }) };
 }
 
 const conversationReply = JSON.stringify({
@@ -217,7 +218,7 @@ describe('freestyleService', () => {
     const db = createDbClient(':memory:');
     const pending: ((result: AiResult) => void)[] = [];
     const generate = vi.fn((_request: AiRequest) => new Promise<AiResult>((resolve) => pending.push(resolve)));
-    const service = createFreestyleService(db, { generate });
+    const service = createFreestyleService(db, { userId: testUser(db), generate });
     await service.start('free_writing', { level: 'A1', setup: {} });
     const turn = service.turn('free_writing', 'Ich bin müde.');
     const end = service.end('free_writing', {});
@@ -232,7 +233,7 @@ describe('freestyleService', () => {
     const db = createDbClient(':memory:');
     const pending: ((result: AiResult) => void)[] = [];
     const generate = vi.fn((_request: AiRequest) => new Promise<AiResult>((resolve) => pending.push(resolve)));
-    const service = createFreestyleService(db, { generate });
+    const service = createFreestyleService(db, { userId: testUser(db), generate });
     await service.start('free_writing', { level: 'A1', setup: {} });
     const end = service.end('free_writing', {});
     await expect(service.start('free_writing', { level: 'A1', setup: {} })).rejects.toMatchObject({ kind: 'busy', code: 'session_ending' });
@@ -284,7 +285,7 @@ describe('freestyleService: spoken conversation', () => {
     const render = vi.fn(opts.render ?? (async () => Buffer.from('ogg')));
     const provider = { render } as unknown as SpeechProvider;
     const clips = createSpeechClipService(base.db, { provider, dir });
-    const service = createFreestyleService(base.db, {
+    const service = createFreestyleService(base.db, { userId: testUser(base.db),
       generate: base.generate,
       now: () => new Date('2026-09-29T10:00:00Z'),
       provider,
