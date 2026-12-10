@@ -194,6 +194,22 @@ describe('speechClipService', () => {
     expect(tmpFiles()).toContain(`${held}.ogg`);
   });
 
+  // Task 7 (T5 rereview minor): the maintenance spans users; the per-user service never does.
+  it("sweeps every user's expired clips in one pass, and a user's deleteScope leaves another user's clips", () => {
+    const db = createDbClient(':memory:');
+    const old = (id: string) => createSpeechClipService(db, { userId: testUser(db, { id }), now: () => new Date(Date.now() - 7 * 3600_000) });
+    const annaOld = old('anna').savePartnerClip('placement', Buffer.from('OggS'), 'a');
+    const benOld = old('ben').savePartnerClip('placement', Buffer.from('OggS'), 'b');
+    const benNew = createSpeechClipService(db, { userId: 'ben' }).savePartnerClip('placement', Buffer.from('OggS'), 'b2');
+    expect(createSpeechClipService(db, { userId: 'anna' }).deleteScope('placement')).toBe(1);
+    expect(createSpeechClipService(db, { userId: 'ben' }).getClip(benOld)).not.toBeNull();
+    expect(createSpeechClipMaintenance(db).cleanupOlderThan(6)).toBe(1);
+    expect(createSpeechClipService(db, { userId: 'ben' }).getClip(benOld)).toBeNull();
+    expect(createSpeechClipService(db, { userId: 'ben' }).getClip(benNew)).not.toBeNull();
+    expect(tmpFiles()).toEqual([`${benNew}.ogg`]);
+    expect(createSpeechClipService(db, { userId: 'anna' }).getClip(annaOld)).toBeNull();
+  });
+
   it('cleanup works before the folder exists', () => {
     mkdirSync(dir, { recursive: true });
     expect(createSpeechClipMaintenance(createDbClient(':memory:')).cleanupOlderThan()).toBe(0);
