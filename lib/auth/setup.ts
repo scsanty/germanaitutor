@@ -2,6 +2,7 @@ import type Database from 'better-sqlite3';
 import { randomBytes } from 'node:crypto';
 import { hashPassword } from 'better-auth/crypto';
 import { getDb } from '@/lib/db/client';
+import { assignUnownedRows } from '@/lib/db/userScope';
 import { ROLES } from './roles';
 import { isEmail, MAX_NAME_LENGTH, MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH } from './rules';
 
@@ -61,7 +62,9 @@ export async function setupOwner(input: { email: unknown; password: unknown; nam
     );
     const addRole = db.prepare('INSERT INTO user_roles (user_id, role) VALUES (?, ?)');
     for (const role of ROLES) addRole.run(userId, role);
-    // Task 4: assign the existing single-learner data here (UPDATE <t> SET user_id = ? over PER_USER_TABLES).
+    // B7/B8: the single learner's data from before Accounts becomes the Owner's, in this same transaction, so a
+    // failure leaves neither an Owner nor half-assigned data. strict: a row that can't be given fails the setup.
+    assignUnownedRows(db, userId, { strict: true });
   }).immediate();
   return { userId, email };
 }

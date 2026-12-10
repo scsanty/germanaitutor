@@ -180,11 +180,13 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps = 
     };
   }
 
+  // Task 4 interim: the upserts name no conflict target, so the per-user key and the unowned-row key both count
+  // (Task 6 scopes them by user).
   function writeSrs(exerciseId: string, state: SrsState, at: string): void {
     db.prepare(
       `INSERT INTO exercise_srs_state (exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
        VALUES (?, ?, ?, ?, ?, ?)
-       ON CONFLICT(exercise_id) DO UPDATE SET repetitions = excluded.repetitions, ease_factor = excluded.ease_factor,
+       ON CONFLICT DO UPDATE SET repetitions = excluded.repetitions, ease_factor = excluded.ease_factor,
          interval_days = excluded.interval_days, next_due_at = excluded.next_due_at, updated_at = excluded.updated_at`
     ).run(exerciseId, state.repetitions, state.easeFactor, state.intervalDays, state.nextDueAt, at);
   }
@@ -215,7 +217,7 @@ export function createAttemptService(db: Database.Database, deps: AttemptDeps = 
   // Stored once and never revoked. The lesson's exercises enter review at this moment, and the
   // level may now be finished.
   function completeLesson(lessonId: string, level: CefrLevel, exerciseIds: string[], today: string, at: string): void {
-    db.prepare('INSERT INTO lesson_completions (lesson_id, completed_at) VALUES (?, ?) ON CONFLICT(lesson_id) DO NOTHING').run(
+    db.prepare('INSERT INTO lesson_completions (lesson_id, completed_at) VALUES (?, ?) ON CONFLICT DO NOTHING').run(
       lessonId,
       at
     );

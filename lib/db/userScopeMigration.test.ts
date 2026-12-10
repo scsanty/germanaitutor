@@ -1,0 +1,230 @@
+import { describe, it, expect, vi, afterEach } from 'vitest';
+import Database from 'better-sqlite3';
+import { runMigrations } from './schema';
+import { PER_USER_TABLES } from './userScope';
+import { setupOwner } from '@/lib/auth/setup';
+import { createTestUser } from '@/test/users';
+import { keyShape, openSingleUserDb, sequences, snapshotRows } from '@/test/singleUserDb';
+
+const OPEN_SITTING = "status IN ('preparing','in_progress','grading')";
+// B1: the keys that must hold per user. Every other per-user table has no unique key of its own.
+const KEYS: Record<string, { pk: string[]; uniques: string[] }> = {
+  profile: { pk: ['user_id'], uniques: ['id'] },
+  placement_session: { pk: ['user_id'], uniques: ['id'] },
+  placement_best_result: { pk: ['user_id'], uniques: ['id'] },
+  lesson_completions: { pk: ['user_id', 'lesson_id'], uniques: [] },
+  exercise_srs_state: { pk: ['user_id', 'exercise_id'], uniques: [] },
+  practice_seen: { pk: ['user_id', 'practice_exercise_id'], uniques: [] },
+  teil_seen: { pk: ['user_id', 'set_id'], uniques: [] },
+  level_clearances: { pk: ['user_id', 'track', 'level'], uniques: [] },
+  vocabulary_items: { pk: ['id'], uniques: ['user_id,lemma_key'] },
+  memory_store: { pk: ['id'], uniques: ['user_id,entity_type,entity_key'] },
+  freestyle_sessions: { pk: ['id'], uniques: ['user_id,mode'] },
+  milestone_testouts: { pk: ['id'], uniques: ["user_id,milestone_id WHERE status = 'in_progress'"] },
+  exam_sittings: { pk: ['id'], uniques: [`user_id,format_id,block WHERE ${OPEN_SITTING}`] },
+  certificates: { pk: ['id'], uniques: ['user_id,level'] },
+};
+
+// The interim NULL-bucket indexes (Task 4 → end of Task 7) are left out: they go with the NOT NULL step.
+const finalKeys = (db: Database.Database, table: string) => {
+  const shape = keyShape(db, table);
+  return { pk: shape.pk, uniques: shape.uniques.filter((u) => !u.endsWith('user_id IS NULL')) };
+};
+const userIdColumn = (db: Database.Database, table: string) =>
+  (db.prepare(`PRAGMA table_info(${table})`).all() as { name: string; notnull: number }[]).find((c) => c.name === 'user_id');
+const schemaSql = (db: Database.Database) =>
+  db.prepare("SELECT type, name, sql FROM sqlite_master WHERE name NOT LIKE 'sqlite_autoindex%' ORDER BY name").all();
+const count = (db: Database.Database, sql: string, ...args: unknown[]) => (db.prepare(sql).get(...args) as { n: number }).n;
+
+afterEach(() => vi.restoreAllMocks());
+
+describe('PER_USER_TABLES', () => {
+  it('lists the 23 per-user tables of preflight B1: every one but freestyle_messages, scoped through its session', () => {
+    expect([...PER_USER_TABLES].sort()).toEqual(
+      [
+        'profile', 'provider_connections', 'provider_usage', 'memory_store', 'lesson_attempts', 'lesson_completions',
+        'exercise_srs_state', 'lesson_chat_messages', 'milestone_testouts', 'placement_session', 'placement_best_result',
+        'practice_seen', 'freestyle_sessions', 'vocabulary_items', 'vocabulary_srs_state', 'vocabulary_answers', 'teil_seen',
+        'teil_attempts', 'exam_sittings', 'level_clearances', 'certificates', 'speech_clips', 'error_log',
+      ].sort(),
+    );
+  });
+});
+
+describe('a fresh install', () => {
+  it('creates every per-user table with a nullable user_id, the per-user keys, and the user index on sittings', () => {
+    const db = new Database(':memory:');
+    runMigrations(db);
+    for (const table of PER_USER_TABLES) expect(userIdColumn(db, table), table).toMatchObject({ notnull: 0 });
+    expect(userIdColumn(db, 'freestyle_messages')).toBeUndefined();
+    for (const [table, keys] of Object.entries(KEYS)) expect(finalKeys(db, table), table).toEqual(keys);
+    const userIndex = db.prepare("SELECT sql FROM sqlite_master WHERE name = 'idx_exam_sittings_user'").get() as { sql: string };
+    expect(userIndex.sql).toMatch(/exam_sittings\(user_id, format_id, block, status\)/);
+    const sql = schemaSql(db);
+    runMigrations(db);
+    expect(schemaSql(db)).toEqual(sql);
+  });
+
+  it('stays nullable while there are no users, however often it starts', () => {
+    const db = new Database(':memory:');
+    runMigrations(db);
+    runMigrations(db);
+    for (const table of PER_USER_TABLES) expect(userIdColumn(db, table), table).toMatchObject({ notnull: 0 });
+  });
+});
+
+describe('an existing single-learner database', () => {
+  const ALL = [...PER_USER_TABLES, 'freestyle_messages'];
+
+  it('keeps every row and id, rebuilds every per-user key, and reuses no AUTOINCREMENT id', () => {
+    const db = openSingleUserDb();
+    for (const table of ALL) expect(count(db, `SELECT COUNT(*) AS n FROM ${table}`), table).toBeGreaterThan(0);
+    const before = snapshotRows(db, ALL);
+    const seqBefore = sequences(db);
+    runMigrations(db);
+    expect(snapshotRows(db, ALL)).toEqual(before);
+    for (const table of PER_USER_TABLES) {
+      expect(count(db, `SELECT COUNT(*) AS n FROM ${table} WHERE user_id IS NOT NULL`), table).toBe(0);
+    }
+    for (const [table, keys] of Object.entries(KEYS)) expect(finalKeys(db, table), table).toEqual(keys);
+    expect(db.prepare("SELECT 1 FROM sqlite_master WHERE name = 'idx_exam_sittings_user'").get()).toBeDefined();
+    const seqAfter = sequences(db);
+    for (const [table, seq] of Object.entries(seqBefore)) expect(seqAfter[table], table).toBe(seq);
+    // A new row in a rebuilt AUTOINCREMENT table continues above the old high-water mark.
+    const item = db.prepare("INSERT INTO vocabulary_items (lemma, lemma_key, meaning_en, source, status, created_at) VALUES ('Baum', 'baum', 'tree', 'manual', 'learning', 'now')").run();
+    expect(Number(item.lastInsertRowid)).toBe(seqBefore.vocabulary_items + 1);
+    const memory = db.prepare("INSERT INTO memory_store (entity_type, entity_key, value) VALUES ('t', 'k2', '2')").run();
+    expect(Number(memory.lastInsertRowid)).toBe(seqBefore.memory_store + 1);
+    expect(db.pragma('foreign_key_check')).toEqual([]);
+    expect(db.pragma('foreign_keys', { simple: true })).toBe(1);
+  });
+
+  it('migrates once: a second start changes nothing', () => {
+    const db = openSingleUserDb();
+    runMigrations(db);
+    const sql = schemaSql(db);
+    const rows = snapshotRows(db, ALL);
+    runMigrations(db);
+    expect(schemaSql(db)).toEqual(sql);
+    expect(snapshotRows(db, ALL)).toEqual(rows);
+  });
+
+  it('gives every row to the Owner at setup, in the same transaction', async () => {
+    const db = openSingleUserDb();
+    runMigrations(db);
+    const { userId } = await setupOwner({ email: 'anna@example.com', password: 'a long password', name: 'Anna' }, db);
+    for (const table of PER_USER_TABLES) {
+      expect(count(db, `SELECT COUNT(*) AS n FROM ${table}`), table).toBeGreaterThan(0);
+      expect(count(db, `SELECT COUNT(*) AS n FROM ${table} WHERE user_id IS NOT ? OR user_id IS NULL`, userId), table).toBe(0);
+    }
+    expect(db.prepare('SELECT display_name, active_level FROM profile WHERE user_id = ?').get(userId)).toEqual({ display_name: 'Anna', active_level: 'B1' });
+  });
+
+  it('rolls the Owner back when the assignment fails', async () => {
+    const db = openSingleUserDb();
+    runMigrations(db);
+    db.exec(`CREATE TRIGGER no_assign BEFORE UPDATE OF user_id ON error_log BEGIN SELECT RAISE(ABORT, 'boom'); END;`);
+    await expect(setupOwner({ email: 'anna@example.com', password: 'a long password', name: 'Anna' }, db)).rejects.toThrow('boom');
+    expect(count(db, 'SELECT COUNT(*) AS n FROM "user"')).toBe(0);
+    expect(count(db, 'SELECT COUNT(*) AS n FROM profile WHERE user_id IS NOT NULL')).toBe(0);
+  });
+});
+
+describe('the NOT NULL step at the next start', () => {
+  const ownerDb = async () => {
+    const db = openSingleUserDb();
+    runMigrations(db);
+    const { userId } = await setupOwner({ email: 'anna@example.com', password: 'a long password', name: 'Anna' }, db);
+    return { db, userId };
+  };
+
+  it('makes user_id NOT NULL in every per-user table, keeping rows, keys and high-water marks, once', async () => {
+    const { db, userId } = await ownerDb();
+    const ALL = [...PER_USER_TABLES, 'freestyle_messages'];
+    const rows = snapshotRows(db, ALL);
+    const seq = sequences(db);
+    runMigrations(db);
+    for (const table of PER_USER_TABLES) {
+      expect(userIdColumn(db, table), table).toMatchObject({ notnull: 1 });
+      expect(count(db, `SELECT COUNT(*) AS n FROM ${table} WHERE user_id IS NOT ?`, userId), table).toBe(0);
+      expect(keyShape(db, table).uniques.filter((u) => u.endsWith('user_id IS NULL')), table).toEqual([]);
+    }
+    expect(snapshotRows(db, ALL)).toEqual(rows);
+    expect(sequences(db)).toEqual(seq);
+    for (const [table, keys] of Object.entries(KEYS)) expect(keyShape(db, table), table).toEqual(keys);
+    for (const name of ['idx_lesson_attempts_exercise', 'idx_vocab_answers_day', 'idx_speech_clips_scope', 'idx_exam_sittings_format', 'idx_error_log_created']) {
+      expect(db.prepare('SELECT 1 FROM sqlite_master WHERE name = ?').get(name), name).toBeDefined();
+    }
+    expect(() => db.prepare("INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('l2', 'now')").run()).toThrow(/NOT NULL/);
+    expect(() => db.prepare("INSERT INTO error_log (source, category, wrong, \"right\", created_at) VALUES ('lesson', 'g', 'a', 'b', 'now')").run()).toThrow(/NOT NULL/);
+    expect(db.pragma('foreign_key_check')).toEqual([]);
+    const sql = schemaSql(db);
+    runMigrations(db);
+    expect(schemaSql(db)).toEqual(sql);
+  });
+
+  it('gives rows left without a user to their parent row’s user, then to the earliest Owner, with a warning', async () => {
+    const { db, userId } = await ownerDb();
+    const other = await createTestUser(db, { roles: ['student'] });
+    db.prepare("INSERT INTO vocabulary_items (user_id, lemma, lemma_key, meaning_en, source, status, created_at) VALUES (?, 'Tisch', 'tisch', 'table', 'manual', 'learning', 'now')").run(other.id);
+    const item = (db.prepare("SELECT id FROM vocabulary_items WHERE lemma_key = 'tisch'").get() as { id: number }).id;
+    db.prepare("INSERT INTO vocabulary_answers (item_id, rating, answered_on, answered_at) VALUES (?, 'knew', 'd', 'now')").run(item);
+    db.prepare("INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('l2', 'now')").run();
+    // A stray row that duplicates one the Owner already has: the Owner's own row wins.
+    db.prepare("INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('l1', 'stray')").run();
+    const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
+    runMigrations(db);
+    expect(db.prepare('SELECT user_id FROM vocabulary_answers WHERE item_id = ?').get(item)).toEqual({ user_id: other.id });
+    expect(db.prepare('SELECT lesson_id, user_id, completed_at FROM lesson_completions ORDER BY lesson_id').all()).toEqual([
+      { lesson_id: 'l1', user_id: userId, completed_at: 'now' },
+      { lesson_id: 'l2', user_id: userId, completed_at: 'now' },
+    ]);
+    expect(warn).toHaveBeenCalled();
+    expect(warn.mock.calls.flat().join(' ')).toMatch(/lesson_completions/);
+  });
+});
+
+describe('per-user keys', () => {
+  it('let two users hold the same lesson, review, word, set, clearance, seen item, memory and open sittings', async () => {
+    const db = new Database(':memory:');
+    runMigrations(db);
+    db.exec(`INSERT INTO milestones (id, track, level, title) VALUES ('m1', 'generic', 'A1', 'M');
+      INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('l1', 'generic', 'A1', 'grammar', 'L');
+      INSERT INTO exercises (id, lesson_id, type, content) VALUES ('e1', 'l1', 'multiple_choice', '{}');
+      INSERT INTO practice_exercises (id, lesson_id, type, content, created_at) VALUES ('p1', 'l1', 'multiple_choice', '{}', 'now');
+      INSERT INTO teil_sets (id, format_id, part_id, status, content, created_at) VALUES ('s1', 'telc_b1', 'lesen_1', 'starter', '{}', 'now');
+      INSERT INTO exams (id, format_id, kind, review_status, created_at) VALUES ('x1', 'telc_b1', 'reserved', 'approved', 'now');`);
+    const inserts = [
+      "INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES (?, 'l1', 'now')",
+      "INSERT INTO exercise_srs_state (user_id, exercise_id, next_due_at, updated_at) VALUES (?, 'e1', 'now', 'now')",
+      "INSERT INTO practice_seen (user_id, practice_exercise_id, served_at) VALUES (?, 'p1', 'now')",
+      "INSERT INTO teil_seen (user_id, set_id, seen_at) VALUES (?, 's1', 'now')",
+      "INSERT INTO level_clearances (user_id, track, level, cleared_at) VALUES (?, 'telc', 'B1', 'now')",
+      "INSERT INTO vocabulary_items (user_id, lemma, lemma_key, meaning_en, source, status, created_at) VALUES (?, 'Haus', 'haus', 'house', 'manual', 'learning', 'now')",
+      "INSERT INTO memory_store (user_id, entity_type, entity_key, value) VALUES (?, 't', 'k', '1')",
+      "INSERT INTO freestyle_sessions (user_id, mode, level, started_at) VALUES (?, 'conversation', 'A1', 'now')",
+      "INSERT INTO milestone_testouts (user_id, milestone_id, status, exercise_ids, started_at) VALUES (?, 'm1', 'in_progress', '[]', 'now')",
+      "INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at) VALUES (?, 'x1', 'telc_b1', 'written', 'in_progress', 'now')",
+      "INSERT INTO certificates (user_id, id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES (?, ? || '-c', 'B1', 'n', 'now', 1, 1, 'j')",
+      "INSERT INTO placement_best_result (user_id, score, max_score, placed_level, stop_reason, taken_at) VALUES (?, 1, 2, 'A1', 'finished', 'now')",
+    ];
+    const a = await createTestUser(db);
+    const b = await createTestUser(db);
+    for (const sql of inserts) {
+      const args = (id: string) => (sql.includes("? || '-c'") ? [id, id] : [id]);
+      db.prepare(sql).run(...args(a.id));
+      expect(() => db.prepare(sql).run(...args(b.id)), sql).not.toThrow();
+      expect(() => db.prepare(sql).run(...args(b.id).map((v, i) => (i === 1 ? `${v}x` : v))), sql).toThrow(/UNIQUE/);
+    }
+    // createTestUser gave each a profile row; a second one for the same user is refused.
+    expect(count(db, 'SELECT COUNT(*) AS n FROM profile WHERE user_id IN (?, ?)', a.id, b.id)).toBe(2);
+    expect(() => db.prepare('INSERT INTO profile (user_id) VALUES (?)').run(a.id)).toThrow(/UNIQUE/);
+  });
+
+  it('createTestUser gives the user a profile row named after them', async () => {
+    const db = new Database(':memory:');
+    runMigrations(db);
+    const user = await createTestUser(db, { name: 'Ben' });
+    expect(db.prepare('SELECT display_name FROM profile WHERE user_id = ?').get(user.id)).toEqual({ display_name: 'Ben' });
+  });
+});

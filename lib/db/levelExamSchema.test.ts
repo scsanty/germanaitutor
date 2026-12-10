@@ -23,11 +23,11 @@ describe('level exam schema on a fresh database', () => {
     expect(columnsOf(db, 'exams')).toEqual(['id', 'format_id', 'kind', 'review_status', 'version', 'source', 'created_at']);
     expect(columnsOf(db, 'exam_sittings')).toEqual([
       'id', 'exam_id', 'format_id', 'block', 'status', 'started_at', 'deadline_at', 'finished_at',
-      'notes', 'score', 'max_score', 'parts', 'grading_attempts', 'next_grading_at',
+      'notes', 'score', 'max_score', 'parts', 'grading_attempts', 'next_grading_at', 'user_id',
     ]);
-    expect(columnsOf(db, 'level_clearances')).toEqual(['track', 'level', 'cleared_at']);
+    expect(columnsOf(db, 'level_clearances')).toEqual(['user_id', 'track', 'level', 'cleared_at']);
     expect(columnsOf(db, 'certificates')).toEqual([
-      'id', 'level', 'holder_name', 'issued_at', 'written_percent', 'oral_percent', 'credential_jwt',
+      'id', 'level', 'holder_name', 'issued_at', 'written_percent', 'oral_percent', 'credential_jwt', 'user_id',
     ]);
     expect(columnsOf(db, 'teil_sets')).toContain('exam_id');
   });
@@ -64,10 +64,11 @@ describe('level exam schema on a fresh database', () => {
     addSitting(db, 'written', 'passed');
   });
 
+  // Accounts (B1): per user; rows not yet given to a user keep the single-learner key (lib/db/userScopeMigration.test.ts).
   it('keys level clearances by track and level', () => {
     const db = createDbClient(':memory:');
-    db.prepare("INSERT INTO level_clearances VALUES ('telc', 'B1', 'now')").run();
-    expect(() => db.prepare("INSERT INTO level_clearances VALUES ('telc', 'B1', 'later')").run()).toThrow(/UNIQUE/);
+    db.prepare("INSERT INTO level_clearances (track, level, cleared_at) VALUES ('telc', 'B1', 'now')").run();
+    expect(() => db.prepare("INSERT INTO level_clearances (track, level, cleared_at) VALUES ('telc', 'B1', 'later')").run()).toThrow(/UNIQUE/);
   });
 
   it('accepts exam attempts alongside practice and mock ones, and nothing else', () => {

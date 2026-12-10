@@ -117,8 +117,9 @@ export function createTeilSetService(db: Database.Database, deps: TeilSetDeps = 
   const enqueueAudio = (set: TeilSetContent) => audio.enqueueFromContent(set.taskType, set.content);
 
   const getRow = (id: string) => db.prepare('SELECT * FROM teil_sets WHERE id = ?').get(id) as SetRow | undefined;
+  // Task 4 interim: no conflict target, so the per-user key and the unowned-row key both count (Task 7 scopes it).
   const markSeen = (id: string) =>
-    db.prepare('INSERT INTO teil_seen (set_id, seen_at) VALUES (?, ?) ON CONFLICT(set_id) DO UPDATE SET seen_at = excluded.seen_at').run(id, now());
+    db.prepare('INSERT INTO teil_seen (set_id, seen_at) VALUES (?, ?) ON CONFLICT DO UPDATE SET seen_at = excluded.seen_at').run(id, now());
   const poolId = (formatId: string, partId: string) => `${formatId}__${partId}__p${randomSuffix()}`;
   const served = (row: { id: string; content: string }) => {
     markSeen(row.id);

@@ -27,11 +27,12 @@ function rowToEntity(row: Row): MemoryEntity {
 }
 
 export function createMemoryStore(db: Database.Database) {
+  // Task 4 interim: no conflict target, so the per-user key and the unowned-row key both count (Task 5 scopes it).
   function setEntity(entityType: string, entityKey: string, value: unknown, updatedByProvider?: string): void {
     db.prepare(
       `INSERT INTO memory_store (entity_type, entity_key, value, updated_by_provider, updated_at)
        VALUES (?, ?, ?, ?, datetime('now'))
-       ON CONFLICT(entity_type, entity_key) DO UPDATE SET
+       ON CONFLICT DO UPDATE SET
          value = excluded.value, updated_by_provider = excluded.updated_by_provider, updated_at = excluded.updated_at`
     ).run(entityType, entityKey, JSON.stringify(value), updatedByProvider ?? null);
   }

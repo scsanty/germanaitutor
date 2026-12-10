@@ -236,12 +236,13 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
       const tomorrow = addDays(localDate(now()), 1);
       const proven = new Set(answers.filter((a) => a.result === 'correct').map((a) => a.exerciseId));
       const lessonIds = gating.milestones.find((m) => m.id === milestoneId)!.lessonIds.filter((id) => !gating.isDone(id));
+      // Task 4 interim: no conflict target, so the per-user key and the unowned-row key both count (Task 6 scopes it).
       const complete = db.prepare(
-        "INSERT INTO lesson_completions (lesson_id, completed_at, source) VALUES (?, ?, 'testout') ON CONFLICT(lesson_id) DO NOTHING"
+        "INSERT INTO lesson_completions (lesson_id, completed_at, source) VALUES (?, ?, 'testout') ON CONFLICT DO NOTHING"
       );
       const schedule = db.prepare(
         `INSERT INTO exercise_srs_state (exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
-         VALUES (?, 0, ?, 1, ?, ?) ON CONFLICT(exercise_id) DO NOTHING`
+         VALUES (?, 0, ?, 1, ?, ?) ON CONFLICT DO NOTHING`
       );
       // B1: a vocabulary-lesson flashcard enters the deck instead of the Daily Queue.
       // Writing and Speaking: a letter task or a spoken response never enters review.
