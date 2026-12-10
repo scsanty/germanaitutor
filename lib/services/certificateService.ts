@@ -75,9 +75,9 @@ export function createCertificateService(db: Database.Database, deps: Certificat
     return row ? toCertificate(row) : null;
   }
 
-  // Every certificate of every user, newest first: the Owner's admin list only (Task 7 renames it listAll, with emails).
-  function list(): Certificate[] {
-    return (db.prepare('SELECT * FROM certificates ORDER BY issued_at DESC, id').all() as Row[]).map(toCertificate);
+  // The user's own certificates, newest first (Profile → Exams).
+  function mine(): Certificate[] {
+    return (db.prepare('SELECT * FROM certificates WHERE user_id = ? ORDER BY issued_at DESC, id').all(deps.userId) as Row[]).map(toCertificate);
   }
 
   function byLevel(level: CefrLevel): Certificate | null {
@@ -163,7 +163,31 @@ export function createCertificateService(db: Database.Database, deps: Certificat
 
   const verifyUrl = (id: string) => `${publicBaseUrl(db)}/badges/verify/${id}`;
 
-  return { get, list, issueIfEligible, issuable, regenerate, verifyUrl };
+  return { get, mine, issueIfEligible, issuable, regenerate, verifyUrl };
 }
 
 export type CertificateService = ReturnType<typeof createCertificateService>;
+
+export type AdminCertificate = Certificate & { userId: string; email: string | null };
+
+// Task 7: the Owner's admin view across every user, kept apart from the per-user service so a student route can't
+// reach it. Callers must hold the owner role (app/api/admin/exams/certificates).
+export function createCertificateAdmin(db: Database.Database) {
+  // Every certificate of every user, newest first, with its holder's account email.
+  function listAll(): AdminCertificate[] {
+    const rows = db
+      .prepare('SELECT c.*, u.email AS email FROM certificates c LEFT JOIN "user" u ON u.id = c.user_id ORDER BY c.issued_at DESC, c.id')
+      .all() as (Row & { user_id: string; email: string | null })[];
+    return rows.map((r) => ({ ...toCertificate(r), userId: r.user_id, email: r.email }));
+  }
+
+  // Any user's certificate by id, for the Owner's PDF link.
+  function getAny(id: string): Certificate | null {
+    const row = db.prepare('SELECT * FROM certificates WHERE id = ?').get(id) as Row | undefined;
+    return row ? toCertificate(row) : null;
+  }
+
+  const verifyUrl = (id: string) => `${publicBaseUrl(db)}/badges/verify/${id}`;
+
+  return { listAll, getAny, verifyUrl };
+}

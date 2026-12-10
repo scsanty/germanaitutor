@@ -10,6 +10,7 @@ import type { ExamFile } from '@/lib/levelExam/examFiles';
 
 vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
 import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
+import { testUser } from '@/test/users';
 import { GET as list, PUT as upload } from './route';
 import { GET as view, PATCH as review } from './[id]/route';
 import { GET as exportExam } from './[id]/export/route';
@@ -123,8 +124,9 @@ describe('/api/admin/exams', () => {
   });
 
   it('lists the certificates with their links, never the signed credential', async () => {
+    testUser(getDb(), { id: 'anna' });
     getDb()
-      .prepare("INSERT INTO certificates (id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES ('c-1', 'B1', 'Anna', '2026-12-01T10:00:00.000Z', 81, 74, 'jwt')")
+      .prepare("INSERT INTO certificates (user_id, id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES ('anna', 'c-1', 'B1', 'Anna', '2026-12-01T10:00:00.000Z', 81, 74, 'jwt')")
       .run();
     const body = await (await certificates()).json();
     expect(body).toEqual([
@@ -132,10 +134,11 @@ describe('/api/admin/exams', () => {
         id: 'c-1',
         level: 'B1',
         holderName: 'Anna',
+        email: 'anna@example.com',
         issuedAt: '2026-12-01T10:00:00.000Z',
         writtenPercent: 81,
         oralPercent: 74,
-        pdfUrl: '/api/certificates/c-1/pdf',
+        pdfUrl: '/api/admin/exams/certificates/c-1/pdf',
         verifyUrl: 'http://localhost:3000/badges/verify/c-1',
       },
     ]);
