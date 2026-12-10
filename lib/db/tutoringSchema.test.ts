@@ -3,19 +3,20 @@ import Database from 'better-sqlite3';
 import { createDbClient } from './client';
 import { runMigrations } from './schema';
 import { reconcileExercises } from '../curriculum-admin/exerciseReconciliation';
+import { testUser } from '@/test/users';
 
 function seedProgress(db: Database.Database) {
   db.exec(`
     INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('a1-l1', 'generic', 'A1', 'grammar', 'L1');
     INSERT INTO exercises (id, lesson_id, type, content) VALUES
       ('a1-l1__ex1', 'a1-l1', 'fill_blank', '{"textWithBlank":"___","correctAnswer":"ja"}');
-    INSERT INTO lesson_attempts (exercise_id, lesson_id, source, result, answer_text, answered_at, answered_on)
-      VALUES ('a1-l1__ex1', 'a1-l1', 'lesson', 'correct', 'ja', '2026-09-24T10:00:00.000Z', '2026-09-24');
-    INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('a1-l1', '2026-09-24T10:00:00.000Z');
-    INSERT INTO exercise_srs_state (exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
-      VALUES ('a1-l1__ex1', 1, 2.5, 3, '2026-09-27', '2026-09-24T10:00:00.000Z');
-    INSERT INTO lesson_chat_messages (lesson_id, exercise_id, role, content, created_at)
-      VALUES ('a1-l1', 'a1-l1__ex1', 'user', 'Why?', '2026-09-24T10:00:00.000Z');
+    INSERT INTO lesson_attempts (user_id, exercise_id, lesson_id, source, result, answer_text, answered_at, answered_on)
+      VALUES ('test-user', 'a1-l1__ex1', 'a1-l1', 'lesson', 'correct', 'ja', '2026-09-24T10:00:00.000Z', '2026-09-24');
+    INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES ('test-user', 'a1-l1', '2026-09-24T10:00:00.000Z');
+    INSERT INTO exercise_srs_state (user_id, exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
+      VALUES ('test-user', 'a1-l1__ex1', 1, 2.5, 3, '2026-09-27', '2026-09-24T10:00:00.000Z');
+    INSERT INTO lesson_chat_messages (user_id, lesson_id, exercise_id, role, content, created_at)
+      VALUES ('test-user', 'a1-l1', 'a1-l1__ex1', 'user', 'Why?', '2026-09-24T10:00:00.000Z');
   `);
 }
 
@@ -26,6 +27,7 @@ function count(db: Database.Database, table: string): number {
 describe('tutoring progress tables', () => {
   it('deleting an exercise removes its attempts and schedule and untags its chat messages', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     seedProgress(db);
     db.prepare("DELETE FROM exercises WHERE id = 'a1-l1__ex1'").run();
     expect(count(db, 'lesson_attempts')).toBe(0);
@@ -36,6 +38,7 @@ describe('tutoring progress tables', () => {
 
   it('deleting a lesson removes all of its progress and its chat', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     seedProgress(db);
     db.prepare("DELETE FROM lessons WHERE id = 'a1-l1'").run();
     for (const table of ['lesson_attempts', 'lesson_completions', 'exercise_srs_state', 'lesson_chat_messages']) {
@@ -45,12 +48,13 @@ describe('tutoring progress tables', () => {
 
   it('rejects an attempt from an unknown source', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     seedProgress(db);
     expect(() =>
       db
         .prepare(
-          `INSERT INTO lesson_attempts (exercise_id, lesson_id, source, result, answered_at, answered_on)
-           VALUES ('a1-l1__ex1', 'a1-l1', 'freestyle', 'correct', 'x', '2026-09-24')`
+          `INSERT INTO lesson_attempts (user_id, exercise_id, lesson_id, source, result, answered_at, answered_on)
+           VALUES ('test-user', 'a1-l1__ex1', 'a1-l1', 'freestyle', 'correct', 'x', '2026-09-24')`
         )
         .run()
     ).toThrow();
@@ -60,6 +64,7 @@ describe('tutoring progress tables', () => {
 describe('admin exercise edits', () => {
   it('editing an exercise in place keeps its attempts and schedule; removing it drops them without failing', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     seedProgress(db);
     reconcileExercises(db, 'a1-l1', [
       { id: 'a1-l1__ex1', type: 'fill_blank', content: { textWithBlank: 'Ich ___ hier.', correctAnswer: 'bin' } },

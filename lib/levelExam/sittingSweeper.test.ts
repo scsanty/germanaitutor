@@ -3,6 +3,7 @@ import { describe, it, expect, vi } from 'vitest';
 import { createDbClient } from '../db/client';
 import { testUser } from '@/test/users';
 import { closeDueSittings, retryGrading } from './sittingSweeper';
+import { rebuildTable } from '../db/userScopeMigration';
 
 // B12 / Review Focus 5: the worker sweep hands each sitting to a service built for that sitting's own user.
 function setup() {
@@ -28,6 +29,12 @@ describe('sittingSweeper', () => {
     const a = insert.run(anna, 'written', 'in_progress', '2026-09-30T09:00:00.000Z', null).lastInsertRowid;
     const b = insert.run(ben, 'oral', 'preparing', '2026-09-30T09:59:00.000Z', null).lastInsertRowid;
     insert.run(ben, 'written', 'in_progress', '2026-09-30T11:00:00.000Z', null); // not due yet
+    // An upgraded database keeps a nullable user_id until setup and the NOT NULL step (B8); a fresh one refuses NULL.
+    expect(() => insert.run(null, 'written', 'in_progress', '2026-09-30T09:00:00.000Z', null)).toThrow(/NOT NULL/);
+    const sql = (db.prepare("SELECT sql FROM sqlite_master WHERE name = 'exam_sittings'").get() as { sql: string }).sql;
+    db.pragma('foreign_keys = OFF');
+    rebuildTable(db, 'exam_sittings', sql.replace('user_id TEXT NOT NULL', 'user_id TEXT'));
+    db.pragma('foreign_keys = ON');
     insert.run(null, 'written', 'in_progress', '2026-09-30T09:00:00.000Z', null); // no user: no key may grade it
     const warn = vi.spyOn(console, 'warn').mockImplementation(() => {});
     expect(closeDueSittings(db, { now, serviceFor })).toBe(2);

@@ -52,10 +52,12 @@ describe('PER_USER_TABLES', () => {
 });
 
 describe('a fresh install', () => {
-  it('creates every per-user table with a nullable user_id, the per-user keys, and the user index on sittings', () => {
+  // B8, end of Task 7: a fresh install is NOT NULL from its CREATE TABLE statements; only an older database's ALTERed
+  // columns start nullable (controller ruling: USER_ID_COLUMN stays nullable).
+  it('creates every per-user table with user_id NOT NULL, the per-user keys, and the user index on sittings', () => {
     const db = new Database(':memory:');
     runMigrations(db);
-    for (const table of PER_USER_TABLES) expect(userIdColumn(db, table), table).toMatchObject({ notnull: 0 });
+    for (const table of PER_USER_TABLES) expect(userIdColumn(db, table), table).toMatchObject({ notnull: 1 });
     expect(userIdColumn(db, 'freestyle_messages')).toBeUndefined();
     for (const [table, keys] of Object.entries(KEYS)) expect(finalKeys(db, table), table).toEqual(keys);
     const userIndex = db.prepare("SELECT sql FROM sqlite_master WHERE name = 'idx_exam_sittings_user'").get() as { sql: string };
@@ -65,11 +67,14 @@ describe('a fresh install', () => {
     expect(schemaSql(db)).toEqual(sql);
   });
 
-  it('stays nullable while there are no users, however often it starts', () => {
+  it('has no interim unowned-row indexes, refuses a row without a user, and a later start changes nothing', () => {
     const db = new Database(':memory:');
     runMigrations(db);
+    const sql = schemaSql(db);
+    expect(db.prepare("SELECT name FROM sqlite_master WHERE name LIKE 'idx_unowned_%'").all()).toEqual([]);
+    expect(() => db.prepare("INSERT INTO level_clearances (track, level, cleared_at) VALUES ('telc', 'B1', 'now')").run()).toThrow(/NOT NULL/);
     runMigrations(db);
-    for (const table of PER_USER_TABLES) expect(userIdColumn(db, table), table).toMatchObject({ notnull: 0 });
+    expect(schemaSql(db)).toEqual(sql);
   });
 });
 
@@ -146,7 +151,7 @@ describe("Task 5: profile's interim singleton id", () => {
     const sql = (db.prepare("SELECT sql FROM sqlite_master WHERE name = 'profile'").get() as { sql: string }).sql;
     expect(sql).not.toMatch(/\bid INTEGER/);
     db.pragma('foreign_keys = OFF');
-    db.exec(`DROP TABLE profile; ${sql.replace(/(user_id TEXT PRIMARY KEY[^,]*,)/, '$1\n      id INTEGER UNIQUE CHECK (id = 1),')}`);
+    db.exec(`DROP TABLE profile; ${sql.replace(/(user_id TEXT (?:NOT NULL )?PRIMARY KEY[^,]*,)/, '$1\n      id INTEGER UNIQUE CHECK (id = 1),')}`);
     db.pragma('foreign_keys = ON');
     const { id } = await createTestUser(db, { name: 'Anna' });
     db.prepare('UPDATE profile SET id = 1, active_level = ? WHERE user_id = ?').run('B1', id);
@@ -338,7 +343,7 @@ describe("Task 6: the placement tables' interim singleton id", () => {
     const withId = (table: string) => {
       const sql = (db.prepare('SELECT sql FROM sqlite_master WHERE name = ?').get(table) as { sql: string }).sql;
       expect(sql).not.toMatch(/\bid INTEGER/);
-      db.exec(`DROP TABLE ${table}; ${sql.replace(/(user_id TEXT PRIMARY KEY[^,]*,)/, '$1\n      id INTEGER UNIQUE CHECK (id = 1),')}`);
+      db.exec(`DROP TABLE ${table}; ${sql.replace(/(user_id TEXT (?:NOT NULL )?PRIMARY KEY[^,]*,)/, '$1\n      id INTEGER UNIQUE CHECK (id = 1),')}`);
     };
     db.pragma('foreign_keys = OFF');
     withId('placement_session');

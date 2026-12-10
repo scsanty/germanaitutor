@@ -13,6 +13,7 @@ import { createSpeechClipMaintenance, createSpeechClipService, SpeechClipError, 
 // A service on a fresh database, for its test user.
 function freshClips(deps: Omit<Parameters<typeof createSpeechClipService>[1], 'userId'>) {
   const db = createDbClient(':memory:');
+  testUser(db);
   return createSpeechClipService(db, { userId: testUser(db), ...deps });
 }
 
@@ -49,6 +50,7 @@ describe('speechClipService', () => {
 
   it('transcribes with the admin model and stores a student clip (file and row)', async () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const provider = fakeProvider();
     const service = createSpeechClipService(db, { userId: testUser(db), provider });
     expect((await service.transcribeForScope('lesson:l1', Buffer.from('audio'), 'audio/webm;codecs=opus')).text).toBe('Guten Tag');
@@ -69,6 +71,7 @@ describe('speechClipService', () => {
 
   it('keeps nothing when the provider fails, and maps the failures', async () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const run = (err: Error) => createSpeechClipService(db, { userId: testUser(db), provider: fakeProvider(async () => { throw err; }) }).transcribeForScope('lesson:l1', Buffer.from('a'), 'audio/webm');
     const caught = async (err: Error) => run(err).catch((e) => e);
 
@@ -88,6 +91,7 @@ describe('speechClipService', () => {
 
   it('refuses an invalid scope, an empty recording, a finished Teil attempt and a missing placement session', async () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const service = createSpeechClipService(db, { userId: testUser(db), provider: fakeProvider() });
     await expect(service.transcribeForScope('bogus', Buffer.from('a'), 'audio/webm')).rejects.toMatchObject({ kind: 'bad_request' });
     await expect(service.transcribeForScope('placement', Buffer.from('a'), 'audio/webm')).rejects.toMatchObject({ kind: 'bad_request' });
@@ -130,6 +134,7 @@ describe('speechClipService', () => {
 
   it('deleteScope removes the rows and files of that scope only', async () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const service = createSpeechClipService(db, { userId: testUser(db), provider: fakeProvider() });
     await service.transcribeForScope('lesson:l1', Buffer.from('a'), 'audio/webm');
     service.savePartnerClip('lesson:l1', Buffer.from('OggS'), 'x');
@@ -142,6 +147,7 @@ describe('speechClipService', () => {
 
   it('cleanupOlderThan(6) removes a clip made 7 h ago, keeps a new one, and sweeps old orphan files', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const hoursAgo = (h: number) => () => new Date(Date.now() - h * 3600_000);
     const old = createSpeechClipService(db, { userId: testUser(db), now: hoursAgo(7) }).savePartnerClip('placement', Buffer.from('OggS'), 'old');
     const recent = createSpeechClipService(db, { userId: testUser(db), now: hoursAgo(5) }).savePartnerClip('placement', Buffer.from('OggS'), 'recent');
@@ -166,11 +172,12 @@ describe('speechClipService', () => {
   // Level exams (fix round 1): a grading sitting's clips outlive the 6 h sweep, for at most 48 h after the block.
   it('keeps the clips of an exam sitting in grading for up to 48 h after it ended, and no longer', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     db.prepare("INSERT INTO exams (id, format_id, kind, review_status, created_at) VALUES ('telc-b1__x1', 'telc-b1', 'reserved', 'approved', '2026-01-01T00:00:00Z')").run();
     // One open sitting per format and block (the index), so each case uses its own format.
     const sitting = (formatId: string, status: string, endedHoursAgo: number, attemptId: number) =>
       db
-        .prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at, finished_at, parts) VALUES ('telc-b1__x1', ?, 'oral', ?, ?, ?, ?)")
+        .prepare("INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at, finished_at, parts) VALUES ('test-user', 'telc-b1__x1', ?, 'oral', ?, ?, ?, ?)")
         .run(formatId, status, new Date(Date.now() - (endedHoursAgo + 1) * 3600_000).toISOString(), new Date(Date.now() - endedHoursAgo * 3600_000).toISOString(), JSON.stringify([{ partId: 'sprechen-1', attemptId, submitted: true, score: null, maxScore: 15 }]));
     sitting('telc-b1', 'grading', 7, 11); // held
     sitting('goethe-b1', 'grading', 49, 12); // past the 48 h bound

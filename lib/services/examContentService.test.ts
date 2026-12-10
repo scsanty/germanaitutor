@@ -46,6 +46,7 @@ function replyByPart(failFirst: string[] = []) {
 
 function setup(opts: { dir?: string; generate?: ReturnType<typeof replyByPart> } = {}) {
   const db = createDbClient(':memory:');
+  testUser(db);
   const notify = { info: vi.fn(async () => {}) };
   const generate = opts.generate ?? replyByPart();
   let clock = 0;
@@ -126,7 +127,7 @@ describe('examContentService.loadBundled', () => {
     service.loadBundled();
     db.prepare("UPDATE teil_sets SET content = '{}' WHERE id = 'telc-b1__x1__lesen-1'").run();
     const sitting = db
-      .prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at) VALUES ('telc-b1__x1', 'telc-b1', 'written', 'in_progress', 'now')")
+      .prepare("INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at) VALUES ('test-user', 'telc-b1__x1', 'telc-b1', 'written', 'in_progress', 'now')")
       .run().lastInsertRowid;
     writeFileSync(join(dir, 'telc-b1', 'telc-b1__x1.json'), JSON.stringify({ ...v1, version: '2' }));
     for (const status of ['in_progress', 'grading']) {
@@ -169,6 +170,7 @@ describe('examContentService.loadBundled', () => {
   it('is part of the bundled seeds', async () => {
     const { loadBundledSeeds } = await import('./bundledSeeds');
     const db = createDbClient(':memory:');
+    testUser(db);
     loadBundledSeeds(db);
     expect(examRow(db, 'telc-b1__x1')?.kind).toBe('reserved');
   });
@@ -251,7 +253,7 @@ describe('examContentService admin calls', () => {
     service.loadBundled();
     const gen = await service.generateExam('telc-b1');
     db.prepare(
-      "INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at) VALUES ('telc-b1__x1', 'telc-b1', 'written', 'failed', '2026-12-01T10:00:00.000Z')"
+      "INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at) VALUES ('test-user', 'telc-b1__x1', 'telc-b1', 'written', 'failed', '2026-12-01T10:00:00.000Z')"
     ).run();
     const list = service.list('telc-b1');
     expect(list.map((e) => e.id)).toEqual(['telc-b1__x1', gen]);

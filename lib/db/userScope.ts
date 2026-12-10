@@ -31,9 +31,22 @@ export const PER_USER_TABLES = [
 
 export type PerUserTable = (typeof PER_USER_TABLES)[number];
 
-// The column as every per-user table declares it. Nullable until the NOT NULL step (B8); deleting the user deletes
-// the row. The text is matched by enforceUserIdNotNull, so keep it identical everywhere.
+// The column as every per-user table of an older database gains it (ALTER TABLE ... ADD COLUMN, and the B1 rebuilds).
+// Nullable until the NOT NULL step (B8): an old database's rows have no user until setup gives them to the Owner, and
+// SQLite can't add a NOT NULL column without a default. Deleting the user deletes the row. The text is matched by
+// enforceUserIdNotNull, so keep it identical everywhere. Controller ruling (Task 7): this stays nullable.
 export const USER_ID_COLUMN = 'user_id TEXT REFERENCES "user"(id) ON DELETE CASCADE';
+
+// B8, end of Task 7: a fresh database creates every per-user table with user_id NOT NULL from the start (CREATE TABLE
+// only; an existing table is never touched by IF NOT EXISTS, and its upgrade goes through USER_ID_COLUMN).
+export const FRESH_USER_ID_COLUMN = 'user_id TEXT NOT NULL REFERENCES "user"(id) ON DELETE CASCADE';
+
+// The same NOT NULL rewrite enforceUserIdNotNull applies to an existing table, for a CREATE TABLE statement.
+export function withUserIdNotNull(ddl: string): string {
+  const out = ddl.replace(/\buser_id TEXT (?!NOT NULL)/, 'user_id TEXT NOT NULL ');
+  if (out === ddl) throw new Error('Unexpected user_id definition; cannot make it NOT NULL');
+  return out;
+}
 
 // B8: child tables take their user from the parent row first.
 const PARENTS: { child: PerUserTable; parent: PerUserTable; key: string }[] = [

@@ -101,8 +101,9 @@ describe('/api/admin/exams', () => {
   });
 
   it('replaces an exam from YAML, reporting its sittings, and refuses a new reserved exam', async () => {
+    testUser(getDb());
     getDb()
-      .prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at) VALUES (?, 'telc-b1', 'written', 'failed', '2026-12-01T10:00:00.000Z')")
+      .prepare("INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at) VALUES ('test-user', ?, 'telc-b1', 'written', 'failed', '2026-12-01T10:00:00.000Z')")
       .run(X1);
     const file = (await (await view(new Request('http://localhost'), ctx(X1))).json()) as ExamFile;
     const res = await upload(json('PUT', { format: 'yaml', text: stringifyYaml(file) }));

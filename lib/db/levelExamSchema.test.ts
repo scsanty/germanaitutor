@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import Database from 'better-sqlite3';
 import { createDbClient } from './client';
 import { runMigrations } from './schema';
+import { testUser } from '@/test/users';
 
 const columnsOf = (db: Database.Database, table: string) =>
   (db.prepare(`PRAGMA table_info(${table})`).all() as { name: string }[]).map((c) => c.name);
@@ -12,14 +13,18 @@ const addExam = (db: Database.Database, id = 'telc-b1__x1') =>
   db.prepare("INSERT INTO exams (id, format_id, kind, review_status, created_at) VALUES (?, 'telc-b1', 'reserved', 'approved', 'now')").run(id);
 const addSitting = (db: Database.Database, block: string, status: string) =>
   db
-    .prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at) VALUES ('telc-b1__x1', 'telc-b1', ?, ?, 'now')")
+    .prepare("INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at) VALUES ('test-user', 'telc-b1__x1', 'telc-b1', ?, ?, 'now')")
     .run(block, status);
+// An old teil_attempts table (before Accounts) has no user_id yet; a fresh one requires it.
 const addAttempt = (db: Database.Database, kind: string) =>
-  db.prepare("INSERT INTO teil_attempts (format_id, part_id, kind, started_at) VALUES ('telc-b1', 'lesen-1', ?, 'now')").run(kind);
+  (db.prepare('PRAGMA table_info(teil_attempts)').all() as { name: string }[]).some((c) => c.name === 'user_id')
+    ? db.prepare("INSERT INTO teil_attempts (user_id, format_id, part_id, kind, started_at) VALUES (?, 'telc-b1', 'lesen-1', ?, 'now')").run(testUser(db), kind)
+    : db.prepare("INSERT INTO teil_attempts (format_id, part_id, kind, started_at) VALUES ('telc-b1', 'lesen-1', ?, 'now')").run(kind);
 
 describe('level exam schema on a fresh database', () => {
   it('has the exam tables with their columns', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     expect(columnsOf(db, 'exams')).toEqual(['id', 'format_id', 'kind', 'review_status', 'version', 'source', 'created_at']);
     expect(columnsOf(db, 'exam_sittings')).toEqual([
       'id', 'exam_id', 'format_id', 'block', 'status', 'started_at', 'deadline_at', 'finished_at',
@@ -34,6 +39,7 @@ describe('level exam schema on a fresh database', () => {
 
   it('defaults an exam to version 1 from the bundle, and checks kind, review status and source', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     addExam(db);
     expect(db.prepare('SELECT version, source FROM exams').get()).toEqual({ version: '1', source: 'bundled' });
     expect(() => db.prepare("INSERT INTO exams (id, format_id, kind, review_status, created_at) VALUES ('a', 'telc-b1', 'mock', 'approved', 'now')").run()).toThrow();
@@ -46,6 +52,7 @@ describe('level exam schema on a fresh database', () => {
 
   it('checks a sitting’s block and status, references its exam, and counts grading attempts from 0', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     expect(() => addSitting(db, 'written', 'in_progress')).toThrow(/FOREIGN KEY/);
     addExam(db);
     addSitting(db, 'written', 'passed');
@@ -56,6 +63,7 @@ describe('level exam schema on a fresh database', () => {
 
   it('allows one open sitting per format and block (preparing, in progress or grading)', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     addExam(db);
     addSitting(db, 'written', 'grading');
     for (const status of ['preparing', 'in_progress', 'grading']) expect(() => addSitting(db, 'written', status)).toThrow(/UNIQUE/);
@@ -67,12 +75,14 @@ describe('level exam schema on a fresh database', () => {
   // Accounts (B1): per user; rows not yet given to a user keep the single-learner key (lib/db/userScopeMigration.test.ts).
   it('keys level clearances by track and level', () => {
     const db = createDbClient(':memory:');
-    db.prepare("INSERT INTO level_clearances (track, level, cleared_at) VALUES ('telc', 'B1', 'now')").run();
-    expect(() => db.prepare("INSERT INTO level_clearances (track, level, cleared_at) VALUES ('telc', 'B1', 'later')").run()).toThrow(/UNIQUE/);
+    testUser(db);
+    db.prepare("INSERT INTO level_clearances (user_id, track, level, cleared_at) VALUES ('test-user', 'telc', 'B1', 'now')").run();
+    expect(() => db.prepare("INSERT INTO level_clearances (user_id, track, level, cleared_at) VALUES ('test-user', 'telc', 'B1', 'later')").run()).toThrow(/UNIQUE/);
   });
 
   it('accepts exam attempts alongside practice and mock ones, and nothing else', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     for (const kind of ['practice', 'mock', 'exam']) addAttempt(db, kind);
     expect(() => addAttempt(db, 'quiz')).toThrow(/CHECK/);
   });

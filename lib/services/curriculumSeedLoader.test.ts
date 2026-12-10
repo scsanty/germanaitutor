@@ -56,6 +56,7 @@ function writeSeedFile(
 describe('loadSeedIfNeeded', () => {
   it('loads seed data into an empty DB and records the seed version', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const seedDir = mkdtempSync(join(tmpdir(), 'gait-seed-'));
     writeSeedFile(seedDir, 'generic-a1.json', '1');
 
@@ -70,6 +71,7 @@ describe('loadSeedIfNeeded', () => {
 
   it('does nothing when the bundled seed version matches what is already loaded', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const seedDir = mkdtempSync(join(tmpdir(), 'gait-seed-'));
     writeSeedFile(seedDir, 'generic-a1.json', '1');
     loadSeedIfNeeded(db, seedDir);
@@ -83,6 +85,7 @@ describe('loadSeedIfNeeded', () => {
 
   it('upserts changed content when the seed version is newer', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const seedDir = mkdtempSync(join(tmpdir(), 'gait-seed-'));
     writeSeedFile(seedDir, 'generic-a1.json', '1');
     loadSeedIfNeeded(db, seedDir);
@@ -96,6 +99,7 @@ describe('loadSeedIfNeeded', () => {
 
   it('never touches profile or memory_store data', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     db.prepare(`INSERT INTO profile (user_id, display_name) VALUES (?, 'Real User')`).run(testUser(db));
     const seedDir = mkdtempSync(join(tmpdir(), 'gait-seed-'));
     writeSeedFile(seedDir, 'generic-a1.json', '1');
@@ -106,6 +110,7 @@ describe('loadSeedIfNeeded', () => {
 
   it('loads lessons from different tracks independently, without touching lesson_track_overrides', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const seedDir = mkdtempSync(join(tmpdir(), 'gait-seed-'));
     writeSeedFile(seedDir, 'generic-a1.json', '1', {
       withMilestones: false,
@@ -169,6 +174,7 @@ function v3(version: string, milestones: { id: string; rank: number; lessonIds: 
 describe('loadSeedIfNeeded (format v3)', () => {
   it('replaces the track+level structure: moves lessons, shelves unlisted ones, never deletes Unsorted', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     loadSeedIfNeeded(db, seedDir({ 'a.json': v3('1', [{ id: 'm1', rank: 1, lessonIds: ['l1', 'l2'] }], ['l1', 'l2']) }));
     db.exec(`INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('admin-m', 'generic', 'A1', 'Mine', 5);
       INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('mine', 'generic', 'A1', 'grammar', 'Mine');
@@ -191,6 +197,7 @@ describe('loadSeedIfNeeded (format v3)', () => {
 
   it('rejects a file whose German fields or instructions are incomplete, naming the file and the item', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const seed = v3('1', [{ id: 'm1', rank: 1, lessonIds: ['l1'] }], ['l1']);
     seed.lessons[0].titleDe = '';
     expect(() => loadSeedIfNeeded(db, seedDir({ 'bad.json': seed }))).toThrow('bad.json: lesson l1: German title is required');
@@ -207,6 +214,7 @@ describe('loadSeedIfNeeded (format v3)', () => {
 
   it('rejects a practice exercise that carries an instruction', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const seed = v3('1', [{ id: 'm1', rank: 1, lessonIds: ['l1'] }], ['l1']);
     (seed as any).practice = [
       { id: 'l1__px1', lessonId: 'l1', type: 'fill_blank', content: { textWithBlank: 'Ich ___.', correctAnswer: 'bin', instruction: { en: 'Fill in.', de: 'Ergänze.' } } },
@@ -216,6 +224,7 @@ describe('loadSeedIfNeeded (format v3)', () => {
 
   it('stores the German fields', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const seed = v3('1', [{ id: 'm1', rank: 1, lessonIds: ['l1'] }], ['l1']);
     seed.lessons[0] = { ...seed.lessons[0], explanation: 'E', explanationDe: 'D', examples: ['a'], examplesDe: ['b'] } as any;
     loadSeedIfNeeded(db, seedDir({ 'a.json': seed }));
@@ -229,6 +238,7 @@ describe('loadSeedIfNeeded (format v3)', () => {
 
   it('rejects a v1 file by name and changes nothing', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const v1 = { seedVersion: '9', track: 'generic', level: 'A1', milestones: [], lessons: [], exercises: [], prerequisites: [] };
     expect(() => loadSeedIfNeeded(db, seedDir({ 'old.json': v1 }))).toThrow(/old\.json uses format none; this app needs format 3 \(bilingual milestones and lessons\)/);
     expect(db.prepare('SELECT COUNT(*) AS n FROM milestones').get()).toEqual({ n: 0 });
@@ -265,6 +275,7 @@ describe('loadSeedIfNeeded exercise conversion', () => {
 
   it('removes seed exercises that left the file, with their attempts, and keeps completions and admin exercises', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const dir = mkdtempSync(join(tmpdir(), 'gait-seed-'));
     write(dir, '1', [
       { id: 'l1__ex0', type: 'multiple_choice', content: mc('A?') },
@@ -273,9 +284,9 @@ describe('loadSeedIfNeeded exercise conversion', () => {
     loadSeedIfNeeded(db, dir);
     db.exec(`
       INSERT INTO exercises (id, lesson_id, type, content) VALUES ('l1__ex-ab12', 'l1', 'multiple_choice', '{"question":"Admin?","options":["ja","nein"],"correctIndex":0}');
-      INSERT INTO lesson_attempts (exercise_id, lesson_id, source, result, answer_text, answered_at, answered_on)
-        VALUES ('l1__ex0', 'l1', 'lesson', 'correct', 'ja', '2026-09-24T10:00:00.000Z', '2026-09-24');
-      INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('l1', '2026-09-24T10:00:00.000Z');
+      INSERT INTO lesson_attempts (user_id, exercise_id, lesson_id, source, result, answer_text, answered_at, answered_on)
+        VALUES ('test-user', 'l1__ex0', 'l1', 'lesson', 'correct', 'ja', '2026-09-24T10:00:00.000Z', '2026-09-24');
+      INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES ('test-user', 'l1', '2026-09-24T10:00:00.000Z');
     `);
 
     write(dir, '2', [{ id: 'l1__ex2', type: 'audio_questions', content: audio }]);
@@ -291,6 +302,7 @@ describe('loadSeedIfNeeded exercise conversion', () => {
 
   it('updates the type of an exercise that keeps its id', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const dir = mkdtempSync(join(tmpdir(), 'gait-seed-'));
     write(dir, '1', [{ id: 'l1__ex1', type: 'multiple_choice', content: mc('A?') }]);
     loadSeedIfNeeded(db, dir);

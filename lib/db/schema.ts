@@ -1,7 +1,7 @@
 import type Database from 'better-sqlite3';
 import { lessonCardLemma, upsertLegacyLessonCard } from '../deck/lessonCards';
 import { createAuthTables } from './authSchema';
-import { USER_ID_COLUMN } from './userScope';
+import { FRESH_USER_ID_COLUMN, withUserIdNotNull } from './userScope';
 import { enforceUserIdNotNull, migrateUserScope } from './userScopeMigration';
 import { REKEYED_TABLES } from './userScopeSchema';
 
@@ -359,7 +359,7 @@ function createTablesIfMissing(db: Database.Database): void {
       last_validated_at TEXT,
       last_error TEXT,
       created_at TEXT NOT NULL DEFAULT (datetime('now')),
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
 
     CREATE TABLE IF NOT EXISTS provider_usage (
@@ -368,7 +368,7 @@ function createTablesIfMissing(db: Database.Database): void {
       date TEXT NOT NULL,
       request_count INTEGER NOT NULL DEFAULT 0,
       token_count INTEGER NOT NULL DEFAULT 0,
-      ${USER_ID_COLUMN},
+      ${FRESH_USER_ID_COLUMN},
       UNIQUE(connection_id, date)
     );
 
@@ -471,7 +471,7 @@ function createTablesIfMissing(db: Database.Database): void {
       ai_feedback TEXT,
       answered_at TEXT NOT NULL,
       answered_on TEXT NOT NULL,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_lesson_attempts_exercise ON lesson_attempts(exercise_id);
     CREATE INDEX IF NOT EXISTS idx_lesson_attempts_lesson ON lesson_attempts(lesson_id);
@@ -484,7 +484,7 @@ function createTablesIfMissing(db: Database.Database): void {
       role TEXT NOT NULL CHECK (role IN ('user','assistant')),
       content TEXT NOT NULL,
       created_at TEXT NOT NULL,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_lesson_chat_lesson ON lesson_chat_messages(lesson_id);
 
@@ -498,7 +498,7 @@ function createTablesIfMissing(db: Database.Database): void {
       max_score REAL,
       started_at TEXT NOT NULL,
       finished_at TEXT,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
 
     CREATE TABLE IF NOT EXISTS practice_exercises (
@@ -519,7 +519,7 @@ function createTablesIfMissing(db: Database.Database): void {
       setup TEXT NOT NULL DEFAULT '{}',
       started_at TEXT NOT NULL,
       ending INTEGER NOT NULL DEFAULT 0,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
 
     CREATE TABLE IF NOT EXISTS freestyle_messages (
@@ -535,14 +535,14 @@ function createTablesIfMissing(db: Database.Database): void {
       item_id INTEGER PRIMARY KEY REFERENCES vocabulary_items(id) ON DELETE CASCADE,
       repetitions INTEGER NOT NULL, ease_factor REAL NOT NULL, interval_days REAL NOT NULL,
       next_due_at TEXT NOT NULL, updated_at TEXT NOT NULL,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE TABLE IF NOT EXISTS vocabulary_answers (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       item_id INTEGER NOT NULL REFERENCES vocabulary_items(id) ON DELETE CASCADE,
       rating TEXT NOT NULL CHECK (rating IN ('knew','sort_of','didnt_know')),
       answered_on TEXT NOT NULL, answered_at TEXT NOT NULL,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_vocab_answers_day ON vocabulary_answers(answered_on);
 
@@ -564,7 +564,7 @@ function createTablesIfMissing(db: Database.Database): void {
       started_at TEXT NOT NULL, finished_at TEXT,
       answers TEXT,
       grading_started_at TEXT, result TEXT,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE TABLE IF NOT EXISTS teil_bundle_meta (
       format_id TEXT NOT NULL, part_id TEXT NOT NULL, version TEXT NOT NULL,
@@ -604,7 +604,7 @@ function createTablesIfMissing(db: Database.Database): void {
       category TEXT NOT NULL,
       wrong TEXT NOT NULL, "right" TEXT NOT NULL,
       created_at TEXT NOT NULL,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_error_log_created ON error_log(created_at);
 
@@ -617,7 +617,7 @@ function createTablesIfMissing(db: Database.Database): void {
       transcript TEXT,
       words TEXT,
       created_at TEXT NOT NULL,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_speech_clips_scope ON speech_clips(scope);
 
@@ -645,7 +645,7 @@ function createTablesIfMissing(db: Database.Database): void {
       score REAL, max_score REAL, parts TEXT,
       grading_attempts INTEGER NOT NULL DEFAULT 0,
       next_grading_at TEXT,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_exam_sittings_format ON exam_sittings(format_id, block, status);
     CREATE TABLE IF NOT EXISTS certificates (
@@ -653,11 +653,12 @@ function createTablesIfMissing(db: Database.Database): void {
       level TEXT NOT NULL, holder_name TEXT NOT NULL, issued_at TEXT NOT NULL,
       written_percent REAL NOT NULL, oral_percent REAL NOT NULL,
       credential_jwt TEXT NOT NULL,
-      ${USER_ID_COLUMN}
+      ${FRESH_USER_ID_COLUMN}
     );
   `);
   // The per-user tables whose key includes user_id (B1). Their per-user indexes come from migrateUserScope.
-  for (const ddl of Object.values(REKEYED_TABLES)) db.exec(ddl);
+  // B8: fresh tables are NOT NULL from the start; REKEYED_TABLES itself stays nullable for rebuilding older tables.
+  for (const ddl of Object.values(REKEYED_TABLES)) db.exec(withUserIdNotNull(ddl));
 }
 
 // Level exams (S3): an exam's parts are teil_attempts rows of kind 'exam', so the kind CHECK is rebuilt once
