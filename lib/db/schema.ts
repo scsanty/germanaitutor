@@ -1,5 +1,6 @@
 import type Database from 'better-sqlite3';
 import { lessonCardLemma, upsertLessonCard } from '../deck/lessonCards';
+import { createAuthTables } from './authSchema';
 
 /**
  * The `lessons` table gained required `track`/`concept_id` columns when the curriculum
@@ -330,6 +331,8 @@ function migrateProfilePreferences(db: Database.Database): void {
 }
 
 function createTablesIfMissing(db: Database.Database): void {
+  // Accounts first: later per-user tables reference "user"(id).
+  createAuthTables(db);
   db.exec(`
     CREATE TABLE IF NOT EXISTS profile (
       id INTEGER PRIMARY KEY CHECK (id = 1),

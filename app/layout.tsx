@@ -10,6 +10,7 @@ import { PreferencesProvider } from '@/components/providers/PreferencesProvider'
 import { ShellProvider } from '@/components/shell/ShellContext';
 import { AppShell } from '@/components/shell/AppShell';
 import { ensureBundledSeeds } from '@/lib/services/bundledSeeds';
+import { getCurrentUser } from '@/lib/auth/session';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' });
 const nunito = Nunito({ subsets: ['latin'], weight: ['600', '700', '800', '900'], variable: '--font-nunito', display: 'swap' });
@@ -32,13 +33,16 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   const locale = await getLocale();
   const messages = await getMessages();
   const timeZone = await getTimeZone();
+  // The shell's user menu; null when signed out (the auth pages render without the shell).
+  const current = await getCurrentUser();
+  const user = current ? { name: current.name, email: current.email } : null;
   return (
     <html lang={locale} data-theme={profile.theme} className={`${inter.variable} ${nunito.variable}`}>
       <body>
         <NextIntlClientProvider locale={locale} messages={messages} timeZone={timeZone}>
           <PreferencesProvider initial={{ theme: profile.theme, soundEnabled: profile.soundEnabled }}>
             <ShellProvider>
-              <AppShell>{children}</AppShell>
+              <AppShell user={user}>{children}</AppShell>
             </ShellProvider>
           </PreferencesProvider>
         </NextIntlClientProvider>

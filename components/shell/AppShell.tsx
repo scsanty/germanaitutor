@@ -7,10 +7,13 @@ import { useTranslations } from 'next-intl';
 import { Logo } from '@/components/brand/Logo';
 import { useMediaQuery } from '@/hooks/useMediaQuery';
 import { navFor, type NavItem } from '@/lib/nav/navItems';
+import { UserMenu, type ShellUser } from '@/components/auth/UserMenu';
 import { cn } from '@/lib/utils';
 import { useShell } from './ShellContext';
 
-const BARE_ROUTES = ['/onboarding', '/admin/login'];
+// S7: the auth and legal pages render without the shell (and without its due-count fetches, which need a session).
+// /admin/login goes with the admin password in Task 5.
+const BARE_ROUTES = ['/onboarding', '/admin/login', '/login', '/signup', '/setup', '/verify-email', '/privacy', '/impressum'];
 
 type BadgeCounts = Record<NonNullable<NavItem['badge']>, number | null>;
 
@@ -69,7 +72,7 @@ function NavLink({ item, counts, showLabel, className }: { item: NavItem; counts
 
 // Spec: Shell and Navigation. Phone: top bar + floating buttons + bottom bar (thumb zone).
 // Tablet: icon sidebar. Desktop: labelled sidebar. Hidden in focus mode and on bare routes.
-export function AppShell({ children }: { children: ReactNode }) {
+export function AppShell({ children, user = null }: { children: ReactNode; user?: ShellUser | null }) {
   const pathname = usePathname();
   const { focus } = useShell();
   const desktop = useMediaQuery('(min-width: 1024px)');
@@ -103,6 +106,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               .map((item) => (
                 <NavLink key={item.id} item={item} counts={counts} showLabel={desktop} />
               ))}
+            {user && <UserMenu user={user} showLabel={desktop} />}
           </div>
         </nav>
       )}
@@ -112,9 +116,12 @@ export function AppShell({ children }: { children: ReactNode }) {
             {/* 7.5rem wide is 4rem tall at the logo's 860:460 ratio. */}
             <Logo className="w-[7.5rem]" title="NaDoch!" />
           </Link>
-          {navFor('top').map((item) => (
-            <NavLink key={item.id} item={item} counts={counts} showLabel={false} />
-          ))}
+          <div className="flex items-center gap-1">
+            {navFor('top').map((item) => (
+              <NavLink key={item.id} item={item} counts={counts} showLabel={false} />
+            ))}
+            {user && <UserMenu user={user} />}
+          </div>
         </header>
       )}
       <main className={cn('flex-1', !hidden && (wide ? 'px-6 py-6' : 'px-4 pt-4 pb-32'))}>{children}</main>

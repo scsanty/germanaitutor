@@ -769,5 +769,40 @@
     "inviteTitle": "Leg die NaDoch!-Prüfung auf diesem Niveau ab, um Zertifikat und Abzeichen zu erhalten",
     "inviteCta": "Zur NaDoch!-Prüfung {level}",
     "backToExam": "Zurück zur Prüfung"
+  },
+  "auth": {
+    "login": {
+      "title": "Anmelden",
+      "intro": "Willkommen zurück bei NaDoch!",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "submit": "Anmelden",
+      "submitting": "Anmeldung läuft…",
+      "invalid": "E-Mail oder Passwort ist falsch.",
+      "failed": "Die Anmeldung ist fehlgeschlagen. Bitte versuch es noch einmal."
+    },
+    "setup": {
+      "title": "NaDoch! einrichten",
+      "intro": "Lege das Owner-Konto an. Der Owner betreibt dieses NaDoch! und lädt alle anderen ein. Der bisherige Lernfortschritt hier wird dir zugeordnet.",
+      "name": "Name",
+      "email": "E-Mail",
+      "password": "Passwort",
+      "confirm": "Passwort bestätigen",
+      "passwordHint": "Mindestens {min} Zeichen.",
+      "submit": "Owner-Konto anlegen",
+      "submitting": "Wird angelegt…",
+      "passwordTooShort": "Das Passwort braucht mindestens {min} Zeichen.",
+      "mismatch": "Die Passwörter stimmen nicht überein.",
+      "invalidEmail": "Gib eine gültige E-Mail-Adresse ein.",
+      "nameRequired": "Gib deinen Namen ein.",
+      "done": "Die Einrichtung ist schon erledigt. Melde dich stattdessen an.",
+      "failed": "Die Einrichtung ist fehlgeschlagen. Bitte versuch es noch einmal.",
+      "toLogin": "Zur Anmeldung"
+    },
+    "menu": {
+      "label": "Konto",
+      "signOut": "Abmelden",
+      "signingOut": "Abmeldung läuft…"
+    }
   }
 }

@@ -769,5 +769,40 @@
     "inviteTitle": "Take the NaDoch! exam at this level for your certificate and badge",
     "inviteCta": "Go to the NaDoch! {level} exam",
     "backToExam": "Back to the exam"
+  },
+  "auth": {
+    "login": {
+      "title": "Sign in",
+      "intro": "Welcome back to NaDoch!",
+      "email": "Email",
+      "password": "Password",
+      "submit": "Sign in",
+      "submitting": "Signing in…",
+      "invalid": "Wrong email or password.",
+      "failed": "Sign-in failed. Please try again."
+    },
+    "setup": {
+      "title": "Set up NaDoch!",
+      "intro": "Create the Owner account. The Owner runs this NaDoch! and invites everyone else. Any learning progress already here becomes yours.",
+      "name": "Name",
+      "email": "Email",
+      "password": "Password",
+      "confirm": "Confirm password",
+      "passwordHint": "At least {min} characters.",
+      "submit": "Create Owner account",
+      "submitting": "Creating…",
+      "passwordTooShort": "The password needs at least {min} characters.",
+      "mismatch": "The passwords do not match.",
+      "invalidEmail": "Enter a valid email address.",
+      "nameRequired": "Enter your name.",
+      "done": "Setup is already done. Sign in instead.",
+      "failed": "Setup failed. Please try again.",
+      "toLogin": "Go to sign-in"
+    },
+    "menu": {
+      "label": "Account",
+      "signOut": "Sign out",
+      "signingOut": "Signing out…"
+    }
   }
 }
