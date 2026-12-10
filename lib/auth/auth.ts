@@ -80,7 +80,14 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
 
 export type Auth = ReturnType<typeof createAuth>;
 
-let cached: { path: string; appDb: Database.Database; auth: Auth; connection: Database.Database } | null = null;
+type AuthCache = { path: string; appDb: Database.Database; auth: Auth; connection: Database.Database };
+// Process-wide, like the app handle (lib/db/client.ts): every bundle copy of this module shares one instance and
+// one connection, so closeDb() from any copy closes it for all.
+const CACHE_KEY = Symbol.for('nadoch.auth');
+const authStore = () => {
+  const g = globalThis as typeof globalThis & { [CACHE_KEY]?: { cached: AuthCache | null } };
+  return (g[CACHE_KEY] ??= { cached: null });
+};
 
 // B6: lazy, never at import, and memoized on the database path and the app's handle. closeDb() (a reset, a
 // backup import, a test switching GAIT_DATA_DIR) closes this connection too (onCloseDb), so the next call opens
@@ -90,6 +97,8 @@ export function getAuth(): Auth {
   const path = getDbPath();
   if (path === ':memory:') throw new Error('Accounts need a database file: Better Auth opens its own connection');
   const appDb = getDb(); // runs the app migrations, which create Better Auth's tables (lib/db/authSchema.ts)
+  const store = authStore();
+  const cached = store.cached;
   if (cached?.path === path && cached.appDb === appDb) return cached.auth;
   closeAuth();
   const secret = authSecret();
@@ -98,14 +107,15 @@ export function getAuth(): Auth {
   connection.pragma('journal_mode = WAL');
   connection.pragma('foreign_keys = ON');
   connection.pragma('busy_timeout = 5000');
-  cached = { path, appDb, auth: createAuth(connection, secret, baseURL), connection };
-  return cached.auth;
+  store.cached = { path, appDb, auth: createAuth(connection, secret, baseURL), connection };
+  return store.cached.auth;
 }
 
 // Closes Better Auth's connection and drops the instance; the next getAuth() opens a new one.
 export function closeAuth(): void {
-  cached?.connection.close();
-  cached = null;
+  const store = authStore();
+  store.cached?.connection.close();
+  store.cached = null;
 }
 
-onCloseDb(closeAuth);
+onCloseDb('auth', closeAuth);
