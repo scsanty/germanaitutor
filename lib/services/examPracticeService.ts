@@ -93,7 +93,7 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
   const setOf = (setId: string | null) => setOfIn(db, setId);
   // Level exams: a sitting's parts (kind 'exam') are never submitted or explained through practice.
   const requireAttempt = (attemptId: number) => {
-    const row = requireAttemptIn(db, attemptId);
+    const row = requireAttemptIn(db, deps.userId, attemptId);
     if (row.kind === 'exam') throw new PracticeError('Attempt not found', 'not_found');
     return row;
   };
@@ -179,7 +179,7 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     const format = activeFormat();
     if (!format) return { format: null, parts: [], mockRunnable: false, aiReady: aiReady() };
     const last = db.prepare(
-      `SELECT score, max_score FROM teil_attempts WHERE format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
+      `SELECT score, max_score FROM teil_attempts WHERE user_id = ? AND format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
        ORDER BY finished_at DESC, id DESC LIMIT 1`
     );
     const speechUp = speechCheck();
@@ -193,7 +193,7 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     return {
       format,
       parts: format.parts.map((part) => {
-        const row = last.get(format.id, part.id) as { score: number; max_score: number } | undefined;
+        const row = last.get(deps.userId, format.id, part.id) as { score: number; max_score: number } | undefined;
         const speechUnavailable = hasRunner(part) && isSpoken(part) && !speaks;
         return {
           part,
@@ -250,13 +250,13 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
   // sharing the mock's id and one start, so it has its own clock.
   async function startMockOral(mockId: string): Promise<OralMockRun> {
     const attempts =
-      typeof mockId === 'string' ? (db.prepare('SELECT format_id, part_id FROM teil_attempts WHERE mock_id = ?').all(mockId) as { format_id: string; part_id: string }[]) : [];
+      typeof mockId === 'string' ? (db.prepare('SELECT format_id, part_id FROM teil_attempts WHERE mock_id = ? AND user_id = ?').all(mockId, deps.userId) as { format_id: string; part_id: string }[]) : [];
     const format = attempts.length > 0 ? readFormat(attempts[0].format_id) : null;
     if (!format) throw new PracticeError('Mock not found', 'not_found');
     const parts = mockParts(format, 'oral');
     if (parts.length === 0) throw new PracticeError('This exam has no oral parts to practise yet', 'unavailable');
     const alreadyStarted = () => {
-      const ids = (db.prepare('SELECT part_id FROM teil_attempts WHERE mock_id = ?').all(mockId) as { part_id: string }[]).map((a) => a.part_id);
+      const ids = (db.prepare('SELECT part_id FROM teil_attempts WHERE mock_id = ? AND user_id = ?').all(mockId, deps.userId) as { part_id: string }[]).map((a) => a.part_id);
       return parts.some((p) => ids.includes(p.id));
     };
     const started = () => new PracticeError('The oral part of this mock has already started', 'unavailable');
@@ -328,10 +328,10 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     return db
       .prepare(
         `UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = ?, finished_at = ?, answers = ?, result = ?, grading_started_at = NULL
-         WHERE id = ? AND finished_at IS NULL${lockGuard}`
+         WHERE id = ? AND user_id = ? AND finished_at IS NULL${lockGuard}`
       )
       .run(
-        score, maxScore, overtimeSeconds, now.toISOString(), JSON.stringify(answer), grade ? JSON.stringify(grade) : null, row.id,
+        score, maxScore, overtimeSeconds, now.toISOString(), JSON.stringify(answer), grade ? JSON.stringify(grade) : null, row.id, deps.userId,
         ...(unlockedBefore ? [unlockedBefore.toISOString()] : [])
       ).changes > 0;
   }
@@ -367,7 +367,7 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     }
 
     // Releases only this submit's own lock, never one a later submit took over after it went stale.
-    const unlock = takeGradingLock(db, row.id, clock());
+    const unlock = takeGradingLock(db, deps.userId, row.id, clock());
     if (!unlock) return refuseWhileGrading();
 
     let grade: LetterGrade;
@@ -442,14 +442,14 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     const format = activeFormat();
     if (!format) return { formatId: '', formatName: '', parts: [] };
     const recent = db.prepare(
-      `SELECT score, max_score, overtime_seconds FROM teil_attempts WHERE format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
+      `SELECT score, max_score, overtime_seconds FROM teil_attempts WHERE user_id = ? AND format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
        ORDER BY finished_at DESC, id DESC LIMIT ${READINESS_WINDOW}`
     );
     return {
       formatId: format.id,
       formatName: format.name,
       parts: format.parts.filter(hasRunner).map((part) => {
-        const rows = recent.all(format.id, part.id) as { score: number; max_score: number; overtime_seconds: number | null }[];
+        const rows = recent.all(deps.userId, format.id, part.id) as { score: number; max_score: number; overtime_seconds: number | null }[];
         const mean = rows.length ? rows.reduce((s, r) => s + percent(r.score, r.max_score), 0) / rows.length : null;
         return {
           partId: part.id,

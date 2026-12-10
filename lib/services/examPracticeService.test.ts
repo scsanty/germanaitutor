@@ -453,8 +453,8 @@ describe('examPracticeService and exam attempts', () => {
     Number(
       db
         .prepare(
-          `INSERT INTO teil_attempts (format_id, part_id, set_id, kind, max_score, score, started_at, finished_at, answers)
-           VALUES ('telc-b1', ?, (SELECT id FROM teil_sets WHERE format_id = 'telc-b1' AND part_id = ? LIMIT 1), 'exam', 25, ?, ?, ?, ?)`
+          `INSERT INTO teil_attempts (user_id, format_id, part_id, set_id, kind, max_score, score, started_at, finished_at, answers)
+           VALUES ('test-user', 'telc-b1', ?, (SELECT id FROM teil_sets WHERE format_id = 'telc-b1' AND part_id = ? LIMIT 1), 'exam', 25, ?, ?, ?, ?)`
         )
         .run(partId, partId, finished ? 25 : null, '2026-09-29T09:00:00.000Z', finished ? '2026-09-29T09:10:00.000Z' : null, finished ? '{"type":"matching","selected":[0,1,2,3,4]}' : null)
         .lastInsertRowid

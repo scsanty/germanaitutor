@@ -161,7 +161,7 @@ describe('/api/exam-practice', () => {
     const now = new Date().toISOString();
     const attemptId = Number(
       db
-        .prepare("INSERT INTO teil_attempts (format_id, part_id, set_id, kind, max_score, started_at, answers, grading_started_at) VALUES ('telc-b1', 'sprechen-3', ?, 'practice', 30, ?, ?, ?)")
+        .prepare("INSERT INTO teil_attempts (user_id, format_id, part_id, set_id, kind, max_score, started_at, answers, grading_started_at) VALUES ('test-user', 'telc-b1', 'sprechen-3', ?, 'practice', 30, ?, ?, ?)")
         .run(setId, now, JSON.stringify({ type: 'spoken', clipIds: [] }), now).lastInsertRowid
     );
     for (const body of ['not json', {}, { attemptId: 'x', clipId: 'c' }, { attemptId }]) expect((await post(spokenTurn, body)).status).toBe(400);

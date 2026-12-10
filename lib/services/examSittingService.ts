@@ -219,7 +219,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     return row;
   }
   const partsOf = (row: SittingRow) => JSON.parse(row.parts ?? '[]') as SittingPart[];
-  const writeParts = (id: number, parts: SittingPart[]) => db.prepare('UPDATE exam_sittings SET parts = ? WHERE id = ?').run(JSON.stringify(parts), id);
+  const writeParts = (id: number, parts: SittingPart[]) => db.prepare('UPDATE exam_sittings SET parts = ? WHERE id = ? AND user_id = ?').run(JSON.stringify(parts), id, deps.userId);
   function formatOf(row: SittingRow): ExamFormat {
     const format = readFormat(row.format_id);
     if (!format) throw new ExamError(`Unknown exam format: ${row.format_id}`, 'not_found');
@@ -300,7 +300,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   // A graded letter or spoken part replays its stored grade (the conversation itself is gone).
   function partReview(part: ExamPart, attemptId: number): PartReview | undefined {
     if (part.taskType !== 'letter' && part.taskType !== 'spoken') return undefined;
-    const row = requireAttempt(db, attemptId);
+    const row = requireAttempt(db, deps.userId, attemptId);
     if (!row.finished_at || !row.result) return undefined;
     const set = setOf(db, row.set_id);
     const rubric = part.rubric ?? null;
@@ -473,7 +473,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       writeParts(id, partsOf(requireRow(id)).map((p) => (p.partId === partId ? { ...p, attemptId: newId } : p)));
       return { attemptId: newId, created: true };
     })();
-    const attempt = requireAttempt(db, attemptId);
+    const attempt = requireAttempt(db, deps.userId, attemptId);
     const up = set.taskType === 'audio_questions' ? await askSpeech() : false;
     const run = { attemptId, partId, part, set: { id: setId, view: viewTask(set.taskType, set.content, (hash) => up || cached(hash)) }, minutes: part.minutes, startedAt: attempt.started_at };
     if (set.taskType !== 'spoken') return { ...run, draft: attempt.answers ? parsePartAnswer(set, JSON.parse(attempt.answers)) : null };
@@ -496,7 +496,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   }
 
   function draftAnswer(attemptId: number, raw: unknown): { attempt: AttemptRow; set: TeilSetContent; answer: TaskAnswer } {
-    const attempt = requireAttempt(db, attemptId);
+    const attempt = requireAttempt(db, deps.userId, attemptId);
     const set = setOf(db, attempt.set_id);
     if (set.taskType === 'spoken') throw new ExamError('A spoken part is answered by speaking', 'bad_request');
     const answer = parsePartAnswer(set, raw);
@@ -509,7 +509,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     const { row } = requireRunning(id, { draftGrace: true });
     entryOf(row, attemptId);
     const { answer } = draftAnswer(attemptId, draft);
-    db.prepare('UPDATE teil_attempts SET answers = ? WHERE id = ? AND finished_at IS NULL').run(JSON.stringify(answer), attemptId);
+    db.prepare('UPDATE teil_attempts SET answers = ? WHERE id = ? AND user_id = ? AND finished_at IS NULL').run(JSON.stringify(answer), attemptId, deps.userId);
     return { savedAt: clock().toISOString() };
   }
 
@@ -522,7 +522,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     const at = clock().toISOString();
     db.transaction(() => {
       if (answer.type === 'letter') {
-        db.prepare('UPDATE teil_attempts SET answers = ? WHERE id = ? AND finished_at IS NULL').run(JSON.stringify(answer), attemptId);
+        db.prepare('UPDATE teil_attempts SET answers = ? WHERE id = ? AND user_id = ? AND finished_at IS NULL').run(JSON.stringify(answer), attemptId, deps.userId);
       } else {
         const { score } = scoreObjective(set, partDef(format, attempt.part_id), answer);
         writeObjective(attemptId, score, attempt.max_score, at, answer);
@@ -535,8 +535,8 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
 
   const writeObjective = (attemptId: number, score: number, maxScore: number | null, at: string, answer: TaskAnswer | null) =>
     db
-      .prepare('UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = 0, finished_at = ?, answers = ? WHERE id = ? AND finished_at IS NULL')
-      .run(score, maxScore, at, answer ? JSON.stringify(answer) : null, attemptId);
+      .prepare('UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = 0, finished_at = ?, answers = ? WHERE id = ? AND user_id = ? AND finished_at IS NULL')
+      .run(score, maxScore, at, answer ? JSON.stringify(answer) : null, attemptId, deps.userId);
 
   function closeIfAllSubmitted(id: number): void {
     const row = requireRow(id);
@@ -576,7 +576,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     const row = closeIfDue(requireRow(id));
     if (row.block !== 'oral') throw new ExamError('Only the oral block has notes', 'bad_request');
     if (row.status !== 'preparing' && row.status !== 'in_progress') throw deadlinePassed();
-    db.prepare("UPDATE exam_sittings SET notes = ? WHERE id = ? AND status IN ('preparing','in_progress')").run(notes, id);
+    db.prepare("UPDATE exam_sittings SET notes = ? WHERE id = ? AND user_id = ? AND status IN ('preparing','in_progress')").run(notes, id, deps.userId);
     return { notes };
   }
 
@@ -591,8 +591,8 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
 
   const toSpeaking = (row: SittingRow) =>
     db
-      .prepare("UPDATE exam_sittings SET status = 'in_progress', deadline_at = ? WHERE id = ? AND status = 'preparing'")
-      .run(iso(Date.parse(row.started_at) + ORAL_EXPIRY_MS), row.id);
+      .prepare("UPDATE exam_sittings SET status = 'in_progress', deadline_at = ? WHERE id = ? AND user_id = ? AND status = 'preparing'")
+      .run(iso(Date.parse(row.started_at) + ORAL_EXPIRY_MS), row.id, deps.userId);
 
   // The student ends the block early: whatever is answered is submitted.
   async function finish(id: number): Promise<SittingView> {
@@ -628,11 +628,12 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
       for (const p of parts) if (p.attemptId) scoreOpenObjective(format, p.attemptId, finishedAt);
       // The first retry slot, in case the process stops before the background grading ends.
       const retryAt = iso(clock().getTime() + GRADING_BACKOFF_MINUTES[0] * 60_000);
-      db.prepare(`UPDATE exam_sittings SET status = 'grading', finished_at = ?, parts = ?, next_grading_at = ? WHERE id = ? AND status IN ('preparing','in_progress')`).run(
+      db.prepare(`UPDATE exam_sittings SET status = 'grading', finished_at = ?, parts = ?, next_grading_at = ? WHERE id = ? AND user_id = ? AND status IN ('preparing','in_progress')`).run(
         finishedAt,
         JSON.stringify(parts),
         retryAt,
-        row.id
+        row.id,
+        deps.userId
       );
       return true;
     })();
@@ -641,7 +642,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   }
 
   function scoreOpenObjective(format: ExamFormat, attemptId: number, at: string): void {
-    const attempt = requireAttempt(db, attemptId);
+    const attempt = requireAttempt(db, deps.userId, attemptId);
     if (attempt.finished_at) return;
     const set = setOf(db, attempt.set_id);
     if (set.taskType === 'letter' || set.taskType === 'spoken') return;
@@ -664,7 +665,7 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   // for EXAM_CLIP_HOLD_HOURS while the sitting grades); past that bound (`givingUp`) a spoken part whose grading
   // still fails scores 0 instead of failing again. Letters never give up (final review I3).
   async function gradePart(format: ExamFormat, attemptId: number, givingUp: boolean): Promise<number | 'pending' | 'failed'> {
-    const attempt = requireAttempt(db, attemptId);
+    const attempt = requireAttempt(db, deps.userId, attemptId);
     if (attempt.finished_at) return attempt.score ?? 0;
     const set = setOf(db, attempt.set_id);
     const part = partDef(format, attempt.part_id);
@@ -685,20 +686,20 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     }
     if (set.taskType !== 'letter') {
       scoreOpenObjective(format, attemptId, clock().toISOString());
-      return requireAttempt(db, attemptId).score ?? 0;
+      return requireAttempt(db, deps.userId, attemptId).score ?? 0;
     }
     // Review Focus 1: the submitted or last drafted letter is graded; none at all is an empty letter.
     const raw = attempt.answers ? parsePartAnswer(set, JSON.parse(attempt.answers)) : null;
     const answer = raw?.type === 'letter' ? raw : { type: 'letter' as const, taskIndex: 0, text: '' };
-    const unlock = takeGradingLock(db, attemptId, clock());
+    const unlock = takeGradingLock(db, deps.userId, attemptId, clock());
     if (!unlock) return 'pending';
     try {
       const grade = await gradeLetterPart(db, { format, part, set, answer }, { userId: deps.userId, generate, now: clock });
       db.prepare(
         `UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = 0, finished_at = ?, answers = ?, result = ?, grading_started_at = NULL
-         WHERE id = ? AND finished_at IS NULL`
-      ).run(round2(grade.points), part.points, clock().toISOString(), JSON.stringify(answer), JSON.stringify(grade), attemptId);
-      return requireAttempt(db, attemptId).score ?? 0;
+         WHERE id = ? AND user_id = ? AND finished_at IS NULL`
+      ).run(round2(grade.points), part.points, clock().toISOString(), JSON.stringify(answer), JSON.stringify(grade), attemptId, deps.userId);
+      return requireAttempt(db, deps.userId, attemptId).score ?? 0;
     } catch (err) {
       // Final review I3: a letter's text is kept, so it is never given up on: it retries hourly (the admin is
       // alerted after the 5th failure) and is never scored 0 because the AI was unavailable.
@@ -728,8 +729,8 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
     if (pending) return;
     const result = resultOf(format, row.block, parts);
     const written = db
-      .prepare("UPDATE exam_sittings SET status = ?, score = ?, max_score = ?, parts = ?, next_grading_at = NULL WHERE id = ? AND status = 'grading'")
-      .run(result.passed ? 'passed' : 'failed', result.score, result.maxScore, JSON.stringify(parts), id).changes;
+      .prepare("UPDATE exam_sittings SET status = ?, score = ?, max_score = ?, parts = ?, next_grading_at = NULL WHERE id = ? AND user_id = ? AND status = 'grading'")
+      .run(result.passed ? 'passed' : 'failed', result.score, result.maxScore, JSON.stringify(parts), id, deps.userId).changes;
     if (written === 0) return;
     // Final review Minor 1: the level clearing and the certificate come first, so a slow or throwing notifier can
     // neither delay nor skip them.
@@ -777,10 +778,11 @@ export function createExamSittingService(db: Database.Database, deps: ExamSittin
   async function recordFailure(row: SittingRow): Promise<void> {
     const attempts = row.grading_attempts + 1;
     const wait = GRADING_BACKOFF_MINUTES[Math.min(attempts, GRADING_BACKOFF_MINUTES.length) - 1];
-    db.prepare("UPDATE exam_sittings SET grading_attempts = ?, next_grading_at = ? WHERE id = ? AND status = 'grading'").run(
+    db.prepare("UPDATE exam_sittings SET grading_attempts = ?, next_grading_at = ? WHERE id = ? AND user_id = ? AND status = 'grading'").run(
       attempts,
       iso(clock().getTime() + wait * 60_000),
-      row.id
+      row.id,
+      deps.userId
     );
     if (attempts !== GRADING_ALERT_AFTER) return;
     await notify().raise(
