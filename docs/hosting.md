@@ -45,7 +45,10 @@ In the Tailscale admin console:
    - A one-off (non-reusable) key is fine, but **clear `TS_AUTHKEY` from `.env` after the first join** so a
      consumed key isn't retried if the state is ever lost; a reusable key works too but is a standing credential,
      so clear it as well once the node is up.
-   - You can leave `TS_AUTHKEY` empty and use the login link the `tailscale` container prints in its logs instead.
+   - Alternatively, leave `TS_AUTHKEY` empty and open the login link the `tailscale` container prints in its logs.
+     A node logged in that way is **untagged**, so it lacks the `funnel` attribute and Funnel won't start. Then
+     add the tag: *Machines → nadoch → … → Edit ACL tags → `tag:nadoch`* (this also turns off key expiry), or run
+     `docker compose exec tailscale tailscale up --advertise-tags=tag:nadoch` as a tag owner.
 4. **Key expiry:** once the node has joined, open *Machines → nadoch → … → Disable key expiry*. Otherwise the node
    key expires (after 180 days by default) and the server drops off the tailnet. (Tagged nodes have expiry off by
    default; check anyway.)
@@ -206,11 +209,14 @@ a week of snapshots. It does **not** cover:
 
 ```sh
 # copy master.key (and audio/) out of the volume
-docker compose cp app:/data/master.key ./master.key.$(date +%Y-%m-%d) && chmod 600 ./master.key.$(date +%Y-%m-%d)
+# keep the copies OUTSIDE the repo clone, never inside it
+mkdir -p ~/nadoch-keys && chmod 700 ~/nadoch-keys
+docker compose cp app:/data/master.key ~/nadoch-keys/master.key.$(date +%Y-%m-%d) && chmod 600 ~/nadoch-keys/master.key.*
 docker compose cp app:/data/audio ./audio-backup
 ```
 
-Keep every dated copy; don't overwrite older ones.
+Keep every dated copy in `~/nadoch-keys/` (and offline); don't overwrite older ones, and never put them in the
+repo folder.
 
 **Pairing a database with its key.** Each Litestream *generation* is one continuous history of `app.db`; a reset
 or backup import starts a new one. List them with:
@@ -242,7 +248,7 @@ docker compose up -d
 
 (Equivalently `litestream restore -o /data/app.db /replica/app.db`, or with `-config /etc/litestream.yml` and the
 database path.) Then put the **matching** `master.key` back if the volume lost it or you restored an older
-generation (`docker compose cp ./master.key.<date> app:/data/master.key`, then `docker compose restart app`).
+generation (`docker compose cp ~/nadoch-keys/master.key.<date> app:/data/master.key`, then `docker compose restart app`).
 
 Once you've checked the restored app works, delete the copy the restore moved aside: it may still hold data
 (including deleted accounts) that you no longer want kept.

@@ -17,6 +17,8 @@ graphify-out
 *.db-wal
 *.db-shm
 *.key
+*.key.*
+master.key*
 tsconfig.tsbuildinfo
 speech
 docs

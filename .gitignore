@@ -5,6 +5,8 @@ node_modules/
 *.db-wal
 *.db-shm
 *.key
+*.key.*
+master.key*
 tsconfig.tsbuildinfo
 .superpowers/
 __pycache__/
