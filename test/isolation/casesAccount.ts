@@ -1,0 +1,111 @@
+import { id, r, type Classified } from './caseTypes';
+import { queueAiReply } from './fakeAi';
+
+// Task 8: profile, providers, usage, tutoring, placement and flashcards.
+const UNKNOWN = 999_999;
+const mc = (selectedIndex: number) => ({ type: 'multiple_choice', selectedIndex });
+
+export const ACCOUNT_CASES: Record<string, Classified> = {
+  [r('profile')]: {
+    kind: 'user',
+    cases: [
+      { method: 'GET', kind: 'read', call: () => ({}), aSees: ['displayName'] },
+      { method: 'PATCH', kind: 'own', status: [200], call: () => ({ body: { displayName: 'Ben-name' } }) },
+    ],
+  },
+  [r('providers')]: {
+    kind: 'user',
+    cases: [
+      { method: 'GET', kind: 'read', call: () => ({}), aSees: ['providerLabel'] },
+      { method: 'POST', kind: 'own', status: [201], call: () => ({ body: { providerType: 'openai', label: 'B-second', apiKey: 'sk-B-2' } }) },
+    ],
+  },
+  [r('providers/[id]')]: {
+    kind: 'user',
+    cases: [
+      { method: 'PATCH', kind: 'foreign', call: (ids) => ({ params: id(ids.providerId), body: { label: 'stolen' } }), unknown: () => ({ params: id(UNKNOWN), body: { label: 'stolen' } }), aStatus: 200 },
+      // Anna's own DELETE would end her key; PATCH, test and models prove the id is hers.
+      { method: 'DELETE', kind: 'foreign', call: (ids) => ({ params: id(ids.providerId) }), unknown: () => ({ params: id(UNKNOWN) }), aStatus: 'skip' },
+    ],
+  },
+  [r('providers/[id]/test')]: {
+    kind: 'user',
+    cases: [{ method: 'POST', kind: 'foreign', call: (ids) => ({ params: id(ids.providerId) }), unknown: () => ({ params: id(UNKNOWN) }), aStatus: 200 }],
+  },
+  [r('providers/[id]/models')]: {
+    kind: 'user',
+    cases: [{ method: 'GET', kind: 'foreign', call: (ids) => ({ params: id(ids.providerId) }), unknown: () => ({ params: id(UNKNOWN) }), aStatus: 200 }],
+  },
+  [r('providers/active')]: {
+    kind: 'user',
+    cases: [
+      { method: 'GET', kind: 'read', call: () => ({}), aSees: ['providerLabel'] },
+      { method: 'PUT', kind: 'foreign', call: (ids) => ({ body: { id: ids.providerId } }), unknown: () => ({ body: { id: UNKNOWN } }), aStatus: 200 },
+    ],
+  },
+  [r('usage')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: (ids) => ({ query: { connectionId: ids.providerId, days: 30 } }) }] },
+
+  [r('tutoring/tree')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({}) }] },
+  [r('tutoring/dashboard')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({}) }] },
+  [r('tutoring/mistakes')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({}), aSees: ['wrong'] }] },
+  [r('tutoring/queue')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({}) }] },
+  [r('tutoring/queue/count')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({}) }] },
+  [r('tutoring/lessons/[id]')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({ params: id('a1-greet') }) }] },
+  [r('tutoring/lessons/[id]/chat')]: {
+    kind: 'user',
+    cases: [
+      { method: 'GET', kind: 'read', call: () => ({ params: id('a1-greet') }), aSees: ['chat', 'aiReply'] },
+      { method: 'POST', kind: 'own', status: [200], call: () => ({ params: id('a1-greet'), body: { message: 'Ben fragt' } }) },
+    ],
+  },
+  [r('tutoring/lessons/[id]/complete')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [400], call: () => ({ params: id('a1-greet') }) }] },
+  // Anna finished a1-greet and has a practice batch; Ben hasn't, so practice stays closed to him.
+  [r('tutoring/lessons/[id]/practice')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [409], call: () => ({ params: id('a1-greet') }) }] },
+  [r('tutoring/attempts')]: {
+    kind: 'user',
+    cases: [{ method: 'POST', kind: 'own', status: [200], call: () => ({ body: { exerciseId: 'a1-greet__ex1', answer: mc(1), source: 'lesson' } }) }],
+  },
+  [r('tutoring/practice/answer')]: {
+    kind: 'user',
+    cases: [{ method: 'POST', kind: 'own', status: [409], call: () => ({ body: { practiceExerciseId: 'a1-greet__p1', answer: mc(1) } }) }],
+  },
+  [r('tutoring/milestones/[id]/testout')]: {
+    kind: 'user',
+    cases: [
+      { method: 'GET', kind: 'read', call: () => ({ params: id('g-a1-m1') }), aSees: ['testOut'] },
+      { method: 'POST', kind: 'own', status: [200, 409], call: () => ({ params: id('g-a1-m1') }) },
+    ],
+  },
+  [r('tutoring/milestones/[id]/testout/answer')]: {
+    kind: 'user',
+    cases: [{ method: 'POST', kind: 'own', status: [200, 400, 409], call: () => ({ params: id('g-a1-m1'), body: { exerciseId: 'a1-greet__ex1', answer: mc(0) } }) }],
+  },
+  [r('tutoring/unlock-notice')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [200], call: () => ({ body: { action: 'dismiss' } }) }] },
+
+  // Placement: Ben answers and stops before he starts (Anna's test is running), then starts and skips his own.
+  [r('placement')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({}) }] },
+  [r('placement/answer')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [409], call: () => ({ body: { questionId: 'A1-mc', answer: mc(0) } }) }] },
+  [r('placement/stop')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [409], call: () => ({}) }] },
+  [r('placement/start')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [200], call: () => ({}) }] },
+  [r('placement/skip')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [200], call: () => ({}) }] },
+
+  [r('flashcards')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({}) }] },
+  [r('flashcards/count')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({}) }] },
+  [r('flashcards/words')]: {
+    kind: 'user',
+    cases: [
+      { method: 'GET', kind: 'read', call: () => ({ query: { query: '' } }), aSees: ['deckMeaning'] },
+      {
+        method: 'POST',
+        kind: 'own',
+        status: [200],
+        before: () => queueAiReply(JSON.stringify({ lemma: 'aquarellieren', partOfSpeech: 'verb', plural: null, meaningEn: 'to paint', meaningDe: 'malen' })),
+        call: () => ({ body: { word: 'aquarellieren' } }),
+      },
+    ],
+  },
+  [r('flashcards/answer')]: {
+    kind: 'user',
+    cases: [{ method: 'POST', kind: 'foreign', call: (ids) => ({ body: { itemId: ids.deckItemId, rating: 'knew' } }), unknown: () => ({ body: { itemId: UNKNOWN, rating: 'knew' } }), aStatus: 200 }],
+  },
+};
