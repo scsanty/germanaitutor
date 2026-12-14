@@ -83,7 +83,8 @@ are lost (you re-enter the keys, and earlier badges no longer verify).
 ## 4. First run and `/setup`
 
 ```sh
-docker compose up -d --build
+docker compose build app && docker compose build speech   # one at a time (see below)
+docker compose up -d
 docker compose ps            # app "healthy"; replica-init "exited (0)"
 docker compose logs tailscale | tail   # no errors; Serve config loaded
 ```
@@ -191,6 +192,13 @@ database path.) Then put `master.key` back if the volume lost it.
 git pull && docker compose up -d --build
 ```
 
+With less than about 6 GB of memory for Docker (Docker Desktop's default is often 4 GB), build the two images
+one at a time instead, or `next build` is killed (exit code 137) while the speech image builds next to it:
+
+```sh
+git pull && docker compose build app && docker compose build speech && docker compose up -d
+```
+
 Migrations run when the app starts. Read the release notes first; take a backup export before big updates.
 
 ## Checking an image without Tailscale
@@ -216,6 +224,10 @@ form, `/badges/issuer` and the Funnel guard over `127.0.0.1:3000`, and removes e
   `docker compose logs tailscale`.
 - **Litestream errors about permissions.** `replica-init` must have run (`docker compose ps -a`); the data and the
   replica belong to uid 1001.
+- **A build fails with `exit code: 137` / `Killed`.** Out of memory: build `app` and `speech` one at a time
+  (see *Updating*), or give Docker more memory.
+- **`127.0.0.1:5002` (or `:3000`) "port is already allocated".** Another copy of the sidecar or app is running on
+  the server (e.g. a development one); stop it first.
 - **`docker compose build speech` hangs before it starts** on a Mac with Docker Desktop: the credential helper
   (`docker-credential-desktop`) can stall the base-image pull. Run `docker pull python:3.12-slim-bookworm` first,
   then build again.
