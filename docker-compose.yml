@@ -8,6 +8,9 @@ services:
     build: .
     image: nadoch-app
     restart: unless-stopped
+    # Start order only: the app works (without audio) while the sidecar is down or still loading.
+    depends_on:
+      - speech
     environment:
       APP_URL: ${APP_URL:?set APP_URL in .env, e.g. https://nadoch.your-tailnet.ts.net}
       BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:?set BETTER_AUTH_SECRET in .env (openssl rand -base64 32)}
@@ -68,6 +71,9 @@ services:
       TS_HOSTNAME: nadoch
       TS_STATE_DIR: /var/lib/tailscale
       TS_SERVE_CONFIG: /config/serve.json
+      # Log in with TS_AUTHKEY only when there is no saved state; later starts reuse the tailscale-state volume,
+      # so a consumed one-off key is never retried (docs/hosting.md, step 1).
+      TS_AUTH_ONCE: "true"
       # Userspace networking: no /dev/net/tun and no NET_ADMIN. Serve and Funnel still work.
       TS_USERSPACE: "true"
     depends_on:

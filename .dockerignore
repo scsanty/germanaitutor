@@ -8,6 +8,11 @@ graphify-out
 .env
 .env.*
 !.env.example
+.npmrc
+*.pem
+*.p12
+.claude
+.agents
 *.db
 *.db-wal
 *.db-shm

@@ -3,6 +3,9 @@
 # alone (no speech, Litestream or Tailscale) in a throwaway Compose project with throwaway volumes and a generated
 # secret, then checks setup, sign-in and the public badge route over the loopback port. Touches neither .env nor
 # the real nadoch volumes. KEEP=1 leaves the containers running; SKIP_BUILD=1 reuses the built image.
+# The brief's Step 2 runs `up -d app speech`; by default only the app runs here (the speech image downloads its
+# models and takes minutes). SPEECH=1 also builds and starts the sidecar and checks the app reaches it. Run it on a
+# test machine: it rebuilds the shared nadoch-app image and needs 127.0.0.1:3000 (and with SPEECH=1, :5002) free.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
@@ -28,7 +31,12 @@ pass() { echo "ok - $*"; }
 
 dc config -q && pass "docker compose config"
 [ "${SKIP_BUILD:-0}" = 1 ] || dc build app
-dc up -d --no-deps app
+if [ "${SPEECH:-0}" = 1 ]; then
+  [ "${SKIP_BUILD:-0}" = 1 ] || dc build speech # after the app, not beside it: parallel builds can run out of memory
+  dc up -d --no-build app speech
+else
+  dc up -d --no-deps app
+fi
 
 for _ in $(seq 1 60); do
   [ "$(docker inspect -f '{{.State.Health.Status}}' "$(dc ps -q app)")" = healthy ] && break
@@ -42,7 +50,8 @@ pass "app runs as uid 1001"
 
 code=$(curl -s -o /dev/null -w '%{http_code} %{redirect_url}' "$BASE/login")
 case "$code" in 307*/setup*) pass "fresh install: /login -> /setup";; *) fail "/login before setup gave $code";; esac
-curl -fsS "$BASE/setup" | grep -q '<html' || fail "/setup is not HTML"
+# Fetch to a file, then grep: with pipefail, `curl | grep -q` fails at random when grep exits early (SIGPIPE).
+curl -fsS -o "$WORK/setup.html" "$BASE/setup" && grep -q '<html' "$WORK/setup.html" || fail "/setup is not HTML"
 pass "/setup returns HTML"
 
 json() { curl -sS -D "$WORK/h" -o "$WORK/b" -w '%{http_code}' -H 'content-type: application/json' -H "origin: $ORIGIN" "$@"; }
@@ -61,7 +70,7 @@ pass "setup refuses once a user exists"
 
 [ "$(curl -s -o /dev/null -w '%{http_code}' "$BASE/api/me")" = 401 ] || fail "/api/me without a session"
 pass "/api/me needs a session"
-curl -fsS "$BASE/login" | grep -qi 'autocomplete="current-password"' || fail "/login has no sign-in form"
+curl -fsS -o "$WORK/login.html" "$BASE/login" && grep -qi 'autocomplete="current-password"' "$WORK/login.html" || fail "/login has no sign-in form"
 pass "/login returns the sign-in form"
 
 SIGNIN='{"email":"owner@example.com","password":"smoke test password 1"}'
@@ -81,5 +90,15 @@ code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Tailscale-Funnel-Request: ?1' 
 code=$(curl -s -o /dev/null -w '%{http_code}' -H 'Tailscale-Funnel-Request: ?1' "$BASE/login")
 [ "$code" = 404 ] || fail "Funnel /login gave $code"
 pass "the Funnel guard refuses non-badge paths"
+
+if [ "${SPEECH:-0}" = 1 ]; then
+  for _ in $(seq 1 60); do
+    dc exec -T app node -e "fetch('http://speech:5002/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))" && break
+    sleep 3
+  done
+  dc exec -T app node -e "fetch('http://speech:5002/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))" ||
+    fail "the app can't reach the speech service"
+  pass "the app reaches the speech service"
+fi
 
 echo "SMOKE PASS"

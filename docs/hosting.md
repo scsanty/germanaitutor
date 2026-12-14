@@ -13,7 +13,9 @@ Nothing else is published. In particular, never change the `127.0.0.1:` port bin
 
 ## Prerequisites
 
-- A machine that stays on (a Mac or a Linux box; arm64 or amd64) with Docker Engine 24+ and Docker Compose v2.
+- A machine that stays on (a Mac or a Linux box; arm64 or amd64) with Docker Compose v2. On **Linux use Docker
+  Engine 28 or newer** (or a host firewall): older engines let a LAN neighbour reach a container's bridge address
+  even when the port is published on `127.0.0.1` only. Docker Desktop on macOS is not affected.
   Build the images **on that machine** (or with `--platform`), so `better-sqlite3`'s native module matches it.
 - About 6 GB of disk for the images (the speech image downloads its models while building) plus your data.
 - A Tailscale account, with the server and every learner's device in your tailnet.
@@ -25,19 +27,28 @@ In the Tailscale admin console:
 
 1. **DNS:** turn on **MagicDNS**, and under *HTTPS Certificates* click **Enable HTTPS**. Note your tailnet name
    (`<tailnet>.ts.net`, shown on the DNS page).
-2. **Funnel policy:** the node needs the `funnel` attribute, or Funnel won't start. In *Access controls*, add
-   (or extend) a `nodeAttrs` entry:
+2. **Funnel policy, for the server only:** Funnel won't start without the `funnel` node attribute. Give it to a
+   tag that only the server carries, not to every member (or each learner's device could open its own Funnel).
+   In *Access controls*:
 
    ```json
+   "tagOwners": { "tag:nadoch": ["autogroup:admin"] },
    "nodeAttrs": [
-     { "target": ["autogroup:member"], "attr": ["funnel"] }
+     { "target": ["tag:nadoch"], "attr": ["funnel"] }
    ]
    ```
-
-   (Target a tag instead if you tag the server.)
-3. **Auth key:** *Settings → Keys → Generate auth key*. Reusable **off**, Ephemeral **off**. Copy it into `.env`
-   as `TS_AUTHKEY` (next step). It is used once to join; the node state lives in the `tailscale-state` volume.
-   You can leave `TS_AUTHKEY` empty and use the login link the `tailscale` container prints in its logs instead.
+3. **Auth key:** *Settings → Keys → Generate auth key*, with **Tags: `tag:nadoch`**, Ephemeral **off**, and
+   **Pre-approved** on if device approval is enabled. Copy it into `.env` as `TS_AUTHKEY` (next step).
+   - The key is used only for the **first** join. Compose sets `TS_AUTH_ONCE=true`, and the node's identity is kept
+     in the `tailscale-state` volume, so later starts (reboots, `up -d --build`) log in from that state, not from
+     the key. Keep that volume: deleting it (`docker compose down -v`) means joining again with a fresh key.
+   - A one-off (non-reusable) key is fine, but **clear `TS_AUTHKEY` from `.env` after the first join** so a
+     consumed key isn't retried if the state is ever lost; a reusable key works too but is a standing credential,
+     so clear it as well once the node is up.
+   - You can leave `TS_AUTHKEY` empty and use the login link the `tailscale` container prints in its logs instead.
+4. **Key expiry:** once the node has joined, open *Machines → nadoch → … → Disable key expiry*. Otherwise the node
+   key expires (after 180 days by default) and the server drops off the tailnet. (Tagged nodes have expiry off by
+   default; check anyway.)
 
 The node joins as `nadoch`, so the app's address is `https://nadoch.<tailnet>.ts.net`.
 
@@ -54,7 +65,7 @@ openssl rand -base64 32   # paste the output as BETTER_AUTH_SECRET
 |---|---|---|
 | `APP_URL` | yes | `https://nadoch.<tailnet>.ts.net` — https, no trailing path. Used for links in emails, the trusted origin, the passkey domain and the Google redirect. Production refuses to run without an https `APP_URL`. |
 | `BETTER_AUTH_SECRET` | yes | At least 32 characters (`openssl rand -base64 32`). Changing it signs everyone out. Compose refuses to start the app while it is empty. |
-| `TS_AUTHKEY` | for the first join | The auth key from step 1. |
+| `TS_AUTHKEY` | for the first join | The auth key from step 1. Clear it after the node has joined. |
 | `TRUSTED_ORIGINS` | no | Extra origins for the auth API, comma separated. Normally empty. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | no | Google sign-in (see below). Both or neither. |
 | `SIGNUP_MAX_PER_HOUR`, `SIGNUP_MAX_PER_IP_PER_HOUR`, `VERIFICATION_MAX_PER_HOUR` | no | Limits on open sign-up and verification mail (defaults 30, 5, 60). |
@@ -69,7 +80,8 @@ If you used NaDoch! on your Mac before accounts existed, your data is in `~/.ger
 
 ```sh
 # on the Mac: stop the old app first, so app.db isn't being written
-cd ~/.germanaitutor && tar czf ~/nadoch-data.tgz app.db master.key audio
+cd ~/.germanaitutor && sqlite3 app.db 'PRAGMA wal_checkpoint(TRUNCATE);'   # fold any WAL into app.db
+tar czf ~/nadoch-data.tgz app.db $(ls app.db-wal 2>/dev/null) master.key audio
 # copy nadoch-data.tgz into the repo folder on the server, then on the server:
 docker compose build app
 docker compose run --rm --no-deps -u 0 -v "$PWD/nadoch-data.tgz:/in.tgz:ro" --entrypoint sh app \
@@ -144,6 +156,19 @@ curl -s -o /dev/null -w '%{http_code}\n' https://nadoch.<tailnet>.ts.net/login  
 On the server, `docker compose exec tailscale tailscale serve status` and `... tailscale funnel status` should
 show `:443` tailnet-only and `:8443 /badges` with Funnel on.
 
+**The same configuration with the CLI.** `serve.json` is applied by the container (`TS_SERVE_CONFIG`) at every
+start, and it takes precedence: CLI changes are replaced on the next restart. Use these commands only to inspect
+or repair a running node, or if you run Tailscale on the host instead of in Compose (there, use
+`http://127.0.0.1:3000` as the target). Inside the container:
+
+```sh
+docker compose exec tailscale tailscale serve --bg --https=443 http://app:3000                         # tailnet only
+docker compose exec tailscale tailscale funnel --bg --https=8443 --set-path=/badges http://app:3000/badges  # public
+docker compose exec tailscale tailscale serve status    # :443 → app:3000 (tailnet); :8443 /badges (Funnel)
+```
+
+Never run `tailscale funnel` for `:443` or for `/`: that would publish the whole app.
+
 ## Client IPs and rate limits
 
 The rate limiters (Better Auth's sign-in limits and the app's sign-up limits) key on the **rightmost**
@@ -152,20 +177,52 @@ its own bucket by sending `X-Forwarded-For`, `X-Real-IP` or similar headers. Thi
 only way in: keep the app's port on `127.0.0.1`, and don't put another proxy in front without revisiting
 `lib/auth/clientIp.ts`.
 
+**Launch check (do this once, after the first sign-in over the tailnet).** It confirms that Tailscale Serve
+passes the real device address, which the limiters depend on:
+
+```sh
+docker compose exec app node -e "const D=require('better-sqlite3');const d=new D('/data/app.db',{readonly:true});console.log(d.prepare('SELECT ipAddress, createdAt FROM session ORDER BY createdAt DESC LIMIT 3').all())"
+```
+
+The newest row must show the signing-in device's Tailscale address (`100.x.y.z`, as listed under *Machines*, or
+its `fd7a:115c:a1e0:…` IPv6 address). If it shows `127.0.0.1`, a `172.x`/`192.168.x` Docker address, an empty
+value or the server's own `100.x` address, the limiters are keying everyone into one bucket: **stop opening
+sign-up to anyone**, and revisit `lib/auth/clientIp.ts` (and `AUTH_IP_OPTIONS`) against what Serve actually sends
+before going on. Optionally, from outside the tailnet, `curl -H 'X-Forwarded-For: 1.2.3.4'
+https://nadoch.<tailnet>.ts.net:8443/badges/issuer` should still return JSON (Funnel and the app ignore the
+client's header).
+
 ## Backups
 
 **Litestream** (`deploy/litestream.yml`) streams every change to `app.db` into the `nadoch-replica` volume, keeping
 a week of snapshots. It does **not** cover:
 
-- `master.key` — back it up yourself, once, somewhere safe and offline (a password manager works). A restore
-  without it loses every stored key (AI provider, SMTP, badge signing) and earlier badges stop verifying.
+- `master.key` — back it up yourself, somewhere safe and offline (a password manager works). A restore without
+  the **matching** key loses every stored key (AI provider, SMTP, badge signing) and earlier badges stop
+  verifying. The file only exists once something has been encrypted: copy it after the first save of an AI
+  provider key, the SMTP settings or the badge keys. **Copy it again after every backup import** (Settings →
+  Backup → import), because the import replaces it with the key from the archive.
 - `audio/` — generated speech; it can be regenerated, but copy it if you want to keep it.
 
 ```sh
 # copy master.key (and audio/) out of the volume
-docker compose cp app:/data/master.key ./master.key.backup && chmod 600 ./master.key.backup
+docker compose cp app:/data/master.key ./master.key.$(date +%Y-%m-%d) && chmod 600 ./master.key.$(date +%Y-%m-%d)
 docker compose cp app:/data/audio ./audio-backup
 ```
+
+Keep every dated copy; don't overwrite older ones.
+
+**Pairing a database with its key.** Each Litestream *generation* is one continuous history of `app.db`; a reset
+or backup import starts a new one. List them with:
+
+```sh
+docker compose run --rm --no-deps litestream generations -config /etc/litestream.yml /data/app.db
+```
+
+A generation (and any point in time inside it, `restore -timestamp …`) needs the `master.key` that was current
+during that time: the newest dated copy from **before** the generation's start if no import happened in between,
+or the copy you made right after the import that started it. Restoring an older generation with today's key, or
+today's database with an older key, loses the stored keys.
 
 The replica lives on the same machine. For an off-site copy, uncomment the S3 replica in `deploy/litestream.yml`
 and give the `litestream` service `LITESTREAM_ACCESS_KEY_ID` / `LITESTREAM_SECRET_ACCESS_KEY` from `.env`.
@@ -184,7 +241,15 @@ docker compose up -d
 ```
 
 (Equivalently `litestream restore -o /data/app.db /replica/app.db`, or with `-config /etc/litestream.yml` and the
-database path.) Then put `master.key` back if the volume lost it.
+database path.) Then put the **matching** `master.key` back if the volume lost it or you restored an older
+generation (`docker compose cp ./master.key.<date> app:/data/master.key`, then `docker compose restart app`).
+
+Once you've checked the restored app works, delete the copy the restore moved aside: it may still hold data
+(including deleted accounts) that you no longer want kept.
+
+```sh
+docker compose run --rm --no-deps -u 0 --entrypoint rm app -rf /data/old
+```
 
 ## Updating
 
@@ -203,7 +268,9 @@ Migrations run when the app starts. Read the release notes first; take a backup 
 
 ## Checking an image without Tailscale
 
-`scripts/smoke.sh` builds the app image and runs it alone in a throwaway Compose project (`nadoch-smoke`, its own
+`scripts/smoke.sh` is for a test machine, not the live server: it rebuilds the shared `nadoch-app` image (the next
+`up` there would use it) and needs port 3000 free. It builds the app image and runs it alone (no speech service;
+`SPEECH=1` also builds and starts the sidecar) in a throwaway Compose project (`nadoch-smoke`, its own
 volumes, a generated secret, `APP_URL=https://localhost:3000`), then checks `/setup`, the Owner sign-in, the sign-in
 form, `/badges/issuer` and the Funnel guard over `127.0.0.1:3000`, and removes everything. It never reads `.env`.
 
@@ -222,6 +289,9 @@ form, `/badges/issuer` and the Funnel guard over `127.0.0.1:3000`, and removes e
   https address" mean `.env` is incomplete. Compose itself refuses with "required variable ... is missing a value".
 - **Funnel doesn't come up.** The node needs the `funnel` attribute (step 1) and HTTPS enabled; check
   `docker compose logs tailscale`.
+- **Is everything still running?** `litestream` and `tailscale` have no healthchecks; look at
+  `docker compose logs --tail 20 litestream` (recent `wal segment written` lines) and
+  `docker compose exec tailscale tailscale status` (the node is online, not "logged out").
 - **Litestream errors about permissions.** `replica-init` must have run (`docker compose ps -a`); the data and the
   replica belong to uid 1001.
 - **A build fails with `exit code: 137` / `Killed`.** Out of memory: build `app` and `speech` one at a time
