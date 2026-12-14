@@ -6,7 +6,7 @@ import { createTestUser } from '@/test/users';
 import { inviteToken, makeOwner, sendMail, settle, turnOnEmail, useAuthHarness, userCount } from '@/test/signupHarness';
 import { getAuth } from './auth';
 import { signUp } from './signup';
-import { ADDRESS_COOLDOWN_MS, DEFAULT_SIGNUPS_PER_HOUR, DEFAULT_VERIFICATION_MAILS_PER_HOUR, resetSignupLimits, signupsPerHour, verificationMailsPerHour } from './signupLimits';
+import { ADDRESS_COOLDOWN_MS, DEFAULT_SIGNUPS_PER_HOUR, DEFAULT_SIGNUPS_PER_IP_PER_HOUR, signupsPerIpPerHour, DEFAULT_VERIFICATION_MAILS_PER_HOUR, resetSignupLimits, signupsPerHour, verificationMailsPerHour } from './signupLimits';
 
 // Task 3 review I1: /api/signup skips Better Auth's HTTP limiter, so the app caps open sign-ups and mail.
 useAuthHarness('gait-signuplimits-');
@@ -15,7 +15,8 @@ const useClock = () => {
   clock = Date.now();
   resetSignupLimits(() => clock);
 };
-const join = (email: string, invite?: string) => signUp({ invite, email, password: 'a fine password', name: 'Walk In' }, new Headers());
+const join = (email: string, invite?: string, headers = new Headers()) => signUp({ invite, email, password: 'a fine password', name: 'Walk In' }, headers);
+const from = (xff: string) => new Headers({ 'x-forwarded-for': xff });
 const GENERIC = { ok: true, status: 'verify' };
 async function openUp() {
   const owner = await makeOwner();
@@ -119,5 +120,46 @@ describe('the global hourly cap on verification mail (re-review N1)', () => {
     expect(await join('b@example.com')).toEqual(GENERIC);
     await settle();
     expect(sendMail).toHaveBeenCalledTimes(1);
+  });
+});
+
+describe('the per-IP cap (Task 11)', () => {
+  it('defaults to 5 and reads SIGNUP_MAX_PER_IP_PER_HOUR', () => {
+    expect(signupsPerIpPerHour()).toBe(DEFAULT_SIGNUPS_PER_IP_PER_HOUR);
+    expect(DEFAULT_SIGNUPS_PER_IP_PER_HOUR).toBe(5);
+    vi.stubEnv('SIGNUP_MAX_PER_IP_PER_HOUR', '2');
+    expect(signupsPerIpPerHour()).toBe(2);
+    vi.stubEnv('SIGNUP_MAX_PER_IP_PER_HOUR', '0');
+    expect(signupsPerIpPerHour()).toBe(5);
+  });
+
+  it('past the cap, one client gets the usual answer and creates nothing; another client still can; an hour later it works', async () => {
+    vi.stubEnv('SIGNUP_MAX_PER_IP_PER_HOUR', '2');
+    await openUp();
+    expect(await join('a@example.com', undefined, from('100.64.0.7'))).toEqual(GENERIC);
+    expect(await join('b@example.com', undefined, from('100.64.0.7'))).toEqual(GENERIC);
+    expect(await join('c@example.com', undefined, from('100.64.0.7'))).toEqual(GENERIC);
+    expect(userCount()).toBe(3); // the Owner, a and b
+    expect(await join('c@example.com', undefined, from('100.64.0.8'))).toEqual(GENERIC);
+    expect(userCount()).toBe(4);
+    clock += 60 * 60_000;
+    expect(await join('d@example.com', undefined, from('100.64.0.7'))).toEqual(GENERIC);
+    expect(userCount()).toBe(5);
+  });
+
+  it('a client rotating a spoofed leftmost X-Forwarded-For entry stays in its own bucket', async () => {
+    vi.stubEnv('SIGNUP_MAX_PER_IP_PER_HOUR', '2');
+    await openUp();
+    for (const [i, spoof] of ['1.1.1.1', '2.2.2.2', '3.3.3.3', '4.4.4.4'].entries())
+      expect(await join(`r${i}@example.com`, undefined, from(`${spoof}, 100.64.0.7`))).toEqual(GENERIC);
+    expect(userCount()).toBe(3); // the Owner and the first two
+  });
+
+  it('never blocks an invite from the same client', async () => {
+    vi.stubEnv('SIGNUP_MAX_PER_IP_PER_HOUR', '1');
+    const owner = await openUp();
+    await join('a@example.com', undefined, from('100.64.0.7'));
+    const token = await inviteToken(owner.id, { email: 'b@example.com' });
+    expect(await join('b@example.com', token, from('100.64.0.7'))).toMatchObject({ ok: true, status: 'signedIn' });
   });
 });

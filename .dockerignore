@@ -1,0 +1,22 @@
+# Build context for the app image (Dockerfile). Never send secrets, local data or build output.
+.git
+.next
+node_modules
+.superpowers
+.worktrees
+graphify-out
+.env
+.env.*
+!.env.example
+*.db
+*.db-wal
+*.db-shm
+*.key
+tsconfig.tsbuildinfo
+speech
+docs
+Kanban.html
+**/__pycache__
+**/*.test.ts
+**/*.test.tsx
+coverage

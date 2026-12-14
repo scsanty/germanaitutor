@@ -3,7 +3,7 @@
 // open sign-up ("check your email"), so it never tells whether an address has an account.
 //  - a global cap on open sign-ups per rolling hour (needs no client IP): SIGNUP_MAX_PER_HOUR, default 30;
 //  - a per-address cooldown on repeated sign-ups and on verification mails to the same address;
-//  - a per-IP limit: Task 11 fills clientIp() once the trusted IP header behind Tailscale/Docker is settled.
+//  - a per-IP cap on open sign-ups (Task 11), keyed on the trusted client IP (lib/auth/clientIp.ts).
 // Kept in memory, process-wide (one Node process serves the app; a restart starts the counts afresh).
 
 export const DEFAULT_SIGNUPS_PER_HOUR = 30;
@@ -38,16 +38,12 @@ export function resetSignupLimits(now?: () => number): void {
   s.now = now ?? (() => Date.now());
 }
 
-// Task 11 hook: return the client IP from the trusted proxy header, and set a per-IP cap below. Until then there
-// is no IP the app can trust (every request may come from the Tailscale or Docker proxy), so none is used.
-// Task 11 also: Better Auth's own limiter keys on the LEFTMOST x-forwarded-for entry with no trustedProxies set
-// (@better-auth/core utils/ip getIP), which a client can rotate; set advanced.ipAddress.ipAddressHeaders and
-// trustedProxies so it keys on the real client IP (Task 3 re-review N1).
-export function clientIp(_headers: Headers): string | null {
-  return null;
-}
-// Task 11: set a number to cap open sign-ups per client IP per rolling hour.
-const PER_IP_SIGNUPS_PER_HOUR: number | null = null;
+// Task 11: open sign-ups per client IP per rolling hour, SIGNUP_MAX_PER_IP_PER_HOUR, default 5. The IP is the
+// rightmost X-Forwarded-For entry, the one Tailscale Serve writes (lib/auth/clientIp.ts); with no trusted IP only
+// the global cap applies.
+export { clientIp } from './clientIp';
+export const DEFAULT_SIGNUPS_PER_IP_PER_HOUR = 5;
+export const signupsPerIpPerHour = (): number => fromEnv('SIGNUP_MAX_PER_IP_PER_HOUR', DEFAULT_SIGNUPS_PER_IP_PER_HOUR);
 
 function coolingDown(key: string): boolean {
   const s = state();
@@ -68,7 +64,7 @@ export function takeOpenSignup(email: string, ip: string | null): boolean {
   s.signups = s.signups.filter((t) => now - t < HOUR_MS);
   if (coolingDown(`signup:${email}`)) return false;
   const fromIp = ip === null ? null : (s.byIp.get(ip) ?? []).filter((t) => now - t < HOUR_MS);
-  if (fromIp && PER_IP_SIGNUPS_PER_HOUR !== null && fromIp.length >= PER_IP_SIGNUPS_PER_HOUR) return false;
+  if (fromIp && fromIp.length >= signupsPerIpPerHour()) return false;
   if (s.signups.length >= signupsPerHour()) return false;
   s.signups.push(now);
   mark(`signup:${email}`);

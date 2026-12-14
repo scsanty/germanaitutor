@@ -15,6 +15,7 @@ import { claimSignupGate, currentSignupGate, finishSignup } from './signupGate';
 import { issueFinishLink } from './pendingSignup';
 import { isDisabled, isSignupOpen } from '@/lib/services/userAdminService';
 import { MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH } from './rules';
+import { AUTH_IP_OPTIONS } from './clientIp';
 
 export { appUrl } from './appUrl';
 
@@ -61,6 +62,9 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
     baseURL,
     trustedOrigins: trustedOrigins(),
     telemetry: { enabled: false },
+    // Task 11: the limiter (and session.ipAddress) keys on the rightmost X-Forwarded-For entry, the one Tailscale
+    // Serve writes, never a client-chosen leftmost one or X-Real-IP & co. (lib/auth/clientIp.ts).
+    advanced: { ipAddress: AUTH_IP_OPTIONS },
     emailAndPassword: {
       enabled: true,
       minPasswordLength: MIN_PASSWORD_LENGTH,

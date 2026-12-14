@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 import { whisperModel } from '@/lib/services/speechClipService';
 import { getDb } from '@/lib/db/client';
 import { getSetting, setSetting } from '@/lib/services/appSettings';
-import { DEFAULT_SPEECH_URL, getSpeechProvider, getSpeechUrl, saveSpeechUrl, SpeechUrlError } from '@/lib/speech/speechProvider';
+import { defaultSpeechUrl, getSpeechProvider, getSpeechUrl, saveSpeechUrl, SpeechUrlError } from '@/lib/speech/speechProvider';
 import { sharedSpeechAvailability } from '@/lib/speech/speechAvailability';
 import { adminError, readJsonObject } from '../../adminResponses';
 import { adminGuard } from '@/lib/auth/routeGuard';
@@ -11,7 +11,7 @@ import { adminGuard } from '@/lib/auth/routeGuard';
 export const dynamic = 'force-dynamic';
 
 function display(db: Database.Database, url: string, isDefault: boolean) {
-  return { url, defaultUrl: DEFAULT_SPEECH_URL, isDefault, whisperModel: whisperModel(db) };
+  return { url, defaultUrl: defaultSpeechUrl(), isDefault, whisperModel: whisperModel(db) };
 }
 
 // GET → { url, defaultUrl, isDefault, whisperModel }; with ?check=1 also { health: { ok, voices } } for the saved address.
