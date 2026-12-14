@@ -37,7 +37,9 @@
     "exam_passed": "You've already passed this part of the exam",
     "exam_in_progress": "Another part of this exam is still running or being graded",
     "exam_deadline_passed": "Time is up for this part of the exam: your answers were submitted",
-    "certificate_failed": "The certificate could not be issued right now. Please try again later."
+    "certificate_failed": "The certificate could not be issued right now. Please try again later.",
+    "email_mismatch": "The email does not match your account.",
+    "last_owner": "You are the only Owner. Make someone else an Owner first."
   },
   "languageToggle": {
     "lesson": "Lesson language",
@@ -342,7 +344,7 @@
     "exportBackup": "Export backup",
     "importBackup": "Restore a backup",
     "dangerZone": "Danger zone",
-    "resetConfirm": "This deletes all local data permanently. Are you sure?",
+    "resetConfirm": "This deletes every account, including yours, and all data of everyone on this app permanently. Are you sure?",
     "resetYes": "Yes, reset everything",
     "reset": "Reset app data",
     "appearance": "Appearance",
@@ -350,7 +352,18 @@
     "themeOption": { "dark": "Dark", "light": "Light", "system": "System" },
     "sounds": "Sounds",
     "contentAdmin": "Content Admin",
-    "preferenceSaveFailed": "Could not save this setting. Please try again."
+    "preferenceSaveFailed": "Could not save this setting. Please try again.",
+    "account": {
+      "title": "My account and data",
+      "exportHint": "Download everything the app stores about you, as JSON files in a zip, or delete your account with all of it.",
+      "download": "Download my data",
+      "delete": "Delete my account",
+      "deleteConfirm": "This deletes your account ({email}) and all your data for good: progress, decks, exams, certificates, AI keys and recordings. It cannot be undone.",
+      "typeEmail": "Type your email to confirm",
+      "deleteYes": "Delete my account for good",
+      "deleteFailed": "Could not delete your account. Please try again.",
+      "cancel": "Cancel"
+    }
   },
   "profile": {
     "title": "Profile",

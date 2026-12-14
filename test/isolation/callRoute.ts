@@ -1,5 +1,6 @@
 import { readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { strFromU8, unzipSync } from 'fflate';
 
 // Task 8: calls the real route handlers by file, the way Next would (a Request plus a params promise).
 export const ROOT = join(__dirname, '..', '..');
@@ -51,8 +52,14 @@ export async function callRoute(file: string, method: Method, call: RouteCall = 
   else if (call.body !== undefined) init = { method, body: JSON.stringify(call.body), headers: { 'content-type': 'application/json' } };
   const res = await handler(new Request(url, init), { params: Promise.resolve(call.params ?? {}) });
   const type = res.headers.get('content-type') ?? '';
-  // Binary bodies (PDF, audio) are compared as latin1 text: a marker inside still shows.
-  const text = type.includes('json') || type.startsWith('text/') ? await res.text() : Buffer.from(await res.arrayBuffer()).toString('latin1');
+  // Binary bodies (PDF, audio) are compared as latin1 text: a marker inside still shows. A zip (Task 9: the personal
+  // export) is compressed, so its files are unpacked and joined, each under its name.
+  const text =
+    type.includes('json') || type.startsWith('text/')
+      ? await res.text()
+      : type === 'application/zip'
+        ? Object.entries(unzipSync(new Uint8Array(await res.arrayBuffer()))).map(([name, bytes]) => `== ${name}\n${strFromU8(bytes)}`).join('\n')
+        : Buffer.from(await res.arrayBuffer()).toString('latin1');
   let json: unknown = null;
   try {
     json = type.includes('json') ? JSON.parse(text) : null;

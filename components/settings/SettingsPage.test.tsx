@@ -48,10 +48,12 @@ function stubProfileRoutes(profilePatch: Record<string, unknown> = {}, _unused?:
 }
 
 
+const OWNER: Role[] = ['content_admin', 'owner', 'student'];
+
 function renderSettings(roles: Role[] = ['student']) {
   return renderWithIntl(
     <PreferencesProvider initial={{ theme: 'dark', soundEnabled: true }}>
-      <SettingsPage roles={roles} />
+      <SettingsPage roles={roles} email="anna@example.com" />
     </PreferencesProvider>
   );
 }
@@ -235,12 +237,12 @@ describe('SettingsPage', () => {
     expect(fetchMock).toHaveBeenCalledWith('/api/usage?connectionId=7&days=7');
   });
 
-  it('requires confirmation before resetting app data', async () => {
+  it('requires confirmation before resetting app data, which says every account goes', async () => {
     const fetchMock = stubProfileRoutes();
-    renderSettings();
+    renderSettings(OWNER);
     await waitFor(() => screen.getByText('Reset app data'));
     fireEvent.click(screen.getByText('Reset app data'));
-    expect(screen.getByText(/permanently/)).toBeInTheDocument();
+    expect(screen.getByText(/deletes every account, including yours/)).toBeInTheDocument();
     expect(fetchMock).not.toHaveBeenCalledWith('/api/reset', expect.anything());
   });
 
@@ -306,7 +308,7 @@ describe('SettingsPage', () => {
 
   it('confirms a restored backup, and says why a restore failed', async () => {
     stubProfileRoutes({}, undefined, { 'POST /api/backup/import': { ok: true, json: async () => ({ ok: true }) } });
-    const { container } = renderSettings();
+    const { container } = renderSettings(OWNER);
     await screen.findByText('Export backup');
     const input = container.querySelector('input[type="file"]') as HTMLInputElement;
 
@@ -320,7 +322,7 @@ describe('SettingsPage', () => {
 
   it('shows an error and stays when the reset fails', async () => {
     stubProfileRoutes({}, undefined, { 'POST /api/reset': { ok: false, status: 500, json: async () => ({}) } });
-    renderSettings();
+    renderSettings(OWNER);
     fireEvent.click(await screen.findByText('Reset app data'));
     fireEvent.click(screen.getByText('Yes, reset everything'));
     expect(await screen.findByRole('alert')).toHaveTextContent('Could not reset the app data. Please try again.');
@@ -359,6 +361,25 @@ describe('SettingsPage', () => {
     renderSettings();
     await screen.findByRole('heading', { name: 'Providers' });
     expect(screen.queryByRole('link', { name: 'Content Admin' })).not.toBeInTheDocument();
+  });
+
+  // Task 9 (preflight B5): the instance backup, restore and reset are the Owner's; the routes refuse anyone else too.
+  it('hides the backup, restore and reset from anyone but the Owner, and offers everyone their own data', async () => {
+    for (const roles of [['student'], ['content_admin', 'student']] as Role[][]) {
+      const { unmount } = renderSettings(roles);
+      await screen.findByRole('heading', { name: 'Providers' });
+      expect(screen.queryByText('Export backup')).not.toBeInTheDocument();
+      expect(screen.queryByLabelText('Restore a backup')).not.toBeInTheDocument();
+      expect(screen.queryByText('Reset app data')).not.toBeInTheDocument();
+      expect(screen.getByRole('link', { name: 'Download my data' })).toHaveAttribute('href', '/api/me/export');
+      expect(screen.getByRole('button', { name: 'Delete my account' })).toBeInTheDocument();
+      unmount();
+    }
+    renderSettings(OWNER);
+    expect(await screen.findByText('Export backup')).toBeInTheDocument();
+    expect(screen.getByLabelText('Restore a backup')).toBeInTheDocument();
+    expect(screen.getByText('Reset app data')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Delete my account' })).toBeInTheDocument();
   });
 
   it('shows an error when the profile cannot be loaded', async () => {

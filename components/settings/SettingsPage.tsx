@@ -17,6 +17,7 @@ import { Input } from '@/components/ui/input';
 import { NativeSelect } from '@/components/ui/native-select';
 import { Skeleton } from '@/components/ui/skeleton';
 import { CARD_GRID, SectionCard } from '@/components/SectionCard';
+import { AccountDataCard } from './AccountDataCard';
 import { cn } from '@/lib/utils';
 import { ArrowLeft, Download, Plus, RefreshCw, Trash2 } from 'lucide-react';
 
@@ -46,8 +47,11 @@ interface UsageTotals {
   tokenCount: number;
 }
 
-// `roles`: the signed-in user's roles, from the server page (Task 5: roles replace the admin password).
-export function SettingsPage({ roles = [] }: { roles?: readonly Role[] }) {
+// `roles` and `email`: the signed-in user's, from the server page's real session check (Task 5: roles replace the
+// admin password). The instance backup, restore and reset are shown to the Owner only (Task 9, preflight B5); their
+// routes refuse anyone else as well. Everyone gets their own data card (export, account deletion).
+export function SettingsPage({ roles = [], email = '' }: { roles?: readonly Role[]; email?: string }) {
+  const isOwner = roles.includes('owner');
   const t = useTranslations('settings');
   const tCommon = useTranslations('common');
   const errorText = useApiErrorText();
@@ -326,6 +330,12 @@ export function SettingsPage({ roles = [] }: { roles?: readonly Role[] }) {
         setBackupError(t('importFailed', { error: data.error ?? String(res.status) }));
         return;
       }
+      // S14: a restore ends every session (the archive carries none), so sign in again.
+      const data = await res.json().catch(() => ({}));
+      if (data.signedOut) {
+        window.location.href = '/login';
+        return;
+      }
       setImportMessage(t('importDone'));
     } catch (err) {
       setBackupError(t('importFailed', { error: (err as Error).message }));
@@ -342,7 +352,8 @@ export function SettingsPage({ roles = [] }: { roles?: readonly Role[] }) {
       return;
     }
     setConfirmingReset(false);
-    window.location.href = '/onboarding';
+    // Every account is gone with the reset: the next step is creating the Owner again.
+    window.location.href = '/setup';
   }
 
   if (loadFailed) return <ErrorAlert>{t('loadFailed')}</ErrorAlert>;
@@ -526,43 +537,49 @@ export function SettingsPage({ roles = [] }: { roles?: readonly Role[] }) {
         </label>
       </SectionCard>
 
-      <SectionCard title={t('backup')}>
-        <Button variant="secondary" onClick={handleExport} className={cn(SECONDARY, 'self-start')}>
-          <Download aria-hidden />
-          {t('exportBackup')}
-        </Button>
-        <Input
-          type="file"
-          accept=".gaitbackup"
-          aria-label={t('importBackup')}
-          onChange={(e) => e.target.files?.[0] && handleImport(e.target.files[0])}
-          className="h-11 py-2 file:mr-3 file:rounded-md file:bg-surface-raised file:px-3"
-        />
-        {backupError && <ErrorAlert>{backupError}</ErrorAlert>}
-        {importMessage && <p className="text-sm font-semibold text-success">{importMessage}</p>}
-      </SectionCard>
+      <AccountDataCard email={email} />
 
-      <SectionCard title={t('dangerZone')} className="border-danger/40">
-        {confirmingReset ? (
-          <>
-            <p className="text-sm">{t('resetConfirm')}</p>
-            <div className="flex flex-wrap gap-2">
-              <Button variant="destructive" onClick={handleReset} className={BUTTON}>
-                {t('resetYes')}
-              </Button>
-              <Button variant="secondary" onClick={() => setConfirmingReset(false)} className={SECONDARY}>
-                {t('cancel')}
-              </Button>
-            </div>
-          </>
-        ) : (
-          <Button variant="destructive" onClick={() => setConfirmingReset(true)} className={cn(BUTTON, 'self-start')}>
-            <Trash2 aria-hidden />
-            {t('reset')}
+      {isOwner && (
+        <SectionCard title={t('backup')}>
+          <Button variant="secondary" onClick={handleExport} className={cn(SECONDARY, 'self-start')}>
+            <Download aria-hidden />
+            {t('exportBackup')}
           </Button>
-        )}
-        {resetError && <ErrorAlert>{resetError}</ErrorAlert>}
-      </SectionCard>
+          <Input
+            type="file"
+            accept=".gaitbackup"
+            aria-label={t('importBackup')}
+            onChange={(e) => e.target.files?.[0] && handleImport(e.target.files[0])}
+            className="h-11 py-2 file:mr-3 file:rounded-md file:bg-surface-raised file:px-3"
+          />
+          {backupError && <ErrorAlert>{backupError}</ErrorAlert>}
+          {importMessage && <p className="text-sm font-semibold text-success">{importMessage}</p>}
+        </SectionCard>
+      )}
+
+      {isOwner && (
+        <SectionCard title={t('dangerZone')} className="border-danger/40">
+          {confirmingReset ? (
+            <>
+              <p className="text-sm">{t('resetConfirm')}</p>
+              <div className="flex flex-wrap gap-2">
+                <Button variant="destructive" onClick={handleReset} className={BUTTON}>
+                  {t('resetYes')}
+                </Button>
+                <Button variant="secondary" onClick={() => setConfirmingReset(false)} className={SECONDARY}>
+                  {t('cancel')}
+                </Button>
+              </div>
+            </>
+          ) : (
+            <Button variant="destructive" onClick={() => setConfirmingReset(true)} className={cn(BUTTON, 'self-start')}>
+              <Trash2 aria-hidden />
+              {t('reset')}
+            </Button>
+          )}
+          {resetError && <ErrorAlert>{resetError}</ErrorAlert>}
+        </SectionCard>
+      )}
 
       {/* The Content Admin link is offered to the Content admin role only (the admin pages check it again). */}
       {roles.includes('content_admin') && (

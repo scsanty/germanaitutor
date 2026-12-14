@@ -1,5 +1,6 @@
 import { id, r, type Classified } from './caseTypes';
 import { queueAiReply } from './fakeAi';
+import { MARKERS } from './markers';
 
 // Task 8: profile, providers, usage, tutoring, placement and flashcards.
 const UNKNOWN = 999_999;
@@ -44,6 +45,20 @@ export const ACCOUNT_CASES: Record<string, Classified> = {
       { method: 'GET', kind: 'read', call: () => ({}), aSees: ['providerLabel'] },
       { method: 'PUT', kind: 'foreign', call: (ids) => ({ body: { id: ids.providerId } }), unknown: () => ({ body: { id: UNKNOWN } }), aStatus: 200 },
     ],
+  },
+  // Task 9: who is signed in (S8), the personal export (decoded from the zip by callRoute) and self-deletion. Ben's
+  // export must hold none of Anna's markers; Anna's holds hers (the positive control). Ben sends Anna's email and her id:
+  // refused, since only his session decides whose account it is, and the typed email is not his.
+  [r('me')]: {
+    kind: 'user',
+    cases: [
+      { method: 'GET', kind: 'read', call: () => ({}), aSees: ['email'] },
+      { method: 'DELETE', kind: 'own', status: [400], call: (ids) => ({ body: { email: MARKERS.email, userId: ids.userId } }) },
+    ],
+  },
+  [r('me/export')]: {
+    kind: 'user',
+    cases: [{ method: 'GET', kind: 'read', call: () => ({}), aSees: ['displayName', 'providerLabel', 'chat', 'aiReply', 'freestyle', 'deckMeaning', 'wrong', 'notes', 'memory', 'clip', 'testOut', 'lessonAnswer', 'email'] }],
   },
   [r('usage')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: (ids) => ({ query: { connectionId: ids.providerId, days: 30 } }) }] },
 

@@ -37,7 +37,9 @@
     "exam_passed": "Diesen Prüfungsteil hast du schon bestanden",
     "exam_in_progress": "Ein anderer Teil dieser Prüfung läuft noch oder wird gerade bewertet",
     "exam_deadline_passed": "Die Zeit für diesen Prüfungsteil ist um: Deine Antworten wurden abgegeben",
-    "certificate_failed": "Das Zertifikat konnte gerade nicht ausgestellt werden. Bitte versuche es später noch einmal."
+    "certificate_failed": "Das Zertifikat konnte gerade nicht ausgestellt werden. Bitte versuche es später noch einmal.",
+    "email_mismatch": "Die E-Mail-Adresse passt nicht zu deinem Konto.",
+    "last_owner": "Du bist der einzige Owner. Mach zuerst jemand anderen zum Owner."
   },
   "languageToggle": {
     "lesson": "Sprache der Lektion",
@@ -342,7 +344,7 @@
     "exportBackup": "Sicherung exportieren",
     "importBackup": "Sicherung wiederherstellen",
     "dangerZone": "Gefahrenbereich",
-    "resetConfirm": "Dadurch werden alle lokalen Daten dauerhaft gelöscht. Bist du sicher?",
+    "resetConfirm": "Dadurch werden alle Konten, auch deins, und alle Daten aller Nutzer dieser App dauerhaft gelöscht. Bist du sicher?",
     "resetYes": "Ja, alles zurücksetzen",
     "reset": "App-Daten zurücksetzen",
     "appearance": "Darstellung",
@@ -350,7 +352,18 @@
     "themeOption": { "dark": "Dunkel", "light": "Hell", "system": "System" },
     "sounds": "Töne",
     "contentAdmin": "Inhaltsverwaltung",
-    "preferenceSaveFailed": "Diese Einstellung konnte nicht gespeichert werden. Bitte versuche es erneut."
+    "preferenceSaveFailed": "Diese Einstellung konnte nicht gespeichert werden. Bitte versuche es erneut.",
+    "account": {
+      "title": "Mein Konto und meine Daten",
+      "exportHint": "Lade alles herunter, was die App über dich speichert, als JSON-Dateien in einer ZIP-Datei, oder lösche dein Konto mit allen Daten.",
+      "download": "Meine Daten herunterladen",
+      "delete": "Mein Konto löschen",
+      "deleteConfirm": "Dadurch werden dein Konto ({email}) und alle deine Daten endgültig gelöscht: Fortschritt, Kartenstapel, Prüfungen, Zertifikate, KI-Schlüssel und Aufnahmen. Das lässt sich nicht rückgängig machen.",
+      "typeEmail": "Gib zur Bestätigung deine E-Mail-Adresse ein",
+      "deleteYes": "Mein Konto endgültig löschen",
+      "deleteFailed": "Dein Konto konnte nicht gelöscht werden. Bitte versuch es noch einmal.",
+      "cancel": "Abbrechen"
+    }
   },
   "profile": {
     "title": "Profil",

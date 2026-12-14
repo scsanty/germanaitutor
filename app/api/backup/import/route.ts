@@ -12,7 +12,8 @@ import { adminGuard } from '@/lib/auth/routeGuard';
 
 const TOO_LARGE = 'The backup file is too large';
 
-// No auth yet: Accounts adds it. The size caps keep an anonymous upload from exhausting memory.
+// Owner only (preflight B5). The size caps bound the upload. S14: the restore ends every session (the archive carries
+// none, and any an older archive holds are dropped), so the answer says { signedOut: true } and the client goes to /login.
 export async function POST(request: Request) {
   const admin = await adminGuard('owner');
   if (admin instanceof Response) return admin;
@@ -33,7 +34,7 @@ export async function POST(request: Request) {
     // S19: queue audio the restored content needs, and re-queue jobs whose file is missing (a version-1
     // archive has no audio). Restored files are already in place, so their jobs keep their status.
     createAudioService(db, { notify: createNotificationService(db) }).sweep();
-    return NextResponse.json({ ok: true });
+    return NextResponse.json({ ok: true, signedOut: true });
   } catch (error) {
     if (error instanceof BackupTooLargeError) {
       return NextResponse.json({ error: error.message }, { status: 413 });
