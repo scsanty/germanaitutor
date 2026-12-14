@@ -107,7 +107,22 @@ docker compose logs tailscale | tail   # no errors; Serve config loaded
 ```
 
 Then, from a device in the tailnet, open `https://nadoch.<tailnet>.ts.net/setup` and create the **Owner** account
-(the first account; `/setup` refuses once any account exists). Then, as the Owner:
+(the first account; `/setup` refuses once any account exists).
+
+`/setup` asks for a one-time **setup code**, so that nobody else in the tailnet can claim the Owner account while no
+account exists. The app makes a new code whenever no account exists: on the first start, after a reset, and after
+importing a backup that has no accounts. It prints the code once to its log and saves it in the volume as
+`/data/setup-code` (mode 600). Get it with either of:
+
+```sh
+docker compose logs app | grep "Setup code"     # use the newest line
+docker compose exec app cat /data/setup-code
+```
+
+The code works once: a successful setup deletes it. A reset or an import replaces it, so an older code never works
+again. After 5 wrong codes from one device (30 in all) `/setup` refuses every code for 15 minutes.
+
+Then, as the Owner:
 
 - **Admin → Users:** create invites, or turn on open sign-up.
 - **Admin → Settings:** SMTP (below), the AI provider key, the speech service check.
@@ -220,8 +235,19 @@ docker compose cp app:/data/audio ./audio-backup
 Keep every dated copy in `~/nadoch-keys/` (and offline); don't overwrite older ones, and never put them in the
 repo folder.
 
-**Pairing a database with its key.** Each Litestream *generation* is one continuous history of `app.db`; a reset
-or backup import starts a new one. List them with:
+**After a reset or a backup import, restart Litestream:**
+
+```sh
+docker compose restart litestream
+```
+
+Both replace `app.db` while Litestream has the old file open. Until it restarts, Litestream may keep copying the old,
+deleted file, or snapshot the new one while the app is writing to it, so the replica can't be trusted. Do the
+restart right after the reset or import finishes, then check `docker compose logs --tail 20 litestream` shows new
+`wal segment written` lines.
+
+**Pairing a database with its key.** Each Litestream *generation* is one continuous history of `app.db`. The restart
+after a reset or backup import starts a new one. List them with:
 
 ```sh
 docker compose run --rm --no-deps litestream generations -config /etc/litestream.yml /data/app.db
@@ -236,8 +262,9 @@ The replica lives on the same machine. For an off-site copy, uncomment the S3 re
 and give the `litestream` service `LITESTREAM_ACCESS_KEY_ID` / `LITESTREAM_SECRET_ACCESS_KEY` from `.env`.
 
 The Owner's **Settings → Backup** export (a zip with the database and `master.key`) is a second, manual
-option. After `/api/reset` or a backup import replaces the database file, Litestream starts a new generation;
-older generations stay in the replica until retention removes them, so deleted data can linger there for a week.
+option. After `/api/reset` or a backup import replaces the database file, restart Litestream (above); it then
+starts a new generation. Older generations stay in the replica until retention removes them (168 hours), so deleted
+data, including deleted accounts and their sign-in sessions, can linger there for a week.
 
 **Restore** from the replica (the app must be stopped, and `/data/app.db` must not exist):
 
@@ -251,6 +278,7 @@ docker compose up -d
 (Equivalently `litestream restore -o /data/app.db /replica/app.db`, or with `-config /etc/litestream.yml` and the
 database path.) Then put the **matching** `master.key` back if the volume lost it or you restored an older
 generation (`docker compose cp ~/nadoch-keys/master.key.<date> app:/data/master.key`, then `docker compose restart app`).
+If the restored database has no account, `/setup` asks for a new setup code (see *First run and `/setup`*).
 
 Once you've checked the restored app works, delete the copy the restore moved aside: it may still hold data
 (including deleted accounts) that you no longer want kept.
