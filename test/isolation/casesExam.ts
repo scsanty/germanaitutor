@@ -1,7 +1,10 @@
 import { id, r, type Classified } from './caseTypes';
+import { queueAiReply } from './fakeAi';
 
 // Task 8: Freestyle, exam practice, level exams, certificates and speech.
 const UNKNOWN = 999_999;
+// Ben's own ids from earlier answers, for phase-2 cases.
+const ben = { clipId: '' };
 const matching = { type: 'matching', selected: [-1, -1, -1, -1, -1] };
 const OGG = { bytes: new Uint8Array(Buffer.from('OggS-ben-recording')), type: 'audio/ogg' };
 const conversation = { mode: 'conversation' };
@@ -13,7 +16,21 @@ export const EXAM_CASES: Record<string, Classified> = {
   [r('freestyle/topics')]: { kind: 'user', cases: [{ method: 'GET', kind: 'read', call: () => ({ query: { level: 'A1' } }) }] },
   [r('freestyle/[mode]/message')]: {
     kind: 'user',
-    cases: [{ method: 'POST', kind: 'own', status: [404], call: () => ({ params: conversation, body: { text: 'Ben schreibt' } }) }],
+    cases: [
+      { method: 'POST', kind: 'own', status: [404], call: () => ({ params: conversation, body: { text: 'Ben schreibt' } }) },
+      // I2, phase 2: in his own sessions (typed, writing, spoken) every prompt is checked for Anna's markers.
+      { method: 'POST', label: 'his own conversation', phase: 2, kind: 'own', status: [200], call: () => ({ params: conversation, body: { text: 'Ich gehe heute ins Kino.' } }) },
+      {
+        method: 'POST',
+        label: 'his own writing',
+        phase: 2,
+        kind: 'own',
+        status: [200],
+        before: () => queueAiReply(JSON.stringify({ corrections: [], corrected: 'Ich schreibe.', comment_en: 'Good.', comment_de: 'Gut.' })),
+        call: () => ({ params: { mode: 'free_writing' }, body: { text: 'Ich schreibe einen Brief.' } }),
+      },
+      { method: 'POST', label: 'his own spoken turn', phase: 3, kind: 'own', status: [200], call: () => ({ params: { mode: 'spoken' }, body: { clipId: ben.clipId } }) },
+    ],
   },
   [r('freestyle/[mode]/end')]: {
     kind: 'user',
@@ -24,6 +41,8 @@ export const EXAM_CASES: Record<string, Classified> = {
     cases: [
       { method: 'GET', kind: 'read', call: () => ({ params: conversation }), aSees: ['freestyle'] },
       { method: 'POST', kind: 'own', status: [200], call: () => ({ params: conversation, body: { level: 'A1', setup: {} } }) },
+      { method: 'POST', label: 'writing', kind: 'own', status: [200], call: () => ({ params: { mode: 'free_writing' }, body: { level: 'A1', setup: {} } }) },
+      { method: 'POST', label: 'spoken', kind: 'own', status: [200], call: () => ({ params: { mode: 'spoken' }, body: { level: 'A1', setup: {} } }) },
     ],
   },
   [r('freestyle/free_reading/article')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [404], call: () => ({}) }] },
@@ -171,6 +190,8 @@ export const EXAM_CASES: Record<string, Classified> = {
     kind: 'user',
     cases: [
       { method: 'POST', kind: 'foreign', status: 400, call: (ids) => ({ query: { scope: `teil:${ids.spokenAttemptId}` }, raw: OGG }), unknown: () => ({ query: { scope: `teil:${UNKNOWN}` }, raw: OGG }), aStatus: 200 },
+      // Phase 2: a recording in his own spoken Freestyle session, sent as his next turn.
+      { method: 'POST', label: 'his own spoken session', phase: 2, kind: 'own', status: [200], call: () => ({ query: { scope: 'freestyle:spoken' }, raw: OGG }), after: (json) => (ben.clipId = json?.clipId ?? '') },
     ],
   },
   // Scope strings repeat across users: Ben deleting "his" scopes must leave Anna's clips (rows and files).

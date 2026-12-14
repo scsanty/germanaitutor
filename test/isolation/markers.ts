@@ -12,5 +12,6 @@ export const MARKERS = {
   memory: 'A-memory-7f3e',
   clip: 'A-clip-7f3e',
   testOut: 'A-testout-7f3e',
+  lessonAnswer: 'A-answer-7f3e',
   email: 'anna@example.com',
 } as const;

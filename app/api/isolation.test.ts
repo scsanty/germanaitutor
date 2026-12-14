@@ -19,7 +19,7 @@ import { getAuth } from '@/lib/auth/auth';
 import { sharedSpeechAvailability } from '@/lib/speech/speechAvailability';
 import { callRoute, exportedMethods, loadRoute, routeFiles } from '@/test/isolation/callRoute';
 import type { UserCase } from '@/test/isolation/caseTypes';
-import { keysUsed, resetFakeAi } from '@/test/isolation/fakeAi';
+import { keysUsed, prompts, resetFakeAi } from '@/test/isolation/fakeAi';
 import { MARKERS } from '@/test/isolation/markers';
 import { actAs } from '@/test/isolation/realSession';
 import { classify, ROUTE_TABLE } from '@/test/isolation/routeTable';
@@ -27,7 +27,9 @@ import { normalize, rowCounts, snapshotOf } from '@/test/isolation/snapshot';
 import { buildWorld, type World } from '@/test/isolation/world';
 
 const FILES = routeFiles();
-const USER_CASES: [string, UserCase][] = Object.entries(ROUTE_TABLE).flatMap(([file, c]) => (c.kind === 'user' ? c.cases.map((u) => [file, u] as [string, UserCase]) : []));
+const USER_CASES: [string, UserCase][] = Object.entries(ROUTE_TABLE)
+  .flatMap(([file, c]) => (c.kind === 'user' ? c.cases.map((u) => [file, u] as [string, UserCase]) : []))
+  .sort(([, a], [, b]) => (a.phase ?? 1) - (b.phase ?? 1));
 const name = (file: string, c: UserCase) => `${c.method} ${file.replace(/^app\/api\/|\/route\.ts$/g, '')}${c.label ? ` (${c.label})` : ''}`;
 
 let world: World;
@@ -106,12 +108,18 @@ describe('per-user isolation', () => {
   it("Ben's call to every per-user route shows none of Anna's data and changes none of it", async () => {
     const before = snapshotOf(world.ids.userId);
     keysUsed.length = 0;
+    prompts.length = 0;
     const problems: string[] = [];
     for (const [file, c] of USER_CASES) {
       actAs(world.ben);
       c.before?.();
       const res = await callRoute(file, c.method, c.call(world.ids));
+      c.after?.(res.json);
       const label = name(file, c);
+      if (c.kind === 'own' && c.bCheck) {
+        const problem = c.bCheck(res.json, world.ids);
+        if (problem) problems.push(`${label}: ${problem}`);
+      }
       for (const m of world.markers) if (res.text.includes(m)) problems.push(`${label}: Ben sees ${m}`);
       if (c.kind === 'read' && res.status !== 200) problems.push(`${label}: read answered ${res.status}`);
       if (c.kind === 'own' && !c.status.includes(res.status)) problems.push(`${label}: answered ${res.status}, expected ${c.status.join('/')}: ${res.text.slice(0, 160)}`);
@@ -130,9 +138,12 @@ describe('per-user isolation', () => {
       }
     }
     expect(problems).toEqual([]);
-    // Ben's AI calls ran on his own key, never on Anna's.
+    // Ben's AI calls ran on his own key, never on Anna's, and no prompt sent with his key held any of her data (I2).
     expect(keysUsed).toContain('sk-B-key');
     expect(keysUsed).not.toContain(MARKERS.apiKey);
+    const bens = prompts.filter((p) => p.key === 'sk-B-key');
+    expect(bens.length).toBeGreaterThanOrEqual(5);
+    expect(bens.flatMap((p) => world.markers.filter((m) => p.text.includes(m))), "Anna's markers in Ben's prompts").toEqual([]);
   }, 60_000);
 
   it("Anna's own calls with the same ids still work: Ben's 404s were about ownership", async () => {
@@ -150,6 +161,17 @@ describe('per-user isolation', () => {
 });
 
 describe('counts, lists and the routes outside the per-user table', () => {
+  // Before the differential below deletes Anna (review m1).
+  it('shared-content routes answer Ben without any of Anna\'s markers', async () => {
+    actAs(world.ben);
+    for (const [file, c] of Object.entries(ROUTE_TABLE)) {
+      if (c.kind !== 'shared' || !c.sample) continue;
+      const res = await callRoute(file, c.sample.method, c.sample.call);
+      expect(res.status, file).toBe(200);
+      for (const m of world.markers) expect(res.text, `${file} shows ${m}`).not.toContain(m);
+    }
+  });
+
   it("every read of Ben's answers exactly the same once Anna and all her rows are deleted: no count, list or state of his depends on hers", async () => {
     const reads = USER_CASES.filter(([, c]) => c.kind === 'read' && !c.noDiff);
     const record = async () => {
@@ -167,16 +189,6 @@ describe('counts, lists and the routes outside the per-user table', () => {
     const withoutAnna = await record();
     expect(reads.length).toBeGreaterThan(20);
     for (const key of Object.keys(withAnna)) expect(withoutAnna[key], key).toBe(withAnna[key]);
-  });
-
-  it('shared-content routes answer Ben without any of Anna\'s markers', async () => {
-    actAs(world.ben);
-    for (const [file, c] of Object.entries(ROUTE_TABLE)) {
-      if (c.kind !== 'shared' || !c.sample) continue;
-      const res = await callRoute(file, c.sample.method, c.sample.call);
-      expect(res.status, file).toBe(200);
-      for (const m of world.markers) expect(res.text, `${file} shows ${m}`).not.toContain(m);
-    }
   });
 
   it('every admin route answers 403 to Ben (a student) on every handler, with his real session', async () => {

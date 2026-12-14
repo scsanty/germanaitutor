@@ -20,6 +20,8 @@ export type AnnaIds = {
   sittingId: number;
   sittingAttemptId: number;
   certificateId: string;
+  testOutAttemptId: number;
+  testOutNextExerciseId: string;
   lessonClipId: string;
   teilClipId: string;
 };
@@ -46,7 +48,9 @@ export async function seedAnna(anna: SignedInUser): Promise<AnnaIds> {
   // Tutoring: a completed lesson, a wrong answer in the next one, a chat, a practice batch and its answer.
   await lessonAnswer('a1-greet__ex1', { type: 'multiple_choice', selectedIndex: 0 });
   await lessonAnswer('a1-greet__ex2', { type: 'flashcard', rating: 'knew' });
+  await lessonAnswer('a1-greet__ex3', { type: 'fill_blank', text: 'Tag' });
   await ok('tutoring/lessons/[id]/complete', 'POST', { params: { id: 'a1-greet' } });
+  await lessonAnswer('a1-greet__ex3', { type: 'fill_blank', text: MARKERS.lessonAnswer });
   await lessonAnswer('a1-sein__ex2', { type: 'fill_blank', text: MARKERS.wrong });
   queueAiReply(MARKERS.aiReply);
   await ok('tutoring/lessons/[id]/chat', 'POST', { params: { id: 'a1-greet' }, body: { message: MARKERS.chat } });
@@ -58,6 +62,14 @@ export async function seedAnna(anna: SignedInUser): Promise<AnnaIds> {
   db.prepare(
     "INSERT INTO milestone_testouts (user_id, milestone_id, status, exercise_ids, answers, score, max_score, started_at, finished_at) VALUES (?, 'g-a1-m1', 'failed', ?, ?, 0, 1, ?, ?)",
   ).run(anna.id, JSON.stringify(['a1-greet__ex1']), JSON.stringify(answers), new Date().toISOString(), new Date().toISOString());
+  // I1: a test-out in progress on g-a1-m2 (one question answered), then a failed one cooling down on the same
+  // milestone. Ben is offered the same test-out: he must see neither.
+  const run = await ok('tutoring/milestones/[id]/testout', 'POST', { params: { id: 'g-a1-m2' } });
+  await ok('tutoring/milestones/[id]/testout/answer', 'POST', { params: { id: 'g-a1-m2' }, body: { exerciseId: run.questions[0].id, answer: { type: 'multiple_choice', selectedIndex: 0 } } });
+  const at = new Date().toISOString();
+  db.prepare(
+    "INSERT INTO milestone_testouts (user_id, milestone_id, status, exercise_ids, answers, score, max_score, started_at, finished_at) VALUES (?, 'g-a1-m2', 'failed', ?, '[]', 0, 5, ?, ?)",
+  ).run(anna.id, JSON.stringify(run.questions.map((q: { id: string }) => q.id)), at, at);
   createErrorLogService(db, { userId: anna.id }).record('freestyle_chat', [{ category: 'word_order', wrong: MARKERS.wrong, right: 'richtig' }]);
   createMemoryStore(db, { userId: anna.id }).setEntity('note', 'anna', { text: MARKERS.memory });
 
@@ -115,6 +127,8 @@ export async function seedAnna(anna: SignedInUser): Promise<AnnaIds> {
     sittingId: sitting.id,
     sittingAttemptId: part.attemptId,
     certificateId: certificate.id,
+    testOutAttemptId: run.attemptId,
+    testOutNextExerciseId: run.questions[1].id,
     lessonClipId,
     teilClipId,
   };

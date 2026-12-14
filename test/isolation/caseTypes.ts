@@ -11,6 +11,10 @@ export type UserCase = {
   call: (ids: Ids) => RouteCall;
   // Runs just before Ben's call (e.g. queue the AI reply it needs).
   before?: () => void;
+  // Receives Ben's answer (e.g. a clip id a later case sends).
+  after?: (json: any) => void;
+  // Runs after every case of a lower phase (default 1): Ben's own session must exist first, or a clip he recorded.
+  phase?: 2 | 3;
 } & (
   | {
       // A list, an aggregate or a view of the user's own state. Ben: 200 with none of Anna's markers, and (after the
@@ -36,6 +40,8 @@ export type UserCase = {
       // Anna's rows unchanged.
       kind: 'own';
       status: number[];
+      // A problem with Ben's answer (e.g. it is Anna's run), or null.
+      bCheck?: (json: any, ids: Ids) => string | null;
     }
 );
 

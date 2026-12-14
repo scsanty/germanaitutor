@@ -3,6 +3,8 @@ import { queueAiReply } from './fakeAi';
 
 // Task 8: profile, providers, usage, tutoring, placement and flashcards.
 const UNKNOWN = 999_999;
+// Ben's own ids from earlier answers, for phase-2 cases.
+const ben = { testOutFirst: '' };
 const mc = (selectedIndex: number) => ({ type: 'multiple_choice', selectedIndex });
 
 export const ACCOUNT_CASES: Record<string, Classified> = {
@@ -56,6 +58,9 @@ export const ACCOUNT_CASES: Record<string, Classified> = {
     cases: [
       { method: 'GET', kind: 'read', call: () => ({ params: id('a1-greet') }), aSees: ['chat', 'aiReply'] },
       { method: 'POST', kind: 'own', status: [200], call: () => ({ params: id('a1-greet'), body: { message: 'Ben fragt' } }) },
+      // I2: Anna's latest answer to ex3 carries a marker. Ben never answered it, so he can't ask about it (and her
+      // answer must never be loaded into his prompt).
+      { method: 'POST', label: 'about an exercise Anna answered', kind: 'own', status: [400], call: () => ({ params: id('a1-greet'), body: { message: 'Warum?', exerciseId: 'a1-greet__ex3' } }) },
     ],
   },
   [r('tutoring/lessons/[id]/complete')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [400], call: () => ({ params: id('a1-greet') }) }] },
@@ -69,16 +74,31 @@ export const ACCOUNT_CASES: Record<string, Classified> = {
     kind: 'user',
     cases: [{ method: 'POST', kind: 'own', status: [409], call: () => ({ body: { practiceExerciseId: 'a1-greet__p1', answer: mc(1) } }) }],
   },
+  // I1: Anna has a run in progress (one answer) and a failed run cooling down on g-a1-m2, which is offered to Ben too.
+  // Ben first answers her next question (he has no run: 409), then starts his own run (never hers), then answers his own
+  // first question; her row stays unchanged throughout.
+  [r('tutoring/milestones/[id]/testout/answer')]: {
+    kind: 'user',
+    cases: [
+      { method: 'POST', kind: 'own', status: [409], call: (ids) => ({ params: id('g-a1-m2'), body: { exerciseId: ids.testOutNextExerciseId, answer: mc(0) } }) },
+      { method: 'POST', label: 'his own run', phase: 2, kind: 'own', status: [200], call: () => ({ params: id('g-a1-m2'), body: { exerciseId: ben.testOutFirst, answer: mc(0) } }) },
+    ],
+  },
   [r('tutoring/milestones/[id]/testout')]: {
     kind: 'user',
     cases: [
       { method: 'GET', kind: 'read', call: () => ({ params: id('g-a1-m1') }), aSees: ['testOut'] },
-      { method: 'POST', kind: 'own', status: [200, 409], call: () => ({ params: id('g-a1-m1') }) },
+      // Ben's state of g-a1-m2: offered, as if Anna didn't exist (the differential compares it with Anna deleted).
+      { method: 'GET', label: 'the milestone Anna is testing out of', kind: 'read', call: () => ({ params: id('g-a1-m2') }) },
+      {
+        method: 'POST',
+        kind: 'own',
+        status: [200],
+        call: () => ({ params: id('g-a1-m2') }),
+        after: (json) => (ben.testOutFirst = json?.questions?.[0]?.id ?? ''),
+        bCheck: (json, ids) => (json?.attemptId === ids.testOutAttemptId || json?.answered !== 0 ? `got Anna's run or a used one: ${JSON.stringify(json).slice(0, 120)}` : null),
+      },
     ],
-  },
-  [r('tutoring/milestones/[id]/testout/answer')]: {
-    kind: 'user',
-    cases: [{ method: 'POST', kind: 'own', status: [200, 400, 409], call: () => ({ params: id('g-a1-m1'), body: { exerciseId: 'a1-greet__ex1', answer: mc(0) } }) }],
   },
   [r('tutoring/unlock-notice')]: { kind: 'user', cases: [{ method: 'POST', kind: 'own', status: [200], call: () => ({ body: { action: 'dismiss' } }) }] },
 
