@@ -10,18 +10,20 @@ import { Input } from '@/components/ui/input';
 import { isEmail, MIN_PASSWORD_LENGTH } from '@/lib/auth/rules';
 import { AuthCard } from './AuthCard';
 
-type Problem = 'nameRequired' | 'invalidEmail' | 'passwordTooShort' | 'mismatch' | 'done' | 'failed';
+type Problem = 'codeRequired' | 'wrongCode' | 'tooManyAttempts' | 'nameRequired' | 'invalidEmail' | 'passwordTooShort' | 'mismatch' | 'done' | 'failed';
 
-// First-run setup: creates the Owner (POST /api/setup), which also signs them in.
+// First-run setup: creates the Owner (POST /api/setup), which also signs them in. It needs the one-time setup code
+// from the server log or <data dir>/setup-code (final review I1).
 export function SetupForm() {
   const t = useTranslations('auth.setup');
   const router = useRouter();
-  const [fields, setFields] = useState({ name: '', email: '', password: '', confirm: '' });
+  const [fields, setFields] = useState({ setupCode: '', name: '', email: '', password: '', confirm: '' });
   const [busy, setBusy] = useState(false);
   const [problem, setProblem] = useState<Problem | null>(null);
   const set = (key: keyof typeof fields) => (e: { target: { value: string } }) => setFields((f) => ({ ...f, [key]: e.target.value }));
 
   function check(): Problem | null {
+    if (!fields.setupCode.trim()) return 'codeRequired';
     if (!fields.name.trim()) return 'nameRequired';
     if (!isEmail(fields.email.trim())) return 'invalidEmail';
     if (fields.password.length < MIN_PASSWORD_LENGTH) return 'passwordTooShort';
@@ -39,9 +41,11 @@ export function SetupForm() {
       const res = await fetch('/api/setup', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name: fields.name.trim(), email: fields.email.trim(), password: fields.password }),
+        body: JSON.stringify({ setupCode: fields.setupCode.trim(), name: fields.name.trim(), email: fields.email.trim(), password: fields.password }),
       });
       if (res.status === 409) return setProblem('done');
+      if (res.status === 403) return setProblem('wrongCode');
+      if (res.status === 429) return setProblem('tooManyAttempts');
       if (!res.ok) return setProblem('failed');
       router.replace('/');
       router.refresh();
@@ -62,6 +66,8 @@ export function SetupForm() {
   return (
     <AuthCard title={t('title')} intro={t('intro')}>
       <form onSubmit={submit} className="flex flex-col gap-4" noValidate>
+        {field('setupCode', 'text', 'one-time-code', t('setupCode'))}
+        <p className="-mt-2 text-xs text-text-muted">{t('setupCodeHint')}</p>
         {field('name', 'text', 'name', t('name'))}
         {field('email', 'email', 'username', t('email'))}
         {field('password', 'password', 'new-password', t('password'))}

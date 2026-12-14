@@ -830,7 +830,12 @@
       "nameRequired": "Enter your name.",
       "done": "Setup is already done. Sign in instead.",
       "failed": "Setup failed. Please try again.",
-      "toLogin": "Go to sign-in"
+      "toLogin": "Go to sign-in",
+      "setupCode": "Setup code",
+      "setupCodeHint": "Printed in the server log when no account exists (docker compose logs app | grep \"Setup code\"), and saved in the file setup-code in the data folder.",
+      "codeRequired": "Enter the setup code.",
+      "wrongCode": "That setup code is not right. Use the newest one from the server log or the setup-code file.",
+      "tooManyAttempts": "Too many wrong setup codes. Wait 15 minutes, then try again."
     },
     "signup": {
       "title": "Create your account",

@@ -78,7 +78,8 @@ describe('safeNext', () => {
 });
 
 describe('SetupForm', () => {
-  function fillAll(password: string, confirm: string) {
+  function fillAll(password: string, confirm: string, setupCode = 'abcd-efgh-jkmn-pqrs') {
+    if (setupCode) fill(/^setup code/i, setupCode);
     fill(/^name/i, 'Olga');
     fill(/^email/i, 'olga@example.com');
     fill(/^password$/i, password);
@@ -107,7 +108,7 @@ describe('SetupForm', () => {
     await waitFor(() => expect(replace).toHaveBeenCalledWith('/'));
     const [url, init] = vi.mocked(fetch).mock.calls[0];
     expect(url).toBe('/api/setup');
-    expect(JSON.parse(String(init?.body))).toEqual({ name: 'Olga', email: 'olga@example.com', password: 'a long password' });
+    expect(JSON.parse(String(init?.body))).toEqual({ setupCode: 'abcd-efgh-jkmn-pqrs', name: 'Olga', email: 'olga@example.com', password: 'a long password' });
   });
 
   it('says so when setup is already done', async () => {
@@ -115,6 +116,23 @@ describe('SetupForm', () => {
     renderWithIntl(<SetupForm />);
     fillAll('a long password', 'a long password');
     expect(await screen.findByRole('alert')).toHaveTextContent('Setup is already done');
+  });
+
+  it('asks for the setup code before calling the server', async () => {
+    renderWithIntl(<SetupForm />);
+    fillAll('a long password', 'a long password', '');
+    expect(await screen.findByRole('alert')).toHaveTextContent('Enter the setup code');
+    expect(fetch).not.toHaveBeenCalled();
+  });
+
+  it('says so when the setup code is wrong, or after too many wrong codes', async () => {
+    vi.mocked(fetch).mockResolvedValueOnce(new Response(JSON.stringify({ error: 'setup_code' }), { status: 403 }));
+    renderWithIntl(<SetupForm />);
+    fillAll('a long password', 'a long password');
+    expect(await screen.findByRole('alert')).toHaveTextContent('setup code is not right');
+    vi.mocked(fetch).mockResolvedValueOnce(new Response(JSON.stringify({ error: 'too_many_attempts' }), { status: 429 }));
+    fireEvent.click(screen.getByRole('button', { name: /create owner account/i }));
+    expect(await screen.findByRole('alert')).toHaveTextContent('Too many wrong setup codes');
   });
 });
 

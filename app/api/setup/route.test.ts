@@ -4,20 +4,22 @@ import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { closeDb, getDb } from '@/lib/db/client';
+import { ensureSetupCode, resetSetupCodeLimits } from '@/lib/auth/setupCode';
 import { POST } from './route';
 
 let dir: string;
 beforeEach(() => {
   dir = mkdtempSync(join(tmpdir(), 'gait-setup-'));
   process.env.GAIT_DATA_DIR = dir;
+  resetSetupCodeLimits();
 });
 afterEach(() => {
   closeDb();
   rmSync(dir, { recursive: true, force: true });
 });
 
-const post = (body: unknown) =>
-  POST(new Request('http://localhost:3000/api/setup', { method: 'POST', headers: { 'Content-Type': 'application/json', origin: 'http://localhost:3000' }, body: JSON.stringify(body) }));
+const post = (body: Record<string, unknown>) =>
+  POST(new Request('http://localhost:3000/api/setup', { method: 'POST', headers: { 'Content-Type': 'application/json', origin: 'http://localhost:3000' }, body: JSON.stringify({ setupCode: ensureSetupCode(), ...body }) }));
 
 describe('POST /api/setup', () => {
   it('creates the Owner, signs them in, then refuses any further setup', async () => {

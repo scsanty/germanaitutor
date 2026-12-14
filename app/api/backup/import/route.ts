@@ -9,6 +9,7 @@ import { audioDir } from '@/lib/audio/audioStore';
 import { createAudioService } from '@/lib/services/audioService';
 import { createNotificationService } from '@/lib/services/notificationService';
 import { adminGuard } from '@/lib/auth/routeGuard';
+import { regenerateSetupCode } from '@/lib/auth/setupCode';
 
 const TOO_LARGE = 'The backup file is too large';
 
@@ -31,6 +32,9 @@ export async function POST(request: Request) {
     // bundled seeds now instead of leaving that to the next server restart (I-1).
     const db = getDb();
     loadBundledSeeds(db);
+    // Final review I1: an archive with no users (one from before Accounts, or taken right after a reset) opens
+    // /setup again; it then needs a new setup code. Any older code is dropped either way.
+    regenerateSetupCode(db);
     // S19: queue audio the restored content needs, and re-queue jobs whose file is missing (a version-1
     // archive has no audio). Restored files are already in place, so their jobs keep their status.
     createAudioService(db, { notify: createNotificationService(db) }).sweep();

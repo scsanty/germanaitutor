@@ -56,7 +56,16 @@ pass "/setup returns HTML"
 
 json() { curl -sS -D "$WORK/h" -o "$WORK/b" -w '%{http_code}' -H 'content-type: application/json' -H "origin: $ORIGIN" "$@"; }
 cookie() { grep -i '^set-cookie:' "$WORK/h" | sed -E 's/^[Ss]et-[Cc]ookie: ([^;]*).*/\1/' | tr -d '\r' | paste -sd ';' -; }
-OWNER='{"email":"owner@example.com","password":"smoke test password 1","name":"Smoke Owner"}'
+# Final review I1: setup needs the one-time code from the log or /data/setup-code (mode 0600).
+SETUP_CODE=$(dc exec -T app cat /data/setup-code | tr -d '\r\n')
+[ -n "$SETUP_CODE" ] || fail "no /data/setup-code"
+dc logs app | grep -q "Setup code: $SETUP_CODE" || fail "the setup code is not in the app log"
+[ "$(dc exec -T app stat -c %a /data/setup-code)" = 600 ] || fail "/data/setup-code is not mode 600"
+pass "the setup code is in the log and in /data/setup-code (600)"
+WRONG='{"setupCode":"AAAA-AAAA-AAAA-AAAA","email":"owner@example.com","password":"smoke test password 1","name":"Smoke Owner"}'
+[ "$(json -X POST "$BASE/api/setup" --data "$WRONG")" = 403 ] || fail "setup with a wrong code was not refused"
+pass "setup refuses a wrong code"
+OWNER='{"setupCode":"'"$SETUP_CODE"'","email":"owner@example.com","password":"smoke test password 1","name":"Smoke Owner"}'
 
 [ "$(json -X POST "$BASE/api/setup" --data "$OWNER")" = 200 ] || fail "setup: $(cat "$WORK/b")"
 grep -q '"signedIn":true' "$WORK/b" || fail "setup did not sign in: $(cat "$WORK/b")"

@@ -830,7 +830,12 @@
       "nameRequired": "Gib deinen Namen ein.",
       "done": "Die Einrichtung ist schon erledigt. Melde dich stattdessen an.",
       "failed": "Die Einrichtung ist fehlgeschlagen. Bitte versuch es noch einmal.",
-      "toLogin": "Zur Anmeldung"
+      "toLogin": "Zur Anmeldung",
+      "setupCode": "Einrichtungscode",
+      "setupCodeHint": "Steht im Serverprotokoll, solange es noch kein Konto gibt (docker compose logs app | grep \"Setup code\"), und in der Datei setup-code im Datenordner.",
+      "codeRequired": "Gib den Einrichtungscode ein.",
+      "wrongCode": "Dieser Einrichtungscode stimmt nicht. Nimm den neuesten aus dem Serverprotokoll oder aus der Datei setup-code.",
+      "tooManyAttempts": "Zu viele falsche Einrichtungscodes. Warte 15 Minuten und versuch es dann noch einmal."
     },
     "signup": {
       "title": "Konto erstellen",
