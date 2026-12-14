@@ -922,5 +922,23 @@
       "finishSubject": "Confirm your email for NaDoch!",
       "finishBody": "Open this link to confirm your email address and choose your password for NaDoch!:\n\n{url}\n\nIt works once, for 24 hours. If you did not sign up, ignore this email: nobody can use the account without this link."
     }
+  },
+  "legal": {
+    "footer": "Legal",
+    "privacy": "Privacy",
+    "impressum": "Impressum",
+    "back": "Back to NaDoch!",
+    "title": "Legal texts",
+    "hint": "The Privacy and Impressum pages are public. Until you save your own text, the built-in one shows (the Impressum is a placeholder). Markdown only; HTML is not shown.",
+    "page": "Page",
+    "language": "Language",
+    "text": "Text (Markdown)",
+    "preview": "Preview",
+    "save": "Save",
+    "saved": "Saved.",
+    "saveFailed": "Could not save the text.",
+    "resetHint": "Save an empty text to restore the built-in one.",
+    "custom": "Your own text is in use.",
+    "builtIn": "The built-in text is in use."
   }
 }

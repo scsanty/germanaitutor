@@ -1,5 +1,6 @@
 'use client';
 
+import { LegalLinks } from '@/components/legal/LegalLinks';
 import { useEffect, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -126,6 +127,7 @@ export function AppShell({ children, user = null }: { children: ReactNode; user?
         </header>
       )}
       <main className={cn('flex-1', !hidden && (wide ? 'px-6 py-6' : 'px-4 pt-4 pb-32'))}>{children}</main>
+      {!hidden && <LegalLinks className={cn('flex justify-center gap-4 text-xs text-text-muted', phone && 'pb-20')} />}
       {phone && (
         <div className="fixed right-4 bottom-20 z-10 flex gap-3">
           {navFor('fab').map((item) => (

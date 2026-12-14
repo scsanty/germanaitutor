@@ -8,7 +8,7 @@ import { join, relative } from 'node:path';
 // two client-rendered admin pages are covered by the admin layout's role check. A new page fails here until it is
 // guarded or listed as public.
 const ROOT = join(__dirname, '..');
-const PUBLIC = new Set(['app/login/page.tsx', 'app/signup/page.tsx', 'app/setup/page.tsx', 'app/verify-email/page.tsx', 'app/signup/finish/page.tsx']);
+const PUBLIC = new Set(['app/login/page.tsx', 'app/signup/page.tsx', 'app/setup/page.tsx', 'app/verify-email/page.tsx', 'app/signup/finish/page.tsx', 'app/privacy/page.tsx', 'app/impressum/page.tsx']);
 
 function pageFiles(dir: string): string[] {
   return readdirSync(dir).flatMap((name) => {

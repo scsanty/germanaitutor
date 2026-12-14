@@ -40,6 +40,7 @@ const OWNER = [
   'app/api/admin/exams/certificates/',
   'app/api/admin/users/',
   'app/api/admin/invites/',
+  'app/api/admin/legal/',
   'app/api/backup/',
   'app/api/reset/',
 ];

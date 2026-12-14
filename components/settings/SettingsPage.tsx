@@ -18,6 +18,7 @@ import { NativeSelect } from '@/components/ui/native-select';
 import { Skeleton } from '@/components/ui/skeleton';
 import { CARD_GRID, SectionCard } from '@/components/SectionCard';
 import { AccountDataCard } from './AccountDataCard';
+import { LegalTextsCard } from './LegalTextsCard';
 import { cn } from '@/lib/utils';
 import { ArrowLeft, Download, Plus, RefreshCw, Trash2 } from 'lucide-react';
 
@@ -538,6 +539,8 @@ export function SettingsPage({ roles = [], email = '' }: { roles?: readonly Role
       </SectionCard>
 
       <AccountDataCard email={email} />
+
+      {isOwner && <LegalTextsCard />}
 
       {isOwner && (
         <SectionCard title={t('backup')}>

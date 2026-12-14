@@ -922,5 +922,23 @@
       "finishSubject": "Bestätige deine E-Mail für NaDoch!",
       "finishBody": "Öffne diesen Link, um deine E-Mail-Adresse zu bestätigen und dein Passwort für NaDoch! zu wählen:\n\n{url}\n\nEr funktioniert einmal, 24 Stunden lang. Wenn du dich nicht registriert hast, ignoriere diese E-Mail: Ohne diesen Link kann niemand das Konto benutzen."
     }
+  },
+  "legal": {
+    "footer": "Rechtliches",
+    "privacy": "Datenschutz",
+    "impressum": "Impressum",
+    "back": "Zurück zu NaDoch!",
+    "title": "Rechtstexte",
+    "hint": "Die Seiten Datenschutz und Impressum sind öffentlich. Bis du einen eigenen Text speicherst, erscheint der eingebaute (das Impressum ist ein Platzhalter). Nur Markdown; HTML wird nicht angezeigt.",
+    "page": "Seite",
+    "language": "Sprache",
+    "text": "Text (Markdown)",
+    "preview": "Vorschau",
+    "save": "Speichern",
+    "saved": "Gespeichert.",
+    "saveFailed": "Der Text konnte nicht gespeichert werden.",
+    "resetHint": "Speichere einen leeren Text, um den eingebauten wiederherzustellen.",
+    "custom": "Dein eigener Text ist aktiv.",
+    "builtIn": "Der eingebaute Text ist aktiv."
   }
 }
