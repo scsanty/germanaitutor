@@ -50,10 +50,11 @@ function sqlLiterals(file: string): Literal[] {
 
 const normalize = (text: string) => text.replace(/\s+/g, ' ').trim();
 
-// Review M1: a filter binds the caller's user (`user_id = ?`, `user_id IS ?`, `user_id IN (`); a join equality such as
-// `s.user_id = i.user_id` or `user_id IS NULL` alone is not one. An INSERT must write user_id.
+// Review M1: a filter binds the caller's user (`user_id = ?`, `user_id IS ?`, `user_id IN (?`); a join equality such as
+// `s.user_id = i.user_id` or `user_id IS NULL` alone is not one. An INSERT must write user_id. Final review #30: an
+// IN list must start with a bound parameter, so `user_id IN (SELECT id FROM "user")` (every user) is not a filter.
 const scoped = (text: string) =>
-  /\buser_id\s*(?:=\s*\?|IS\s+\?|IN\s*\()/i.test(text) || (/\bINSERT\b/i.test(text) && /\buser_id\b/.test(text));
+  /\buser_id\s*(?:=\s*\?|IS\s+\?|IN\s*\(\s*\?)/i.test(text) || (/\bINSERT\b/i.test(text) && /\buser_id\b/.test(text));
 
 const entryLabel = (a: ScopeAllowance) => `${a.file}: ${a.sql.slice(0, 80)}`;
 
@@ -120,6 +121,11 @@ describe('every per-user query carries a user filter (Task 7)', () => {
     expect(scoped('SELECT id, user_id FROM exam_sittings')).toBe(false);
     expect(scoped('SELECT 1 FROM exam_sittings WHERE user_id = ?')).toBe(true);
     expect(scoped('SELECT id FROM vocabulary_items WHERE user_id IS ? AND lemma_key = ?')).toBe(true);
+    // Final review #30: an IN list is a filter only when it binds the user; a subquery over all users is not.
+    expect(scoped('SELECT * FROM exam_sittings WHERE user_id IN (SELECT id FROM "user")')).toBe(false);
+    expect(scoped('SELECT * FROM exam_sittings WHERE user_id IN ( SELECT id FROM "user" WHERE id = ?)')).toBe(false);
+    expect(scoped('SELECT * FROM exam_sittings WHERE user_id IN (?)')).toBe(true);
+    expect(scoped('SELECT * FROM exam_sittings WHERE user_id IN ( ?, ? )')).toBe(true);
     const stale: ScopeAllowance = { file: 'lib/services/probe.ts', sql: 'DELETE FROM teil_seen', reason: 'a stale entry for the probe' };
     expect(evaluate([], [stale]).problems).toEqual(['lib/services/probe.ts: DELETE FROM teil_seen matches 0 literal(s)']);
   });
