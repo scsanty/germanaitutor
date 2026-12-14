@@ -65,6 +65,9 @@ export function SettingsPage({ roles = [], email = '' }: { roles?: readonly Role
   const [connections, setConnections] = useState<ProviderConnection[]>([]);
   const [usage, setUsage] = useState<Record<number, UsageTotals>>({});
   const [confirmingReset, setConfirmingReset] = useState(false);
+  // Final review #37: a picked backup waits here until the Owner confirms what a restore does.
+  const [pendingRestore, setPendingRestore] = useState<File | null>(null);
+  const [restoreInputKey, setRestoreInputKey] = useState(0);
   const [showAddProvider, setShowAddProvider] = useState(false);
   const [newProviderType, setNewProviderType] = useState<ProviderType>('anthropic');
   const [newApiKey, setNewApiKey] = useState('');
@@ -321,7 +324,13 @@ export function SettingsPage({ roles = [], email = '' }: { roles?: readonly Role
     }
   }
 
+  function cancelRestore() {
+    setPendingRestore(null);
+    setRestoreInputKey((k) => k + 1); // clear the file input, so picking the same file again asks again
+  }
+
   async function handleImport(file: File) {
+    cancelRestore();
     setBackupError(null);
     setImportMessage(null);
     try {
@@ -549,12 +558,32 @@ export function SettingsPage({ roles = [], email = '' }: { roles?: readonly Role
             {t('exportBackup')}
           </Button>
           <Input
+            key={restoreInputKey}
             type="file"
             accept=".gaitbackup"
             aria-label={t('importBackup')}
-            onChange={(e) => e.target.files?.[0] && handleImport(e.target.files[0])}
+            onChange={(e) => {
+              const file = e.target.files?.[0];
+              if (!file) return;
+              setBackupError(null);
+              setImportMessage(null);
+              setPendingRestore(file);
+            }}
             className="h-11 py-2 file:mr-3 file:rounded-md file:bg-surface-raised file:px-3"
           />
+          {pendingRestore && (
+            <div role="alertdialog" aria-label={t('restoreConfirmTitle')} className="flex flex-col gap-3 rounded-lg border border-danger/40 p-3">
+              <p className="text-sm">{t('restoreConfirm', { file: pendingRestore.name })}</p>
+              <div className="flex flex-wrap gap-2">
+                <Button variant="destructive" onClick={() => handleImport(pendingRestore)} className={BUTTON}>
+                  {t('restoreYes')}
+                </Button>
+                <Button variant="secondary" onClick={cancelRestore} className={SECONDARY}>
+                  {t('cancel')}
+                </Button>
+              </div>
+            </div>
+          )}
           {backupError && <ErrorAlert>{backupError}</ErrorAlert>}
           {importMessage && <p className="text-sm font-semibold text-success">{importMessage}</p>}
         </SectionCard>

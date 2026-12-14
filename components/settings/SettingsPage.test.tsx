@@ -313,11 +313,30 @@ describe('SettingsPage', () => {
     const input = container.querySelector('input[type="file"]') as HTMLInputElement;
 
     fireEvent.change(input, { target: { files: [new File(['x'], 'backup.gaitbackup')] } });
+    fireEvent.click(await screen.findByText('Yes, restore this backup'));
     expect(await screen.findByText('Backup restored. Reload the page to see the restored data.')).toBeInTheDocument();
 
     stubProfileRoutes({}, undefined, { 'POST /api/backup/import': { ok: false, status: 400, json: async () => ({ error: 'Not a backup file' }) } });
-    fireEvent.change(input, { target: { files: [new File(['y'], 'other.gaitbackup')] } });
+    fireEvent.change(container.querySelector('input[type="file"]') as HTMLInputElement, { target: { files: [new File(['y'], 'other.gaitbackup')] } });
+    fireEvent.click(await screen.findByText('Yes, restore this backup'));
     expect(await screen.findByRole('alert')).toHaveTextContent('Could not restore the backup: Not a backup file');
+  });
+
+  it('asks before a restore starts, says what it replaces, and cancelling sends nothing (final review #37)', async () => {
+    const fetchMock = stubProfileRoutes({}, undefined, { 'POST /api/backup/import': { ok: true, json: async () => ({ ok: true }) } });
+    const { container } = renderSettings(OWNER);
+    await screen.findByText('Export backup');
+    const imports = () => fetchMock.mock.calls.filter(([url]) => String(url).includes('/api/backup/import'));
+    fireEvent.change(container.querySelector('input[type="file"]') as HTMLInputElement, { target: { files: [new File(['x'], 'old.gaitbackup')] } });
+    const dialog = await screen.findByRole('alertdialog', { name: 'Restore this backup?' });
+    expect(dialog).toHaveTextContent('Restore old.gaitbackup?');
+    expect(dialog).toHaveTextContent('replaces every account and all data');
+    expect(dialog).toHaveTextContent('signs everyone out');
+    expect(dialog).toHaveTextContent('brings back any account deleted since the backup');
+    expect(imports()).toHaveLength(0);
+    fireEvent.click(screen.getByText('Cancel'));
+    expect(screen.queryByRole('alertdialog')).not.toBeInTheDocument();
+    expect(imports()).toHaveLength(0);
   });
 
   it('shows an error and stays when the reset fails', async () => {
