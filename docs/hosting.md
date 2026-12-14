@@ -11,6 +11,8 @@ NaDoch! runs as four Docker Compose services on one machine:
 
 Nothing else is published. In particular, never change the `127.0.0.1:` port bindings to `0.0.0.0`.
 
+Before opening the app to other people, work through the [launch checklist](launch-checklist.md).
+
 ## Prerequisites
 
 - A machine that stays on (a Mac or a Linux box; arm64 or amd64) with Docker Compose v2. On **Linux use Docker
