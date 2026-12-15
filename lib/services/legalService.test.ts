@@ -22,6 +22,17 @@ describe('legalService', () => {
     expect(getLegalText(getDb(), 'privacy', 'de').markdown).toMatch(/^# Datenschutz/);
   });
 
+  it('the default privacy text names the session IP address and user agent, and the continuous backup (final review #38, #40)', () => {
+    const en = getLegalText(getDb(), 'privacy', 'en').markdown;
+    expect(en).toMatch(/IP address and the browser \(user agent\)/);
+    expect(en).toMatch(/continuous backup.*168 hours.*sign-in sessions/s);
+    expect(en).not.toMatch(/Backups never contain/);
+    const de = getLegalText(getDb(), 'privacy', 'de').markdown;
+    expect(de).toMatch(/IP-Adresse und der Browser \(User-Agent\)/);
+    expect(de).toMatch(/laufende Sicherung.*168 Stunden.*Anmelde-Sitzungen/s);
+    expect(de).not.toMatch(/Sicherungen enthalten keine Aufnahmen und keine Anmelde-Sitzungen/);
+  });
+
   it('saves per page and language, and an empty save returns to the default', () => {
     saveLegalText(getDb(), 'impressum', 'en', '# Mine\n\nExample Street 1');
     expect(getLegalText(getDb(), 'impressum', 'en')).toEqual({ markdown: '# Mine\n\nExample Street 1', custom: true });
