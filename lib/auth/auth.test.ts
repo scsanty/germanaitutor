@@ -162,6 +162,32 @@ describe('setupOwner (B7)', () => {
   });
 });
 
+describe("Better Auth's own update-user holds the name rule (final review m7)", () => {
+  const nameOf = (id: string) => (getDb().prepare('SELECT name FROM "user" WHERE id = ?').get(id) as { name: string }).name;
+  const update = (name: unknown) =>
+    getAuth().api.updateUser({ body: { name } as { name: string }, headers: new Headers({ cookie: cookieHeader }), asResponse: true });
+
+  it('refuses a name over MAX_NAME_LENGTH or a blank one, and keeps the old name', async () => {
+    const { userId } = await setupOwner(OWNER);
+    await signIn('owner@example.com', OWNER.password);
+    for (const bad of ['x'.repeat(101), '   ']) {
+      const res = await update(bad);
+      expect(res.status).toBe(400);
+      expect(await res.json()).toMatchObject({ code: 'INVALID_NAME' });
+      expect(nameOf(userId)).toBe('Olga Owner');
+    }
+  });
+
+  it('saves a valid name, trimmed, up to the limit', async () => {
+    const { userId } = await setupOwner(OWNER);
+    await signIn('owner@example.com', OWNER.password);
+    expect((await update('  Olga Neu  ')).status).toBe(200);
+    expect(nameOf(userId)).toBe('Olga Neu');
+    expect((await update('y'.repeat(100))).status).toBe(200);
+    expect(nameOf(userId)).toBe('y'.repeat(100));
+  });
+});
+
 describe('session helpers', () => {
   it('signed out: getCurrentUser is null and requireUser/requireRole throw 401', async () => {
     expect(await getCurrentUser()).toBeNull();

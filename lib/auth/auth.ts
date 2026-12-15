@@ -14,7 +14,7 @@ import { googleCredentials } from './providers';
 import { claimSignupGate, currentSignupGate, finishSignup } from './signupGate';
 import { issueFinishLink } from './pendingSignup';
 import { isDisabled, isSignupOpen } from '@/lib/services/userAdminService';
-import { MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH } from './rules';
+import { MAX_NAME_LENGTH, MAX_PASSWORD_LENGTH, MIN_PASSWORD_LENGTH } from './rules';
 import { AUTH_IP_OPTIONS } from './clientIp';
 
 export { appUrl } from './appUrl';
@@ -120,6 +120,20 @@ function createAuth(connection: Database.Database, secret: string, baseURL: stri
             return { data: { ...user, emailVerified: gate.verified } };
           },
           after: async (user) => finishSignup(getDb(), user.id),
+        },
+        // Final review m7: Better Auth's own /update-user takes any name. Hold it to the app's rule (trimmed,
+        // 1 to MAX_NAME_LENGTH characters): a member's request with a bad name is refused; any other update
+        // (a provider's profile data) is trimmed and capped instead, so a sign-in never fails over a name.
+        update: {
+          before: async (user, ctx) => {
+            if (!('name' in user) || user.name === undefined) return;
+            const name = typeof user.name === 'string' ? user.name.trim() : '';
+            const fromMember = (ctx as { path?: string } | null | undefined)?.path === '/update-user';
+            if (fromMember && (!name || name.length > MAX_NAME_LENGTH))
+              throw new APIError('BAD_REQUEST', { code: 'INVALID_NAME', message: `Enter a name of 1 to ${MAX_NAME_LENGTH} characters` });
+            const { name: _dropped, ...rest } = user;
+            return { data: name ? { ...rest, name: name.slice(0, MAX_NAME_LENGTH) } : rest };
+          },
         },
       },
       // No session for an unverified email, whatever the method (password, passkey, Google, a future sign-up),
