@@ -2,10 +2,13 @@ import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db/client';
 import { createCurriculumService } from '@/lib/services/curriculumService';
 import { isCefrLevel, isTrack } from '@/lib/tutoring/levels';
+import { guardUser } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(_request: Request, props: { params: Promise<{ track: string; level: string }> }) {
+  const user = await guardUser();
+  if (user instanceof Response) return user;
   const params = await props.params;
   // This is a public, unauthenticated GET route whose read path (getTrackStructure ->
   // ensureUnsortedExists) has a side-effecting INSERT on every call. Validating track/level

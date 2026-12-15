@@ -32,6 +32,8 @@ export const SPOKEN_GRADING_TIMEOUT_MS = 90_000;
 const RENDER = { filter: 'none' as const, pauseMs: 600 };
 
 export interface SpokenPartDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   provider?: SpeechProvider;
@@ -76,10 +78,10 @@ export function spokenStoredResult(row: AttemptRow, set: TeilSetContent): Practi
   };
 }
 
-export function createSpokenPartService(db: Database.Database, deps: SpokenPartDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createSpokenPartService(db: Database.Database, deps: SpokenPartDeps) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
   const clock = deps.now ?? (() => new Date());
-  const clips = createSpeechClipService(db, { provider: deps.provider, dir: deps.clipsDir, now: clock });
+  const clips = createSpeechClipService(db, { userId: deps.userId, provider: deps.provider, dir: deps.clipsDir, now: clock });
   const provider = () => deps.provider ?? getSpeechProvider(db);
   const readAnchors = deps.readAnchors ?? readSpokenAnchors;
 
@@ -125,7 +127,7 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
 
   const forExam = deps.attempts === 'exam';
   function spokenAttempt(attemptId: number) {
-    const row = requireAttempt(db, attemptId);
+    const row = requireAttempt(db, deps.userId, attemptId);
     if ((row.kind === 'exam') !== forExam) throw new PracticeError('Attempt not found', 'not_found');
     const { format, part } = partOf(row.format_id, row.part_id);
     const teilSet = setOf(db, row.set_id);
@@ -143,15 +145,19 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
     const lockGuard = allowLockedAt ? 'grading_started_at = ?' : '(grading_started_at IS NULL OR grading_started_at < ?)';
     return (
       db
-        .prepare(`UPDATE teil_attempts SET answers = ? WHERE id = ? AND finished_at IS NULL AND answers IS ? AND ${lockGuard}`)
-        .run(JSON.stringify(answer), attemptId, before, allowLockedAt ?? staleBefore).changes > 0
+        .prepare(`UPDATE teil_attempts SET answers = ? WHERE id = ? AND user_id = ? AND finished_at IS NULL AND answers IS ? AND ${lockGuard}`)
+        .run(JSON.stringify(answer), attemptId, deps.userId, before, allowLockedAt ?? staleBefore).changes > 0
     );
   }
 
   // The examiner's intro, as the conversation's first line (S18). Called right after the attempt is created.
   async function open(attemptId: number, set: SpokenPartContent): Promise<SpokenRunView> {
     const clipId = await speak(attemptId, set.examinerIntro, 'examiner', set.partner.gender);
-    db.prepare('UPDATE teil_attempts SET answers = ? WHERE id = ?').run(JSON.stringify({ type: 'spoken', clipIds: [clipId] } satisfies SpokenAnswer), attemptId);
+    db.prepare('UPDATE teil_attempts SET answers = ? WHERE id = ? AND user_id = ?').run(
+      JSON.stringify({ type: 'spoken', clipIds: [clipId] } satisfies SpokenAnswer),
+      attemptId,
+      deps.userId
+    );
     return { set, turns: turnsOf([clipId]), state: 'student' };
   }
 
@@ -197,7 +203,7 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
     if (!writeAnswer(row.id, row.answers, next)) {
       // Another request changed the conversation first: this reply never happened.
       clips.deleteClip(replyId);
-      const current = requireAttempt(db, row.id);
+      const current = requireAttempt(db, deps.userId, row.id);
       // A Finish took the conversation over: say so, instead of silently dropping this turn.
       if (current.finished_at || isGrading(current, clock())) throw gradingError();
       const turns = turnsOf(answerOf(current).clipIds);
@@ -222,7 +228,7 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
       return finishEmpty(row, rubric, teilSet, overtimeSeconds, now);
     }
     const refuse = () => {
-      const current = requireAttempt(db, row.id);
+      const current = requireAttempt(db, deps.userId, row.id);
       if (current.finished_at) return spokenStoredResult(current, teilSet);
       throw gradingError();
     };
@@ -231,14 +237,14 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
     // I3: the closing line (S19: an early Finish) is rendered before the lock is taken, so a slow text-to-speech
     // never eats into the lock's time; the lock then covers only the grading call, which times out well within it.
     const closingId = isClosed(turnsOf(answerOf(row).clipIds), set) ? null : await speak(row.id, CLOSING_LINE, 'examiner', set.partner.gender);
-    const unlock = takeGradingLock(db, row.id, clock());
+    const unlock = takeGradingLock(db, deps.userId, row.id, clock());
     if (!unlock) {
       if (closingId) clips.deleteClip(closingId);
       return refuse();
     }
     try {
       // Read again under the lock: a turn may have landed since.
-      const locked = requireAttempt(db, row.id);
+      const locked = requireAttempt(db, deps.userId, row.id);
       const lockedAt = locked.grading_started_at!;
       let answer = answerOf(locked);
       let turns = turnsOf(answer.clipIds);
@@ -284,7 +290,7 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
       );
       if (!graded.ok) throw new PracticeError(graded.error, graded.code === 'bad_request' ? 'bad_request' : 'ai_failed', graded.code, graded.params);
       const grade = graded.value;
-      recordMistakes(db, 'speaking', grade.marks.map((m) => ({ category: m.category, wrong: m.original, right: m.correction })), { now: clock });
+      recordMistakes(db, deps.userId, 'speaking', grade.marks.map((m) => ({ category: m.category, wrong: m.original, right: m.correction })), { now: clock });
 
       // S15 as for letters: the score is the rubric points, out of the part's points (equal to the rubric's maximum).
       const score = round2(grade.points);
@@ -300,10 +306,10 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
       const written = db
         .prepare(
           `UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = ?, finished_at = ?, answers = ?, result = ?, grading_started_at = NULL
-           WHERE id = ? AND finished_at IS NULL`
+           WHERE id = ? AND user_id = ? AND finished_at IS NULL`
         )
-        .run(score, part.points, overtimeSeconds, now.toISOString(), JSON.stringify(answer), JSON.stringify(stored), row.id).changes;
-      if (written === 0) return spokenStoredResult(requireAttempt(db, row.id), teilSet);
+        .run(score, part.points, overtimeSeconds, now.toISOString(), JSON.stringify(answer), JSON.stringify(stored), row.id, deps.userId).changes;
+      if (written === 0) return spokenStoredResult(requireAttempt(db, deps.userId, row.id), teilSet);
       return {
         attemptId: row.id,
         score,
@@ -334,9 +340,9 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
     const staleBefore = new Date(now.getTime() - GRADING_LOCK_MS).toISOString();
     db.prepare(
       `UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = ?, finished_at = ?, result = ?, grading_started_at = NULL
-       WHERE id = ? AND finished_at IS NULL AND (grading_started_at IS NULL OR grading_started_at < ?)`
-    ).run(round2(grade.points), row.max_score, overtimeSeconds, now.toISOString(), JSON.stringify(stored), row.id, staleBefore);
-    const current = requireAttempt(db, row.id);
+       WHERE id = ? AND user_id = ? AND finished_at IS NULL AND (grading_started_at IS NULL OR grading_started_at < ?)`
+    ).run(round2(grade.points), row.max_score, overtimeSeconds, now.toISOString(), JSON.stringify(stored), row.id, deps.userId, staleBefore);
+    const current = requireAttempt(db, deps.userId, row.id);
     if (!current.finished_at) throw gradingError();
     return spokenStoredResult(current, teilSet);
   }
@@ -351,7 +357,7 @@ export function createSpokenPartService(db: Database.Database, deps: SpokenPartD
   // A conversation that never got going (its block failed to start): the attempt and its clips go. The clip files
   // are best effort; the worker removes any it leaves.
   function discard(attemptId: number): void {
-    db.prepare('DELETE FROM teil_attempts WHERE id = ? AND finished_at IS NULL').run(attemptId);
+    db.prepare('DELETE FROM teil_attempts WHERE id = ? AND user_id = ? AND finished_at IS NULL').run(attemptId, deps.userId);
     try {
       clips.deleteScope(scopeOf(attemptId));
     } catch {

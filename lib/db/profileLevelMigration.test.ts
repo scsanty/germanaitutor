@@ -3,6 +3,7 @@ import Database from 'better-sqlite3';
 import { runMigrations } from './schema';
 import { createDbClient } from './client';
 import { createProfileService } from '../services/profileService';
+import { testUser } from '@/test/users';
 
 describe('profile level migration', () => {
   it('adds the level columns and resets an existing self-selected level to A1', () => {
@@ -23,7 +24,7 @@ describe('profile level migration', () => {
 
     runMigrations(db);
 
-    const row = db.prepare('SELECT * FROM profile WHERE id = 1').get();
+    const row = db.prepare('SELECT * FROM profile').get();
     expect(row).toMatchObject({
       active_track: 'goethe',
       active_level: 'A1',
@@ -37,10 +38,11 @@ describe('profile level migration', () => {
 
   it('does not reset a profile that already has the columns', () => {
     const db = createDbClient(':memory:');
-    createProfileService(db).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
+    const userId = testUser(db);
+    createProfileService(db, { userId }).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
 
     runMigrations(db);
 
-    expect(createProfileService(db).getProfile()).toMatchObject({ activeLevel: 'B1', highestUnlockedLevel: 'B1' });
+    expect(createProfileService(db, { userId }).getProfile()).toMatchObject({ activeLevel: 'B1', highestUnlockedLevel: 'B1' });
   });
 });

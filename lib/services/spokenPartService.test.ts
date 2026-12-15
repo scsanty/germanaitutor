@@ -12,6 +12,7 @@ import { createProfileService } from './profileService';
 import { createSpeechClipService } from './speechClipService';
 import { CLOSING_LINE, createSpokenPartService } from './spokenPartService';
 import { createTeilSetService } from './teilSetService';
+import { testUser } from '@/test/users';
 
 const SETS_DIR = join(process.cwd(), 'test', 'fixtures', 'teil-sets');
 const INTRO = 'Guten Tag. In diesem Teil planen Sie gemeinsam etwas.';
@@ -60,9 +61,9 @@ afterEach(() => {
 
 function setup(opts: { turns?: number; replies?: Reply[]; grade?: () => AiResult; render?: SpeechProvider['render']; speechUp?: boolean; cached?: boolean; anchors?: SpokenAnchor[] | null } = {}) {
   const db = createDbClient(':memory:');
-  createProfileService(db).updateProfile({ activeTrack: 'telc' });
-  createProfileService(db).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
-  createTeilSetService(db, { setsDir: SETS_DIR }).loadBundled();
+  createProfileService(db, { userId: testUser(db) }).updateProfile({ activeTrack: 'telc' });
+  createProfileService(db, { userId: testUser(db) }).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
+  createTeilSetService(db, { userId: testUser(db), setsDir: SETS_DIR }).loadBundled();
   db.prepare("UPDATE teil_sets SET content = json_set(content, '$.content.turns', ?) WHERE part_id = 'sprechen-3'").run(opts.turns ?? 2);
   let now = new Date('2026-10-22T10:00:00Z');
   const clock = () => now;
@@ -75,10 +76,10 @@ function setup(opts: { turns?: number; replies?: Reply[]; grade?: () => AiResult
   const generate = aiFake(opts.replies ?? [], opts.grade);
   const clipsDir = join(dir, 'speech-tmp');
   const spokenDeps = { provider, clipsDir, readAnchors: () => (opts.anchors === undefined ? ANCHORS : opts.anchors) };
-  const deps: ExamPracticeDeps = { now: clock, generate, setsDir: SETS_DIR, audio: { speechUp: async () => opts.speechUp ?? true, cached: () => opts.cached ?? false }, spoken: spokenDeps };
-  const practice = createExamPracticeService(db, deps);
-  const spoken = createSpokenPartService(db, { now: clock, generate, ...spokenDeps });
-  const clips = createSpeechClipService(db, { provider, dir: clipsDir, now: clock });
+  const deps: Omit<ExamPracticeDeps, 'userId'> = { now: clock, generate, setsDir: SETS_DIR, audio: { speechUp: async () => opts.speechUp ?? true, cached: () => opts.cached ?? false }, spoken: spokenDeps };
+  const practice = createExamPracticeService(db, { userId: testUser(db), ...deps });
+  const spoken = createSpokenPartService(db, { userId: testUser(db), now: clock, generate, ...spokenDeps });
+  const clips = createSpeechClipService(db, { userId: testUser(db), provider, dir: clipsDir, now: clock });
   // The student speaks: a recording transcribed into the attempt's scope.
   const say = async (attemptId: number, text: string, words = text.split(' ').map((word) => ({ word, start: 0, end: 1, probability: 0.9 }))) => {
     vi.mocked(provider.transcribe).mockResolvedValueOnce({ text, language: 'de', duration: 2, words });
@@ -404,7 +405,10 @@ describe('spoken parts in exam practice', () => {
   it('reports whether an AI provider is set up', async () => {
     const { db, practice } = setup();
     expect((await practice.overview()).aiReady).toBe(false);
-    db.prepare("INSERT INTO provider_connections (provider_type, label, is_active, created_at) VALUES ('ollama', 'Local', 1, '2026-10-22T10:00:00Z')").run();
+    // B12: only the user's own working key counts.
+    db.prepare("INSERT INTO provider_connections (user_id, provider_type, label, selected_model, is_active, created_at) VALUES (?, 'ollama', 'Other', 'm', 1, '2026-10-22T10:00:00Z')").run(testUser(db, { id: 'ben' }));
+    expect((await practice.overview()).aiReady).toBe(false);
+    db.prepare("INSERT INTO provider_connections (user_id, provider_type, label, selected_model, is_active, created_at) VALUES (?, 'ollama', 'Local', 'm', 1, '2026-10-22T10:00:00Z')").run(testUser(db));
     expect((await practice.overview()).aiReady).toBe(true);
   });
 
@@ -441,8 +445,8 @@ describe('spoken parts in exam practice', () => {
     // The written block's clock still counts only the written parts (150 min), the oral one only its 15.
     const written = await practice.submit(mock.runs[0].attemptId, { type: 'matching', selected: [-1, -1, -1, -1, -1] });
     expect(written.overtimeSeconds).toBe(10 * 60);
-    const spoken = createSpokenPartService(db, { now: () => new Date(Date.parse(oral.runs[0].startedAt) + 16 * 60 * 1000), generate: aiFake([], () => ({ ok: true, text: GRADE })), provider: { health: async () => ({ ok: true, voices: [] }), render: async () => Buffer.from('x'), convert: async (d) => d, transcribe: async () => ({ text: 'Hallo Jonas', language: 'de', duration: 1, words: [] }) }, readAnchors: () => ANCHORS, clipsDir: join(dir, 'speech-tmp') });
-    const clip = await createSpeechClipService(db, { provider: { health: async () => ({ ok: true, voices: [] }), render: async () => Buffer.alloc(0), convert: async (d) => d, transcribe: async () => ({ text: 'Hallo Jonas', language: 'de', duration: 1, words: [] }) }, dir: join(dir, 'speech-tmp') }).transcribeForScope(`teil:${oral.runs[2].attemptId}`, Buffer.from('rec'), 'audio/webm');
+    const spoken = createSpokenPartService(db, { userId: testUser(db), now: () => new Date(Date.parse(oral.runs[0].startedAt) + 16 * 60 * 1000), generate: aiFake([], () => ({ ok: true, text: GRADE })), provider: { health: async () => ({ ok: true, voices: [] }), render: async () => Buffer.from('x'), convert: async (d) => d, transcribe: async () => ({ text: 'Hallo Jonas', language: 'de', duration: 1, words: [] }) }, readAnchors: () => ANCHORS, clipsDir: join(dir, 'speech-tmp') });
+    const clip = await createSpeechClipService(db, { userId: testUser(db), provider: { health: async () => ({ ok: true, voices: [] }), render: async () => Buffer.alloc(0), convert: async (d) => d, transcribe: async () => ({ text: 'Hallo Jonas', language: 'de', duration: 1, words: [] }) }, dir: join(dir, 'speech-tmp') }).transcribeForScope(`teil:${oral.runs[2].attemptId}`, Buffer.from('rec'), 'audio/webm');
     db.prepare('UPDATE teil_attempts SET answers = ? WHERE id = ?').run(JSON.stringify({ type: 'spoken', clipIds: [oral.runs[2].spoken!.turns[0].clipId, clip.clipId] }), oral.runs[2].attemptId);
     expect((await spoken.finish(oral.runs[2].attemptId)).overtimeSeconds).toBe(60);
   });
@@ -503,7 +507,7 @@ describe('spoken parts in exam practice', () => {
 describe('spoken parts of a level exam', () => {
   function examSetup(opts: Parameters<typeof setup>[0] = {}) {
     const s = setup(opts);
-    const exam = createSpokenPartService(s.db, {
+    const exam = createSpokenPartService(s.db, { userId: testUser(s.db),
       now: () => new Date(Date.parse('2026-10-22T10:00:00Z') + elapsed * 1000),
       generate: s.generate,
       provider: s.provider,
@@ -519,7 +523,7 @@ describe('spoken parts of a level exam', () => {
     const setRow = s.db.prepare("SELECT id, content FROM teil_sets WHERE part_id = 'sprechen-3' LIMIT 1").get() as { id: string; content: string };
     const attemptId = Number(
       s.db
-        .prepare("INSERT INTO teil_attempts (format_id, part_id, set_id, kind, max_score, started_at) VALUES ('telc-b1', 'sprechen-3', ?, 'exam', 30, ?)")
+        .prepare("INSERT INTO teil_attempts (user_id, format_id, part_id, set_id, kind, max_score, started_at) VALUES ('test-user', 'telc-b1', 'sprechen-3', ?, 'exam', 30, ?)")
         .run(setRow.id, '2026-10-22T10:00:00.000Z').lastInsertRowid
     );
     return { ...s, exam, advance, attemptId, content: JSON.parse(setRow.content).content };

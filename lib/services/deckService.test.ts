@@ -6,6 +6,7 @@ import { createDbClient } from '../db/client';
 import { createProfileService } from './profileService';
 import { wordListPath } from '../deck/wordLists';
 import { createDeckService, DeckError, toDeckErrorResponse, type NormalizeOutcome } from './deckService';
+import { testUser } from '@/test/users';
 
 // Fixed copies of the sample lists (3 words per level), so the counts here never move when the
 // real lists in data/wortlisten grow. A1–B1 sit in one folder per track and differ in their third
@@ -15,12 +16,12 @@ const FIXTURES = join('test', 'fixtures', 'wortlisten');
 function setup(opts: { day?: number; normalize?: (word: string, sentence: string | null) => Promise<NormalizeOutcome>; listDir?: string } = {}) {
   const db = createDbClient(':memory:');
   let day = opts.day ?? 29;
-  const profiles = createProfileService(db);
+  const profiles = createProfileService(db, { userId: testUser(db) });
   profiles.updateProfile({ onboardingComplete: true });
   const normalize =
     opts.normalize ??
     vi.fn(async (word: string) => ({ ok: true as const, lemma: word === 'hund' ? 'der Hund' : word, partOfSpeech: 'noun', plural: null, meaningEn: 'x', meaningDe: 'y' }));
-  const service = createDeckService(db, { now: () => new Date(2026, 8, day, 10), normalize, listDir: opts.listDir ?? FIXTURES });
+  const service = createDeckService(db, { userId: testUser(db), now: () => new Date(2026, 8, day, 10), normalize, listDir: opts.listDir ?? FIXTURES });
   return { db, service, profiles, normalize, setDay: (d: number) => (day = d) };
 }
 
@@ -131,8 +132,8 @@ describe('deckService starter words per track (amended 2026-10-08)', () => {
     service.getDeck();
     // A ref from before scopes existed: it counts as the active track's.
     db.prepare(
-      `INSERT INTO vocabulary_items (lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, source_ref, status, created_at)
-       VALUES ('alt', 'alt', 'adjective', NULL, 'old', 'nicht neu', 'Das ist alt.', 'A1', 'starter', 'A1:9', 'not_started', '2026-09-01T00:00:00.000Z')`
+      `INSERT INTO vocabulary_items (user_id, lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, source_ref, status, created_at)
+       VALUES ('test-user', 'alt', 'alt', 'adjective', NULL, 'old', 'nicht neu', 'Das ist alt.', 'A1', 'starter', 'A1:9', 'not_started', '2026-09-01T00:00:00.000Z')`
     ).run();
     profiles.updateProfile({ activeTrack: 'telc', newWordsPerDay: 50 });
     setDay(30);

@@ -4,12 +4,14 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import Database from 'better-sqlite3';
 import { createDbClient } from './client';
+import { testUser } from '@/test/users';
 import { runMigrations } from './schema';
 
 describe('freestyle and deck schema', () => {
   it('allows one open session per mode and deletes its messages with it', () => {
     const db = createDbClient(':memory:');
-    const start = db.prepare("INSERT INTO freestyle_sessions (mode, level, started_at) VALUES ('conversation', 'B1', 'x')");
+    testUser(db);
+    const start = db.prepare("INSERT INTO freestyle_sessions (user_id, mode, level, started_at) VALUES ('test-user', 'conversation', 'B1', 'x')");
     const { lastInsertRowid } = start.run();
     expect(() => start.run()).toThrow(/UNIQUE/);
     db.prepare("INSERT INTO freestyle_messages (session_id, role, content, created_at) VALUES (?, 'user', 'Hallo', 'x')").run(lastInsertRowid);
@@ -19,18 +21,20 @@ describe('freestyle and deck schema', () => {
 
   it('keeps lemma keys unique and gives the profile deck settings', () => {
     const db = createDbClient(':memory:');
+    testUser(db);
     const add = db.prepare(
-      "INSERT INTO vocabulary_items (lemma, lemma_key, meaning_en, source, status, created_at) VALUES ('der Hund', 'der hund', 'dog', 'manual', 'learning', 'x')"
+      "INSERT INTO vocabulary_items (user_id, lemma, lemma_key, meaning_en, source, status, created_at) VALUES ('test-user', 'der Hund', 'der hund', 'dog', 'manual', 'learning', 'x')"
     );
     add.run();
     expect(() => add.run()).toThrow(/UNIQUE/);
-    db.prepare('INSERT INTO profile (id) VALUES (1)').run();
+    db.prepare('INSERT INTO profile (user_id) VALUES (?)').run(testUser(db));
     expect(db.prepare('SELECT new_words_per_day, deck_review_cap FROM profile').get()).toEqual({ new_words_per_day: 10, deck_review_cap: 50 });
   });
 
   it('starts a session with ending 0 and resets a stuck ending flag on every start', () => {
     const db = createDbClient(':memory:');
-    db.prepare("INSERT INTO freestyle_sessions (mode, level, started_at) VALUES ('conversation', 'B1', 'x')").run();
+    testUser(db);
+    db.prepare("INSERT INTO freestyle_sessions (user_id, mode, level, started_at) VALUES ('test-user', 'conversation', 'B1', 'x')").run();
     expect(db.prepare('SELECT ending FROM freestyle_sessions').get()).toEqual({ ending: 0 });
     db.prepare('UPDATE freestyle_sessions SET ending = 1').run(); // a crash mid-End
     runMigrations(db);

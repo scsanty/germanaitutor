@@ -7,7 +7,7 @@ import { buildTeilSetPrompt, parseTeilSetReply, type TeilSetContent } from '../e
 import { examFileProblems, examPartProblems, examSetId, type ExamFile } from '../levelExam/examFiles';
 import { isSetTaskType } from '../tasks/taskTypes';
 import type { ErrorCode } from '../tutoring/errorCodes';
-import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
+import { generateFor, type AiRequest, type AiResult } from './aiService';
 import { createAudioService } from './audioService';
 import { createNotificationService, type NotificationService } from './notificationService';
 
@@ -26,6 +26,9 @@ export class ExamContentError extends Error {
 }
 
 export interface ExamContentDeps {
+  // The signed-in user, whose AI key generates an exam. Shared-content work with no user (loading the bundled exams at
+  // startup) uses createExamContent, which cannot generate (Task 7).
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   // The bundled exams folder; tests point it at a fixture.
@@ -103,8 +106,18 @@ async function mapLimit<T, R>(items: T[], limit: number, task: (item: T) => Prom
   return results;
 }
 
-export function createExamContentService(db: Database.Database, deps: ExamContentDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createExamContentService(db: Database.Database, deps: ExamContentDeps) {
+  return buildExamContentService(db, deps);
+}
+
+// Task 7: the shared exams alone, with no user: loading, listing, review and file import/export. No AI generation.
+export function createExamContent(db: Database.Database, deps: Omit<ExamContentDeps, 'userId'> = {}) {
+  const { generateExam: _needsAKey, ...content } = buildExamContentService(db, { ...deps, userId: null });
+  return content;
+}
+
+function buildExamContentService(db: Database.Database, deps: Omit<ExamContentDeps, 'userId'> & { userId: string | null }) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateFor(db, deps.userId, request));
   const now = () => (deps.now ?? (() => new Date()))().toISOString();
   const examsDir = deps.examsDir ?? defaultExamsDir();
   // B6: listening sets queue their transcript, or the audio route has no job and the part never plays.

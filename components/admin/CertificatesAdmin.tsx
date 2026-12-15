@@ -8,6 +8,7 @@ interface CertificateEntry {
   id: string;
   level: string;
   holderName: string;
+  email: string | null;
   issuedAt: string;
   writtenPercent: number;
   oralPercent: number;
@@ -62,7 +63,10 @@ export function CertificatesAdmin() {
                 {rows.map((c) => (
                   <tr key={c.id}>
                     <td className={TD}>{c.level}</td>
-                    <td className={TD}>{c.holderName}</td>
+                    <td className={TD}>
+                      {c.holderName}
+                      {c.email && <span className="block text-text-muted">{c.email}</span>}
+                    </td>
                     <td className={`${TD} whitespace-nowrap`}>{c.issuedAt.slice(0, 10)}</td>
                     <td className={TD}>{Math.round(c.writtenPercent)}%</td>
                     <td className={TD}>{Math.round(c.oralPercent)}%</td>

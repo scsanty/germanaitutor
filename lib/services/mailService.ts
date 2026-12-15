@@ -119,32 +119,48 @@ export interface MailServiceDeps {
 
 export const EMAIL_NOT_SET_UP = 'Email is not set up';
 
+export function isEmailSetUp(db: Database.Database): boolean {
+  return readSmtpSettings(db) !== null;
+}
+
+// The admin notifications' `send` goes to the stored recipients; `sendTo` goes to one user's own address (sign-in
+// links and email verification, plan 8 Task 2).
+export interface UserMailer extends Mailer {
+  sendTo(to: string, subject: string, text: string): Promise<void>;
+}
+
 // Settings are read on every send, so a change in Content Admin applies straight away.
-export function createMailService(db: Database.Database, deps: MailServiceDeps = {}): Mailer {
-  return {
-    async send(subject: string, text: string): Promise<void> {
-      const s = readSmtpSettings(db);
-      if (!s) throw new Error(EMAIL_NOT_SET_UP);
-      let pass: string | undefined;
-      if (s.passwordEncrypted) {
-        try {
-          pass = decrypt(s.passwordEncrypted, loadOrCreateMasterKey(deps.keyFilePath));
-        } catch {
-          throw new Error('The stored SMTP password could not be decrypted; enter it again');
-        }
+export function createMailService(db: Database.Database, deps: MailServiceDeps = {}): UserMailer {
+  async function deliver(to: (s: SmtpSettings) => string, subject: string, text: string): Promise<void> {
+    const s = readSmtpSettings(db);
+    if (!s) throw new Error(EMAIL_NOT_SET_UP);
+    let pass: string | undefined;
+    if (s.passwordEncrypted) {
+      try {
+        pass = decrypt(s.passwordEncrypted, loadOrCreateMasterKey(deps.keyFilePath));
+      } catch {
+        throw new Error('The stored SMTP password could not be decrypted; enter it again');
       }
-      const transport = (deps.createTransport ?? nodemailer.createTransport)({
-        host: s.host,
-        port: s.port,
-        secure: s.secure,
-        // Without implicit TLS, STARTTLS is required, so the login never goes out unencrypted.
-        requireTLS: !s.secure,
-        auth: s.user ? { user: s.user, pass } : undefined,
-        connectionTimeout: 15_000,
-        greetingTimeout: 15_000,
-        socketTimeout: 30_000,
-      });
-      await transport.sendMail({ from: s.from, to: s.to, subject: `[NaDoch!] ${subject}`, text });
+    }
+    const transport = (deps.createTransport ?? nodemailer.createTransport)({
+      host: s.host,
+      port: s.port,
+      secure: s.secure,
+      // Without implicit TLS, STARTTLS is required, so the login never goes out unencrypted.
+      requireTLS: !s.secure,
+      auth: s.user ? { user: s.user, pass } : undefined,
+      connectionTimeout: 15_000,
+      greetingTimeout: 15_000,
+      socketTimeout: 30_000,
+    });
+    await transport.sendMail({ from: s.from, to: to(s), subject: `[NaDoch!] ${subject}`, text });
+  }
+  return {
+    send: (subject, text) => deliver((s) => s.to, subject, text),
+    async sendTo(to, subject, text) {
+      // Exactly one plain address: a list or a display name could smuggle in extra recipients.
+      if (!ADDRESS.test(to.trim())) throw new Error('sendTo needs exactly one address');
+      await deliver(() => to.trim(), subject, text);
     },
   };
 }

@@ -10,10 +10,12 @@ export interface DoneState {
 }
 
 // Own completion is a stored row (any source). Shared completion: a concept-linked lesson
-// (always in another track) with its own completion (spec: Completion).
-export function loadDoneState(db: Database.Database): DoneState {
+// (always in another track) with its own completion (spec: Completion). Task 6: the user's own rows only.
+export function loadDoneState(db: Database.Database, userId: string): DoneState {
   const completed = new Set(
-    (db.prepare('SELECT lesson_id FROM lesson_completions').all() as { lesson_id: string }[]).map((r) => r.lesson_id)
+    (db.prepare('SELECT lesson_id FROM lesson_completions WHERE user_id = ?').all(userId) as { lesson_id: string }[]).map(
+      (r) => r.lesson_id
+    )
   );
   const links = db
     .prepare(
@@ -32,6 +34,7 @@ export function loadDoneState(db: Database.Database): DoneState {
   return { completed, coveredVia };
 }
 
+// Shared curriculum content: no user.
 export function loadPrerequisites(db: Database.Database): Map<string, { id: string; title: string }[]> {
   const rows = db
     .prepare(
@@ -68,8 +71,8 @@ export interface LevelGating {
   lessonsInTreeOrder(): string[];
 }
 
-// Spec: Rules. One track+level's gating, loaded in a few queries.
-export function loadLevelGating(db: Database.Database, track: Track, level: CefrLevel): LevelGating {
+// Spec: Rules. One track+level's gating for one user, loaded in a few queries.
+export function loadLevelGating(db: Database.Database, userId: string, track: Track, level: CefrLevel): LevelGating {
   const unsortedId = unsortedMilestoneId(track, level);
   const rows = db
     .prepare(
@@ -97,7 +100,7 @@ export function loadLevelGating(db: Database.Database, track: Track, level: Cefr
     if (row.lesson_id) milestone.lessonIds.push(row.lesson_id);
   }
 
-  const done = loadDoneState(db);
+  const done = loadDoneState(db, userId);
   const isDone = (id: string) => done.completed.has(id) || done.coveredVia.has(id);
   const allPrerequisites = loadPrerequisites(db);
   const states = milestoneStates(milestones, isDone);
@@ -167,7 +170,7 @@ export type LessonLock =
     };
 
 // Spec: Server Enforcement. A lesson in Unsorted, or in no milestone, is never locked.
-export function lessonLock(db: Database.Database, lessonId: string): LessonLock {
+export function lessonLock(db: Database.Database, userId: string, lessonId: string): LessonLock {
   const placement = db
     .prepare(
       `SELECT m.track, m.level FROM lesson_placements p JOIN milestones m ON m.id = p.milestone_id
@@ -175,7 +178,7 @@ export function lessonLock(db: Database.Database, lessonId: string): LessonLock 
     )
     .get(lessonId) as { track: Track; level: CefrLevel } | undefined;
   if (!placement) return { locked: false };
-  const gating = loadLevelGating(db, placement.track, placement.level);
+  const gating = loadLevelGating(db, userId, placement.track, placement.level);
   if (!gating.isLessonLocked(lessonId)) return { locked: false };
   const milestone = gating.milestoneOf(lessonId)!;
   if (gating.states.get(milestone.id) === 'locked') {

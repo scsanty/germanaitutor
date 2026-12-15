@@ -1,5 +1,7 @@
 // @vitest-environment node
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -10,7 +12,7 @@ vi.mock('@/lib/services/aiService', async (importOriginal) => ({
 }));
 
 import { getDb, closeDb } from '@/lib/db/client';
-import { createExamContentService } from '@/lib/services/examContentService';
+import { createExamContent } from '@/lib/services/examContentService';
 import { sharedSpeechAvailability } from '@/lib/speech/speechAvailability';
 import { getSpeechUrl } from '@/lib/speech/speechProvider';
 import { GET as getNode, POST as startBlock } from './[track]/[level]/route';
@@ -20,6 +22,7 @@ import { PUT as putNotes } from './sittings/[id]/notes/route';
 import { POST as begin } from './sittings/[id]/begin/route';
 import { POST as finish } from './sittings/[id]/finish/route';
 import { POST as practiceSubmit } from '../exam-practice/submit/route';
+import { testUser } from '@/test/users';
 
 const req = (method: string, body?: unknown) => new Request('http://localhost', { method, ...(body === undefined ? {} : { body: JSON.stringify(body) }) });
 const nodeCtx = (track: string, level: string) => ({ params: Promise.resolve({ track, level }) });
@@ -28,22 +31,24 @@ const start = (block: unknown, track = 'telc', level = 'B1') => startBlock(req('
 
 function seed(milestones = true) {
   const db = getDb();
+  testUser(db);
   if (milestones) {
     db.exec(`
       INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('t-b1-m1', 'telc', 'B1', 'B1 basics', 1);
       INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('t-b1-l1', 'telc', 'B1', 'grammar', 'Lesson');
       INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('t-b1-l1', 't-b1-m1');
-      INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('t-b1-l1', '2026-09-01T00:00:00.000Z');
+      INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES ('test-user', 't-b1-l1', '2026-09-01T00:00:00.000Z');
     `);
   }
-  db.exec("INSERT INTO provider_connections (provider_type, selected_model, is_active, last_validated_status) VALUES ('anthropic', 'm', 1, 'valid')");
-  createExamContentService(db).loadBundled();
+  db.exec("INSERT INTO provider_connections (user_id, provider_type, selected_model, is_active, last_validated_status) VALUES ('test-user', 'anthropic', 'm', 1, 'valid')");
+  createExamContent(db).loadBundled();
   return db;
 }
 
 describe('/api/level-exam', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-level-exam-'));
+    signInAs(getDb());
     // The speech service is up for these tests, without any network call.
     sharedSpeechAvailability().record(getSpeechUrl(getDb()), true);
   });
@@ -85,10 +90,43 @@ describe('/api/level-exam', () => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-level-exam-'));
     const db = seed();
     const finishedAt = new Date(Date.now() - 3600_000).toISOString();
-    db.prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at, finished_at, score, max_score) VALUES ('telc-b1__x1', 'telc-b1', 'written', 'failed', ?, ?, 10, 225)").run(finishedAt, finishedAt);
+    db.prepare("INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at, finished_at, score, max_score) VALUES ('test-user', 'telc-b1__x1', 'telc-b1', 'written', 'failed', ?, ?, 10, 225)").run(finishedAt, finishedAt);
     const res = await start('written');
     expect(res.status).toBe(400);
     expect(await res.json()).toMatchObject({ code: 'exam_cooldown', params: { retryAt: new Date(Date.parse(finishedAt) + 24 * 3600_000).toISOString() } });
+  });
+
+  it("review I1: a second user's start neither sees nor is blocked by another user's open sitting", async () => {
+    seed();
+    const anna = await (await start('written')).json();
+    await putNotes(req('PUT', { notes: 'anna-secret-notes' }), ctx(anna.id)).catch(() => undefined);
+    signInAs(getDb(), { id: 'ben' });
+    getDb().exec("INSERT INTO provider_connections (user_id, provider_type, selected_model, is_active, last_validated_status) VALUES ('ben', 'anthropic', 'm', 1, 'valid')");
+    // Task 6: Ben's own lessons are done too (Anna's completions don't open his exam).
+    getDb().exec("INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES ('ben', 't-b1-l1', '2026-09-01T00:00:00.000Z')");
+    const res = await start('written');
+    expect(res.status).toBe(200);
+    const ben = await res.json();
+    expect(ben.id).not.toBe(anna.id);
+    expect(JSON.stringify(ben)).not.toContain('anna-secret-notes');
+    expect(getDb().prepare('SELECT id, user_id, status FROM exam_sittings ORDER BY id').all()).toEqual([
+      { id: anna.id, user_id: 'test-user', status: 'in_progress' },
+      { id: ben.id, user_id: 'ben', status: 'in_progress' },
+    ]);
+    // Each user's second start returns their own running sitting.
+    expect((await (await start('written')).json()).id).toBe(ben.id);
+    signInAs(getDb());
+    expect((await (await start('written')).json()).id).toBe(anna.id);
+  });
+
+  it("answers 404 for another user's sitting, never 403 (plan-7 carry, B3)", async () => {
+    seed();
+    const { id } = await (await start('written')).json();
+    signInAs(getDb(), { id: 'ben' });
+    expect((await getSitting(req('GET'), ctx(id))).status).toBe(404);
+    expect((await finish(req('POST'), ctx(id))).status).toBe(404);
+    expect((await putNotes(req('PUT', { notes: 'x' }), ctx(id))).status).toBe(404);
+    expect(getDb().prepare('SELECT status FROM exam_sittings WHERE id = ?').get(id)).toEqual({ status: 'in_progress' });
   });
 
   it('opens a part, saves its draft, submits it, finishes early; practice never touches the exam attempt', async () => {

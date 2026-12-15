@@ -4,7 +4,7 @@ import { formatId as formatIdOf, readFormat, RUNTIME_TASK_TYPES, type ExamFormat
 import type { MockRun, OralMockRun, PracticeOverview, PracticeResult, PracticeRun, ReadinessView } from '../exam/practiceViews';
 import type { TeilSetContent } from '../exam/teilSets';
 import { viewTask, type TaskAnswer } from '../tasks/taskTypes';
-import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
+import { generateWithActiveProvider, isAiAvailable, type AiRequest, type AiResult } from './aiService';
 import { createProfileService } from './profileService';
 import { createTeilSetService, TeilSetError } from './teilSetService';
 import { audioHashOf, type AudioAvailabilityDeps } from '../audio/audioAvailability';
@@ -33,6 +33,8 @@ export { PracticeError, toPracticeErrorResponse, type PracticeErrorKind } from '
 export { emptyLetterGrade } from './partScoring';
 
 export interface ExamPracticeDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   // The bundled Teil sets folder (B2); tests point it at a fixture.
@@ -41,7 +43,7 @@ export interface ExamPracticeDeps {
   // Spoken parts ask the same speech check.
   audio?: AudioAvailabilityDeps;
   // Spoken parts: the voice renderer, the clip folder and the anchor reader (tests inject them).
-  spoken?: Omit<SpokenPartDeps, 'generate' | 'now'>;
+  spoken?: Omit<SpokenPartDeps, 'generate' | 'now' | 'userId'>;
 }
 
 const READINESS_WINDOW = 5;
@@ -59,11 +61,11 @@ function translate(err: unknown): never {
   throw err;
 }
 
-export function createExamPracticeService(db: Database.Database, deps: ExamPracticeDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createExamPracticeService(db: Database.Database, deps: ExamPracticeDeps) {
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
   const clock = deps.now ?? (() => new Date());
-  const teilSets = createTeilSetService(db, { generate, now: clock, setsDir: deps.setsDir });
-  const spoken = createSpokenPartService(db, { ...deps.spoken, generate, now: clock });
+  const teilSets = createTeilSetService(db, { userId: deps.userId, generate, now: clock, setsDir: deps.setsDir });
+  const spoken = createSpokenPartService(db, { ...deps.spoken, userId: deps.userId, generate, now: clock });
   const cached = deps.audio?.cached ?? hasAudio;
   const askSpeech = deps.audio?.speechUp ?? (() => isSpeechUp(db));
   // One speech check per request (the answer is memoized in-process for 30 s anyway).
@@ -84,14 +86,14 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
   }
 
   function activeFormat(): ExamFormat | null {
-    const profile = createProfileService(db).getProfile();
+    const profile = createProfileService(db, { userId: deps.userId }).getProfile();
     return readFormat(formatIdOf(profile.activeTrack, profile.activeLevel));
   }
 
   const setOf = (setId: string | null) => setOfIn(db, setId);
   // Level exams: a sitting's parts (kind 'exam') are never submitted or explained through practice.
   const requireAttempt = (attemptId: number) => {
-    const row = requireAttemptIn(db, attemptId);
+    const row = requireAttemptIn(db, deps.userId, attemptId);
     if (row.kind === 'exam') throw new PracticeError('Attempt not found', 'not_found');
     return row;
   };
@@ -120,8 +122,9 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
 
   function insertAttempt(formatId: string, part: ExamPart, setId: string, kind: 'practice' | 'mock', mockId: string | null, startedAt: string): number {
     const info = db
-      .prepare('INSERT INTO teil_attempts (format_id, part_id, set_id, kind, mock_id, max_score, started_at) VALUES (?, ?, ?, ?, ?, ?, ?)')
-      .run(formatId, part.id, setId, kind, mockId, part.points, startedAt);
+      // S9 (review M1): the attempt records its user, so only they can record into or delete its scope.
+      .prepare('INSERT INTO teil_attempts (user_id, format_id, part_id, set_id, kind, mock_id, max_score, started_at) VALUES (?, ?, ?, ?, ?, ?, ?, ?)')
+      .run(deps.userId, formatId, part.id, setId, kind, mockId, part.points, startedAt);
     return Number(info.lastInsertRowid);
   }
 
@@ -169,13 +172,14 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     return runOf(attemptId, formatId, part, picked, startedAt, mockId, spokenRun);
   }
 
-  const aiReady = () => db.prepare('SELECT 1 FROM provider_connections WHERE is_active = 1').get() !== undefined;
+  // B12: the user's own AI key decides, never any active key in the database.
+  const aiReady = () => isAiAvailable(db, deps.userId);
 
   async function overview(): Promise<PracticeOverview> {
     const format = activeFormat();
     if (!format) return { format: null, parts: [], mockRunnable: false, aiReady: aiReady() };
     const last = db.prepare(
-      `SELECT score, max_score FROM teil_attempts WHERE format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
+      `SELECT score, max_score FROM teil_attempts WHERE user_id = ? AND format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
        ORDER BY finished_at DESC, id DESC LIMIT 1`
     );
     const speechUp = speechCheck();
@@ -189,7 +193,7 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     return {
       format,
       parts: format.parts.map((part) => {
-        const row = last.get(format.id, part.id) as { score: number; max_score: number } | undefined;
+        const row = last.get(deps.userId, format.id, part.id) as { score: number; max_score: number } | undefined;
         const speechUnavailable = hasRunner(part) && isSpoken(part) && !speaks;
         return {
           part,
@@ -246,13 +250,13 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
   // sharing the mock's id and one start, so it has its own clock.
   async function startMockOral(mockId: string): Promise<OralMockRun> {
     const attempts =
-      typeof mockId === 'string' ? (db.prepare('SELECT format_id, part_id FROM teil_attempts WHERE mock_id = ?').all(mockId) as { format_id: string; part_id: string }[]) : [];
+      typeof mockId === 'string' ? (db.prepare('SELECT format_id, part_id FROM teil_attempts WHERE mock_id = ? AND user_id = ?').all(mockId, deps.userId) as { format_id: string; part_id: string }[]) : [];
     const format = attempts.length > 0 ? readFormat(attempts[0].format_id) : null;
     if (!format) throw new PracticeError('Mock not found', 'not_found');
     const parts = mockParts(format, 'oral');
     if (parts.length === 0) throw new PracticeError('This exam has no oral parts to practise yet', 'unavailable');
     const alreadyStarted = () => {
-      const ids = (db.prepare('SELECT part_id FROM teil_attempts WHERE mock_id = ?').all(mockId) as { part_id: string }[]).map((a) => a.part_id);
+      const ids = (db.prepare('SELECT part_id FROM teil_attempts WHERE mock_id = ? AND user_id = ?').all(mockId, deps.userId) as { part_id: string }[]).map((a) => a.part_id);
       return parts.some((p) => ids.includes(p.id));
     };
     const started = () => new PracticeError('The oral part of this mock has already started', 'unavailable');
@@ -324,10 +328,10 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     return db
       .prepare(
         `UPDATE teil_attempts SET score = ?, max_score = ?, overtime_seconds = ?, finished_at = ?, answers = ?, result = ?, grading_started_at = NULL
-         WHERE id = ? AND finished_at IS NULL${lockGuard}`
+         WHERE id = ? AND user_id = ? AND finished_at IS NULL${lockGuard}`
       )
       .run(
-        score, maxScore, overtimeSeconds, now.toISOString(), JSON.stringify(answer), grade ? JSON.stringify(grade) : null, row.id,
+        score, maxScore, overtimeSeconds, now.toISOString(), JSON.stringify(answer), grade ? JSON.stringify(grade) : null, row.id, deps.userId,
         ...(unlockedBefore ? [unlockedBefore.toISOString()] : [])
       ).changes > 0;
   }
@@ -363,12 +367,12 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     }
 
     // Releases only this submit's own lock, never one a later submit took over after it went stale.
-    const unlock = takeGradingLock(db, row.id, clock());
+    const unlock = takeGradingLock(db, deps.userId, row.id, clock());
     if (!unlock) return refuseWhileGrading();
 
     let grade: LetterGrade;
     try {
-      grade = await gradeLetterPart(db, { format, part, set, answer }, { generate, now: clock });
+      grade = await gradeLetterPart(db, { format, part, set, answer }, { userId: deps.userId, generate, now: clock });
     } catch (err) {
       unlock();
       throw err;
@@ -438,14 +442,14 @@ export function createExamPracticeService(db: Database.Database, deps: ExamPract
     const format = activeFormat();
     if (!format) return { formatId: '', formatName: '', parts: [] };
     const recent = db.prepare(
-      `SELECT score, max_score, overtime_seconds FROM teil_attempts WHERE format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
+      `SELECT score, max_score, overtime_seconds FROM teil_attempts WHERE user_id = ? AND format_id = ? AND part_id = ? AND finished_at IS NOT NULL AND kind <> 'exam'
        ORDER BY finished_at DESC, id DESC LIMIT ${READINESS_WINDOW}`
     );
     return {
       formatId: format.id,
       formatName: format.name,
       parts: format.parts.filter(hasRunner).map((part) => {
-        const rows = recent.all(format.id, part.id) as { score: number; max_score: number; overtime_seconds: number | null }[];
+        const rows = recent.all(deps.userId, format.id, part.id) as { score: number; max_score: number; overtime_seconds: number | null }[];
         const mean = rows.length ? rows.reduce((s, r) => s + percent(r.score, r.max_score), 0) / rows.length : null;
         return {
           partId: part.id,

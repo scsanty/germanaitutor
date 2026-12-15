@@ -7,7 +7,7 @@ import { buildTeilSetPrompt, parseTeilSetReply, teilSetProblems, type BundledSet
 import { isExamSetIdShape } from '../levelExam/examFiles';
 import { isSetTaskType, itemCount } from '../tasks/taskTypes';
 import { errorBodyFor, type ApiErrorBody, type ErrorCode } from '../tutoring/errorCodes';
-import { generateWithActiveProvider, type AiRequest, type AiResult } from './aiService';
+import { generateFor, type AiRequest, type AiResult } from './aiService';
 import { createNotificationService, type NotificationService } from './notificationService';
 import { createAudioService } from './audioService';
 
@@ -33,6 +33,9 @@ export function toTeilSetErrorResponse(err: unknown): { status: number; body: Ap
 }
 
 export interface TeilSetDeps {
+  // The signed-in user: their AI key and their seen rows (Task 7). Shared-content work with no user (loading the
+  // bundled sets at startup) uses createTeilSetContent, which has no per-user call.
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   now?: () => Date;
   // The bundled sets folder; tests point it at a fixture.
@@ -108,8 +111,22 @@ function readBundle(dir: string, formatDir: string, file: string): BundledSetFil
   return bundle;
 }
 
-export function createTeilSetService(db: Database.Database, deps: TeilSetDeps = {}) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+export function createTeilSetService(db: Database.Database, deps: TeilSetDeps) {
+  return buildTeilSetService(db, deps);
+}
+
+// Task 7: the shared sets alone, with no user: loading, listing and the admin edits. No practice pick (it is per user).
+export function createTeilSetContent(db: Database.Database, deps: Omit<TeilSetDeps, 'userId'> = {}) {
+  const { pickForPractice: _perUser, ...content } = buildTeilSetService(db, { ...deps, userId: null });
+  return content;
+}
+
+function buildTeilSetService(db: Database.Database, deps: Omit<TeilSetDeps, 'userId'> & { userId: string | null }) {
+  const user = (): string => {
+    if (deps.userId === null) throw new Error('This Teil set call needs a signed-in user');
+    return deps.userId;
+  };
+  const generate = deps.generate ?? ((request: AiRequest) => generateFor(db, deps.userId, request));
   const now = () => (deps.now ?? (() => new Date()))().toISOString();
   const setsDir = deps.setsDir ?? defaultSetsDir();
   // Listening sets queue their transcript for the background renderer (rows only; nothing renders here).
@@ -117,8 +134,11 @@ export function createTeilSetService(db: Database.Database, deps: TeilSetDeps = 
   const enqueueAudio = (set: TeilSetContent) => audio.enqueueFromContent(set.taskType, set.content);
 
   const getRow = (id: string) => db.prepare('SELECT * FROM teil_sets WHERE id = ?').get(id) as SetRow | undefined;
+  // Task 7: the user's own seen row, with the per-user key as the explicit conflict target.
   const markSeen = (id: string) =>
-    db.prepare('INSERT INTO teil_seen (set_id, seen_at) VALUES (?, ?) ON CONFLICT(set_id) DO UPDATE SET seen_at = excluded.seen_at').run(id, now());
+    db
+      .prepare('INSERT INTO teil_seen (user_id, set_id, seen_at) VALUES (?, ?, ?) ON CONFLICT(user_id, set_id) DO UPDATE SET seen_at = excluded.seen_at')
+      .run(user(), id, now());
   const poolId = (formatId: string, partId: string) => `${formatId}__${partId}__p${randomSuffix()}`;
   const served = (row: { id: string; content: string }) => {
     markSeen(row.id);
@@ -171,19 +191,23 @@ export function createTeilSetService(db: Database.Database, deps: TeilSetDeps = 
     })();
   }
 
-  // The part's servable sets (starter, approved, unreviewed), in id order, with when each was last seen.
+  // The part's servable sets (starter, approved, unreviewed), in id order, with when this user last saw each (Task 7:
+  // the join is on the user's own seen rows, so another user's row neither hides a set nor duplicates it).
   function usableSets(formatId: string, partId: string) {
     return db
       .prepare(
-        `SELECT s.id, s.content, k.seen_at FROM teil_sets s LEFT JOIN teil_seen k ON k.set_id = s.id
+        `SELECT s.id, s.content, k.seen_at FROM teil_sets s LEFT JOIN teil_seen k ON k.set_id = s.id AND k.user_id = ?
          WHERE s.format_id = ? AND s.part_id = ? AND s.status IN ${USABLE} ORDER BY s.id`
       )
-      .all(formatId, partId) as { id: string; content: string; seen_at: string | null }[];
+      .all(user(), formatId, partId) as { id: string; content: string; seen_at: string | null }[];
   }
 
-  // Whether the part has a servable set that passes `accept` (e.g. a listening set with cached audio).
+  // Whether the part has a servable set that passes `accept` (e.g. a listening set with cached audio). Shared content.
   function hasUsableSet(formatId: string, partId: string, accept: (set: TeilSetContent) => boolean): boolean {
-    return usableSets(formatId, partId).some((r) => accept(JSON.parse(r.content) as TeilSetContent));
+    const rows = db
+      .prepare(`SELECT content FROM teil_sets WHERE format_id = ? AND part_id = ? AND status IN ${USABLE} ORDER BY id`)
+      .all(formatId, partId) as { content: string }[];
+    return rows.some((r) => accept(JSON.parse(r.content) as TeilSetContent));
   }
 
   // Spec: unseen first (in id order); an exhausted part gets one new AI set; if that fails, the least recently seen.
@@ -250,6 +274,7 @@ export function createTeilSetService(db: Database.Database, deps: TeilSetDeps = 
     const row = requireRow(id);
     if (row.status === 'reserved') throw new TeilSetError('Reserved exam sets cannot be deleted here', 'bad_request');
     db.transaction(() => {
+      // Every user's seen row of the deleted shared set goes with it (allowlisted: shared content deletion).
       db.prepare('DELETE FROM teil_seen WHERE set_id = ?').run(id);
       db.prepare('DELETE FROM teil_sets WHERE id = ?').run(id);
     })();

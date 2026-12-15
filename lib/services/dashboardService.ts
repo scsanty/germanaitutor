@@ -12,26 +12,27 @@ export const ACTIVITY_DAYS = 84;
 const SKILL_ORDER: Skill[] = ['grammar', 'vocabulary', 'reading', 'listening', 'writing', 'speaking'];
 
 // Spec: Pages, Dashboard.
-export function createDashboardService(db: Database.Database, deps: { now?: () => Date; audio?: AudioAvailabilityDeps } = {}) {
+export function createDashboardService(db: Database.Database, deps: { userId: string; now?: () => Date; audio?: AudioAvailabilityDeps }) {
   const now = deps.now ?? (() => new Date());
-  const profiles = createProfileService(db);
-  const progress = createProgressService(db, { audio: deps.audio });
+  const profiles = createProfileService(db, { userId: deps.userId });
+  const progress = createProgressService(db, { userId: deps.userId, audio: deps.audio });
   const text = createContentText(db);
 
   async function getDashboard(): Promise<DashboardView> {
     const { activeTrack, activeLevel, uiLanguage } = profiles.getProfile();
     const today = localDate(now());
     const queue = await progress.getDailyQueue(today);
-    const gating = loadLevelGating(db, activeTrack, activeLevel);
+    const gating = loadLevelGating(db, deps.userId, activeTrack, activeLevel);
 
     // Most recently attempted unfinished lesson in the active level's ranked milestones that is still open; never a locked one.
     const recent = db
       .prepare(
         `SELECT a.lesson_id FROM lesson_attempts a
-         WHERE a.source = 'lesson' AND NOT EXISTS (SELECT 1 FROM lesson_completions c WHERE c.lesson_id = a.lesson_id)
+         WHERE a.user_id = ? AND a.source = 'lesson'
+           AND NOT EXISTS (SELECT 1 FROM lesson_completions c WHERE c.user_id = a.user_id AND c.lesson_id = a.lesson_id)
          GROUP BY a.lesson_id ORDER BY MAX(a.id) DESC`
       )
-      .all() as { lesson_id: string }[];
+      .all(deps.userId) as { lesson_id: string }[];
     const inLevel = new Set(gating.milestones.flatMap((m) => m.lessonIds));
     const open = recent.find((r) => inLevel.has(r.lesson_id) && !gating.isLessonLocked(r.lesson_id));
     const continueLesson = open
@@ -53,8 +54,10 @@ export function createDashboardService(db: Database.Database, deps: { now?: () =
     const counts = new Map(
       (
         db
-          .prepare('SELECT answered_on AS date, COUNT(*) AS count FROM lesson_attempts WHERE answered_on BETWEEN ? AND ? GROUP BY answered_on')
-          .all(start, today) as { date: string; count: number }[]
+          .prepare(
+            'SELECT answered_on AS date, COUNT(*) AS count FROM lesson_attempts WHERE user_id = ? AND answered_on BETWEEN ? AND ? GROUP BY answered_on'
+          )
+          .all(deps.userId, start, today) as { date: string; count: number }[]
       ).map((r) => [r.date, r.count])
     );
     const activity = Array.from({ length: ACTIVITY_DAYS }, (_, i) => {

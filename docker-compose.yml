@@ -1,7 +1,88 @@
+# NaDoch! on a home server (plan 8 Task 11; docs/hosting.md). Values come from .env (see .env.example), never
+# from this file. Only Tailscale is reachable from outside the machine: the tailnet gets the whole app on :443,
+# and Funnel (the public internet) gets only /badges on :8443 (deploy/tailscale/serve.json).
+name: nadoch
+
 services:
+  app:
+    build: .
+    image: nadoch-app
+    restart: unless-stopped
+    # Start order only: the app works (without audio) while the sidecar is down or still loading.
+    depends_on:
+      - speech
+    environment:
+      APP_URL: ${APP_URL:?set APP_URL in .env, e.g. https://nadoch.your-tailnet.ts.net}
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:?set BETTER_AUTH_SECRET in .env (openssl rand -base64 32)}
+      TRUSTED_ORIGINS: ${TRUSTED_ORIGINS:-}
+      GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_ID:-}
+      GOOGLE_CLIENT_SECRET: ${GOOGLE_CLIENT_SECRET:-}
+      SIGNUP_MAX_PER_HOUR: ${SIGNUP_MAX_PER_HOUR:-}
+      SIGNUP_MAX_PER_IP_PER_HOUR: ${SIGNUP_MAX_PER_IP_PER_HOUR:-}
+      VERIFICATION_MAX_PER_HOUR: ${VERIFICATION_MAX_PER_HOUR:-}
+      # Preflight S19: the sidecar by its Compose name. A URL saved in the admin settings still wins.
+      SPEECH_URL: http://speech:5002
+    volumes:
+      - nadoch-data:/data
+    # Loopback only, for checks on the server itself (scripts/smoke.sh). Never publish it on 0.0.0.0: the client
+    # IP the rate limiters trust is the X-Forwarded-For entry Tailscale Serve writes (lib/auth/clientIp.ts), and a
+    # direct connection could write its own.
+    ports:
+      - "127.0.0.1:3000:3000"
+
   speech:
     build: ./speech
     # Loopback only: the sidecar has no auth, so it must not be reachable on the Tailscale interface.
     ports:
       - "127.0.0.1:5002:5002"
     restart: unless-stopped
+
+  # Gives the replica volume to the app's uid (1001) once, so Litestream can run as that uid too.
+  replica-init:
+    image: litestream/litestream:0.3.13
+    user: "0:0"
+    entrypoint: ["chown", "1001:1001", "/replica"]
+    volumes:
+      - nadoch-replica:/replica
+    restart: "no"
+
+  litestream:
+    image: litestream/litestream:0.3.13
+    # The app's uid, so the files Litestream makes beside app.db stay usable by the app.
+    user: "1001:1001"
+    command: ["replicate", "-config", "/etc/litestream.yml"]
+    restart: unless-stopped
+    depends_on:
+      app:
+        condition: service_healthy
+      replica-init:
+        condition: service_completed_successfully
+    volumes:
+      - nadoch-data:/data
+      - nadoch-replica:/replica
+      - ./deploy/litestream.yml:/etc/litestream.yml:ro
+
+  tailscale:
+    image: tailscale/tailscale:v1.78.3
+    hostname: nadoch
+    restart: unless-stopped
+    environment:
+      TS_AUTHKEY: ${TS_AUTHKEY:-}
+      TS_HOSTNAME: nadoch
+      TS_STATE_DIR: /var/lib/tailscale
+      TS_SERVE_CONFIG: /config/serve.json
+      # Log in with TS_AUTHKEY only when there is no saved state; later starts reuse the tailscale-state volume,
+      # so a consumed one-off key is never retried (docs/hosting.md, step 1).
+      TS_AUTH_ONCE: "true"
+      # Userspace networking: no /dev/net/tun and no NET_ADMIN. Serve and Funnel still work.
+      TS_USERSPACE: "true"
+    depends_on:
+      - app
+    volumes:
+      - tailscale-state:/var/lib/tailscale
+      - ./deploy/tailscale/serve.json:/config/serve.json:ro
+
+volumes:
+  nadoch-data:
+  nadoch-replica:
+  tailscale-state:

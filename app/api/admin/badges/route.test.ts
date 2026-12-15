@@ -7,8 +7,8 @@ import { getDb, closeDb } from '@/lib/db/client';
 import { getIssuerKeys } from '@/lib/badges/keys';
 import { getSetting } from '@/lib/services/appSettings';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn() }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 import { GET, PUT, POST } from './route';
 
 const json = (method: string, body: unknown) => new Request('http://localhost/api/admin/badges', { method, body: JSON.stringify(body) });
@@ -19,7 +19,7 @@ describe('/api/admin/badges', () => {
   beforeEach(() => {
     prev = process.env.GAIT_DATA_DIR;
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-badges-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
   });
 
   afterEach(() => {
@@ -29,7 +29,7 @@ describe('/api/admin/badges', () => {
   });
 
   it('returns 401 without an admin session', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await GET()).status).toBe(401);
     expect((await PUT(json('PUT', { publicBaseUrl: 'https://a.example' }))).status).toBe(401);
     expect((await POST(json('POST', { rotate: true }))).status).toBe(401);

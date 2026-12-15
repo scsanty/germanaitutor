@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -10,6 +12,7 @@ import { GET as getLesson } from './lessons/[id]/route';
 describe('/api/curriculum', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-curriculum-api-'));
+    signInAs(getDb());
     getDb().exec(`
       INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('generic-a1-m1', 'generic', 'A1', 'Basics', 1);
       INSERT INTO lessons (id, track, source_level, skill, title, explanation, examples) VALUES

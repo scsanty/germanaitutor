@@ -9,11 +9,12 @@ import { createProfileService } from './profileService';
 import { createProgressService } from './progressService';
 import { createUnlockService } from './unlockService';
 import { addAttempt, addListeningExercise, addSecondMilestone, listeningHash, markComplete, passLevelExam, scheduleReview, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import { testUser } from '@/test/users';
 
 function setup() {
   const db = createDbClient(':memory:');
   seedTutoringCurriculum(db);
-  return { db, progress: createProgressService(db), profiles: createProfileService(db) };
+  return { db, progress: createProgressService(db, { userId: testUser(db) }), profiles: createProfileService(db, { userId: testUser(db) }) };
 }
 
 function lessonsOf(tree: ReturnType<ReturnType<typeof createProgressService>['getTree']>) {
@@ -107,7 +108,7 @@ describe('progressService.getTree exam node', () => {
     markComplete(db, 'a1-greet');
     markComplete(db, 'a1-sein');
     expect(progress.getTree().exam).toMatchObject({ status: 'open' });
-    passLevelExam(db, 'generic', 'A1');
+    passLevelExam(db, testUser(db), 'generic', 'A1');
     expect(progress.getTree().exam).toMatchObject({ status: 'passed' });
   });
 
@@ -129,8 +130,8 @@ describe('progressService.getTree exam node', () => {
     expect(progress.getTree().exam).toEqual({ status: 'locked' });
 
     markComplete(db, 't-b1-l1');
-    passLevelExam(db, 'telc', 'B1');
-    createUnlockService(db).checkLevelFinishedAfterCompletion('B1');
+    passLevelExam(db, testUser(db), 'telc', 'B1');
+    createUnlockService(db, { userId: testUser(db) }).checkLevelFinishedAfterCompletion('B1');
 
     const tree = progress.getTree();
     expect(tree.milestones.map((m) => m.state)).toEqual(['open', 'locked']);
@@ -338,7 +339,7 @@ describe('progressService listening availability', () => {
     const db = createDbClient(':memory:');
     seedTutoringCurriculum(db);
     addListeningExercise(db, 'a1-greet__ex3', 'a1-greet');
-    return { db, progress: createProgressService(db, { audio: { speechUp } }) };
+    return { db, progress: createProgressService(db, { userId: testUser(db), audio: { speechUp } }) };
   }
 
   it('drops a listening exercise without a cached file while the speech service is down', async () => {

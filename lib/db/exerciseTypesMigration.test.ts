@@ -3,6 +3,7 @@ import type Database from 'better-sqlite3';
 import { createDbClient } from './client';
 import { seedTutoringCurriculum, addAttempt, addPracticeExercise, scheduleReview } from '@/test/tutoringFixtures';
 import { runMigrations } from './schema';
+import { testUser } from '@/test/users';
 
 // The tables as they were before the Reading module (old CHECK), rebuilt by hand so the
 // migration's rebuild path actually runs (S3).
@@ -47,6 +48,7 @@ const DDL = {
 
 function oldDatabase(state: keyof typeof DDL = 'pre-reading'): Database.Database {
   const db = createDbClient(':memory:');
+  testUser(db);
   db.pragma('foreign_keys = OFF');
   for (const [table, ddl] of [
     ['exercises', DDL[state][0]],
@@ -60,10 +62,10 @@ function oldDatabase(state: keyof typeof DDL = 'pre-reading'): Database.Database
   scheduleReview(db, 'a1-sein__ex2', '2026-10-01');
   addPracticeExercise(db, 'p1', 'a1-sein');
   db.exec(`
-    INSERT INTO practice_seen (practice_exercise_id, served_at) VALUES ('p1', '2026-09-29T10:00:00.000Z');
-    INSERT INTO lesson_chat_messages (lesson_id, exercise_id, practice_exercise_id, role, content, created_at)
-      VALUES ('a1-greet', 'a1-greet__ex1', NULL, 'user', 'Warum?', '2026-09-29T10:00:00.000Z'),
-             ('a1-sein', NULL, 'p1', 'user', 'Wieso?', '2026-09-29T10:00:00.000Z');
+    INSERT INTO practice_seen (user_id, practice_exercise_id, served_at) VALUES ('test-user', 'p1', '2026-09-29T10:00:00.000Z');
+    INSERT INTO lesson_chat_messages (user_id, lesson_id, exercise_id, practice_exercise_id, role, content, created_at)
+      VALUES ('test-user', 'a1-greet', 'a1-greet__ex1', NULL, 'user', 'Warum?', '2026-09-29T10:00:00.000Z'),
+             ('test-user', 'a1-sein', NULL, 'p1', 'user', 'Wieso?', '2026-09-29T10:00:00.000Z');
   `);
   return db;
 }
@@ -142,6 +144,8 @@ describe('exercise types migration', () => {
     expect(db.pragma('foreign_keys', { simple: true })).toBe(1);
 
     const fresh = createDbClient(':memory:');
+
+    testUser(fresh);
     seedTutoringCurriculum(fresh);
     expect(() =>
       fresh.prepare("INSERT INTO exercises (id, lesson_id, type, content) VALUES ('a1-greet__ex9', 'a1-greet', 'letter', '{}')").run()
@@ -166,6 +170,8 @@ describe('exercise types migration', () => {
     expect(db.pragma('foreign_keys', { simple: true })).toBe(1);
 
     const fresh = createDbClient(':memory:');
+
+    testUser(fresh);
     seedTutoringCurriculum(fresh);
     expect(() =>
       fresh.prepare("INSERT INTO exercises (id, lesson_id, type, content) VALUES ('a1-greet__ex9', 'a1-greet', 'spoken_response', '{}')").run()
@@ -181,6 +187,8 @@ describe('exercise types migration', () => {
     expect(count(db, 'SELECT COUNT(*) AS n FROM lesson_attempts')).toBe(1);
 
     const fresh = createDbClient(':memory:');
+
+    testUser(fresh);
     seedTutoringCurriculum(fresh);
     addAttempt(fresh, 'a1-greet__ex1', 'correct');
     runMigrations(fresh);
@@ -209,8 +217,8 @@ describe('exercise types migration', () => {
     try {
       const db = oldDatabase();
       db.pragma('foreign_keys = OFF');
-      db.exec(`INSERT INTO lesson_attempts (exercise_id, lesson_id, source, result, answered_at, answered_on)
-               VALUES ('a1-greet__ex1', 'ghost-lesson', 'lesson', 'wrong', '2026-09-01T10:00:00.000Z', '2026-09-01')`);
+      db.exec(`INSERT INTO lesson_attempts (user_id, exercise_id, lesson_id, source, result, answered_at, answered_on)
+               VALUES ('test-user', 'a1-greet__ex1', 'ghost-lesson', 'lesson', 'wrong', '2026-09-01T10:00:00.000Z', '2026-09-01')`);
       db.pragma('foreign_keys = ON');
       expect(() => runMigrations(db)).not.toThrow();
       expect(count(db, "SELECT COUNT(*) AS n FROM lesson_attempts WHERE lesson_id = 'ghost-lesson'")).toBe(1);
@@ -218,8 +226,8 @@ describe('exercise types migration', () => {
 
       const broken = oldDatabase();
       broken.pragma('foreign_keys = OFF');
-      broken.exec(`INSERT INTO lesson_attempts (exercise_id, lesson_id, source, result, answered_at, answered_on)
-                   VALUES ('ghost-exercise', 'a1-greet', 'lesson', 'wrong', '2026-09-01T10:00:00.000Z', '2026-09-01')`);
+      broken.exec(`INSERT INTO lesson_attempts (user_id, exercise_id, lesson_id, source, result, answered_at, answered_on)
+                   VALUES ('test-user', 'ghost-exercise', 'a1-greet', 'lesson', 'wrong', '2026-09-01T10:00:00.000Z', '2026-09-01')`);
       broken.pragma('foreign_keys = ON');
       expect(() => runMigrations(broken)).toThrow('Foreign key problems in lesson_attempts');
     } finally {

@@ -6,13 +6,14 @@ import { getDb, closeDb } from '@/lib/db/client';
 import { POST } from './route';
 import { GET, PATCH, DELETE } from './[id]/route';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn(() => true) }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+mockSignedIn(TEST_ADMIN);
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 
 describe('/api/admin/curriculum/milestones', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-milestones-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
   });
 
   afterEach(() => {
@@ -21,13 +22,13 @@ describe('/api/admin/curriculum/milestones', () => {
   });
 
   it('returns 401 when not authenticated', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     const res = await POST(new Request('http://localhost', { method: 'POST', body: JSON.stringify({}) }));
     expect(res.status).toBe(401);
   });
 
   it('returns 401 when not authenticated (PATCH rename)', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     const res = await PATCH(
       new Request('http://localhost', { method: 'PATCH', body: JSON.stringify({ title: 'X', titleDe: 'X', description: null, descriptionDe: null }) }),
       { params: Promise.resolve({ id: 'some-id' }) }
@@ -36,7 +37,7 @@ describe('/api/admin/curriculum/milestones', () => {
   });
 
   it('returns 401 when not authenticated (DELETE)', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     const res = await DELETE(new Request('http://localhost', { method: 'DELETE' }), { params: Promise.resolve({ id: 'some-id' }) });
     expect(res.status).toBe(401);
   });
@@ -115,7 +116,7 @@ describe('/api/admin/curriculum/milestones', () => {
   });
 
   it('returns 401 when not authenticated (GET preview)', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     const res = await GET(new Request('http://localhost'), { params: Promise.resolve({ id: 'some-id' }) });
     expect(res.status).toBe(401);
   });

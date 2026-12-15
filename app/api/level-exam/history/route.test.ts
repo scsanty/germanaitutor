@@ -1,5 +1,7 @@
 // @vitest-environment node
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -11,6 +13,7 @@ let prev: string | undefined;
 beforeEach(() => {
   prev = process.env.GAIT_DATA_DIR;
   process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'exam-history-'));
+  signInAs(getDb());
 });
 afterEach(() => {
   closeDb();
@@ -23,12 +26,12 @@ describe('GET /api/level-exam/history', () => {
     const db = getDb();
     db.exec(`
       INSERT INTO exams (id, format_id, kind, review_status, created_at) VALUES ('generic-a2__x1', 'generic-a2', 'reserved', 'approved', 'x'), ('telc-b1__x1', 'telc-b1', 'reserved', 'approved', 'x');
-      INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at, finished_at, score, max_score)
-        VALUES ('telc-b1__x1', 'telc-b1', 'written', 'failed', '2026-10-01T09:00:00.000Z', '2026-10-01T10:30:00.000Z', 40, 100),
-               ('generic-a2__x1', 'generic-a2', 'oral', 'passed', '2026-10-05T09:00:00.000Z', '2026-10-05T09:30:00.000Z', 18, 24),
-               ('generic-a2__x1', 'generic-a2', 'written', 'in_progress', '2026-10-06T09:00:00.000Z', NULL, NULL, NULL);
-      INSERT INTO certificates (id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt)
-        VALUES ('c-1', 'A2', 'Ana', '2026-10-05T10:00:00.000Z', 80, 75, 'jwt');
+      INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at, finished_at, score, max_score)
+        VALUES ('test-user', 'telc-b1__x1', 'telc-b1', 'written', 'failed', '2026-10-01T09:00:00.000Z', '2026-10-01T10:30:00.000Z', 40, 100),
+               ('test-user', 'generic-a2__x1', 'generic-a2', 'oral', 'passed', '2026-10-05T09:00:00.000Z', '2026-10-05T09:30:00.000Z', 18, 24),
+               ('test-user', 'generic-a2__x1', 'generic-a2', 'written', 'in_progress', '2026-10-06T09:00:00.000Z', NULL, NULL, NULL);
+      INSERT INTO certificates (user_id, id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt)
+        VALUES ('test-user', 'c-1', 'A2', 'Ana', '2026-10-05T10:00:00.000Z', 80, 75, 'jwt');
     `);
     const body = await (await GET()).json();
     expect(body.sittings.map((s: any) => [s.track, s.level, s.block, s.status])).toEqual([
@@ -43,9 +46,17 @@ describe('GET /api/level-exam/history', () => {
 
   it('lists the NaDoch levels passed in both blocks that have no certificate (S14)', async () => {
     const db = getDb();
-    passLevelExam(db, 'generic', 'B1');
-    passLevelExam(db, 'generic', 'A1', ['written']);
-    passLevelExam(db, 'telc', 'B2');
+    passLevelExam(db, 'test-user', 'generic', 'B1');
+    passLevelExam(db, 'test-user', 'generic', 'A1', ['written']);
+    passLevelExam(db, 'test-user', 'telc', 'B2');
     expect((await (await GET()).json()).issuable).toEqual(['B1']);
+  });
+
+  it("shows nothing of another user's sittings or certificates (plan-7 carry)", async () => {
+    const db = getDb();
+    passLevelExam(db, 'test-user', 'generic', 'B1');
+    db.prepare("INSERT INTO certificates (user_id, id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES ('test-user', 'c-9', 'A2', 'Ana', 'x', 1, 1, 'jwt')").run();
+    signInAs(db, { id: 'ben' });
+    expect(await (await GET()).json()).toEqual({ sittings: [], certificates: [], issuable: [] });
   });
 });

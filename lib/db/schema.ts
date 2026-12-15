@@ -1,5 +1,9 @@
 import type Database from 'better-sqlite3';
-import { lessonCardLemma, upsertLessonCard } from '../deck/lessonCards';
+import { lessonCardLemma, upsertLegacyLessonCard } from '../deck/lessonCards';
+import { createAuthTables } from './authSchema';
+import { FRESH_USER_ID_COLUMN, withUserIdNotNull } from './userScope';
+import { enforceUserIdNotNull, migrateUserScope } from './userScopeMigration';
+import { REKEYED_TABLES } from './userScopeSchema';
 
 /**
  * The `lessons` table gained required `track`/`concept_id` columns when the curriculum
@@ -182,7 +186,6 @@ export function runMigrations(db: Database.Database): void {
     migrateBilingualColumns(db);
     migrateProfilePreferences(db);
     migrateFreestyle(db);
-    migrateFlashcardReviewsToDeck(db);
     migrateExerciseTypeCheck(db, EXERCISE_TYPES);
     migrateTeilAttemptColumns(db);
     migrateTeilAttemptKindCheck(db);
@@ -190,6 +193,15 @@ export function runMigrations(db: Database.Database): void {
     migrateSpeechClipRoles(db);
     migratePlacementQuestionTypeCheck(db);
     migratePlacementServedIds(db);
+    // Accounts (B8): last, so the older rebuilds above (which know no user_id) have already run.
+    migrateUserScope(db);
+    // Task 6 (T4 M1): after migrateUserScope, so every table has user_id and each review moves into its own user's
+    // deck; before the NOT NULL step, so a review from before Accounts (no user) moves first and is then given away
+    // together with its deck item.
+    migrateFlashcardReviewsToDeck(db);
+    enforceUserIdNotNull(db);
+    // Accounts (Task 5): roles replace the shared admin password, so its hash goes.
+    db.exec('DROP TABLE IF EXISTS admin_auth');
   });
   // Table rebuilds (migrateExerciseTypeCheck) must run with foreign keys OFF, or DROP TABLE would cascade
   // to attempts and reviews. SQLite ignores this pragma inside a transaction, so it wraps the transaction.
@@ -278,11 +290,12 @@ function migrateFreestyle(db: Database.Database): void {
 // Freestyle spec (B1): existing reviews of vocabulary-lesson flashcards move into the vocabulary deck
 // with their state (due date, interval, ease, repetitions), and leave the Daily Queue. Idempotent:
 // a moved card has no exercise review left, so a second run finds nothing. Runs inside the
-// `runMigrations` transaction, so a failure leaves both tables as they were.
+// `runMigrations` transaction, so a failure leaves both tables as they were. Task 6: per user (a review's user_id,
+// NULL for a row from before Accounts).
 function migrateFlashcardReviewsToDeck(db: Database.Database): void {
   const rows = db
     .prepare(
-      `SELECT s.exercise_id, s.repetitions, s.ease_factor, s.interval_days, s.next_due_at, s.updated_at, e.content
+      `SELECT s.user_id, s.exercise_id, s.repetitions, s.ease_factor, s.interval_days, s.next_due_at, s.updated_at, e.content
        FROM exercise_srs_state s
        JOIN exercises e ON e.id = s.exercise_id
        JOIN lessons l ON l.id = e.lesson_id
@@ -296,8 +309,9 @@ function migrateFlashcardReviewsToDeck(db: Database.Database): void {
     next_due_at: string;
     updated_at: string;
     content: string;
+    user_id: string | null;
   }[];
-  const remove = db.prepare('DELETE FROM exercise_srs_state WHERE exercise_id = ?');
+  const remove = db.prepare('DELETE FROM exercise_srs_state WHERE exercise_id = ? AND user_id IS ?');
   for (const row of rows) {
     let parsed: { front?: unknown; back?: unknown } | null;
     try {
@@ -308,14 +322,14 @@ function migrateFlashcardReviewsToDeck(db: Database.Database): void {
     const front = parsed?.front;
     const back = parsed?.back;
     if (typeof front !== 'string' || !front.trim() || typeof back !== 'string') continue; // broken content stays a review
-    upsertLessonCard(db, {
+    upsertLegacyLessonCard(db, row.user_id, {
       ...lessonCardLemma(front),
       meaningEn: back,
       exerciseId: row.exercise_id,
       state: { repetitions: row.repetitions, easeFactor: row.ease_factor, intervalDays: row.interval_days, nextDueAt: row.next_due_at },
       at: row.updated_at,
     });
-    remove.run(row.exercise_id);
+    remove.run(row.exercise_id, row.user_id);
   }
 }
 
@@ -330,26 +344,9 @@ function migrateProfilePreferences(db: Database.Database): void {
 }
 
 function createTablesIfMissing(db: Database.Database): void {
+  // Accounts first: later per-user tables reference "user"(id).
+  createAuthTables(db);
   db.exec(`
-    CREATE TABLE IF NOT EXISTS profile (
-      id INTEGER PRIMARY KEY CHECK (id = 1),
-      display_name TEXT NOT NULL DEFAULT '',
-      ui_language TEXT NOT NULL DEFAULT 'en' CHECK (ui_language IN ('en','de')),
-      active_track TEXT NOT NULL DEFAULT 'generic' CHECK (active_track IN ('generic','telc','goethe')),
-      active_level TEXT NOT NULL DEFAULT 'A1' CHECK (active_level IN ('A1','A2','B1','B2','C1')),
-      theme TEXT NOT NULL DEFAULT 'dark' CHECK (theme IN ('dark','light','system')),
-      sound_enabled INTEGER NOT NULL DEFAULT 1,
-      onboarding_complete INTEGER NOT NULL DEFAULT 0,
-      highest_unlocked_level TEXT NOT NULL DEFAULT 'A1' CHECK (highest_unlocked_level IN ('A1','A2','B1','B2','C1')),
-      placement_status TEXT NOT NULL DEFAULT 'pending' CHECK (placement_status IN ('pending','skipped','taken')),
-      unlock_notice_level TEXT CHECK (unlock_notice_level IN ('A2','B1','B2','C1')),
-      onboarding_choices_saved INTEGER NOT NULL DEFAULT 0,
-      daily_review_cap INTEGER NOT NULL DEFAULT 50 CHECK (daily_review_cap BETWEEN 1 AND 500),
-      new_words_per_day INTEGER NOT NULL DEFAULT 10 CHECK (new_words_per_day BETWEEN 0 AND 50),
-      deck_review_cap INTEGER NOT NULL DEFAULT 50 CHECK (deck_review_cap BETWEEN 1 AND 500),
-      updated_at TEXT NOT NULL DEFAULT (datetime('now'))
-    );
-
     CREATE TABLE IF NOT EXISTS provider_connections (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       provider_type TEXT NOT NULL CHECK (provider_type IN ('anthropic','openai','gemini','ollama')),
@@ -361,7 +358,8 @@ function createTablesIfMissing(db: Database.Database): void {
       last_validated_status TEXT NOT NULL DEFAULT 'untested' CHECK (last_validated_status IN ('valid','invalid','failing','untested')),
       last_validated_at TEXT,
       last_error TEXT,
-      created_at TEXT NOT NULL DEFAULT (datetime('now'))
+      created_at TEXT NOT NULL DEFAULT (datetime('now')),
+      ${FRESH_USER_ID_COLUMN}
     );
 
     CREATE TABLE IF NOT EXISTS provider_usage (
@@ -370,23 +368,8 @@ function createTablesIfMissing(db: Database.Database): void {
       date TEXT NOT NULL,
       request_count INTEGER NOT NULL DEFAULT 0,
       token_count INTEGER NOT NULL DEFAULT 0,
+      ${FRESH_USER_ID_COLUMN},
       UNIQUE(connection_id, date)
-    );
-
-    CREATE TABLE IF NOT EXISTS memory_store (
-      id INTEGER PRIMARY KEY AUTOINCREMENT,
-      entity_type TEXT NOT NULL,
-      entity_key TEXT NOT NULL,
-      value TEXT NOT NULL,
-      updated_by_provider TEXT,
-      updated_at TEXT NOT NULL DEFAULT (datetime('now')),
-      UNIQUE(entity_type, entity_key)
-    );
-
-    CREATE TABLE IF NOT EXISTS admin_auth (
-      id INTEGER PRIMARY KEY CHECK (id = 1),
-      password_hash TEXT NOT NULL,
-      created_at TEXT NOT NULL DEFAULT (datetime('now'))
     );
 
     CREATE TABLE IF NOT EXISTS milestones (
@@ -478,27 +461,6 @@ function createTablesIfMissing(db: Database.Database): void {
       content_hash TEXT
     );
 
-    CREATE TABLE IF NOT EXISTS placement_session (
-      id INTEGER PRIMARY KEY CHECK (id = 1),
-      started_at TEXT NOT NULL,
-      next_position INTEGER NOT NULL,
-      score REAL NOT NULL,
-      mistakes INTEGER NOT NULL,
-      answers TEXT NOT NULL,
-      -- The question ids served this session, in order (spoken items are left out when the speech service was down
-      -- at start). Empty means the whole stored exam.
-      served_ids TEXT NOT NULL DEFAULT '[]'
-    );
-
-    CREATE TABLE IF NOT EXISTS placement_best_result (
-      id INTEGER PRIMARY KEY CHECK (id = 1),
-      score REAL NOT NULL,
-      max_score REAL NOT NULL,
-      placed_level TEXT NOT NULL CHECK (placed_level IN ('A1','A2','B1','B2','C1')),
-      stop_reason TEXT NOT NULL CHECK (stop_reason IN ('beyond_my_knowledge','five_mistakes','finished')),
-      taken_at TEXT NOT NULL
-    );
-
     CREATE TABLE IF NOT EXISTS lesson_attempts (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       exercise_id TEXT NOT NULL REFERENCES exercises(id) ON DELETE CASCADE,
@@ -508,25 +470,11 @@ function createTablesIfMissing(db: Database.Database): void {
       answer_text TEXT,
       ai_feedback TEXT,
       answered_at TEXT NOT NULL,
-      answered_on TEXT NOT NULL
+      answered_on TEXT NOT NULL,
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_lesson_attempts_exercise ON lesson_attempts(exercise_id);
     CREATE INDEX IF NOT EXISTS idx_lesson_attempts_lesson ON lesson_attempts(lesson_id);
-
-    CREATE TABLE IF NOT EXISTS lesson_completions (
-      lesson_id TEXT PRIMARY KEY REFERENCES lessons(id) ON DELETE CASCADE,
-      completed_at TEXT NOT NULL,
-      source TEXT NOT NULL DEFAULT 'lesson' CHECK (source IN ('lesson','testout'))
-    );
-
-    CREATE TABLE IF NOT EXISTS exercise_srs_state (
-      exercise_id TEXT PRIMARY KEY REFERENCES exercises(id) ON DELETE CASCADE,
-      repetitions INTEGER NOT NULL DEFAULT 0,
-      ease_factor REAL NOT NULL DEFAULT 2.5,
-      interval_days REAL NOT NULL DEFAULT 0,
-      next_due_at TEXT NOT NULL,
-      updated_at TEXT NOT NULL
-    );
 
     CREATE TABLE IF NOT EXISTS lesson_chat_messages (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -535,7 +483,8 @@ function createTablesIfMissing(db: Database.Database): void {
       practice_exercise_id TEXT REFERENCES practice_exercises(id) ON DELETE SET NULL,
       role TEXT NOT NULL CHECK (role IN ('user','assistant')),
       content TEXT NOT NULL,
-      created_at TEXT NOT NULL
+      created_at TEXT NOT NULL,
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_lesson_chat_lesson ON lesson_chat_messages(lesson_id);
 
@@ -548,9 +497,9 @@ function createTablesIfMissing(db: Database.Database): void {
       score REAL,
       max_score REAL,
       started_at TEXT NOT NULL,
-      finished_at TEXT
+      finished_at TEXT,
+      ${FRESH_USER_ID_COLUMN}
     );
-    CREATE UNIQUE INDEX IF NOT EXISTS idx_testouts_one_open ON milestone_testouts(milestone_id) WHERE status = 'in_progress';
 
     CREATE TABLE IF NOT EXISTS practice_exercises (
       id TEXT PRIMARY KEY,
@@ -563,19 +512,15 @@ function createTablesIfMissing(db: Database.Database): void {
     );
     CREATE INDEX IF NOT EXISTS idx_practice_exercises_lesson ON practice_exercises(lesson_id);
 
-    CREATE TABLE IF NOT EXISTS practice_seen (
-      practice_exercise_id TEXT PRIMARY KEY REFERENCES practice_exercises(id) ON DELETE CASCADE,
-      served_at TEXT NOT NULL
-    );
     CREATE TABLE IF NOT EXISTS freestyle_sessions (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       mode TEXT NOT NULL CHECK (mode IN ('conversation','grammar_drill','free_reading','free_writing','spoken','exam_practice')),
       level TEXT NOT NULL CHECK (level IN ('A1','A2','B1','B2','C1')),
       setup TEXT NOT NULL DEFAULT '{}',
       started_at TEXT NOT NULL,
-      ending INTEGER NOT NULL DEFAULT 0
+      ending INTEGER NOT NULL DEFAULT 0,
+      ${FRESH_USER_ID_COLUMN}
     );
-    CREATE UNIQUE INDEX IF NOT EXISTS idx_freestyle_one_open ON freestyle_sessions(mode);
 
     CREATE TABLE IF NOT EXISTS freestyle_messages (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -586,32 +531,18 @@ function createTablesIfMissing(db: Database.Database): void {
       created_at TEXT NOT NULL
     );
 
-    CREATE TABLE IF NOT EXISTS vocabulary_items (
-      id INTEGER PRIMARY KEY AUTOINCREMENT,
-      lemma TEXT NOT NULL,
-      lemma_key TEXT NOT NULL UNIQUE,
-      part_of_speech TEXT,
-      plural TEXT,
-      meaning_en TEXT NOT NULL,
-      meaning_de TEXT NOT NULL DEFAULT '',
-      example TEXT,
-      level TEXT CHECK (level IS NULL OR level IN ('A1','A2','B1','B2','C1')),
-      source TEXT NOT NULL CHECK (source IN ('starter','lesson','freestyle','manual')),
-      source_ref TEXT,
-      status TEXT NOT NULL CHECK (status IN ('not_started','learning')),
-      introduced_on TEXT,
-      created_at TEXT NOT NULL
-    );
     CREATE TABLE IF NOT EXISTS vocabulary_srs_state (
       item_id INTEGER PRIMARY KEY REFERENCES vocabulary_items(id) ON DELETE CASCADE,
       repetitions INTEGER NOT NULL, ease_factor REAL NOT NULL, interval_days REAL NOT NULL,
-      next_due_at TEXT NOT NULL, updated_at TEXT NOT NULL
+      next_due_at TEXT NOT NULL, updated_at TEXT NOT NULL,
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE TABLE IF NOT EXISTS vocabulary_answers (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       item_id INTEGER NOT NULL REFERENCES vocabulary_items(id) ON DELETE CASCADE,
       rating TEXT NOT NULL CHECK (rating IN ('knew','sort_of','didnt_know')),
-      answered_on TEXT NOT NULL, answered_at TEXT NOT NULL
+      answered_on TEXT NOT NULL, answered_at TEXT NOT NULL,
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_vocab_answers_day ON vocabulary_answers(answered_on);
 
@@ -624,10 +555,6 @@ function createTablesIfMissing(db: Database.Database): void {
       exam_id TEXT
     );
     CREATE INDEX IF NOT EXISTS idx_teil_sets_part ON teil_sets(format_id, part_id);
-    CREATE TABLE IF NOT EXISTS teil_seen (
-      set_id TEXT PRIMARY KEY REFERENCES teil_sets(id) ON DELETE CASCADE,
-      seen_at TEXT NOT NULL
-    );
     CREATE TABLE IF NOT EXISTS teil_attempts (
       id INTEGER PRIMARY KEY AUTOINCREMENT,
       format_id TEXT NOT NULL, part_id TEXT NOT NULL, set_id TEXT,
@@ -636,7 +563,8 @@ function createTablesIfMissing(db: Database.Database): void {
       score REAL, max_score REAL, overtime_seconds INTEGER,
       started_at TEXT NOT NULL, finished_at TEXT,
       answers TEXT,
-      grading_started_at TEXT, result TEXT
+      grading_started_at TEXT, result TEXT,
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE TABLE IF NOT EXISTS teil_bundle_meta (
       format_id TEXT NOT NULL, part_id TEXT NOT NULL, version TEXT NOT NULL,
@@ -675,7 +603,8 @@ function createTablesIfMissing(db: Database.Database): void {
       source TEXT NOT NULL CHECK (source IN ('lesson','teil','freestyle_chat','freestyle_writing','speaking')),
       category TEXT NOT NULL,
       wrong TEXT NOT NULL, "right" TEXT NOT NULL,
-      created_at TEXT NOT NULL
+      created_at TEXT NOT NULL,
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_error_log_created ON error_log(created_at);
 
@@ -687,7 +616,8 @@ function createTablesIfMissing(db: Database.Database): void {
       file TEXT,
       transcript TEXT,
       words TEXT,
-      created_at TEXT NOT NULL
+      created_at TEXT NOT NULL,
+      ${FRESH_USER_ID_COLUMN}
     );
     CREATE INDEX IF NOT EXISTS idx_speech_clips_scope ON speech_clips(scope);
 
@@ -714,23 +644,21 @@ function createTablesIfMissing(db: Database.Database): void {
       notes TEXT,
       score REAL, max_score REAL, parts TEXT,
       grading_attempts INTEGER NOT NULL DEFAULT 0,
-      next_grading_at TEXT
+      next_grading_at TEXT,
+      ${FRESH_USER_ID_COLUMN}
     );
-    -- At most one open sitting per format and block, even from two tabs.
-    CREATE UNIQUE INDEX IF NOT EXISTS idx_exam_sittings_open ON exam_sittings(format_id, block)
-      WHERE status IN ('preparing','in_progress','grading');
     CREATE INDEX IF NOT EXISTS idx_exam_sittings_format ON exam_sittings(format_id, block, status);
-    CREATE TABLE IF NOT EXISTS level_clearances (
-      track TEXT NOT NULL, level TEXT NOT NULL, cleared_at TEXT NOT NULL,
-      PRIMARY KEY (track, level)
-    );
     CREATE TABLE IF NOT EXISTS certificates (
       id TEXT PRIMARY KEY,
       level TEXT NOT NULL, holder_name TEXT NOT NULL, issued_at TEXT NOT NULL,
       written_percent REAL NOT NULL, oral_percent REAL NOT NULL,
-      credential_jwt TEXT NOT NULL
+      credential_jwt TEXT NOT NULL,
+      ${FRESH_USER_ID_COLUMN}
     );
   `);
+  // The per-user tables whose key includes user_id (B1). Their per-user indexes come from migrateUserScope.
+  // B8: fresh tables are NOT NULL from the start; REKEYED_TABLES itself stays nullable for rebuilding older tables.
+  for (const ddl of Object.values(REKEYED_TABLES)) db.exec(withUserIdNotNull(ddl));
 }
 
 // Level exams (S3): an exam's parts are teil_attempts rows of kind 'exam', so the kind CHECK is rebuilt once

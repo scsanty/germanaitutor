@@ -1,5 +1,9 @@
 // app/api/backup/route.test.ts
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
+import { createPlacementContent } from '@/lib/services/placementService';
+import { POST as startPlacement } from '@/app/api/placement/start/route';
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -8,7 +12,6 @@ import { gzipSync } from 'node:zlib';
 import { getDb, closeDb, getDbPath } from '@/lib/db/client';
 import { loadOrCreateMasterKey, defaultKeyFilePath } from '@/lib/crypto/keyfile';
 import { createProfileService } from '@/lib/services/profileService';
-import { POST as startPlacement } from '@/app/api/placement/start/route';
 import { GET as exportRoute } from './export/route';
 import { POST as importRoute } from './import/route';
 import { MAX_BACKUP_ARCHIVE_BYTES } from '@/lib/services/backupService';
@@ -26,6 +29,7 @@ function importRequest(archive: Buffer): Request {
 describe('/api/backup', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-api-'));
+    signInAs(getDb(), { roles: ['owner', 'content_admin', 'student'] });
     getDb();
     loadOrCreateMasterKey();
   });
@@ -38,15 +42,15 @@ describe('/api/backup', () => {
   it('round-trips real data through export and import', async () => {
     // Written through the live WAL-mode connection: this row lives in the `-wal`
     // sidecar, not in `app.db`, until something checkpoints it.
-    createProfileService(getDb()).updateProfile({ displayName: 'roundtrip-test' });
+    createProfileService(getDb(), { userId: 'test-user' }).updateProfile({ displayName: 'roundtrip-test' });
 
     const exportRes = await exportRoute();
     const archive = Buffer.from(await exportRes.arrayBuffer());
     expect(archive.length).toBeGreaterThan(0);
 
     // Clobber the saved value so a no-op import cannot pass by accident.
-    createProfileService(getDb()).updateProfile({ displayName: 'clobbered' });
-    expect(createProfileService(getDb()).getProfile().displayName).toBe('clobbered');
+    createProfileService(getDb(), { userId: 'test-user' }).updateProfile({ displayName: 'clobbered' });
+    expect(createProfileService(getDb(), { userId: 'test-user' }).getProfile().displayName).toBe('clobbered');
 
     const importRes = await importRoute(importRequest(archive));
     expect((await importRes.json()).ok).toBe(true);
@@ -54,10 +58,10 @@ describe('/api/backup', () => {
     // The route reopens the DB itself (to reload the bundled seeds, I-1), so the
     // restored data is already visible without the test opening it again — proof
     // that the pre-import 'clobbered' WAL sidecar was not replayed over it.
-    expect(createProfileService(getDb()).getProfile().displayName).toBe('roundtrip-test');
+    expect(createProfileService(getDb(), { userId: 'test-user' }).getProfile().displayName).toBe('roundtrip-test');
 
     closeDb();
-    expect(createProfileService(getDb()).getProfile().displayName).toBe('roundtrip-test');
+    expect(createProfileService(getDb(), { userId: 'test-user' }).getProfile().displayName).toBe('roundtrip-test');
   });
 
   it('rejects an invalid archive on import', async () => {
@@ -74,6 +78,8 @@ describe('/api/backup', () => {
     const importRes = await importRoute(importRequest(archive));
     expect((await importRes.json()).ok).toBe(true);
 
+    // Task 6: placement sessions carry their user, so a test starts on the restored (NOT NULL) database again.
+    expect(createPlacementContent(getDb()).questionCount()).toBeGreaterThan(0);
     const res = await startPlacement();
     expect(res.status).toBe(200);
   });
@@ -159,7 +165,7 @@ describe('/api/backup', () => {
   });
 
   it('refuses an oversized body with 413 and leaves the data untouched', async () => {
-    createProfileService(getDb()).updateProfile({ displayName: 'kept' });
+    createProfileService(getDb(), { userId: 'test-user' }).updateProfile({ displayName: 'kept' });
     const declared = new Request('http://localhost/api/backup/import', {
       method: 'POST',
       body: new Uint8Array(4),
@@ -168,6 +174,6 @@ describe('/api/backup', () => {
     const res = await importRoute(declared);
     expect(res.status).toBe(413);
     expect((await res.json()).error).toBe('The backup file is too large');
-    expect(createProfileService(getDb()).getProfile().displayName).toBe('kept');
+    expect(createProfileService(getDb(), { userId: 'test-user' }).getProfile().displayName).toBe('kept');
   });
 });

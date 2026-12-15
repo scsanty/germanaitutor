@@ -78,14 +78,16 @@ function loadList(track: Track, level: CefrLevel, dir: string): { file: WordList
 export function createDeckService(
   db: Database.Database,
   deps: {
+    // The signed-in user: every deck row read or written is theirs (Task 7).
+    userId: string;
     now?: () => Date;
     normalize?: (word: string, sentence: string | null) => Promise<NormalizeOutcome>;
     listDir?: string;
-  } = {}
+  }
 ) {
   const now = deps.now ?? (() => new Date());
   const listDir = deps.listDir ?? WORD_LIST_DIR;
-  const profiles = createProfileService(db);
+  const profiles = createProfileService(db, { userId: deps.userId });
 
   function today(): string {
     return localDate(now());
@@ -103,20 +105,21 @@ export function createDeckService(
   // source_ref is `<scope>:<level>:<index>` (e.g. `telc:A1:2`, `shared:B2:0`) so refs from two
   // tracks' lists never collide. A word in several tracks' lists is one item: the first import
   // wins and later ones are ignored by lemma_key, so switching track keeps every existing item.
+  // Task 7: the count is the user's own, so a second user's import is never skipped because of another's words.
   function importStarterLists(activeTrack: Track, activeLevel: CefrLevel): void {
-    const present = db.prepare('SELECT COUNT(*) AS n FROM vocabulary_items WHERE lemma_key IN (SELECT value FROM json_each(?))');
+    const present = db.prepare('SELECT COUNT(*) AS n FROM vocabulary_items WHERE user_id = ? AND lemma_key IN (SELECT value FROM json_each(?))');
     const insert = db.prepare(
       `INSERT OR IGNORE INTO vocabulary_items
-         (lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, source_ref, status, created_at)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'starter', ?, 'not_started', ?)`
+         (user_id, lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, source_ref, status, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 'starter', ?, 'not_started', ?)`
     );
     const at = now().toISOString();
     for (const level of levelsUpTo(activeLevel)) {
       const { file, keys } = loadList(activeTrack, level, listDir);
       const scope = wordListScope(activeTrack, level);
-      if ((present.get(keys) as { n: number }).n >= file.entries.length) continue;
+      if ((present.get(deps.userId, keys) as { n: number }).n >= file.entries.length) continue;
       file.entries.forEach((e, index) =>
-        insert.run(e.lemma, lemmaKey(e.lemma), e.partOfSpeech, e.plural, e.meaningEn, e.meaningDe, e.example, level, `${scope}:${level}:${index}`, at)
+        insert.run(deps.userId, e.lemma, lemmaKey(e.lemma), e.partOfSpeech, e.plural, e.meaningEn, e.meaningDe, e.example, level, `${scope}:${level}:${index}`, at)
       );
     }
   }
@@ -129,7 +132,7 @@ export function createDeckService(
   // Not-started words of a previous track stay dormant until the student switches back.
   function introduceToday(perDay: number, activeTrack: Track, activeLevel: CefrLevel): void {
     const day = today();
-    const alreadyToday = (db.prepare('SELECT COUNT(*) AS n FROM vocabulary_items WHERE introduced_on = ?').get(day) as { n: number }).n;
+    const alreadyToday = (db.prepare('SELECT COUNT(*) AS n FROM vocabulary_items WHERE user_id = ? AND introduced_on = ?').get(deps.userId, day) as { n: number }).n;
     if (perDay - alreadyToday <= 0) return;
     const levels = levelsUpTo(activeLevel);
     const activeKeys = new Set(levels.flatMap((level) => JSON.parse(loadList(activeTrack, level, listDir).keys) as string[]));
@@ -142,23 +145,23 @@ export function createDeckService(
     const candidates = (
       db
         .prepare(
-          "SELECT id, level, source_ref, lemma_key FROM vocabulary_items WHERE status = 'not_started' AND source = 'starter' AND level IN (SELECT value FROM json_each(?))"
+          "SELECT id, level, source_ref, lemma_key FROM vocabulary_items WHERE user_id = ? AND status = 'not_started' AND source = 'starter' AND level IN (SELECT value FROM json_each(?))"
         )
-        .all(JSON.stringify(levels)) as { id: number; level: CefrLevel | null; source_ref: string; lemma_key: string }[]
+        .all(deps.userId, JSON.stringify(levels)) as { id: number; level: CefrLevel | null; source_ref: string; lemma_key: string }[]
     )
       .filter((r) => inScope(r.source_ref, r.lemma_key))
       .map((r) => ({ id: r.id, level: r.level, order: Number(r.source_ref.split(':').pop() ?? 0) }));
     const ids = selectIntroductions(candidates, alreadyToday, perDay);
-    const introduce = db.prepare('UPDATE vocabulary_items SET introduced_on = ? WHERE id = ?');
+    const introduce = db.prepare('UPDATE vocabulary_items SET introduced_on = ? WHERE id = ? AND user_id = ?');
     const at = now().toISOString();
     for (const id of ids) {
-      introduce.run(day, id);
-      activateItem(db, id, freshState(day), at);
+      introduce.run(day, id, deps.userId);
+      activateItem(db, deps.userId, id, freshState(day), at);
     }
   }
 
   function answeredToday(): number {
-    return (db.prepare('SELECT COUNT(DISTINCT item_id) AS n FROM vocabulary_answers WHERE answered_on = ?').get(today()) as { n: number }).n;
+    return (db.prepare('SELECT COUNT(DISTINCT item_id) AS n FROM vocabulary_answers WHERE user_id = ? AND answered_on = ?').get(deps.userId, today()) as { n: number }).n;
   }
 
   function dueRows(): ItemRow[] {
@@ -166,12 +169,12 @@ export function createDeckService(
     return db
       .prepare(
         `SELECT i.id, i.lemma, i.plural, i.meaning_en, i.meaning_de, i.example, s.next_due_at
-         FROM vocabulary_items i JOIN vocabulary_srs_state s ON s.item_id = i.id
-         WHERE i.status = 'learning' AND s.next_due_at <= ?
-           AND NOT EXISTS (SELECT 1 FROM vocabulary_answers a WHERE a.item_id = i.id AND a.answered_on = ?)
+         FROM vocabulary_items i JOIN vocabulary_srs_state s ON s.item_id = i.id AND s.user_id = i.user_id
+         WHERE i.user_id = ? AND i.status = 'learning' AND s.next_due_at <= ?
+           AND NOT EXISTS (SELECT 1 FROM vocabulary_answers a WHERE a.item_id = i.id AND a.user_id = i.user_id AND a.answered_on = ?)
          ORDER BY i.id`
       )
-      .all(day, day) as ItemRow[];
+      .all(deps.userId, day, day) as ItemRow[];
   }
 
   function getDeck(): DeckView {
@@ -199,7 +202,7 @@ export function createDeckService(
       answeredToday: answered,
       newWordsPerDay: profile.newWordsPerDay,
       deckReviewCap: profile.deckReviewCap,
-      aiAvailable: isAiAvailable(db),
+      aiAvailable: isAiAvailable(db, deps.userId),
     };
   }
 
@@ -217,13 +220,14 @@ export function createDeckService(
       const item = db
         .prepare(
           `SELECT i.status, s.repetitions, s.ease_factor, s.interval_days, s.next_due_at
-           FROM vocabulary_items i LEFT JOIN vocabulary_srs_state s ON s.item_id = i.id WHERE i.id = ?`
+           FROM vocabulary_items i LEFT JOIN vocabulary_srs_state s ON s.item_id = i.id AND s.user_id = i.user_id
+           WHERE i.id = ? AND i.user_id = ?`
         )
-        .get(itemId) as
+        .get(itemId, deps.userId) as
         | { status: string; repetitions: number | null; ease_factor: number | null; interval_days: number | null; next_due_at: string | null }
         | undefined;
       if (!item) throw new DeckError(`Card not found: ${itemId}`, 'not_found');
-      const repeat = db.prepare('SELECT 1 FROM vocabulary_answers WHERE item_id = ? AND answered_on = ?').get(itemId, day);
+      const repeat = db.prepare('SELECT 1 FROM vocabulary_answers WHERE item_id = ? AND user_id = ? AND answered_on = ?').get(itemId, deps.userId, day);
       if (repeat && item.next_due_at) return { nextDueAt: item.next_due_at };
       if (item.status !== 'learning' || item.next_due_at === null || item.next_due_at > day) {
         throw new DeckError('This card is not due today', 'not_due');
@@ -232,15 +236,15 @@ export function createDeckService(
       if (deckRemaining(profile.deckReviewCap, answeredToday()) <= 0) {
         throw new DeckError("Today's flashcard limit is reached", 'not_due');
       }
-      db.prepare('INSERT INTO vocabulary_answers (item_id, rating, answered_on, answered_at) VALUES (?, ?, ?, ?)').run(itemId, rating, day, at);
+      db.prepare('INSERT INTO vocabulary_answers (user_id, item_id, rating, answered_on, answered_at) VALUES (?, ?, ?, ?, ?)').run(deps.userId, itemId, rating, day, at);
       const next = computeNextReview(
         { repetitions: item.repetitions ?? 0, easeFactor: item.ease_factor ?? INITIAL_EASE, intervalDays: item.interval_days ?? 0, nextDueAt: item.next_due_at },
         FLASHCARD_GRADES[rating],
         day
       );
       db.prepare(
-        'UPDATE vocabulary_srs_state SET repetitions = ?, ease_factor = ?, interval_days = ?, next_due_at = ?, updated_at = ? WHERE item_id = ?'
-      ).run(next.repetitions, next.easeFactor, next.intervalDays, next.nextDueAt, at, itemId);
+        'UPDATE vocabulary_srs_state SET repetitions = ?, ease_factor = ?, interval_days = ?, next_due_at = ?, updated_at = ? WHERE item_id = ? AND user_id = ?'
+      ).run(next.repetitions, next.easeFactor, next.intervalDays, next.nextDueAt, at, itemId, deps.userId);
       return { nextDueAt: next.nextDueAt };
     })();
   }
@@ -258,22 +262,22 @@ export function createDeckService(
     const at = now().toISOString();
     const day = today();
     return db.transaction(() => {
-      const existing = findItemByKey(db, key);
+      const existing = findItemByKey(db, deps.userId, key);
       if (existing?.status === 'learning') throw new DeckError('This word is already in your deck', 'already_in_deck');
       if (existing) {
-        activateItem(db, existing.id, freshState(day), at);
+        activateItem(db, deps.userId, existing.id, freshState(day), at);
         return { itemId: existing.id, lemma: existing.lemma, status: 'activated' as const };
       }
       const itemId = Number(
         db
           .prepare(
-            `INSERT INTO vocabulary_items (lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, status, created_at)
-             VALUES (?, ?, ?, ?, ?, ?, ?, NULL, ?, 'learning', ?)`
+            `INSERT INTO vocabulary_items (user_id, lemma, lemma_key, part_of_speech, plural, meaning_en, meaning_de, example, level, source, status, created_at)
+             VALUES (?, ?, ?, ?, ?, ?, ?, ?, NULL, ?, 'learning', ?)`
           )
-          .run(normalized.lemma, key, normalized.partOfSpeech, normalized.plural, normalized.meaningEn, normalized.meaningDe, sentence, source, at)
+          .run(deps.userId, normalized.lemma, key, normalized.partOfSpeech, normalized.plural, normalized.meaningEn, normalized.meaningDe, sentence, source, at)
           .lastInsertRowid
       );
-      insertDeckSrs(db, itemId, freshState(day), at);
+      insertDeckSrs(db, deps.userId, itemId, freshState(day), at);
       return { itemId, lemma: normalized.lemma, status: 'added' as const };
     })();
   }
@@ -283,16 +287,16 @@ export function createDeckService(
     return (
       db
         .prepare(
-          "SELECT id, lemma, meaning_en, meaning_de FROM vocabulary_items WHERE status = 'learning' AND (lemma_key LIKE ? OR lower(meaning_en) LIKE ?) ORDER BY lemma_key LIMIT 200"
+          "SELECT id, lemma, meaning_en, meaning_de FROM vocabulary_items WHERE user_id = ? AND status = 'learning' AND (lemma_key LIKE ? OR lower(meaning_en) LIKE ?) ORDER BY lemma_key LIMIT 200"
         )
-        .all(like, like) as { id: number; lemma: string; meaning_en: string; meaning_de: string }[]
+        .all(deps.userId, like, like) as { id: number; lemma: string; meaning_en: string; meaning_de: string }[]
     ).map((r) => ({ itemId: r.id, lemma: r.lemma, meaning: { en: r.meaning_en, de: r.meaning_de } }));
   }
 
   // Task 4: a vocabulary-lesson flashcard enters the deck with its review state (S6, S8).
   function addFromLesson(input: { front: string; meaningEn: string; exerciseId: string; state: SrsState }): number {
     const { lemma, plural } = lessonCardLemma(input.front);
-    return upsertLessonCard(db, { lemma, plural, meaningEn: input.meaningEn, exerciseId: input.exerciseId, state: input.state, at: now().toISOString() });
+    return upsertLessonCard(db, deps.userId, { lemma, plural, meaningEn: input.meaningEn, exerciseId: input.exerciseId, state: input.state, at: now().toISOString() });
   }
 
   return { getDeck, dueCount, answer, addWord, listWords, addFromLesson };

@@ -1,4 +1,6 @@
 import { describe, it, expect, beforeEach, afterEach, vi } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { existsSync, mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -26,6 +28,7 @@ const clipRequest = (id: string) => getClip(new Request(`http://localhost/api/sp
 describe('/api/speech', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-speech-routes-'));
+    signInAs(getDb());
     provider.transcribe.mockReset();
     provider.transcribe.mockResolvedValue(RESULT);
   });
@@ -54,7 +57,7 @@ describe('/api/speech', () => {
     expect(audio.headers.get('Cache-Control')).toBe('no-store');
     expect(Buffer.from(await audio.arrayBuffer())).toEqual(Buffer.from([1, 2, 3]));
 
-    const clip = createSpeechClipService(getDb()).getClip(body.clipId)!;
+    const clip = createSpeechClipService(getDb(), { userId: 'test-user' }).getClip(body.clipId)!;
     const del = await deleteScope(new Request('http://localhost/api/speech/scope?scope=lesson%3Aabc', { method: 'DELETE' }));
     expect(await del.json()).toEqual({ ok: true });
     expect(existsSync(clip.path!)).toBe(false);
@@ -62,7 +65,7 @@ describe('/api/speech', () => {
   });
 
   it('serves byte ranges of a clip (Safari asks for them)', async () => {
-    const id = createSpeechClipService(getDb()).savePartnerClip('freestyle:spoken', Buffer.from('0123456789'), 'x');
+    const id = createSpeechClipService(getDb(), { userId: 'test-user' }).savePartnerClip('freestyle:spoken', Buffer.from('0123456789'), 'x');
     const req = (range: string) => getClip(new Request('http://localhost/c', { headers: { Range: range } }), { params: Promise.resolve({ id }) });
     const whole = await clipRequest(id);
     expect(whole.headers.get('Accept-Ranges')).toBe('bytes');
@@ -85,7 +88,7 @@ describe('/api/speech', () => {
   });
 
   it('serves a partner clip, and 404s one with no audio or an unknown id', async () => {
-    const service = createSpeechClipService(getDb());
+    const service = createSpeechClipService(getDb(), { userId: 'test-user' });
     const withAudio = service.savePartnerClip('freestyle:spoken', Buffer.from('OggS'), 'Hallo');
     const textOnly = service.savePartnerClip('freestyle:spoken', null, 'Hallo');
     const ok = await clipRequest(withAudio);
@@ -113,4 +116,46 @@ describe('/api/speech', () => {
     expect((await upload('lesson:abc', new Uint8Array(10 * 1024 * 1024 + 1))).status).toBe(413);
     expect(provider.transcribe).not.toHaveBeenCalled();
   });
+
+  describe("another user's clips and scopes (S9, review M1)", () => {
+    const del = (scope: string) => deleteScope(new Request(`http://localhost/api/speech/scope?scope=${encodeURIComponent(scope)}`, { method: 'DELETE' }));
+
+    it('cannot read, delete or record into them; each acts as not found', async () => {
+      // Anna records into her open oral-exam Teil attempt and a lesson.
+      const attemptId = Number(
+        getDb()
+          .prepare("INSERT INTO teil_attempts (user_id, format_id, part_id, kind, started_at) VALUES ('test-user', 'telc-b1', 'sprechen-3', 'exam', ?)")
+          .run(new Date().toISOString()).lastInsertRowid,
+      );
+      const teil = await (await upload(`teil:${attemptId}`)).json();
+      const lesson = await (await upload('lesson:abc')).json();
+      const annaClips = createSpeechClipService(getDb(), { userId: 'test-user' });
+      const files = [annaClips.getClip(teil.clipId)!.path!, annaClips.getClip(lesson.clipId)!.path!];
+
+      signInAs(getDb(), { id: 'ben' });
+      expect((await clipRequest(teil.clipId)).status).toBe(404);
+      expect((await clipRequest(lesson.clipId)).status).toBe(404);
+      expect(await (await del(`teil:${attemptId}`)).json()).toEqual({ ok: true });
+      expect(await (await del('lesson:abc')).json()).toEqual({ ok: true });
+      // Recording into Anna's attempt is refused as "not open".
+      expect((await upload(`teil:${attemptId}`)).status).toBe(400);
+
+      // Anna's recordings are all still there.
+      for (const file of files) expect(existsSync(file)).toBe(true);
+      expect(getDb().prepare("SELECT COUNT(*) AS n FROM speech_clips WHERE user_id = 'test-user'").get()).toEqual({ n: 2 });
+      signInAs(getDb());
+      expect((await clipRequest(teil.clipId)).status).toBe(200);
+    });
+
+    it("deleting a shared scope name removes only the caller's own clips", async () => {
+      const anna = await (await upload('freestyle:spoken')).json();
+      signInAs(getDb(), { id: 'ben' });
+      const ben = await (await upload('freestyle:spoken')).json();
+      await del('freestyle:spoken');
+      expect((await clipRequest(ben.clipId)).status).toBe(404);
+      signInAs(getDb());
+      expect((await clipRequest(anna.clipId)).status).toBe(200);
+    });
+  });
 });
+

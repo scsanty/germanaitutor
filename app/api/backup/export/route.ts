@@ -2,16 +2,22 @@ import { Readable } from 'node:stream';
 import { NextResponse } from 'next/server';
 import { BackupTooLargeError, createBackupStream } from '@/lib/services/backupService';
 import { getDb, getDbPath } from '@/lib/db/client';
-import { defaultKeyFilePath } from '@/lib/crypto/keyfile';
+import { defaultKeyFilePath, loadOrCreateMasterKey } from '@/lib/crypto/keyfile';
 import { audioDir } from '@/lib/audio/audioStore';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET() {
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
   // The DB runs in WAL mode, so committed writes may still live only in the
   // `-wal` sidecar file. Fold them into `app.db` before snapshotting the file,
   // otherwise the archive can be stale (or empty).
   getDb().pragma('wal_checkpoint(TRUNCATE)');
+  // A fresh install has no master key until something is encrypted; the archive always carries one (Task 1 carry:
+  // this answered 500 before).
+  loadOrCreateMasterKey();
   // Review Focus 5: the gzip stream goes straight to the response, so the archive (with every
   // audio file) is never held whole in memory.
   let archive: Readable;

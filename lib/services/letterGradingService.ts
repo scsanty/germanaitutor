@@ -43,6 +43,8 @@ export type LetterGradeOutcome =
   | { ok: false; error: string; code: ErrorCode; params?: ErrorParams };
 
 export interface LetterGradingDeps {
+  // Task 5: whose AI key grades the letter (BYOK).
+  userId: string;
   generate?: (request: AiRequest) => Promise<AiResult>;
   // The error log's clock (tests inject it, like the free-text path).
   now?: () => Date;
@@ -66,10 +68,10 @@ function anchorsOf(parts: AnchorPart[], read: typeof readAnchors): { anchors: An
 export async function gradeLetter(
   db: Database.Database,
   input: LetterGradingInput,
-  deps: LetterGradingDeps = {}
+  deps: LetterGradingDeps
 ): Promise<LetterGradeOutcome> {
   if (!input.text.trim()) return { ok: false, error: 'Write your letter first', code: 'bad_request' };
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
 
   const found = anchorsOf([input, ...(input.fallback ? [input.fallback] : [])], deps.readAnchors ?? readAnchors);
   if (!found) {
@@ -103,6 +105,7 @@ export async function gradeLetter(
   // I5: every graded version logs its marks, so revising counts a mistake again (deliberate).
   recordMistakes(
     db,
+    deps.userId,
     input.source,
     graded.value.marks.map((m) => ({ category: m.category, wrong: m.original, right: m.correction })),
     deps.now ? { now: deps.now } : {}
@@ -136,7 +139,7 @@ export interface LessonLetterInput {
 export async function gradeLessonLetter(
   db: Database.Database,
   { level, track, content, answer }: LessonLetterInput,
-  deps: LetterGradingDeps = {}
+  deps: LetterGradingDeps
 ): Promise<LetterGradeOutcome> {
   const task = content.tasks[answer.taskIndex];
   if (!task) return { ok: false, error: 'That task does not exist', code: 'bad_request' };

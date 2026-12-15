@@ -59,6 +59,8 @@ export function toTestOutErrorResponse(err: unknown): { status: number; body: Ap
 }
 
 export interface TestOutDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Task 6) test-outs, completions and reviews.
+  userId: string;
   gradeFreeText?: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
   now?: () => Date;
   random?: () => number;
@@ -83,24 +85,25 @@ interface AttemptRow {
   status: 'in_progress' | 'passed' | 'failed';
 }
 
-export function createTestOutService(db: Database.Database, deps: TestOutDeps = {}) {
+export function createTestOutService(db: Database.Database, deps: TestOutDeps) {
+  const { userId } = deps;
   const now = deps.now ?? (() => new Date());
   const random = deps.random ?? Math.random;
-  const aiAvailable = deps.aiAvailable ?? (() => isAiAvailable(db));
+  const aiAvailable = deps.aiAvailable ?? (() => isAiAvailable(db, userId));
   const audioCached = deps.audioCached ?? hasAudio;
   // Drawn listening items have cached audio; one whose file went missing since shows "unavailable".
   const viewOf = (exercise: Exercise) => toExerciseView(exercise, audioCached);
-  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, input));
-  const profiles = createProfileService(db);
+  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, userId, input));
+  const profiles = createProfileService(db, { userId });
   const text = createContentText(db);
-  const unlocks = createUnlockService(db);
+  const unlocks = createUnlockService(db, { userId });
 
   function context(milestoneId: string) {
     const milestone = db
       .prepare('SELECT id, title, track, level, difficulty_rank AS rank FROM milestones WHERE id = ?')
       .get(milestoneId) as { id: string; title: string; track: Track; level: CefrLevel; rank: number | null } | undefined;
     if (!milestone || milestone.rank === null) throw new TestOutError(`Milestone not found: ${milestoneId}`, 'not_found');
-    return { milestone, gating: loadLevelGating(db, milestone.track, milestone.level) };
+    return { milestone, gating: loadLevelGating(db, userId, milestone.track, milestone.level) };
   }
 
   function getExercise(id: string): Exercise | null {
@@ -112,8 +115,8 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
 
   function openAttempt(milestoneId: string): AttemptRow | undefined {
     return db
-      .prepare("SELECT * FROM milestone_testouts WHERE milestone_id = ? AND status = 'in_progress'")
-      .get(milestoneId) as AttemptRow | undefined;
+      .prepare("SELECT * FROM milestone_testouts WHERE user_id = ? AND milestone_id = ? AND status = 'in_progress'")
+      .get(userId, milestoneId) as AttemptRow | undefined;
   }
 
   // Review Focus 3: questions whose exercise was deleted are dropped from the attempt, answered or
@@ -125,10 +128,11 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
     const keptAnswers = answers.filter((a) => exists.get(a.exerciseId));
     const keptIds = [...keptAnswers.map((a) => a.exerciseId), ...ids.slice(answers.length).filter((id) => exists.get(id))];
     if (keptIds.length !== ids.length) {
-      db.prepare('UPDATE milestone_testouts SET exercise_ids = ?, answers = ? WHERE id = ?').run(
+      db.prepare('UPDATE milestone_testouts SET exercise_ids = ?, answers = ? WHERE id = ? AND user_id = ?').run(
         JSON.stringify(keptIds),
         JSON.stringify(keptAnswers),
-        row.id
+        row.id,
+        userId
       );
     }
     return { ids: keptIds, answers: keptAnswers };
@@ -158,7 +162,7 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
       const { ids, answers } = pruned(row);
       // Below the minimum draw size the attempt is void, however much was answered.
       if (ids.length < TESTOUT_MIN_QUESTIONS) {
-        db.prepare('DELETE FROM milestone_testouts WHERE id = ?').run(row.id);
+        db.prepare('DELETE FROM milestone_testouts WHERE id = ? AND user_id = ?').run(row.id, userId);
         return true;
       }
       if (answers.length >= ids.length) {
@@ -171,10 +175,10 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
 
   function currentStatus(milestoneId: string) {
     const { gating } = context(milestoneId);
-    let status = testOutStatusFor(db, gating, milestoneId, { now: now(), aiAvailable: aiAvailable(), audioCached });
+    let status = testOutStatusFor(db, userId, gating, milestoneId, { now: now(), aiAvailable: aiAvailable(), audioCached });
     if (status.status === 'in_progress') {
       settle(milestoneId); // prunes deleted questions; may end the attempt
-      status = testOutStatusFor(db, loadLevelGating(db, gating.track, gating.level), milestoneId, {
+      status = testOutStatusFor(db, userId, loadLevelGating(db, userId, gating.track, gating.level), milestoneId, {
         now: now(),
         aiAvailable: aiAvailable(),
         audioCached,
@@ -188,9 +192,9 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
     const status = currentStatus(milestoneId);
     const last = db
       .prepare(
-        "SELECT * FROM milestone_testouts WHERE milestone_id = ? AND status != 'in_progress' ORDER BY finished_at DESC, id DESC LIMIT 1"
+        "SELECT * FROM milestone_testouts WHERE user_id = ? AND milestone_id = ? AND status != 'in_progress' ORDER BY finished_at DESC, id DESC LIMIT 1"
       )
-      .get(milestoneId) as AttemptRow | undefined;
+      .get(userId, milestoneId) as AttemptRow | undefined;
     return {
       milestone: { id: milestone.id, title: text.milestoneTitle(milestone.id, profiles.getProfile().uiLanguage) },
       status,
@@ -207,8 +211,8 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
     if (status.status === 'available') {
       const ids = drawTestOut(eligibleCandidates(db, gating, milestoneId, aiAvailable(), audioCached), random);
       db.prepare(
-        "INSERT INTO milestone_testouts (milestone_id, status, exercise_ids, started_at) VALUES (?, 'in_progress', ?, ?)"
-      ).run(milestoneId, JSON.stringify(ids), now().toISOString());
+        "INSERT INTO milestone_testouts (user_id, milestone_id, status, exercise_ids, started_at) VALUES (?, ?, 'in_progress', ?, ?)"
+      ).run(userId, milestoneId, JSON.stringify(ids), now().toISOString());
     } else if (status.status !== 'in_progress') {
       throw new TestOutError("This test-out isn't available", 'unavailable');
     }
@@ -225,37 +229,39 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
     const { milestone, gating } = context(milestoneId);
     const { score, maxScore, passed } = scoreTestOut(answers.map((a) => a.result));
     const at = now().toISOString();
-    db.prepare('UPDATE milestone_testouts SET status = ?, score = ?, max_score = ?, finished_at = ? WHERE id = ?').run(
+    db.prepare('UPDATE milestone_testouts SET status = ?, score = ?, max_score = ?, finished_at = ? WHERE id = ? AND user_id = ?').run(
       passed ? 'passed' : 'failed',
       score,
       maxScore,
       at,
-      row.id
+      row.id,
+      userId
     );
     if (passed) {
       const tomorrow = addDays(localDate(now()), 1);
       const proven = new Set(answers.filter((a) => a.result === 'correct').map((a) => a.exerciseId));
       const lessonIds = gating.milestones.find((m) => m.id === milestoneId)!.lessonIds.filter((id) => !gating.isDone(id));
+      // Task 6: the user's own rows, with the per-user keys as the conflict targets.
       const complete = db.prepare(
-        "INSERT INTO lesson_completions (lesson_id, completed_at, source) VALUES (?, ?, 'testout') ON CONFLICT(lesson_id) DO NOTHING"
+        "INSERT INTO lesson_completions (user_id, lesson_id, completed_at, source) VALUES (?, ?, ?, 'testout') ON CONFLICT(user_id, lesson_id) DO NOTHING"
       );
       const schedule = db.prepare(
-        `INSERT INTO exercise_srs_state (exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
-         VALUES (?, 0, ?, 1, ?, ?) ON CONFLICT(exercise_id) DO NOTHING`
+        `INSERT INTO exercise_srs_state (user_id, exercise_id, repetitions, ease_factor, interval_days, next_due_at, updated_at)
+         VALUES (?, ?, 0, ?, 1, ?, ?) ON CONFLICT(user_id, exercise_id) DO NOTHING`
       );
       // B1: a vocabulary-lesson flashcard enters the deck instead of the Daily Queue.
       // Writing and Speaking: a letter task or a spoken response never enters review.
       const exercisesOf = db.prepare(`SELECT id FROM exercises WHERE lesson_id = ? AND type NOT IN ${NEVER_REVIEWED_SQL} ORDER BY rowid`);
       for (const lessonId of lessonIds) {
-        complete.run(lessonId, at);
+        complete.run(userId, lessonId, at);
         for (const { id } of exercisesOf.all(lessonId) as { id: string }[]) {
           if (proven.has(id)) continue;
           const card = vocabularyCardContent(db, id);
           if (card) {
             const state = { repetitions: 0, easeFactor: INITIAL_EASE, intervalDays: 1, nextDueAt: tomorrow };
-            upsertLessonCard(db, { ...lessonCardLemma(card.front), meaningEn: card.back, exerciseId: id, state, at });
+            upsertLessonCard(db, userId, { ...lessonCardLemma(card.front), meaningEn: card.back, exerciseId: id, state, at });
           } else {
-            schedule.run(id, INITIAL_EASE, tomorrow, at);
+            schedule.run(userId, id, INITIAL_EASE, tomorrow, at);
           }
         }
       }
@@ -280,7 +286,7 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
       throw new TestOutError(graded.message, 'grading_failed', graded.code, graded.params);
     }
     // S7: free-text mistakes from lesson content feed the error log; logging never breaks grading.
-    recordMistakes(db, 'lesson', graded.mistakes ?? []);
+    recordMistakes(db, userId, 'lesson', graded.mistakes ?? []);
 
     return db.transaction((): TestOutAnswerOutcome => {
       // Re-read inside the transaction: a concurrent submit may have answered this question already.
@@ -292,7 +298,7 @@ export function createTestOutService(db: Database.Database, deps: TestOutDeps = 
         ...fresh.answers,
         { exerciseId, answerText: answerTextFor(exercise, given), result: graded.result, correctAnswer: correctAnswerFor(exercise) },
       ];
-      db.prepare('UPDATE milestone_testouts SET answers = ? WHERE id = ?').run(JSON.stringify(stored), current.id);
+      db.prepare('UPDATE milestone_testouts SET answers = ? WHERE id = ? AND user_id = ?').run(JSON.stringify(stored), current.id, userId);
       if (stored.length < fresh.ids.length) return { finished: false, answered: stored.length, total: fresh.ids.length };
       return { finished: true, result: finish(current, milestoneId, stored) };
     })();

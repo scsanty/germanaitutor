@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -8,6 +10,7 @@ import { GET as getDeck } from './route';
 import { GET as getCount } from './count/route';
 import { POST as answer } from './answer/route';
 import { GET as listWords, POST as addWord } from './words/route';
+import { testUser } from '@/test/users';
 
 const post = (fn: (r: Request) => Promise<Response>, body: unknown) =>
   fn(new Request('http://localhost', { method: 'POST', body: JSON.stringify(body) }));
@@ -16,7 +19,8 @@ const post = (fn: (r: Request) => Promise<Response>, body: unknown) =>
 describe('/api/flashcards', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-deck-'));
-    createProfileService(getDb()).updateProfile({ onboardingComplete: true });
+    signInAs(getDb());
+    createProfileService(getDb(), { userId: 'test-user' }).updateProfile({ onboardingComplete: true });
   });
 
   afterEach(() => {
@@ -40,7 +44,7 @@ describe('/api/flashcards', () => {
 
   it('refuses a card that is not due with 400 not_due', async () => {
     const db = getDb();
-    createProfileService(db).updateProfile({ newWordsPerDay: 1 });
+    createProfileService(db, { userId: testUser(db) }).updateProfile({ newWordsPerDay: 1 });
     await getDeck();
     const row = db.prepare("SELECT id FROM vocabulary_items WHERE status = 'not_started' LIMIT 1").get() as { id: number } | undefined;
     expect(row).toBeDefined();

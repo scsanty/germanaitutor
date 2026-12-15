@@ -1,5 +1,7 @@
 // app/api/profile/route.test.ts
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -10,6 +12,7 @@ import { GET, PATCH } from './route';
 describe('/api/profile', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-api-'));
+    signInAs(getDb());
   });
 
   afterEach(() => {
@@ -51,7 +54,7 @@ describe('/api/profile', () => {
   });
 
   it('PATCH accepts an unlocked level', async () => {
-    createProfileService(getDb()).writeLevelState({ highestUnlockedLevel: 'B2' });
+    createProfileService(getDb(), { userId: 'test-user' }).writeLevelState({ highestUnlockedLevel: 'B2' });
     const res = await PATCH(
       new Request('http://localhost/api/profile', { method: 'PATCH', body: JSON.stringify({ activeLevel: 'B2' }) })
     );

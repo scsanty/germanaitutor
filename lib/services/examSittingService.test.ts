@@ -9,8 +9,10 @@ import type { SpokenAnchor } from '../speaking/spokenGrading';
 import type { AiRequest, AiResult } from './aiService';
 import { createExamContentService } from './examContentService';
 import { createExamSittingService, type ExamSittingDeps } from './examSittingService';
-import { createSpeechClipService } from './speechClipService';
+import { createSpeechClipMaintenance, createSpeechClipService } from './speechClipService';
 import { passLevelExam } from '@/test/tutoringFixtures';
+import { closeDueSittings, retryGrading } from '../levelExam/sittingSweeper';
+import { testUser } from '@/test/users';
 
 const EXAM = 'telc-b1__x1';
 const X1 = JSON.parse(readFileSync(join(process.cwd(), 'data', 'exams', 'telc-b1', `${EXAM}.json`), 'utf8')) as { parts: Record<string, { content: any }> };
@@ -74,18 +76,19 @@ interface SetupOptions {
 
 function setup(opts: SetupOptions = {}) {
   const db = createDbClient(':memory:');
+  testUser(db);
   if (opts.milestones !== false) {
     db.exec(`
       INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('t-b1-m1', 'telc', 'B1', 'B1 basics', 1);
       INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('t-b1-l1', 'telc', 'B1', 'grammar', 'Lesson');
       INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('t-b1-l1', 't-b1-m1');
-      INSERT INTO lesson_completions (lesson_id, completed_at) VALUES ('t-b1-l1', '2026-09-01T00:00:00.000Z');
+      INSERT INTO lesson_completions (user_id, lesson_id, completed_at) VALUES ('test-user', 't-b1-l1', '2026-09-01T00:00:00.000Z');
     `);
   }
   if (opts.provider !== false) {
-    db.exec("INSERT INTO provider_connections (provider_type, selected_model, is_active, last_validated_status) VALUES ('anthropic', 'm', 1, 'valid')");
+    db.exec("INSERT INTO provider_connections (user_id, provider_type, selected_model, is_active, last_validated_status) VALUES ('test-user', 'anthropic', 'm', 1, 'valid')");
   }
-  createExamContentService(db).loadBundled();
+  createExamContentService(db, { userId: testUser(db) }).loadBundled();
   let now = new Date('2026-09-30T10:00:00.000Z');
   const clock = () => now;
   const state = { letterFails: opts.letterFails ?? false, spokenFails: false, spokenGrade: opts.spokenGrade ?? 'A' };
@@ -119,7 +122,7 @@ function setup(opts: SetupOptions = {}) {
     ).run(id, id, EXAM);
     return id;
   });
-  const deps: ExamSittingDeps = {
+  const deps: Omit<ExamSittingDeps, 'userId'> = {
     now: clock,
     generate,
     audio: { speechUp: async () => opts.speechUp ?? true, cached: () => opts.cached ?? false },
@@ -130,8 +133,8 @@ function setup(opts: SetupOptions = {}) {
     exams: { generateExam },
     background: (task) => void tasks.push(task),
   };
-  const service = createExamSittingService(db, deps);
-  const clips = createSpeechClipService(db, { provider, dir: clipsDir, now: clock });
+  const service = createExamSittingService(db, { userId: testUser(db), ...deps });
+  const clips = createSpeechClipService(db, { userId: testUser(db), provider, dir: clipsDir, now: clock });
   const say = async (attemptId: number, text: string) => {
     vi.mocked(provider.transcribe).mockResolvedValueOnce({ text, language: 'de', duration: 2, words: text.split(' ').map((word) => ({ word, start: 0, end: 1, probability: 0.9 })) });
     return (await clips.transcribeForScope(`teil:${attemptId}`, Buffer.from('rec'), 'audio/webm')).clipId;
@@ -143,7 +146,9 @@ function setup(opts: SetupOptions = {}) {
   const sitting = (id: number) => db.prepare('SELECT * FROM exam_sittings WHERE id = ?').get(id) as Record<string, any>;
   const attempt = (id: number) => db.prepare('SELECT * FROM teil_attempts WHERE id = ?').get(id) as Record<string, any>;
   const advance = (sec: number) => (now = new Date(now.getTime() + sec * 1000));
-  return { db, service, generate, provider, notify, onPassed, issueIfEligible, generateExam, say, flush, tasks, sitting, attempt, advance, state, clock, clips };
+  // The worker's sweep (B12), routed to this service: every sitting here belongs to the one test user.
+  const sweep = { close: () => closeDueSittings(db, { now: clock, serviceFor: () => service }), retry: () => retryGrading(db, { now: clock, serviceFor: () => service }) };
+  return { sweep, db, service, generate, provider, notify, onPassed, issueIfEligible, generateExam, say, flush, tasks, sitting, attempt, advance, state, clock, clips, clipsDir };
 }
 
 const MIN = 60;
@@ -213,7 +218,7 @@ describe('written sitting', () => {
 
   it('shows the results page data once graded (Task 5): pass mark, focus points since the start, and the letter review', async () => {
     const { db, service, flush, advance } = setup();
-    db.prepare("INSERT INTO error_log (source, category, wrong, \"right\", created_at) VALUES ('lesson', 'genitive', 'wegen dem', 'wegen des', '2026-09-29T10:00:00.000Z')").run();
+    db.prepare("INSERT INTO error_log (user_id, source, category, wrong, \"right\", created_at) VALUES ('test-user', 'lesson', 'genitive', 'wegen dem', 'wegen des', '2026-09-29T10:00:00.000Z')").run();
     const view = await service.start('telc', 'B1', 'written');
     const lesen = await service.openPart(view.id, 'lesen-1');
     // Task 5: the run carries its part (title, instructions, replays) for the runner.
@@ -222,7 +227,7 @@ describe('written sitting', () => {
     const schreiben = await service.openPart(view.id, 'schreiben');
     await service.submitPart(view.id, schreiben.attemptId, letter());
     advance(10 * MIN);
-    db.prepare("INSERT INTO error_log (source, category, wrong, \"right\", created_at) VALUES ('teil', 'adjective_endings', 'ein gute', 'eine gute', '2026-09-30T10:05:00.000Z')").run();
+    db.prepare("INSERT INTO error_log (user_id, source, category, wrong, \"right\", created_at) VALUES ('test-user', 'teil', 'adjective_endings', 'ein gute', 'eine gute', '2026-09-30T10:05:00.000Z')").run();
     await service.finish(view.id);
     await flush();
     const done = await service.get(view.id);
@@ -358,7 +363,7 @@ describe('level clearing (B1)', () => {
 
   it('a block pass that completes the exam clears the level and unlocks the next one in all tracks', async () => {
     const s = setup({ realOnPassed: true });
-    passLevelExam(s.db, 'telc', 'B1', ['oral']);
+    passLevelExam(s.db, testUser(s.db), 'telc', 'B1', ['oral']);
     // Final review Minor 5: the level is cleared, so the NaDoch! exam is open and the result page invites to it.
     expect(await passWritten(s)).toMatchObject({ status: 'passed', nadochOpen: true });
     expect(s.db.prepare('SELECT track, level FROM level_clearances').all()).toEqual([{ track: 'telc', level: 'B1' }]);
@@ -434,20 +439,20 @@ describe('oral sitting', () => {
 
 describe('grading retries', () => {
   it('closes a sitting past its deadline without a read (the worker)', async () => {
-    const { service, advance, sitting, tasks } = setup();
+    const { service, sweep, advance, sitting, tasks } = setup();
     const view = await service.start('telc', 'B1', 'written');
     advance(150 * MIN);
     // Within the draft grace the worker leaves it open.
-    expect(service.closeDueSittings()).toBe(0);
+    expect(sweep.close()).toBe(0);
     advance(15);
-    expect(service.closeDueSittings()).toBe(1);
+    expect(sweep.close()).toBe(1);
     expect(sitting(view.id).status).toBe('grading');
     expect(tasks).toHaveLength(1);
-    expect(service.closeDueSittings()).toBe(0);
+    expect(sweep.close()).toBe(0);
   });
 
   it('stays grading when the letter grading fails, retries on the back-off, then passes', async () => {
-    const { service, flush, advance, sitting, state, notify } = setup({ letterFails: true });
+    const { service, sweep, flush, advance, sitting, state, notify } = setup({ letterFails: true });
     const view = await service.start('telc', 'B1', 'written');
     for (const p of view.parts.filter((x) => x.partId !== 'schreiben')) {
       const run = await service.openPart(view.id, p.partId);
@@ -458,21 +463,21 @@ describe('grading retries', () => {
     await flush();
     expect(sitting(view.id)).toMatchObject({ status: 'grading', grading_attempts: 1, next_grading_at: '2026-09-30T10:01:00.000Z' });
     // Not due yet: nothing happens.
-    await service.retryGrading();
+    await sweep.retry();
     expect(sitting(view.id).grading_attempts).toBe(1);
     advance(61);
-    await service.retryGrading();
+    await sweep.retry();
     expect(sitting(view.id)).toMatchObject({ status: 'grading', grading_attempts: 2, next_grading_at: '2026-09-30T10:06:01.000Z' });
     state.letterFails = false;
     advance(5 * MIN);
-    await service.retryGrading();
+    await sweep.retry();
     expect(await service.get(view.id)).toMatchObject({ status: 'passed', result: { score: 201 } });
     expect(notify.raise).not.toHaveBeenCalled();
     expect(notify.resolve).toHaveBeenCalledWith(`exam_grading:${view.id}`);
   });
 
   it('raises exam_grading_failed after the 5th failure and keeps retrying hourly', async () => {
-    const { service, flush, advance, sitting, notify } = setup({ letterFails: true });
+    const { service, sweep, flush, advance, sitting, notify } = setup({ letterFails: true });
     const view = await service.start('telc', 'B1', 'written');
     const run = await service.openPart(view.id, 'schreiben');
     await service.submitPart(view.id, run.attemptId, letter());
@@ -480,12 +485,12 @@ describe('grading retries', () => {
     await flush();
     for (const wait of [1, 5, 15, 30]) {
       advance(wait * MIN);
-      await service.retryGrading();
+      await sweep.retry();
     }
     expect(sitting(view.id)).toMatchObject({ status: 'grading', grading_attempts: 5 });
     expect(notify.raise).toHaveBeenCalledWith('exam_grading_failed', `exam_grading:${view.id}`, expect.any(String), expect.stringContaining(`sitting ${view.id}`));
     advance(60 * MIN);
-    await service.retryGrading();
+    await sweep.retry();
     expect(sitting(view.id).grading_attempts).toBe(6);
     expect(notify.raise).toHaveBeenCalledTimes(1);
   });
@@ -515,10 +520,10 @@ describe('oral grading past the clip lifetime', () => {
     const before = clipCount(s, attemptId);
     expect(before).toBeGreaterThan(1);
     s.advance(7 * 3600);
-    s.clips.cleanupOlderThan(6);
+    createSpeechClipMaintenance(s.db, { dir: s.clipsDir, now: s.clock }).cleanupOlderThan(6);
     expect(clipCount(s, attemptId)).toBe(before);
     s.state.spokenFails = false;
-    await s.service.retryGrading();
+    await s.sweep.retry();
     // Sprechen 1 all A (15) from its stored transcripts; the other two parts never opened.
     expect(await s.service.get(id)).toMatchObject({ status: 'failed', result: { score: 15, maxScore: 75 } });
     expect(clipCount(s, attemptId)).toBe(0);
@@ -529,11 +534,11 @@ describe('oral grading past the clip lifetime', () => {
     const s = setup();
     const { id, attemptId } = await failedOral(s);
     s.advance(48 * 3600 + 1);
-    s.clips.cleanupOlderThan(6);
+    createSpeechClipMaintenance(s.db, { dir: s.clipsDir, now: s.clock }).cleanupOlderThan(6);
     expect(clipCount(s, attemptId)).toBe(0);
     s.state.spokenFails = false;
     const grading = s.generate.mock.calls.length;
-    await s.service.retryGrading();
+    await s.sweep.retry();
     expect(await s.service.get(id)).toMatchObject({ status: 'failed', result: { score: 0 } });
     // No student turn survives, so no AI call: the allowEmpty path.
     expect(s.generate.mock.calls.length).toBe(grading);
@@ -544,7 +549,7 @@ describe('oral grading past the clip lifetime', () => {
     const s = setup();
     const { id, attemptId } = await failedOral(s);
     s.advance(48 * 3600 + 1);
-    await s.service.retryGrading();
+    await s.sweep.retry();
     expect(await s.service.get(id)).toMatchObject({ status: 'failed', result: { score: 0 } });
     expect(JSON.parse(s.attempt(attemptId).result).summary.en).toContain('could not be graded in time');
     // The level is free again: after the cooldown the oral block can start.
@@ -563,12 +568,12 @@ describe('oral grading past the clip lifetime', () => {
     await s.service.finish(view.id);
     await s.flush();
     s.advance(48 * 3600 + 1);
-    await s.service.retryGrading();
+    await s.sweep.retry();
     expect(s.sitting(view.id)).toMatchObject({ status: 'grading', score: null });
     expect(s.attempt(run.attemptId).finished_at).toBeNull();
     s.advance(60 * MIN);
     s.state.letterFails = false;
-    await s.service.retryGrading();
+    await s.sweep.retry();
     expect(s.attempt(run.attemptId).score).toBeGreaterThan(0);
     expect(s.sitting(view.id).status).not.toBe('grading');
     expect(s.notify.info).not.toHaveBeenCalledWith('exam_grading_failed', 'Exam graded late', expect.anything());

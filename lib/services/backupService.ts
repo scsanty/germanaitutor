@@ -62,8 +62,17 @@ function stripSpeech(db: Database.Database): void {
   })();
 }
 
-// The database file as a backup carries it: a copy stripped of speech (above) and vacuumed, so the
-// transcripts are not left in free pages. A file that isn't SQLite at all has nothing to strip.
+// Preflight S14: sign-in sessions and verification tokens (magic links, pending sign-ups' Better Auth links) never
+// leave the install, and never come back with a restore: a restored session would sign its holder in again. The
+// accounts themselves (user, account, passkey, roles) are kept.
+function stripSignIns(db: Database.Database): void {
+  db.transaction(() => {
+    for (const table of ['session', 'verification']) if (hasTable(db, table)) db.exec(`DELETE FROM "${table}"`);
+  })();
+}
+
+// The database file as a backup carries it: a copy stripped of speech and sign-ins (above) and vacuumed, so
+// neither transcripts nor session tokens are left in free pages. A file that isn't SQLite at all has nothing to strip.
 function readDatabaseWithoutSpeech(dbPath: string): Buffer {
   const dir = mkdtempSync(join(tmpdir(), 'gait-backup-db-'));
   const copy = join(dir, 'copy.db');
@@ -77,6 +86,7 @@ function readDatabaseWithoutSpeech(dbPath: string): Buffer {
     const db = new Database(copy);
     try {
       stripSpeech(db);
+      stripSignIns(db);
       db.exec('VACUUM');
     } finally {
       db.close();
@@ -87,6 +97,22 @@ function readDatabaseWithoutSpeech(dbPath: string): Buffer {
     throw err;
   } finally {
     rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+// Runs `fn` on the SQLite file at `path`; a file that isn't SQLite at all has nothing to change.
+function withSqlite(path: string, fn: (db: Database.Database) => void): void {
+  const db = new Database(path);
+  try {
+    try {
+      db.pragma('schema_version');
+    } catch (err) {
+      if ((err as { code?: string }).code === 'SQLITE_NOTADB') return;
+      throw err;
+    }
+    fn(db);
+  } finally {
+    db.close();
   }
 }
 
@@ -291,6 +317,15 @@ export function importBackup(
     writeAtomically(join(audioDir!, name), Buffer.from(audio[name], 'base64'));
   }
   writeFileSync(`${dbPath}.tmp`, dbBuf);
+  // S14: an archive from an older build may still hold sign-in sessions and verification tokens. They are dropped
+  // before the file replaces the database (a failure here leaves the old database in place), so every session ends
+  // with the restore and none of the archive's comes back.
+  try {
+    withSqlite(`${dbPath}.tmp`, stripSignIns);
+  } catch (err) {
+    rmSync(`${dbPath}.tmp`, { force: true });
+    throw err;
+  }
   renameSync(`${dbPath}.tmp`, dbPath);
   writeFileSync(`${keyFilePath}.tmp`, keyBuf, { mode: 0o600 });
   renameSync(`${keyFilePath}.tmp`, keyFilePath);

@@ -5,7 +5,8 @@ import { createCertificateService } from '@/lib/services/certificateService';
 
 export type CertificateCtx = { params: Promise<{ id: string }> };
 
-export const certificates = () => createCertificateService(getDb());
+// I6: built for the signed-in user (their holder name; Task 7 scopes the certificate rows by user).
+export const certificates = (userId: string) => createCertificateService(getDb(), { userId });
 
 // S15: the logo PNG written by scripts/build-icons.ts; the certificate still renders without it.
 export function readLogoPng(): Buffer | null {

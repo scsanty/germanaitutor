@@ -1,32 +1,36 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
 
 const { mockRedirect, mockGetProfile } = vi.hoisted(() => ({
   mockRedirect: vi.fn(),
   mockGetProfile: vi.fn(),
 }));
-vi.mock('next/navigation', () => ({ redirect: mockRedirect }));
-vi.mock('@/lib/db/client', () => ({ getDb: () => ({}) }));
+vi.mock('next/navigation', () => ({ redirect: mockRedirect, notFound: vi.fn() }));
+vi.mock('@/lib/db/client', () => ({ getDb: () => ({}), onCloseDb: () => {} }));
 vi.mock('@/lib/services/profileService', () => ({
   createProfileService: () => ({ getProfile: mockGetProfile }),
 }));
 vi.mock('@/components/deck/DeckPage', () => ({ DeckPage: () => null }));
 
 import Flashcards from './page';
+import { mockSignedIn } from '@/test/session';
+
+mockSignedIn({ id: 'u1', roles: ['student'] });
 
 describe('Flashcards page', () => {
   beforeEach(() => {
     mockRedirect.mockClear();
   });
 
-  it('sends a student who has not finished onboarding to onboarding', () => {
+  it('sends a student who has not finished onboarding to onboarding', async () => {
     mockGetProfile.mockReturnValue({ onboardingComplete: false });
-    Flashcards();
+    await Flashcards();
     expect(mockRedirect).toHaveBeenCalledWith('/onboarding');
   });
 
-  it('renders the deck otherwise', () => {
+  it('renders the deck otherwise', async () => {
     mockGetProfile.mockReturnValue({ onboardingComplete: true });
-    expect(Flashcards()).toBeTruthy();
+    expect(await Flashcards()).toBeTruthy();
     expect(mockRedirect).not.toHaveBeenCalled();
   });
 });

@@ -3,19 +3,21 @@ import { NextResponse } from 'next/server';
 import { whisperModel } from '@/lib/services/speechClipService';
 import { getDb } from '@/lib/db/client';
 import { getSetting, setSetting } from '@/lib/services/appSettings';
-import { DEFAULT_SPEECH_URL, getSpeechProvider, getSpeechUrl, saveSpeechUrl, SpeechUrlError } from '@/lib/speech/speechProvider';
+import { defaultSpeechUrl, getSpeechProvider, getSpeechUrl, saveSpeechUrl, SpeechUrlError } from '@/lib/speech/speechProvider';
 import { sharedSpeechAvailability } from '@/lib/speech/speechAvailability';
-import { adminError, notAdmin, readJsonObject, unauthorized } from '../../adminResponses';
+import { adminError, readJsonObject } from '../../adminResponses';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 function display(db: Database.Database, url: string, isDefault: boolean) {
-  return { url, defaultUrl: DEFAULT_SPEECH_URL, isDefault, whisperModel: whisperModel(db) };
+  return { url, defaultUrl: defaultSpeechUrl(), isDefault, whisperModel: whisperModel(db) };
 }
 
 // GET → { url, defaultUrl, isDefault, whisperModel }; with ?check=1 also { health: { ok, voices } } for the saved address.
 export async function GET(request: Request) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
   const db = getDb();
   const url = getSpeechUrl(db);
   const body: Record<string, unknown> = display(db, url, !getSetting(db, 'speech_url'));
@@ -30,7 +32,8 @@ export async function GET(request: Request) {
 
 // PUT { url?, whisperModel? } → the saved settings. An empty url goes back to the default.
 export async function PUT(request: Request) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
   const body = await readJsonObject(request);
   const hasUrl = body !== null && body.url !== undefined;
   const hasModel = body !== null && body.whisperModel !== undefined;

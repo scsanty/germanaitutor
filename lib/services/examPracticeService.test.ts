@@ -10,6 +10,7 @@ import { createProfileService } from './profileService';
 import { createExamPracticeService, emptyLetterGrade, type ExamPracticeDeps } from './examPracticeService';
 import type { AiRequest, AiResult } from './aiService';
 import { createTeilSetService } from './teilSetService';
+import { testUser } from '@/test/users';
 
 // B2: the service tests use one small fixture set per runnable written part, not the real content.
 const SETS_DIR = join(process.cwd(), 'test', 'fixtures', 'teil-sets');
@@ -20,11 +21,11 @@ const SPEECH_UP: ExamPracticeDeps['audio'] = { speechUp: async () => true, cache
 
 function setup(generate: ExamPracticeDeps['generate'] = failing, audio: ExamPracticeDeps['audio'] = SPEECH_UP, setsDir = SETS_DIR) {
   const db = createDbClient(':memory:');
-  createProfileService(db).updateProfile({ activeTrack: 'telc' });
-  createProfileService(db).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
-  createTeilSetService(db, { setsDir }).loadBundled();
+  createProfileService(db, { userId: testUser(db) }).updateProfile({ activeTrack: 'telc' });
+  createProfileService(db, { userId: testUser(db) }).writeLevelState({ highestUnlockedLevel: 'B1', activeLevel: 'B1' });
+  createTeilSetService(db, { userId: testUser(db), setsDir }).loadBundled();
   let now = new Date('2026-09-29T10:00:00Z');
-  const service = createExamPracticeService(db, { now: () => now, generate, setsDir, audio });
+  const service = createExamPracticeService(db, { userId: testUser(db), now: () => now, generate, setsDir, audio });
   return { db, service, advance: (s: number) => (now = new Date(now.getTime() + s * 1000)) };
 }
 
@@ -230,9 +231,9 @@ describe('examPracticeService listening', () => {
     cacheRealSet();
     const { db, service } = setup(failing, DOWN, setsDir);
     // An unseen approved set without audio is skipped; the seen cached one is served again.
-    db.prepare("INSERT INTO teil_seen (set_id, seen_at) VALUES ('telc-b1__hoeren-1__s01', '2026-01-01T00:00:00.000Z')").run();
+    db.prepare("INSERT INTO teil_seen (user_id, set_id, seen_at) VALUES ('test-user', 'telc-b1__hoeren-1__s01', '2026-01-01T00:00:00.000Z')").run();
     const other = { ...REAL_SET, content: { ...REAL_SET.content, transcript: REAL_SET.content.transcript.replace('Text 5.', 'Text fünf.') } };
-    createTeilSetService(db, { setsDir }).upload('telc-b1', 'hoeren-1', [{ id: 'a-uncached', set: other }]);
+    createTeilSetService(db, { userId: testUser(db), setsDir }).upload('telc-b1', 'hoeren-1', [{ id: 'a-uncached', set: other }]);
     expect((await service.start('telc-b1', 'hoeren-1')).set.id).toBe('telc-b1__hoeren-1__s01');
   });
 
@@ -438,7 +439,7 @@ describe('examPracticeService letters', () => {
   // Every bundled letter part has a rubric (T10), so each one has a runner.
   it('runs every letter part of a format, now that each has a rubric', async () => {
     const { db, service } = setup();
-    createProfileService(db).updateProfile({ activeTrack: 'goethe' });
+    createProfileService(db, { userId: testUser(db) }).updateProfile({ activeTrack: 'goethe' });
     const letters = (await service.overview()).parts.filter((p) => p.part.taskType === 'letter');
     expect(letters.map((p) => p.part.id)).toEqual(['schreiben-1', 'schreiben-2', 'schreiben-3']);
     for (const p of letters) expect(p, p.part.id).toMatchObject({ runnable: true, mockOnly: false });
@@ -452,8 +453,8 @@ describe('examPracticeService and exam attempts', () => {
     Number(
       db
         .prepare(
-          `INSERT INTO teil_attempts (format_id, part_id, set_id, kind, max_score, score, started_at, finished_at, answers)
-           VALUES ('telc-b1', ?, (SELECT id FROM teil_sets WHERE format_id = 'telc-b1' AND part_id = ? LIMIT 1), 'exam', 25, ?, ?, ?, ?)`
+          `INSERT INTO teil_attempts (user_id, format_id, part_id, set_id, kind, max_score, score, started_at, finished_at, answers)
+           VALUES ('test-user', 'telc-b1', ?, (SELECT id FROM teil_sets WHERE format_id = 'telc-b1' AND part_id = ? LIMIT 1), 'exam', 25, ?, ?, ?, ?)`
         )
         .run(partId, partId, finished ? 25 : null, '2026-09-29T09:00:00.000Z', finished ? '2026-09-29T09:10:00.000Z' : null, finished ? '{"type":"matching","selected":[0,1,2,3,4]}' : null)
         .lastInsertRowid

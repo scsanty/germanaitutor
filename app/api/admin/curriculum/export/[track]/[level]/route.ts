@@ -1,15 +1,16 @@
 import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db/client';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
 import { createCurriculumExportService, CurriculumExportError, seedFileName } from '@/lib/services/curriculumExportService';
 import { isCefrLevel, TRACKS } from '@/lib/tutoring/levels';
 import type { Track } from '@/lib/types';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 export async function GET(_request: Request, props: { params: Promise<{ track: string; level: string }> }) {
   const params = await props.params;
-  if (!(await isAdminSessionValid())) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const track = params.track as Track;
   if (!TRACKS.includes(track) || !isCefrLevel(params.level)) {
     return NextResponse.json({ error: 'Unknown track or level' }, { status: 400 });

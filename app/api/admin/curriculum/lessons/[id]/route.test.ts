@@ -5,13 +5,14 @@ import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
 import { PATCH } from './route';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn(() => true) }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+mockSignedIn(TEST_ADMIN);
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 
 describe('/api/admin/curriculum/lessons/[id]', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-lesson-id-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
     getDb().exec(`
       INSERT INTO milestones (id, track, level, title, difficulty_rank) VALUES ('m1', 'generic', 'A1', 'M1', 1);
       INSERT INTO lessons (id, track, source_level, skill, title) VALUES ('a1-l1', 'generic', 'A1', 'grammar', 'L1');
@@ -25,7 +26,7 @@ describe('/api/admin/curriculum/lessons/[id]', () => {
   });
 
   it('returns 401 when not authenticated', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     const res = await PATCH(new Request('http://localhost', { method: 'PATCH', body: JSON.stringify({}) }), {
       params: Promise.resolve({ id: 'a1-l1' }),
     });

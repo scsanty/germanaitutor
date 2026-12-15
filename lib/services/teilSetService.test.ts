@@ -4,6 +4,7 @@ import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'nod
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { createTeilSetService, TeilSetError, toTeilSetErrorResponse } from './teilSetService';
+import { testUser } from '@/test/users';
 
 // Read the starter set from a small fixture, so the tests do not depend on how much content ships in data/teil-sets.
 const FIXTURE_SETS = join(process.cwd(), 'test', 'fixtures', 'teil-sets');
@@ -31,7 +32,7 @@ function setup(replies: string[] = []) {
     return text === undefined ? { ok: false as const, error: 'No AI provider is set up', code: 'no_provider' as const } : { ok: true as const, text };
   });
   let clock = 0;
-  const service = createTeilSetService(db, { setsDir: fixtureDir(starter), generate, now: () => new Date(Date.UTC(2026, 8, 29, 10, 0, clock++)) });
+  const service = createTeilSetService(db, { userId: testUser(db), setsDir: fixtureDir(starter), generate, now: () => new Date(Date.UTC(2026, 8, 29, 10, 0, clock++)) });
   service.loadBundled();
   return { db, service, generate };
 }
@@ -66,7 +67,7 @@ describe('teilSetService', () => {
     const { db, service } = setup();
     service.upload('telc-b1', 'lesen-1', [{ id: 'a-reserved', set: STARTER_SET }, { id: 'b-approved', set: STARTER_SET }]);
     db.exec("UPDATE teil_sets SET status = 'reserved' WHERE id = 'a-reserved'");
-    db.exec(`INSERT INTO teil_seen (set_id, seen_at) VALUES ('${STARTER_ID}', '2026-01-01T00:00:00.000Z')`);
+    db.exec(`INSERT INTO teil_seen (user_id, set_id, seen_at) VALUES ('test-user', '${STARTER_ID}', '2026-01-01T00:00:00.000Z')`);
     expect((await service.pickForPractice('telc-b1', 'lesen-1')).id).toBe('b-approved');
     const fallback = await service.pickForPractice('telc-b1', 'lesen-1'); // all seen, generation fails
     expect(fallback.id).toBe(STARTER_ID);
@@ -206,8 +207,8 @@ describe('teilSetService', () => {
   it('reloads a bundle only on a new version, keeping pool sets and statuses', () => {
     const db = createDbClient(':memory:');
     const dir = fixtureDir({ ...starter, version: '1' });
-    createTeilSetService(db, { setsDir: dir }).loadBundled();
-    const service = createTeilSetService(db, { setsDir: dir });
+    createTeilSetService(db, { userId: testUser(db), setsDir: dir }).loadBundled();
+    const service = createTeilSetService(db, { userId: testUser(db), setsDir: dir });
     service.upload('telc-b1', 'lesen-1', [{ id: 'pool-1', set: STARTER_SET }]);
     service.setStatus(STARTER_ID, 'rejected');
     const changed = { ...STARTER_SET, content: { ...STARTER_SET.content, answers: [0, 1, 2, 3, 4] } };
@@ -224,7 +225,7 @@ describe('teilSetService', () => {
   it('a version bump never touches a row of another part or a reserved row, and retires dropped starters', () => {
     const db = createDbClient(':memory:');
     const dir = fixtureDir({ ...starter, version: '1' });
-    const service = createTeilSetService(db, { setsDir: dir });
+    const service = createTeilSetService(db, { userId: testUser(db), setsDir: dir });
     service.loadBundled();
     // Simulate rows that took ids a later bundle ships (e.g. from before the namespace guard).
     const lesen2 = { taskType: 'passage_questions', content: { passage: 'T', questions: [] }, explanations: [] };
@@ -246,7 +247,7 @@ describe('teilSetService', () => {
   it('refuses an invalid bundled file, naming it', () => {
     const db = createDbClient(':memory:');
     const dir = fixtureDir({ ...starter, sets: [{ id: STARTER_ID, set: { ...STARTER_SET, explanations: [] } }] });
-    expect(() => createTeilSetService(db, { setsDir: dir }).loadBundled()).toThrow(/telc-b1\/lesen-1\.json[\s\S]*5 items need 5 explanations/);
+    expect(() => createTeilSetService(db, { userId: testUser(db), setsDir: dir }).loadBundled()).toThrow(/telc-b1\/lesen-1\.json[\s\S]*5 items need 5 explanations/);
     expect(db.prepare('SELECT COUNT(*) AS n FROM teil_sets').get()).toEqual({ n: 0 });
   });
 });

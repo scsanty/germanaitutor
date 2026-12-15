@@ -1,4 +1,5 @@
 // lib/services/backupService.test.ts
+import { testUser } from '@/test/users';
 import { describe, it, expect, vi } from 'vitest';
 import { mkdtempSync, writeFileSync, readFileSync, mkdirSync, readdirSync, existsSync, chmodSync } from 'node:fs';
 import { join } from 'node:path';
@@ -278,7 +279,7 @@ describe('backupService', () => {
       const dir = mkdtempSync(join(tmpdir(), 'gait-backup-real-'));
       const dbPath = join(dir, 'app.db');
       const db = createDbClient(dbPath);
-      db.prepare("INSERT INTO speech_clips (id, scope, role, file, transcript, words, created_at) VALUES ('c1', 'placement', 'student', 'c1.webm', 'GEHEIMER-TRANSKRIPT', '[]', ?)").run(new Date().toISOString());
+      db.prepare("INSERT INTO speech_clips (id, user_id, scope, role, file, transcript, words, created_at) VALUES ('c1', ?, 'placement', 'student', 'c1.webm', 'GEHEIMER-TRANSKRIPT', '[]', ?)").run(testUser(db), new Date().toISOString());
       db.prepare("INSERT INTO app_settings (key, value) VALUES ('keep', 'me')").run();
       db.pragma('wal_checkpoint(TRUNCATE)');
       const keyPath = join(dir, 'master.key');
@@ -311,13 +312,13 @@ describe('backupService', () => {
     it('exports no spoken Freestyle session, its messages or a placement run, and keeps the rest', async () => {
       const { dir, db, dbPath, keyPath } = realDb();
       const now = new Date().toISOString();
-      const spoken = db.prepare("INSERT INTO freestyle_sessions (mode, level, started_at) VALUES ('spoken', 'B1', ?)").run(now).lastInsertRowid;
-      const chat = db.prepare("INSERT INTO freestyle_sessions (mode, level, started_at) VALUES ('conversation', 'B1', ?)").run(now).lastInsertRowid;
+      const spoken = db.prepare("INSERT INTO freestyle_sessions (user_id, mode, level, started_at) VALUES (?, 'spoken', 'B1', ?)").run(testUser(db), now).lastInsertRowid;
+      const chat = db.prepare("INSERT INTO freestyle_sessions (user_id, mode, level, started_at) VALUES (?, 'conversation', 'B1', ?)").run(testUser(db), now).lastInsertRowid;
       const msg = db.prepare("INSERT INTO freestyle_messages (session_id, role, content, created_at) VALUES (?, 'user', ?, ?)");
       msg.run(spoken, 'GESPROCHENES-TRANSKRIPT', now);
       msg.run(chat, 'getippte Nachricht', now);
-      db.prepare("INSERT INTO placement_session (id, started_at, next_position, score, mistakes, answers) VALUES (1, ?, 3, 1, 0, ?)")
-        .run(now, JSON.stringify([{ given: 'PLATZIERUNG-TRANSKRIPT' }]));
+      db.prepare("INSERT INTO placement_session (user_id, started_at, next_position, score, mistakes, answers) VALUES (?, ?, 3, 1, 0, ?)")
+        .run(testUser(db), now, JSON.stringify([{ given: 'PLATZIERUNG-TRANSKRIPT' }]));
       db.pragma('wal_checkpoint(TRUNCATE)');
 
       const archive = await exportBackup(dbPath, keyPath, join(dir, 'audio'));

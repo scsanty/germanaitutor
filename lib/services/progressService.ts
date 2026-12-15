@@ -19,6 +19,8 @@ import { resolveAudioGate, type AudioAvailabilityDeps } from '../audio/audioAvai
 import { loadExamNode } from '../levelExam/examNode';
 
 export interface ProgressDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Task 6) lesson rows.
+  userId: string;
   // Listening availability (S7): tests inject fakes for the speech service and the audio cache.
   audio?: AudioAvailabilityDeps;
 }
@@ -42,8 +44,9 @@ interface DueRow {
 
 const isDone = (state: DoneState, id: string) => state.completed.has(id) || state.coveredVia.has(id);
 
-export function createProgressService(db: Database.Database, deps: ProgressDeps = {}) {
-  const profiles = createProfileService(db);
+export function createProgressService(db: Database.Database, deps: ProgressDeps) {
+  const { userId } = deps;
+  const profiles = createProfileService(db, { userId: deps.userId });
   const curriculum = createCurriculumService(db);
   const text = createContentText(db);
 
@@ -63,13 +66,15 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
 
   function getTree(): CurriculumTree {
     const { activeTrack: track, activeLevel: level, uiLanguage: language } = profiles.getProfile();
-    const gating = loadLevelGating(db, track, level);
+    const gating = loadLevelGating(db, userId, track, level);
     const info = new Map(visibleLessons(track, level).map((row) => [row.id, row]));
     const attempted = new Set(
-      (db.prepare('SELECT DISTINCT lesson_id FROM lesson_attempts').all() as { lesson_id: string }[]).map((r) => r.lesson_id)
+      (db.prepare('SELECT DISTINCT lesson_id FROM lesson_attempts WHERE user_id = ?').all(userId) as { lesson_id: string }[]).map(
+        (r) => r.lesson_id
+      )
     );
     const now = new Date();
-    const statusOpts = { now, aiAvailable: isAiAvailable(db), audioCached: deps.audio?.cached };
+    const statusOpts = { now, aiAvailable: isAiAvailable(db, deps.userId), audioCached: deps.audio?.cached };
 
     return {
       track,
@@ -90,7 +95,7 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
           rank: milestone.rank,
           state: gating.states.get(milestone.id)!,
           edges,
-          testOut: testOutStatusFor(db, gating, milestone.id, statusOpts),
+          testOut: testOutStatusFor(db, userId, gating, milestone.id, statusOpts),
           lessons: ids.map((id) => {
             const row = info.get(id)!;
             const at = layout.get(id)!;
@@ -119,7 +124,7 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
           }),
         };
       }),
-      exam: loadExamNode(db, track, level, now, gating),
+      exam: loadExamNode(db, deps.userId, track, level, now, gating),
     };
   }
 
@@ -127,12 +132,12 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
   function isLevelFinished(track: Track, level: CefrLevel): boolean {
     const lessons = visibleLessons(track, level);
     if (lessons.length === 0) return false;
-    const done = loadDoneState(db);
+    const done = loadDoneState(db, userId);
     return lessons.every((lesson) => isDone(done, lesson.id));
   }
 
   function isCompleted(lessonId: string): boolean {
-    return !!db.prepare('SELECT 1 FROM lesson_completions WHERE lesson_id = ?').get(lessonId);
+    return !!db.prepare('SELECT 1 FROM lesson_completions WHERE user_id = ? AND lesson_id = ?').get(userId, lessonId);
   }
 
   // Exercises of the lesson with at least one correct or almost attempt, in exercise order.
@@ -141,10 +146,10 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
       .prepare(
         `SELECT e.id FROM exercises e
          WHERE e.lesson_id = ?
-           AND EXISTS (SELECT 1 FROM lesson_attempts a WHERE a.exercise_id = e.id AND a.result IN ('correct', 'almost'))
+           AND EXISTS (SELECT 1 FROM lesson_attempts a WHERE a.user_id = ? AND a.exercise_id = e.id AND a.result IN ('correct', 'almost'))
          ORDER BY e.rowid`
       )
-      .all(lessonId) as { id: string }[];
+      .all(lessonId, userId) as { id: string }[];
     return rows.map((r) => r.id);
   }
 
@@ -169,7 +174,7 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
         unlocksAfter: LEVELS[levelIndex(lesson.sourceLevel) - 1],
       };
     }
-    const lock = lessonLock(db, lesson.id);
+    const lock = lessonLock(db, userId, lesson.id);
     if (lock.locked) {
       return {
         locked: 'lesson',
@@ -181,7 +186,7 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
         missingPrerequisites: lock.missingPrerequisites.map((p) => ({ ...p, title: text.lessonTitle(p.id, language) })),
       };
     }
-    const done = loadDoneState(db);
+    const done = loadDoneState(db, userId);
     const unsortedStmt = db.prepare(
       `SELECT 1 FROM lesson_placements p JOIN milestones m ON m.id = p.milestone_id
        WHERE p.lesson_id = ? AND m.difficulty_rank IS NULL`
@@ -214,7 +219,7 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
   async function getDailyQueue(today: string): Promise<DailyQueue> {
     const { activeTrack: track, activeLevel: level, dailyReviewCap: cap, uiLanguage: language } = profiles.getProfile();
     const answeredToday = (
-      db.prepare(`SELECT COUNT(*) AS n FROM lesson_attempts WHERE source = 'queue' AND answered_on = ?`).get(today) as {
+      db.prepare(`SELECT COUNT(*) AS n FROM lesson_attempts WHERE user_id = ? AND source = 'queue' AND answered_on = ?`).get(userId, today) as {
         n: number;
       }
     ).n;
@@ -226,15 +231,15 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
          JOIN lessons l ON l.id = e.lesson_id
          JOIN lesson_placements p ON p.lesson_id = l.id
          JOIN milestones m ON m.id = p.milestone_id
-         WHERE m.track = ? AND m.level = ? AND st.next_due_at <= ?
+         WHERE st.user_id = ? AND m.track = ? AND m.level = ? AND st.next_due_at <= ?
            AND NOT (e.type = 'flashcard' AND l.skill = 'vocabulary') -- B1: those live in the vocabulary deck
            AND e.type NOT IN ${NEVER_REVIEWED_SQL} -- a letter task or a spoken response never enters review
            AND NOT EXISTS (
-             SELECT 1 FROM lesson_attempts a WHERE a.exercise_id = e.id AND a.source = 'queue' AND a.answered_on = ?
+             SELECT 1 FROM lesson_attempts a WHERE a.user_id = st.user_id AND a.exercise_id = e.id AND a.source = 'queue' AND a.answered_on = ?
            )
          ORDER BY st.next_due_at, COALESCE(m.difficulty_rank, 1000000), m.id, e.rowid`
       )
-      .all(track, level, today, today) as DueRow[];
+      .all(userId, track, level, today, today) as DueRow[];
     const parsed = rows.map((row) => ({ ...row, parsedContent: JSON.parse(row.content) as unknown }));
     const gate = await resolveAudioGate(
       db,
@@ -247,7 +252,7 @@ export function createProgressService(db: Database.Database, deps: ProgressDeps 
       remainingReviews(cap, answeredToday)
     );
 
-    const gating = loadLevelGating(db, track, level);
+    const gating = loadLevelGating(db, userId, track, level);
     const suggestedId = gating.lessonsInTreeOrder().find((id) => !gating.isDone(id) && !gating.isLessonLocked(id));
     const suggested = suggestedId
       ? (db.prepare('SELECT id, title FROM lessons WHERE id = ?').get(suggestedId) as { id: string; title: string })

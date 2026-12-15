@@ -1,6 +1,7 @@
 import { describe, it, expect } from 'vitest';
 import Database from 'better-sqlite3';
 import { runMigrations } from './schema';
+import { testUser } from '@/test/users';
 
 // The pre-restructure curriculum tables, as an existing app.db has them.
 function oldShapeDb(): Database.Database {
@@ -69,10 +70,11 @@ describe('migrateToMilestoneOnlyStructure', () => {
     const db = oldShapeDb();
     runMigrations(db);
     const insert = db.prepare(
-      "INSERT INTO milestone_testouts (milestone_id, status, exercise_ids, started_at) VALUES ('g-a1-vocab', ?, '[]', 'x')"
+      "INSERT INTO milestone_testouts (user_id, milestone_id, status, exercise_ids, started_at) VALUES (?, 'g-a1-vocab', ?, '[]', 'x')"
     );
-    insert.run('in_progress');
-    insert.run('failed');
-    expect(() => insert.run('in_progress')).toThrow(/UNIQUE/);
+    const user = testUser(db);
+    insert.run(user, 'in_progress');
+    insert.run(user, 'failed');
+    expect(() => insert.run(user, 'in_progress')).toThrow(/UNIQUE/);
   });
 });

@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -6,10 +8,12 @@ import { getDb, closeDb } from '@/lib/db/client';
 import { createErrorLogService } from '@/lib/services/errorLogService';
 import { createProfileService } from '@/lib/services/profileService';
 import { GET } from './route';
+import { testUser } from '@/test/users';
 
 describe('/api/tutoring/mistakes', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-mistakes-'));
+    signInAs(getDb());
   });
 
   afterEach(() => {
@@ -31,7 +35,7 @@ describe('/api/tutoring/mistakes', () => {
         ('adj', 'generic', 'A1', 'grammar', 'Adjective endings', 'Adjektivendungen'),
         ('acc', 'generic', 'B1', 'grammar', 'The accusative case', 'Der Akkusativ');
       INSERT INTO lesson_placements (lesson_id, milestone_id) VALUES ('adj', 'm-a1'), ('acc', 'm-b1');`);
-    createErrorLogService(db).record('teil', [
+    createErrorLogService(db, { userId: testUser(db) }).record('teil', [
       { category: 'adjective_endings', wrong: 'ein gute Idee', right: 'eine gute Idee' },
       { category: 'adjective_endings', wrong: 'mit gute Freunden', right: 'mit guten Freunden' },
       { category: 'case_objects', wrong: 'ich sehe der Mann', right: 'ich sehe den Mann' },
@@ -59,7 +63,7 @@ describe('/api/tutoring/mistakes', () => {
 
   it('gives the lesson title in German when the UI language is German', async () => {
     const db = seed();
-    createProfileService(db).getProfile(); // creates the profile row
+    createProfileService(db, { userId: testUser(db) }).getProfile(); // creates the profile row
     db.prepare("UPDATE profile SET ui_language = 'de'").run();
     expect(byId(await items(), 'adjective_endings').lesson).toEqual({ id: 'adj', title: 'Adjektivendungen' });
   });
@@ -78,5 +82,12 @@ describe('/api/tutoring/mistakes', () => {
     const register = byId(await items(), 'register');
     expect(register.lesson).toBeNull();
     expect(register.drillTopic).toBe((register.label as { de: string }).de);
+  });
+
+  // Task 6: another user's mistakes are not in the list.
+  it("never lists another user's mistakes", async () => {
+    seed();
+    signInAs(getDb(), { id: 'ben' });
+    expect(await items()).toEqual([]);
   });
 });

@@ -1,7 +1,8 @@
 import { getDb } from '@/lib/db/client';
 import { createTeilSetService } from '@/lib/services/teilSetService';
 import type { TeilSetContent } from '@/lib/exam/teilSets';
-import { badRequest, notAdmin, readBody, respond, unauthorized } from '../respond';
+import { badRequest, readBody, respond } from '../respond';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
@@ -9,10 +10,11 @@ type Ctx = { params: Promise<{ id: string }> };
 
 // PATCH { status: 'approved' | 'rejected' } or { set }. Reserved sets are refused by the service.
 export async function PATCH(request: Request, props: Ctx) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const { id } = await props.params;
   const body = await readBody(request);
-  const service = createTeilSetService(getDb());
+  const service = createTeilSetService(getDb(), { userId: admin.id });
   if (typeof body?.status === 'string') {
     const status = body.status;
     return respond(() => {
@@ -32,17 +34,19 @@ export async function PATCH(request: Request, props: Ctx) {
 
 // S18: Duplicate copies the set under a new pool id, unreviewed, and returns the new row.
 export async function POST(_request: Request, props: Ctx) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const { id } = await props.params;
-  return respond(() => createTeilSetService(getDb()).duplicate(id), 201);
+  return respond(() => createTeilSetService(getDb(), { userId: admin.id }).duplicate(id), 201);
 }
 
 // Starter and pool sets only; a reserved set is a 400.
 export async function DELETE(_request: Request, props: Ctx) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const { id } = await props.params;
   return respond(() => {
-    createTeilSetService(getDb()).remove(id);
+    createTeilSetService(getDb(), { userId: admin.id }).remove(id);
     return { ok: true };
   });
 }

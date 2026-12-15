@@ -49,7 +49,9 @@ describe('funnelGuard (proxy)', () => {
     for (const path of ['/', '/api/backup/export', '/badges/%2e%2e/api/backup/export']) {
       const req = tailnet(path);
       expect(funnelGuard(req, req.nextUrl.pathname)).toBeNull();
-      expect(proxy(req).headers.get('x-middleware-next')).toBe('1');
+      // Accounts: the proxy now also asks for a session cookie, so the pass-through is checked signed in.
+      const signedIn = new NextRequest(req.url, { headers: { cookie: 'better-auth.session_token=x' } });
+      expect(proxy(signedIn).headers.get('x-middleware-next')).toBe('1');
     }
   });
 });

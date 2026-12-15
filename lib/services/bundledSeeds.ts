@@ -1,9 +1,9 @@
 import { join } from 'node:path';
 import type Database from 'better-sqlite3';
 import { loadSeedIfNeeded } from './curriculumSeedLoader';
-import { createPlacementService } from './placementService';
-import { createTeilSetService } from './teilSetService';
-import { createExamContentService } from './examContentService';
+import { createPlacementContent } from './placementService';
+import { createTeilSetContent } from './teilSetService';
+import { createExamContent } from './examContentService';
 
 // Loads the bundled curriculum and placement exam into `db` when they are
 // missing (a fresh DB, or one emptied by reset/backup-restore), and refreshes a
@@ -13,9 +13,10 @@ import { createExamContentService } from './examContentService';
 // Reserved level exams load per exam when the file's version changes; an uploaded replacement is never touched.
 export function loadBundledSeeds(db: Database.Database): void {
   loadSeedIfNeeded(db, join(process.cwd(), 'data', 'curriculum-seed'));
-  createPlacementService(db).syncBundledExam(join(process.cwd(), 'data', 'placement-exam.json'));
-  createTeilSetService(db).loadBundled();
-  createExamContentService(db).loadBundled();
+  // Shared content, loaded with no user (userId null: no profile is read and no AI key is used).
+  createPlacementContent(db).syncBundledExam(join(process.cwd(), 'data', 'placement-exam.json'));
+  createTeilSetContent(db).loadBundled();
+  createExamContent(db).loadBundled();
 }
 
 let seeded = false;

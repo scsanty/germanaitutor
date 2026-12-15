@@ -14,6 +14,7 @@ import { GET as issuer } from './issuer/route';
 import { GET as achievement } from './achievements/[level]/route';
 import { GET as credential } from './credentials/[id]/route';
 import { GET as verify } from './verify/[id]/route';
+import { testUser } from '@/test/users';
 
 const BASE = 'https://nadoch.example.ts.net';
 let prev: string | undefined;
@@ -34,9 +35,9 @@ const req = (path: string) => new Request(`http://localhost${path}`);
 // A real NaDoch pass, issued through the default signer.
 async function issueB1() {
   const db = getDb();
-  createProfileService(db).updateProfile({ displayName: 'Anna <Schmidt>' });
-  passLevelExam(db, 'generic', 'B1');
-  return (await createCertificateService(db).issueIfEligible('generic', 'B1'))!;
+  createProfileService(db, { userId: testUser(db) }).updateProfile({ displayName: 'Anna <Schmidt>' });
+  passLevelExam(db, testUser(db), 'generic', 'B1');
+  return (await createCertificateService(db, { userId: testUser(db) }).issueIfEligible('generic', 'B1'))!;
 }
 
 describe('GET /badges/issuer', () => {

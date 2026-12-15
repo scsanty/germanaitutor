@@ -1,5 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
 import { createDbClient } from '../db/client';
+import { testUser } from '@/test/users';
 import { readFormat } from '../exam/formats';
 import { LESSON_LETTER_RUBRIC, type WritingRubric } from '../writing/rubric';
 import type { LetterContent, LetterTask } from '../tasks/letter';
@@ -34,6 +35,7 @@ const telcRubric = readFormat('telc-b1')!.parts.find((p) => p.id === 'schreiben'
 
 function setup(result: AiResult = { ok: true, text: reply }) {
   const db = createDbClient(':memory:');
+  testUser(db, { id: 'u1' });
   const generate = vi.fn<(request: AiRequest) => Promise<AiResult>>().mockResolvedValue(result);
   const rows = (sql: string) => db.prepare(sql).all();
   return { db, generate, rows };
@@ -57,7 +59,7 @@ const NOTIFICATIONS = "SELECT kind, problem_key, severity, title, body FROM admi
 describe('gradeLetter', () => {
   it('grades a valid reply, asks for 8192 tokens with a 90 s timeout, and logs the placed marks with the given source', async () => {
     const { db, generate, rows } = setup();
-    const outcome = await gradeLetter(db, input(), { generate });
+    const outcome = await gradeLetter(db, input(), { userId: 'u1', generate });
 
     expect(outcome.ok).toBe(true);
     if (!outcome.ok) return;
@@ -73,31 +75,31 @@ describe('gradeLetter', () => {
 
   it('stamps the logged marks with the injected clock', async () => {
     const { db, generate, rows } = setup();
-    await gradeLetter(db, input(), { generate, now: () => new Date('2026-09-30T08:00:00.000Z') });
+    await gradeLetter(db, input(), { userId: 'u1', generate, now: () => new Date('2026-09-30T08:00:00.000Z') });
     expect(rows('SELECT created_at FROM error_log')).toEqual([{ created_at: '2026-09-30T08:00:00.000Z' }]);
   });
 
   it('maps a malformed reply to ai_bad_reply and logs nothing', async () => {
     const { db, generate, rows } = setup({ ok: true, text: '{"criteria": []}' });
-    expect(await gradeLetter(db, input(), { generate })).toMatchObject({ ok: false, code: 'ai_bad_reply' });
+    expect(await gradeLetter(db, input(), { userId: 'u1', generate })).toMatchObject({ ok: false, code: 'ai_bad_reply' });
     expect(rows('SELECT * FROM error_log')).toEqual([]);
   });
 
   it('passes a provider failure through', async () => {
     const { db, generate } = setup({ ok: false, error: 'timed out', code: 'ai_failed', params: { detail: 'timed out' } });
-    expect(await gradeLetter(db, input(), { generate })).toEqual({ ok: false, error: 'timed out', code: 'ai_failed', params: { detail: 'timed out' } });
+    expect(await gradeLetter(db, input(), { userId: 'u1', generate })).toEqual({ ok: false, error: 'timed out', code: 'ai_failed', params: { detail: 'timed out' } });
   });
 
   it('refuses a whitespace-only letter before any AI call', async () => {
     const { db, generate } = setup();
-    expect(await gradeLetter(db, input({ text: '  \n\t ' }), { generate })).toMatchObject({ ok: false, code: 'bad_request' });
+    expect(await gradeLetter(db, input({ text: '  \n\t ' }), { userId: 'u1', generate })).toMatchObject({ ok: false, code: 'bad_request' });
     expect(generate).not.toHaveBeenCalled();
   });
 
   it('grades with the rubric only when the anchors are missing, and raises one content_issues notice per part (S3)', async () => {
     const { db, generate, rows } = setup();
     // No anchor file, whatever is bundled.
-    const noAnchors = { generate, readAnchors: () => null };
+    const noAnchors = { userId: 'u1', generate, readAnchors: () => null };
     expect((await gradeLetter(db, input(), noAnchors)).ok).toBe(true);
     expect((await gradeLetter(db, input(), noAnchors)).ok).toBe(true);
 
@@ -116,6 +118,7 @@ describe('gradeLetter', () => {
   it('puts the selected anchors in the prompt when the part has them, with no notice', async () => {
     const { db, generate, rows } = setup();
     const outcome = await gradeLetter(db, input({ formatId: 'telc-b1', partId: 'schreiben', rubric: telcRubric, formatName: 'telc Deutsch B1' }), {
+      userId: 'u1',
       generate,
     });
     // The telc reply lacks the telc criteria, so it's a bad reply; the prompt is what's checked here.
@@ -129,6 +132,7 @@ describe('gradeLetter', () => {
   it('uses the fallback part’s anchors when the first part has none, with no notice', async () => {
     const { db, generate, rows } = setup();
     await gradeLetter(db, input({ formatId: 'goethe-a2', partId: 'schreiben-2', fallback: { formatId: 'telc-b1', partId: 'schreiben' } }), {
+      userId: 'u1',
       generate,
     });
     expect(generate.mock.calls[0][0].systemPrompt).toContain('Reference letters');
@@ -141,7 +145,7 @@ describe('gradeLessonLetter', () => {
 
   it('grades the chosen task with the lesson rubric, the lesson instruction, and source lesson', async () => {
     const { db, generate, rows } = setup();
-    const outcome = await gradeLessonLetter(db, { level: 'B1', track: 'telc', content, answer: { type: 'letter', taskIndex: 1, text } }, { generate });
+    const outcome = await gradeLessonLetter(db, { level: 'B1', track: 'telc', content, answer: { type: 'letter', taskIndex: 1, text } }, { userId: 'u1', generate });
 
     expect(outcome).toMatchObject({ ok: true, grade: { percent: 47 } });
     const prompt = generate.mock.calls[0][0].systemPrompt;
@@ -160,7 +164,7 @@ describe('gradeLessonLetter', () => {
   it('takes the anchors from the format’s last letter part, skipping form (cloze) parts (B5)', async () => {
     const { db, generate, rows } = setup();
     const readAnchors = vi.fn(() => null);
-    await gradeLessonLetter(db, { level: 'A1', track: 'telc', content, answer: { type: 'letter', taskIndex: 0, text } }, { generate, readAnchors });
+    await gradeLessonLetter(db, { level: 'A1', track: 'telc', content, answer: { type: 'letter', taskIndex: 0, text } }, { userId: 'u1', generate, readAnchors });
     // telc A1's last letter part first, then the NaDoch fallback; neither has anchors here, so one notice for the primary.
     expect(readAnchors.mock.calls).toEqual([
       ['telc-a1', 'schreiben-2'],
@@ -173,7 +177,7 @@ describe('gradeLessonLetter', () => {
     const { db, generate, rows } = setup();
     const graded = (letter: string, g: 'A' | 'D') => ({ task, letter, grades: { aufgabe: g, gestaltung: g, richtigkeit: g }, justification: `Alles ${g}.` });
     const readAnchors = vi.fn((formatId: string) => (formatId === 'generic-a1' ? [graded('Fallback-Brief A', 'A'), graded('Fallback-Brief D', 'D')] : null));
-    await gradeLessonLetter(db, { level: 'A1', track: 'telc', content, answer: { type: 'letter', taskIndex: 0, text } }, { generate, readAnchors });
+    await gradeLessonLetter(db, { level: 'A1', track: 'telc', content, answer: { type: 'letter', taskIndex: 0, text } }, { userId: 'u1', generate, readAnchors });
     const prompt = generate.mock.calls[0][0].systemPrompt;
     expect(prompt).toContain('Letter: Fallback-Brief A');
     expect(prompt).toContain('Letter: Fallback-Brief D');
@@ -183,7 +187,7 @@ describe('gradeLessonLetter', () => {
   it('refuses a task index the content does not have, before any AI call', async () => {
     const { db, generate } = setup();
     expect(
-      await gradeLessonLetter(db, { level: 'B1', track: 'telc', content, answer: { type: 'letter', taskIndex: 2, text } }, { generate })
+      await gradeLessonLetter(db, { level: 'B1', track: 'telc', content, answer: { type: 'letter', taskIndex: 2, text } }, { userId: 'u1', generate })
     ).toMatchObject({ ok: false, code: 'bad_request' });
     expect(generate).not.toHaveBeenCalled();
   });

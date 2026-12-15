@@ -5,11 +5,12 @@ import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { parse as parseYaml, stringify as stringifyYaml } from 'yaml';
 import { getDb, closeDb } from '@/lib/db/client';
-import { createExamContentService, type ExamSummary } from '@/lib/services/examContentService';
+import { createExamContent, type ExamSummary } from '@/lib/services/examContentService';
 import type { ExamFile } from '@/lib/levelExam/examFiles';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn() }));
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
+import { testUser } from '@/test/users';
 import { GET as list, PUT as upload } from './route';
 import { GET as view, PATCH as review } from './[id]/route';
 import { GET as exportExam } from './[id]/export/route';
@@ -30,8 +31,8 @@ describe('/api/admin/exams', () => {
   beforeEach(() => {
     prev = process.env.GAIT_DATA_DIR;
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-exams-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
-    createExamContentService(getDb()).loadBundled();
+    mockSignedIn(TEST_ADMIN);
+    createExamContent(getDb()).loadBundled();
   });
 
   afterEach(() => {
@@ -41,7 +42,7 @@ describe('/api/admin/exams', () => {
   });
 
   it('returns 401 without an admin session', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await list(new Request(LIST_URL))).status).toBe(401);
     expect((await upload(json('PUT', {}))).status).toBe(401);
     expect((await view(new Request('http://localhost'), ctx(X1))).status).toBe(401);
@@ -100,8 +101,9 @@ describe('/api/admin/exams', () => {
   });
 
   it('replaces an exam from YAML, reporting its sittings, and refuses a new reserved exam', async () => {
+    testUser(getDb());
     getDb()
-      .prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at) VALUES (?, 'telc-b1', 'written', 'failed', '2026-12-01T10:00:00.000Z')")
+      .prepare("INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at) VALUES ('test-user', ?, 'telc-b1', 'written', 'failed', '2026-12-01T10:00:00.000Z')")
       .run(X1);
     const file = (await (await view(new Request('http://localhost'), ctx(X1))).json()) as ExamFile;
     const res = await upload(json('PUT', { format: 'yaml', text: stringifyYaml(file) }));
@@ -123,8 +125,9 @@ describe('/api/admin/exams', () => {
   });
 
   it('lists the certificates with their links, never the signed credential', async () => {
+    testUser(getDb(), { id: 'anna' });
     getDb()
-      .prepare("INSERT INTO certificates (id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES ('c-1', 'B1', 'Anna', '2026-12-01T10:00:00.000Z', 81, 74, 'jwt')")
+      .prepare("INSERT INTO certificates (user_id, id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES ('anna', 'c-1', 'B1', 'Anna', '2026-12-01T10:00:00.000Z', 81, 74, 'jwt')")
       .run();
     const body = await (await certificates()).json();
     expect(body).toEqual([
@@ -132,10 +135,11 @@ describe('/api/admin/exams', () => {
         id: 'c-1',
         level: 'B1',
         holderName: 'Anna',
+        email: 'anna@example.com',
         issuedAt: '2026-12-01T10:00:00.000Z',
         writtenPercent: 81,
         oralPercent: 74,
-        pdfUrl: '/api/certificates/c-1/pdf',
+        pdfUrl: '/api/admin/exams/certificates/c-1/pdf',
         verifyUrl: 'http://localhost:3000/badges/verify/c-1',
       },
     ]);

@@ -5,4 +5,7 @@ export async function register() {
   const { getDb } = await import('./lib/db/client');
   const { startBackgroundWorker } = await import('./lib/background/worker');
   startBackgroundWorker(getDb);
+  // Final review I1: with no account yet, generate the one-time setup code and print it to the server log.
+  const { ensureSetupCode } = await import('./lib/auth/setupCode');
+  ensureSetupCode(getDb());
 }

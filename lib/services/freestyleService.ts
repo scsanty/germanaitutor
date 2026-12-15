@@ -76,27 +76,37 @@ const WRITING_MAX_TOKENS = 8192;
 export function createFreestyleService(
   db: Database.Database,
   deps: {
+    // Task 5: the signed-in user (their profile and AI key; Task 7 scopes the session rows).
+    userId: string;
     generate?: (request: AiRequest) => Promise<AiResult>;
     now?: () => Date;
     // Spoken conversation: the speech service (tests inject fakes), the clip folder and the availability check.
     provider?: SpeechProvider;
     clipsDir?: string;
     speechUp?: () => Promise<boolean>;
-  } = {}
+  }
 ) {
-  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request));
+  const generate = deps.generate ?? ((request: AiRequest) => generateWithActiveProvider(db, request, deps.userId));
   const now = deps.now ?? (() => new Date());
-  const profiles = createProfileService(db);
+  const profiles = createProfileService(db, { userId: deps.userId });
   const speechUp = deps.speechUp ?? (() => isSpeechUp(db));
-  const clips = createSpeechClipService(db, { provider: deps.provider, dir: deps.clipsDir, now });
+  const clips = createSpeechClipService(db, { userId: deps.userId, provider: deps.provider, dir: deps.clipsDir, now });
 
+  // Task 7: the user's own session of the mode; messages are reached only through it (they have no user_id).
   function row(mode: FreestyleMode): SessionRow | undefined {
-    return db.prepare('SELECT id, mode, level, setup, ending FROM freestyle_sessions WHERE mode = ?').get(mode) as SessionRow | undefined;
+    return db.prepare('SELECT id, mode, level, setup, ending FROM freestyle_sessions WHERE user_id = ? AND mode = ?').get(deps.userId, mode) as
+      | SessionRow
+      | undefined;
   }
 
   function messagesOf(sessionId: number): SessionMessage[] {
     return (
-      db.prepare('SELECT id, role, content, extra FROM freestyle_messages WHERE session_id = ? ORDER BY id').all(sessionId) as {
+      db
+        .prepare(
+          `SELECT m.id, m.role, m.content, m.extra FROM freestyle_messages m JOIN freestyle_sessions s ON s.id = m.session_id AND s.user_id = ?
+           WHERE m.session_id = ? ORDER BY m.id`
+        )
+        .all(deps.userId, sessionId) as {
         id: number;
         role: 'user' | 'assistant';
         content: string;
@@ -108,10 +118,10 @@ export function createFreestyleService(
   // A spoken session can outlive its reply clips (the worker deletes clips after 6 h). Such a reply is shown as
   // text only: `expired` hides its play button without the "Audio unavailable" note of a failed render.
   function withExpiredClips(messages: SessionMessage[]): SessionMessage[] {
-    const live = db.prepare('SELECT 1 FROM speech_clips WHERE id = ? AND file IS NOT NULL');
+    const live = db.prepare('SELECT 1 FROM speech_clips WHERE id = ? AND user_id = ? AND file IS NOT NULL');
     return messages.map((m) => {
       const clipId = m.extra?.clipId;
-      if (m.role !== 'assistant' || m.extra?.audio !== true || typeof clipId !== 'string' || live.get(clipId)) return m;
+      if (m.role !== 'assistant' || m.extra?.audio !== true || typeof clipId !== 'string' || live.get(clipId, deps.userId)) return m;
       return { ...m, extra: { ...m.extra, audio: false, expired: true } };
     });
   }
@@ -122,9 +132,14 @@ export function createFreestyleService(
   }
 
   function addMessage(sessionId: number, role: 'user' | 'assistant', content: string, extra: unknown = null): SessionMessage {
-    const { lastInsertRowid } = db
-      .prepare('INSERT INTO freestyle_messages (session_id, role, content, extra, created_at) VALUES (?, ?, ?, ?, ?)')
-      .run(sessionId, role, content, extra === null ? null : JSON.stringify(extra), now().toISOString());
+    // Written only into the user's own session (Task 7).
+    const { lastInsertRowid, changes } = db
+      .prepare(
+        `INSERT INTO freestyle_messages (session_id, role, content, extra, created_at)
+         SELECT id, ?, ?, ?, ? FROM freestyle_sessions WHERE id = ? AND user_id = ?`
+      )
+      .run(role, content, extra === null ? null : JSON.stringify(extra), now().toISOString(), sessionId, deps.userId);
+    if (changes === 0) throw new FreestyleError('No open session for this mode', 'not_found');
     return { id: Number(lastInsertRowid), role, content, extra: extra as Record<string, unknown> | null };
   }
 
@@ -189,7 +204,7 @@ export function createFreestyleService(
   function overview() {
     return {
       modes: FREESTYLE_MODES.filter((m) => m.enabled).map((m) => ({ mode: m.mode, enabled: true, open: m.mode !== 'exam_practice' && !!row(m.mode) })),
-      aiAvailable: isAiAvailable(db),
+      aiAvailable: isAiAvailable(db, deps.userId),
       levels: levelsUpTo(profiles.getProfile().highestUnlockedLevel),
       // Spec: setup defaults to the active level.
       activeLevel: profiles.getProfile().activeLevel,
@@ -232,8 +247,8 @@ export function createFreestyleService(
     if (raced) return view(raced);
     const created = db.transaction(() => {
       const { lastInsertRowid } = db
-        .prepare('INSERT INTO freestyle_sessions (mode, level, setup, started_at) VALUES (?, ?, ?, ?)')
-        .run(mode, input.level, JSON.stringify(setup), now().toISOString());
+        .prepare('INSERT INTO freestyle_sessions (user_id, mode, level, setup, started_at) VALUES (?, ?, ?, ?, ?)')
+        .run(deps.userId, mode, input.level, JSON.stringify(setup), now().toISOString());
       if (first) addMessage(Number(lastInsertRowid), 'assistant', first);
     });
     created();
@@ -262,7 +277,7 @@ export function createFreestyleService(
     if (mode === 'conversation') {
       const reply = await askConversation(r, setup, text);
       const added = save({ corrections: reply.corrections }, reply.reply);
-      recordMistakes(db, 'freestyle_chat', reply.corrections, { now });
+      recordMistakes(db, deps.userId, 'freestyle_chat', reply.corrections, { now });
       return added;
     }
     if (mode === 'grammar_drill') {
@@ -275,7 +290,7 @@ export function createFreestyleService(
       const reply = await ask({ ...buildWritingPrompt({ level: r.level, prompt, text }), maxTokens: WRITING_MAX_TOKENS }, parseWritingReply);
       const added = save(null, reply.corrected, { corrections: reply.corrections, comment: reply.comment });
       // I5: a resubmission logs its corrections again.
-      recordMistakes(db, 'freestyle_writing', reply.corrections, { now });
+      recordMistakes(db, deps.userId, 'freestyle_writing', reply.corrections, { now });
       return added;
     }
     throw new FreestyleError('This mode has no turns', 'bad_request');
@@ -315,7 +330,7 @@ export function createFreestyleService(
       clips.deleteClip(replyClipId);
       throw err;
     }
-    recordMistakes(db, 'freestyle_chat', reply.corrections, { now });
+    recordMistakes(db, deps.userId, 'freestyle_chat', reply.corrections, { now });
     return added;
   }
 
@@ -325,7 +340,7 @@ export function createFreestyleService(
     const setup = JSON.parse(r.setup) as Record<string, unknown>;
     setup.article = await ask(buildArticlePrompt({ level: r.level, topic: String(setup.topic) }), parseArticleReply);
     stillOpen(r);
-    db.prepare('UPDATE freestyle_sessions SET setup = ? WHERE id = ?').run(JSON.stringify(setup), r.id);
+    db.prepare('UPDATE freestyle_sessions SET setup = ? WHERE id = ? AND user_id = ?').run(JSON.stringify(setup), r.id, deps.userId);
     return view(row('free_reading')!);
   }
 
@@ -344,12 +359,12 @@ export function createFreestyleService(
     const r = requireSession(mode);
     // Review Focus 1: claim the End synchronously, before any await. A second End (with or
     // without a summary) while this one runs is refused, so there is one summary call and one delete.
-    const claimed = db.prepare('UPDATE freestyle_sessions SET ending = 1 WHERE id = ? AND ending = 0').run(r.id).changes === 1;
+    const claimed = db.prepare('UPDATE freestyle_sessions SET ending = 1 WHERE id = ? AND user_id = ? AND ending = 0').run(r.id, deps.userId).changes === 1;
     if (!claimed) throw new FreestyleError('This session is already ending', 'busy');
     // Messages go with the session (ON DELETE CASCADE, plus an explicit delete for safety).
     const remove = db.transaction(() => {
-      db.prepare('DELETE FROM freestyle_messages WHERE session_id = ?').run(r.id);
-      db.prepare('DELETE FROM freestyle_sessions WHERE id = ?').run(r.id);
+      db.prepare('DELETE FROM freestyle_messages WHERE session_id IN (SELECT id FROM freestyle_sessions WHERE id = ? AND user_id = ?)').run(r.id, deps.userId);
+      db.prepare('DELETE FROM freestyle_sessions WHERE id = ? AND user_id = ?').run(r.id, deps.userId);
     });
     // Spoken: the recordings go with the session.
     const removeAll = () => {
@@ -367,7 +382,7 @@ export function createFreestyleService(
       return summary;
     } catch (err) {
       // The summary failed: release the claim and keep the session so the student can retry.
-      db.prepare('UPDATE freestyle_sessions SET ending = 0 WHERE id = ?').run(r.id);
+      db.prepare('UPDATE freestyle_sessions SET ending = 0 WHERE id = ? AND user_id = ?').run(r.id, deps.userId);
       throw err;
     }
   }
@@ -381,7 +396,7 @@ export function createFreestyleService(
     }
     const isGrammar = db.prepare('SELECT 1 FROM lessons WHERE id = ? AND skill = ?');
     const text = createContentText(db);
-    const titles = loadLevelGating(db, profile.activeTrack, level)
+    const titles = loadLevelGating(db, deps.userId, profile.activeTrack, level)
       .lessonsInTreeOrder()
       .filter((id) => isGrammar.get(id, 'grammar'))
       .map((id) => text.lessonTitle(id, profile.uiLanguage));

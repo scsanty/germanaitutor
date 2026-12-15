@@ -3,6 +3,7 @@ import { getDb } from '@/lib/db/client';
 import { createLessonChatService, toChatErrorResponse } from '@/lib/services/lessonChatService';
 import { errorBody } from '@/lib/tutoring/errorCodes';
 import { CHAT_MESSAGE_MAX_LENGTH } from '@/lib/tutoring/lessonChat';
+import { guardUser } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
@@ -13,15 +14,19 @@ function mapError(err: unknown) {
 }
 
 export async function GET(_request: Request, props: { params: Promise<{ id: string }> }) {
+  const user = await guardUser();
+  if (user instanceof Response) return user;
   const params = await props.params;
   try {
-    return NextResponse.json(createLessonChatService(getDb()).getThread(params.id));
+    return NextResponse.json(createLessonChatService(getDb(), { userId: user.id }).getThread(params.id));
   } catch (err) {
     return mapError(err);
   }
 }
 
 export async function POST(request: Request, props: { params: Promise<{ id: string }> }) {
+  const user = await guardUser();
+  if (user instanceof Response) return user;
   const params = await props.params;
   const body = await request.json().catch(() => null);
   const message = body?.message;
@@ -46,7 +51,7 @@ export async function POST(request: Request, props: { params: Promise<{ id: stri
       ? null
       : { practiceExerciseId, answerText: practiceAnswer.answerText as string, result: practiceAnswer.result };
   try {
-    return NextResponse.json(await createLessonChatService(getDb()).send(params.id, message, exerciseId, practice));
+    return NextResponse.json(await createLessonChatService(getDb(), { userId: user.id }).send(params.id, message, exerciseId, practice));
   } catch (err) {
     return mapError(err);
   }

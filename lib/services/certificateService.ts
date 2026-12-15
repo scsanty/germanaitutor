@@ -26,6 +26,8 @@ export interface CredentialInput {
 }
 
 export interface CertificateDeps {
+  // Task 5: the signed-in user; their profile, AI key and (Tasks 6–7) rows.
+  userId: string;
   // Signs the credential and returns the compact JWT; defaults to the Open Badge signer (lib/badges).
   sign?: (input: CredentialInput) => Promise<string>;
   keyFilePath?: string; // the master key for the default signer (S22: tests use a temp path)
@@ -61,23 +63,25 @@ const toCertificate = (r: Row): Certificate => ({
   credentialJwt: r.credential_jwt,
 });
 
-export function createCertificateService(db: Database.Database, deps: CertificateDeps = {}) {
+export function createCertificateService(db: Database.Database, deps: CertificateDeps) {
   const sign = deps.sign ?? ((input: CredentialInput) => signCredential(db, buildCredential(input), { keyFilePath: deps.keyFilePath }));
   const clock = deps.now ?? (() => new Date());
   const newId = deps.newId ?? randomUUID;
 
+  // Task 5 (plan-7 carry, B3): the user's own certificates only. Another user's id reads as missing, so the PDF and
+  // regenerate routes answer 404. The public /badges lookups don't use this service (app/badges/badgeRoutes.ts).
   function get(id: string): Certificate | null {
-    const row = db.prepare('SELECT * FROM certificates WHERE id = ?').get(id) as Row | undefined;
+    const row = db.prepare('SELECT * FROM certificates WHERE id = ? AND user_id = ?').get(id, deps.userId) as Row | undefined;
     return row ? toCertificate(row) : null;
   }
 
-  // Every certificate, newest first (the admin list).
-  function list(): Certificate[] {
-    return (db.prepare('SELECT * FROM certificates ORDER BY issued_at DESC, id').all() as Row[]).map(toCertificate);
+  // The user's own certificates, newest first (Profile → Exams).
+  function mine(): Certificate[] {
+    return (db.prepare('SELECT * FROM certificates WHERE user_id = ? ORDER BY issued_at DESC, id').all(deps.userId) as Row[]).map(toCertificate);
   }
 
   function byLevel(level: CefrLevel): Certificate | null {
-    const row = db.prepare('SELECT * FROM certificates WHERE level = ? ORDER BY issued_at LIMIT 1').get(level) as Row | undefined;
+    const row = db.prepare('SELECT * FROM certificates WHERE level = ? AND user_id = ? ORDER BY issued_at LIMIT 1').get(level, deps.userId) as Row | undefined;
     return row ? toCertificate(row) : null;
   }
 
@@ -86,16 +90,16 @@ export function createCertificateService(db: Database.Database, deps: Certificat
     const rows = db
       .prepare(
         `SELECT block, MAX(score * 100.0 / max_score) AS percent FROM exam_sittings
-         WHERE format_id = ? AND status = 'passed' AND max_score > 0 GROUP BY block`
+         WHERE format_id = ? AND user_id = ? AND status = 'passed' AND max_score > 0 GROUP BY block`
       )
-      .all(formatId('generic', level)) as { block: 'written' | 'oral'; percent: number }[];
+      .all(formatId('generic', level), deps.userId) as { block: 'written' | 'oral'; percent: number }[];
     const of = (block: string) => rows.find((r) => r.block === block)?.percent;
     const written = of('written');
     const oral = of('oral');
     return written === undefined || oral === undefined ? null : { written: Math.round(written), oral: Math.round(oral) };
   }
 
-  const holderName = () => holderNameOf(createProfileService(db).getProfile().displayName);
+  const holderName = () => holderNameOf(createProfileService(db, { userId: deps.userId }).getProfile().displayName);
 
   async function signed(input: CredentialInput): Promise<string> {
     try {
@@ -128,8 +132,8 @@ export function createCertificateService(db: Database.Database, deps: Certificat
       const raced = byLevel(level);
       if (raced) return raced;
       db.prepare(
-        'INSERT INTO certificates (id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES (?, ?, ?, ?, ?, ?, ?)'
-      ).run(input.id, level, input.holderName, input.issuedAt, input.writtenPercent, input.oralPercent, jwt);
+        'INSERT INTO certificates (id, user_id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES (?, ?, ?, ?, ?, ?, ?, ?)'
+      ).run(input.id, deps.userId, level, input.holderName, input.issuedAt, input.writtenPercent, input.oralPercent, jwt);
       return get(input.id)!;
     })();
   }
@@ -153,13 +157,37 @@ export function createCertificateService(db: Database.Database, deps: Certificat
       writtenPercent: cert.writtenPercent,
       oralPercent: cert.oralPercent,
     });
-    db.prepare('UPDATE certificates SET holder_name = ?, credential_jwt = ? WHERE id = ?').run(name, jwt, id);
+    db.prepare('UPDATE certificates SET holder_name = ?, credential_jwt = ? WHERE id = ? AND user_id = ?').run(name, jwt, id, deps.userId);
     return get(id)!;
   }
 
   const verifyUrl = (id: string) => `${publicBaseUrl(db)}/badges/verify/${id}`;
 
-  return { get, list, issueIfEligible, issuable, regenerate, verifyUrl };
+  return { get, mine, issueIfEligible, issuable, regenerate, verifyUrl };
 }
 
 export type CertificateService = ReturnType<typeof createCertificateService>;
+
+export type AdminCertificate = Certificate & { userId: string; email: string | null };
+
+// Task 7: the Owner's admin view across every user, kept apart from the per-user service so a student route can't
+// reach it. Callers must hold the owner role (app/api/admin/exams/certificates).
+export function createCertificateAdmin(db: Database.Database) {
+  // Every certificate of every user, newest first, with its holder's account email.
+  function listAll(): AdminCertificate[] {
+    const rows = db
+      .prepare('SELECT c.*, u.email AS email FROM certificates c LEFT JOIN "user" u ON u.id = c.user_id ORDER BY c.issued_at DESC, c.id')
+      .all() as (Row & { user_id: string; email: string | null })[];
+    return rows.map((r) => ({ ...toCertificate(r), userId: r.user_id, email: r.email }));
+  }
+
+  // Any user's certificate by id, for the Owner's PDF link.
+  function getAny(id: string): Certificate | null {
+    const row = db.prepare('SELECT * FROM certificates WHERE id = ?').get(id) as Row | undefined;
+    return row ? toCertificate(row) : null;
+  }
+
+  const verifyUrl = (id: string) => `${publicBaseUrl(db)}/badges/verify/${id}`;
+
+  return { listAll, getAny, verifyUrl };
+}

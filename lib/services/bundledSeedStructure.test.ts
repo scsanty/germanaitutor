@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { testUser } from '@/test/users';
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createDbClient } from '../db/client';
@@ -100,7 +101,7 @@ describe('bundled curriculum seeds', () => {
     const db = createDbClient(':memory:');
     loadSeedIfNeeded(db, DIR);
     for (const [, seed] of seeds) {
-      const gating = loadLevelGating(db, seed.track, seed.level);
+      const gating = loadLevelGating(db, testUser(db), seed.track, seed.level);
       const first = gating.milestones.filter((m) => m.rank === 1);
       expect(first.length).toBeGreaterThan(0);
       for (const m of first) expect(gating.states.get(m.id)).toBe('open');

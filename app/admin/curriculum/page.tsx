@@ -1,6 +1,5 @@
-import { redirect } from 'next/navigation';
 import { Download } from 'lucide-react';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+import { requireRolePage } from '@/lib/auth/session';
 import { getDb } from '@/lib/db/client';
 import { createCurriculumService } from '@/lib/services/curriculumService';
 import { TRACK_LABEL } from '@/lib/tutoring/levels';
@@ -10,7 +9,7 @@ import { LINK, PAGE_TITLE } from '@/components/admin/adminStyles';
 export const dynamic = 'force-dynamic';
 
 export default async function AdminCurriculumPage() {
-  if (!(await isAdminSessionValid())) redirect('/admin/login');
+  await requireRolePage('content_admin', '/admin/curriculum');
   const tracks = createCurriculumService(getDb()).listTracks();
   return (
     <div>

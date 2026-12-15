@@ -21,7 +21,7 @@ import { readFeedback } from '../i18n/localizedText';
 import { createProfileService } from './profileService';
 import { createUnlockService } from './unlockService';
 import { isSpeechUp } from '../speech/speechAvailability';
-import { createSpeechClipService, type SpeechClip } from './speechClipService';
+import { createSpeechClipMaintenance, createSpeechClipService, type SpeechClip } from './speechClipService';
 
 // The speech clips of a placement run live in this scope until the session ends.
 const PLACEMENT_SCOPE = 'placement';
@@ -57,7 +57,10 @@ export function toPlacementErrorResponse(err: unknown): { status: number; body: 
 }
 
 export interface PlacementDeps {
-  gradeFreeText: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
+  // Task 5: the signed-in user (their profile, AI key, and since Task 6 their session and best result). Task 7: always
+  // a user; shared-content work with no user (loading the bundled exam at startup) uses createPlacementContent.
+  userId: string;
+  gradeFreeText?: (input: FreeTextGradingInput) => Promise<FreeTextGradeOutcome>;
   // Asked once, at the start of a session, and only when the exam has spoken items.
   speechUp?: () => Promise<boolean>;
   getSpeechClip?: (id: string) => SpeechClip | null;
@@ -108,14 +111,30 @@ function toView(question: PlacementQuestion, position: number, total: number): P
   }
 }
 
-export function createPlacementService(db: Database.Database, deps?: PlacementDeps) {
-  const gradeFree = deps?.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, input));
-  const profiles = createProfileService(db);
-  const unlocks = createUnlockService(db);
-  const speechUp = deps?.speechUp ?? (() => isSpeechUp(db));
-  const speechClips = createSpeechClipService(db);
-  const getClip = deps?.getSpeechClip ?? ((id: string) => speechClips.getClip(id));
-  const deleteClips = deps?.deleteSpeechScope ?? ((scope: string) => speechClips.deleteScope(scope));
+export function createPlacementService(db: Database.Database, deps: PlacementDeps) {
+  return buildPlacementService(db, deps);
+}
+
+// Task 7: the exam content alone (shared by every user), with no user and so no per-user call to make by mistake.
+export function createPlacementContent(db: Database.Database, deps: Omit<PlacementDeps, 'userId'> = {}) {
+  const { getExam, replaceExam, syncBundledExam, examSource, questionCount } = buildPlacementService(db, { ...deps, userId: null });
+  return { getExam, replaceExam, syncBundledExam, examSource, questionCount };
+}
+
+function buildPlacementService(db: Database.Database, deps: Omit<PlacementDeps, 'userId'> & { userId: string | null }) {
+  const user = (): string => {
+    if (deps.userId === null) throw new Error('This placement call needs a signed-in user');
+    return deps.userId;
+  };
+  const gradeFree = deps.gradeFreeText ?? ((input: FreeTextGradingInput) => gradeFreeText(db, user(), input));
+  const profiles = () => createProfileService(db, { userId: user() });
+  const unlocks = () => createUnlockService(db, { userId: user() });
+  const speechUp = deps.speechUp ?? (() => isSpeechUp(db));
+  const speechClips = () => createSpeechClipService(db, { userId: user() });
+  const getClip = deps.getSpeechClip ?? ((id: string) => speechClips().getClip(id));
+  const deleteClips = deps.deleteSpeechScope ?? ((scope: string) => speechClips().deleteScope(scope));
+  // A replaced exam ends every user's test, so every user's placement recordings go (S9: no-user deleteScope).
+  const deleteEveryonesClips = deps.deleteSpeechScope ?? ((scope: string) => createSpeechClipMaintenance(db).deleteScopeForEveryone(scope));
 
   // The questions this session serves (see servedExam).
   function servedFor(session: SessionRow): PlacementQuestion[] {
@@ -151,13 +170,14 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
     options: { source?: PlacementExamSource; contentHash?: string | null; keepSession?: boolean } = {}
   ): void {
     db.transaction(() => {
+      // Deliberately every user's session: each was served from the old questions (shared content).
       if (!options.keepSession) db.prepare('DELETE FROM placement_session').run();
       db.prepare('DELETE FROM placement_questions').run();
       const insert = db.prepare('INSERT INTO placement_questions (id, position, level, type, content) VALUES (?, ?, ?, ?, ?)');
       questions.forEach((q, i) => insert.run(q.id, i + 1, q.level, q.type, JSON.stringify(q.content)));
       setMeta(options.source ?? 'uploaded', options.contentHash ?? null);
     })();
-    if (!options.keepSession) deleteClips(PLACEMENT_SCOPE);
+    if (!options.keepSession) deleteEveryonesClips(PLACEMENT_SCOPE);
   }
 
   // Seed time: load the bundled exam into an empty table, and refresh a stored exam that came from
@@ -190,7 +210,7 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
   }
 
   function getSession(): SessionRow {
-    const row = db.prepare('SELECT * FROM placement_session WHERE id = 1').get() as SessionRow | undefined;
+    const row = db.prepare('SELECT * FROM placement_session WHERE user_id = ?').get(user()) as SessionRow | undefined;
     if (!row) throw new PlacementError('No placement test is in progress', 'no_session');
     return row;
   }
@@ -206,11 +226,11 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
     if (served.length === 0) throw new PlacementError('No placement exam is loaded', 'no_exam');
     deleteClips(PLACEMENT_SCOPE);
     db.prepare(
-      `INSERT INTO placement_session (id, started_at, next_position, score, mistakes, answers, served_ids)
-       VALUES (1, datetime('now'), 1, 0, 0, '[]', ?)
-       ON CONFLICT(id) DO UPDATE SET started_at = excluded.started_at, next_position = 1, score = 0, mistakes = 0,
+      `INSERT INTO placement_session (user_id, started_at, next_position, score, mistakes, answers, served_ids)
+       VALUES (?, datetime('now'), 1, 0, 0, '[]', ?)
+       ON CONFLICT(user_id) DO UPDATE SET started_at = excluded.started_at, next_position = 1, score = 0, mistakes = 0,
          answers = '[]', served_ids = excluded.served_ids`
-    ).run(JSON.stringify(served.map((q) => q.id)));
+    ).run(user(), JSON.stringify(served.map((q) => q.id)));
     return { status: 'in_progress', question: toView(served[0], 1, served.length) };
   }
 
@@ -303,11 +323,12 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
     const skipped = 'skipped' in given;
     const mistakes = current.mistakes + (record.result === 'wrong' && !skipped ? 1 : 0);
     const records = [...readAnswers(current.answers), record];
-    db.prepare('UPDATE placement_session SET next_position = ?, score = ?, mistakes = ?, answers = ? WHERE id = 1').run(
+    db.prepare('UPDATE placement_session SET next_position = ?, score = ?, mistakes = ?, answers = ? WHERE user_id = ?').run(
       answered + 1,
       score,
       mistakes,
-      JSON.stringify(records)
+      JSON.stringify(records),
+      user()
     );
 
     const stopReason = stopReasonAfterAnswer(mistakes, answered, exam.length);
@@ -330,14 +351,14 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
       const isNewBest = best === null || isBetterResult({ score: session.score, maxScore: max, placedLevel: placed }, best);
       if (isNewBest) {
         db.prepare(
-          `INSERT INTO placement_best_result (id, score, max_score, placed_level, stop_reason, taken_at)
-           VALUES (1, ?, ?, ?, ?, datetime('now'))
-           ON CONFLICT(id) DO UPDATE SET score = excluded.score, max_score = excluded.max_score,
+          `INSERT INTO placement_best_result (user_id, score, max_score, placed_level, stop_reason, taken_at)
+           VALUES (?, ?, ?, ?, ?, datetime('now'))
+           ON CONFLICT(user_id) DO UPDATE SET score = excluded.score, max_score = excluded.max_score,
              placed_level = excluded.placed_level, stop_reason = excluded.stop_reason, taken_at = excluded.taken_at`
-        ).run(session.score, max, placed, stopReason);
+        ).run(user(), session.score, max, placed, stopReason);
       }
 
-      const profile = profiles.getProfile();
+      const profile = profiles().getProfile();
       let unlockOffer: CefrLevel | null = null;
       if (profile.placementStatus !== 'taken') {
         // First placement: the active level is the placed level (Ruling M-4), but the
@@ -345,7 +366,7 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
         // Any notice left over from before is for a level at or below this new highest level,
         // so it is always obsolete here.
         const highest = higherLevel(profile.highestUnlockedLevel, placed);
-        profiles.writeLevelState({
+        profiles().writeLevelState({
           highestUnlockedLevel: highest,
           activeLevel: placed,
           placementStatus: 'taken',
@@ -353,11 +374,11 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
         });
       } else {
         // Retake: unlocks only go up. A higher placement is offered on the end screen too.
-        const raised = unlocks.raiseUnlockedLevel(placed, { notify: true });
+        const raised = unlocks().raiseUnlockedLevel(placed, { notify: true });
         if (raised.highestUnlockedLevel !== profile.highestUnlockedLevel) unlockOffer = placed;
       }
 
-      db.prepare('DELETE FROM placement_session').run();
+      db.prepare('DELETE FROM placement_session WHERE user_id = ?').run(user());
       deleteClips(PLACEMENT_SCOPE);
       return {
         score: session.score,
@@ -372,9 +393,9 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
   }
 
   function skip(): Profile {
-    const profile = profiles.getProfile();
+    const profile = profiles().getProfile();
     if (profile.placementStatus !== 'pending') return profile;
-    return profiles.writeLevelState({ placementStatus: 'skipped' });
+    return profiles().writeLevelState({ placementStatus: 'skipped' });
   }
 
   // Sessions can serve different question sets (spoken items only when the speech service is up), so raw
@@ -391,7 +412,7 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
   }
 
   function getBestResult(): PlacementBestResult | null {
-    const row = db.prepare('SELECT * FROM placement_best_result WHERE id = 1').get() as BestRow | undefined;
+    const row = db.prepare('SELECT * FROM placement_best_result WHERE user_id = ?').get(user()) as BestRow | undefined;
     if (!row) return null;
     return {
       score: row.score,
@@ -405,4 +426,4 @@ export function createPlacementService(db: Database.Database, deps?: PlacementDe
   return { getExam, replaceExam, syncBundledExam, examSource, questionCount, start, answer, stop, skip, getBestResult };
 }
 
-export type PlacementService = ReturnType<typeof createPlacementService>;
+export type PlacementService = ReturnType<typeof buildPlacementService>;

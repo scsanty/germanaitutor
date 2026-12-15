@@ -1,6 +1,7 @@
 import { isTrack, LEVELS } from '@/lib/tutoring/levels';
 import type { CefrLevel, Track } from '@/lib/types';
 import { badRequest, readBody, respond, sittings } from '../../respond';
+import { guardUser } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
@@ -14,17 +15,21 @@ async function nodeOf(props: Ctx): Promise<{ track: Track; level: CefrLevel } | 
 
 // GET → the exam node's state and its blocks.
 export async function GET(_request: Request, props: Ctx) {
+  const user = await guardUser();
+  if (user instanceof Response) return user;
   const node = await nodeOf(props);
   if (!node) return badRequest('Unknown track or level');
-  return respond(() => sittings().node(node.track, node.level));
+  return respond(() => sittings(user.id).node(node.track, node.level));
 }
 
 // POST { block: 'written' | 'oral' } → the sitting started (or the one already running for that block).
 export async function POST(request: Request, props: Ctx) {
+  const user = await guardUser();
+  if (user instanceof Response) return user;
   const node = await nodeOf(props);
   if (!node) return badRequest('Unknown track or level');
   const body = await readBody(request);
   const block = body?.block;
   if (block !== 'written' && block !== 'oral') return badRequest("block must be 'written' or 'oral'");
-  return respond(() => sittings().start(node.track, node.level, block));
+  return respond(() => sittings(user.id).start(node.track, node.level, block));
 }

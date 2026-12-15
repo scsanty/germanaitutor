@@ -1,10 +1,9 @@
 import { getRequestConfig } from 'next-intl/server';
-import { getDb } from '@/lib/db/client';
-import { createProfileService } from '@/lib/services/profileService';
+import { getProfileForRequest } from '@/lib/auth/requestProfile';
 
-// The interface language is a profile setting, not a URL segment.
+// The interface language is a profile setting, not a URL segment; signed out, the browser's language (S6).
 export default getRequestConfig(async () => {
-  const locale = createProfileService(getDb()).getProfile().uiLanguage;
+  const locale = (await getProfileForRequest()).uiLanguage;
   return {
     locale,
     messages: (await import(`../messages/${locale}.json`)).default,

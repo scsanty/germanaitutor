@@ -6,17 +6,24 @@ import { useRouter, usePathname } from 'next/navigation';
 import { Bell } from 'lucide-react';
 import { NativeSelect } from '@/components/ui/native-select';
 import { cn } from '@/lib/utils';
+import type { Role } from '@/lib/auth/roles';
 import { FOCUS } from './adminStyles';
 
+const CONTENT: Role[] = ['content_admin'];
+const OWNER: Role[] = ['owner'];
+const EITHER: Role[] = ['owner', 'content_admin'];
+
+// Each section with the roles its page accepts (preflight S8); the nav links only those the user holds.
 const ITEMS = [
-  { href: '/admin/curriculum', label: 'Curriculum' },
-  { href: '/admin/curriculum/flashcard-violations', label: 'Flashcard violations' },
-  { href: '/admin/placement-exam', label: 'Placement exam' },
-  { href: '/admin/practice-review', label: 'Practice review' },
-  { href: '/admin/exam-practice', label: 'Exam practice' },
-  { href: '/admin/exams', label: 'Exams' },
-  { href: '/admin/notifications', label: 'Notifications' },
-  { href: '/admin/settings', label: 'Settings' },
+  { href: '/admin/curriculum', label: 'Curriculum', roles: CONTENT },
+  { href: '/admin/curriculum/flashcard-violations', label: 'Flashcard violations', roles: CONTENT },
+  { href: '/admin/placement-exam', label: 'Placement exam', roles: CONTENT },
+  { href: '/admin/practice-review', label: 'Practice review', roles: CONTENT },
+  { href: '/admin/exam-practice', label: 'Exam practice', roles: CONTENT },
+  { href: '/admin/exams', label: 'Exams', roles: EITHER },
+  { href: '/admin/notifications', label: 'Notifications', roles: EITHER },
+  { href: '/admin/users', label: 'Users', roles: OWNER },
+  { href: '/admin/settings', label: 'Settings', roles: OWNER },
 ];
 
 const NOTIFICATIONS = '/admin/notifications';
@@ -25,7 +32,7 @@ const NOTIFICATIONS = '/admin/notifications';
 export const NOTIFICATIONS_CHANGED = 'admin-notifications-changed';
 
 // The unread count for the bell, refreshed on every navigation and after Mark all read.
-function useUnread(enabled: boolean, pathname: string): number {
+function useUnread(pathname: string): number {
   const [unread, setUnread] = useState(0);
   const [tick, setTick] = useState(0);
   useEffect(() => {
@@ -34,7 +41,6 @@ function useUnread(enabled: boolean, pathname: string): number {
     return () => window.removeEventListener(NOTIFICATIONS_CHANGED, bump);
   }, []);
   useEffect(() => {
-    if (!enabled) return;
     let cancelled = false;
     fetch('/api/admin/notifications/count')
       .then(async (res) => {
@@ -46,31 +52,30 @@ function useUnread(enabled: boolean, pathname: string): number {
     return () => {
       cancelled = true;
     };
-  }, [enabled, pathname, tick]);
+  }, [pathname, tick]);
   return unread;
 }
 
 // The most specific item whose href prefixes the path wins, so Flashcard violations does not also light up Curriculum.
-function activeHref(pathname: string): string | undefined {
-  return ITEMS.filter((i) => pathname === i.href || pathname.startsWith(`${i.href}/`)).sort(
+function activeHref(items: typeof ITEMS, pathname: string): string | undefined {
+  return items.filter((i) => pathname === i.href || pathname.startsWith(`${i.href}/`)).sort(
     (a, b) => b.href.length - a.href.length,
   )[0]?.href;
 }
 
-// Admin sub-navigation: a link row from sm up, a native select on phones. Hidden on the login page.
-export function AdminNav() {
+// Admin sub-navigation: a link row from sm up, a native select on phones. Only the sections the user's roles open.
+export function AdminNav({ roles }: { roles: readonly Role[] }) {
   const pathname = usePathname();
   const router = useRouter();
-  const onLogin = pathname.startsWith('/admin/login');
-  const unread = useUnread(!onLogin, pathname);
-  if (onLogin) return null;
-  const active = activeHref(pathname);
+  const unread = useUnread(pathname);
+  const items = ITEMS.filter((i) => i.roles.some((r) => roles.includes(r)));
+  const active = activeHref(items, pathname);
   return (
     <nav aria-label="Admin" className="mb-6">
       <div className="sm:hidden">
         <NativeSelect aria-label="Admin section" value={active ?? ''} onChange={(e) => router.push(e.target.value)}>
           {active === undefined && <option value="" disabled>Admin</option>}
-          {ITEMS.map((i) => (
+          {items.map((i) => (
             <option key={i.href} value={i.href}>
               {i.href === NOTIFICATIONS && unread > 0 ? `${i.label} (${unread} unread)` : i.label}
             </option>
@@ -78,7 +83,7 @@ export function AdminNav() {
         </NativeSelect>
       </div>
       <ul className="hidden gap-1 border-b sm:flex">
-        {ITEMS.map((i) => (
+        {items.map((i) => (
           <li key={i.href}>
             <Link
               href={i.href}

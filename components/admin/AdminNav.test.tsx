@@ -16,7 +16,7 @@ describe('AdminNav', () => {
     const counts = [{ unread: 3 }, { unread: 0 }];
     const fetchMock = vi.fn(() => delayedResponse(counts.shift()));
     vi.stubGlobal('fetch', fetchMock);
-    render(<AdminNav />);
+    render(<AdminNav roles={['owner', 'content_admin', 'student']} />);
     expect(await screen.findByRole('link', { name: 'Notifications 3 unread' })).toHaveAttribute('href', '/admin/notifications');
     expect(screen.getByRole('option', { name: 'Notifications (3 unread)' })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: 'Settings' })).toHaveAttribute('href', '/admin/settings');
@@ -29,12 +29,18 @@ describe('AdminNav', () => {
     expect(await screen.findByRole('link', { name: 'Notifications' })).toBeInTheDocument();
   });
 
-  it('asks for nothing on the login page', () => {
-    pathname = '/admin/login';
-    const fetchMock = vi.fn();
-    vi.stubGlobal('fetch', fetchMock);
-    const { container } = render(<AdminNav />);
-    expect(container).toBeEmptyDOMElement();
-    expect(fetchMock).not.toHaveBeenCalled();
+  it('links only the sections the roles open (preflight S8)', () => {
+    vi.stubGlobal('fetch', vi.fn(() => delayedResponse({ unread: 0 })));
+    const { unmount } = render(<AdminNav roles={['content_admin', 'student']} />);
+    expect(screen.getByRole('link', { name: 'Curriculum' })).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: 'Exams' })).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: 'Users' })).not.toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: 'Settings' })).not.toBeInTheDocument();
+    unmount();
+    pathname = '/admin/users';
+    render(<AdminNav roles={['owner', 'student']} />);
+    expect(screen.getByRole('link', { name: 'Users' })).toHaveAttribute('aria-current', 'page');
+    expect(screen.getByRole('link', { name: 'Settings' })).toBeInTheDocument();
+    expect(screen.queryByRole('link', { name: 'Curriculum' })).not.toBeInTheDocument();
   });
 });

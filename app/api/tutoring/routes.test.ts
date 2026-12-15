@@ -1,4 +1,6 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -11,6 +13,7 @@ import { GET as getQueue } from './queue/route';
 import { POST as postAttempt } from './attempts/route';
 import { GET as getLesson } from './lessons/[id]/route';
 import { POST as completeLesson } from './lessons/[id]/complete/route';
+import { testUser } from '@/test/users';
 
 function attempt(body: unknown) {
   return postAttempt(new Request('http://localhost', { method: 'POST', body: JSON.stringify(body) }));
@@ -23,6 +26,7 @@ function params(id: string) {
 describe('/api/tutoring', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-tutoring-'));
+    signInAs(getDb());
     seedTutoringCurriculum(getDb());
   });
 
@@ -47,14 +51,14 @@ describe('/api/tutoring', () => {
   // B1: with the level's exam passed, as the lessons alone no longer clear it.
   it('GET tree unlocks the next level when an admin edit already finished the active one', async () => {
     const db = getDb();
-    passLevelExam(db, 'generic', 'A1');
+    passLevelExam(db, testUser(db), 'generic', 'A1');
     markComplete(db, 'a1-greet');
     db.prepare('DELETE FROM lessons WHERE id = ?').run('a1-sein');
 
     const tree = await (await getTree()).json();
     expect(tree.milestones[0].lessons.map((l: { id: string }) => l.id)).toEqual(['a1-greet']);
 
-    const profile = createProfileService(db).getProfile();
+    const profile = createProfileService(db, { userId: testUser(db) }).getProfile();
     expect(profile).toMatchObject({ highestUnlockedLevel: 'A2', unlockNoticeLevel: 'A2' });
   });
 
@@ -64,7 +68,7 @@ describe('/api/tutoring', () => {
     markComplete(db, 'a1-greet');
     markComplete(db, 'a1-sein');
     await getTree();
-    expect(createProfileService(db).getProfile()).toMatchObject({ highestUnlockedLevel: 'A1', unlockNoticeLevel: null });
+    expect(createProfileService(db, { userId: testUser(db) }).getProfile()).toMatchObject({ highestUnlockedLevel: 'A1', unlockNoticeLevel: null });
   });
 
   it('GET tree shows the exam node locked, then open once the milestones are complete', async () => {

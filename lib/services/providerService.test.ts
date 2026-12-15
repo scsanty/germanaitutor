@@ -7,6 +7,7 @@ import { randomBytes } from 'node:crypto';
 import { createDbClient } from '../db/client';
 import { encrypt } from '../crypto/encrypt';
 import { createProviderService } from './providerService';
+import { testUser } from '@/test/users';
 
 const { mockTestConnection } = vi.hoisted(() => ({ mockTestConnection: vi.fn() }));
 vi.mock('../providers/registry', () => ({
@@ -20,7 +21,7 @@ vi.mock('../providers/registry', () => ({
 function setup() {
   const db = createDbClient(':memory:');
   const keyFilePath = join(mkdtempSync(join(tmpdir(), 'gait-')), 'master.key');
-  const service = createProviderService(db, keyFilePath);
+  const service = createProviderService(db, { userId: testUser(db), keyFilePath: keyFilePath });
   return { service, db };
 }
 

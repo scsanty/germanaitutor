@@ -6,6 +6,7 @@ import { PracticeError } from './practiceError';
 // The teil_attempts row and the helpers both the Teil runner and the spoken parts read it with.
 export interface AttemptRow {
   id: number;
+  user_id: string;
   format_id: string;
   part_id: string;
   set_id: string | null;
@@ -36,8 +37,11 @@ export function partOf(formatId: string, partId: string): { format: ExamFormat; 
   return { format, part };
 }
 
-export function requireAttempt(db: Database.Database, attemptId: number): AttemptRow {
-  const row = Number.isInteger(attemptId) ? (db.prepare('SELECT * FROM teil_attempts WHERE id = ?').get(attemptId) as AttemptRow | undefined) : undefined;
+// Task 7 (B2): the user's own attempt; another user's id reads as not found, exactly like a missing one.
+export function requireAttempt(db: Database.Database, userId: string, attemptId: number): AttemptRow {
+  const row = Number.isInteger(attemptId)
+    ? (db.prepare('SELECT * FROM teil_attempts WHERE id = ? AND user_id = ?').get(attemptId, userId) as AttemptRow | undefined)
+    : undefined;
   if (!row) throw new PracticeError('Attempt not found', 'not_found');
   return row;
 }
@@ -53,7 +57,7 @@ export function setOf(db: Database.Database, setId: string | null): TeilSetConte
 export function allowedMinutes(db: Database.Database, row: AttemptRow, part: ExamPart, format: ExamFormat): number {
   if (!row.mock_id) return part.minutes;
   const block = format.blocks.find((b) => b.partIds.includes(row.part_id));
-  const ids = db.prepare('SELECT part_id FROM teil_attempts WHERE mock_id = ?').all(row.mock_id) as { part_id: string }[];
+  const ids = db.prepare('SELECT part_id FROM teil_attempts WHERE mock_id = ? AND user_id = ?').all(row.mock_id, row.user_id) as { part_id: string }[];
   return ids
     .filter(({ part_id }) => !block || block.partIds.includes(part_id))
     .reduce((s, { part_id }) => s + (format.parts.find((p) => p.id === part_id)?.minutes ?? 0), 0);
@@ -68,13 +72,19 @@ export function overtimeSecondsOf(db: Database.Database, row: AttemptRow, part: 
 // S4 + B4 (and B7 for spoken parts): an AI grading call runs while the attempt holds this lock, taken atomically
 // on an open attempt with no live lock. Returns the release, which frees only this caller's own lock (never one a
 // later caller took over after it went stale), or null when the lock is held or the attempt is finished.
-export function takeGradingLock(db: Database.Database, attemptId: number, lockedAt: Date): (() => void) | null {
+export function takeGradingLock(db: Database.Database, userId: string, attemptId: number, lockedAt: Date): (() => void) | null {
   const locked = db
-    .prepare('UPDATE teil_attempts SET grading_started_at = ? WHERE id = ? AND finished_at IS NULL AND (grading_started_at IS NULL OR grading_started_at < ?)')
-    .run(lockedAt.toISOString(), attemptId, new Date(lockedAt.getTime() - GRADING_LOCK_MS).toISOString());
+    .prepare(
+      'UPDATE teil_attempts SET grading_started_at = ? WHERE id = ? AND user_id = ? AND finished_at IS NULL AND (grading_started_at IS NULL OR grading_started_at < ?)'
+    )
+    .run(lockedAt.toISOString(), attemptId, userId, new Date(lockedAt.getTime() - GRADING_LOCK_MS).toISOString());
   if (locked.changes === 0) return null;
   return () => {
-    db.prepare('UPDATE teil_attempts SET grading_started_at = NULL WHERE id = ? AND finished_at IS NULL AND grading_started_at = ?').run(attemptId, lockedAt.toISOString());
+    db.prepare('UPDATE teil_attempts SET grading_started_at = NULL WHERE id = ? AND user_id = ? AND finished_at IS NULL AND grading_started_at = ?').run(
+      attemptId,
+      userId,
+      lockedAt.toISOString()
+    );
   };
 }
 

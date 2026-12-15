@@ -15,6 +15,7 @@ import { Button } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/skeleton';
 import { CARD_GRID, SectionCard } from '@/components/SectionCard';
 import { ExamHistoryCard } from './ExamHistoryCard';
+import { PasskeyCard } from '@/components/auth/PasskeyCard';
 
 export function ProfilePage() {
   const router = useRouter();
@@ -160,6 +161,8 @@ export function ProfilePage() {
       </SectionCard>
 
       <ExamHistoryCard />
+
+      <PasskeyCard />
 
       <SectionCard title={t('language')}>
         <NativeSelect

@@ -1,0 +1,21 @@
+# Litestream (plan 8 Task 11, preflight N12/S22): continuous replication of app.db to the local nadoch-replica
+# volume. It does NOT copy master.key or audio/: back those up yourself (docs/hosting.md, "Backups").
+# Restore (app stopped, target absent): docker compose run --rm --no-deps litestream restore -o /data/app.db file:///replica/app.db
+dbs:
+  - path: /data/app.db
+    replicas:
+      - name: local
+        type: file
+        path: /replica/app.db
+        retention: 168h # keep a week of snapshots and WAL
+        snapshot-interval: 24h
+
+      # Optional off-site copy to S3 or an S3-compatible store. Uncomment and set the values in .env and the
+      # litestream service's environment (LITESTREAM_ACCESS_KEY_ID, LITESTREAM_SECRET_ACCESS_KEY); never here.
+      # - name: s3
+      #   type: s3
+      #   bucket: your-bucket
+      #   path: nadoch/app.db
+      #   region: eu-central-1
+      #   # endpoint: https://s3.example.com   # for S3-compatible stores
+      #   retention: 720h

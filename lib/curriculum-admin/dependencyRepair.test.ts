@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { testUser } from '@/test/users';
 import { createDbClient } from '../db/client';
 import { loadLevelGating } from '../services/levelGating';
 import { computeRepairPreview, applyRepairAndDelete } from './dependencyRepair';
@@ -169,7 +170,7 @@ describe('scope-safe bridging', () => {
     expect(preview.skippedBridges).toEqual([{ lessonId: 'c', prerequisiteLessonId: 'a' }]);
     applyRepairAndDelete(db, 'b');
     expect(edges(db)).toEqual([]);
-    expect(loadLevelGating(db, 'generic', 'A1').isLessonLocked('c')).toBe(false);
+    expect(loadLevelGating(db, testUser(db), 'generic', 'A1').isLessonLocked('c')).toBe(false);
   });
 
   it('skips a bridge that would span ranks', () => {

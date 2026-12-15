@@ -90,14 +90,25 @@ export interface LevelStateUpdate {
   unlockNoticeLevel?: CefrLevel | null;
 }
 
-export function createProfileService(db: Database.Database) {
+export interface ProfileDeps {
+  userId: string;
+  // S12: the language a new user's profile starts in (the locale their sign-up page was shown in); default English.
+  initialLanguage?: 'en' | 'de';
+}
+
+// One profile row per user (PK user_id), created on first use. S12: display_name starts from the account's name,
+// which is also the certificate holder name.
+export function createProfileService(db: Database.Database, { userId, initialLanguage = 'en' }: ProfileDeps) {
   function ensureRow(): void {
-    db.prepare('INSERT OR IGNORE INTO profile (id) VALUES (1)').run();
+    db.prepare(
+      `INSERT OR IGNORE INTO profile (user_id, display_name, ui_language) SELECT id, name, ? FROM "user" WHERE id = ?`
+    ).run(initialLanguage, userId);
   }
 
   function getProfile(): Profile {
     ensureRow();
-    const row = db.prepare('SELECT * FROM profile WHERE id = 1').get() as Row;
+    const row = db.prepare('SELECT * FROM profile WHERE user_id = ?').get(userId) as Row | undefined;
+    if (!row) throw new Error('No such user');
     return rowToProfile(row);
   }
 
@@ -130,7 +141,7 @@ export function createProfileService(db: Database.Database) {
       `UPDATE profile SET display_name = ?, ui_language = ?, active_track = ?, active_level = ?, theme = ?, sound_enabled = ?,
          onboarding_complete = ?, onboarding_choices_saved = ?, daily_review_cap = ?,
          new_words_per_day = ?, deck_review_cap = ?, updated_at = datetime('now')
-       WHERE id = 1`
+       WHERE user_id = ?`
     ).run(
       input.displayName ?? current.displayName,
       input.uiLanguage ?? current.uiLanguage,
@@ -142,7 +153,8 @@ export function createProfileService(db: Database.Database) {
       (input.onboardingChoicesSaved ?? current.onboardingChoicesSaved) ? 1 : 0,
       input.dailyReviewCap ?? current.dailyReviewCap,
       input.newWordsPerDay ?? current.newWordsPerDay,
-      input.deckReviewCap ?? current.deckReviewCap
+      input.deckReviewCap ?? current.deckReviewCap,
+      userId
     );
     return getProfile();
   }
@@ -153,12 +165,13 @@ export function createProfileService(db: Database.Database) {
     const current = getProfile();
     db.prepare(
       `UPDATE profile SET active_level = ?, highest_unlocked_level = ?, placement_status = ?, unlock_notice_level = ?,
-         updated_at = datetime('now') WHERE id = 1`
+         updated_at = datetime('now') WHERE user_id = ?`
     ).run(
       update.activeLevel ?? current.activeLevel,
       update.highestUnlockedLevel ?? current.highestUnlockedLevel,
       update.placementStatus ?? current.placementStatus,
-      'unlockNoticeLevel' in update ? (update.unlockNoticeLevel ?? null) : current.unlockNoticeLevel
+      'unlockNoticeLevel' in update ? (update.unlockNoticeLevel ?? null) : current.unlockNoticeLevel,
+      userId
     );
     return getProfile();
   }

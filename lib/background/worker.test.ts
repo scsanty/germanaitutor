@@ -1,4 +1,5 @@
 // @vitest-environment node
+import { testUser } from '@/test/users';
 import { describe, it, expect, vi, afterEach } from 'vitest';
 import { mkdtempSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
@@ -117,7 +118,8 @@ describe('background worker', () => {
       db.prepare("INSERT INTO exams (id, format_id, kind, review_status, created_at) VALUES ('telc-b1__x1', 'telc-b1', 'reserved', 'approved', '2026-09-01T00:00:00.000Z')").run();
       const parts = JSON.stringify([{ partId: 'sprechen-1', attemptId: null, submitted: false, score: null, maxScore: 15 }]);
       const past = new Date(Date.now() - 60_000).toISOString();
-      db.prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at, deadline_at, parts) VALUES ('telc-b1__x1', 'telc-b1', 'oral', 'in_progress', ?, ?, ?)").run(past, past, parts);
+      // B12: the worker grades a sitting with a service for the sitting's own user.
+      db.prepare("INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at, deadline_at, parts) VALUES (?, 'telc-b1__x1', 'telc-b1', 'oral', 'in_progress', ?, ?, ?)").run(testUser(db), past, past, parts);
       startBackgroundWorker(() => db);
       await vi.advanceTimersByTimeAsync(JOB_TICK_MS);
       await vi.waitFor(() => expect(db.prepare('SELECT status, finished_at FROM exam_sittings').get()).toEqual({ status: 'failed', finished_at: past }));
@@ -137,12 +139,12 @@ describe('background worker', () => {
       const db = createDbClient(':memory:');
       setSetting(db, 'speech_url', 'http://127.0.0.1:9');
       const old = new Date(Date.now() - 7 * 3600_000);
-      const stale = createSpeechClipService(db, { now: () => old }).savePartnerClip('placement', Buffer.from('OggS'), 'Hallo');
-      const fresh = createSpeechClipService(db).savePartnerClip('placement', Buffer.from('OggS'), 'Hallo');
+      const stale = createSpeechClipService(db, { userId: testUser(db), now: () => old }).savePartnerClip('placement', Buffer.from('OggS'), 'Hallo');
+      const fresh = createSpeechClipService(db, { userId: testUser(db) }).savePartnerClip('placement', Buffer.from('OggS'), 'Hallo');
       startBackgroundWorker(() => db);
       await vi.advanceTimersByTimeAsync(HEALTH_TICK_MS);
-      await vi.waitFor(() => expect(createSpeechClipService(db).getClip(stale)).toBeNull());
-      expect(createSpeechClipService(db).getClip(fresh)).not.toBeNull();
+      await vi.waitFor(() => expect(createSpeechClipService(db, { userId: testUser(db) }).getClip(stale)).toBeNull());
+      expect(createSpeechClipService(db, { userId: testUser(db) }).getClip(fresh)).not.toBeNull();
     } finally {
       vi.unstubAllGlobals();
       delete process.env.GAIT_DATA_DIR;

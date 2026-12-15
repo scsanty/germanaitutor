@@ -5,6 +5,7 @@ import { addListeningExercise, addSecondMilestone, listeningHash, markComplete, 
 import { eligibleCandidates } from './testOutStatus';
 import { loadLevelGating } from './levelGating';
 import type { LessonAnswer } from '../tutoring/lessonAnswers';
+import { testUser } from '@/test/users';
 
 // Generic A1: "Basics" (rank 1, open) and "Later" (rank 2, the next locked rank) with three
 // lessons: 2 + 2 + 2 eligible exercises and one flashcard, so a test-out draws 6.
@@ -24,7 +25,7 @@ function setup(deps: Partial<TestOutDeps> = {}) {
       ('a1-late3__card', 'a1-late3', 'flashcard', '{"front":"das Haus","back":"the house"}');
   `);
   let now = new Date('2026-09-29T10:00:00.000Z');
-  const service = createTestOutService(db, {
+  const service = createTestOutService(db, { userId: testUser(db),
     now: () => now,
     random: () => 0.3,
     aiAvailable: () => false,
@@ -151,7 +152,7 @@ describe('testOutService.start and answer', () => {
 
     const withExam = setup();
     markComplete(withExam.db, 'a1-greet');
-    passLevelExam(withExam.db, 'goethe', 'A1');
+    passLevelExam(withExam.db, testUser(withExam.db), 'goethe', 'A1');
     await passAll(withExam);
     expect(withExam.db.prepare('SELECT highest_unlocked_level AS l FROM profile').get()).toEqual({ l: 'A2' });
     expect(withExam.db.prepare('SELECT track, level FROM level_clearances').all()).toEqual([{ track: 'goethe', level: 'A1' }]);
@@ -172,11 +173,11 @@ describe('testOutService.start and answer', () => {
     const { db, service } = setup();
     const { lastInsertRowid } = db
       .prepare(
-        "INSERT INTO vocabulary_items (lemma, lemma_key, meaning_en, source, source_ref, status, created_at) VALUES ('das Haus', 'das haus', 'the house', 'manual', 'mine', 'learning', '2026-09-01T10:00:00.000Z')"
+        "INSERT INTO vocabulary_items (user_id, lemma, lemma_key, meaning_en, source, source_ref, status, created_at) VALUES ('test-user', 'das Haus', 'das haus', 'the house', 'manual', 'mine', 'learning', '2026-09-01T10:00:00.000Z')"
       )
       .run();
     db.prepare(
-      "INSERT INTO vocabulary_srs_state (item_id, repetitions, ease_factor, interval_days, next_due_at, updated_at) VALUES (?, 3, 2.5, 20, '2026-12-01', '2026-09-01T10:00:00.000Z')"
+      "INSERT INTO vocabulary_srs_state (user_id, item_id, repetitions, ease_factor, interval_days, next_due_at, updated_at) VALUES ('test-user', ?, 3, 2.5, 20, '2026-12-01', '2026-09-01T10:00:00.000Z')"
     ).run(lastInsertRowid);
     const run = service.start('g-a1-m2');
     for (const q of run.questions) await service.answer('g-a1-m2', q.id, right(db, q.id));
@@ -352,7 +353,7 @@ describe('testOutService listening', () => {
     for (const cached of [false, true]) {
       const { db, service } = setup({ audioCached: (h) => cached && h === hash });
       addListeningExercise(db, 'a1-late2__ex3', 'a1-late2');
-      const pool = eligibleCandidates(db, loadLevelGating(db, 'generic', 'A1'), 'g-a1-m2', false, (h) => cached && h === hash);
+      const pool = eligibleCandidates(db, loadLevelGating(db, testUser(db), 'generic', 'A1'), 'g-a1-m2', false, (h) => cached && h === hash);
       expect(pool.find((c) => c.lessonId === 'a1-late2')?.exerciseIds.includes('a1-late2__ex3')).toBe(cached);
       if (!cached) {
         for (let i = 0; i < 3; i++) {
@@ -361,7 +362,7 @@ describe('testOutService listening', () => {
           db.exec('DELETE FROM milestone_testouts');
         }
       } else {
-        const run = createTestOutService(db, { random: () => 0, aiAvailable: () => false, audioCached: (h) => h === hash }).start('g-a1-m2');
+        const run = createTestOutService(db, { userId: testUser(db), random: () => 0, aiAvailable: () => false, audioCached: (h) => h === hash }).start('g-a1-m2');
         const drawn = run.questions.find((q) => q.id === 'a1-late2__ex3');
         if (drawn) expect(drawn).toMatchObject({ type: 'audio_questions', audio: { hash, available: true } });
       }
@@ -377,7 +378,7 @@ describe('testOutService listening reveal', () => {
     for (const r of [0, 0.2, 0.4, 0.6, 0.8, 0.99]) {
       const { db } = setup();
       addListeningExercise(db, 'a1-late2__ex3', 'a1-late2');
-      const service = createTestOutService(db, { random: () => r, aiAvailable: () => false, audioCached: (h) => h === hash });
+      const service = createTestOutService(db, { userId: testUser(db), random: () => r, aiAvailable: () => false, audioCached: (h) => h === hash });
       const run = service.start('g-a1-m2');
       if (!run.questions.some((q) => q.id === 'a1-late2__ex3')) continue;
       let last: Awaited<ReturnType<typeof service.answer>> | null = null;

@@ -1,5 +1,7 @@
 // @vitest-environment node
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
@@ -14,6 +16,7 @@ let prev: string | undefined;
 beforeEach(() => {
   prev = process.env.GAIT_DATA_DIR;
   process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'certificates-'));
+  signInAs(getDb());
 });
 afterEach(() => {
   closeDb();
@@ -30,7 +33,7 @@ const breakKeyStore = () => getDb().prepare("INSERT INTO app_settings (key, valu
 function storeCertificate() {
   getDb()
     .prepare(
-      "INSERT INTO certificates (id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES ('c-1', 'B1', 'Анна', '2026-12-02T09:00:00.000Z', 72, 80, 'jwt')"
+      "INSERT INTO certificates (user_id, id, level, holder_name, issued_at, written_percent, oral_percent, credential_jwt) VALUES ('test-user', 'c-1', 'B1', 'Анна', '2026-12-02T09:00:00.000Z', 72, 80, 'jwt')"
     )
     .run();
 }
@@ -56,6 +59,24 @@ describe('GET /api/certificates/[id]/pdf', () => {
   });
 });
 
+describe("another user's certificate (plan-7 carry, B3)", () => {
+  it('answers 404 to the PDF and to regenerate, never 403, and leaves it unchanged', async () => {
+    storeCertificate();
+    signInAs(getDb(), { id: 'ben' });
+    expect((await pdf(new Request('http://localhost/api/certificates/c-1/pdf'), ctx('c-1'))).status).toBe(404);
+    expect((await regenerate(new Request('http://localhost', { method: 'POST' }), ctx('c-1'))).status).toBe(404);
+    expect(getDb().prepare("SELECT holder_name, credential_jwt FROM certificates WHERE id = 'c-1'").get()).toEqual({ holder_name: 'Анна', credential_jwt: 'jwt' });
+  });
+
+  it("issues nothing to a user from another user's passed exam", async () => {
+    passLevelExam(getDb(), 'test-user', 'generic', 'B1');
+    signInAs(getDb(), { id: 'ben' });
+    const res = await issue(post({ level: 'B1' }));
+    expect(res.status).toBeGreaterThanOrEqual(400);
+    expect(getDb().prepare('SELECT COUNT(*) AS n FROM certificates').get()).toEqual({ n: 0 });
+  });
+});
+
 describe('POST /api/certificates/[id]/regenerate', () => {
   it('is 404 for an unknown certificate', async () => {
     const res = await regenerate(new Request('http://localhost', { method: 'POST' }), ctx('x'));
@@ -67,7 +88,7 @@ describe('POST /api/certificates/[id]/regenerate', () => {
     const res = await regenerate(new Request('http://localhost', { method: 'POST' }), ctx('c-1'));
     expect(res.status).toBe(200);
     const row = getDb().prepare("SELECT holder_name, credential_jwt FROM certificates WHERE id = 'c-1'").get() as { holder_name: string; credential_jwt: string };
-    expect(row.holder_name).toBe('NaDoch! learner');
+    expect(row.holder_name).toBe('Test User'); // S12: the profile name starts from the account name
     expect(row.credential_jwt.split('.')).toHaveLength(3);
   });
 
@@ -84,21 +105,21 @@ describe('POST /api/certificates/[id]/regenerate', () => {
 describe('POST /api/certificates', () => {
   it('refuses a bad level, and a level without both NaDoch blocks passed', async () => {
     expect((await issue(post({ level: 'Z9' }))).status).toBe(400);
-    passLevelExam(getDb(), 'generic', 'B1', ['written']);
+    passLevelExam(getDb(), 'test-user', 'generic', 'B1', ['written']);
     const res = await issue(post({ level: 'B1' }));
     expect(res.status).toBe(400);
     expect(await res.json()).toMatchObject({ code: 'bad_request' });
   });
 
   it('issues and stores a signed certificate for an eligible level', async () => {
-    passLevelExam(getDb(), 'generic', 'B1');
+    passLevelExam(getDb(), 'test-user', 'generic', 'B1');
     const res = await issue(post({ level: 'B1' }));
     expect(res.status).toBeLessThan(300);
     expect(getDb().prepare("SELECT level FROM certificates").all()).toEqual([{ level: 'B1' }]);
   });
 
   it('reports a signing failure for an eligible level, storing nothing', async () => {
-    passLevelExam(getDb(), 'generic', 'B1');
+    passLevelExam(getDb(), 'test-user', 'generic', 'B1');
     breakKeyStore();
     const res = await issue(post({ level: 'B1' }));
     expect(res.status).toBe(502);

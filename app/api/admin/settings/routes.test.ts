@@ -6,13 +6,13 @@ import { getDb, closeDb } from '@/lib/db/client';
 import { getSetting, setSetting } from '@/lib/services/appSettings';
 import { DEFAULT_SPEECH_URL, normalizeSpeechUrl, SpeechUrlError } from '@/lib/speech/speechProvider';
 
-vi.mock('@/lib/auth/adminSession', () => ({ isAdminSessionValid: vi.fn() }));
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
 const send = vi.fn(async () => {});
 vi.mock('@/lib/services/mailService', async (importOriginal) => {
   const actual = await importOriginal<typeof import('@/lib/services/mailService')>();
   return { ...actual, createMailService: vi.fn(() => ({ send })) };
 });
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
+import { mockSignedIn, mockSignedOut, TEST_ADMIN } from '@/test/session';
 import { GET as getSmtp, PUT as putSmtp } from './smtp/route';
 import { POST as testSmtp } from './smtp/test/route';
 import { GET as getSpeech, PUT as putSpeech } from './speech/route';
@@ -25,7 +25,7 @@ const put = (handler: (r: Request) => Promise<Response>, body: unknown) =>
 describe('/api/admin/settings', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-settings-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
     send.mockReset();
     send.mockResolvedValue(undefined);
   });
@@ -37,7 +37,7 @@ describe('/api/admin/settings', () => {
   });
 
   it('returns 401 without an admin session', async () => {
-    vi.mocked(isAdminSessionValid).mockResolvedValue(false);
+    mockSignedOut();
     expect((await getSmtp()).status).toBe(401);
     expect((await put(putSmtp, SMTP)).status).toBe(401);
     expect((await testSmtp()).status).toBe(401);
@@ -123,7 +123,7 @@ describe('/api/admin/settings', () => {
 describe('/api/admin/settings/speech whisperModel', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-admin-whisper-'));
-    vi.mocked(isAdminSessionValid).mockResolvedValue(true);
+    mockSignedIn(TEST_ADMIN);
   });
   afterEach(() => {
     closeDb();

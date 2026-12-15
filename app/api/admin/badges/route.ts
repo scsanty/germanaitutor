@@ -5,7 +5,8 @@ import { getDb } from '@/lib/db/client';
 import { publicIssuerKeys, rotateIssuerKey } from '@/lib/badges/keys';
 import { deleteSetting, getSetting, setSetting } from '@/lib/services/appSettings';
 import { publicBaseUrl } from '@/lib/services/certificateService';
-import { adminError, notAdmin, readJsonObject, unauthorized } from '../adminResponses';
+import { adminError, readJsonObject } from '../adminResponses';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
@@ -37,13 +38,15 @@ function normalisedBaseUrl(value: string): string | null {
 }
 
 export async function GET() {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
   return NextResponse.json(await settings(getDb()));
 }
 
 // PUT { publicBaseUrl } → the settings. An empty value clears it (certificates fall back to the local URL).
 export async function PUT(request: Request) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
   const value = (await readJsonObject(request))?.publicBaseUrl;
   if (typeof value !== 'string') return adminError('Send { publicBaseUrl } as an http(s) URL', 400);
   const db = getDb();
@@ -60,7 +63,8 @@ export async function PUT(request: Request) {
 // POST { rotate: true } → the settings with the new key. The page confirms first; nothing is re-signed, and old
 // credentials keep verifying against the key history.
 export async function POST(request: Request) {
-  if (await notAdmin()) return unauthorized();
+  const admin = await adminGuard('owner');
+  if (admin instanceof Response) return admin;
   if ((await readJsonObject(request))?.rotate !== true) return adminError('Send { rotate: true } to rotate the key', 400);
   const db = getDb();
   await rotateIssuerKey(db);

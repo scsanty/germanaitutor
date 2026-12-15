@@ -8,6 +8,7 @@ import { readFormat } from '../exam/formats';
 import type { ExamFile } from '../levelExam/examFiles';
 import { createExamContentService, ExamContentError } from './examContentService';
 import { createTeilSetService } from './teilSetService';
+import { testUser } from '@/test/users';
 
 const REAL_DIR = join(process.cwd(), 'data', 'exams');
 const X1: ExamFile = JSON.parse(readFileSync(join(REAL_DIR, 'telc-b1', 'telc-b1__x1.json'), 'utf8'));
@@ -45,10 +46,11 @@ function replyByPart(failFirst: string[] = []) {
 
 function setup(opts: { dir?: string; generate?: ReturnType<typeof replyByPart> } = {}) {
   const db = createDbClient(':memory:');
+  testUser(db);
   const notify = { info: vi.fn(async () => {}) };
   const generate = opts.generate ?? replyByPart();
   let clock = 0;
-  const service = createExamContentService(db, {
+  const service = createExamContentService(db, { userId: testUser(db),
     examsDir: opts.dir ?? REAL_DIR,
     generate,
     notify,
@@ -125,7 +127,7 @@ describe('examContentService.loadBundled', () => {
     service.loadBundled();
     db.prepare("UPDATE teil_sets SET content = '{}' WHERE id = 'telc-b1__x1__lesen-1'").run();
     const sitting = db
-      .prepare("INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at) VALUES ('telc-b1__x1', 'telc-b1', 'written', 'in_progress', 'now')")
+      .prepare("INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at) VALUES ('test-user', 'telc-b1__x1', 'telc-b1', 'written', 'in_progress', 'now')")
       .run().lastInsertRowid;
     writeFileSync(join(dir, 'telc-b1', 'telc-b1__x1.json'), JSON.stringify({ ...v1, version: '2' }));
     for (const status of ['in_progress', 'grading']) {
@@ -168,6 +170,7 @@ describe('examContentService.loadBundled', () => {
   it('is part of the bundled seeds', async () => {
     const { loadBundledSeeds } = await import('./bundledSeeds');
     const db = createDbClient(':memory:');
+    testUser(db);
     loadBundledSeeds(db);
     expect(examRow(db, 'telc-b1__x1')?.kind).toBe('reserved');
   });
@@ -181,7 +184,7 @@ describe('exam sets never reach practice (B5)', () => {
     await service.generateExam('telc-b1');
     expect((db.prepare("SELECT COUNT(DISTINCT exam_id) AS n FROM teil_sets WHERE status = 'reserved' AND exam_id LIKE 'telc-b1__%'").get() as { n: number }).n).toBe(2);
     // No practice sets loaded and no AI: the only sets of the part are exam sets.
-    const practice = createTeilSetService(db, { setsDir: tempDir('no-sets-'), generate: async () => ({ ok: false, error: 'off' }) });
+    const practice = createTeilSetService(db, { userId: testUser(db), setsDir: tempDir('no-sets-'), generate: async () => ({ ok: false, error: 'off' }) });
     for (const partId of ['lesen-1', 'lesen-2', 'lesen-3']) {
       await expect(practice.pickForPractice('telc-b1', partId)).rejects.toMatchObject({ kind: 'unavailable' });
     }
@@ -250,7 +253,7 @@ describe('examContentService admin calls', () => {
     service.loadBundled();
     const gen = await service.generateExam('telc-b1');
     db.prepare(
-      "INSERT INTO exam_sittings (exam_id, format_id, block, status, started_at) VALUES ('telc-b1__x1', 'telc-b1', 'written', 'failed', '2026-12-01T10:00:00.000Z')"
+      "INSERT INTO exam_sittings (user_id, exam_id, format_id, block, status, started_at) VALUES ('test-user', 'telc-b1__x1', 'telc-b1', 'written', 'failed', '2026-12-01T10:00:00.000Z')"
     ).run();
     const list = service.list('telc-b1');
     expect(list.map((e) => e.id)).toEqual(['telc-b1__x1', gen]);

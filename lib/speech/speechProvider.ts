@@ -41,8 +41,21 @@ export { SpeechServiceError, SpeechUnreachableError, isUnreachableError } from '
 // The sidecar binds loopback (docker-compose `127.0.0.1:5002`); an IP avoids `localhost` resolving to ::1.
 export const DEFAULT_SPEECH_URL = 'http://127.0.0.1:5002';
 
+// Preflight S19: Docker Compose sets SPEECH_URL=http://speech:5002. A malformed value is ignored (the loopback
+// default is used), so a typo can't point the app at an arbitrary address with a path or credentials.
+export function defaultSpeechUrl(): string {
+  const fromEnv = process.env.SPEECH_URL?.trim();
+  if (!fromEnv) return DEFAULT_SPEECH_URL;
+  try {
+    return normalizeSpeechUrl(fromEnv);
+  } catch {
+    return DEFAULT_SPEECH_URL;
+  }
+}
+
+// A URL saved in the admin settings wins; then SPEECH_URL; then the loopback default.
 export function getSpeechUrl(db: Database.Database): string {
-  return getSetting(db, 'speech_url') || DEFAULT_SPEECH_URL;
+  return getSetting(db, 'speech_url') || defaultSpeechUrl();
 }
 
 export function getSpeechProvider(db: Database.Database): SpeechProvider {
@@ -73,7 +86,7 @@ export function normalizeSpeechUrl(input: string): string {
 export function saveSpeechUrl(db: Database.Database, input: string): string {
   if (typeof input === 'string' && input.trim() === '') {
     deleteSetting(db, 'speech_url');
-    return DEFAULT_SPEECH_URL;
+    return defaultSpeechUrl();
   }
   const url = normalizeSpeechUrl(input);
   setSetting(db, 'speech_url', url);

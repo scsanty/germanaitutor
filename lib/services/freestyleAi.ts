@@ -20,7 +20,8 @@ export async function generateParsed<T>(
   return value ? { ok: true, value } : { ok: false, error: 'The AI replied in an unexpected format', code: 'ai_bad_reply' };
 }
 
-export async function normalizeWord(db: Database.Database, word: string, sentence: string | null): Promise<NormalizeOutcome> {
-  const result = await generateParsed((request) => generateWithActiveProvider(db, request), buildNormalizePrompt(word, sentence), parseNormalizeReply);
+// With `userId`'s own AI key (BYOK).
+export async function normalizeWord(db: Database.Database, userId: string, word: string, sentence: string | null): Promise<NormalizeOutcome> {
+  const result = await generateParsed((request) => generateWithActiveProvider(db, request, userId), buildNormalizePrompt(word, sentence), parseNormalizeReply);
   return result.ok ? { ok: true, ...result.value } : result;
 }

@@ -1,4 +1,5 @@
 // components/settings/SettingsPage.test.tsx
+import type { Role } from '@/lib/auth/roles';
 import { screen, fireEvent, waitFor } from '@testing-library/react';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { renderWithIntl } from '@/test/renderWithIntl';
@@ -30,11 +31,10 @@ const PROFILE = {
  * "METHOD url"-keyed fetch stub; individual tests override only what they care
  * about. Keyed by method too, since GET and POST /api/providers differ.
  */
-function stubProfileRoutes(profilePatch: Record<string, unknown> = {}, adminAuth: Record<string, unknown> = { authenticated: false }, overrides: Record<string, unknown> = {}) {
+function stubProfileRoutes(profilePatch: Record<string, unknown> = {}, _unused?: undefined, overrides: Record<string, unknown> = {}) {
   const routes: Record<string, any> = {
     'GET /api/profile': { ok: true, json: async () => ({ ...PROFILE, ...profilePatch }) },
     'GET /api/providers': { ok: true, json: async () => [] },
-    'GET /api/admin/auth': { ok: true, json: async () => ({ passwordSet: true, ...adminAuth }) },
     'POST /api/providers': { ok: true, json: async () => ({ id: 7 }) },
     'GET /api/providers/7/models': { ok: true, json: async () => [{ id: 'model-a', label: 'Model A' }] },
     'PATCH /api/providers/7': { ok: true, json: async () => ({ id: 7 }) },
@@ -48,10 +48,12 @@ function stubProfileRoutes(profilePatch: Record<string, unknown> = {}, adminAuth
 }
 
 
-function renderSettings() {
+const OWNER: Role[] = ['content_admin', 'owner', 'student'];
+
+function renderSettings(roles: Role[] = ['student']) {
   return renderWithIntl(
     <PreferencesProvider initial={{ theme: 'dark', soundEnabled: true }}>
-      <SettingsPage />
+      <SettingsPage roles={roles} email="anna@example.com" />
     </PreferencesProvider>
   );
 }
@@ -235,12 +237,12 @@ describe('SettingsPage', () => {
     expect(fetchMock).toHaveBeenCalledWith('/api/usage?connectionId=7&days=7');
   });
 
-  it('requires confirmation before resetting app data', async () => {
+  it('requires confirmation before resetting app data, which says every account goes', async () => {
     const fetchMock = stubProfileRoutes();
-    renderSettings();
+    renderSettings(OWNER);
     await waitFor(() => screen.getByText('Reset app data'));
     fireEvent.click(screen.getByText('Reset app data'));
-    expect(screen.getByText(/permanently/)).toBeInTheDocument();
+    expect(screen.getByText(/deletes every account, including yours/)).toBeInTheDocument();
     expect(fetchMock).not.toHaveBeenCalledWith('/api/reset', expect.anything());
   });
 
@@ -306,21 +308,40 @@ describe('SettingsPage', () => {
 
   it('confirms a restored backup, and says why a restore failed', async () => {
     stubProfileRoutes({}, undefined, { 'POST /api/backup/import': { ok: true, json: async () => ({ ok: true }) } });
-    const { container } = renderSettings();
+    const { container } = renderSettings(OWNER);
     await screen.findByText('Export backup');
     const input = container.querySelector('input[type="file"]') as HTMLInputElement;
 
     fireEvent.change(input, { target: { files: [new File(['x'], 'backup.gaitbackup')] } });
+    fireEvent.click(await screen.findByText('Yes, restore this backup'));
     expect(await screen.findByText('Backup restored. Reload the page to see the restored data.')).toBeInTheDocument();
 
     stubProfileRoutes({}, undefined, { 'POST /api/backup/import': { ok: false, status: 400, json: async () => ({ error: 'Not a backup file' }) } });
-    fireEvent.change(input, { target: { files: [new File(['y'], 'other.gaitbackup')] } });
+    fireEvent.change(container.querySelector('input[type="file"]') as HTMLInputElement, { target: { files: [new File(['y'], 'other.gaitbackup')] } });
+    fireEvent.click(await screen.findByText('Yes, restore this backup'));
     expect(await screen.findByRole('alert')).toHaveTextContent('Could not restore the backup: Not a backup file');
+  });
+
+  it('asks before a restore starts, says what it replaces, and cancelling sends nothing (final review #37)', async () => {
+    const fetchMock = stubProfileRoutes({}, undefined, { 'POST /api/backup/import': { ok: true, json: async () => ({ ok: true }) } });
+    const { container } = renderSettings(OWNER);
+    await screen.findByText('Export backup');
+    const imports = () => fetchMock.mock.calls.filter(([url]) => String(url).includes('/api/backup/import'));
+    fireEvent.change(container.querySelector('input[type="file"]') as HTMLInputElement, { target: { files: [new File(['x'], 'old.gaitbackup')] } });
+    const dialog = await screen.findByRole('alertdialog', { name: 'Restore this backup?' });
+    expect(dialog).toHaveTextContent('Restore old.gaitbackup?');
+    expect(dialog).toHaveTextContent('replaces every account and all data');
+    expect(dialog).toHaveTextContent('signs everyone out');
+    expect(dialog).toHaveTextContent('brings back any account deleted since the backup');
+    expect(imports()).toHaveLength(0);
+    fireEvent.click(screen.getByText('Cancel'));
+    expect(screen.queryByRole('alertdialog')).not.toBeInTheDocument();
+    expect(imports()).toHaveLength(0);
   });
 
   it('shows an error and stays when the reset fails', async () => {
     stubProfileRoutes({}, undefined, { 'POST /api/reset': { ok: false, status: 500, json: async () => ({}) } });
-    renderSettings();
+    renderSettings(OWNER);
     fireEvent.click(await screen.findByText('Reset app data'));
     fireEvent.click(screen.getByText('Yes, reset everything'));
     expect(await screen.findByRole('alert')).toHaveTextContent('Could not reset the app data. Please try again.');
@@ -348,17 +369,36 @@ describe('SettingsPage', () => {
     expect(await screen.findByRole('alert')).toHaveTextContent('Could not save this setting');
   });
 
-  it('shows Content Admin only with an admin session', async () => {
-    stubProfileRoutes({}, { authenticated: true });
-    renderSettings();
+  it('shows Content Admin only to the Content admin role', async () => {
+    stubProfileRoutes({});
+    renderSettings(['content_admin', 'student']);
     expect(await screen.findByRole('link', { name: 'Content Admin' })).toHaveAttribute('href', '/admin/curriculum');
   });
 
-  it('has no admin link without an admin session', async () => {
+  it('has no admin link for a student', async () => {
     stubProfileRoutes({});
     renderSettings();
     await screen.findByRole('heading', { name: 'Providers' });
     expect(screen.queryByRole('link', { name: 'Content Admin' })).not.toBeInTheDocument();
+  });
+
+  // Task 9 (preflight B5): the instance backup, restore and reset are the Owner's; the routes refuse anyone else too.
+  it('hides the backup, restore and reset from anyone but the Owner, and offers everyone their own data', async () => {
+    for (const roles of [['student'], ['content_admin', 'student']] as Role[][]) {
+      const { unmount } = renderSettings(roles);
+      await screen.findByRole('heading', { name: 'Providers' });
+      expect(screen.queryByText('Export backup')).not.toBeInTheDocument();
+      expect(screen.queryByLabelText('Restore a backup')).not.toBeInTheDocument();
+      expect(screen.queryByText('Reset app data')).not.toBeInTheDocument();
+      expect(screen.getByRole('link', { name: 'Download my data' })).toHaveAttribute('href', '/api/me/export');
+      expect(screen.getByRole('button', { name: 'Delete my account' })).toBeInTheDocument();
+      unmount();
+    }
+    renderSettings(OWNER);
+    expect(await screen.findByText('Export backup')).toBeInTheDocument();
+    expect(screen.getByLabelText('Restore a backup')).toBeInTheDocument();
+    expect(screen.getByText('Reset app data')).toBeInTheDocument();
+    expect(screen.getByRole('button', { name: 'Delete my account' })).toBeInTheDocument();
   });
 
   it('shows an error when the profile cannot be loaded', async () => {

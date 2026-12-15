@@ -1,13 +1,14 @@
 import { NextResponse } from 'next/server';
 import { getDb } from '@/lib/db/client';
-import { isAdminSessionValid } from '@/lib/auth/adminSession';
 import { createLessonAdminService } from '@/lib/services/lessonAdminService';
 import { createLessonDeleteService } from '@/lib/services/lessonDeleteService';
+import { adminGuard } from '@/lib/auth/routeGuard';
 
 export const dynamic = 'force-dynamic';
 
 export async function POST(request: Request) {
-  if (!(await isAdminSessionValid())) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const input = await request.json();
   const service = createLessonAdminService(getDb());
   try {
@@ -19,7 +20,8 @@ export async function POST(request: Request) {
 }
 
 export async function DELETE(request: Request) {
-  if (!(await isAdminSessionValid())) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  const admin = await adminGuard('content_admin');
+  if (admin instanceof Response) return admin;
   const { lessonIds } = await request.json();
   const service = createLessonDeleteService(getDb());
   try {

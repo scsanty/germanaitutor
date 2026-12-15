@@ -1,5 +1,6 @@
 import { describe, it, expect, vi } from 'vitest';
 import { createDbClient } from '../db/client';
+import { testUser } from '@/test/users';
 import { createNotificationService, recordProviderFailure, recordProviderSuccess } from './notificationService';
 
 function setup(failMail = false) {
@@ -106,28 +107,43 @@ describe('notificationService', () => {
 });
 
 describe('provider failures', () => {
-  it('raises provider_errors at 3 failures within 10 minutes, and a success resolves it', async () => {
+  it("raises an admin's provider_errors at 3 failures within 10 minutes, and a success resolves it", async () => {
     const db = createDbClient(':memory:');
+    const admin = testUser(db, { id: 'admin', roles: ['owner', 'content_admin', 'student'] });
     const mailer = { send: vi.fn(async () => {}) };
     let now = new Date('2026-09-29T10:00:00Z');
     const deps = { mailer, now: () => now };
     const open = () => createNotificationService(db, deps).list({ openProblems: true });
 
-    await recordProviderFailure(db, deps);
+    await recordProviderFailure(db, admin, deps);
     now = new Date('2026-09-29T10:11:00Z'); // the first one falls out of the window
-    await recordProviderFailure(db, deps);
-    await recordProviderFailure(db, deps);
+    await recordProviderFailure(db, admin, deps);
+    await recordProviderFailure(db, admin, deps);
     expect(open()).toHaveLength(0);
-    await recordProviderFailure(db, deps);
-    expect(open().map((r) => r.problemKey)).toEqual(['provider_errors']);
-    await recordProviderFailure(db, deps);
+    await recordProviderFailure(db, admin, deps);
+    expect(open().map((r) => r.problemKey)).toEqual(['provider_errors:admin']);
+    expect(open()[0].body).toContain('admin@example.com');
+    await recordProviderFailure(db, admin, deps);
     expect(mailer.send).toHaveBeenCalledTimes(1);
 
-    await recordProviderSuccess(db, deps);
+    await recordProviderSuccess(db, admin, deps);
     expect(open()).toHaveLength(0);
     expect(mailer.send).toHaveBeenLastCalledWith('Resolved: AI provider errors', expect.any(String));
     // The count starts again after a success.
-    await recordProviderFailure(db, deps);
+    await recordProviderFailure(db, admin, deps);
     expect(open()).toHaveLength(0);
+  });
+
+  it("S11: a student's failing key raises nothing, and counts apart from an admin's", async () => {
+    const db = createDbClient(':memory:');
+    const student = testUser(db, { id: 'student' });
+    const admin = testUser(db, { id: 'admin', roles: ['content_admin', 'student'] });
+    const mailer = { send: vi.fn(async () => {}) };
+    const deps = { mailer, now: () => new Date('2026-09-29T10:00:00Z') };
+    for (let i = 0; i < 5; i++) await recordProviderFailure(db, student, deps);
+    await recordProviderFailure(db, admin, deps);
+    await recordProviderFailure(db, admin, deps);
+    expect(createNotificationService(db, deps).list({ openProblems: true })).toHaveLength(0);
+    expect(mailer.send).not.toHaveBeenCalled();
   });
 });

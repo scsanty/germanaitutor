@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { createDbClient } from '../db/client';
 import { createPracticeService, PracticeError, toPracticeErrorResponse } from './practiceService';
 import { addListeningExercise, addPracticeExercise, listeningContent, listeningHash, markComplete, seedTutoringCurriculum } from '@/test/tutoringFixtures';
+import { testUser } from '@/test/users';
 
 function reply(exercises: unknown[]) {
   return { ok: true as const, text: JSON.stringify({ exercises }) };
@@ -17,7 +18,7 @@ function setup(generate = vi.fn().mockResolvedValue(reply([]))) {
   seedTutoringCurriculum(db);
   markComplete(db, 'a1-greet');
   const gradeFreeText = vi.fn().mockResolvedValue({ ok: true, result: 'almost', feedback: { en: 'Almost.', de: 'Fast.' } });
-  const service = createPracticeService(db, { generate, gradeFreeText, now: () => new Date('2026-09-29T10:00:00.000Z') });
+  const service = createPracticeService(db, { userId: testUser(db), generate, gradeFreeText, now: () => new Date('2026-09-29T10:00:00.000Z') });
   const count = (sql: string) => (db.prepare(sql).get() as { n: number }).n;
   return { db, service, generate, gradeFreeText, count };
 }
@@ -194,7 +195,7 @@ describe('practiceService listening', () => {
     seedTutoringCurriculum(db);
     addListeningExercise(db, 'a1-greet__ex3', 'a1-greet');
     markComplete(db, 'a1-greet');
-    const service = createPracticeService(db, { generate, now: () => new Date('2026-09-29T10:00:00.000Z'), audio: { speechUp }, notify: { info: async () => {} } });
+    const service = createPracticeService(db, { userId: testUser(db), generate, now: () => new Date('2026-09-29T10:00:00.000Z'), audio: { speechUp }, notify: { info: async () => {} } });
     return { db, service, generate };
   }
 

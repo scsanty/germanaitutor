@@ -4,15 +4,15 @@ import { createDbClient } from './client';
 import { runMigrations } from './schema';
 
 describe('curriculum schema', () => {
-  it('creates all nine new tables', () => {
+  it('creates the curriculum tables, and no admin password table (Accounts: roles replace it)', () => {
     const db = createDbClient(':memory:');
     const tables = db
       .prepare("SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY name")
       .all()
       .map((r: any) => r.name);
+    expect(tables).not.toContain('admin_auth');
     expect(tables).toEqual(
       expect.arrayContaining([
-        'admin_auth',
         'milestones',
         'milestone_testouts',
         'lessons',

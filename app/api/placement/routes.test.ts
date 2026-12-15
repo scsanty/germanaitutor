@@ -1,9 +1,11 @@
-import { describe, it, expect, beforeEach, afterEach } from 'vitest';
+import { vi, describe, it, expect, beforeEach, afterEach } from 'vitest';
+vi.mock('@/lib/auth/session', async () => (await import('@/test/session')).sessionModuleMock());
+import { signInAs } from '@/test/session';
 import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { getDb, closeDb } from '@/lib/db/client';
-import { createPlacementService } from '@/lib/services/placementService';
+import { createPlacementContent } from '@/lib/services/placementService';
 import { smallPlacementExam } from '@/test/placementFixtures';
 import { GET } from './route';
 import { POST as start } from './start/route';
@@ -18,7 +20,8 @@ function answerRequest(body: unknown) {
 describe('/api/placement', () => {
   beforeEach(() => {
     process.env.GAIT_DATA_DIR = mkdtempSync(join(tmpdir(), 'gait-placement-'));
-    createPlacementService(getDb()).replaceExam(smallPlacementExam());
+    signInAs(getDb());
+    createPlacementContent(getDb()).replaceExam(smallPlacementExam());
   });
 
   afterEach(() => {

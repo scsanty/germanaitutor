@@ -1,5 +1,6 @@
 'use client';
 
+import { LegalLinks } from '@/components/legal/LegalLinks';
 import { useEffect, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
@@ -7,10 +8,13 @@ import { useTranslations } from 'next-intl';
 import { Logo } from '@/components/brand/Logo';
 import { useMediaQuery } from '@/hooks/useMediaQuery';
 import { navFor, type NavItem } from '@/lib/nav/navItems';
+import { UserMenu, type ShellUser } from '@/components/auth/UserMenu';
+import { SessionRefresher } from '@/components/auth/SessionRefresher';
 import { cn } from '@/lib/utils';
 import { useShell } from './ShellContext';
 
-const BARE_ROUTES = ['/onboarding', '/admin/login'];
+// S7: the auth and legal pages render without the shell (and without its due-count fetches, which need a session).
+const BARE_ROUTES = ['/onboarding', '/login', '/signup', '/setup', '/verify-email', '/privacy', '/impressum'];
 
 type BadgeCounts = Record<NonNullable<NavItem['badge']>, number | null>;
 
@@ -69,7 +73,7 @@ function NavLink({ item, counts, showLabel, className }: { item: NavItem; counts
 
 // Spec: Shell and Navigation. Phone: top bar + floating buttons + bottom bar (thumb zone).
 // Tablet: icon sidebar. Desktop: labelled sidebar. Hidden in focus mode and on bare routes.
-export function AppShell({ children }: { children: ReactNode }) {
+export function AppShell({ children, user = null }: { children: ReactNode; user?: ShellUser | null }) {
   const pathname = usePathname();
   const { focus } = useShell();
   const desktop = useMediaQuery('(min-width: 1024px)');
@@ -86,6 +90,7 @@ export function AppShell({ children }: { children: ReactNode }) {
   // or resizing across a breakpoint, never remounts the page and loses its state.
   return (
     <div className={cn('flex min-h-dvh', !wide && 'flex-col')}>
+      {user && <SessionRefresher />}
       {!hidden && wide && (
         <nav aria-label={tNav('main')} className={cn('sticky top-0 flex h-dvh flex-col gap-1 border-r border-border bg-surface p-3', desktop ? 'w-60' : 'w-16')}>
           {/* Full sidebar width (desktop w-60, tablet rail w-16): the -mx-3 cancels the nav padding. */}
@@ -103,6 +108,7 @@ export function AppShell({ children }: { children: ReactNode }) {
               .map((item) => (
                 <NavLink key={item.id} item={item} counts={counts} showLabel={desktop} />
               ))}
+            {user && <UserMenu user={user} showLabel={desktop} />}
           </div>
         </nav>
       )}
@@ -112,12 +118,16 @@ export function AppShell({ children }: { children: ReactNode }) {
             {/* 7.5rem wide is 4rem tall at the logo's 860:460 ratio. */}
             <Logo className="w-[7.5rem]" title="NaDoch!" />
           </Link>
-          {navFor('top').map((item) => (
-            <NavLink key={item.id} item={item} counts={counts} showLabel={false} />
-          ))}
+          <div className="flex items-center gap-1">
+            {navFor('top').map((item) => (
+              <NavLink key={item.id} item={item} counts={counts} showLabel={false} />
+            ))}
+            {user && <UserMenu user={user} />}
+          </div>
         </header>
       )}
       <main className={cn('flex-1', !hidden && (wide ? 'px-6 py-6' : 'px-4 pt-4 pb-32'))}>{children}</main>
+      {!hidden && <LegalLinks className={cn('flex justify-center gap-4 text-xs text-text-muted', phone && 'pb-20')} />}
       {phone && (
         <div className="fixed right-4 bottom-20 z-10 flex gap-3">
           {navFor('fab').map((item) => (

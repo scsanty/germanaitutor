@@ -12,6 +12,7 @@ import { mkdtempSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { verifyCredentialJwt } from '../badges/credential';
+import { testUser } from '@/test/users';
 
 const CERT: Certificate = {
   id: '6f1c2a9e-0000-4000-8000-000000000001',
@@ -74,11 +75,11 @@ describe('renderCertificatePdf', () => {
 
 function setup(name = 'Anna Schmidt') {
   const db = createDbClient(':memory:');
-  createProfileService(db).updateProfile({ displayName: name });
+  createProfileService(db, { userId: testUser(db) }).updateProfile({ displayName: name });
   setSetting(db, 'public_base_url', 'https://nadoch.example.ts.net/');
   const sign = vi.fn(async (input: CredentialInput) => `signed:${input.id}:${input.holderName}`);
   let n = 0;
-  const service = createCertificateService(db, { sign, now: () => new Date('2026-12-02T09:30:00.000Z'), newId: () => `cert-${++n}` });
+  const service = createCertificateService(db, { userId: testUser(db), sign, now: () => new Date('2026-12-02T09:30:00.000Z'), newId: () => `cert-${++n}` });
   const rows = () => db.prepare('SELECT * FROM certificates').all() as Record<string, unknown>[];
   return { db, service, sign, rows };
 }
@@ -86,16 +87,16 @@ function setup(name = 'Anna Schmidt') {
 describe('certificate service', () => {
   it('issues nothing for a telc pass, or for one NaDoch block', async () => {
     const { db, service, rows } = setup();
-    passLevelExam(db, 'telc', 'B1');
+    passLevelExam(db, testUser(db), 'telc', 'B1');
     expect(await service.issueIfEligible('telc', 'B1')).toBeNull();
-    passLevelExam(db, 'generic', 'B1', ['written']);
+    passLevelExam(db, testUser(db), 'generic', 'B1', ['written']);
     expect(await service.issueIfEligible('generic', 'B1')).toBeNull();
     expect(rows()).toEqual([]);
   });
 
   it('issues a NaDoch certificate once, with the signed credential', async () => {
     const { db, service, sign, rows } = setup();
-    passLevelExam(db, 'generic', 'B1');
+    passLevelExam(db, testUser(db), 'generic', 'B1');
     const cert = await service.issueIfEligible('generic', 'B1');
     expect(cert).toEqual({
       id: 'cert-1',
@@ -115,15 +116,15 @@ describe('certificate service', () => {
 
   it('names an empty display name "NaDoch! learner"', async () => {
     const { db, service } = setup('   ');
-    passLevelExam(db, 'generic', 'A2');
+    passLevelExam(db, testUser(db), 'generic', 'A2');
     expect((await service.issueIfEligible('generic', 'A2'))?.holderName).toBe(FALLBACK_HOLDER);
     expect(FALLBACK_HOLDER).toBe('NaDoch! learner');
   });
 
   it('stores nothing when signing fails, and lists the level as issuable', async () => {
     const { db, service, sign, rows } = setup();
-    passLevelExam(db, 'generic', 'B1');
-    passLevelExam(db, 'generic', 'A1', ['oral']);
+    passLevelExam(db, testUser(db), 'generic', 'B1');
+    passLevelExam(db, testUser(db), 'generic', 'A1', ['oral']);
     sign.mockRejectedValueOnce(new Error('no key'));
     await expect(service.issueIfEligible('generic', 'B1')).rejects.toMatchObject({ code: 'certificate_failed' });
     expect(rows()).toEqual([]);
@@ -134,9 +135,9 @@ describe('certificate service', () => {
 
   it('regenerates with the current display name, keeping the id, and re-signs', async () => {
     const { db, service, sign } = setup('');
-    passLevelExam(db, 'generic', 'B1');
+    passLevelExam(db, testUser(db), 'generic', 'B1');
     const cert = (await service.issueIfEligible('generic', 'B1'))!;
-    createProfileService(db).updateProfile({ displayName: 'Łukasz' });
+    createProfileService(db, { userId: testUser(db) }).updateProfile({ displayName: 'Łukasz' });
     const again = await service.regenerate(cert.id);
     expect(again).toMatchObject({ id: cert.id, holderName: 'Łukasz', issuedAt: cert.issuedAt, credentialJwt: `signed:${cert.id}:Łukasz` });
     expect(service.get(cert.id)).toEqual(again);
@@ -146,16 +147,16 @@ describe('certificate service', () => {
 
   it('defaults the verify URL to the local address without a public base URL', () => {
     const db = createDbClient(':memory:');
-    expect(createCertificateService(db).verifyUrl('x')).toBe('http://localhost:3000/badges/verify/x');
+    expect(createCertificateService(db, { userId: testUser(db) }).verifyUrl('x')).toBe('http://localhost:3000/badges/verify/x');
   });
 
   it('signs with the real Open Badge signer by default, storing the certificate end to end', async () => {
     const db = createDbClient(':memory:');
     const keyFilePath = join(mkdtempSync(join(tmpdir(), 'cert-keys-')), 'master.key');
     setSetting(db, 'public_base_url', 'https://nadoch.example.ts.net');
-    createProfileService(db).updateProfile({ displayName: 'Anna Schmidt' });
-    passLevelExam(db, 'generic', 'B1');
-    const cert = await createCertificateService(db, { keyFilePath }).issueIfEligible('generic', 'B1');
+    createProfileService(db, { userId: testUser(db) }).updateProfile({ displayName: 'Anna Schmidt' });
+    passLevelExam(db, testUser(db), 'generic', 'B1');
+    const cert = await createCertificateService(db, { userId: testUser(db), keyFilePath }).issueIfEligible('generic', 'B1');
     expect(cert).not.toBeNull();
     expect(db.prepare('SELECT COUNT(*) AS n FROM certificates').get()).toEqual({ n: 1 });
     const result = await verifyCredentialJwt(db, cert!.credentialJwt);
